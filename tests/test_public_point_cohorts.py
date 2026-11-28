@@ -124,7 +124,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("TO", "auth:to-public:", 2),
             ("WS", "auth:ws-public:", 2),
             ("FJ", "auth:fj-public:", 3),
-            ("VU", "auth:vu-public:", 2),
+            ("VU", "auth:vu-public:", 3),
             ("TZ", "auth:tz-public:", 5),
             ("UG", "auth:ug-public:", 8),
             ("KE", "auth:ke-public:", 6),
@@ -162,7 +162,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("MK", "auth:mk-public:", 5),
             ("OM", "auth:om-public:", 6),
             ("BH", "auth:bh-public:", 4),
-            ("QA", "auth:qa-public:", 1),
+            ("QA", "auth:qa-public:", 4),
             ("GE", "auth:ge-public:", 10),
             ("AM", "auth:am-public:", 10),
             ("LT", "auth:lt-kvr:", 12),
@@ -173,7 +173,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("RO", "auth:ro-public:", 10),
             ("BM", "auth:bm-public:", 4),
             ("KY", "auth:ky-public:", 2),
-            ("NU", "auth:nu-public:", 2),
+            ("NU", "auth:nu-public:", 3),
             ("KR", "auth:kr-khs:", 21),
             ("BG", "auth:bg-public:", 9),
             ("RS", "auth:rs-public:", 10),
@@ -194,27 +194,27 @@ def test_public_point_search_catalogue_and_provenance(
             ("AO", "auth:ao-public:", 5),
             ("CZ", "auth:cz-npu:", 28),
             ("SL", "auth:sl-public:", 2),
-            ("LR", "auth:lr-public:", 1),
+            ("LR", "auth:lr-public:", 2),
             ("GM", "auth:gm-public:", 3),
-            ("MR", "auth:mr-public:", 1),
+            ("MR", "auth:mr-public:", 2),
             ("ML", "auth:ml-public:", 2),
             ("MU", "auth:mu-public:", 4),
             ("SC", "auth:sc-public:", 2),
-            ("MG", "auth:mg-public:", 1),
-            ("MV", "auth:mv-public:", 1),
+            ("MG", "auth:mg-public:", 2),
+            ("MV", "auth:mv-public:", 3),
             ("AU", "auth:au-ga2012:", 16),
             ("AU", "auth:au-public:", 11),
             ("AU", "auth:au-sa-shr:", 8),
             ("AU", "auth:au-nsw-shr:", 5),
             ("US", "auth:us-southwest:", 14),
             ("AZ", "auth:az-public:", 5),
-            ("AW", "auth:aw-public:", 2),
-            ("CW", "auth:cw-public:", 1),
+            ("AW", "auth:aw-public:", 3),
+            ("CW", "auth:cw-public:", 5),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
-            ("FO", "auth:fo-public:", 1),
-            ("GL", "auth:gl-public:", 1),
-            ("IS", "auth:is-public:", 1),
+            ("FO", "auth:fo-public:", 4),
+            ("GL", "auth:gl-public:", 6),
+            ("IS", "auth:is-public:", 4),
         ):
             points = client.get(f"/api/catalogue?country={country}").json()["points"]
             added = [point for point in points if point["id"].startswith(prefix)]
@@ -243,15 +243,17 @@ def test_public_point_search_catalogue_and_provenance(
             source["license"] == "CC BY 4.0" and "New South Wales" in source["publisher"]
             for source in elizabeth_farm["source_refs"]
         )
-        assert {"id": "AW", "label": "Aruba", "count": 2} in countries
-        assert {"id": "CW", "label": "Curaçao", "count": 1} in countries
+        assert {"id": "AW", "label": "Aruba", "count": 3} in countries
+        assert {"id": "CW", "label": "Curaçao", "count": 5} in countries
         bushiribana = client.get("/api/sites/auth:aw-public:geonames-10280574").json()
         assert bushiribana["repr_point"] == [-69.97677, 12.55355]
         assert any(
             source["license"] == "CC BY 4.0" and source["publisher"] == "GeoNames"
             for source in bushiribana["source_refs"]
         )
-        assert client.get("/api/sites/auth:aw-public:Q610796").status_code == 404
+        fort_zoutman = client.get("/api/sites/auth:aw-public:Q610796").json()
+        assert fort_zoutman["repr_point"] == [-70.035627, 12.517803]
+        assert "Current visitor access is unverified." in fort_zoutman["description"]
         assert client.get("/api/sites/auth:co-public:Q86967247").status_code == 404
         kremnica = client.get("/api/sites/auth:sk-public:Q20851893").json()
         assert kremnica["repr_point"] == [18.917613888889, 48.706213888889]
@@ -260,8 +262,8 @@ def test_public_point_search_catalogue_and_provenance(
         rumicucho = client.get("/api/sites/auth:ec-public:Q6090782").json()
         assert rumicucho["repr_point"] == [-78.43145357121273, 0.011500124966946818]
         assert rumicucho["geography"]["countries"] == ["EC"]
-        assert {"id": "FO", "label": "Faroe Islands", "count": 1} in countries
-        assert {"id": "GL", "label": "Greenland", "count": 1} in countries
+        assert {"id": "FO", "label": "Faroe Islands", "count": 4} in countries
+        assert {"id": "GL", "label": "Greenland", "count": 6} in countries
         nuuk = client.get("/api/sites/auth:gl-public:Q3117388").json()
         assert nuuk["repr_point"] == [-51.7462, 64.1772]
         assert nuuk["geography"]["countries"] == ["GL"]
@@ -516,7 +518,9 @@ def test_public_point_search_catalogue_and_provenance(
         assert any(
             ref["publisher"] == "Rwanda Cultural Heritage Academy" for ref in rukari["source_refs"]
         )
-        assert client.get("/api/sites/auth:bi-public:Q2688645").status_code == 404
+        gitega = client.get("/api/sites/auth:bi-public:Q2688645").json()
+        assert gitega["repr_point"] == [29.908485, -3.418236]
+        assert "museum precinct" in gitega["details"]
         assert client.get("/api/sites/wd:Q5564954").status_code == 200
 
         dam = client.get("/api/sites/auth:la-public:Q4466863").json()
@@ -627,3 +631,26 @@ def test_public_point_search_catalogue_and_provenance(
         assert "outdoor Heritage Trail" in cossack["details"]
         gwalia = client.get("/api/sites/auth:au-public:Q5623251").json()
         assert "Little Pink Camp" in gwalia["details"]
+
+        fort_id = "auth:nc-public:Q3078086"
+        fort_catalogue = client.get("/api/catalogue?country=NC").json()
+        fort_point = next(point for point in fort_catalogue["points"] if point["id"] == fort_id)
+        assert fort_point["repr_point"] == [165.7156, -21.7286]
+        fort_result = client.post("/api/search", json={
+            "query": "Fort Téremba", "mode": "bm25", "country": "NC",
+        }).json()
+        assert fort_result["results"][0]["site"]["id"] == fort_id
+
+        ridge = client.get("/api/sites/auth:nr-public:geonames-7626422").json()
+        assert ridge["repr_point"] == [166.91685, -0.53029]
+        assert ridge["location_precision"] is None
+        assert ridge["chronology"]["status"] == "insufficient" and not ridge["chronology"]["phases"]
+        assert any(
+            ref["license"] == "CC BY 4.0" and ref["publisher"] == "GeoNames"
+            for ref in ridge["source_refs"]
+        )
+
+        norfolk = client.get("/api/catalogue?country=NF").json()
+        assert {"auth:nf-public:Q103403723", "auth:nf-public:Q85806395"} <= {
+            point["id"] for point in norfolk["points"] if point["repr_point"] is not None
+        }

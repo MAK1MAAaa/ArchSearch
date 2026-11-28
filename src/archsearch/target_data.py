@@ -604,6 +604,293 @@ SRI_LANKA_INLAND_PUBLIC = NamedPlaceCohort(
     "aafd926cce9be45daec151a961dcf73e488fc6a44eee877089b11aeccdca881d",
     "cdc0fe3a47494682657aca261459e30a142757a6dba68d8ea37169dcf9d576ed",
 )
+LOW_COVERAGE_ISLANDS_PUBLIC = NamedPlaceCohort(
+    "low-coverage-islands-public-v1",
+    "global-v22",
+    "low_coverage_islands_public",
+    "9f3c8bbf7a513cd0309191ff524c3a4748ff5f0d3f81e6be86437d1f3c8eb658",
+    "7cd9def93bfc90293306e3439dd61e372fc16a790925a587bf54f4c03a831671",
+    country_labels=(
+        ("NC", "New Caledonia"),
+        ("PF", "French Polynesia"),
+        ("SH", "Saint Helena, Ascension and Tristan da Cunha"),
+    ),
+)
+LOW_COVERAGE_INDOPACIFIC_PUBLIC = NamedPlaceCohort(
+    "low-coverage-indopacific-public-v1",
+    "global-v22",
+    "low_coverage_indopacific_public",
+    "1d7d7b224a979768a3f75a0397698a0834e5671c85659e941a0ced76fa9d6104",
+    "4f5284832ec74286c49c869bc6d707666c6c6e5e358aefc99e03221a7a34a85e",
+    country_labels=(
+        ("CC", "Cocos (Keeling) Islands"),
+        ("CX", "Christmas Island"),
+        ("WF", "Wallis and Futuna"),
+    ),
+)
+LOW_COVERAGE_CARIBBEAN_PUBLIC = NamedPlaceCohort(
+    "low-coverage-caribbean-public-v1",
+    "global-v22",
+    "low_coverage_caribbean_public",
+    "039e9e6cb243e09560e8a2fb9b110a0a811ea786ef2823d1c0557193e8c66375",
+    "7b378b48f9b481767063fbcf60b6fda5afff0b54dc369090ab1343c3659083b2",
+    country_labels=(
+        ("BQ", "Bonaire, Sint Eustatius and Saba"),
+        ("SX", "Sint Maarten (Dutch part)"),
+        ("TC", "Turks and Caicos Islands"),
+    ),
+)
+LOW_COVERAGE_AFRICA_PUBLIC = NamedPlaceCohort(
+    "low-coverage-africa-public-v1",
+    "global-v22",
+    "low_coverage_africa_public",
+    "694741b4da7a493558de0d804a8974589bdd0d273bf4f881f12376f133330fe9",
+    "a4892960d1e5e1fb4667acf25bd64efb23c0f3e52e2621e494c2e644d01f4911",
+    country_labels=(
+        ("EH", "Western Sahara"),
+    ),
+)
+LOW_COVERAGE_HONG_KONG_PUBLIC = NamedPlaceCohort(
+    "low-coverage-hong-kong-public-v1",
+    "global-v22",
+    "low_coverage_hong_kong_public",
+    "c20b363d960b8cfa0c9395c584ccffd7546bc04281847641cc9e2c873955468c",
+    "4dade4f951421110378435257b320025de5cc16e12c1823b1dbb8357e58c41f9",
+)
+LOW_COVERAGE_PACIFIC_HERITAGE_PUBLIC = NamedPlaceCohort(
+    "low-coverage-pacific-heritage-public-v1",
+    "global-v22",
+    "low_coverage_pacific_heritage_public",
+    "8b70b7d121a68f3977c8ab26bcc206fd4a3b477a103c16ebacaaea2da6c526a9",
+    "657bc89f648fb0620071bbebfda6e6dc930500ab0fa56c2d33254a6316105623",
+    country_labels=(
+        ("PN", "Pitcairn"),
+        ("TK", "Tokelau"),
+    ),
+)
+LOW_COVERAGE_CROWN_ISLANDS_PUBLIC = NamedPlaceCohort(
+    "low-coverage-crown-islands-public-v1",
+    "global-v22",
+    "low_coverage_crown_islands_public",
+    "d7bc1ccf16033e1132899fa01f1e949f73f51e4f80f75a2451dc3bf5c47cb59c",
+    "d7814fee6bee58712c1ba3fca892064cbce10345516d9a3c9fef884f928dee34",
+    country_labels=(
+        ("GG", "Guernsey"),
+        ("IM", "Isle of Man"),
+        ("JE", "Jersey"),
+    ),
+)
+LOW_COVERAGE_NORTHERN_SITES_PUBLIC = NamedPlaceCohort(
+    "low-coverage-northern-sites-public-v1",
+    "global-v22",
+    "low_coverage_northern_sites_public",
+    "e464b44babd7536fb09a78bb71a71c7826025678cf02dc5f936ec532d0a40c54",
+    "6310f5d4b6b1b40fbfeb7a4aca79a65f206f747198b8a19df1007f4111ca8a53",
+    country_labels=(
+        ("AX", "Åland Islands"),
+        ("GI", "Gibraltar"),
+        ("SJ", "Svalbard and Jan Mayen"),
+    ),
+)
+LOW_COVERAGE_AFRICA_FOLLOWUP_PUBLIC = NamedPlaceCohort(
+    "low-coverage-africa-followup-public-v1",
+    "global-v22",
+    "low_coverage_africa_followup_public",
+    "faa05458bbe47af02f59355f814846620ce15faabd775b56bf24a92d675d663e",
+    "73fb4cae8b892b3a11647446301338fb89e186876ed6338aaf63c1de49129b33",
+)
+LOW_COVERAGE_PACIFIC_FOLLOWUP_PUBLIC = NamedPlaceCohort(
+    "low-coverage-pacific-followup-public-v1",
+    "global-v22",
+    "low_coverage_pacific_followup_public",
+    "44fbce14b827e289c1bca835247f0da288494b9c7a39dc739e2b7db0c13e1d23",
+    "dea4e5d0b353e075cd8725b335887d074848a9080fcd9113dc5d4e04d037e336",
+)
+LOW_COVERAGE_ATLANTIC_ASIA_PUBLIC = NamedPlaceCohort(
+    "low-coverage-atlantic-asia-public-v1",
+    "global-v22",
+    "low_coverage_atlantic_asia_public",
+    "300ac278514196fabb65cc0101e4609d758f1b3e78d8026c0869ed601c07c04f",
+    "b81e48fa70d2df7161526809e9a175d3d3437041835d5503e7c95386b03a2a45",
+    country_labels=(
+        ("FK", "Falkland Islands (Malvinas)"),
+        ("GS", "South Georgia and the South Sandwich Islands"),
+    ),
+)
+LOW_COVERAGE_EUROPE_MICROSTATES_PUBLIC = NamedPlaceCohort(
+    "low-coverage-europe-microstates-public-v1",
+    "global-v22",
+    "low_coverage_europe_microstates_public",
+    "e3601a85ff7b63361950e17dabff3d0527ff4f051a53332aea04e36d11561d65",
+    "be2b64478dbb03f2dbe5afaa0b283f8c7fc284ffb5ec525c9f88f49af0110719",
+)
+LOW_COVERAGE_AFRICA_ORIGINAL_SITES_PUBLIC = NamedPlaceCohort(
+    "low-coverage-africa-original-sites-public-v1",
+    "global-v22",
+    "low_coverage_africa_original_sites_public",
+    "a4b7e2c0a13f89f76ec643bc90542b59ea71e39f344024f48c02aab73c92ff42",
+    "332fb87d9440277a7b51d5a3aeacac1c1e1c50c0b1b3eec50f816cfa68a87f21",
+)
+LOW_COVERAGE_FAROE_GREENLAND_CURACAO_PUBLIC = NamedPlaceCohort(
+    "low-coverage-faroe-greenland-curacao-public-v1",
+    "global-v22",
+    "low_coverage_faroe_greenland_curacao_public",
+    "dba2a5ca58c19231eaad5f901b44feecffda2960d2225ca81d9db517d109784d",
+    "6d942a88a3041734315f0d7ebb1ffb2c2ce75c7935c0b268592f4a95b54f1438",
+)
+LOW_COVERAGE_GULF_PUBLIC = NamedPlaceCohort(
+    "low-coverage-gulf-public-v1",
+    "global-v22",
+    "low_coverage_gulf_public",
+    "6c1fb7ef83fb478c35f70c74685565367e3320b1d116cea73a9171d6c2b7808c",
+    "3c04f713ce099b8b88d3bd95f89fdd11f963027382ba6fc0e5ba9b5eb31ab54a",
+)
+LOW_COVERAGE_ISLAND_ARCHIVES_SAHEL_PUBLIC = NamedPlaceCohort(
+    "low-coverage-island-archives-sahel-public-v1",
+    "global-v22",
+    "low_coverage_island_archives_sahel_public",
+    "bfee13f95a17caeac6e9c4a7cfbc3a69631ed555e64c167d8d4f5e0541fefc03",
+    "f2d9afd88b2564a348f015e899946ae20463a5f554785db1eaaf59b3900f5dd9",
+)
+LOW_COVERAGE_ATLANTIC_LUX_GULF_PUBLIC = NamedPlaceCohort(
+    "low-coverage-atlantic-lux-gulf-public-v1",
+    "global-v22",
+    "low_coverage_atlantic_lux_gulf_public",
+    "538901b914002e97bfddb9145a5f1b7720cc880d1899adf754fa85441e121ddf",
+    "8234da1e218ced321c865f20b1dbd67e8b72dac865719f712aab5f74b7c8c3bd",
+    country_labels=(
+        ("AI", "Anguilla"),
+    ),
+)
+LOW_COVERAGE_REMOTE_LANDMARKS_PUBLIC = NamedPlaceCohort(
+    "low-coverage-remote-landmarks-public-v1",
+    "global-v22",
+    "low_coverage_remote_landmarks_public",
+    "a39ea96cec6b911d1f8ec54cb2bd43eed0059753493ad5d99dafac181c763709",
+    "686bbe695c54abe8775d25b4110bee6b9226c9a45ae284caae0e197fcac03c3b",
+    country_labels=(
+        ("MS", "Montserrat"),
+        ("TF", "French Southern Territories"),
+        ("VG", "British Virgin Islands"),
+    ),
+)
+LOW_COVERAGE_AFRICAN_REGIONAL_PUBLIC = NamedPlaceCohort(
+    "low-coverage-african-regional-public-v1",
+    "global-v22",
+    "low_coverage_african_regional_public",
+    "8517973fdf0010cb625562aa2abc5f34c89178117d64668be59f1a3f7fb9a478",
+    "238105e13037cb7ecb9c7e2a9580e06485cd2e010e81d12581bcfde62140b80c",
+)
+LOW_COVERAGE_MACAO_PUBLIC = NamedPlaceCohort(
+    "low-coverage-macao-public-v1",
+    "global-v22",
+    "low_coverage_macao_public",
+    "850f2b67b80025141b7a20028ab4fe639597d652672d1c210fac99e029b05d91",
+    "ee128e806ac473c5658f27754d3c38afea4b79ce9792ac3bbb328d0b7be32c40",
+    country_labels=(
+        ("MO", "China, Macao Special Administrative Region"),
+    ),
+)
+LOW_COVERAGE_RARE_HERITAGE_PUBLIC = NamedPlaceCohort(
+    "low-coverage-rare-heritage-public-v1",
+    "global-v22",
+    "low_coverage_rare_heritage_public",
+    "da45cd11f26817215a3bc996fde416f81448012d86073391a74ed53552ee2208",
+    "5ec6237c8be5c7c1a9919dbbb62172f416f9ee0f67e0008bc2f349005ba904cf",
+)
+LOW_COVERAGE_ATLANTIC_ISLAND_FOLLOWUP_PUBLIC = NamedPlaceCohort(
+    "low-coverage-atlantic-island-followup-public-v1",
+    "global-v22",
+    "low_coverage_atlantic_island_followup_public",
+    "3da2f1a93dbbf2d7993a5260a9c37f35843a2877694e7ef37a97849e15f873df",
+    "240731627c364ee0c198c23d08007054b0914f422a3d1a7dc0d61ad947a14ba2",
+)
+LOW_COVERAGE_PACIFIC_AFRICA_SITES_PUBLIC = NamedPlaceCohort(
+    "low-coverage-pacific-africa-sites-public-v1",
+    "global-v22",
+    "low_coverage_pacific_africa_sites_public",
+    "0c61cb643610912136b9d512d5782bd0ad16a9291373a7033b6151e478b52bb4",
+    "4b1b7bedd1a147b29efe196209d9f9ba327bfed9d711b98b6b660052f3ddd2a9",
+)
+LOW_COVERAGE_AFRICA_SMALL_COUNTRIES_PUBLIC = NamedPlaceCohort(
+    "low-coverage-africa-small-countries-public-v1",
+    "global-v22",
+    "low_coverage_africa_small_countries_public",
+    "e942e4de03f985951e035fe63a6e8ded0048ca56b33829e0e56b72b9070b706b",
+    "3e18bd3212ba9cedc6658cb996c6d2b2a08c435a3243f76563550b0d2043e062",
+)
+LOW_COVERAGE_CARIBBEAN_MALDIVES_PUBLIC = NamedPlaceCohort(
+    "low-coverage-caribbean-maldives-public-v1",
+    "global-v22",
+    "low_coverage_caribbean_maldives_public",
+    "ac1fc892d8ca4cf30de8c46f5dec58e18afb5291cffc416045720065c3b91ab3",
+    "6bddd33e3f60a823e9a89ff69f65cc363ac9c4ed28e327949a290f6a8ee3a838",
+)
+LOW_COVERAGE_ICELAND_DJIBOUTI_ESWATINI_PUBLIC = NamedPlaceCohort(
+    "low-coverage-iceland-djibouti-eswatini-public-v1",
+    "global-v22",
+    "low_coverage_iceland_djibouti_eswatini_public",
+    "6ff296c5c19ac83e9b9be28d2d4bd4c5bf18cec911c682dbcbb8dbf9714f292d",
+    "3c5dc0d747f8e8e42634780a570eedd573424fb6f82b60186f289c7e83852eee",
+)
+LOW_COVERAGE_AFRICA_MALDIVES_PUBLIC = NamedPlaceCohort(
+    "low-coverage-africa-maldives-public-v1",
+    "global-v22",
+    "low_coverage_africa_maldives_public",
+    "c963539205e80eec6193ca05ff92c09723f7947b1704de23ea3b595c13c38935",
+    "806a6b7766c58c107a7e5872fd8b93d8fb32e40edd67d27b61c89375b7325134",
+)
+LOW_COVERAGE_SUBANTARCTIC_GUERNSEY_SALOMONS_PUBLIC = NamedPlaceCohort(
+    "low-coverage-subantarctic-guernsey-salomons-public-v1",
+    "global-v22",
+    "low_coverage_subantarctic_guernsey_salomons_public",
+    "c65df7db9b8f22a8f5b4d8ca55c8650fd1bab20fc303dcd2bae26ce9a78ce877",
+    "fc4962b1f513408fa5cf9890be5f7a4bea426771ef002e354f91c8fbbb031851",
+    country_labels=(
+        ("HM", "Heard Island and McDonald Islands"),
+    ),
+)
+LOW_COVERAGE_ISLANDS_SAN_MARINO_DOMINICA_PUBLIC = NamedPlaceCohort(
+    "low-coverage-islands-san-marino-dominica-public-v1",
+    "global-v22",
+    "low_coverage_islands_san_marino_dominica_public",
+    "838f7ac9a8d2105088b23fcb84ab48e1b68a1108cc3adf4d8524f7fbdc21a674",
+    "b63b2f14d74577d8fbf49b68a2d522b38b729020d3e6e3d181ae96ea06512f29",
+    country_labels=(
+        ("IO", "British Indian Ocean Territory"),
+    ),
+)
+LOW_COVERAGE_PITCAIRN_CHRISTMAS_LIBERIA_SUDAN_PUBLIC = NamedPlaceCohort(
+    "low-coverage-pitcairn-christmas-liberia-sudan-public-v1",
+    "global-v22",
+    "low_coverage_pitcairn_christmas_liberia_sudan_public",
+    "854fa0c3ab6872fb39f7baa45c21d1699f0453d5be5e391192ba3ed29dc6d5e5",
+    "bdbb8ba062219b78b61d593344142cf1dc1d917e10d52b8749d26da3987e3c79",
+)
+LOW_COVERAGE_NORFOLK_BRUNEI_VANUATU_SAINT_MARTIN_PUBLIC = NamedPlaceCohort(
+    "low-coverage-norfolk-brunei-vanuatu-saint-martin-public-v1",
+    "global-v22",
+    "low_coverage_norfolk_brunei_vanuatu_saint_martin_public",
+    "5125d2271dfabfdc4cf0b23447cc84a36db661e5e59c17b69da720a6ad3158e6",
+    "a219ff24878de990e56e6fa52564982c45e49f6894b11b89f7fa6e031f7b88bc",
+)
+LOW_COVERAGE_CENTRAL_AFRICA_CARIBBEAN_FOLLOWUP_PUBLIC = NamedPlaceCohort(
+    "low-coverage-central-africa-caribbean-followup-public-v1",
+    "global-v22",
+    "low_coverage_central_africa_caribbean_followup_public",
+    "631bf637aaa0609dc5deef14b659d10bb94f353d38a66c08408fe9f7441a2884",
+    "6765e8a7e77ea8d23718223a5550c4a2978729e33980991355e4e5143091e3a5",
+)
+LOW_COVERAGE_BOUVET_ARCHIVE_PUBLIC = NamedPlaceCohort(
+    "low-coverage-bouvet-archive-public-v1",
+    "global-v22",
+    "low_coverage_bouvet_archive_public",
+    "92c7aa0949a0bd97f313a9ed4fd481bfff57fb55397725ddbdacf7d33792b2f3",
+    "ba00aa056deec1f709250331e53c030628015fbabb78148ad796fe1b57a74e70",
+    country_labels=(
+        ("BV", "Bouvet Island"),
+    ),
+)
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -652,6 +939,39 @@ POINT_COHORTS = (
     NORTHERN_SOUTH_AMERICA_PUBLIC,
     NORTH_ATLANTIC_PUBLIC,
     SRI_LANKA_INLAND_PUBLIC,
+    LOW_COVERAGE_ISLANDS_PUBLIC,
+    LOW_COVERAGE_INDOPACIFIC_PUBLIC,
+    LOW_COVERAGE_CARIBBEAN_PUBLIC,
+    LOW_COVERAGE_AFRICA_PUBLIC,
+    LOW_COVERAGE_HONG_KONG_PUBLIC,
+    LOW_COVERAGE_PACIFIC_HERITAGE_PUBLIC,
+    LOW_COVERAGE_CROWN_ISLANDS_PUBLIC,
+    LOW_COVERAGE_NORTHERN_SITES_PUBLIC,
+    LOW_COVERAGE_AFRICA_FOLLOWUP_PUBLIC,
+    LOW_COVERAGE_PACIFIC_FOLLOWUP_PUBLIC,
+    LOW_COVERAGE_ATLANTIC_ASIA_PUBLIC,
+    LOW_COVERAGE_EUROPE_MICROSTATES_PUBLIC,
+    LOW_COVERAGE_AFRICA_ORIGINAL_SITES_PUBLIC,
+    LOW_COVERAGE_FAROE_GREENLAND_CURACAO_PUBLIC,
+    LOW_COVERAGE_GULF_PUBLIC,
+    LOW_COVERAGE_ISLAND_ARCHIVES_SAHEL_PUBLIC,
+    LOW_COVERAGE_ATLANTIC_LUX_GULF_PUBLIC,
+    LOW_COVERAGE_REMOTE_LANDMARKS_PUBLIC,
+    LOW_COVERAGE_AFRICAN_REGIONAL_PUBLIC,
+    LOW_COVERAGE_MACAO_PUBLIC,
+    LOW_COVERAGE_RARE_HERITAGE_PUBLIC,
+    LOW_COVERAGE_ATLANTIC_ISLAND_FOLLOWUP_PUBLIC,
+    LOW_COVERAGE_PACIFIC_AFRICA_SITES_PUBLIC,
+    LOW_COVERAGE_AFRICA_SMALL_COUNTRIES_PUBLIC,
+    LOW_COVERAGE_CARIBBEAN_MALDIVES_PUBLIC,
+    LOW_COVERAGE_ICELAND_DJIBOUTI_ESWATINI_PUBLIC,
+    LOW_COVERAGE_AFRICA_MALDIVES_PUBLIC,
+    LOW_COVERAGE_SUBANTARCTIC_GUERNSEY_SALOMONS_PUBLIC,
+    LOW_COVERAGE_ISLANDS_SAN_MARINO_DOMINICA_PUBLIC,
+    LOW_COVERAGE_PITCAIRN_CHRISTMAS_LIBERIA_SUDAN_PUBLIC,
+    LOW_COVERAGE_NORFOLK_BRUNEI_VANUATU_SAINT_MARTIN_PUBLIC,
+    LOW_COVERAGE_CENTRAL_AFRICA_CARIBBEAN_FOLLOWUP_PUBLIC,
+    LOW_COVERAGE_BOUVET_ARCHIVE_PUBLIC,
 )
 
 
