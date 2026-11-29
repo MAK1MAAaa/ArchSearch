@@ -120,7 +120,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("BZ", "auth:bz-public:", 8),
             ("GT", "auth:gt-public:", 8),
             ("HN", "auth:hn-public:", 7),
-            ("SV", "auth:sv-public:", 7),
+            ("SV", "auth:sv-public:", 8),
             ("TO", "auth:to-public:", 7),
             ("WS", "auth:ws-public:", 8),
             ("FJ", "auth:fj-public:", 7),
