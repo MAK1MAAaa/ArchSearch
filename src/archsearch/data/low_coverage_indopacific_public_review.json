@@ -1,0 +1,1705 @@
+{
+  "base_count": 5351,
+  "base_ids_sha256": "6d39c8bcdbe15cd510621548f64b054bf4e2fd4eb7b175ffae091feb6976a7fd",
+  "base_sites_sha256": "114d2499407edaa85d078dc186f0385dded490c2aebab297dc9cb402378a9452",
+  "cohort_version": "low-coverage-indopacific-public-v1",
+  "corpus_version": "global-v22",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Home Island Industrial Precinct, PLACE_ID 105220. Representative point is the centroid of the archived CHL polygon calculated in GDA94 (EPSG:4283), converted to WGS84 with EPSG:1150, and rounded to six decimal places. It locates the registered property as a whole.",
+        "point": [
+          96.89396,
+          -12.115482
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently traced the native source to its exact named Commonwealth Heritage List feature. Recomputed the original GDA94 geometry centroid, transformed to WGS84 and rounded to the reviewed six decimal coordinates. Checked CC BY 3.0 AU and required departmental attribution.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Existing public-visitor and historic-scope evidence preserved. Representative point is the centroid of the archived CHL polygon calculated in GDA94 (EPSG:4283), converted to WGS84 with EPSG:1150, and rounded to six decimal places. It locates the registered property as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Original historic place and visitor scope checked.",
+          "note": "No independently checked dated stage was assigned.",
+          "phases": [],
+          "reviewed_at": "2026-11-28",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cocos Keeling Islands Tourism",
+          "Shire of Cocos (Keeling) Islands",
+          "Australian Department of Climate Change, Energy, the Environment and Water",
+          "Commonwealth of Australia (Department of the Environment) 2013",
+          "Australian Government data.gov.au"
+        ],
+        "description": "Historic copra processing and shipping precinct on Home Island, associated with the work of the Cocos Malay community. The public Home Island Museum occupies a former copra store within the industrial precinct.",
+        "description_zh": "科科斯（基林）群岛家园岛的旧椰干加工及装运区，与科科斯马来社区的劳动历史有关。区内原椰干仓库用于家园岛博物馆的公开展示。",
+        "details": "Historic copra processing and shipping precinct on Home Island, associated with the work of the Cocos Malay community. The public Home Island Museum occupies a former copra store within the industrial precinct.",
+        "geography": {
+          "authority_id": "supplement:auth:cc-public:Q38161080",
+          "countries": [
+            "CC"
+          ],
+          "note": "Original publicly documented heritage place. The country-or-area label follows the source geography.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-28",
+            "excerpt": "The museum is open during advertised staffed hours and the Shire provides access at other stated times.",
+            "id": "auth:cc-public:Q38161080:cc-visit-museum.html",
+            "license": null,
+            "publisher": "Cocos Keeling Islands Tourism",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 80490d29743c215fa64bbd12b19125d379f21f1fac1abf5bd038de3192f44ebc.",
+            "title": "Home Island Museum",
+            "uri": "https://cocoskeelingislands.com.au/things-to-do/see-do/activities/home-island-museum/"
+          }
+        },
+        "id": "auth:cc-public:Q38161080",
+        "location_precision": null,
+        "names": [
+          "Pulu Cocos Museum",
+          "Home Island Museum",
+          "Copra Store No. 1",
+          "家园岛旧椰干工业区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          96.89396,
+          -12.115482
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The museum is open during advertised staffed hours and the Shire provides access at other stated times.",
+            "id": "auth:cc-public:Q38161080:cc-visit-museum.html",
+            "license": null,
+            "publisher": "Cocos Keeling Islands Tourism",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 80490d29743c215fa64bbd12b19125d379f21f1fac1abf5bd038de3192f44ebc.",
+            "title": "Home Island Museum",
+            "uri": "https://cocoskeelingislands.com.au/things-to-do/see-do/activities/home-island-museum/"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The Shire locates the Home Island Museum in Copra Store No. 1 within the listed industrial precinct.",
+            "id": "auth:cc-public:Q38161080:cc-precinct-workshop-2019.pdf",
+            "license": null,
+            "publisher": "Shire of Cocos (Keeling) Islands",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 476746b6fcfbaa0a2e1b595ab13380e37d4bee0195c336a587d2569eaa029713.",
+            "title": "Shire CEO’s report, 23 August 2019",
+            "uri": "https://www.cocoscrc.net/uploads/5/6/1/5/56151227/22_august_2019.pdf"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Listed historic place 105220: Home Island Industrial Precinct.",
+            "id": "auth:cc-public:Q38161080:cc-industry-chl.json",
+            "license": null,
+            "publisher": "Australian Department of Climate Change, Energy, the Environment and Water",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 1bd671afa442b6d9fd02d783a60a9152a7288768abed6dd93c5bc31e75f591c7.",
+            "title": "Commonwealth Heritage List record 105220",
+            "uri": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/Commonwealth_Heritage_List/FeatureServer/0/query?where=PLACE_ID%3D105220&outFields=%2A&outSR=4326&f=geojson"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Registered property polygon. Its transformed, rounded centroid locates the heritage property as a whole.",
+            "id": "auth:cc-public:Q38161080:chl-archive-105220",
+            "license": "CC BY 3.0 AU",
+            "publisher": "Commonwealth of Australia (Department of the Environment) 2013",
+            "revision": "Data.gov.au catalogue version updated 2017-07-10. CHL internal metadata revised 2013-08-29. Rights attribution: Commonwealth of Australia (Department of the Environment) 2013. Polygon CthHeritage_Historic_105220; EPSG:4283 to EPSG:4326, operation EPSG:1150. Archive SHA-256 97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a.",
+            "title": "Commonwealth Heritage List Spatial Database: Home Island Industrial Precinct (PLACE_ID 105220)",
+            "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Creative Commons Attribution 3.0 Australia. Commonwealth of Australia (Department of the Environment) 2013.",
+            "id": "auth:cc-public:Q38161080:chl-catalogue-rights",
+            "license": "CC BY 3.0 AU",
+            "publisher": "Australian Government data.gov.au",
+            "revision": "Australian Government catalogue 4c954a30-7074-419e-a6da-dbfda0d3d3de; original catalogue archived 2018-05-15. Legal text: https://creativecommons.org/licenses/by/3.0/au/legalcode. SHA-256 4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1.",
+            "title": "Commonwealth Heritage List Spatial Database catalogue – licence and attribution",
+            "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+          }
+        ],
+        "source_uri": "https://cocoskeelingislands.com.au/things-to-do/see-do/activities/home-island-museum/",
+        "title": "Home Island Industrial Precinct",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cc-visit-museum.html",
+          "sha256": "80490d29743c215fa64bbd12b19125d379f21f1fac1abf5bd038de3192f44ebc",
+          "uri": "https://cocoskeelingislands.com.au/things-to-do/see-do/activities/home-island-museum/"
+        },
+        {
+          "filename": "cc-precinct-workshop-2019.pdf",
+          "sha256": "476746b6fcfbaa0a2e1b595ab13380e37d4bee0195c336a587d2569eaa029713",
+          "uri": "https://www.cocoscrc.net/uploads/5/6/1/5/56151227/22_august_2019.pdf"
+        },
+        {
+          "filename": "cc-industry-chl.json",
+          "sha256": "1bd671afa442b6d9fd02d783a60a9152a7288768abed6dd93c5bc31e75f591c7",
+          "uri": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/Commonwealth_Heritage_List/FeatureServer/0/query?where=PLACE_ID%3D105220&outFields=%2A&outSR=4326&f=geojson"
+        },
+        {
+          "filename": "au-chl-spatial-2017.zip",
+          "sha256": "97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a",
+          "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+        },
+        {
+          "filename": "au-chl-package-show.json",
+          "sha256": "4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1",
+          "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+        },
+        {
+          "filename": "au-chl-catalog-2018-archive.html",
+          "sha256": "513a71efccca197f6f726c9471ff94d88a5b3783208742835ad2781f9be40fcc",
+          "uri": "https://web.archive.org/web/20180515032408id_/https://data.gov.au/dataset/57720684-4948-45db-a2c8-37259d531d87"
+        },
+        {
+          "filename": "cc-by-3-au-legalcode.html",
+          "sha256": "4d843eb65cbd3701b8d22c6d9b46726f439c636547aec60f5233af15ffc563e3",
+          "uri": "https://creativecommons.org/licenses/by/3.0/au/legalcode"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Oceania House and Surrounds, PLACE_ID 105236. Representative point is the centroid of the archived CHL polygon calculated in GDA94 (EPSG:4283), converted to WGS84 with EPSG:1150, and rounded to six decimal places. It locates the registered property as a whole.",
+        "point": [
+          96.894706,
+          -12.120434
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently traced the native source to its exact named Commonwealth Heritage List feature. Recomputed the original GDA94 geometry centroid, transformed to WGS84 and rounded to the reviewed six decimal coordinates. Checked CC BY 3.0 AU and required departmental attribution.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Existing public-visitor and historic-scope evidence preserved. Representative point is the centroid of the archived CHL polygon calculated in GDA94 (EPSG:4283), converted to WGS84 with EPSG:1150, and rounded to six decimal places. It locates the registered property as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Original historic place and visitor scope checked.",
+          "note": "No independently checked dated stage was assigned.",
+          "phases": [],
+          "reviewed_at": "2026-11-28",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cocos Keeling Islands Tourism",
+          "Heritage Council of Western Australia",
+          "Australian Department of Climate Change, Energy, the Environment and Water",
+          "Commonwealth of Australia (Department of the Environment) 2013",
+          "Australian Government data.gov.au"
+        ],
+        "description": "Historic house and grounds on Home Island associated with the Clunies-Ross estate and its copra industry. The original house is available through a hosted heritage tour.",
+        "description_zh": "科科斯（基林）群岛家园岛的历史宅邸及庭园，与克卢尼斯-罗斯家族经营的椰干产业有关。参观原宅可使用运营方公布的导览。",
+        "details": "Historic house and grounds on Home Island associated with the Clunies-Ross estate and its copra industry. The original house is available through a hosted heritage tour.",
+        "geography": {
+          "authority_id": "supplement:auth:cc-public:Q38165055",
+          "countries": [
+            "CC"
+          ],
+          "note": "Original publicly documented heritage place. The country-or-area label follows the source geography.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-28",
+            "excerpt": "The historical tour is guided by the property caretaker at the original house on Home Island.",
+            "id": "auth:cc-public:Q38165055:cc-visit-oceania.html",
+            "license": null,
+            "publisher": "Cocos Keeling Islands Tourism",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 82beb30268766b5370ad9c8cd13fb17cd7e33c146e746c2c1526bedf7838d0d2.",
+            "title": "Oceania House Historic Tour",
+            "uri": "https://cocoskeelingislands.com.au/operator/oceania-house-historic-tour/"
+          }
+        },
+        "id": "auth:cc-public:Q38165055",
+        "location_precision": null,
+        "names": [
+          "Oceania House and Surrounds",
+          "Clunies-Ross House",
+          "Great House",
+          "大洋洲宅邸"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          96.894706,
+          -12.120434
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The historical tour is guided by the property caretaker at the original house on Home Island.",
+            "id": "auth:cc-public:Q38165055:cc-visit-oceania.html",
+            "license": null,
+            "publisher": "Cocos Keeling Islands Tourism",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 82beb30268766b5370ad9c8cd13fb17cd7e33c146e746c2c1526bedf7838d0d2.",
+            "title": "Oceania House Historic Tour",
+            "uri": "https://cocoskeelingislands.com.au/operator/oceania-house-historic-tour/"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The state heritage record identifies the Commonwealth-listed estate at Lot 14 on Home Island.",
+            "id": "auth:cc-public:Q38165055:cc-heritage-oceania-wa.html",
+            "license": null,
+            "publisher": "Heritage Council of Western Australia",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 dc9cd64bdf2b685bfd611a6d71d9673c38d4f010c9f69c152b69fcebf88b66e2.",
+            "title": "Oceania House Group",
+            "uri": "https://inherit.dplh.wa.gov.au/public/inventory/details/f480531b-f160-437d-9dbe-d4e2e532520a"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Listed historic place 105236: Oceania House and Surrounds.",
+            "id": "auth:cc-public:Q38165055:cc-oceania-chl.json",
+            "license": null,
+            "publisher": "Australian Department of Climate Change, Energy, the Environment and Water",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 cb3bf9b708fb4abc9ce22bf795a41ce3a47e33090a7b1fbef42013507a64cc36.",
+            "title": "Commonwealth Heritage List record 105236",
+            "uri": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/Commonwealth_Heritage_List/FeatureServer/0/query?where=PLACE_ID%3D105236&outFields=%2A&outSR=4326&f=geojson"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Registered property polygon. Its transformed, rounded centroid locates the heritage property as a whole.",
+            "id": "auth:cc-public:Q38165055:chl-archive-105236",
+            "license": "CC BY 3.0 AU",
+            "publisher": "Commonwealth of Australia (Department of the Environment) 2013",
+            "revision": "Data.gov.au catalogue version updated 2017-07-10. CHL internal metadata revised 2013-08-29. Rights attribution: Commonwealth of Australia (Department of the Environment) 2013. Polygon CthHeritage_Historic_105236; EPSG:4283 to EPSG:4326, operation EPSG:1150. Archive SHA-256 97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a.",
+            "title": "Commonwealth Heritage List Spatial Database: Oceania House and Surrounds (PLACE_ID 105236)",
+            "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Creative Commons Attribution 3.0 Australia. Commonwealth of Australia (Department of the Environment) 2013.",
+            "id": "auth:cc-public:Q38165055:chl-catalogue-rights",
+            "license": "CC BY 3.0 AU",
+            "publisher": "Australian Government data.gov.au",
+            "revision": "Australian Government catalogue 4c954a30-7074-419e-a6da-dbfda0d3d3de; original catalogue archived 2018-05-15. Legal text: https://creativecommons.org/licenses/by/3.0/au/legalcode. SHA-256 4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1.",
+            "title": "Commonwealth Heritage List Spatial Database catalogue – licence and attribution",
+            "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+          }
+        ],
+        "source_uri": "https://cocoskeelingislands.com.au/operator/oceania-house-historic-tour/",
+        "title": "Oceania House, Home Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cc-visit-oceania.html",
+          "sha256": "82beb30268766b5370ad9c8cd13fb17cd7e33c146e746c2c1526bedf7838d0d2",
+          "uri": "https://cocoskeelingislands.com.au/operator/oceania-house-historic-tour/"
+        },
+        {
+          "filename": "cc-heritage-oceania-wa.html",
+          "sha256": "dc9cd64bdf2b685bfd611a6d71d9673c38d4f010c9f69c152b69fcebf88b66e2",
+          "uri": "https://inherit.dplh.wa.gov.au/public/inventory/details/f480531b-f160-437d-9dbe-d4e2e532520a"
+        },
+        {
+          "filename": "cc-oceania-chl.json",
+          "sha256": "cb3bf9b708fb4abc9ce22bf795a41ce3a47e33090a7b1fbef42013507a64cc36",
+          "uri": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/Commonwealth_Heritage_List/FeatureServer/0/query?where=PLACE_ID%3D105236&outFields=%2A&outSR=4326&f=geojson"
+        },
+        {
+          "filename": "au-chl-spatial-2017.zip",
+          "sha256": "97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a",
+          "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+        },
+        {
+          "filename": "au-chl-package-show.json",
+          "sha256": "4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1",
+          "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+        },
+        {
+          "filename": "au-chl-catalog-2018-archive.html",
+          "sha256": "513a71efccca197f6f726c9471ff94d88a5b3783208742835ad2781f9be40fcc",
+          "uri": "https://web.archive.org/web/20180515032408id_/https://data.gov.au/dataset/57720684-4948-45db-a2c8-37259d531d87"
+        },
+        {
+          "filename": "cc-by-3-au-legalcode.html",
+          "sha256": "4d843eb65cbd3701b8d22c6d9b46726f439c636547aec60f5233af15ffc563e3",
+          "uri": "https://creativecommons.org/licenses/by/3.0/au/legalcode"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": "http://www.wikidata.org/entity/Q2",
+        "method": "wikidata",
+        "note": "The point is a public site-level representative coordinate inside the federal boundary of the Home Island Cemetery. It does not disclose a private or single grave location.",
+        "point": [
+          96.8887,
+          -12.1079
+        ],
+        "precision": 0.0001,
+        "rank": "normal",
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q65071208.json",
+        "statement_id": "Q65071208$6bf71db9-092d-4fee-bbd0-e1aa4249201a"
+      },
+      "independent_review": {
+        "method": "Independently matched the same publicly identified historic cemetery to its listed area and original site-level Wikidata statement; recorded no individual grave coordinates.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The point is a public site-level representative coordinate inside the federal boundary of the Home Island Cemetery. It does not disclose a private or single grave location.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Original historic place and visitor scope checked.",
+          "note": "No independently checked dated stage was assigned.",
+          "phases": [],
+          "reviewed_at": "2026-11-28",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cocos Keeling Islands Tourism",
+          "Australian Department of Climate Change, Energy, the Environment and Water",
+          "Wikidata contributors"
+        ],
+        "description": "Commonwealth-listed cemetery at the northern end of Home Island on Pulu Gangsa. The island visitor authority lists it on its route and notes that the local Cocos Malay community still uses the cemetery.",
+        "description_zh": "科科斯（基林）群岛家园岛北端普卢甘萨的联邦列名墓园，依然由当地科科斯马来社区使用。地图仅标示墓园总体代表点。",
+        "details": "Commonwealth-listed cemetery at the northern end of Home Island on Pulu Gangsa. The island visitor authority lists it on its route and notes that the local Cocos Malay community still uses the cemetery.",
+        "geography": {
+          "authority_id": "supplement:auth:cc-public:Q65071208",
+          "countries": [
+            "CC"
+          ],
+          "note": "Original publicly documented heritage place. The country-or-area label follows the source geography.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-28",
+            "excerpt": "Tourism authority includes Home Island Cemetery at the northern end of the island as a visitor stop.",
+            "id": "auth:cc-public:Q65071208:cc-visit-cemetery.html",
+            "license": null,
+            "publisher": "Cocos Keeling Islands Tourism",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 af78ae04af8488a260003c40653b5da77479872b8e51d58cba992e9982048a0f.",
+            "title": "A Day Trip to Home Island",
+            "uri": "https://cocoskeelingislands.com.au/travel-tips/a-day-trip-to-home-island/"
+          }
+        },
+        "id": "auth:cc-public:Q65071208",
+        "location_precision": null,
+        "names": [
+          "Pulu Gangsa Cemetery",
+          "Home Island historic cemetery",
+          "家园岛历史墓园"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          96.8887,
+          -12.1079
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Tourism authority includes Home Island Cemetery at the northern end of the island as a visitor stop.",
+            "id": "auth:cc-public:Q65071208:cc-visit-cemetery.html",
+            "license": null,
+            "publisher": "Cocos Keeling Islands Tourism",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 af78ae04af8488a260003c40653b5da77479872b8e51d58cba992e9982048a0f.",
+            "title": "A Day Trip to Home Island",
+            "uri": "https://cocoskeelingislands.com.au/travel-tips/a-day-trip-to-home-island/"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Listed historic place 105355: Home Island Cemetery.",
+            "id": "auth:cc-public:Q65071208:cc-cemetery-chl.json",
+            "license": null,
+            "publisher": "Australian Department of Climate Change, Energy, the Environment and Water",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 504262feed6af449112305961e5ef507284971de90a2af21ec7b35b79493a549.",
+            "title": "Commonwealth Heritage List record 105355",
+            "uri": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/Commonwealth_Heritage_List/FeatureServer/0/query?where=PLACE_ID%3D105355&outFields=%2A&outSR=4326&f=geojson"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Longitude 96.8887, latitude -12.1079.",
+            "id": "auth:cc-public:Q65071208:wd-Q65071208.json",
+            "license": "CC0",
+            "publisher": "Wikidata contributors",
+            "revision": "Entity revision 2555316022; Frozen unmodified file 2026-11-28; SHA-256 78a699dae43f804cba9709b57c5c298540e1e7d891bfa56a194046d907f8fb32.",
+            "title": "Wikidata Earth coordinate",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q65071208.json"
+          }
+        ],
+        "source_uri": "https://cocoskeelingislands.com.au/travel-tips/a-day-trip-to-home-island/",
+        "title": "Home Island Cemetery",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cc-visit-cemetery.html",
+          "sha256": "af78ae04af8488a260003c40653b5da77479872b8e51d58cba992e9982048a0f",
+          "uri": "https://cocoskeelingislands.com.au/travel-tips/a-day-trip-to-home-island/"
+        },
+        {
+          "filename": "cc-cemetery-chl.json",
+          "sha256": "504262feed6af449112305961e5ef507284971de90a2af21ec7b35b79493a549",
+          "uri": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/Commonwealth_Heritage_List/FeatureServer/0/query?where=PLACE_ID%3D105355&outFields=%2A&outSR=4326&f=geojson"
+        },
+        {
+          "filename": "wd-Q65071208.json",
+          "sha256": "78a699dae43f804cba9709b57c5c298540e1e7d891bfa56a194046d907f8fb32",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q65071208.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "GeoNames named feature coordinates in WGS84, CC BY 4.0. The published point is a representative location and carries no independent metre-accuracy claim.",
+        "point": [
+          -159.79886,
+          -18.86647
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/11876918/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independent audit matched the tourism authority’s original Arutanga church and the GeoNames RDF to Aitutaki, including alternative place names and site-level precision; excluded Rarotonga’s church.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The representative point is the Arutanga church property on Aitutaki. Visiting follows worship and local arrangements; the other Ziona Tapu church in Avarua is separate.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Public identity and representative point checked against frozen evidence.",
+          "note": "No independently verified chronology is supplied for this point.",
+          "phases": [],
+          "reviewed_at": "2026-11-28",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cook Islands Tourism Corporation",
+          "GeoNames"
+        ],
+        "description": "Historic coral stone church in Arutanga, Aitutaki, still used for worship and included in the territorial visitor guide.",
+        "description_zh": "库克群岛艾图塔基岛阿鲁坦加历史教堂以珊瑚石筑造。访客在得到安排时可遵循当地礼仪参加礼拜。",
+        "details": "The representative point is the Arutanga church property on Aitutaki. Visiting follows worship and local arrangements; the other Ziona Tapu church in Avarua is separate.",
+        "geography": {
+          "authority_id": "supplement:auth:ck-public:geonames-11876918",
+          "countries": [
+            "CK"
+          ],
+          "note": "Source-geography label for Arutanga, Aitutaki, in Cook Islands.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-28",
+            "excerpt": "The territorial tourism office identifies the historic coral stone church in Arutanga on Aitutaki.",
+            "id": "auth:ck-public:geonames-11876918:ck-tourism-aitutaki.html",
+            "license": null,
+            "publisher": "Cook Islands Tourism Corporation",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 84c9a5736c2ead4d9206a7802e22f72d4eebf7ff38b8384d9df80b2a4620c0d0.",
+            "title": "Discover Aitutaki",
+            "uri": "https://cookislands.travel/discover-aitutaki"
+          }
+        },
+        "id": "auth:ck-public:geonames-11876918",
+        "location_precision": null,
+        "names": [
+          "阿鲁坦加历史珊瑚石教堂",
+          "Arutanga Cook Islands Christian Church",
+          "Cook Islands Christian Church",
+          "Ziona Tapu, Arutanga",
+          "Arutanga CICC",
+          "Arutanga historic coral stone church"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -159.79886,
+          -18.86647
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The territorial tourism office identifies the historic coral stone church in Arutanga on Aitutaki.",
+            "id": "auth:ck-public:geonames-11876918:ck-tourism-aitutaki.html",
+            "license": null,
+            "publisher": "Cook Islands Tourism Corporation",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 84c9a5736c2ead4d9206a7802e22f72d4eebf7ff38b8384d9df80b2a4620c0d0.",
+            "title": "Discover Aitutaki",
+            "uri": "https://cookislands.travel/discover-aitutaki"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The territorial visitor guide identifies the Ziona Tapu church building and describes visitor attendance at local worship.",
+            "id": "auth:ck-public:geonames-11876918:ck-tourism-aitutaki-guide.pdf",
+            "license": null,
+            "publisher": "Cook Islands Tourism Corporation",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 23be185b2a9addf520370e26abd28173a5b9a86a61fae26ef62699427324d4cd.",
+            "title": "Aitutaki visitors' guide, Sundays in Paradise",
+            "uri": "https://cookislands.travel/sites/default/files/2019-11/South-Visitors-Guide-en-small_0.pdf"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Longitude -159.79886, latitude -18.86647.",
+            "id": "auth:ck-public:geonames-11876918:geonames-11876918.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 11876918, revision date 2023-02-03.",
+            "title": "Cook Islands Christian Church: published coordinates",
+            "uri": "https://sws.geonames.org/11876918/about.rdf"
+          }
+        ],
+        "source_uri": "https://cookislands.travel/discover-aitutaki",
+        "title": "Arutanga Cook Islands Christian Church",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ck-tourism-aitutaki.html",
+          "sha256": "84c9a5736c2ead4d9206a7802e22f72d4eebf7ff38b8384d9df80b2a4620c0d0",
+          "uri": "https://cookislands.travel/discover-aitutaki"
+        },
+        {
+          "filename": "ck-tourism-aitutaki-guide.pdf",
+          "sha256": "23be185b2a9addf520370e26abd28173a5b9a86a61fae26ef62699427324d4cd",
+          "uri": "https://cookislands.travel/sites/default/files/2019-11/South-Visitors-Guide-en-small_0.pdf"
+        },
+        {
+          "filename": "geonames-11876918.rdf",
+          "sha256": "f69be118d8ec4dfa79c79a396805f8275a155196ec99b23f4ddcbfc90ff40aec",
+          "uri": "https://sws.geonames.org/11876918/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": "http://www.wikidata.org/entity/Q2",
+        "method": "wikidata",
+        "note": "Original Wikidata coordinate falls in the official railway-ruin component of listing 105186, near the public railway platform group. It represents the settlement remains at that component and does not localise other buried remains or assume precinct-wide access.",
+        "point": [
+          105.6455,
+          -10.5595
+        ],
+        "precision": 0.0001,
+        "rank": "normal",
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q65040402.json",
+        "statement_id": "Q65040402$db7671c7-4417-4147-8a1d-127d582c1f51"
+      },
+      "independent_review": {
+        "method": "Independently matched the historic railway locality to the official itinerary and designated settlement remains. Verified native P625, official spatial extent, and no mapping of buried remains or adjacent religious structures.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Original Wikidata coordinate falls in the official railway-ruin component of listing 105186, near the public railway platform group. It represents the settlement remains at that component and does not localise other buried remains or assume precinct-wide access.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Original historic place and visitor scope checked.",
+          "note": "No independently checked dated stage was assigned.",
+          "phases": [],
+          "reviewed_at": "2026-11-28",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Parks Australia",
+          "Christmas Island Tourism Association",
+          "Australian Department of Climate Change, Energy, the Environment and Water",
+          "Wikidata contributors"
+        ],
+        "description": "Remains of the former phosphate mining settlement at South Point on Christmas Island. Public visitor routes identify the disused railway station and a nearby temple. The representative point is at the railway remains.",
+        "description_zh": "圣诞岛南角的旧磷矿聚落遗存。主管方的公开路线列出旧火车站和邻近寺庙，本条以旧铁路遗迹附近为代表点。",
+        "details": "Remains of the former phosphate mining settlement at South Point on Christmas Island. Public visitor routes identify the disused railway station and a nearby temple. The representative point is at the railway remains.",
+        "geography": {
+          "authority_id": "supplement:auth:cx-public:Q65040402",
+          "countries": [
+            "CX"
+          ],
+          "note": "Original publicly documented heritage place. The country-or-area label follows the source geography.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-28",
+            "excerpt": "Parks Australia directs visitors to the old railway station and temple at South Point.",
+            "id": "auth:cx-public:Q65040402:cx-park-itineraries.html",
+            "license": null,
+            "publisher": "Parks Australia",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 8449736ce0a96de9ee46f2b3b8b44d39bce4ce0fbe6d4506fd3caf10f53ea410.",
+            "title": "Christmas Island National Park itinerary",
+            "uri": "https://christmasislandnationalpark.gov.au/things-do/itineraries/"
+          }
+        },
+        "id": "auth:cx-public:Q65040402",
+        "location_precision": null,
+        "names": [
+          "South Point railway station ruins",
+          "South Point heritage precinct",
+          "南角旧聚落遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          105.6455,
+          -10.5595
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Parks Australia directs visitors to the old railway station and temple at South Point.",
+            "id": "auth:cx-public:Q65040402:cx-park-itineraries.html",
+            "license": null,
+            "publisher": "Parks Australia",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 8449736ce0a96de9ee46f2b3b8b44d39bce4ce0fbe6d4506fd3caf10f53ea410.",
+            "title": "Christmas Island National Park itinerary",
+            "uri": "https://christmasislandnationalpark.gov.au/things-do/itineraries/"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The island visitor association identifies visible railway station remains within the old settlement.",
+            "id": "auth:cx-public:Q65040402:cx-historic-experiences.html",
+            "license": null,
+            "publisher": "Christmas Island Tourism Association",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 38a895905dbca5d5106bcf0092275934f6a7d8643bb354c4ec4f344a1dfcbcc3.",
+            "title": "Historic Experiences",
+            "uri": "https://www.christmas.net.au/historic-experiences"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Listed historic place 105186: South Point Settlement Remains.",
+            "id": "auth:cx-public:Q65040402:cx-south-point-chl.json",
+            "license": null,
+            "publisher": "Australian Department of Climate Change, Energy, the Environment and Water",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 3c50bd2344aa95ca67e487580f3abaf0292f43c9299d9257c38833f64eeb04cc.",
+            "title": "Commonwealth Heritage List record 105186",
+            "uri": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/Commonwealth_Heritage_List/FeatureServer/0/query?where=PLACE_ID%3D105186&outFields=%2A&outSR=4326&f=geojson"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Longitude 105.6455, latitude -10.5595.",
+            "id": "auth:cx-public:Q65040402:wd-Q65040402.json",
+            "license": "CC0",
+            "publisher": "Wikidata contributors",
+            "revision": "Entity revision 2563711939; Frozen unmodified file 2026-11-28; SHA-256 1085730fead3a2e9a77f481e9a7b54118a9913a3d12f13b6000d2a961ea69f19.",
+            "title": "Wikidata Earth coordinate",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q65040402.json"
+          }
+        ],
+        "source_uri": "https://christmasislandnationalpark.gov.au/things-do/itineraries/",
+        "title": "South Point Settlement Remains",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cx-park-itineraries.html",
+          "sha256": "8449736ce0a96de9ee46f2b3b8b44d39bce4ce0fbe6d4506fd3caf10f53ea410",
+          "uri": "https://christmasislandnationalpark.gov.au/things-do/itineraries/"
+        },
+        {
+          "filename": "cx-historic-experiences.html",
+          "sha256": "38a895905dbca5d5106bcf0092275934f6a7d8643bb354c4ec4f344a1dfcbcc3",
+          "uri": "https://www.christmas.net.au/historic-experiences"
+        },
+        {
+          "filename": "cx-south-point-chl.json",
+          "sha256": "3c50bd2344aa95ca67e487580f3abaf0292f43c9299d9257c38833f64eeb04cc",
+          "uri": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/Commonwealth_Heritage_List/FeatureServer/0/query?where=PLACE_ID%3D105186&outFields=%2A&outSR=4326&f=geojson"
+        },
+        {
+          "filename": "wd-Q65040402.json",
+          "sha256": "1085730fead3a2e9a77f481e9a7b54118a9913a3d12f13b6000d2a961ea69f19",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q65040402.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The GeoNames museum point lies inside the listed Administrators House precinct at the former residence. The nearby naval emplacement is separate and is not positioned by this marker.",
+        "point": [
+          105.66494,
+          -10.42881
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/11703570/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently matched native GeoNames RDF to Parks Australia’s public museum, the Commonwealth-listed precinct and separate naval heritage; verified the published representative coordinates and original sources.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The GeoNames museum point lies inside the listed Administrators House precinct at the former residence. The nearby naval emplacement is separate and is not positioned by this marker.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Original historic place and visitor scope checked.",
+          "note": "No independently checked dated stage was assigned.",
+          "phases": [],
+          "reviewed_at": "2026-11-28",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Parks Australia",
+          "Shire of Christmas Island",
+          "Australian Department of Climate Change, Energy, the Environment and Water",
+          "GeoNames"
+        ],
+        "description": "The former British Administrator's house at Smith Point on Christmas Island now houses a museum. Parks Australia directs visitors to the original building from Territory Day Park.",
+        "description_zh": "圣诞岛史密斯角的英国行政官旧宅，现辟为博物馆。澳大利亚国家公园管理方公布从领地日公园步行至原建筑的路线。",
+        "details": "The former British Administrator's house at Smith Point on Christmas Island now houses a museum. Parks Australia directs visitors to the original building from Territory Day Park.",
+        "geography": {
+          "authority_id": "supplement:auth:cx-public:geonames-11703570",
+          "countries": [
+            "CX"
+          ],
+          "note": "Original publicly documented heritage place. The country-or-area label follows the source geography.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-28",
+            "excerpt": "The former administrator’s home now houses a museum accessible on the walk from Territory Day Park.",
+            "id": "auth:cx-public:geonames-11703570:cx-tai-jin-park.html",
+            "license": null,
+            "publisher": "Parks Australia",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 49b5d4a6ed6f926ce091b4bf9c7b90d72ee37aee8a8c22e0fa2efe94cd781ab3.",
+            "title": "Tai Jin House",
+            "uri": "https://christmasislandnationalpark.gov.au/discover/history/tai-jin-house/"
+          }
+        },
+        "id": "auth:cx-public:geonames-11703570",
+        "location_precision": null,
+        "names": [
+          "Administrator's House",
+          "Buck House",
+          "Tai Jin House Museum",
+          "圣诞岛行政官旧宅"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          105.66494,
+          -10.42881
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The former administrator’s home now houses a museum accessible on the walk from Territory Day Park.",
+            "id": "auth:cx-public:geonames-11703570:cx-tai-jin-park.html",
+            "license": null,
+            "publisher": "Parks Australia",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 49b5d4a6ed6f926ce091b4bf9c7b90d72ee37aee8a8c22e0fa2efe94cd781ab3.",
+            "title": "Tai Jin House",
+            "uri": "https://christmasislandnationalpark.gov.au/discover/history/tai-jin-house/"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Shire identifies the Tai Jin House precinct among the island’s Commonwealth heritage places.",
+            "id": "auth:cx-public:geonames-11703570:cx-shire-heritage.html",
+            "license": null,
+            "publisher": "Shire of Christmas Island",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 1a3758e6b4e786e05bbdaf0a357a6174f4c0228eae581f2c70fa3424daff0942.",
+            "title": "Heritage Protection",
+            "uri": "https://www.shire.gov.cx/heritage-protection"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Listed historic place 105337: Administrators House Precinct.",
+            "id": "auth:cx-public:geonames-11703570:cx-tai-jin-chl.json",
+            "license": null,
+            "publisher": "Australian Department of Climate Change, Energy, the Environment and Water",
+            "revision": "Frozen unmodified file 2026-11-28; SHA-256 3dd450337fade0b212c85a7d9913057cbf4618dee894ca992d6d69ae78677d7d.",
+            "title": "Commonwealth Heritage List record 105337",
+            "uri": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/Commonwealth_Heritage_List/FeatureServer/0/query?where=PLACE_ID%3D105337&outFields=%2A&outSR=4326&f=geojson"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Longitude 105.66494, latitude -10.42881.",
+            "id": "auth:cx-public:geonames-11703570:cx-tai-jin-geonames.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "Feature 11703570, S.MUS, WGS84; Frozen unmodified file 2026-11-28; SHA-256 dace029a99e5d9a85497b324584d4934de498053b503f0bcd2cdfd8fd4e8b28a.",
+            "title": "Tai Jin House, GeoNames feature 11703570",
+            "uri": "https://sws.geonames.org/11703570/about.rdf"
+          }
+        ],
+        "source_uri": "https://christmasislandnationalpark.gov.au/discover/history/tai-jin-house/",
+        "title": "Tai Jin House, Christmas Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cx-tai-jin-park.html",
+          "sha256": "49b5d4a6ed6f926ce091b4bf9c7b90d72ee37aee8a8c22e0fa2efe94cd781ab3",
+          "uri": "https://christmasislandnationalpark.gov.au/discover/history/tai-jin-house/"
+        },
+        {
+          "filename": "cx-shire-heritage.html",
+          "sha256": "1a3758e6b4e786e05bbdaf0a357a6174f4c0228eae581f2c70fa3424daff0942",
+          "uri": "https://www.shire.gov.cx/heritage-protection"
+        },
+        {
+          "filename": "cx-tai-jin-chl.json",
+          "sha256": "3dd450337fade0b212c85a7d9913057cbf4618dee894ca992d6d69ae78677d7d",
+          "uri": "https://gis.environment.gov.au/gispubmap/rest/services/ogc_services/Commonwealth_Heritage_List/FeatureServer/0/query?where=PLACE_ID%3D105337&outFields=%2A&outSR=4326&f=geojson"
+        },
+        {
+          "filename": "cx-tai-jin-geonames.rdf",
+          "sha256": "dace029a99e5d9a85497b324584d4934de498053b503f0bcd2cdfd8fd4e8b28a",
+          "uri": "https://sws.geonames.org/11703570/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Named location coordinates directly published by American War Memorials Overseas. Source permits reuse with attribution, and the site-specific launch confirms identity.",
+        "point": [
+          172.927614,
+          1.356054
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.uswarmemorials.org/html/site_details.php?SiteID=2334",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independent audit cross-checked the public Kiribati government site diagram, service memorial description, AWMO native site-specific coordinates and the original publisher’s permission; distinguished the previously listed coast watchers memorial.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The representative point denotes the published memorial site near the sports complex. The record covers the outdoor commemorative stop, distinct from other memorials and wartime relics elsewhere in Betio.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Public identity and representative point checked against frozen evidence.",
+          "note": "No independently verified chronology is supplied for this point.",
+          "phases": [],
+          "reviewed_at": "2026-11-28",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Kiribati, Ministry of Information, Communication and Transport",
+          "U.S. Marine Corps Forces, Pacific / DVIDS",
+          "American War Memorials Overseas, Inc."
+        ],
+        "description": "Outdoor heritage monument commemorating the Battle of Tarawa, beside the Betio Sports Complex where Kiribati hosted a commemorative ceremony.",
+        "description_zh": "此塔拉瓦战役纪念碑位于基里巴斯贝蒂奥体育中心旁，与特马金墓园的海岸观察员纪念碑及红滩纪念公园是不同地点。",
+        "details": "The representative point denotes the published memorial site near the sports complex. The record covers the outdoor commemorative stop, distinct from other memorials and wartime relics elsewhere in Betio.",
+        "geography": {
+          "authority_id": "supplement:auth:ki-public:awmo-2334",
+          "countries": [
+            "KI"
+          ],
+          "note": "Source-geography label for Betio, South Tarawa, in Kiribati.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-28",
+            "excerpt": "The government's map names the U.S. Marines Monument at the sports complex, separate from the Coastwatchers Monument and Red Beach Memorial Park.",
+            "id": "auth:ki-public:awmo-2334:ki-sports-memorial-kiribati-gov.pdf",
+            "license": null,
+            "publisher": "Government of Kiribati, Ministry of Information, Communication and Transport",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 c9c041d3f77f59022d2169af059a546376b0b8ac0dda268ab0250da2f61ba957.",
+            "title": "Environmental and Social Management Plan, August 2025, Figure 4.3",
+            "uri": "https://mict.gov.ki/sites/default/files/publications/20230307_%20KCP%20Updated%20ESMP_Updated%20v4%2004Aug25..pdf"
+          }
+        },
+        "id": "auth:ki-public:awmo-2334",
+        "location_precision": null,
+        "names": [
+          "贝蒂奥体育中心塔拉瓦战役纪念碑",
+          "Battle of Tarawa Monument at Betio Sports Complex",
+          "Battle of Tarawa Monument",
+          "U.S. Marines Monument at Betio Sports Complex",
+          "Betio World War II monument"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          172.927614,
+          1.356054
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The government's map names the U.S. Marines Monument at the sports complex, separate from the Coastwatchers Monument and Red Beach Memorial Park.",
+            "id": "auth:ki-public:awmo-2334:ki-sports-memorial-kiribati-gov.pdf",
+            "license": null,
+            "publisher": "Government of Kiribati, Ministry of Information, Communication and Transport",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 c9c041d3f77f59022d2169af059a546376b0b8ac0dda268ab0250da2f61ba957.",
+            "title": "Environmental and Social Management Plan, August 2025, Figure 4.3",
+            "uri": "https://mict.gov.ki/sites/default/files/publications/20230307_%20KCP%20Updated%20ESMP_Updated%20v4%2004Aug25..pdf"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Kiribati and the United States held the 2023 commemoration at this identified outdoor memorial by the Betio Sports Complex.",
+            "id": "auth:ki-public:awmo-2334:ki-sports-memorial-dvids.html",
+            "license": null,
+            "publisher": "U.S. Marine Corps Forces, Pacific / DVIDS",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 57944757a2c8b942e044c9f01b768b1b1be97b19615631f79274c706dd40a9ec.",
+            "title": "80th anniversary commemoration at Betio",
+            "uri": "https://www.dvidshub.net/news/458387/pacific-marines-kiribati-and-us-embassy-suva-commemorate-80th-anniversary-battle-tarawa"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The publisher permits use of its information without prior permission and asks for source credit. Separately copyrighted material requires its owner's permission.",
+            "id": "auth:ki-public:awmo-2334:war-memorials-reuse.html",
+            "license": null,
+            "publisher": "American War Memorials Overseas, Inc.",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 4553ff8803c9c35a6ea4eba6767082f5d5d00cf974370a865ffc45044a609625.",
+            "title": "Copyright information and public reuse notice",
+            "uri": "https://uswarmemorials.org/html/copyright_info.php"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Longitude 172.927614, latitude 1.356054.",
+            "id": "auth:ki-public:awmo-2334:ki-sports-memorial-coordinates.html",
+            "license": "American War Memorials Overseas public-use notice",
+            "publisher": "American War Memorials Overseas, Inc.",
+            "revision": "American War Memorials Overseas site 2334; snapshot SHA-256 82f2e70199a8c7c5f0297a3640501b8def4df83d36ee1f432452b403f3f0924a.",
+            "title": "Battle of Tarawa Monument: published coordinates",
+            "uri": "https://www.uswarmemorials.org/html/site_details.php?SiteID=2334"
+          }
+        ],
+        "source_uri": "https://mict.gov.ki/sites/default/files/publications/20230307_%20KCP%20Updated%20ESMP_Updated%20v4%2004Aug25..pdf",
+        "title": "Battle of Tarawa Monument at Betio Sports Complex",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ki-sports-memorial-kiribati-gov.pdf",
+          "sha256": "c9c041d3f77f59022d2169af059a546376b0b8ac0dda268ab0250da2f61ba957",
+          "uri": "https://mict.gov.ki/sites/default/files/publications/20230307_%20KCP%20Updated%20ESMP_Updated%20v4%2004Aug25..pdf"
+        },
+        {
+          "filename": "ki-sports-memorial-dvids.html",
+          "sha256": "57944757a2c8b942e044c9f01b768b1b1be97b19615631f79274c706dd40a9ec",
+          "uri": "https://www.dvidshub.net/news/458387/pacific-marines-kiribati-and-us-embassy-suva-commemorate-80th-anniversary-battle-tarawa"
+        },
+        {
+          "filename": "war-memorials-reuse.html",
+          "sha256": "4553ff8803c9c35a6ea4eba6767082f5d5d00cf974370a865ffc45044a609625",
+          "uri": "https://uswarmemorials.org/html/copyright_info.php"
+        },
+        {
+          "filename": "ki-sports-memorial-coordinates.html",
+          "sha256": "82f2e70199a8c7c5f0297a3640501b8def4df83d36ee1f432452b403f3f0924a",
+          "uri": "https://www.uswarmemorials.org/html/site_details.php?SiteID=2334"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": "http://www.wikidata.org/entity/Q2",
+        "method": "wikidata",
+        "note": "Active Earth coordinate statement. The point was cross-checked against the matching published heritage location and named reference footprint.",
+        "point": [
+          147.2511,
+          -9.3958
+        ],
+        "precision": 0.00027777777777778,
+        "rank": "normal",
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q22919926.json",
+        "statement_id": "Q22919926$BEB79872-A4AA-43D9-80E4-F4D63C50A326"
+      },
+      "independent_review": {
+        "method": "Independent audit matched the capital district’s public grounds, Australian War Memorial source and original P625 to the cemetery as a whole, preserving the representative role.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The coordinate represents the cemetery grounds. It does not additionally mark the nearby Port Moresby Memorial structure or other facilities.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Public identity and representative point checked against frozen evidence.",
+          "note": "No independently verified chronology is supplied for this point.",
+          "phases": [],
+          "reviewed_at": "2026-11-28",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Papua New Guinea National Capital District Commission",
+          "Australian War Memorial",
+          "Wikidata contributors"
+        ],
+        "description": "Public Commonwealth war cemetery at Bomana and a major commemorative landscape for the Second World War in Papua New Guinea.",
+        "description_zh": "博马纳战争墓园位于巴布亚新几内亚莫尔兹比港外围。地方政府发布公众参观说明，代表点在墓园范围内。",
+        "details": "The coordinate represents the cemetery grounds. It does not additionally mark the nearby Port Moresby Memorial structure or other facilities.",
+        "geography": {
+          "authority_id": "supplement:auth:pg-public:Q22919926",
+          "countries": [
+            "PG"
+          ],
+          "note": "Source-geography label for Bomana, National Capital District, in Papua New Guinea.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-28",
+            "excerpt": "The district authority identifies Bomana War Cemetery on Pilgrims Way and publishes public admission and visitor arrangements.",
+            "id": "auth:pg-public:Q22919926:pg-bomana-ncdc.html",
+            "license": null,
+            "publisher": "Papua New Guinea National Capital District Commission",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 5884655e419ced89a097a531068ccaa945d2f3d6333b82e317822dc6fa73f73f.",
+            "title": "Bomana War Cemetery visitor information",
+            "uri": "https://www.ncdc.gov.pg/places-to-visit/place_to_visit/bomana-war-cemetery-1.html"
+          }
+        },
+        "id": "auth:pg-public:Q22919926",
+        "location_precision": null,
+        "names": [
+          "莫尔兹比港博马纳战争墓园",
+          "Port Moresby (Bomana) War Cemetery",
+          "Bomana War Cemetery",
+          "Port Moresby War Cemetery",
+          "博马纳战争公墓"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          147.2511,
+          -9.3958
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The district authority identifies Bomana War Cemetery on Pilgrims Way and publishes public admission and visitor arrangements.",
+            "id": "auth:pg-public:Q22919926:pg-bomana-ncdc.html",
+            "license": null,
+            "publisher": "Papua New Guinea National Capital District Commission",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 5884655e419ced89a097a531068ccaa945d2f3d6333b82e317822dc6fa73f73f.",
+            "title": "Bomana War Cemetery visitor information",
+            "uri": "https://www.ncdc.gov.pg/places-to-visit/place_to_visit/bomana-war-cemetery-1.html"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The war memorial's collection registry identifies the same cemetery in Bomana, Port Moresby.",
+            "id": "auth:pg-public:Q22919926:pg-bomana-awm.html",
+            "license": null,
+            "publisher": "Australian War Memorial",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 52e63f886144f124027e8d3b0a12b21da49de4da690bb7d6013663cbbf20e767.",
+            "title": "Port Moresby (Bomana) War Cemetery reference PL536160",
+            "uri": "https://collection.awm.gov.au/PL536160"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Longitude 147.2511, latitude -9.3958.",
+            "id": "auth:pg-public:Q22919926:Q22919926.json",
+            "license": "CC0",
+            "publisher": "Wikidata contributors",
+            "revision": "Wikidata Q22919926 revision 2252531700; statement Q22919926$BEB79872-A4AA-43D9-80E4-F4D63C50A326.",
+            "title": "Port Moresby (Bomana) War Cemetery: published coordinates",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q22919926.json"
+          }
+        ],
+        "source_uri": "https://www.ncdc.gov.pg/places-to-visit/place_to_visit/bomana-war-cemetery-1.html",
+        "title": "Port Moresby (Bomana) War Cemetery",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pg-bomana-ncdc.html",
+          "sha256": "5884655e419ced89a097a531068ccaa945d2f3d6333b82e317822dc6fa73f73f",
+          "uri": "https://www.ncdc.gov.pg/places-to-visit/place_to_visit/bomana-war-cemetery-1.html"
+        },
+        {
+          "filename": "pg-bomana-awm.html",
+          "sha256": "52e63f886144f124027e8d3b0a12b21da49de4da690bb7d6013663cbbf20e767",
+          "uri": "https://collection.awm.gov.au/PL536160"
+        },
+        {
+          "filename": "Q22919926.json",
+          "sha256": "f70e75049d7d97229383de43a0791fa054249e1cbeea7809a60d5403743f23e0",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q22919926.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "GeoNames named feature coordinates in WGS84, CC BY 4.0. The published point is a representative location and carries no independent metre-accuracy claim.",
+        "point": [
+          147.73556,
+          -8.98633
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/11072302/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independent audit confirmed the current route and permit scope, selected named GeoNames RDF object and isolated memorial area rather than a generic village point or individual monument.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The coordinate represents the named memorial visitor area and not a surveyed point on the monument or an approximation of the village. Trek access follows permit and local rules.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Public identity and representative point checked against frozen evidence.",
+          "note": "No independently verified chronology is supplied for this point.",
+          "phases": [],
+          "reviewed_at": "2026-11-28",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kokoda Track Authority",
+          "GeoNames"
+        ],
+        "description": "Historic wartime memorial site on the Kokoda Track near Isurava, identified as an interpreted stop by the track authority.",
+        "description_zh": "伊苏拉瓦纪念地位于巴布亚新几内亚科科达步道。地图代表点对应具名纪念地的公开参观范围，参访遵循步道许可规定。",
+        "details": "The coordinate represents the named memorial visitor area and not a surveyed point on the monument or an approximation of the village. Trek access follows permit and local rules.",
+        "geography": {
+          "authority_id": "supplement:auth:pg-public:geonames-11072302",
+          "countries": [
+            "PG"
+          ],
+          "note": "Source-geography label for Isurava, Kokoda Track, Oro Province, in Papua New Guinea.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-28",
+            "excerpt": "The track authority names Isurava Memorial Park as a distinct site along its interpreted route.",
+            "id": "auth:pg-public:geonames-11072302:pg-isurava-kta-gallery.html",
+            "license": null,
+            "publisher": "Kokoda Track Authority",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 ed7e28bb02442ad4a2a649de32e22cd82949cc9f2f832c93aa0f2d7d7a746586.",
+            "title": "Official Kokoda Track archive, Isurava Memorial Park",
+            "uri": "https://www.kokodatrackauthority.org/kokoda-track-authority/gallery_IDL%3D10006_IDT%3D1551_ID%3D7512_.html"
+          }
+        },
+        "id": "auth:pg-public:geonames-11072302",
+        "location_precision": null,
+        "names": [
+          "伊苏拉瓦历史纪念地",
+          "Isurava Memorial Site",
+          "Isurava Memorial",
+          "Isurava Memorial Park",
+          "Kokoda Track Isurava Memorial"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          147.73556,
+          -8.98633
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The track authority names Isurava Memorial Park as a distinct site along its interpreted route.",
+            "id": "auth:pg-public:geonames-11072302:pg-isurava-kta-gallery.html",
+            "license": null,
+            "publisher": "Kokoda Track Authority",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 ed7e28bb02442ad4a2a649de32e22cd82949cc9f2f832c93aa0f2d7d7a746586.",
+            "title": "Official Kokoda Track archive, Isurava Memorial Park",
+            "uri": "https://www.kokodatrackauthority.org/kokoda-track-authority/gallery_IDL%3D10006_IDT%3D1551_ID%3D7512_.html"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The visitor authority describes the wartime routes and trekking access agreements for the maintained trail.",
+            "id": "auth:pg-public:geonames-11072302:pg-kta-routes.html",
+            "license": null,
+            "publisher": "Kokoda Track Authority",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 78bdf4e5597e4a96e15b86248143f9b4812dc9c787232666932e9c12bfb5b39a.",
+            "title": "Kokoda Track visitor information and management",
+            "uri": "https://www.kokodatrackauthority.org/kokoda-track-authority/kokoda-track-information"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The track operator requires a valid visitor trekking permit and distinguishes memorial upkeep from other visitor expenses.",
+            "id": "auth:pg-public:geonames-11072302:pg-kta-visit-permit.pdf",
+            "license": null,
+            "publisher": "Kokoda Track Authority",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 f827c2b945345e3e91d894b1c4be34e33cbecd46b7f5f9288878ff06e3ed1a3f.",
+            "title": "Guidelines for Trekking the Kokoda Track",
+            "uri": "https://www.kokodatrackauthority.org/PicsHotel/KokodaTrack/Brochure/Code%20of%20Conduct.pdf"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Longitude 147.73556, latitude -8.98633.",
+            "id": "auth:pg-public:geonames-11072302:geonames-11072302.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 11072302, revision date 2016-02-25.",
+            "title": "Isurava Memorial Site: published coordinates",
+            "uri": "https://sws.geonames.org/11072302/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.kokodatrackauthority.org/kokoda-track-authority/gallery_IDL%3D10006_IDT%3D1551_ID%3D7512_.html",
+        "title": "Isurava Memorial Site",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pg-isurava-kta-gallery.html",
+          "sha256": "ed7e28bb02442ad4a2a649de32e22cd82949cc9f2f832c93aa0f2d7d7a746586",
+          "uri": "https://www.kokodatrackauthority.org/kokoda-track-authority/gallery_IDL%3D10006_IDT%3D1551_ID%3D7512_.html"
+        },
+        {
+          "filename": "pg-kta-routes.html",
+          "sha256": "78bdf4e5597e4a96e15b86248143f9b4812dc9c787232666932e9c12bfb5b39a",
+          "uri": "https://www.kokodatrackauthority.org/kokoda-track-authority/kokoda-track-information"
+        },
+        {
+          "filename": "pg-kta-visit-permit.pdf",
+          "sha256": "f827c2b945345e3e91d894b1c4be34e33cbecd46b7f5f9288878ff06e3ed1a3f",
+          "uri": "https://www.kokodatrackauthority.org/PicsHotel/KokodaTrack/Brochure/Code%20of%20Conduct.pdf"
+        },
+        {
+          "filename": "geonames-11072302.rdf",
+          "sha256": "ea7289cce31a1adf4df686ba0cd48657667d08d5e34998088d28ca8698093377",
+          "uri": "https://sws.geonames.org/11072302/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Named location coordinates directly published by American War Memorials Overseas. Source permits reuse with attribution, and the site-specific launch confirms identity.",
+        "point": [
+          160.04793,
+          -9.446879
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.uswarmemorials.org/html/site_details.php?SiteID=2624",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independent audit checked the national park authority’s visitor information, exact AWMO monument entry and reuse terms, and separated the battlefield monument from Skyline Ridge’s separate memorial.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The map representative point is the park's named battlefield monument, neither a generic geographical ridge point nor the independent Guadalcanal American Memorial at Skyline Ridge.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Public identity and representative point checked against frozen evidence.",
+          "note": "No independently verified chronology is supplied for this point.",
+          "phases": [],
+          "reviewed_at": "2026-11-28",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Tourism Solomons",
+          "Solomon Islands Ministry of Culture and Tourism",
+          "American War Memorials Overseas, Inc."
+        ],
+        "description": "A public national historical park protecting original landscape of the Battle of Bloody Ridge on Guadalcanal. Its visitor interpretation includes a reinstated monument plaque.",
+        "description_zh": "所罗门群岛瓜达尔卡纳尔岛的血岭国家历史公园保护当年战场景观。地图代表点采用公园内的具名纪念碑。",
+        "details": "The map representative point is the park's named battlefield monument, neither a generic geographical ridge point nor the independent Guadalcanal American Memorial at Skyline Ridge.",
+        "geography": {
+          "authority_id": "supplement:auth:sb-public:awmo-2624",
+          "countries": [
+            "SB"
+          ],
+          "note": "Source-geography label for Lungga, Guadalcanal, in Solomon Islands.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-28",
+            "excerpt": "The national tourism office reports the restored memorial plaque and identifies the park as an interpreted heritage landscape.",
+            "id": "auth:sb-public:awmo-2624:sb-bloody-ridge-tourism-2026.html",
+            "license": null,
+            "publisher": "Tourism Solomons",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 dbf1b36cf9afecb1d95080e84db988ead77584ec7916e554d10ba1cdb86efaf7.",
+            "title": "Plaque reinstated at Bloody Ridge National Historical Park, August 2026",
+            "uri": "https://www.visitsolomons.com.sb/monument-plaque-reinstated-at-bloody-ridge-national-historical-park/"
+          }
+        },
+        "id": "auth:sb-public:awmo-2624",
+        "location_precision": null,
+        "names": [
+          "血岭国家历史公园",
+          "Bloody Ridge National Historical Park",
+          "Bloody Ridge National Peace Park",
+          "Edson’s Ridge National Historical Park",
+          "Battle of Bloody Ridge Guadalcanal Monument"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          160.04793,
+          -9.446879
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The national tourism office reports the restored memorial plaque and identifies the park as an interpreted heritage landscape.",
+            "id": "auth:sb-public:awmo-2624:sb-bloody-ridge-tourism-2026.html",
+            "license": null,
+            "publisher": "Tourism Solomons",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 dbf1b36cf9afecb1d95080e84db988ead77584ec7916e554d10ba1cdb86efaf7.",
+            "title": "Plaque reinstated at Bloody Ridge National Historical Park, August 2026",
+            "uri": "https://www.visitsolomons.com.sb/monument-plaque-reinstated-at-bloody-ridge-national-historical-park/"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The responsible ministry identifies the historical park, the restored commemorative stop and its visitor context.",
+            "id": "auth:sb-public:awmo-2624:sb-bloody-ridge-ministry-2024.pdf",
+            "license": null,
+            "publisher": "Solomon Islands Ministry of Culture and Tourism",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 cd20f7db6186bc60b916972f26cb98c4d85d5c59a85144d1a04e8c37685f0754.",
+            "title": "Summary and Progress Report for Bloody Ridge National Park",
+            "uri": "https://solomons.gov.sb/wp-content/uploads/2025/01/2024-BRNP-Summary-and-Progress-Report.pdf"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The publisher permits use of its information without prior permission and asks for source credit. Separately copyrighted material requires its owner's permission.",
+            "id": "auth:sb-public:awmo-2624:war-memorials-reuse.html",
+            "license": null,
+            "publisher": "American War Memorials Overseas, Inc.",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 4553ff8803c9c35a6ea4eba6767082f5d5d00cf974370a865ffc45044a609625.",
+            "title": "Copyright information and public reuse notice",
+            "uri": "https://uswarmemorials.org/html/copyright_info.php"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Longitude 160.04793, latitude -9.446879.",
+            "id": "auth:sb-public:awmo-2624:sb-bloody-ridge-monument.html",
+            "license": "American War Memorials Overseas public-use notice",
+            "publisher": "American War Memorials Overseas, Inc.",
+            "revision": "American War Memorials Overseas site 2624; snapshot SHA-256 3cd48d3b4e21153e3b3eae6ed5073f0e2d0e42d3564af79854ba05e6b68c705e.",
+            "title": "Bloody Ridge National Peace Park: published coordinates",
+            "uri": "https://www.uswarmemorials.org/html/site_details.php?SiteID=2624"
+          }
+        ],
+        "source_uri": "https://www.visitsolomons.com.sb/monument-plaque-reinstated-at-bloody-ridge-national-historical-park/",
+        "title": "Bloody Ridge National Historical Park",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sb-bloody-ridge-tourism-2026.html",
+          "sha256": "dbf1b36cf9afecb1d95080e84db988ead77584ec7916e554d10ba1cdb86efaf7",
+          "uri": "https://www.visitsolomons.com.sb/monument-plaque-reinstated-at-bloody-ridge-national-historical-park/"
+        },
+        {
+          "filename": "sb-bloody-ridge-ministry-2024.pdf",
+          "sha256": "cd20f7db6186bc60b916972f26cb98c4d85d5c59a85144d1a04e8c37685f0754",
+          "uri": "https://solomons.gov.sb/wp-content/uploads/2025/01/2024-BRNP-Summary-and-Progress-Report.pdf"
+        },
+        {
+          "filename": "war-memorials-reuse.html",
+          "sha256": "4553ff8803c9c35a6ea4eba6767082f5d5d00cf974370a865ffc45044a609625",
+          "uri": "https://uswarmemorials.org/html/copyright_info.php"
+        },
+        {
+          "filename": "sb-bloody-ridge-monument.html",
+          "sha256": "3cd48d3b4e21153e3b3eae6ed5073f0e2d0e42d3564af79854ba05e6b68c705e",
+          "uri": "https://www.uswarmemorials.org/html/site_details.php?SiteID=2624"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": "http://www.wikidata.org/entity/Q2",
+        "method": "wikidata",
+        "note": "Active Earth coordinate statement. The point was cross-checked against the matching published heritage location and named reference footprint.",
+        "point": [
+          -176.17333333333,
+          -13.282777777778
+        ],
+        "precision": 0.00027777777777778,
+        "rank": "normal",
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q2942239.json",
+        "statement_id": "q2942239$7BE4E613-2B50-4834-A608-304B7AC1EFAF"
+      },
+      "independent_review": {
+        "method": "Independent audit verified territorial church visitor material, original native cathedral coordinate and absence of a duplicated place; cross-checked against the same cathedral footprint.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The point denotes the historic cathedral itself beside the waterfront. The site is an active place of worship; visiting is subject to local church arrangements.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Public identity and representative point checked against frozen evidence.",
+          "note": "No independently verified chronology is supplied for this point.",
+          "phases": [],
+          "reviewed_at": "2026-11-28",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Office de Tourisme de Wallis et Futuna",
+          "Wikidata contributors"
+        ],
+        "description": "Historic stone cathedral on the waterfront in Mataʻutu, interpreted as one of the principal religious heritage landmarks on Uvea.",
+        "description_zh": "马塔乌图主教座堂位于瓦利斯岛滨海地区，是当地旅游部门介绍的历史宗教建筑。公开游览应遵守礼拜和当地管理安排。",
+        "details": "The point denotes the historic cathedral itself beside the waterfront. The site is an active place of worship; visiting is subject to local church arrangements.",
+        "geography": {
+          "authority_id": "supplement:auth:wf-public:Q2942239",
+          "countries": [
+            "WF"
+          ],
+          "note": "Source-geography label for Mataʻutu, Uvea, in Wallis and Futuna.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-28",
+            "excerpt": "The territorial tourism office identifies the historic cathedral in Mataʻutu as a site for discovering local religious architecture.",
+            "id": "auth:wf-public:Q2942239:wf-churches-tourism.html",
+            "license": null,
+            "publisher": "Office de Tourisme de Wallis et Futuna",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 c2f8a0a0873fd95905625a26c4550456a1a0acd7d162bae200ee56a07013f63d.",
+            "title": "Les églises de Wallis et Futuna",
+            "uri": "https://www.wallis-futuna.travel/decouvrir-wallis-et-futuna/les-eglises"
+          }
+        },
+        "id": "auth:wf-public:Q2942239",
+        "location_precision": null,
+        "names": [
+          "马塔乌图主教座堂",
+          "Mataʻutu Cathedral",
+          "Mata Utu Cathedral",
+          "Cathédrale Notre-Dame-de-l’Assomption",
+          "Cathédrale de l’Immaculée Conception"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -176.17333333333,
+          -13.282777777778
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The territorial tourism office identifies the historic cathedral in Mataʻutu as a site for discovering local religious architecture.",
+            "id": "auth:wf-public:Q2942239:wf-churches-tourism.html",
+            "license": null,
+            "publisher": "Office de Tourisme de Wallis et Futuna",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 c2f8a0a0873fd95905625a26c4550456a1a0acd7d162bae200ee56a07013f63d.",
+            "title": "Les églises de Wallis et Futuna",
+            "uri": "https://www.wallis-futuna.travel/decouvrir-wallis-et-futuna/les-eglises"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Longitude -176.17333333333, latitude -13.282777777778.",
+            "id": "auth:wf-public:Q2942239:Q2942239.json",
+            "license": "CC0",
+            "publisher": "Wikidata contributors",
+            "revision": "Wikidata Q2942239 revision 2561442427; statement q2942239$7BE4E613-2B50-4834-A608-304B7AC1EFAF.",
+            "title": "Mata Utu Cathedral: published coordinates",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q2942239.json"
+          }
+        ],
+        "source_uri": "https://www.wallis-futuna.travel/decouvrir-wallis-et-futuna/les-eglises",
+        "title": "Mataʻutu Cathedral",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "wf-churches-tourism.html",
+          "sha256": "c2f8a0a0873fd95905625a26c4550456a1a0acd7d162bae200ee56a07013f63d",
+          "uri": "https://www.wallis-futuna.travel/decouvrir-wallis-et-futuna/les-eglises"
+        },
+        {
+          "filename": "Q2942239.json",
+          "sha256": "88035b56fafd21dd5967bf5861f0565589ac03e9f734dc0ad94618ec6aade343",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q2942239.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": "http://www.wikidata.org/entity/Q2",
+        "method": "wikidata",
+        "note": "Active Earth coordinate statement. The point was cross-checked against the matching published heritage location and named reference footprint.",
+        "point": [
+          -178.092783,
+          -14.295332
+        ],
+        "precision": 1e-06,
+        "rank": "normal",
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q29584056.json",
+        "statement_id": "Q29584056$f2112686-4e6c-522a-59f1-2eddda210740"
+      },
+      "independent_review": {
+        "method": "Independent audit verified the historical pilgrimage site description, original native basilica statement and the separation of the basilica from the nearby chapel and museum.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The basilica is the landmark used to represent the sanctuary. The smaller chapel and nearby museum are separately identified but receive no additional point in this entry.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Public identity and representative point checked against frozen evidence.",
+          "note": "No independently verified chronology is supplied for this point.",
+          "phases": [],
+          "reviewed_at": "2026-11-28",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Office de Tourisme de Wallis et Futuna",
+          "Wikidata contributors"
+        ],
+        "description": "Historic religious sanctuary in Poi on Futuna, including the basilica and the nearby chapel associated with the story of Pierre Chanel.",
+        "description_zh": "富图纳岛波伊的圣皮埃尔·沙内勒圣地由大殿和礼拜堂等组成。地图代表点在公开游客资料识别的大殿内。",
+        "details": "The basilica is the landmark used to represent the sanctuary. The smaller chapel and nearby museum are separately identified but receive no additional point in this entry.",
+        "geography": {
+          "authority_id": "supplement:auth:wf-public:Q29584056",
+          "countries": [
+            "WF"
+          ],
+          "note": "Source-geography label for Poi, Futuna, in Wallis and Futuna.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-28",
+            "excerpt": "The official visitor page describes the Pierre Chanel sanctuary at Poi with its distinct chapel and basilica.",
+            "id": "auth:wf-public:Q29584056:wf-churches-tourism.html",
+            "license": null,
+            "publisher": "Office de Tourisme de Wallis et Futuna",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 c2f8a0a0873fd95905625a26c4550456a1a0acd7d162bae200ee56a07013f63d.",
+            "title": "Les églises de Wallis et Futuna",
+            "uri": "https://www.wallis-futuna.travel/decouvrir-wallis-et-futuna/les-eglises"
+          }
+        },
+        "id": "auth:wf-public:Q29584056",
+        "location_precision": null,
+        "names": [
+          "波伊圣皮埃尔·沙内勒圣地",
+          "Sanctuary of Saint Pierre Chanel at Poi",
+          "basilique Saint-Pierre-Chanel de Poi",
+          "Basilique Saint-Pierre-Chanel de Poi",
+          "Site de Poï",
+          "Sanctuaire de Poi"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -178.092783,
+          -14.295332
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The official visitor page describes the Pierre Chanel sanctuary at Poi with its distinct chapel and basilica.",
+            "id": "auth:wf-public:Q29584056:wf-churches-tourism.html",
+            "license": null,
+            "publisher": "Office de Tourisme de Wallis et Futuna",
+            "revision": "Snapshot retrieved 2026-11-28; SHA-256 c2f8a0a0873fd95905625a26c4550456a1a0acd7d162bae200ee56a07013f63d.",
+            "title": "Les églises de Wallis et Futuna",
+            "uri": "https://www.wallis-futuna.travel/decouvrir-wallis-et-futuna/les-eglises"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "Longitude -178.092783, latitude -14.295332.",
+            "id": "auth:wf-public:Q29584056:Q29584056.json",
+            "license": "CC0",
+            "publisher": "Wikidata contributors",
+            "revision": "Wikidata Q29584056 revision 2345027366; statement Q29584056$f2112686-4e6c-522a-59f1-2eddda210740.",
+            "title": "basilique Saint-Pierre-Chanel de Poi: published coordinates",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q29584056.json"
+          }
+        ],
+        "source_uri": "https://www.wallis-futuna.travel/decouvrir-wallis-et-futuna/les-eglises",
+        "title": "Sanctuary of Saint Pierre Chanel at Poi",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "wf-churches-tourism.html",
+          "sha256": "c2f8a0a0873fd95905625a26c4550456a1a0acd7d162bae200ee56a07013f63d",
+          "uri": "https://www.wallis-futuna.travel/decouvrir-wallis-et-futuna/les-eglises"
+        },
+        {
+          "filename": "Q29584056.json",
+          "sha256": "863772a4acd60000e2721d7971aea2a33429ead6d339753f5b6fd5eee6a2df79",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q29584056.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Public Indo-Pacific heritage in sparsely mapped country and area catalogues. Adopt only original authoritative visit or statutory evidence and a separately usable coordinate for the same site or its identified visitor landmark. Distinguish original archaeological or historical settings, memorials and active visitor access. Retain existing data and no new inferred historical phases."
+}

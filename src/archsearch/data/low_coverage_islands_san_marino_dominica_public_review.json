@@ -1,0 +1,1379 @@
+{
+  "base_count": 5545,
+  "base_ids_sha256": "321af11dca8c8312d33a1e5629000d3099cc555061f0945ac7c038d048405415",
+  "base_sites_sha256": "e4ce4403e709192d99d7dc2547a536032dda506ce2ff88f23aa045f612697de2",
+  "cohort_version": "low-coverage-islands-san-marino-dominica-public-v1",
+  "corpus_version": "global-v22",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 building-scale centroid of OSM way 361451997 v4. Its outline combines the original surveyed node positions with positions added in OpenStreetMap changeset 34236875. Only the interior representative point is retained.",
+        "point": [
+          -61.3854951,
+          15.2974193
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/361451997/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the cathedral's regional diocesan report and dean's original account of restoration, plus named exterior geometry. Recomputed the interior centre and checked the original survey and later licensed OSM mapping. Public access remains subject to the place operator.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The regional Catholic authorities identify Our Lady of Fair Haven as the historic cathedral at Roseau. The cathedral dean reported renewed worship in the building during restoration in December 2025. The point represents the original cathedral property and does not provide visitor hours.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Published site identity, location and scope were checked.",
+          "note": "No independently reviewed dated phase was assigned.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Archdiocese of Port of Spain, CatholicTT",
+          "Dominica News Online, reporting Vicar General and Dean Nigel Karam",
+          "© OpenStreetMap contributors",
+          "Commonwealth of Dominica Police Force, via Dominica News Online"
+        ],
+        "description": "The regional Catholic authorities identify Our Lady of Fair Haven as the historic cathedral at Roseau. The cathedral dean reported renewed worship in the building during restoration in December 2025. The point represents the original cathedral property and does not provide visitor hours.",
+        "description_zh": "天主教会资料记录了罗索的圣母安港主教座堂。座堂负责人于2025年12月报告，在修缮期间已恢复于原座堂内举行礼拜，参访安排以管理方公布为准。",
+        "details": "代表罗索原座堂建筑。坐标由具名建筑轮廓计算；现场修缮和宗教活动以主管方安排为准。",
+        "geography": {
+          "authority_id": "supplement:auth:dm-public:roseau-cathedral-original-site",
+          "countries": [
+            "DM"
+          ],
+          "note": "Original source location for catalogue grouping.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The regional Catholic authority identifies the cathedral and reports its conservation works.",
+            "id": "auth:dm-public:roseau-cathedral-original-site:dm-roseau-regional-restoration-2025.html",
+            "license": null,
+            "publisher": "Archdiocese of Port of Spain, CatholicTT",
+            "revision": "Frozen original 2026-11-29; SHA-256 e0031832a2dfb13c40bf733cb282566b81d101fa4b140c747e64a56ca13803cd.",
+            "title": "Restoration of the Roseau Cathedral of Our Lady of Fair Haven",
+            "uri": "https://catholictt.org/2025/05/28/more-money-required-for-cathedral-restoration"
+          }
+        },
+        "id": "auth:dm-public:roseau-cathedral-original-site",
+        "location_precision": null,
+        "names": [
+          "罗索主教座堂",
+          "罗索圣母安港主教座堂",
+          "Roseau Cathedral",
+          "Our Lady of Fair Haven Cathedral"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.3854951,
+          15.2974193
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The regional Catholic authority identifies the cathedral and reports its conservation works.",
+            "id": "auth:dm-public:roseau-cathedral-original-site:dm-roseau-regional-restoration-2025.html",
+            "license": null,
+            "publisher": "Archdiocese of Port of Spain, CatholicTT",
+            "revision": "Frozen original 2026-11-29; SHA-256 e0031832a2dfb13c40bf733cb282566b81d101fa4b140c747e64a56ca13803cd.",
+            "title": "Restoration of the Roseau Cathedral of Our Lady of Fair Haven",
+            "uri": "https://catholictt.org/2025/05/28/more-money-required-for-cathedral-restoration"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The cathedral dean stated that worship had resumed in the cathedral during the remaining restoration.",
+            "id": "auth:dm-public:roseau-cathedral-original-site:dm-roseau-current-dean-public-remarks.html",
+            "license": null,
+            "publisher": "Dominica News Online, reporting Vicar General and Dean Nigel Karam",
+            "revision": "Frozen original 2026-11-29; SHA-256 90577411b7f92060db837b5b9e99584fa1d212dcc184e39bbd60f2f801401ccf.",
+            "title": "Roseau cathedral restoration update, December 2025",
+            "uri": "https://dominicanewsonline.com/news/homepage/homepage-carousel/almost-1-million-needed-to-complete-roseau-cathedral-ceiling-says-vicar-general/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The map edit that initially drew the named cathedral is documented as a survey.",
+            "id": "auth:dm-public:roseau-cathedral-original-site:osm-source-32760752.xml",
+            "license": null,
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Frozen original 2026-11-29; SHA-256 0ccc4694db1adbaaf8ffd61e136bb354344c1684028441f12a7968ac7179a34b.",
+            "title": "OpenStreetMap original survey edit for the cathedral",
+            "uri": "https://api.openstreetmap.org/api/0.6/changeset/32760752"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "One calculated WGS84 representative point from the named cathedral outline.",
+            "id": "auth:dm-public:roseau-cathedral-original-site:dm-roseau-cathedral-native.osm",
+            "license": "ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Frozen original 2026-11-29; SHA-256 2088f541f644e755522cc1b103c92c8bc68289fd24d9ad93b09be28ace805486.",
+            "title": "Our Lady of Fair Haven original named cathedral, way 361451997 v4",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/361451997/full"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The edit adding eight current vertices to the originally surveyed outline records Bing aerial imagery as its source.",
+            "id": "auth:dm-public:roseau-cathedral-original-site:roseau-cathedral-revised-osm-geometry-34236875.osm",
+            "license": "ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Frozen original 2026-11-29; SHA-256 df6e6a63146fb635237b8f0bc5b132f07a879f3df04f38a3539bfa157b564af7.",
+            "title": "Humanitarian OpenStreetMap edit refining the cathedral outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/changeset/34236875"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The police announcement names the cathedral as organiser of a March 2026 public procession in Roseau.",
+            "id": "auth:dm-public:roseau-cathedral-original-site:dm-roseau-2026-police-activity.html",
+            "license": null,
+            "publisher": "Commonwealth of Dominica Police Force, via Dominica News Online",
+            "revision": "Frozen original 2026-11-29; SHA-256 51fd85f9e1e8ef8c76073716c3ecf34369cc2a1b4a1a09efd4ea6554c24d181e.",
+            "title": "Cathedral’s public church procession, March 2026",
+            "uri": "https://dominicanewsonline.com/news/homepage/homepage-carousel/traffic-department-facilitates-church-procession-in-roseau/"
+          }
+        ],
+        "source_uri": "https://catholictt.org/2025/05/28/more-money-required-for-cathedral-restoration",
+        "title": "Roseau Cathedral of Our Lady of Fair Haven",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "dm-roseau-regional-restoration-2025.html",
+          "sha256": "e0031832a2dfb13c40bf733cb282566b81d101fa4b140c747e64a56ca13803cd",
+          "uri": "https://catholictt.org/2025/05/28/more-money-required-for-cathedral-restoration"
+        },
+        {
+          "filename": "dm-roseau-current-dean-public-remarks.html",
+          "sha256": "90577411b7f92060db837b5b9e99584fa1d212dcc184e39bbd60f2f801401ccf",
+          "uri": "https://dominicanewsonline.com/news/homepage/homepage-carousel/almost-1-million-needed-to-complete-roseau-cathedral-ceiling-says-vicar-general/"
+        },
+        {
+          "filename": "osm-source-32760752.xml",
+          "sha256": "0ccc4694db1adbaaf8ffd61e136bb354344c1684028441f12a7968ac7179a34b",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/32760752"
+        },
+        {
+          "filename": "dm-roseau-cathedral-native.osm",
+          "sha256": "2088f541f644e755522cc1b103c92c8bc68289fd24d9ad93b09be28ace805486",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/361451997/full"
+        },
+        {
+          "filename": "roseau-cathedral-revised-osm-geometry-34236875.osm",
+          "sha256": "df6e6a63146fb635237b8f0bc5b132f07a879f3df04f38a3539bfa157b564af7",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/34236875"
+        },
+        {
+          "filename": "bing-microsoft-openstreetmap-imagery-license.pdf",
+          "sha256": "c54f29419a58d7f9e41a1a96c4898804efe19bc2241a29e0208789e815a2206c",
+          "uri": "https://blog.openstreetmap.org/wp-content/uploads/2010/11/4540180-Bing-Maps-Imagery-Editor-API-License-FINAL.pdf"
+        },
+        {
+          "filename": "dm-roseau-2026-police-activity.html",
+          "sha256": "51fd85f9e1e8ef8c76073716c3ecf34369cc2a1b4a1a09efd4ea6554c24d181e",
+          "uri": "https://dominicanewsonline.com/news/homepage/homepage-carousel/traffic-department-facilitates-church-procession-in-roseau/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Single representative location from the 2002 Royal Haskoning Boddam field survey, Appendix C3 table C3-4. The anchor is a settlement building entrance west of the jetty. The surveyed degrees, minutes and seconds are expressed in decimal longitude–latitude and rounded for village-scale use. The source does not state the horizontal datum in the table. No survey figure or photograph is redistributed.",
+        "point": [
+          72.20689,
+          -5.35572
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sites.google.com/site/thechagosarchipelago2/resettlement-studies",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the original historical survey and single named building-area fact, converted the published DMS pair, checked the official designation and the separately documented entry prohibition and permission conditions. Geography and coordinate are unchanged.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Single representative location from the 2002 Royal Haskoning Boddam field survey, Appendix C3 table C3-4. The anchor is a settlement building entrance west of the jetty. The surveyed degrees, minutes and seconds are expressed in decimal longitude–latitude and rounded for village-scale use. The source does not state the horizontal datum in the table. No survey figure or photograph is redistributed. This historical entry records the former community site. Territory access requires advance permission. Official visitor guidance prohibits entry to the old buildings.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Published site identity, location and scope were checked.",
+          "note": "No independently reviewed dated phase was assigned.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "British High Commission Port Louis and British High Commission Victoria",
+          "British Indian Ocean Territory Administration",
+          "Martin and Elizabeth Bevan",
+          "UK National Archives, reproduced by the Permanent Court of Arbitration",
+          "Posford Haskoning, commissioned by the BIOT Administration"
+        ],
+        "description": "The historic-sites register records the former Chagossian village on Boddam in the Salomon Atoll. The archive entry locates the settlement at village scale using a field observation within its old building group. The statutory register lists the cemetery separately. Access to the territory requires advance permission. Official visitor guidance prohibits entry to the old buildings.",
+        "description_zh": "历史遗址登记册收录了查戈斯群岛萨洛蒙环礁博达姆岛的查戈斯人旧聚落。代表点依据旧村建筑群内的历史调查测点，同岛历史墓园在登记册中单列。当地实行事先许可的登岛管理。官方访问指引禁止进入旧建筑。",
+        "details": "代表点采用2002年调查所记录的村落内建筑位置，用于查阅历史原址。登岛须事先获准，官方指引禁止进入旧建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:io-public:boddam-island-settlement",
+          "countries": [
+            "IO"
+          ],
+          "note": "Original source location for catalogue grouping.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The statutory schedule independently lists the former Boddam Island settlement and separately names the historical cemetery.",
+            "id": "auth:io-public:boddam-island-settlement:io-history-2019-effective2024.pdf",
+            "license": null,
+            "publisher": "British Indian Ocean Territory Administration",
+            "revision": "Frozen original 2026-11-29; SHA-256 cef678a528bca9644e0bcabb39fbbeb44636a72d8e4279a948b1a3e9d5a5e9d2.",
+            "title": "Designation of Historic Sites and Monuments Regulations, Schedule entry 15",
+            "uri": "https://www.biot.gov.io/wp-content/uploads/The-Designation-of-Historic-Sites-and-Monuments-Regulations-2019-E.8-2024-Final.pdf"
+          }
+        },
+        "id": "auth:io-public:boddam-island-settlement",
+        "location_precision": null,
+        "names": [
+          "博达姆岛旧聚落",
+          "博达姆岛查戈斯人旧村",
+          "Historic settlement of Île Boddam",
+          "Boddam Chagossian settlement"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          72.20689,
+          -5.35572
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The statutory schedule independently lists the former Boddam Island settlement and separately names the historical cemetery.",
+            "id": "auth:io-public:boddam-island-settlement:io-history-2019-effective2024.pdf",
+            "license": null,
+            "publisher": "British Indian Ocean Territory Administration",
+            "revision": "Frozen original 2026-11-29; SHA-256 cef678a528bca9644e0bcabb39fbbeb44636a72d8e4279a948b1a3e9d5a5e9d2.",
+            "title": "Designation of Historic Sites and Monuments Regulations, Schedule entry 15",
+            "uri": "https://www.biot.gov.io/wp-content/uploads/The-Designation-of-Historic-Sites-and-Monuments-Regulations-2019-E.8-2024-Final.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The historical survey shows buildings on the lagoon-facing shore of Boddam, at island scale.",
+            "id": "auth:io-public:boddam-island-settlement:io-pca-archival-charts.pdf",
+            "license": null,
+            "publisher": "UK National Archives, reproduced by the Permanent Court of Arbitration",
+            "revision": "Frozen original 2026-11-29; SHA-256 1f79d3f0f518df759b6e09cd1eb6d626bc821028c054c7cfb62188159e77b2bd.",
+            "title": "Salomon Islands historical survey, Figure 17",
+            "uri": "https://files.pca-cpa.org/pcadocs/mu-uk/Annexes%20to%20Memorial/MM%20Charts.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The authors record surviving structures of the historic settlement, including the church ruin.",
+            "id": "auth:io-public:boddam-island-settlement:io-2016-sailing-old-buildings-photographs.html",
+            "license": null,
+            "publisher": "Martin and Elizabeth Bevan",
+            "revision": "Frozen original 2026-11-29; SHA-256 ce45958f163ba8163b0aa8adbc58a1e2bb03d4c56d1b886bd0b7bd71fbf8126a.",
+            "title": "Boddam settlement ruins, field photographs, April 2016",
+            "uri": "https://blog.mailasail.com/caduceus/posts/2016/4/30/786-salomon-islands-boddam-a-trip-ashore-looking-at-the-past"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government announced a planned heritage visit for Chagossians; the notice gives no confirmed general visitor access at Boddam.",
+            "id": "auth:io-public:boddam-island-settlement:io-government-2026-directed-heritage-visits.html",
+            "license": null,
+            "publisher": "British High Commission Port Louis and British High Commission Victoria",
+            "revision": "Frozen original 2026-11-29; SHA-256 8346b4410a68fa39aa20217359ff812769973ac09497510d7f5361084c136249.",
+            "title": "Chagos Archipelago heritage-visit planning notice",
+            "uri": "https://www.gov.uk/government/news/register-your-interest-in-the-british-indian-ocean-territory-heritage-visit-spring-2027"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The field survey locates a benchmark on the entrance steps of a settlement building west of the jetty.",
+            "id": "auth:io-public:boddam-island-settlement:field-survey-c3-4",
+            "license": null,
+            "publisher": "Posford Haskoning, commissioned by the BIOT Administration",
+            "revision": "Final 2002 field report. Appendix C member SHA-256 2ee18a77249c400993bdf9ead66a1c3e531bd555f6427858f0e8b7863d8ce142. Archive SHA-256 b6746b97690c474532e44922a2948c5e54d97dfbe7118e719d492d02001e2aee.",
+            "title": "Chagos Feasibility Study Phase 2B, Appendix C3 table C3-4",
+            "uri": "https://sites.google.com/site/thechagosarchipelago2/resettlement-studies"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The administration requires advance permission to enter the territory.",
+            "id": "auth:io-public:boddam-island-settlement:government-current-travel-rules",
+            "license": null,
+            "publisher": "British Indian Ocean Territory Administration",
+            "revision": "Public travel conditions. Frozen 2026-11-29; SHA-256 445878eb9ac3407e16d0486ed9d055d323a4db589e0e215f8f10b67765726f3b.",
+            "title": "Current travel advice, territory access restrictions",
+            "uri": "https://www.biot.gov.io/visiting/current-travel-advice/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The visiting authority requires advance landing permission and prohibits entry to the old buildings on Île Boddam.",
+            "id": "auth:io-public:boddam-island-settlement:io-restrictions-authority-2024.pdf",
+            "license": null,
+            "publisher": "British Indian Ocean Territory Administration",
+            "revision": "Published 2024-05-31, pp. 6–7; SHA-256 7502190e5e8eb18c738dfd924b1d0d616a8ab788241b4eedec8728bf73c219cb.",
+            "title": "Official visitor guidance, structural restrictions on historical buildings",
+            "uri": "https://www.biot.gov.io/wp-content/uploads/20240531-BIOT-Guidance-For-Yachts-1.pdf"
+          }
+        ],
+        "source_uri": "https://www.biot.gov.io/wp-content/uploads/The-Designation-of-Historic-Sites-and-Monuments-Regulations-2019-E.8-2024-Final.pdf",
+        "title": "Boddam Island Settlement",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "originals/io-history-2019-effective2024.pdf",
+          "sha256": "cef678a528bca9644e0bcabb39fbbeb44636a72d8e4279a948b1a3e9d5a5e9d2",
+          "uri": "https://www.biot.gov.io/wp-content/uploads/The-Designation-of-Historic-Sites-and-Monuments-Regulations-2019-E.8-2024-Final.pdf"
+        },
+        {
+          "filename": "originals/io-pca-archival-charts.pdf",
+          "sha256": "1f79d3f0f518df759b6e09cd1eb6d626bc821028c054c7cfb62188159e77b2bd",
+          "uri": "https://files.pca-cpa.org/pcadocs/mu-uk/Annexes%20to%20Memorial/MM%20Charts.pdf"
+        },
+        {
+          "filename": "originals/io-2016-sailing-old-buildings-photographs.html",
+          "sha256": "ce45958f163ba8163b0aa8adbc58a1e2bb03d4c56d1b886bd0b7bd71fbf8126a",
+          "uri": "https://blog.mailasail.com/caduceus/posts/2016/4/30/786-salomon-islands-boddam-a-trip-ashore-looking-at-the-past"
+        },
+        {
+          "filename": "originals/io-government-2026-directed-heritage-visits.html",
+          "sha256": "8346b4410a68fa39aa20217359ff812769973ac09497510d7f5361084c136249",
+          "uri": "https://www.gov.uk/government/news/register-your-interest-in-the-british-indian-ocean-territory-heritage-visit-spring-2027"
+        },
+        {
+          "filename": "independent-boddam/gov-2002-archive-origin.html",
+          "sha256": "2bc2770802d02a0fe0416db3614b81794ca28b6c4425b6b65865fb4833ff9da6",
+          "uri": "https://sites.google.com/site/thechagosarchipelago2/resettlement-studies"
+        },
+        {
+          "filename": "independent-boddam/gov-2002-royal-haskoning-archive.zip",
+          "sha256": "b6746b97690c474532e44922a2948c5e54d97dfbe7118e719d492d02001e2aee",
+          "uri": "https://drive.usercontent.google.com/download?id=0B22gskZt3mK-ZlBRZVFCeklSR1E&export=download&confirm=t"
+        },
+        {
+          "filename": "independent-boddam/biot-current-access-rules.html",
+          "sha256": "445878eb9ac3407e16d0486ed9d055d323a4db589e0e215f8f10b67765726f3b",
+          "uri": "https://www.biot.gov.io/visiting/current-travel-advice/"
+        },
+        {
+          "filename": "originals/io-restrictions-authority-2024.pdf",
+          "sha256": "7502190e5e8eb18c738dfd924b1d0d616a8ab788241b4eedec8728bf73c219cb",
+          "uri": "https://www.biot.gov.io/wp-content/uploads/20240531-BIOT-Guidance-For-Yachts-1.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The attributed GeoNames ruin point represents the named historical wharf near Butaritari’s lagoon shoreline. It does not identify a current structure, entrance, or an adjacent separate site.",
+        "point": [
+          172.78469,
+          3.07022
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/2110145/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the named historical wharf to official original map and field observations, and checked the exact GeoNames RDF and open licence. This is the wharf at archive scale, with no modern access or nearby artifact location.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The historic On Chong’s Wharf was located on the lagoon shore of Butaritari. The published U.S. Army history identifies the wharf as a distinct coastal landmark, and a field account published in 2000 records remains at the site.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Site identity, historical harbour location and scope checked.",
+          "note": "No independently reviewed dated phase was assigned in this point-only batch.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Office of the Chief of Military History, Department of the Army",
+          "U.S. Naval Institute",
+          "GeoNames contributors"
+        ],
+        "description": "The historic On Chong’s Wharf was located on the lagoon shore of Butaritari. The published U.S. Army history identifies the wharf as a distinct coastal landmark, and a field account published in 2000 records remains at the site.",
+        "description_zh": "安昌码头位于基里巴斯布塔里塔里环礁的泻湖岸。美国陆军出版的历史资料将它列为独立的岸边地标，2000年刊载的现场调查记载了遗存。",
+        "details": "代表点对应公开地名名录中的历史码头。此记录用于原址档案检索，当前保存和开放状态尚未核验。",
+        "geography": {
+          "authority_id": "supplement:auth:ki-public:geonames-2110145",
+          "countries": [
+            "KI"
+          ],
+          "note": "Verified modern source location for catalogue grouping.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The official published account distinguishes On Chong’s Wharf from King’s Wharf and Stone Pier on Butaritari’s lagoon shore.",
+            "id": "auth:ki-public:geonames-2110145:ki-official-seizure-of-gilberts.pdf",
+            "license": null,
+            "publisher": "Office of the Chief of Military History, Department of the Army",
+            "revision": "Frozen source 2026-11-29; SHA-256 f6d22a4d17a97b0b7a4b93cb1c27d9eebe5024e09ad22c80267cd51f700928af.",
+            "title": "Seizure of the Gilberts and Marshalls, PDF p. 49 and Map 5 on PDF p. 126 (printed p. 107)",
+            "uri": "https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo107903/pdf/GOVPUB-D114-PURL-gpo107903.pdf"
+          }
+        },
+        "id": "auth:ki-public:geonames-2110145",
+        "location_precision": null,
+        "names": [
+          "安昌码头遗址",
+          "布塔里塔里安昌码头",
+          "On Chong's Wharf",
+          "On Chong’s Wharf",
+          "On Chong’s Wharf Ruins"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          172.78469,
+          3.07022
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The official published account distinguishes On Chong’s Wharf from King’s Wharf and Stone Pier on Butaritari’s lagoon shore.",
+            "id": "auth:ki-public:geonames-2110145:ki-official-seizure-of-gilberts.pdf",
+            "license": null,
+            "publisher": "Office of the Chief of Military History, Department of the Army",
+            "revision": "Frozen source 2026-11-29; SHA-256 f6d22a4d17a97b0b7a4b93cb1c27d9eebe5024e09ad22c80267cd51f700928af.",
+            "title": "Seizure of the Gilberts and Marshalls, PDF p. 49 and Map 5 on PDF p. 126 (printed p. 107)",
+            "uri": "https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo107903/pdf/GOVPUB-D114-PURL-gpo107903.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The field account describes the remains of the named wharf as observed on the lagoon shore.",
+            "id": "auth:ki-public:geonames-2110145:ki-usni-field-revisit-2000.html",
+            "license": null,
+            "publisher": "U.S. Naval Institute",
+            "revision": "Frozen source 2026-11-29; SHA-256 2b9eef50b433790539125c29558c55b700c75280443aa5920f43e34ad28734f6.",
+            "title": "Galvanic Ghosts, Naval History, February 2000",
+            "uri": "https://www.usni.org/magazines/naval-history-magazine/2000/february/galvanic-ghosts"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Longitude 172.78469, latitude 3.07022.",
+            "id": "geonames:2110145",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames contributors",
+            "revision": "GeoNames feature 2110145, S.RUIN; revision 2010-11-03; original RDF SHA-256 cec6a4298c2e07b8f1d58b56c18ac87d13a2808afc7f94dec7291b3f03af48ab.",
+            "title": "On Chong’s Wharf, GeoNames 2110145",
+            "uri": "https://sws.geonames.org/2110145/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo107903/pdf/GOVPUB-D114-PURL-gpo107903.pdf",
+        "title": "On Chong’s Wharf, Butaritari",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ki-official-seizure-of-gilberts.pdf",
+          "sha256": "f6d22a4d17a97b0b7a4b93cb1c27d9eebe5024e09ad22c80267cd51f700928af",
+          "uri": "https://www.govinfo.gov/content/pkg/GOVPUB-D114-PURL-gpo107903/pdf/GOVPUB-D114-PURL-gpo107903.pdf"
+        },
+        {
+          "filename": "ki-usni-field-revisit-2000.html",
+          "sha256": "2b9eef50b433790539125c29558c55b700c75280443aa5920f43e34ad28734f6",
+          "uri": "https://www.usni.org/magazines/naval-history-magazine/2000/february/galvanic-ghosts"
+        },
+        {
+          "filename": "ki-onchong-gn2110145.rdf",
+          "sha256": "cec6a4298c2e07b8f1d58b56c18ac87d13a2808afc7f94dec7291b3f03af48ab",
+          "uri": "https://sws.geonames.org/2110145/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "One building-scale representative point falls within the named main museum. The government separately describes the museum’s display space under the fort. No point is assigned to the fort ruins or coastal nature reserve.",
+        "point": [
+          -14.41454085,
+          -7.92927635
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/495090442/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified government and museum sources and NASA's separately labelled museum and fort in the same visitor project. Retain one derived representative point for the main museum, with the nearby fort-related exhibit acknowledged.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Ascension’s Heritage Society operates the island museum beside nineteenth-century Fort Hayes in Georgetown. The point identifies the main public museum building below the fort. The government’s guide also describes a second display area beneath the fort itself.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Original site and documented visitor scope checked.",
+          "note": "The sources and representative point were checked for this supplement. No historical phase was assigned.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ascension Island Government",
+          "UK Ministry of Defence",
+          "Ascension Island Heritage Society, via Friends of the British Overseas Territories",
+          "NASA Airborne Science Program",
+          "OpenStreetMap Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Ascension’s Heritage Society operates the island museum beside nineteenth-century Fort Hayes in Georgetown. The point identifies the main public museum building below the fort. The government’s guide also describes a second display area beneath the fort itself.",
+        "description_zh": "阿森松岛遗产协会运营的博物馆位于乔治敦19世纪的海斯堡旁。代表点定位堡下对公众开放的主展馆。政府参访资料还记载，同一博物馆在堡垒下另有一处展区。",
+        "details": "Ascension’s Heritage Society operates the island museum beside nineteenth-century Fort Hayes in Georgetown. The point identifies the main public museum building below the fort. The government’s guide also describes a second display area beneath the fort itself.",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:Q47012020",
+          "countries": [
+            "SH"
+          ],
+          "note": "Original site representative point with documented source geography.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "PDF page 2 places the public Heritage Museum below Fort Hayes in Georgetown.",
+            "id": "auth:sh-public:Q47012020:ascension-what-to-do.pdf",
+            "license": null,
+            "publisher": "Ascension Island Government",
+            "revision": "Frozen original file 2026-11-29; SHA-256 c9d314e49cab6f4390b25a3f897fe839006e0f01e84a9d9aa9c40829275c7266.",
+            "title": "What to See & Do on Ascension Island",
+            "uri": "https://ascension.gov.ac/wp-content/uploads/2019/07/AI-Whattodo-DL-proof-0207-1.pdf"
+          }
+        },
+        "id": "auth:sh-public:Q47012020",
+        "location_precision": null,
+        "names": [
+          "Ascension Island Museum",
+          "Ascension Heritage Museum",
+          "Fort Hayes Museum",
+          "阿森松岛海斯堡遗产博物馆",
+          "阿森松岛博物馆"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -14.41454085,
+          -7.92927635
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "PDF page 2 places the public Heritage Museum below Fort Hayes in Georgetown.",
+            "id": "auth:sh-public:Q47012020:ascension-what-to-do.pdf",
+            "license": null,
+            "publisher": "Ascension Island Government",
+            "revision": "Frozen original file 2026-11-29; SHA-256 c9d314e49cab6f4390b25a3f897fe839006e0f01e84a9d9aa9c40829275c7266.",
+            "title": "What to See & Do on Ascension Island",
+            "uri": "https://ascension.gov.ac/wp-content/uploads/2019/07/AI-Whattodo-DL-proof-0207-1.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government distinguishes the main museum building beside the historic fort from the display space beneath the fort.",
+            "id": "auth:sh-public:Q47012020:ascension-fort-hayes-museum-gov-exact-heritage.html",
+            "license": null,
+            "publisher": "UK Ministry of Defence",
+            "revision": "Frozen original file 2026-11-29; SHA-256 3499a45156c77a2e27e0fef53e71bd3318ca5808293a42b1dfd5b18cdce39517.",
+            "title": "GOV.UK visitor guidance, Fort Hayes Museum",
+            "uri": "https://www.gov.uk/guidance/british-forces-overseas-falkland-islands-and-ascension-island"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The local government documents the site’s public reopening by the Administrator and Heritage Society in 2015.",
+            "id": "auth:sh-public:Q47012020:ascension-island-gov-museum-project-reopened.html",
+            "license": null,
+            "publisher": "Ascension Island Government",
+            "revision": "Frozen original file 2026-11-29; SHA-256 a0830eed26dbe3bac4d87bae1a1cadec873506df59768c15e0c2bb673746b5b8.",
+            "title": "Ascension Island Museum reopens",
+            "uri": "https://www.ascension.gov.ac/ascension-island-museum-reopens"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The museum operator’s 2026 contribution describes current collections work and visitor amenities at the museum.",
+            "id": "auth:sh-public:Q47012020:ascension-island-museum-2026-heritage-society-webinar.html",
+            "license": null,
+            "publisher": "Ascension Island Heritage Society, via Friends of the British Overseas Territories",
+            "revision": "Frozen original file 2026-11-29; SHA-256 4eaf57833d8fa1728be5fbe5b524d4abe685397b972b8fc1be07f12273b2962e.",
+            "title": "Ascension’s conservation and heritage organisations, June 2026",
+            "uri": "https://www.tickettailor.com/events/friendsofthebritishoverseasterritories/2149234"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The island government publishes the visa arrangements applying to visitors travelling to Ascension in 2026.",
+            "id": "auth:sh-public:Q47012020:ascension-entry-2026.html",
+            "license": null,
+            "publisher": "Ascension Island Government",
+            "revision": "Frozen original file 2026-11-29; SHA-256 32d78ddf5dbc580b9b8a170c42353494016867f0570a8602309e80a58e2ce82c.",
+            "title": "Updated entry visa fees for 2026",
+            "uri": "https://www.ascension.gov.ac/updated-entry-visa-fees-for-2026"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "PDF page 11 distinguishes Fort Hayes, marker 8, from the main museum, marker 9. This map is used for identity only.",
+            "id": "auth:sh-public:Q47012020:ascension-nasa-2017-georgetown-places.pdf",
+            "license": null,
+            "publisher": "NASA Airborne Science Program",
+            "revision": "Frozen original file 2026-11-29; SHA-256 6db3b1a74775c338e7d827c045f56affc431fdd8679d5de26907646cd9230e62.",
+            "title": "ATom-3 deployment guide, Georgetown location map",
+            "uri": "https://airbornescience.nasa.gov/sites/default/files/documents/ATom-3_DeployGuide_ASC_final.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The OpenStreetMap Foundation publishes attribution and ODbL information for the coordinate data.",
+            "id": "auth:sh-public:Q47012020:osmf-licensing-attribution.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Frozen original file 2026-11-29; SHA-256 36a04c31a64e265db7c6848b5491a7423ac55cf05cdc8aad973e08390734807b.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Longitude -14.41454085, latitude -7.92927635.",
+            "id": "osm:way:495090442:v2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 495090442 v2 (2021-12-17T09:29:47Z); original API data SHA-256 013b12891799397fee9b9a87aa7c6d851f54471e435424c9d1ea59ab18e78c42. One representative point calculated from the midpoint of the named feature’s WGS84 bounding box. The outline is omitted.",
+            "title": "Fort Hayes Heritage Museum, Ascension Island representative point",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/495090442/full"
+          }
+        ],
+        "source_uri": "https://ascension.gov.ac/wp-content/uploads/2019/07/AI-Whattodo-DL-proof-0207-1.pdf",
+        "title": "Fort Hayes Heritage Museum, Ascension Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ascension-entry-2026.html",
+          "sha256": "32d78ddf5dbc580b9b8a170c42353494016867f0570a8602309e80a58e2ce82c",
+          "uri": "https://www.ascension.gov.ac/updated-entry-visa-fees-for-2026"
+        },
+        {
+          "filename": "ascension-fort-hayes-conservation-plan.html.pdf",
+          "sha256": "69aa7d7259759be050997e6e5fca99eb502148239e0a772074a4f681a2aac584",
+          "uri": "https://www.ascension.gov.ac/wp-content/uploads/2024/10/Integrated-Control-Plan-for-Mexican-thorn-on-Ascension-Island.pdf"
+        },
+        {
+          "filename": "ascension-fort-hayes-museum-gov-exact-heritage.html",
+          "sha256": "3499a45156c77a2e27e0fef53e71bd3318ca5808293a42b1dfd5b18cdce39517",
+          "uri": "https://www.gov.uk/guidance/british-forces-overseas-falkland-islands-and-ascension-island"
+        },
+        {
+          "filename": "ascension-island-gov-museum-project-reopened.html",
+          "sha256": "a0830eed26dbe3bac4d87bae1a1cadec873506df59768c15e0c2bb673746b5b8",
+          "uri": "https://www.ascension.gov.ac/ascension-island-museum-reopens"
+        },
+        {
+          "filename": "ascension-island-museum-2026-heritage-society-webinar.html",
+          "sha256": "4eaf57833d8fa1728be5fbe5b524d4abe685397b972b8fc1be07f12273b2962e",
+          "uri": "https://www.tickettailor.com/events/friendsofthebritishoverseasterritories/2149234"
+        },
+        {
+          "filename": "ascension-island-museum-osm-changeset-115045083.osm",
+          "sha256": "91bf2a2eed061e7c9f36088f372f047779b6f3a62737ffcd64f1c8f9344b5d4b",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/115045083"
+        },
+        {
+          "filename": "ascension-island-museum-osm-changeset-48873333.osm",
+          "sha256": "37a3056f95a9c5d597d8851151e4992e21b6dfc70559371891914fd5511fddc3",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/48873333"
+        },
+        {
+          "filename": "ascension-island-museum-osm-way-495090442-full.osm",
+          "sha256": "013b12891799397fee9b9a87aa7c6d851f54471e435424c9d1ea59ab18e78c42",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/495090442/full"
+        },
+        {
+          "filename": "ascension-island-museum-osm-way-495090442-history.osm",
+          "sha256": "e333d46230500bfe312df19c9f0021481ec244f60bb5362e53fb3d8a1ffbb3d8",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/495090442/history"
+        },
+        {
+          "filename": "ascension-nasa-2017-georgetown-places.pdf",
+          "sha256": "6db3b1a74775c338e7d827c045f56affc431fdd8679d5de26907646cd9230e62",
+          "uri": "https://airbornescience.nasa.gov/sites/default/files/documents/ATom-3_DeployGuide_ASC_final.pdf"
+        },
+        {
+          "filename": "ascension-what-to-do.pdf",
+          "sha256": "c9d314e49cab6f4390b25a3f897fe839006e0f01e84a9d9aa9c40829275c7266",
+          "uri": "https://ascension.gov.ac/wp-content/uploads/2019/07/AI-Whattodo-DL-proof-0207-1.pdf"
+        },
+        {
+          "filename": "osmf-insubstantial-extraction-policy.html",
+          "sha256": "f74ff10ed73b7f07f8227c73cdec3d4ff03f949bdcd7cd7df7a0a819da8ab2f9",
+          "uri": "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Substantial_-_Guideline"
+        },
+        {
+          "filename": "osmf-licensing-attribution.html",
+          "sha256": "36a04c31a64e265db7c6848b5491a7423ac55cf05cdc8aad973e08390734807b",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The representative point lies within the named historic Anglican church building on Tristan da Cunha. It is separate from the local Catholic church, St Mary’s School and Ascension Island’s church of the same name.",
+        "point": [
+          -12.30987085,
+          -37.0684227
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/197708000/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the 1923 church interior point using the named map building, local government and church archival sources. Retained current landing permission and worship scope, distinct from the same-named Ascension church.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The historic Anglican church at Edinburgh of the Seven Seas was built by island residents and dedicated in 1923. Tristan da Cunha’s published visitor information welcomes visitors to worship at St Mary’s. Landing on the island requires permission.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Original site and documented visitor scope checked.",
+          "note": "The sources and representative point were checked for this supplement. No historical phase was assigned.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Tristan da Cunha Post Office",
+          "Tristan da Cunha Government and Tristan da Cunha Association",
+          "South Atlantic Environmental Research Institute and Tristan da Cunha Post and Tourism",
+          "OpenStreetMap Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The historic Anglican church at Edinburgh of the Seven Seas was built by island residents and dedicated in 1923. Tristan da Cunha’s published visitor information welcomes visitors to worship at St Mary’s. Landing on the island requires permission.",
+        "description_zh": "七海爱丁堡的历史圣公会教堂，由岛民兴建，1923年举行奉献仪式。特里斯坦-达库尼亚的访客说明欢迎游客参加圣玛丽教堂礼拜。登岛须获得许可。",
+        "details": "The historic Anglican church at Edinburgh of the Seven Seas was built by island residents and dedicated in 1923. Tristan da Cunha’s published visitor information welcomes visitors to worship at St Mary’s. Landing on the island requires permission.",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:tristan-st-marys-anglican-church",
+          "countries": [
+            "SH"
+          ],
+          "note": "Original site representative point with documented source geography.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The 2023 centenary account documents construction by the community and dedication of the surviving church in July 1923.",
+            "id": "auth:sh-public:tristan-st-marys-anglican-church:tristan-100th-mary.html",
+            "license": null,
+            "publisher": "Tristan da Cunha Post Office",
+            "revision": "Frozen original file 2026-11-29; SHA-256 064751f0175a937e12caa13c8e3771fd78fb5bdb022f8909d0619587a6d7b547.",
+            "title": "100th Anniversary of St Mary’s Church",
+            "uri": "https://shop.tristandc.com/blogs/news/100th-anniversary-of-st-mary-s-church"
+          }
+        },
+        "id": "auth:sh-public:tristan-st-marys-anglican-church",
+        "location_precision": null,
+        "names": [
+          "St Mary's, Edinburgh of the Seven Seas",
+          "Anglican Church of St Mary the Virgin",
+          "St Mary's Church, Tristan da Cunha",
+          "特里斯坦-达库尼亚圣玛丽圣公会教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -12.30987085,
+          -37.0684227
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The 2023 centenary account documents construction by the community and dedication of the surviving church in July 1923.",
+            "id": "auth:sh-public:tristan-st-marys-anglican-church:tristan-100th-mary.html",
+            "license": null,
+            "publisher": "Tristan da Cunha Post Office",
+            "revision": "Frozen original file 2026-11-29; SHA-256 064751f0175a937e12caa13c8e3771fd78fb5bdb022f8909d0619587a6d7b547.",
+            "title": "100th Anniversary of St Mary’s Church",
+            "uri": "https://shop.tristandc.com/blogs/news/100th-anniversary-of-st-mary-s-church"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government distinguishes the Anglican and Catholic church buildings and states that visitors are welcome to join their services.",
+            "id": "auth:sh-public:tristan-st-marys-anglican-church:tristan-mary-official-worship-public.html",
+            "license": null,
+            "publisher": "Tristan da Cunha Government and Tristan da Cunha Association",
+            "revision": "Frozen original file 2026-11-29; SHA-256 2bc8af6ebc7c11dd0a621e5c7e008792447bb6c9d72d27c799da4acdba36defd.",
+            "title": "Tristan da Cunha churches",
+            "uri": "https://www.tristandc.com/churches.php"
+          },
+          {
+            "accessed": "2026-11-28",
+            "excerpt": "The published visitor conditions require landing permission and name St Mary’s Church as a place for Sunday worship.",
+            "id": "auth:sh-public:tristan-st-marys-anglican-church:tristan-visitor-rules.html",
+            "license": null,
+            "publisher": "Tristan da Cunha Government and Tristan da Cunha Association",
+            "revision": "Frozen original file 2026-11-28; SHA-256 642eedf0e10ac7e7e80747626690fefc341b0f5a93ed56c72ecfad0222702fb3.",
+            "title": "Information for visitors to Tristan da Cunha",
+            "uri": "https://www.tristandc.com/visitsadmin.php"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The February 2026 contents include reporting on the named Anglican church, distinct from St Joseph’s Catholic Church.",
+            "id": "auth:sh-public:tristan-st-marys-anglican-church:tristan-anglican-newsletter-february-2026.html",
+            "license": null,
+            "publisher": "Tristan da Cunha Government and Tristan da Cunha Association",
+            "revision": "Frozen original file 2026-11-29; SHA-256 7891b73417f6542aa303cc97e954f4e303031390b3ed29996800466c83770b84.",
+            "title": "Tristan da Cunha Newsletter, February 2026",
+            "uri": "https://www.tristandc.com/assoc/newsletter-2026-02.php"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The map on PDF page 3 identifies the Protestant church southeast of the Catholic church, with the school separately mapped.",
+            "id": "auth:sh-public:tristan-st-marys-anglican-church:tristan-south-atlantic-institute-map.pdf",
+            "license": null,
+            "publisher": "South Atlantic Environmental Research Institute and Tristan da Cunha Post and Tourism",
+            "revision": "Frozen original file 2026-11-29; SHA-256 451cf4a5d4001252c473750c5814321dbf3c6f50dacc543ae0093aec3efd0a96.",
+            "title": "SAERI News, Edinburgh of the Seven Seas settlement map",
+            "uri": "https://www.south-atlantic-research.org/wp-content/uploads/2025/07/Mapping-lobster-biomass-and-the-utilities-services-on-Tristan-da-Cunha_QGIS-reaches-the-remotest-inhabited-island-of-the-world_14112016.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The OpenStreetMap Foundation publishes attribution and ODbL information for the coordinate data.",
+            "id": "auth:sh-public:tristan-st-marys-anglican-church:osmf-licensing-attribution.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Frozen original file 2026-11-29; SHA-256 36a04c31a64e265db7c6848b5491a7423ac55cf05cdc8aad973e08390734807b.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Longitude -12.30987085, latitude -37.0684227.",
+            "id": "osm:way:197708000:v11",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 197708000 v11 (2025-03-10T11:09:58Z); original API data SHA-256 9f001e42cc89befced314849b075ec83369c4fa78ed6b94bda103c2423ea18a9. One representative point calculated from the midpoint of the named feature’s WGS84 bounding box. The outline is omitted.",
+            "title": "St Mary’s Anglican Church, Tristan da Cunha representative point",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/197708000/full"
+          }
+        ],
+        "source_uri": "https://shop.tristandc.com/blogs/news/100th-anniversary-of-st-mary-s-church",
+        "title": "St Mary’s Anglican Church, Tristan da Cunha",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "osmf-insubstantial-extraction-policy.html",
+          "sha256": "f74ff10ed73b7f07f8227c73cdec3d4ff03f949bdcd7cd7df7a0a819da8ab2f9",
+          "uri": "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Substantial_-_Guideline"
+        },
+        {
+          "filename": "osmf-licensing-attribution.html",
+          "sha256": "36a04c31a64e265db7c6848b5491a7423ac55cf05cdc8aad973e08390734807b",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "tristan-100th-mary.html",
+          "sha256": "064751f0175a937e12caa13c8e3771fd78fb5bdb022f8909d0619587a6d7b547",
+          "uri": "https://shop.tristandc.com/blogs/news/100th-anniversary-of-st-mary-s-church"
+        },
+        {
+          "filename": "tristan-anglican-newsletter-february-2026.html",
+          "sha256": "7891b73417f6542aa303cc97e954f4e303031390b3ed29996800466c83770b84",
+          "uri": "https://www.tristandc.com/assoc/newsletter-2026-02.php"
+        },
+        {
+          "filename": "tristan-mary-official-worship-public.html",
+          "sha256": "2bc8af6ebc7c11dd0a621e5c7e008792447bb6c9d72d27c799da4acdba36defd",
+          "uri": "https://www.tristandc.com/churches.php"
+        },
+        {
+          "filename": "tristan-mary-osm-changeset-163437011.osm",
+          "sha256": "e6df22de8059c14fb7b3c0ae75bd764a7d927ab5e510eedd2067047c7769d44f",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/163437011"
+        },
+        {
+          "filename": "tristan-mary-osm-way-197708000-full.osm",
+          "sha256": "9f001e42cc89befced314849b075ec83369c4fa78ed6b94bda103c2423ea18a9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/197708000/full"
+        },
+        {
+          "filename": "tristan-mary-osm-way-197708000-history.osm",
+          "sha256": "488506990b00ee5f79c0367eb602cfd473de1146757a0212c2e0d92ee7ad19cf",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/197708000/history"
+        },
+        {
+          "filename": "tristan-south-atlantic-institute-map.pdf",
+          "sha256": "451cf4a5d4001252c473750c5814321dbf3c6f50dacc543ae0093aec3efd0a96",
+          "uri": "https://www.south-atlantic-research.org/wp-content/uploads/2025/07/Mapping-lobster-biomass-and-the-utilities-services-on-Tristan-da-Cunha_QGIS-reaches-the-remotest-inhabited-island-of-the-world_14112016.pdf"
+        },
+        {
+          "filename": "tristan-visitor-rules.html",
+          "sha256": "642eedf0e10ac7e7e80747626690fefc341b0f5a93ed56c72ecfad0222702fb3",
+          "uri": "https://www.tristandc.com/visitsadmin.php"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "One location fact from the official diocese’s named marker for San Paolo Apostolo at Via della Torre 3. It sits on the immediate public square approach beside the church, and represents the historical site as a whole. Indoor access follows the parish’s arrangements.",
+        "point": [
+          12.499664822826,
+          43.925537180121
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.diocesisanmarinomontefeltro.it/wd-annuario-enti/san-paolo-apostolo-in-faetano-rsm-301/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified statutory item c42, the original diocesan address and point, and the historical trail. The point is at the public square approach beside the church, not an exterior boundary or interior access claim.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "One location fact from the official diocese’s named marker for San Paolo Apostolo at Via della Torre 3. It sits on the immediate public square approach beside the church, and represents the historical site as a whole. Indoor access follows the parish’s arrangements.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, representative point and public scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Republic of San Marino, Great and General Council",
+          "Diocese of San Marino-Montefeltro",
+          "Progetto La Campana, Faetano heritage trail"
+        ],
+        "description": "San Paolo Apostolo is the protected historic parish church in Faetano. The local history trail distinguishes the visible building, which was built beside the earlier church, from the civic building on the same square.",
+        "description_zh": "法埃塔诺圣保禄宗徒教堂是圣马力诺文保名录中的历史礼拜建筑。地方历史步道区分现存教堂、早期礼拜建筑及广场旁的市政厅。教堂入内以堂区安排为准。",
+        "details": "法埃塔诺圣保禄宗徒教堂是圣马力诺文保名录中的历史礼拜建筑。地方历史步道区分现存教堂、早期礼拜建筑及广场旁的市政厅。教堂入内以堂区安排为准。",
+        "geography": {
+          "authority_id": "supplement:auth:sm-public:faetano-san-paolo",
+          "countries": [
+            "SM"
+          ],
+          "note": "Modern source territory for catalogue aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "Item c42 lists the Church of San Paolo Apostolo in Faetano.",
+            "id": "auth:sm-public:faetano-san-paolo:sm-public-heritage-147-2005.pdf",
+            "license": null,
+            "publisher": "Republic of San Marino, Great and General Council",
+            "revision": "Official Annex A register, article 6, item c42. Frozen on 2026-11-29, SHA-256 b6c0d7bfdeced9fb8e880d62cf556880faa4e75e94be57d50acdb667354d7a44.",
+            "title": "Law No. 147 of 28 October 2005, item c42",
+            "uri": "https://www.consigliograndeegenerale.sm/contents/instance18/files/document/23284leggi_6870.pdf"
+          }
+        },
+        "id": "auth:sm-public:faetano-san-paolo",
+        "location_precision": null,
+        "names": [
+          "Chiesa di San Paolo Apostolo a Faetano",
+          "San Paolo Apostolo in Faetano",
+          "法埃塔诺圣保禄宗徒教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          12.499664822826,
+          43.925537180121
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Item c42 lists the Church of San Paolo Apostolo in Faetano.",
+            "id": "auth:sm-public:faetano-san-paolo:sm-public-heritage-147-2005.pdf",
+            "license": null,
+            "publisher": "Republic of San Marino, Great and General Council",
+            "revision": "Official Annex A register, article 6, item c42. Frozen on 2026-11-29, SHA-256 b6c0d7bfdeced9fb8e880d62cf556880faa4e75e94be57d50acdb667354d7a44.",
+            "title": "Law No. 147 of 28 October 2005, item c42",
+            "uri": "https://www.consigliograndeegenerale.sm/contents/instance18/files/document/23284leggi_6870.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The diocesan directory identifies San Paolo Apostolo at Via della Torre 3.",
+            "id": "auth:sm-public:faetano-san-paolo:sm-faetano-diocese.html",
+            "license": null,
+            "publisher": "Diocese of San Marino-Montefeltro",
+            "revision": "Public parish directory and named map marker. Frozen on 2026-11-29, SHA-256 461dfbcc387b92fc66fda337d1b5f4853e9216b7c34304ba3d175d5cacd0d64c.",
+            "title": "San Paolo Apostolo in Faetano, parish directory",
+            "uri": "https://www.diocesisanmarinomontefeltro.it/wd-annuario-enti/san-paolo-apostolo-in-faetano-rsm-301/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Stop 9 explains the historic church and its relationship to the previous place of worship.",
+            "id": "auth:sm-public:faetano-san-paolo:sm-faetano-heritage-route.html",
+            "license": null,
+            "publisher": "Progetto La Campana, Faetano heritage trail",
+            "revision": "Municipally supported heritage trail, stop 9. Frozen on 2026-11-29, SHA-256 6be6e2e5b4193643348fbe32a18850fe19d5da495e565353432ca8b2e19a639b.",
+            "title": "Faetano heritage trail, Church of San Paolo Apostolo",
+            "uri": "https://progettolacampana.jimdofree.com/faetano-percorso-storico/9-chiesa-di-san-paolo-apostolo/"
+          }
+        ],
+        "source_uri": "https://www.consigliograndeegenerale.sm/contents/instance18/files/document/23284leggi_6870.pdf",
+        "title": "Church of San Paolo Apostolo, Faetano",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sm-public-heritage-147-2005.pdf",
+          "sha256": "b6c0d7bfdeced9fb8e880d62cf556880faa4e75e94be57d50acdb667354d7a44",
+          "uri": "https://www.consigliograndeegenerale.sm/contents/instance18/files/document/23284leggi_6870.pdf"
+        },
+        {
+          "filename": "sm-faetano-diocese.html",
+          "sha256": "461dfbcc387b92fc66fda337d1b5f4853e9216b7c34304ba3d175d5cacd0d64c",
+          "uri": "https://www.diocesisanmarinomontefeltro.it/wd-annuario-enti/san-paolo-apostolo-in-faetano-rsm-301/"
+        },
+        {
+          "filename": "sm-faetano-heritage-route.html",
+          "sha256": "6be6e2e5b4193643348fbe32a18850fe19d5da495e565353432ca8b2e19a639b",
+          "uri": "https://progettolacampana.jimdofree.com/faetano-percorso-storico/9-chiesa-di-san-paolo-apostolo/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "One location fact from the official diocese’s named marker for the active parish at Via Giovanni Guiduccio 50. The point falls inside the church footprint. Public access is governed by the parish. This church is distinct from the one dedicated to the same saint in Serravalle.",
+        "point": [
+          12.415737413064,
+          43.942893209841
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.diocesisanmarinomontefeltro.it/wd-annuario-enti/sant-andrea-apostolo-in-acquaviva-rsm-294/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified statutory item c38, the Diocese's own single original place pin and distinct geometry. Explicitly distinguished existing item c46 at Serravalle and the World Heritage capital precinct.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "One location fact from the official diocese’s named marker for the active parish at Via Giovanni Guiduccio 50. The point falls inside the church footprint. Public access is governed by the parish. This church is distinct from the one dedicated to the same saint in Serravalle.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, representative point and public scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Republic of San Marino, Great and General Council",
+          "Diocese of San Marino-Montefeltro"
+        ],
+        "description": "The protected historic parish church of Sant’Andrea at Acquaviva is documented separately from the church of the same dedication in Serravalle. It is listed by the Diocese of San Marino-Montefeltro and remains a place of worship.",
+        "description_zh": "阿夸维瓦圣安德肋教堂是圣马力诺文保名录中的历史教堂，与塞拉瓦莱的同名教堂是两处独立建筑。教区将此列为在用礼拜场所，具体开放以堂区安排为准。",
+        "details": "阿夸维瓦圣安德肋教堂是圣马力诺文保名录中的历史教堂，与塞拉瓦莱的同名教堂是两处独立建筑。教区将此列为在用礼拜场所，具体开放以堂区安排为准。",
+        "geography": {
+          "authority_id": "supplement:auth:sm-public:sant-andrea-acquaviva",
+          "countries": [
+            "SM"
+          ],
+          "note": "Modern source territory for catalogue aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "Item c38 lists the church of Sant’Andrea in Acquaviva.",
+            "id": "auth:sm-public:sant-andrea-acquaviva:sm-public-heritage-147-2005.pdf",
+            "license": null,
+            "publisher": "Republic of San Marino, Great and General Council",
+            "revision": "Official Annex A register, article 6, item c38. Frozen on 2026-11-29, SHA-256 b6c0d7bfdeced9fb8e880d62cf556880faa4e75e94be57d50acdb667354d7a44.",
+            "title": "Law No. 147 of 28 October 2005, item c38",
+            "uri": "https://www.consigliograndeegenerale.sm/contents/instance18/files/document/23284leggi_6870.pdf"
+          }
+        },
+        "id": "auth:sm-public:sant-andrea-acquaviva",
+        "location_precision": null,
+        "names": [
+          "Chiesa di Sant’Andrea ad Acquaviva",
+          "Sant’Andrea Apostolo in Acquaviva",
+          "阿夸维瓦圣安德肋教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          12.415737413064,
+          43.942893209841
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Item c38 lists the church of Sant’Andrea in Acquaviva.",
+            "id": "auth:sm-public:sant-andrea-acquaviva:sm-public-heritage-147-2005.pdf",
+            "license": null,
+            "publisher": "Republic of San Marino, Great and General Council",
+            "revision": "Official Annex A register, article 6, item c38. Frozen on 2026-11-29, SHA-256 b6c0d7bfdeced9fb8e880d62cf556880faa4e75e94be57d50acdb667354d7a44.",
+            "title": "Law No. 147 of 28 October 2005, item c38",
+            "uri": "https://www.consigliograndeegenerale.sm/contents/instance18/files/document/23284leggi_6870.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The diocesan directory lists the parish and church at Via Giovanni Guiduccio 50.",
+            "id": "auth:sm-public:sant-andrea-acquaviva:sm-acquaviva-diocese.html",
+            "license": null,
+            "publisher": "Diocese of San Marino-Montefeltro",
+            "revision": "Public parish directory and named map marker. Frozen on 2026-11-29, SHA-256 ac4c9703d690cda33d9f7fb743d68a4153034d14bef448859ea95c53412311c7.",
+            "title": "Sant’Andrea Apostolo in Acquaviva, parish directory",
+            "uri": "https://www.diocesisanmarinomontefeltro.it/wd-annuario-enti/sant-andrea-apostolo-in-acquaviva-rsm-294/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The diocesan parish profile identifies Sant’Andrea at Acquaviva independently of the Serravalle church.",
+            "id": "auth:sm-public:sant-andrea-acquaviva:sm-acquaviva-diocese-history.html",
+            "license": null,
+            "publisher": "Diocese of San Marino-Montefeltro",
+            "revision": "Official parish history page. Frozen on 2026-11-29, SHA-256 2c205f4068fcd3bc2a9a2f95213c9781e9accc6d974d674e05c0ed7993cb7718.",
+            "title": "Parish of Sant’Andrea Apostolo in Acquaviva",
+            "uri": "https://www.diocesisanmarinomontefeltro.it/parrocchia-santandrea-apostolo-in-acquaviva/"
+          }
+        ],
+        "source_uri": "https://www.consigliograndeegenerale.sm/contents/instance18/files/document/23284leggi_6870.pdf",
+        "title": "Church of Sant’Andrea Apostolo, Acquaviva",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sm-public-heritage-147-2005.pdf",
+          "sha256": "b6c0d7bfdeced9fb8e880d62cf556880faa4e75e94be57d50acdb667354d7a44",
+          "uri": "https://www.consigliograndeegenerale.sm/contents/instance18/files/document/23284leggi_6870.pdf"
+        },
+        {
+          "filename": "sm-acquaviva-diocese.html",
+          "sha256": "ac4c9703d690cda33d9f7fb743d68a4153034d14bef448859ea95c53412311c7",
+          "uri": "https://www.diocesisanmarinomontefeltro.it/wd-annuario-enti/sant-andrea-apostolo-in-acquaviva-rsm-294/"
+        },
+        {
+          "filename": "sm-acquaviva-diocese-history.html",
+          "sha256": "2c205f4068fcd3bc2a9a2f95213c9781e9accc6d974d674e05c0ed7993cb7718",
+          "uri": "https://www.diocesisanmarinomontefeltro.it/parrocchia-santandrea-apostolo-in-acquaviva/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The public GeoNames location represents the named village on Vao as a whole. It does not identify a particular historic house or an excavation unit.",
+        "point": [
+          -172.51591,
+          -8.54212
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/7522183/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the original archaeology and regional community evidence to the village-scale native GeoNames point within Atafu's Vao settlement island. Current government access requires the village's approval and an entry permit.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "On Vao, the reef islet occupied by Atafu village, archaeological fieldwork documents earlier human settlement. Atafu community histories record the origins of the village. This archival record represents the named village landscape at neighbourhood scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Site identity, named settlement area and access scope checked.",
+          "note": "No independently reviewed dated phase was assigned in this point-only batch.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "ANU Press, Rintaro Ono and David J. Addison",
+          "Government of Tokelau",
+          "Atafu Tokelau Community Group (Matauala)",
+          "GeoNames contributors"
+        ],
+        "description": "On Vao, the reef islet occupied by Atafu village, archaeological fieldwork documents earlier human settlement. Atafu community histories record the origins of the village. This archival record represents the named village landscape at neighbourhood scale.",
+        "description_zh": "托克劳阿塔富村落所在的瓦奥小岛保留了早期人类定居的考古证据，阿塔富社区也记录了村落起源的口述传统。代表点用于查询村落尺度的历史景观。",
+        "details": "点位仅为村落代表点。当前托克劳政府公布的外国访客入境流程需要相关村落同意和入境许可。",
+        "geography": {
+          "authority_id": "supplement:auth:tk-public:geonames-7522183",
+          "countries": [
+            "TK"
+          ],
+          "note": "Verified modern source location for catalogue grouping.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The government identifies Atafu’s single inhabited village as occupying part of one motu.",
+            "id": "auth:tk-public:geonames-7522183:tk-atafu-modern-gov-culture.html",
+            "license": null,
+            "publisher": "Government of Tokelau",
+            "revision": "Frozen source 2026-11-29; SHA-256 f9a1193738a918528f63bd0b3e1b65e1ca4362e69f2f301c537b08efede45641.",
+            "title": "Culture, geography of Atafu village",
+            "uri": "https://www.tokelau.org.nz/About%2BUs/Culture.html"
+          }
+        },
+        "id": "auth:tk-public:geonames-7522183",
+        "location_precision": null,
+        "names": [
+          "阿塔富村落考古景观",
+          "瓦奥小岛阿塔富村落",
+          "Atafu Village",
+          "Atafu settlement landscape on Vao"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -172.51591,
+          -8.54212
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The field authors document early occupation on the same reef islet now occupied by the village.",
+            "id": "auth:tk-public:geonames-7522183:tk-atafu-anu-field-original.html",
+            "license": null,
+            "publisher": "ANU Press, Rintaro Ono and David J. Addison",
+            "revision": "Frozen source 2026-11-29; SHA-256 19fed3405bb31438d1ca1e88e356e623271615217a9471cecf72836123d5e613.",
+            "title": "Historical Ecology and 600 Years of Fish Use on Atafu Atoll, Tokelau",
+            "uri": "https://press-files.anu.edu.au/downloads/press/p260281/html/ch03.xhtml?page=6&referer="
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government identifies Atafu’s single inhabited village as occupying part of one motu.",
+            "id": "auth:tk-public:geonames-7522183:tk-atafu-modern-gov-culture.html",
+            "license": null,
+            "publisher": "Government of Tokelau",
+            "revision": "Frozen source 2026-11-29; SHA-256 f9a1193738a918528f63bd0b3e1b65e1ca4362e69f2f301c537b08efede45641.",
+            "title": "Culture, geography of Atafu village",
+            "uri": "https://www.tokelau.org.nz/About%2BUs/Culture.html"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The Atafu community organisation records the village’s origins and the Tokelauan oral traditions.",
+            "id": "auth:tk-public:geonames-7522183:tk-atafu-matauala-historical.html",
+            "license": null,
+            "publisher": "Atafu Tokelau Community Group (Matauala)",
+            "revision": "Frozen source 2026-11-29; SHA-256 ba17a31b29a6b9bc1f542714d9ef8cdd31732258cdc264663830af08a5a2d8ff.",
+            "title": "History, Atafu community origins",
+            "uri": "https://www.matauala.org.nz/history"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Tokelau’s government describes permit processing and prior village approval for foreign visitors.",
+            "id": "auth:tk-public:geonames-7522183:tk-atafu-current-permits.html",
+            "license": null,
+            "publisher": "Government of Tokelau",
+            "revision": "Frozen source 2026-11-29; SHA-256 6ede3a529e8e1250b5362f88d32ea8a2bf8fb5fa47f5fa334e735e9d8006f4f5.",
+            "title": "Permit Services",
+            "uri": "https://www.tokelau.org.nz/Tokelau%2BGovernment/Government%2BDepartments/BDM%2BCertificates.html"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Longitude -172.51591, latitude -8.54212.",
+            "id": "geonames:7522183",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames contributors",
+            "revision": "GeoNames 7522183, P.PPLA; revision 2026-04-14; original RDF SHA-256 74c775df88dd4c625e9fe0552f23a74862cafdc9ba33028ea065b3e0ba54c953.",
+            "title": "Atafu village representative point",
+            "uri": "https://sws.geonames.org/7522183/about.rdf"
+          }
+        ],
+        "source_uri": "https://press-files.anu.edu.au/downloads/press/p260281/html/ch03.xhtml?page=6&referer=",
+        "title": "Atafu Village archaeological landscape, Vao",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tk-atafu-anu-field-original.html",
+          "sha256": "19fed3405bb31438d1ca1e88e356e623271615217a9471cecf72836123d5e613",
+          "uri": "https://press-files.anu.edu.au/downloads/press/p260281/html/ch03.xhtml?page=6&referer="
+        },
+        {
+          "filename": "tk-atafu-modern-gov-culture.html",
+          "sha256": "f9a1193738a918528f63bd0b3e1b65e1ca4362e69f2f301c537b08efede45641",
+          "uri": "https://www.tokelau.org.nz/About%2BUs/Culture.html"
+        },
+        {
+          "filename": "tk-atafu-matauala-historical.html",
+          "sha256": "ba17a31b29a6b9bc1f542714d9ef8cdd31732258cdc264663830af08a5a2d8ff",
+          "uri": "https://www.matauala.org.nz/history"
+        },
+        {
+          "filename": "tk-atafu-current-permits.html",
+          "sha256": "6ede3a529e8e1250b5362f88d32ea8a2bf8fb5fa47f5fa334e735e9d8006f4f5",
+          "uri": "https://www.tokelau.org.nz/Tokelau%2BGovernment/Government%2BDepartments/BDM%2BCertificates.html"
+        },
+        {
+          "filename": "tk-atafu-named-village-gn.rdf",
+          "sha256": "74c775df88dd4c625e9fe0552f23a74862cafdc9ba33028ea065b3e0ba54c953",
+          "uri": "https://sws.geonames.org/7522183/about.rdf"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Add verified historically documented shore and village locations, independently identifiable protected parish sites and heritage properties in sparse island and microstate sources. Document place scope and ongoing restrictions."
+}
