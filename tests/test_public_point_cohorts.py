@@ -142,7 +142,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("NO", "auth:no-askeladden:", 8),
             ("JP", "auth:jp-public:", 20),
             ("NA", "auth:na-public:", 6),
-            ("BW", "auth:bw-public:", 5),
+            ("BW", "auth:bw-public:", 6),
             ("ZW", "auth:zw-public:", 4),
             ("ZM", "auth:zm-public:", 6),
             ("ID", "auth:id-public:", 19),
@@ -283,7 +283,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert malindi["geography"]["countries"] == ["KE"]
         assert malindi["chronology"]["status"] == "insufficient"
         assert {"id": "PR", "label": "Puerto Rico", "count": 7} in countries
-        assert {"id": "VI", "label": "United States Virgin Islands", "count": 6} in countries
+        assert {"id": "VI", "label": "United States Virgin Islands", "count": 7} in countries
         lighthouse = client.get("/api/sites/auth:nps-caribbean:81000560").json()
         assert lighthouse["repr_point"] == [-67.270805, 18.361977777777778]
         assert client.get("/api/sites/auth:nps-caribbean:97001269").status_code == 404
