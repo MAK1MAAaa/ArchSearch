@@ -1138,8 +1138,8 @@ SPARSE_PACIFIC_HISTORIC_PLACES = NamedPlaceCohort(
     "sparse-pacific-historic-places-v1",
     "global-v24",
     "sparse_pacific_historic_places",
-    "425eeaebc26463f96221062aa0643b70fb71661e576a1854dde978f276673ff0",
-    "d82cd356d4c63ec18938dafa7ccdad6137299d52e498ffdb4359f0774cbf03a3",
+    "b4b2a7f0bf12393edab9edcad32f22953d60abf308c61c590a80c0eae09661d1",
+    "42f62191ad61a18d4a167e64359a91ca56478673128e72bb40fab288ac495a40",
 )
 
 
@@ -1147,7 +1147,7 @@ SPARSE_PUBLIC_ARCHAEOLOGICAL_LANDSCAPES = NamedPlaceCohort(
     "sparse-public-archaeological-landscapes-v1",
     "global-v24",
     "sparse_public_archaeological_landscapes",
-    "b072e584f74268088eb0abc0ccb088e3235b0b25284c57c5f16a0d77cba58280",
+    "e46d6d94d7eab42b5eb46ba02e38894aebfe59e99ac1ad062c71596cca79073d",
     "42371e07ae00358a628f7317d2ec442cbfe970b5329aa1120cec375010e6195e",
 )
 
@@ -1156,7 +1156,7 @@ SPARSE_PUBLIC_ISLAND_HERITAGE = NamedPlaceCohort(
     "sparse-public-island-heritage-v1",
     "global-v24",
     "sparse_public_island_heritage",
-    "e31c21ff869efcecd9aa59c4e89f1a0e0c4177fa700b94104d36b60b2c2a4531",
+    "97cd55dc10aa397c8bcd3ef21ccf0962cc6cc7a9b93aa15b0c7fc999027eae26",
     "134f54f7bc33c6e1a905618cdc1d80cc8881db08f7655aa4e9b22c771429b531",
 )
 
@@ -1165,7 +1165,7 @@ SPARSE_SAHARAN_SOUTH_ATLANTIC_HERITAGE = NamedPlaceCohort(
     "sparse-saharan-south-atlantic-heritage-v1",
     "global-v24",
     "sparse_saharan_south_atlantic_heritage",
-    "66ed90e0dc292ff9e8c50e8ba53d883a7338504aa367cf6e219eed0f40f238f6",
+    "4d132bb090452fa75805a4fac78bfaf8bc7b813133c858e7143606e26ba8cc33",
     "9cfa8c9888f6bc5f240db6d025ba3316127323861a1eea792e0519d7a446c9a3",
 )
 
@@ -1174,8 +1174,8 @@ SPARSE_PACIFIC_PUBLIC_LANDSCAPES = NamedPlaceCohort(
     "sparse-pacific-public-landscapes-v1",
     "global-v24",
     "sparse_pacific_public_landscapes",
-    "76ec511e99cd87842385bed49cff0022cfe722dcf912876b40135e47770a41c2",
-    "ab66c87389810366d9247156b3f24ef5b3be3919ef5d74c6da0e8478767b7360",
+    "9bb9e31920574106c0f93ccba2abc4936aaad3e683f43356f65e7e5ee0da7967",
+    "3aafa080b30545c893b2b6b89a72e94ed9a19b9cf111b310df47a14535bbaecf",
 )
 
 
@@ -1183,7 +1183,7 @@ SPARSE_ARABIAN_ZAMBIAN_HERITAGE = NamedPlaceCohort(
     "sparse-arabian-zambian-heritage-v1",
     "global-v24",
     "sparse_arabian_zambian_heritage",
-    "81356b7cbbec7192cf9edd26b3054fb4783052f58c0caeee82ced1c5d6bc748a",
+    "5637e6d40704c23c15a27e2ba972cc138882fb26e2e65da46b359ca8233b9503",
     "ed077662133ec99d2ac561b39dbb41717247f12444ca8403ad3a9719e8d4aec3",
 )
 
@@ -1192,7 +1192,7 @@ SPARSE_INDIAN_PACIFIC_ISLAND_REGISTERS = NamedPlaceCohort(
     "sparse-indian-pacific-island-registers-v1",
     "global-v24",
     "sparse_indian_pacific_island_registers",
-    "056bf5d05cbbd0f3add402e58c8b09a074ce40d7d37f7db399b6c24617321933",
+    "3e87417f9a2a34ae79d85e7e988d60b228094f892aa0b1de062b2a52fc0bfc7c",
     "42279209fa74b5074155b0e55ad6f31010bf3570e9d0f5bae11065c7a9fa2c13",
 )
 
@@ -1201,7 +1201,7 @@ SPARSE_CARIBBEAN_ISLAND_PUBLIC_HERITAGE = NamedPlaceCohort(
     "sparse-caribbean-island-public-heritage-v1",
     "global-v24",
     "sparse_caribbean_island_public_heritage",
-    "9c37938a45266701ef09623cb067594d94176e93e8b625713be3760b2b26325c",
+    "f8147a640eedd86b26735e2c7d4f36f7b96773d2b42572ae186216423743be4f",
     "e4431bf477f08dea24c5f389515201a92942759afb9402b3e6bad87e89bee94d",
 )
 
@@ -1210,7 +1210,7 @@ SPARSE_AFRICAN_HEARD_HERITAGE = NamedPlaceCohort(
     "sparse-african-heard-heritage-v1",
     "global-v24",
     "sparse_african_heard_heritage",
-    "c97028cdae53eb96364ca8ab6e91ba1771b7ae9ca2e49c54fcf566289420e48d",
+    "22c8f75e5250d5f9ac8e6877bae1bd7f66d0dbc10cd9a718ac853516210df8ee",
     "34a70dda20c5642b985bc60f81b7349b9172d027c72c169282d2307c23346514",
 )
 
@@ -1219,8 +1219,8 @@ SPARSE_PUBLIC_INSTITUTIONAL_SITE_REGISTERS = NamedPlaceCohort(
     "sparse-public-institutional-site-registers-v1",
     "global-v24",
     "sparse_public_institutional_site_registers",
-    "1a82e80209e4c1c2cbe2915a8776ef6f5f4ba8e927c853df626f71d09fd4a310",
-    "6a46ceda1390cfbc660735ef92bf9288c7c086b08bbf24d7dd4871c3b373b68a",
+    "9e64cf7ebb50a41a500229d8707aea3235783655432dce3009ab19a807b13f9c",
+    "541729955672e48d4fef87016bd5f62269bd25196552023fb07ce0459e390efe",
 )
 
 
@@ -1228,7 +1228,7 @@ SPARSE_ATLANTIC_EUROPE_PUBLIC_REGISTERS = NamedPlaceCohort(
     "sparse-atlantic-europe-public-registers-v1",
     "global-v24",
     "sparse_atlantic_europe_public_registers",
-    "966d8094862e6079bcee0fc822ead746fce0c142e997bbaf9a4353f9cd898a55",
+    "b57678fe3cf497be530324113e237bc415aefcb9d0e6638d4eda147c9a7f0493",
     "d52b86bacdbb1e3b9b83519efcd9bab98fd78dfaacad6cc5fec875d70576353c",
 )
 
@@ -1237,7 +1237,7 @@ SPARSE_ISLAND_HISTORIC_REGISTERS = NamedPlaceCohort(
     "sparse-island-historic-registers-v1",
     "global-v24",
     "sparse_island_historic_registers",
-    "8aa50ce1c39235c3667d6545273037b012066f6e8c4336f1744b3d8afd736a8a",
+    "06f7ca658312a8e94e33a3652cff38f92d81629881544e6af1957bf1b5e0c728",
     "0b13317bc34211aea7df73d6071eff5d8701b1d4e5554e1f7fdfd195cc741a4b",
 )
 
@@ -1246,7 +1246,7 @@ SPARSE_AFRICAN_CENTRAL_EURASIAN_REGISTERS = NamedPlaceCohort(
     "sparse-african-central-eurasian-registers-v1",
     "global-v24",
     "sparse_african_central_eurasian_registers",
-    "50686e1e9778a0c57c8da309923bcaa89537fc8b06606ed6da86c762095a22b5",
+    "2b948717098f3bd2e71666c83a7e71f5b1ab3da0b5cfd32f3a7b09c9c4ddbcf6",
     "8afc177175a30b423082c43d26a11beeadf26635c91536716e8f33b52da95308",
 )
 
@@ -1255,7 +1255,7 @@ SPARSE_ISLAND_MEDITERRANEAN_HERITAGE = NamedPlaceCohort(
     "sparse-island-mediterranean-heritage-v1",
     "global-v24",
     "sparse_island_mediterranean_heritage",
-    "0faf27eeaa0f3f28a28ab8c79e8e224ce7a0bf41dbe86615525d595984fe476e",
+    "7854ff1506dc723b4a53f5cf711ac76d63e66b148aee41b7997c4f50c2015660",
     "f256fa016a9d085b05c1279c1b58c11fec6a6387d5447b0bc9543e8a06ab2f7b",
 )
 
@@ -1264,7 +1264,7 @@ SPARSE_AFRICAN_PUBLIC_INVENTORIES = NamedPlaceCohort(
     "sparse-african-public-inventories-v1",
     "global-v24",
     "sparse_african_public_inventories",
-    "f9c1d9c2f7e660a78e32e1eca2b788c4c9061ff67c264c458baf40b9ace26463",
+    "a8bc89c9c557ffc3bfc59a78254b79c5cb6e548e4ace194b07be4142f56fb8cc",
     "6f8b3f8b5476d70b4ae76b6a3c1b1812231331d13071bb1b641fafc4c76a987c",
 )
 
@@ -1273,7 +1273,7 @@ SPARSE_GLOBAL_PUBLIC_LANDMARKS = NamedPlaceCohort(
     "sparse-global-public-landmarks-v1",
     "global-v24",
     "sparse_global_public_landmarks",
-    "d5f025e1ebbd095c17ff3a4cf4655ac190b71bc82cd627684d89a9a2a10a925b",
+    "833636af2d4eeac35f05854c29b9880d04990444c336501a2bc5165d5f46a4af",
     "8c12e93120624739d1d03fa9f3ce0c9d17063c34c41a34429a6449972e82f7a7",
 )
 
@@ -1282,7 +1282,7 @@ SPARSE_COASTAL_CIVIC_HERITAGE = NamedPlaceCohort(
     "sparse-coastal-civic-heritage-v1",
     "global-v24",
     "sparse_coastal_civic_heritage",
-    "0f204498861f15af3cc87362f6e094535e139892fc8d7ad13ef568550368d1d0",
+    "7fd7f09ddf0b5574bc43b4bea991b1b8fc2e600bdacc121407563165358cdbdc",
     "0e696d51c4ff145d687716d9d11c94f761d11e22848543fbbb09a8578f2e8928",
 )
 
@@ -1291,7 +1291,7 @@ SPARSE_HISTORIC_CULTURAL_FACILITIES = NamedPlaceCohort(
     "sparse-historic-cultural-facilities-v1",
     "global-v24",
     "sparse_historic_cultural_facilities",
-    "31c78a420d60856068cb62228617e2f3961eb7898a67604f7f75f432f2b5675c",
+    "a8eca05820c37619ef92f0e8da0b84a9184551c909ec88ab1a01c81725d10b22",
     "6da841359c2e7519eb3c4da6021b9b2a551a2e184669e385232b5594c92152b2",
 )
 
@@ -1300,7 +1300,7 @@ SPARSE_PUBLIC_MUSEUMS_AND_ARCHAEOLOGY = NamedPlaceCohort(
     "sparse-public-museums-and-archaeology-v1",
     "global-v24",
     "sparse_public_museums_and_archaeology",
-    "fa35a431c1a78f7f74211bcec3bc3e529735395344af67658480d771b53e024a",
+    "2138c6c969b77a26dd867ad198393dc17d0de26423760ea0462c397ef13460d7",
     "29f567517495a086cdddb1c2aa00075b885bf2ea860190983bf0b11b4baa041b",
 )
 
@@ -1309,7 +1309,7 @@ SPARSE_CIVIC_MONUMENTS_AND_PUBLIC_HERITAGE = NamedPlaceCohort(
     "sparse-civic-monuments-and-public-heritage-v1",
     "global-v24",
     "sparse_civic_monuments_and_public_heritage",
-    "cc0267d723b265c87ca889e393caff052951a2a213bd20b0b50fb58166fe019a",
+    "43c4e833a25e4e133a616736269cf04fbd46e3118fd84dbf00b0ef2728175ee6",
     "b3ffc226cfa42cb04f30002c18cd8460d1f082636e4cd1091bee06a8fcd62d89",
 )
 
