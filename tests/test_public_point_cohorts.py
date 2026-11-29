@@ -162,7 +162,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("MK", "auth:mk-public:", 6),
             ("OM", "auth:om-public:", 6),
             ("BH", "auth:bh-public:", 4),
-            ("QA", "auth:qa-public:", 6),
+            ("QA", "auth:qa-public:", 8),
             ("GE", "auth:ge-public:", 10),
             ("AM", "auth:am-public:", 10),
             ("LT", "auth:lt-kvr:", 12),
