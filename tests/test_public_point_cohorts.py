@@ -101,8 +101,8 @@ def test_public_point_search_catalogue_and_provenance(
             ("PE", "auth:pe-mincul:", 9),
             ("IN", "auth:in-public:", 51),
             ("LK", "auth:lk-public:", 6),
-            ("BD", "auth:bd-public:", 6),
-            ("NP", "auth:np-public:", 6),
+            ("BD", "auth:bd-public:", 9),
+            ("NP", "auth:np-public:", 9),
             ("PK", "auth:pk-public:", 5),
             ("CR", "auth:public-americas:cr-", 4),
             ("PA", "auth:public-americas:pa-", 1),
@@ -146,7 +146,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("ZW", "auth:zw-public:", 6),
             ("ZM", "auth:zm-public:", 8),
             ("ID", "auth:id-public:", 19),
-            ("KG", "auth:kg-public:", 6),
+            ("KG", "auth:kg-public:", 8),
             ("TJ", "auth:tj-public:", 5),
             ("GB", "auth:gb-dfc-hed:", 60),
             ("SN", "auth:sn-public:", 8),
@@ -196,7 +196,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("SL", "auth:sl-public:", 7),
             ("LR", "auth:lr-public:", 7),
             ("GM", "auth:gm-public:", 7),
-            ("MR", "auth:mr-public:", 7),
+            ("MR", "auth:mr-public:", 8),
             ("ML", "auth:ml-public:", 4),
             ("MU", "auth:mu-public:", 11),
             ("SC", "auth:sc-public:", 9),
@@ -209,7 +209,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("US", "auth:us-southwest:", 14),
             ("AZ", "auth:az-public:", 5),
             ("AW", "auth:aw-public:", 8),
-            ("CW", "auth:cw-public:", 8),
+            ("CW", "auth:cw-public:", 9),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
             ("FO", "auth:fo-public:", 9),
@@ -244,7 +244,7 @@ def test_public_point_search_catalogue_and_provenance(
             for source in elizabeth_farm["source_refs"]
         )
         assert {"id": "AW", "label": "Aruba", "count": 8} in countries
-        assert {"id": "CW", "label": "Curaçao", "count": 8} in countries
+        assert {"id": "CW", "label": "Curaçao", "count": 9} in countries
         bushiribana = client.get("/api/sites/auth:aw-public:geonames-10280574").json()
         assert bushiribana["repr_point"] == [-69.97677, 12.55355]
         assert any(
