@@ -1,0 +1,2668 @@
+{
+  "base_count": 6269,
+  "base_ids_sha256": "41c4d7634422a8c05e1a3cc39e12c27c251f65d2e2c50fc15291ea53b81c605d",
+  "base_sites_sha256": "93788cab2b5600ec92c66a7cc2789513a550f98bccd3c9528219e3c3b06b55e4",
+  "cohort_version": "sparse-coastal-civic-heritage-v1",
+  "corpus_version": "global-v24",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior representative point of the named old Casa de la Vall building outline, which the national museum identifies separately from the neighbouring modern parliamentary building.",
+        "point": [
+          1.52051,
+          42.50661
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/512803160/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently read institutional and original maps or archives, visually checked the municipality map, compared pinned location or geometry with original public positioning and distinct neighbours, and verified exact source hashes and uniqueness.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Interior representative point of the named old Casa de la Vall building outline, which the national museum identifies separately from the neighbouring modern parliamentary building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Govern d’Andorra / Museus d’Andorra",
+          "Consell General d’Andorra / Casa de la Vall",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Casa de la Vall was the historic seat of Andorra’s General Council. Its entrance shield bears the date 1580. The national museum service records its parliamentary use from 1702 until the new chamber opened in 2011.",
+        "description_zh": "山谷之家是安道尔总委员会旧址。入口徽章刻有1580年。安道尔国家博物馆服务部门记录了该楼自1702年起作为议会所在地，直至2011年新议会大楼启用。",
+        "details": "山谷之家是安道尔总委员会旧址。入口徽章刻有1580年。安道尔国家博物馆服务部门记录了该楼自1702年起作为议会所在地，直至2011年新议会大楼启用。",
+        "geography": {
+          "authority_id": "supplement:auth:ad-public:casa-de-la-vall-old-parliament",
+          "countries": [
+            "AD"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historical parliament building and describes its parliamentary use from 1702 until 2011.",
+            "id": "auth:ad-public:casa-de-la-vall-old-parliament:ad-casa-de-la-vall-museus.html",
+            "license": null,
+            "publisher": "Govern d’Andorra / Museus d’Andorra",
+            "revision": "Government public monument profile Original SHA-256 ca1709270b32a6035d0d4090336b4b9e33d32358033c8b414afa4ee656f84e93.",
+            "title": "Casa de la Vall",
+            "uri": "https://museus.ad/ca/monuments/casa-de-la-vall2"
+          }
+        },
+        "id": "auth:ad-public:casa-de-la-vall-old-parliament",
+        "location_precision": null,
+        "names": [
+          "Casa de la Vall Historic Parliament House, Andorra la Vella",
+          "安道尔城山谷之家旧议会大厦",
+          "安道尔卡萨德拉瓦尔",
+          "Casa de la Vall",
+          "Casa del Valle",
+          "Old General Council House"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          1.52051,
+          42.50661
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historical parliament building and describes its parliamentary use from 1702 until 2011.",
+            "id": "auth:ad-public:casa-de-la-vall-old-parliament:ad-casa-de-la-vall-museus.html",
+            "license": null,
+            "publisher": "Govern d’Andorra / Museus d’Andorra",
+            "revision": "Government public monument profile Original SHA-256 ca1709270b32a6035d0d4090336b4b9e33d32358033c8b414afa4ee656f84e93.",
+            "title": "Casa de la Vall",
+            "uri": "https://museus.ad/ca/monuments/casa-de-la-vall2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the date 1580 on the entrance shield and the historical building’s subsequent institutional use.",
+            "id": "auth:ad-public:casa-de-la-vall-old-parliament:ad-casa-de-la-vall-archive.html",
+            "license": null,
+            "publisher": "Consell General d’Andorra / Casa de la Vall",
+            "revision": "Public archival history of the General Council building Original SHA-256 d76058d452adc2c20293e2ab7b59a4f7e17761a9080e06a909020305ef435ed7.",
+            "title": "Una casa amb història",
+            "uri": "https://www.casadelavall.ad/ca/una-casa-amb-historia"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the named footprint from which the rounded representative point was derived.",
+            "id": "auth:ad-public:casa-de-la-vall-old-parliament:ad-casa-de-la-vall-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 512803160 v6 with complete vertices Original SHA-256 29bffe1f6d04f1155c560fd4b358b97a25304b36084d8097f000fa1d39ef1e6c.",
+            "title": "Casa de la Vall historic public monument outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/512803160/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named historic building and ordered exterior points.",
+            "id": "auth:ad-public:casa-de-la-vall-old-parliament:ad-casa-de-la-vall-v6.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 512803160 v6 Original SHA-256 85ab61afe003b7662bbaffc77ae3efc20e446c745142395a09b066c1c6998456.",
+            "title": "Casa de la Vall fixed outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/512803160/6"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:ad-public:casa-de-la-vall-old-parliament:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://museus.ad/ca/monuments/casa-de-la-vall2",
+        "title": "Casa de la Vall Historic Parliament House, Andorra la Vella",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ad-casa-de-la-vall-museus.html",
+          "sha256": "ca1709270b32a6035d0d4090336b4b9e33d32358033c8b414afa4ee656f84e93",
+          "uri": "https://museus.ad/ca/monuments/casa-de-la-vall2"
+        },
+        {
+          "filename": "ad-casa-de-la-vall-archive.html",
+          "sha256": "d76058d452adc2c20293e2ab7b59a4f7e17761a9080e06a909020305ef435ed7",
+          "uri": "https://www.casadelavall.ad/ca/una-casa-amb-historia"
+        },
+        {
+          "filename": "ad-casa-de-la-vall-full.xml",
+          "sha256": "29bffe1f6d04f1155c560fd4b358b97a25304b36084d8097f000fa1d39ef1e6c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/512803160/full"
+        },
+        {
+          "filename": "ad-casa-de-la-vall-v6.xml",
+          "sha256": "85ab61afe003b7662bbaffc77ae3efc20e446c745142395a09b066c1c6998456",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/512803160/6"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded named public Hermas open-air attraction marker. The municipal visitor map marks the named farmstead as item 2 in Enklinge.",
+        "point": [
+          20.7676,
+          60.3406
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4983457665/2",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently read institutional and original maps or archives, visually checked the municipality map, compared pinned location or geometry with original public positioning and distinct neighbours, and verified exact source hashes and uniqueness.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded named public Hermas open-air attraction marker. The municipal visitor map marks the named farmstead as item 2 in Enklinge.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ålands museum",
+          "Kumlinge kommun",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Åland Museum identifies Hermas as an old archipelago fishing and farming homestead at Enklinge, Kumlinge. It preserves nineteen structures whose traditions trace back to the first half of the sixteenth century.",
+        "description_zh": "奥兰博物馆将赫尔马斯认定为库姆灵厄恩克林格岛的传统渔农庄。农庄保存十九座建筑，所体现的群岛建筑传统可追溯至16世纪前半叶。",
+        "details": "奥兰博物馆将赫尔马斯认定为库姆灵厄恩克林格岛的传统渔农庄。农庄保存十九座建筑，所体现的群岛建筑传统可追溯至16世纪前半叶。",
+        "geography": {
+          "authority_id": "supplement:auth:ax-public:enklinge-hermas-historic-fishing-farmstead",
+          "countries": [
+            "AX"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the fishing homestead and the architectural tradition represented by its surviving buildings.",
+            "id": "auth:ax-public:enklinge-hermas-historic-fishing-farmstead:ax-hermas-museum-2024.pdf",
+            "license": null,
+            "publisher": "Ålands museum",
+            "revision": "Museer på Åland 2024, section 6, PDF page 8 Original SHA-256 dc9cc040b42b9bcae35f763b0167b14903df617c75117aefc15391107cb464df.",
+            "title": "Museigården Hermas",
+            "uri": "https://www.museum.ax/sites/default/files/attachments/page/24-0039%20Museer%20pa%CC%8A%20A%CC%8Aland_sve.pdf#page=8"
+          }
+        },
+        "id": "auth:ax-public:enklinge-hermas-historic-fishing-farmstead",
+        "location_precision": null,
+        "names": [
+          "Hermas Historic Fishing Farmstead, Enklinge",
+          "奥兰恩克林格赫尔马斯历史渔农庄",
+          "赫尔马斯农庄博物馆",
+          "Museigården Hermas",
+          "Hermas Homestead Museum",
+          "Hermas Museigård"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          20.7676,
+          60.3406
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the fishing homestead and the architectural tradition represented by its surviving buildings.",
+            "id": "auth:ax-public:enklinge-hermas-historic-fishing-farmstead:ax-hermas-museum-2024.pdf",
+            "license": null,
+            "publisher": "Ålands museum",
+            "revision": "Museer på Åland 2024, section 6, PDF page 8 Original SHA-256 dc9cc040b42b9bcae35f763b0167b14903df617c75117aefc15391107cb464df.",
+            "title": "Museigården Hermas",
+            "uri": "https://www.museum.ax/sites/default/files/attachments/page/24-0039%20Museer%20pa%CC%8A%20A%CC%8Aland_sve.pdf#page=8"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Separately names and locates the Hermas publicly interpreted farmstead in Enklinge.",
+            "id": "auth:ax-public:enklinge-hermas-historic-fishing-farmstead:ax-hermas-kommun.pdf",
+            "license": null,
+            "publisher": "Kumlinge kommun",
+            "revision": "Kumlinge 2024 map, Enklinge #2, PDF page 2 Original SHA-256 76a9c2bbe116cdfae81b006522eeee528cd0b04288c921e9748537a3fed4f2ba.",
+            "title": "Enklinge visitor map and place directory",
+            "uri": "https://www.kumlinge.ax/images/N%C3%A4ringslivsn%C3%A4mndens_anslag/Kumlinge_karta_2024.pdf#page=2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named museum grounds and linked identifier Q10590582.",
+            "id": "auth:ax-public:enklinge-hermas-historic-fishing-farmstead:ax-hermas-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Node 4983457665 v2 Original SHA-256 8baf46068e9149b2b0dba3152278cdfb171240311a532f77c46a0801c4e752cd.",
+            "title": "Hermas historical farm museum marker",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4983457665/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:ax-public:enklinge-hermas-historic-fishing-farmstead:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.museum.ax/sites/default/files/attachments/page/24-0039%20Museer%20pa%CC%8A%20A%CC%8Aland_sve.pdf#page=8",
+        "title": "Hermas Historic Fishing Farmstead, Enklinge",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ax-hermas-museum-2024.pdf",
+          "sha256": "dc9cc040b42b9bcae35f763b0167b14903df617c75117aefc15391107cb464df",
+          "uri": "https://www.museum.ax/sites/default/files/attachments/page/24-0039%20Museer%20pa%CC%8A%20A%CC%8Aland_sve.pdf#page=8"
+        },
+        {
+          "filename": "ax-hermas-kommun.pdf",
+          "sha256": "76a9c2bbe116cdfae81b006522eeee528cd0b04288c921e9748537a3fed4f2ba",
+          "uri": "https://www.kumlinge.ax/images/N%C3%A4ringslivsn%C3%A4mndens_anslag/Kumlinge_karta_2024.pdf#page=2"
+        },
+        {
+          "filename": "ax-hermas-v2.xml",
+          "sha256": "8baf46068e9149b2b0dba3152278cdfb171240311a532f77c46a0801c4e752cd",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4983457665/2"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior point of the individually mapped public museum building at Duke of York Street and King’s Square. It represents the Globe Museum building within the historic town of St George’s.",
+        "point": [
+          -64.67724,
+          32.38121
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/181329167/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the National Trust archival guide, physical pages 5 and 7, for the exact corner and former government house. The specifically mapped building and the larger UNESCO town inventory are separate objects.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Interior point of the individually mapped public museum building at Duke of York Street and King’s Square. It represents the Globe Museum building within the historic town of St George’s.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Bermuda National Trust",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Bermuda National Trust documents the Globe building as the second Government House in St George’s. Construction began around 1699. The building later served as a hotel and now houses the Trust’s Globe Museum.",
+        "description_zh": "百慕大国家信托机构记载，环球博物馆建筑原为圣乔治第二座总督府，约1699年开始兴建。楼体后来曾用作酒店，现为环球博物馆馆舍。",
+        "details": "百慕大国家信托机构记载，环球博物馆建筑原为圣乔治第二座总督府，约1699年开始兴建。楼体后来曾用作酒店，现为环球博物馆馆舍。",
+        "geography": {
+          "authority_id": "supplement:auth:bm-public:globe-museum-historic-government-house",
+          "countries": [
+            "BM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historical second Government House building and its later hotel and museum uses.",
+            "id": "auth:bm-public:globe-museum-historic-government-house:w12-bm-globe-trust-historic-houses.html",
+            "license": null,
+            "publisher": "Bermuda National Trust",
+            "revision": "Public Trust museums directory, Globe Museum entry Original SHA-256 2aa76dc0daba862f5b905a4560ca078b32adec2792cd3780293b6a627a36c0b7.",
+            "title": "Trust museums: the Globe Museum in St George’s",
+            "uri": "https://www.bnt.bm/heritage/historic_houses/"
+          }
+        },
+        "id": "auth:bm-public:globe-museum-historic-government-house",
+        "location_precision": null,
+        "names": [
+          "Globe Museum Historic Building, St George’s",
+          "百慕大圣乔治环球博物馆历史建筑",
+          "圣乔治环球酒店旧址",
+          "Globe Hotel, St George’s",
+          "Globe Museum",
+          "Bermuda National Trust Museum at the Globe Hotel",
+          "Second Government House, St George’s"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -64.67724,
+          32.38121
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historical second Government House building and its later hotel and museum uses.",
+            "id": "auth:bm-public:globe-museum-historic-government-house:w12-bm-globe-trust-historic-houses.html",
+            "license": null,
+            "publisher": "Bermuda National Trust",
+            "revision": "Public Trust museums directory, Globe Museum entry Original SHA-256 2aa76dc0daba862f5b905a4560ca078b32adec2792cd3780293b6a627a36c0b7.",
+            "title": "Trust museums: the Globe Museum in St George’s",
+            "uri": "https://www.bnt.bm/heritage/historic_houses/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the former Government House begun in 1699 and locates the individual building at King’s Square.",
+            "id": "auth:bm-public:globe-museum-historic-government-house:w12-bm-globe-trust-2023-original.pdf",
+            "license": null,
+            "publisher": "Bermuda National Trust",
+            "revision": "2023 owner guide, location map on p. 5 and building history on p. 7 Original SHA-256 56185bd01761e4a64020addb7e05ea9ce0435e95e592cd37bbcd8ce170cdc857.",
+            "title": "The Globe Hotel: A Visitor Guide",
+            "uri": "https://www.bnt.bm/wp-content/uploads/2023/12/Globe-Hotel-Visitor-Guide-2023-WEB-1.pdf#page=7"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Locates the separate public museum building at the corner documented in the owner’s guide.",
+            "id": "auth:bm-public:globe-museum-historic-government-house:w12-bm-globe-old-building-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 181329167 v7, full nodes Original SHA-256 225a8d4d1d71d23ee14998d4efb338aef1f3bcbfa1862fcfaa43dcd613313064.",
+            "title": "Named public former Globe Hotel building",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/181329167/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named museum geometry used for the representative point.",
+            "id": "auth:bm-public:globe-museum-historic-government-house:w12-bm-globe-old-building-v7.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 181329167 v7 Original SHA-256 4868b2d6b058c9569c8fdb925c9edaae2f76b7c1ab4599b365bf8161f140e8f4.",
+            "title": "Pinned Globe Museum exterior footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/181329167/7"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:bm-public:globe-museum-historic-government-house:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.bnt.bm/heritage/historic_houses/",
+        "title": "Globe Museum Historic Building, St George’s",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w12-bm-globe-trust-historic-houses.html",
+          "sha256": "2aa76dc0daba862f5b905a4560ca078b32adec2792cd3780293b6a627a36c0b7",
+          "uri": "https://www.bnt.bm/heritage/historic_houses/"
+        },
+        {
+          "filename": "w12-bm-globe-trust-2023-original.pdf",
+          "sha256": "56185bd01761e4a64020addb7e05ea9ce0435e95e592cd37bbcd8ce170cdc857",
+          "uri": "https://www.bnt.bm/wp-content/uploads/2023/12/Globe-Hotel-Visitor-Guide-2023-WEB-1.pdf#page=7"
+        },
+        {
+          "filename": "w12-bm-globe-old-building-full.xml",
+          "sha256": "225a8d4d1d71d23ee14998d4efb338aef1f3bcbfa1862fcfaa43dcd613313064",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/181329167/full"
+        },
+        {
+          "filename": "w12-bm-globe-old-building-v7.xml",
+          "sha256": "4868b2d6b058c9569c8fdb925c9edaae2f76b7c1ab4599b365bf8161f140e8f4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/181329167/7"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the ODbL building outline nearest the tourism authority’s independent public Haynes Library locator. The published locator lies within two metres of this outline on Haynes Avenue.",
+        "point": [
+          -76.246248,
+          25.192848
+        ],
+        "precision": 1e-06,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/825961552/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the National Library and visitor authority records for the public historic library at the same address. Compared the official locator with the fixed mapped building beside Haynes Avenue and recomputed the interior point.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the ODbL building outline nearest the tourism authority’s independent public Haynes Library locator. The published locator lies within two metres of this outline on Haynes Avenue.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Library and Information Services, Bahamas",
+          "Bahamas Ministry of Tourism",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Bahamas’ library service records the opening of the Haynes Library building in 1897. The tourism authority identifies the preserved historical building on Haynes Avenue in Governor’s Harbour as a public library.",
+        "description_zh": "巴哈马图书馆服务机构记载，总督港海恩斯图书馆历史馆舍于1897年启用。旅游部门将位于海恩斯大道的这座历史建筑列为公共图书馆。",
+        "details": "巴哈马图书馆服务机构记载，总督港海恩斯图书馆历史馆舍于1897年启用。旅游部门将位于海恩斯大道的这座历史建筑列为公共图书馆。",
+        "geography": {
+          "authority_id": "supplement:auth:bs-public:haynes-library-historic-building",
+          "countries": [
+            "BS"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the 1897 dedication of the same historic public library building at One Haynes Avenue.",
+            "id": "auth:bs-public:haynes-library-historic-building:w12-bs-haynes-library-national-library.html",
+            "license": null,
+            "publisher": "National Library and Information Services, Bahamas",
+            "revision": "National public library directory and building history Original SHA-256 5b12a26b0f776c6d549035361fb5e7b5dbc0d4f57914948069a449b61de52392.",
+            "title": "Haynes Library, Governors Harbour",
+            "uri": "https://www.nlis.bs/publiclibraries/haynes-library-governors-harbour/"
+          }
+        },
+        "id": "auth:bs-public:haynes-library-historic-building",
+        "location_precision": null,
+        "names": [
+          "Historic Haynes Library Building, Governor’s Harbour",
+          "巴哈马总督港海恩斯图书馆历史馆舍",
+          "伊柳塞拉海恩斯图书馆",
+          "Haynes Library, Eleuthera",
+          "Historic Haynes Public Library",
+          "Haynes Library, Governors Harbour"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -76.246248,
+          25.192848
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the 1897 dedication of the same historic public library building at One Haynes Avenue.",
+            "id": "auth:bs-public:haynes-library-historic-building:w12-bs-haynes-library-national-library.html",
+            "license": null,
+            "publisher": "National Library and Information Services, Bahamas",
+            "revision": "National public library directory and building history Original SHA-256 5b12a26b0f776c6d549035361fb5e7b5dbc0d4f57914948069a449b61de52392.",
+            "title": "Haynes Library, Governors Harbour",
+            "uri": "https://www.nlis.bs/publiclibraries/haynes-library-governors-harbour/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historic 1897 government building as a public library at its individual street address.",
+            "id": "auth:bs-public:haynes-library-historic-building:w12-bs-haynes-library-national-tourism.html",
+            "license": null,
+            "publisher": "Bahamas Ministry of Tourism",
+            "revision": "The official visitor heritage directory entry, including a public place locator Original SHA-256 f4f18f8ff4ffa34219e4eb76337406d6e29787f4102c36c8db101a713356ae84.",
+            "title": "Haynes Library",
+            "uri": "https://www.bahamas.com/plan-your-trip/things-to-do/haynes-library"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the nearest mapped building geometry to the individually documented public library locator.",
+            "id": "auth:bs-public:haynes-library-historic-building:w12-bs-haynes-library-footprint-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 825961552 v1, full nodes Original SHA-256 766b8523505e18f14f7b540702e9279dd6a6d815ad96f024b69ac498631fb425.",
+            "title": "Building outline near the official Haynes Library locator",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/825961552/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the open outline used for the representative point.",
+            "id": "auth:bs-public:haynes-library-historic-building:w12-bs-haynes-library-footprint-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 825961552 v1 Original SHA-256 d46e6379625a3df4577b678dd204cd9e5972de1faf579a6f216c4eae6cca4734.",
+            "title": "Pinned ODbL outline at Haynes Avenue",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/825961552/1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:bs-public:haynes-library-historic-building:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.nlis.bs/publiclibraries/haynes-library-governors-harbour/",
+        "title": "Historic Haynes Library Building, Governor’s Harbour",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w12-bs-haynes-library-national-library.html",
+          "sha256": "5b12a26b0f776c6d549035361fb5e7b5dbc0d4f57914948069a449b61de52392",
+          "uri": "https://www.nlis.bs/publiclibraries/haynes-library-governors-harbour/"
+        },
+        {
+          "filename": "w12-bs-haynes-library-national-tourism.html",
+          "sha256": "f4f18f8ff4ffa34219e4eb76337406d6e29787f4102c36c8db101a713356ae84",
+          "uri": "https://www.bahamas.com/plan-your-trip/things-to-do/haynes-library"
+        },
+        {
+          "filename": "w12-bs-haynes-library-footprint-full.xml",
+          "sha256": "766b8523505e18f14f7b540702e9279dd6a6d815ad96f024b69ac498631fb425",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/825961552/full"
+        },
+        {
+          "filename": "w12-bs-haynes-library-footprint-v1.xml",
+          "sha256": "d46e6379625a3df4577b678dd204cd9e5972de1faf579a6f216c4eae6cca4734",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/825961552/1"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded pinned ODbL marker of the named public painting venue in Moungali. The point represents the historic cultural venue at site scale.",
+        "point": [
+          15.2744,
+          -4.2543
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/9452645230/1",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the presidency directory, public festival listing, national gazette and original pavilion record. Rechecked the pinned named marker and the separate Moungali roundabout, with the record limited to the historic arts venue.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded pinned ODbL marker of the named public painting venue in Moungali. The point represents the historic cultural venue at site scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Présidence de la République du Congo",
+          "Republic of the Congo pavilion / UNESCO Biennale of Luanda",
+          "Étonnants Voyageurs / Brazzaville festival organisers",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Congo’s presidential heritage directory and the Congo pavilion at the Luanda Biennale document the Poto-Poto Painting School, founded in 1951. Public festival records place its arts venue in Moungali, near the Moungali roundabout.",
+        "description_zh": "刚果共和国总统府遗产目录和罗安达双年展刚果展馆资料均记载，波托波托绘画学校创立于1951年。公共文化节资料将其艺术场地定位在芒加利环岛附近。",
+        "details": "刚果共和国总统府遗产目录和罗安达双年展刚果展馆资料均记载，波托波托绘画学校创立于1951年。公共文化节资料将其艺术场地定位在芒加利环岛附近。",
+        "geography": {
+          "authority_id": "supplement:auth:cg-public:poto-poto-historic-painting-school",
+          "countries": [
+            "CG"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the Brazzaville painting museum and its historic foundation in 1951.",
+            "id": "auth:cg-public:poto-poto-historic-painting-school:w11-cg-poto-painting-presidence.html",
+            "license": null,
+            "publisher": "Présidence de la République du Congo",
+            "revision": "National public monuments directory, Poto Poto pavilion Original SHA-256 bd6e296326e911bd51302a13577cfc541c442f5255b3431182a3b39572560839.",
+            "title": "Monuments: painting museum of Poto Poto",
+            "uri": "https://presidence.cg/monuments/"
+          }
+        },
+        "id": "auth:cg-public:poto-poto-historic-painting-school",
+        "location_precision": null,
+        "names": [
+          "Historic Poto-Poto Painting School, Brazzaville",
+          "刚果共和国布拉柴维尔波托波托历史绘画学校",
+          "École de peinture de Poto-Poto",
+          "Musée de peinture de Poto Poto",
+          "Poto-Poto School of Painting",
+          "École des Peintres de Poto-Poto"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          15.2744,
+          -4.2543
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the Brazzaville painting museum and its historic foundation in 1951.",
+            "id": "auth:cg-public:poto-poto-historic-painting-school:w11-cg-poto-painting-presidence.html",
+            "license": null,
+            "publisher": "Présidence de la République du Congo",
+            "revision": "National public monuments directory, Poto Poto pavilion Original SHA-256 bd6e296326e911bd51302a13577cfc541c442f5255b3431182a3b39572560839.",
+            "title": "Monuments: painting museum of Poto Poto",
+            "uri": "https://presidence.cg/monuments/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the founding of the painting school in 1951 and its distinctive artistic tradition.",
+            "id": "auth:cg-public:poto-poto-historic-painting-school:w11-cg-poto-painting-unesco.html",
+            "license": null,
+            "publisher": "Republic of the Congo pavilion / UNESCO Biennale of Luanda",
+            "revision": "Luanda Biennale 2021, official Congo pavilion profile Original SHA-256 6f79034f30e602c21512936cd8d46c8215edcf29833183ad6a148c799f1264f2.",
+            "title": "Congo Pavilion: Poto-Poto Painting School",
+            "uri": "https://www.unesco.org/biennaleluanda/2021/en/congo"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Designates the painting school near the Moungali roundabout as a public festival arts venue.",
+            "id": "auth:cg-public:poto-poto-historic-painting-school:w12-cg-poto-public-festival.html",
+            "license": null,
+            "publisher": "Étonnants Voyageurs / Brazzaville festival organisers",
+            "revision": "Venue 8, 2013 Brazzaville festival official programme Original SHA-256 f8f77d67e5a2a9a48acc014ca97d902f6fb8d4da173705713c3927215dbc6d17.",
+            "title": "2013 programme and public venues in Brazzaville",
+            "uri": "https://www.etonnants-voyageurs.com/Tous-les-lieux-du-festival.html"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Locates the named cultural venue near the independently documented Moungali roundabout.",
+            "id": "auth:cg-public:poto-poto-historic-painting-school:w12-cg-poto-public-art-venue-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 9452645230 v1 Original SHA-256 de03b6ba49c15e9db133e0bf781d6d958ee8e17fab9a9234b787473f5659370e.",
+            "title": "Named Poto-Poto Painting School public marker",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/9452645230/1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:cg-public:poto-poto-historic-painting-school:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://presidence.cg/monuments/",
+        "title": "Historic Poto-Poto Painting School, Brazzaville",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w11-cg-poto-painting-presidence.html",
+          "sha256": "bd6e296326e911bd51302a13577cfc541c442f5255b3431182a3b39572560839",
+          "uri": "https://presidence.cg/monuments/"
+        },
+        {
+          "filename": "w11-cg-poto-painting-unesco.html",
+          "sha256": "6f79034f30e602c21512936cd8d46c8215edcf29833183ad6a148c799f1264f2",
+          "uri": "https://www.unesco.org/biennaleluanda/2021/en/congo"
+        },
+        {
+          "filename": "w12-cg-poto-public-festival.html",
+          "sha256": "f8f77d67e5a2a9a48acc014ca97d902f6fb8d4da173705713c3927215dbc6d17",
+          "uri": "https://www.etonnants-voyageurs.com/Tous-les-lieux-du-festival.html"
+        },
+        {
+          "filename": "w12-cg-poto-public-art-venue-v1.xml",
+          "sha256": "de03b6ba49c15e9db133e0bf781d6d958ee8e17fab9a9234b787473f5659370e",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/9452645230/1"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior point of the pinned, individually named historic fort outline. It represents the public heritage museum fort building on the bay, which is a distinct location from the historic centre of Cienfuegos.",
+        "point": [
+          -80.46429,
+          22.06457
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1334528786/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the national visitor profile and public ethnographic study, physical page 13, for the named fort and historic monument designation. The 1745 account and fixed public fort footprint are separate from the wider city of Cienfuegos.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Interior point of the pinned, individually named historic fort outline. It represents the public heritage museum fort building on the bay, which is a distinct location from the historic centre of Cienfuegos.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel / Ministerio de Turismo",
+          "Universidad Nacional de Colombia / Maguaré",
+          "Ramón Barreras Ferrán / Red de Fortalezas",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Cuba’s tourism authority identifies the eighteenth-century Jagua Fortress as a colonial defence of Cienfuegos Bay. Field research records the surviving building’s designation as a national monument in 1978. The fortress building is a museum site.",
+        "description_zh": "古巴旅游部门将十八世纪的哈瓜城堡记为西恩富戈斯湾的殖民防御工事。当地实地研究记载，现存建筑在1978年被认定为国家纪念物，城堡现用作博物馆。",
+        "details": "古巴旅游部门将十八世纪的哈瓜城堡记为西恩富戈斯湾的殖民防御工事。当地实地研究记载，现存建筑在1978年被认定为国家纪念物，城堡现用作博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:jagua-historic-bay-fortress",
+          "countries": [
+            "CU"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the colonial fortress and distinguishes it from the surrounding later fishing settlement.",
+            "id": "auth:cu-public:jagua-historic-bay-fortress:w12-cu-jagua-cuba-ministry-tourism.html",
+            "license": null,
+            "publisher": "Cuba Travel / Ministerio de Turismo",
+            "revision": "Official Cuba Tourism heritage profile, Cienfuegos Original SHA-256 4accaec3b41296ca6f61dc54de766eeba43184c1969c596765f8fbf2dec7c661.",
+            "title": "La Comunidad Castillo de Jagua: historia, tradición e identidad",
+            "uri": "https://www.cuba.travel/destinos/cienfuegos/sobrecienfuegos/delahistoria/castillodejaguaunacomunidadpesqueraencienfuegos"
+          }
+        },
+        "id": "auth:cu-public:jagua-historic-bay-fortress",
+        "location_precision": null,
+        "names": [
+          "Historic Jagua Fortress, Cienfuegos Bay",
+          "古巴西恩富戈斯湾哈瓜历史城堡",
+          "雅瓜要塞",
+          "Castillo de Jagua",
+          "Fortaleza de Nuestra Señora de los Ángeles de Jagua",
+          "Fortaleza de Jagua",
+          "Jagua Fort"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -80.46429,
+          22.06457
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the colonial fortress and distinguishes it from the surrounding later fishing settlement.",
+            "id": "auth:cu-public:jagua-historic-bay-fortress:w12-cu-jagua-cuba-ministry-tourism.html",
+            "license": null,
+            "publisher": "Cuba Travel / Ministerio de Turismo",
+            "revision": "Official Cuba Tourism heritage profile, Cienfuegos Original SHA-256 4accaec3b41296ca6f61dc54de766eeba43184c1969c596765f8fbf2dec7c661.",
+            "title": "La Comunidad Castillo de Jagua: historia, tradición e identidad",
+            "uri": "https://www.cuba.travel/destinos/cienfuegos/sobrecienfuegos/delahistoria/castillodejaguaunacomunidadpesqueraencienfuegos"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the surviving fortress as a national monument and a publicly recognised cultural place.",
+            "id": "auth:cu-public:jagua-historic-bay-fortress:w13-cu-jagua-ethnographic-field-report.pdf",
+            "license": null,
+            "publisher": "Universidad Nacional de Colombia / Maguaré",
+            "revision": "Maguaré 31(1), 2017, physical PDF page 13 Original SHA-256 b10011f82782bc52bef3cfc90085cadb2ae849ee1b7ad5c767eeb64ee1dc0e04.",
+            "title": "Jagua: field study on community, identity and heritage in Cienfuegos Bay",
+            "uri": "https://dialnet.unirioja.es/descarga/articulo/6211520.pdf#page=13"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the historic fort as a building used for a publicly opened museum.",
+            "id": "auth:cu-public:jagua-historic-bay-fortress:w12-cu-jagua-fort-history-study.pdf",
+            "license": null,
+            "publisher": "Ramón Barreras Ferrán / Red de Fortalezas",
+            "revision": "Local fort study, 2015, physical PDF page 1 Original SHA-256 09fcb0b87f084260eff9ff4fb4d302912151d404b6b4e6b897cc3cf7d7d29c2f.",
+            "title": "Nuestra Señora de los Ángeles de Jagua",
+            "uri": "https://reforte.org/wp-content/uploads/2025/02/Nuestra-Senora-de-los-Angeles-de-Jagua.pdf#page=1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the separately named historical castle and museum structure geometry.",
+            "id": "auth:cu-public:jagua-historic-bay-fortress:w12-cu-jagua-fixed-area-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1334528786 v4, full nodes Original SHA-256 84bc25bcc00a40a66456f94d48aba9e88d7a758bb80af4c64d7496b1193b20c0.",
+            "title": "Named historic Jagua Fortress outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1334528786/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the heritage fortress name and the geometry used for the representative point.",
+            "id": "auth:cu-public:jagua-historic-bay-fortress:w12-cu-jagua-fixed-area-v4.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1334528786 v4 Original SHA-256 a33b07b361812d484630fab516f74e81038fca8e6f758367bf77d211671fcb8e.",
+            "title": "Pinned Jagua Fortress perimeter",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1334528786/4"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:cu-public:jagua-historic-bay-fortress:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/cienfuegos/sobrecienfuegos/delahistoria/castillodejaguaunacomunidadpesqueraencienfuegos",
+        "title": "Historic Jagua Fortress, Cienfuegos Bay",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w12-cu-jagua-cuba-ministry-tourism.html",
+          "sha256": "4accaec3b41296ca6f61dc54de766eeba43184c1969c596765f8fbf2dec7c661",
+          "uri": "https://www.cuba.travel/destinos/cienfuegos/sobrecienfuegos/delahistoria/castillodejaguaunacomunidadpesqueraencienfuegos"
+        },
+        {
+          "filename": "w13-cu-jagua-ethnographic-field-report.pdf",
+          "sha256": "b10011f82782bc52bef3cfc90085cadb2ae849ee1b7ad5c767eeb64ee1dc0e04",
+          "uri": "https://dialnet.unirioja.es/descarga/articulo/6211520.pdf#page=13"
+        },
+        {
+          "filename": "w12-cu-jagua-fort-history-study.pdf",
+          "sha256": "09fcb0b87f084260eff9ff4fb4d302912151d404b6b4e6b897cc3cf7d7d29c2f",
+          "uri": "https://reforte.org/wp-content/uploads/2025/02/Nuestra-Senora-de-los-Angeles-de-Jagua.pdf#page=1"
+        },
+        {
+          "filename": "w12-cu-jagua-fixed-area-full.xml",
+          "sha256": "84bc25bcc00a40a66456f94d48aba9e88d7a758bb80af4c64d7496b1193b20c0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1334528786/full"
+        },
+        {
+          "filename": "w12-cu-jagua-fixed-area-v4.xml",
+          "sha256": "a33b07b361812d484630fab516f74e81038fca8e6f758367bf77d211671fcb8e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1334528786/4"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded interior point of the mapped public square’s outer walkway loop. It represents the historical town centre documented by the State Party at precinct scale.",
+        "point": [
+          -24.6956,
+          14.8713
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/553605246/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the national cultural institute and State Party submission identifying the nineteenth-century town centre focused on its public plaza. Recomputed the rounded centre point inside the separately mapped public plaza path.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded interior point of the mapped public square’s outer walkway loop. It represents the historical town centre documented by the State Party at precinct scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ministério da Cultura, Cabo Verde / UNESCO World Heritage Centre",
+          "Instituto do Património Cultural, Cabo Verde",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Cabo Verde’s heritage institute and the state’s World Heritage Tentative List entry document Nova Sintra as a historic town on Brava. Its traditional street pattern is organised around a central public square.",
+        "description_zh": "佛得角文化遗产研究所和国家世界遗产预备名录申报将新辛特拉记为布拉瓦岛历史城镇。传统街道格局围绕中心公共广场展开。",
+        "details": "佛得角文化遗产研究所和国家世界遗产预备名录申报将新辛特拉记为布拉瓦岛历史城镇。传统街道格局围绕中心公共广场展开。",
+        "geography": {
+          "authority_id": "supplement:auth:cv-public:nova-sintra-historic-centre",
+          "countries": [
+            "CV"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historic town and the central public square at the centre of its nineteenth-century street plan.",
+            "id": "auth:cv-public:nova-sintra-historic-centre:w12-cv-nova-sintra-unesco.html",
+            "license": null,
+            "publisher": "Ministério da Cultura, Cabo Verde / UNESCO World Heritage Centre",
+            "revision": "State Party Tentative List submission 6099, 15 March 2016 Original SHA-256 09b0d304701e356808746034223545c9e4042cd01656aab3c505c2b1af2e83d1.",
+            "title": "Centre historique de Nova Sintra",
+            "uri": "https://whc.unesco.org/en/tentativelists/6099/"
+          }
+        },
+        "id": "auth:cv-public:nova-sintra-historic-centre",
+        "location_precision": null,
+        "names": [
+          "Historic Centre of Nova Sintra, Brava",
+          "佛得角布拉瓦新辛特拉历史中心",
+          "新辛特拉历史城镇",
+          "Centro Histórico de Nova Sintra",
+          "Centre historique de Nova Sintra",
+          "Vila da Nova Sintra"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -24.6956,
+          14.8713
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historic town and the central public square at the centre of its nineteenth-century street plan.",
+            "id": "auth:cv-public:nova-sintra-historic-centre:w12-cv-nova-sintra-unesco.html",
+            "license": null,
+            "publisher": "Ministério da Cultura, Cabo Verde / UNESCO World Heritage Centre",
+            "revision": "State Party Tentative List submission 6099, 15 March 2016 Original SHA-256 09b0d304701e356808746034223545c9e4042cd01656aab3c505c2b1af2e83d1.",
+            "title": "Centre historique de Nova Sintra",
+            "uri": "https://whc.unesco.org/en/tentativelists/6099/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the historic settlement on Brava and identifies the central square in the public heritage presentation.",
+            "id": "auth:cv-public:nova-sintra-historic-centre:w12-cv-nova-sintra-cultural-institute.html",
+            "license": null,
+            "publisher": "Instituto do Património Cultural, Cabo Verde",
+            "revision": "National heritage directory, Nova Sintra entry Original SHA-256 16b905147b263e28807ae7907039060c6b7417be9939f2491916d9720121f186.",
+            "title": "Centro Histórico de Nova Sintra",
+            "uri": "https://ipc.cv/cv/monumento-e-sitio/centro-historico-de-nova-sintra/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the mapped named public-square walkway for the interior town-centre point.",
+            "id": "auth:cv-public:nova-sintra-historic-centre:w12-cv-nova-sintra-public-plaza-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 553605246 v3, full nodes Original SHA-256 ed99d53f3932f5a6df3e9418f8c66beba06003faa97277e3e94dfa599e1f706f.",
+            "title": "Public Praça Eugénio Tavares walkway outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/553605246/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the public square name and the ordered ring geometry used for the town-centre point.",
+            "id": "auth:cv-public:nova-sintra-historic-centre:w12-cv-nova-sintra-public-plaza-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 553605246 v3 Original SHA-256 5ffa734ba66a7531b2fa688d8f72ce460d9259db41d7101250bece641923483a.",
+            "title": "Pinned central square public walkway",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/553605246/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:cv-public:nova-sintra-historic-centre:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6099/",
+        "title": "Historic Centre of Nova Sintra, Brava",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w12-cv-nova-sintra-unesco.html",
+          "sha256": "09b0d304701e356808746034223545c9e4042cd01656aab3c505c2b1af2e83d1",
+          "uri": "https://whc.unesco.org/en/tentativelists/6099/"
+        },
+        {
+          "filename": "w12-cv-nova-sintra-cultural-institute.html",
+          "sha256": "16b905147b263e28807ae7907039060c6b7417be9939f2491916d9720121f186",
+          "uri": "https://ipc.cv/cv/monumento-e-sitio/centro-historico-de-nova-sintra/"
+        },
+        {
+          "filename": "w12-cv-nova-sintra-public-plaza-full.xml",
+          "sha256": "ed99d53f3932f5a6df3e9418f8c66beba06003faa97277e3e94dfa599e1f706f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/553605246/full"
+        },
+        {
+          "filename": "w12-cv-nova-sintra-public-plaza-v3.xml",
+          "sha256": "5ffa734ba66a7531b2fa688d8f72ce460d9259db41d7101250bece641923483a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/553605246/3"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded named public museum marker for the historic farm precinct. The museum distinguishes the original farm layout and the surviving 1812 farmhouse.",
+        "point": [
+          -6.7585,
+          62.0293
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4370234292/5",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently read institutional and original maps or archives, visually checked the municipality map, compared pinned location or geometry with original public positioning and distinct neighbours, and verified exact source hashes and uniqueness.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded named public museum marker for the historic farm precinct. The museum distinguishes the original farm layout and the surviving 1812 farmhouse.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Faroe Islands National Museum / Tjóðsavnið",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Faroe Islands National Museum presents Hoyvíksgarður as a preserved public farmstead in Hoyvík. Its current main farmhouse was built in 1812. The museum also documents the earlier layout of the grounds.",
+        "description_zh": "法罗群岛国立博物馆将霍伊维克历史农庄作为露天博物馆开放。现存主农舍建于1812年，博物馆亦记录了当地较早的农庄布局。",
+        "details": "法罗群岛国立博物馆将霍伊维克历史农庄作为露天博物馆开放。现存主农舍建于1812年，博物馆亦记录了当地较早的农庄布局。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:hoyviksgardur-historic-open-air-farm",
+          "countries": [
+            "FO"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the public farm precinct and dates the surviving main farmhouse to 1812.",
+            "id": "auth:fo-public:hoyviksgardur-historic-open-air-farm:fo-hoyvik-openmuseum.html",
+            "license": null,
+            "publisher": "Faroe Islands National Museum / Tjóðsavnið",
+            "revision": "Public museum guide, Hoyvíksgarður section Original SHA-256 586374e8fe814d238e48f25f1728bd2fe66dbf8669602c5169a960fe05cb5b1f.",
+            "title": "Hoyvíksgarður Open-Air Museum",
+            "uri": "https://www.tjodsavnid.fo/en/plan-your-visit"
+          }
+        },
+        "id": "auth:fo-public:hoyviksgardur-historic-open-air-farm",
+        "location_precision": null,
+        "names": [
+          "Hoyvíksgarður Historic Farm, Hoyvík",
+          "法罗群岛霍伊维克历史农庄",
+          "霍伊维克露天农庄博物馆",
+          "Hoyvíksgarður",
+          "Heima á Garði, Hoyvík"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.7585,
+          62.0293
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the public farm precinct and dates the surviving main farmhouse to 1812.",
+            "id": "auth:fo-public:hoyviksgardur-historic-open-air-farm:fo-hoyvik-openmuseum.html",
+            "license": null,
+            "publisher": "Faroe Islands National Museum / Tjóðsavnið",
+            "revision": "Public museum guide, Hoyvíksgarður section Original SHA-256 586374e8fe814d238e48f25f1728bd2fe66dbf8669602c5169a960fe05cb5b1f.",
+            "title": "Hoyvíksgarður Open-Air Museum",
+            "uri": "https://www.tjodsavnid.fo/en/plan-your-visit"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Describes the older farmstead and its successor, now in the open-air museum.",
+            "id": "auth:fo-public:hoyviksgardur-historic-open-air-farm:fo-hoyvik-farm-history.html",
+            "license": null,
+            "publisher": "Faroe Islands National Museum / Tjóðsavnið",
+            "revision": "Museum interpretation at the historic farm site Original SHA-256 7891b54197b38f6314b0a37ffc90ee69845f298ac593f0d02160bbe8548da7ef.",
+            "title": "Heima á Garði, Hoyvíksgarður",
+            "uri": "https://www.tjodsavnid.fo/qr-landing/heima-i-gardi"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the open-air museum, separate from the main building of the national museum.",
+            "id": "auth:fo-public:hoyviksgardur-historic-open-air-farm:fo-hoyvik-openmuseum-v5.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Node 4370234292 v5 Original SHA-256 0c8dbdb540305a82dd428f574bca2b50827a63ce35a481202ead15f68f6f78db.",
+            "title": "Fixed named Hoyvíksgarður museum point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4370234292/5"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:fo-public:hoyviksgardur-historic-open-air-farm:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.tjodsavnid.fo/en/plan-your-visit",
+        "title": "Hoyvíksgarður Historic Farm, Hoyvík",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-hoyvik-openmuseum.html",
+          "sha256": "586374e8fe814d238e48f25f1728bd2fe66dbf8669602c5169a960fe05cb5b1f",
+          "uri": "https://www.tjodsavnid.fo/en/plan-your-visit"
+        },
+        {
+          "filename": "fo-hoyvik-farm-history.html",
+          "sha256": "7891b54197b38f6314b0a37ffc90ee69845f298ac593f0d02160bbe8548da7ef",
+          "uri": "https://www.tjodsavnid.fo/qr-landing/heima-i-gardi"
+        },
+        {
+          "filename": "fo-hoyvik-openmuseum-v5.xml",
+          "sha256": "0c8dbdb540305a82dd428f574bca2b50827a63ce35a481202ead15f68f6f78db",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4370234292/5"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior point of the separately named historic public pavilion outline in OpenStreetMap. The point represents the heritage bandstand on the public seafront promenade.",
+        "point": [
+          -58.158871,
+          6.825181
+        ],
+        "precision": 1e-06,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/403110088/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the National Trust entry and the Caribbean inventory at physical page 99. Verified containment in the specifically named public bandstand building, whose date the Trust provides as approximate.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Interior point of the separately named historic public pavilion outline in OpenStreetMap. The point represents the heritage bandstand on the public seafront promenade.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Trust of Guyana",
+          "UNESCO",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The National Trust of Guyana records the Kingston Seawall Bandstand as a public cast-iron music pavilion established around 1903. It commemorated Queen Victoria and became a social venue for orchestral performances.",
+        "description_zh": "圭亚那国家信托机构将金斯敦海堤音乐亭记为约1903年建成的铸铁公共乐亭。它最初用于纪念维多利亚女王，后来成为举办管弦乐演出的公共场所。",
+        "details": "圭亚那国家信托机构将金斯敦海堤音乐亭记为约1903年建成的铸铁公共乐亭。它最初用于纪念维多利亚女王，后来成为举办管弦乐演出的公共场所。",
+        "geography": {
+          "authority_id": "supplement:auth:gy-public:kingston-seawall-historic-bandstand",
+          "countries": [
+            "GY"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the Kingston bandstand and its Victorian commemoration and later public musical role.",
+            "id": "auth:gy-public:kingston-seawall-historic-bandstand:w12-gy-seawall-ntg.html",
+            "license": null,
+            "publisher": "National Trust of Guyana",
+            "revision": "Official National Trust monument directory, 16 February 2022 Original SHA-256 d5ad466e0a8bd4a9a6a7dc6391146e9b3b6556d239126c922e53b547bb19b15f.",
+            "title": "Seawall Bandstand",
+            "uri": "https://ntg.gov.gy/monument/seawall-bandstand/"
+          }
+        },
+        "id": "auth:gy-public:kingston-seawall-historic-bandstand",
+        "location_precision": null,
+        "names": [
+          "Kingston Seawall Historic Bandstand, Georgetown",
+          "圭亚那乔治敦金斯敦海堤历史音乐亭",
+          "海堤音乐亭",
+          "Kingston Seawall Bandstand",
+          "Seawall Band Stand",
+          "Seawall Bandstand, Georgetown"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -58.158871,
+          6.825181
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the Kingston bandstand and its Victorian commemoration and later public musical role.",
+            "id": "auth:gy-public:kingston-seawall-historic-bandstand:w12-gy-seawall-ntg.html",
+            "license": null,
+            "publisher": "National Trust of Guyana",
+            "revision": "Official National Trust monument directory, 16 February 2022 Original SHA-256 d5ad466e0a8bd4a9a6a7dc6391146e9b3b6556d239126c922e53b547bb19b15f.",
+            "title": "Seawall Bandstand",
+            "uri": "https://ntg.gov.gy/monument/seawall-bandstand/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Separately lists the historic Seawall Band Stand on Seawall Public Road in Georgetown.",
+            "id": "auth:gy-public:kingston-seawall-historic-bandstand:w12-gy-seawall-caribbean-heritage-unesco.pdf",
+            "license": null,
+            "publisher": "UNESCO",
+            "revision": "Caribbean inventory, physical PDF page 99, Guyana tangible heritage Original SHA-256 9086309f0addf2513d8a407f50dd6939eb06d744638048026a3838acf8c30e84.",
+            "title": "Caribbean Cultural Resources: Guyana",
+            "uri": "https://articles.unesco.org/sites/default/files/medias/fichiers/2023/11/EN_Caribbean%20Cultural%20Resources.pdf#page=99"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides a distinct mapped outline for the public seafront pavilion.",
+            "id": "auth:gy-public:kingston-seawall-historic-bandstand:w12-gy-seawall-bandstand-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 403110088 v4, full nodes Original SHA-256 b68c7040a35e03fda61f5992ee44338379e3e44cd80724d79b0fc892244cabb3.",
+            "title": "Named Kingston Seawall Bandstand pavilion",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/403110088/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the public pavilion name and the source footprint geometry.",
+            "id": "auth:gy-public:kingston-seawall-historic-bandstand:w12-gy-seawall-bandstand-v4.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 403110088 v4 Original SHA-256 f4f3c616c5c46d2f99c8a8e27f7aa480e9ae6445a76c9b6b95813bf93ea75912.",
+            "title": "Pinned Kingston Seawall Bandstand footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/403110088/4"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:gy-public:kingston-seawall-historic-bandstand:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://ntg.gov.gy/monument/seawall-bandstand/",
+        "title": "Kingston Seawall Historic Bandstand, Georgetown",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w12-gy-seawall-ntg.html",
+          "sha256": "d5ad466e0a8bd4a9a6a7dc6391146e9b3b6556d239126c922e53b547bb19b15f",
+          "uri": "https://ntg.gov.gy/monument/seawall-bandstand/"
+        },
+        {
+          "filename": "w12-gy-seawall-caribbean-heritage-unesco.pdf",
+          "sha256": "9086309f0addf2513d8a407f50dd6939eb06d744638048026a3838acf8c30e84",
+          "uri": "https://articles.unesco.org/sites/default/files/medias/fichiers/2023/11/EN_Caribbean%20Cultural%20Resources.pdf#page=99"
+        },
+        {
+          "filename": "w12-gy-seawall-bandstand-full.xml",
+          "sha256": "b68c7040a35e03fda61f5992ee44338379e3e44cd80724d79b0fc892244cabb3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/403110088/full"
+        },
+        {
+          "filename": "w12-gy-seawall-bandstand-v4.xml",
+          "sha256": "f4f3c616c5c46d2f99c8a8e27f7aa480e9ae6445a76c9b6b95813bf93ea75912",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/403110088/4"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point inside the mapped church outline. The separately geolocated architectural photograph identifies the same exterior, away from the neighbouring grotto and other hill properties.",
+        "point": [
+          9.50389,
+          47.2115
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/979761771/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently read institutional and original maps or archives, visually checked the municipality map, compared pinned location or geometry with original public positioning and distinct neighbours, and verified exact source hashes and uniqueness.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded point inside the mapped church outline. The separately geolocated architectural photograph identifies the same exterior, away from the neighbouring grotto and other hill properties.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Maja Widmer / Markus Burgmeier / Historisches Lexikon des Fürstentums Liechtenstein",
+          "Gemeinde Gamprin",
+          "A. Savin / Wikimedia Commons",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Bendern’s Assumption parish church is a historic building on the Kirchhügel in Gamprin. The historical lexicon first documents the church in 1045 and describes later medieval alterations.",
+        "description_zh": "本德恩圣母升天堂坐落于甘普林的教堂山。列支敦士登历史辞典记载，该教堂最早见诸1045年的文献，之后历经中世纪改建。",
+        "details": "本德恩圣母升天堂坐落于甘普林的教堂山。列支敦士登历史辞典记载，该教堂最早见诸1045年的文献，之后历经中世纪改建。",
+        "geography": {
+          "authority_id": "supplement:auth:li-public:bendern-hill-assumption-historic-church",
+          "countries": [
+            "LI"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the first mention of the church and distinguishes its later construction phases.",
+            "id": "auth:li-public:bendern-hill-assumption-historic-church:li-bendern-historical-lexicon.html",
+            "license": null,
+            "publisher": "Maja Widmer / Markus Burgmeier / Historisches Lexikon des Fürstentums Liechtenstein",
+            "revision": "Historical lexicon article, status 31 December 2011 Original SHA-256 ea6a9d4744a0528a005a747ec66406c6d418a70aa6b24e6826a3da18ce9fe3ae.",
+            "title": "Pfarrkirche Mariä Himmelfahrt",
+            "uri": "https://www.historisches-lexikon.li/Pfarrkirche_Mari%C3%A4_Himmelfahrt"
+          }
+        },
+        "id": "auth:li-public:bendern-hill-assumption-historic-church",
+        "location_precision": null,
+        "names": [
+          "Historic Assumption Parish Church, Bendern",
+          "列支敦士登本德恩圣母升天历史教堂",
+          "本德恩教堂山堂区教堂",
+          "Pfarrkirche Mariä Himmelfahrt, Bendern",
+          "Pfarrkirche Bendern",
+          "Bendern Assumption Church"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.50389,
+          47.2115
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the first mention of the church and distinguishes its later construction phases.",
+            "id": "auth:li-public:bendern-hill-assumption-historic-church:li-bendern-historical-lexicon.html",
+            "license": null,
+            "publisher": "Maja Widmer / Markus Burgmeier / Historisches Lexikon des Fürstentums Liechtenstein",
+            "revision": "Historical lexicon article, status 31 December 2011 Original SHA-256 ea6a9d4744a0528a005a747ec66406c6d418a70aa6b24e6826a3da18ce9fe3ae.",
+            "title": "Pfarrkirche Mariä Himmelfahrt",
+            "uri": "https://www.historisches-lexikon.li/Pfarrkirche_Mari%C3%A4_Himmelfahrt"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Describes the historic hill complex and the parish church as a separate visible element.",
+            "id": "auth:li-public:bendern-hill-assumption-historic-church:li-bendern-gamprin-municipal.html",
+            "license": null,
+            "publisher": "Gemeinde Gamprin",
+            "revision": "Municipal history and site profile Original SHA-256 322d41bdfc6e134ad96b07e55137598c8d70c2dff58b420e442f769c4eb5bd56.",
+            "title": "Über Gamprin: Kirchhügel Bendern",
+            "uri": "https://www.gamprin.li/standort-gamprin/ueber-gamprin"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The publicly described subject location is inside the mapped church outline.",
+            "id": "auth:li-public:bendern-hill-assumption-historic-church:li-bendern-commons-named-photo.html",
+            "license": "Free Art License 1.3, archival photo only",
+            "publisher": "A. Savin / Wikimedia Commons",
+            "revision": "Photographed 16 October 2022, object coordinates separate from camera coordinates Original SHA-256 d58107be7da502b19eab29afb13770221272463c05839b62cb4dadadcf2a57b7.",
+            "title": "Bendern Parish Church architecture, object-location metadata",
+            "uri": "https://commons.wikimedia.org/wiki/File:Bendern_Pfarrkirche_asv2022-10.jpg"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The mapped church footprint is independently identified by the object-location record.",
+            "id": "auth:li-public:bendern-hill-assumption-historic-church:li-bendern-church-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 979761771 v1, full node geometry Original SHA-256 8b936a13e99ac3be227f8ce4dbcfc12cb1666114cee6033a1a105c0381033b69.",
+            "title": "Bendern church exterior footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/979761771/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the church footprint independently of the adjacent Lourdes grotto and parish buildings.",
+            "id": "auth:li-public:bendern-hill-assumption-historic-church:li-bendern-church-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 979761771 v1 Original SHA-256 e87de8d7bc5bc674bb5438c47b2b1e72542c8c9065913107d5ea2cbda7197d4c.",
+            "title": "Bendern church fixed exterior outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/979761771/1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:li-public:bendern-hill-assumption-historic-church:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.historisches-lexikon.li/Pfarrkirche_Mari%C3%A4_Himmelfahrt",
+        "title": "Historic Assumption Parish Church, Bendern",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "li-bendern-historical-lexicon.html",
+          "sha256": "ea6a9d4744a0528a005a747ec66406c6d418a70aa6b24e6826a3da18ce9fe3ae",
+          "uri": "https://www.historisches-lexikon.li/Pfarrkirche_Mari%C3%A4_Himmelfahrt"
+        },
+        {
+          "filename": "li-bendern-gamprin-municipal.html",
+          "sha256": "322d41bdfc6e134ad96b07e55137598c8d70c2dff58b420e442f769c4eb5bd56",
+          "uri": "https://www.gamprin.li/standort-gamprin/ueber-gamprin"
+        },
+        {
+          "filename": "li-bendern-commons-named-photo.html",
+          "sha256": "d58107be7da502b19eab29afb13770221272463c05839b62cb4dadadcf2a57b7",
+          "uri": "https://commons.wikimedia.org/wiki/File:Bendern_Pfarrkirche_asv2022-10.jpg"
+        },
+        {
+          "filename": "li-bendern-church-full.xml",
+          "sha256": "8b936a13e99ac3be227f8ce4dbcfc12cb1666114cee6033a1a105c0381033b69",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/979761771/full"
+        },
+        {
+          "filename": "li-bendern-church-v1.xml",
+          "sha256": "e87de8d7bc5bc674bb5438c47b2b1e72542c8c9065913107d5ea2cbda7197d4c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/979761771/1"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Select a rounded WGS84 point covered by the fixed named enclosure outline. The marker represents the royal complex as a whole.",
+        "point": [
+          47.6863,
+          -19.639
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/218857933/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the restored-monument annex in Madagascar’s 2021 national report and the 2005 cultural heritage inventory separately classifying the royal enclosure and the natural waterfall. The local heritage association corroborates the 1830s buildings and summer residence. Independently assembled the named pinned ODbL perimeter and confirmed the rounded representative point falls inside the royal enclosure, separate from the waterfalls.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Select a rounded WGS84 point covered by the fixed named enclosure outline. The marker represents the royal complex as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Madagascar",
+          "Tecsult International for the Government of Madagascar / World Bank archive",
+          "Sadabe local conservation association",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The royal enclosure at Tsinjoarivo was built for Ranavalona I in the 1830s. Merina rulers used its traditional buildings as a summer residence. Madagascar’s 2021 national report lists the enclosure among rehabilitated monuments.",
+        "description_zh": "钦祖阿里武王家宫苑为拉纳瓦洛娜一世建于十九世纪三十年代。梅里纳君主曾将其中的传统建筑用作夏季行宫。马达加斯加2021年国家报告将宫苑列入已修缮的历史建筑名录。",
+        "details": "钦祖阿里武王家宫苑为拉纳瓦洛娜一世建于十九世纪三十年代。梅里纳君主曾将其中的传统建筑用作夏季行宫。马达加斯加2021年国家报告将宫苑列入已修缮的历史建筑名录。",
+        "geography": {
+          "authority_id": "supplement:auth:mg-public:tsinjoarivo-rova-historical-royal-precinct",
+          "countries": [
+            "MG"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The government names the Rova de Tsinjoarivo among rehabilitated sites and monuments.",
+            "id": "auth:mg-public:tsinjoarivo-rova-historical-royal-precinct:mg-national-voluntary-report-2021.pdf",
+            "license": null,
+            "publisher": "Government of Madagascar",
+            "revision": "July 2021, physical page 83, Vakinakaratra Original SHA-256 855658776f34391dbfa59edfa262155be46a573e9a6759d00074dd6d85e61830.",
+            "title": "Deuxième rapport national volontaire de Madagascar, Annexe 6",
+            "uri": "https://planipolis.iiep.unesco.org/sites/default/files/ressources/madagascar_vnr_2021.pdf#page=83"
+          }
+        },
+        "id": "auth:mg-public:tsinjoarivo-rova-historical-royal-precinct",
+        "location_precision": null,
+        "names": [
+          "Historic Royal Enclosure of Tsinjoarivo, Madagascar",
+          "马达加斯加钦祖阿里武王家宫苑",
+          "Rova de Tsinjoarivo",
+          "Tsinjoarivo Rova",
+          "Tsinjoarivo Royal Palace"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          47.6863,
+          -19.639
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The government names the Rova de Tsinjoarivo among rehabilitated sites and monuments.",
+            "id": "auth:mg-public:tsinjoarivo-rova-historical-royal-precinct:mg-national-voluntary-report-2021.pdf",
+            "license": null,
+            "publisher": "Government of Madagascar",
+            "revision": "July 2021, physical page 83, Vakinakaratra Original SHA-256 855658776f34391dbfa59edfa262155be46a573e9a6759d00074dd6d85e61830.",
+            "title": "Deuxième rapport national volontaire de Madagascar, Annexe 6",
+            "uri": "https://planipolis.iiep.unesco.org/sites/default/files/ressources/madagascar_vnr_2021.pdf#page=83"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The heritage inventory lists the royal enclosure and the nearby waterfall separately.",
+            "id": "auth:mg-public:tsinjoarivo-rova-historical-royal-precinct:mg-tsinjoarivo-culture-framework-2005.pdf",
+            "license": null,
+            "publisher": "Tecsult International for the Government of Madagascar / World Bank archive",
+            "revision": "Final report of June 2005, physical page 95 Original SHA-256 284feee0b27404d65578896b03109656821a59a9963efe7f2903f78d11083e9b.",
+            "title": "Cadre de politique de patrimoine culturel, Annexe 5",
+            "uri": "https://documents1.worldbank.org/curated/en/364781468269678456/pdf/E11180VOL1060rev.pdf#page=95"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the nineteenth-century royal summer residence and the conservation work coordinated with the regions of Vakinakaratra and Auvergne.",
+            "id": "auth:mg-public:tsinjoarivo-rova-historical-royal-precinct:mg-tsinjoarivo-sadabe-heritage-community.html",
+            "license": null,
+            "publisher": "Sadabe local conservation association",
+            "revision": "Public community heritage account Original SHA-256 c228511b59e639665f27abf5bac684b595e529f7fe63c3ffbb113d360ff121cb.",
+            "title": "Tsinjoarivo historical and cultural sites",
+            "uri": "https://sadabe.org/Fr/Tsinjoarivo.html"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "This complete public outline locates the royal enclosure.",
+            "id": "auth:mg-public:tsinjoarivo-rova-historical-royal-precinct:mg-tsinjoarivo-way-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 218857933 v2, full ordered vertices Original SHA-256 f61fef55a548e919bce57ee65906bc8c5d731984ad5b7996c8854bba7cf24ee9.",
+            "title": "Named Tsinjoarivo historic enclosure, WGS84",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/218857933/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The fixed object pins the enclosure name, historic classification, and ordered node references.",
+            "id": "auth:mg-public:tsinjoarivo-rova-historical-royal-precinct:mg-tsinjoarivo-way-v2.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 218857933 version 2 Original SHA-256 3bee0dcbd05a1e899db42e49a67ca6764fdd88e36d8b027cce40fa9a1ef2015b.",
+            "title": "Named enclosure fixed object",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/218857933/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "OpenStreetMap data is attributed to contributors under ODbL 1.0.",
+            "id": "auth:mg-public:tsinjoarivo-rova-historical-royal-precinct:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://planipolis.iiep.unesco.org/sites/default/files/ressources/madagascar_vnr_2021.pdf#page=83",
+        "title": "Historic Royal Enclosure of Tsinjoarivo, Madagascar",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mg-national-voluntary-report-2021.pdf",
+          "sha256": "855658776f34391dbfa59edfa262155be46a573e9a6759d00074dd6d85e61830",
+          "uri": "https://planipolis.iiep.unesco.org/sites/default/files/ressources/madagascar_vnr_2021.pdf#page=83"
+        },
+        {
+          "filename": "mg-tsinjoarivo-culture-framework-2005.pdf",
+          "sha256": "284feee0b27404d65578896b03109656821a59a9963efe7f2903f78d11083e9b",
+          "uri": "https://documents1.worldbank.org/curated/en/364781468269678456/pdf/E11180VOL1060rev.pdf#page=95"
+        },
+        {
+          "filename": "mg-tsinjoarivo-sadabe-heritage-community.html",
+          "sha256": "c228511b59e639665f27abf5bac684b595e529f7fe63c3ffbb113d360ff121cb",
+          "uri": "https://sadabe.org/Fr/Tsinjoarivo.html"
+        },
+        {
+          "filename": "mg-tsinjoarivo-way-full.xml",
+          "sha256": "f61fef55a548e919bce57ee65906bc8c5d731984ad5b7996c8854bba7cf24ee9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/218857933/full"
+        },
+        {
+          "filename": "mg-tsinjoarivo-way-v2.xml",
+          "sha256": "3bee0dcbd05a1e899db42e49a67ca6764fdd88e36d8b027cce40fa9a1ef2015b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/218857933/2"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Round the licensed named visitor heritage precinct label to four decimal places. The marker represents the overall public craft village containing the historic main house.",
+        "point": [
+          55.5192,
+          -4.711
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1603428739/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the heritage manager and State House identifying the 1870-era main house and later public craft village as a separate site. Visually checked that the official Mahé map distinguishes the Creol Institute to the north and La Plaine St André to the south. Independently recomputed the named fixed ODbL site point, its separation from both properties and the discordant supplemental map embed. The selected point represents the public craft village site.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Round the licensed named visitor heritage precinct label to four decimal places. The marker represents the overall public craft village containing the historic main house.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Seychelles Heritage Foundation",
+          "Office of the President of the Republic of Seychelles",
+          "Tourism Seychelles",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Domaine de Val des Près preserves a nineteenth-century timber plantation house in Au Cap. A later craft village was developed around the old house to present Creole material culture. The site is managed as a visitor heritage precinct.",
+        "description_zh": "瓦尔德普雷历史庄园在奥卡普保存了一座十九世纪木构种植园主宅。后来在旧宅周边建设了工艺村，用于展示克里奥尔物质文化。庄园作为公共文化遗产场地管理。",
+        "details": "瓦尔德普雷历史庄园在奥卡普保存了一座十九世纪木构种植园主宅。后来在旧宅周边建设了工艺村，用于展示克里奥尔物质文化。庄园作为公共文化遗产场地管理。",
+        "geography": {
+          "authority_id": "supplement:auth:sc-public:au-cap-domaine-val-des-pres-historic-precinct",
+          "countries": [
+            "SC"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The site manager distinguishes the original timber house of about 1870 from the newer craft village developed around it.",
+            "id": "auth:sc-public:au-cap-domaine-val-des-pres-historic-precinct:sc-valdespres-managing-heritage-foundation.html",
+            "license": null,
+            "publisher": "Seychelles Heritage Foundation",
+            "revision": "Official site manager heritage profile Original SHA-256 34c8955fe471c53cfc7f191a950ded6bd825d7747a11971ed804ed93e02ad761.",
+            "title": "Domaine de Val des Pres",
+            "uri": "https://www.seyheritage.sc/heritage-sites/domaine-de-val-des-pres"
+          }
+        },
+        "id": "auth:sc-public:au-cap-domaine-val-des-pres-historic-precinct",
+        "location_precision": null,
+        "names": [
+          "Domaine de Val des Près Historic Precinct, Au Cap",
+          "塞舌尔奥卡普瓦尔德普雷历史庄园",
+          "Domaine de Val des Près",
+          "Domaine de Val des Pres (Craft Village)",
+          "Val des Près craft village"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          55.5192,
+          -4.711
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The site manager distinguishes the original timber house of about 1870 from the newer craft village developed around it.",
+            "id": "auth:sc-public:au-cap-domaine-val-des-pres-historic-precinct:sc-valdespres-managing-heritage-foundation.html",
+            "license": null,
+            "publisher": "Seychelles Heritage Foundation",
+            "revision": "Official site manager heritage profile Original SHA-256 34c8955fe471c53cfc7f191a950ded6bd825d7747a11971ed804ed93e02ad761.",
+            "title": "Domaine de Val des Pres",
+            "uri": "https://www.seyheritage.sc/heritage-sites/domaine-de-val-des-pres"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the public historic visitor precinct, its main house and artisanal kiosks, and lists the Creole Institute as a separate site.",
+            "id": "auth:sc-public:au-cap-domaine-val-des-pres-historic-precinct:sc-valdespres-statehouse-2021.html",
+            "license": null,
+            "publisher": "Office of the President of the Republic of Seychelles",
+            "revision": "State House visit report, 29 May 2021 Original SHA-256 adc478c303ebf23198bc2f18a5ef92854f6f0ff9dfbac701360a488613782795.",
+            "title": "President visits places of cultural interest in Au Cap",
+            "uri": "https://www.statehouse.gov.sc/news/5199/president-ramkalawan-visits-places-of-cultural-interest-in-au-cap-district"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Labels Domaine de Val des Près Craft Village between the separate Creole Institute and La Plaine St André landmarks.",
+            "id": "auth:sc-public:au-cap-domaine-val-des-pres-historic-precinct:sc-bicentennial-official-tourism-map-mahe.pdf",
+            "license": null,
+            "publisher": "Tourism Seychelles",
+            "revision": "Public tourism map, Au Cap coast Original SHA-256 ff72557ef1125b59f98e8b3e15192c3d28320636cbf639a64b7be4bae719a676.",
+            "title": "Mahé official map, Au Cap sector",
+            "uri": "https://admin.seychelles.com/sites/default/files/2024-02/Map%20of%20Mahe.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the named craft-village museum representative point.",
+            "id": "auth:sc-public:au-cap-domaine-val-des-pres-historic-precinct:sc-valdespres-osm-v3.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 1603428739 v3 Original SHA-256 1e4bb04f5cff367c264b1a64afdb105bbf276e1e9c07eef2495084bdb690bc3c.",
+            "title": "Named public Domaine de Val des Près museum precinct, WGS84",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1603428739/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "OpenStreetMap data is attributed to contributors under ODbL 1.0.",
+            "id": "auth:sc-public:au-cap-domaine-val-des-pres-historic-precinct:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.seyheritage.sc/heritage-sites/domaine-de-val-des-pres",
+        "title": "Domaine de Val des Près Historic Precinct, Au Cap",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sc-valdespres-managing-heritage-foundation.html",
+          "sha256": "34c8955fe471c53cfc7f191a950ded6bd825d7747a11971ed804ed93e02ad761",
+          "uri": "https://www.seyheritage.sc/heritage-sites/domaine-de-val-des-pres"
+        },
+        {
+          "filename": "sc-valdespres-statehouse-2021.html",
+          "sha256": "adc478c303ebf23198bc2f18a5ef92854f6f0ff9dfbac701360a488613782795",
+          "uri": "https://www.statehouse.gov.sc/news/5199/president-ramkalawan-visits-places-of-cultural-interest-in-au-cap-district"
+        },
+        {
+          "filename": "sc-bicentennial-official-tourism-map-mahe.pdf",
+          "sha256": "ff72557ef1125b59f98e8b3e15192c3d28320636cbf639a64b7be4bae719a676",
+          "uri": "https://admin.seychelles.com/sites/default/files/2024-02/Map%20of%20Mahe.pdf"
+        },
+        {
+          "filename": "sc-valdespres-osm-v3.xml",
+          "sha256": "1e4bb04f5cff367c264b1a64afdb105bbf276e1e9c07eef2495084bdb690bc3c",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1603428739/3"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Round the fixed public memorial position to five decimals. The point represents the identified memorial in the middle of the public roundabout.",
+        "point": [
+          55.45517,
+          -4.62305
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/3790925747/4",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked page two of the 1984 National Monuments declaration and visually verified separate numbered places for this sculpture and other monuments on the official Victoria tourist map. The contemporaneously cited national historical account records Appiani and the 1979 inauguration. Reproduced the rounded, fixed ODbL point of the individually named public memorial.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Round the fixed public memorial position to five decimals. The point represents the identified memorial in the middle of the public roundabout.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Seychelles / UNESCO Cultural Heritage Laws Database",
+          "Tourism Seychelles",
+          "Seychelles Nation",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Bicentennial Monument commemorates the 200th anniversary of the foundation of Victoria. Lorenzo Appiani designed the public sculpture, which was inaugurated in 1979. It appears in Seychelles’ national monuments declaration.",
+        "description_zh": "这座公共雕塑纪念维多利亚建城二百周年，由洛伦佐·阿皮亚尼设计，于1979年揭幕，载入塞舌尔国家纪念物公告。",
+        "details": "这座公共雕塑纪念维多利亚建城二百周年，由洛伦佐·阿皮亚尼设计，于1979年揭幕，载入塞舌尔国家纪念物公告。",
+        "geography": {
+          "authority_id": "supplement:auth:sc-public:victoria-bicentennial-monument",
+          "countries": [
+            "SC"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The government declaration lists the Bicentennial Monument in Victoria separately from the Clock Tower.",
+            "id": "auth:sc-public:victoria-bicentennial-monument:sc-gazette-declaration-of-national-monuments.pdf",
+            "license": null,
+            "publisher": "Government of Seychelles / UNESCO Cultural Heritage Laws Database",
+            "revision": "Declaration of 13 February 1984, revised 1991, physical p. 2 Original SHA-256 11825055d7568d0eb540dc5abdb3f5c02b62047ddafd7a56ed0bba11b12553de.",
+            "title": "National Monuments Act: Declaration of National Monuments",
+            "uri": "https://media.unesco.org/sites/default/files/webform/mhm001/sc_subsidiarynatmonumts1991_engorof.pdf#page=2"
+          }
+        },
+        "id": "auth:sc-public:victoria-bicentennial-monument",
+        "location_precision": null,
+        "names": [
+          "Bicentennial Monument, Victoria, Mahé",
+          "塞舌尔维多利亚建城二百周年纪念碑",
+          "Moniman Twa Lezel",
+          "Monument du Bicentenaire",
+          "Victoria Bicentennial Monument"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          55.45517,
+          -4.62305
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The government declaration lists the Bicentennial Monument in Victoria separately from the Clock Tower.",
+            "id": "auth:sc-public:victoria-bicentennial-monument:sc-gazette-declaration-of-national-monuments.pdf",
+            "license": null,
+            "publisher": "Government of Seychelles / UNESCO Cultural Heritage Laws Database",
+            "revision": "Declaration of 13 February 1984, revised 1991, physical p. 2 Original SHA-256 11825055d7568d0eb540dc5abdb3f5c02b62047ddafd7a56ed0bba11b12553de.",
+            "title": "National Monuments Act: Declaration of National Monuments",
+            "uri": "https://media.unesco.org/sites/default/files/webform/mhm001/sc_subsidiarynatmonumts1991_engorof.pdf#page=2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The official map distinguishes the Bicentennial Monument from the Clock Tower and the Unity Monument.",
+            "id": "auth:sc-public:victoria-bicentennial-monument:sc-bicentennial-official-tourism-map-mahe.pdf",
+            "license": null,
+            "publisher": "Tourism Seychelles",
+            "revision": "Public tourism map, Victoria inset landmark 8 Original SHA-256 ff72557ef1125b59f98e8b3e15192c3d28320636cbf639a64b7be4bae719a676.",
+            "title": "Mahé official map, inset of Victoria",
+            "uri": "https://admin.seychelles.com/sites/default/files/2024-02/Map%20of%20Mahe.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The article gives the artist and the 1979 inauguration date, and identifies the commemoration as Victoria’s foundation bicentenary.",
+            "id": "auth:sc-public:victoria-bicentennial-monument:sc-bicentennial-history-nation-2023.html",
+            "license": null,
+            "publisher": "Seychelles Nation",
+            "revision": "Historical column, 2023 edition Original SHA-256 2febca309260a10bd6647c8e200a1bec84fcdc0ed3d6ee241d8bc451cb411b5c.",
+            "title": "2023 – A year of anniversaries",
+            "uri": "https://www.nation.sc/articles/17475/2023--a-year-of-anniversaries-"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "This fixed historic memorial marker locates the named public sculpture.",
+            "id": "auth:sc-public:victoria-bicentennial-monument:sc-bicentennial-osm-v4.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 3790925747 v4 Original SHA-256 7a605a4ffe60aa1dd931f5df185da80bb4e81ed828184ffcc78cbc94c1aec330.",
+            "title": "Named public Bicentennial Monument, WGS84",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/3790925747/4"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "OpenStreetMap data is attributed to contributors under ODbL 1.0.",
+            "id": "auth:sc-public:victoria-bicentennial-monument:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://media.unesco.org/sites/default/files/webform/mhm001/sc_subsidiarynatmonumts1991_engorof.pdf#page=2",
+        "title": "Bicentennial Monument, Victoria, Mahé",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sc-gazette-declaration-of-national-monuments.pdf",
+          "sha256": "11825055d7568d0eb540dc5abdb3f5c02b62047ddafd7a56ed0bba11b12553de",
+          "uri": "https://media.unesco.org/sites/default/files/webform/mhm001/sc_subsidiarynatmonumts1991_engorof.pdf#page=2"
+        },
+        {
+          "filename": "sc-bicentennial-official-tourism-map-mahe.pdf",
+          "sha256": "ff72557ef1125b59f98e8b3e15192c3d28320636cbf639a64b7be4bae719a676",
+          "uri": "https://admin.seychelles.com/sites/default/files/2024-02/Map%20of%20Mahe.pdf"
+        },
+        {
+          "filename": "sc-bicentennial-history-nation-2023.html",
+          "sha256": "2febca309260a10bd6647c8e200a1bec84fcdc0ed3d6ee241d8bc451cb411b5c",
+          "uri": "https://www.nation.sc/articles/17475/2023--a-year-of-anniversaries-"
+        },
+        {
+          "filename": "sc-bicentennial-osm-v4.xml",
+          "sha256": "7a605a4ffe60aa1dd931f5df185da80bb4e81ed828184ffcc78cbc94c1aec330",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/3790925747/4"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Round the publicly named Daarole neighbourhood record in WGS84 to a thousandth of a degree. The result represents the whole historic district at neighbourhood scale.",
+        "point": [
+          45.009,
+          10.447
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1404224743/1",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the UN-Habitat original map and OCR text, independently checked the UN atlas pages, mapped locality version and licensing history, and verified the exact submitted source hashes.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Round the publicly named Daarole neighbourhood record in WGS84 to a thousandth of a degree. The result represents the whole historic district at neighbourhood scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "United Nations Human Settlements Programme (UN-Habitat)",
+          "Mark Womersley / Berbera Museum conservation project",
+          "United Nations Office for the Coordination of Humanitarian Affairs (OCHA)",
+          "OpenStreetMap contributors",
+          "Humanitarian OpenStreetMap Team / OpenStreetMap",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Darole is part of the historic town of Berbera. The UN-Habitat planning study places it among the town’s historic neighbourhoods, while a conservation team documented vernacular buildings associated with nineteenth-century Ottoman-era construction in the district.",
+        "description_zh": "达罗莱是柏培拉老城的一部分。联合国人居署的规划报告将达罗莱列为旧城区，保护团队也实地记录了当地与十九世纪奥斯曼时期营造传统相关的建筑。",
+        "details": "达罗莱是柏培拉老城的一部分。联合国人居署的规划报告将达罗莱列为旧城区，保护团队也实地记录了当地与十九世纪奥斯曼时期营造传统相关的建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:so-public:berbera-darole-historic-district",
+          "countries": [
+            "SO"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The public spatial analysis identifies Darole and Barwaqo as historic neighbourhoods and distinguishes the historic town from the present harbour.",
+            "id": "auth:so-public:berbera-darole-historic-district:so-berbera-un-habitat-plan.pdf",
+            "license": null,
+            "publisher": "United Nations Human Settlements Programme (UN-Habitat)",
+            "revision": "UN-Habitat 2008, HS/942/07E, text p. 24 and historical town map p. 25 Original SHA-256 0d105839760c51833033566fd3943054d7943345ee29ba72a953db44a7bb86b4.",
+            "title": "Berbera: First Steps Towards Strategic Urban Planning",
+            "uri": "https://unhabitat.org/sites/default/files/download-manager-files/Berbera%20Profile%20%2C%20First%20Steps%20Towards%20Strategic%20Urban%20Planning.pdf#page=24"
+          }
+        },
+        "id": "auth:so-public:berbera-darole-historic-district",
+        "location_precision": null,
+        "names": [
+          "Darole Historic District, Berbera",
+          "索马里柏培拉达罗莱历史街区",
+          "Darole",
+          "Daarole",
+          "Darole district of Berbera"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          45.009,
+          10.447
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The public spatial analysis identifies Darole and Barwaqo as historic neighbourhoods and distinguishes the historic town from the present harbour.",
+            "id": "auth:so-public:berbera-darole-historic-district:so-berbera-un-habitat-plan.pdf",
+            "license": null,
+            "publisher": "United Nations Human Settlements Programme (UN-Habitat)",
+            "revision": "UN-Habitat 2008, HS/942/07E, text p. 24 and historical town map p. 25 Original SHA-256 0d105839760c51833033566fd3943054d7943345ee29ba72a953db44a7bb86b4.",
+            "title": "Berbera: First Steps Towards Strategic Urban Planning",
+            "uri": "https://unhabitat.org/sites/default/files/download-manager-files/Berbera%20Profile%20%2C%20First%20Steps%20Towards%20Strategic%20Urban%20Planning.pdf#page=24"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The conservator describes surviving vernacular construction in Darole and links it to nineteenth-century Ottoman building techniques.",
+            "id": "auth:so-public:berbera-darole-historic-district:so-berbera-daarole-conservation-project.html",
+            "license": null,
+            "publisher": "Mark Womersley / Berbera Museum conservation project",
+            "revision": "Public conservation field report, 14 November 2024 Original SHA-256 7da0fb8b8c10916acbb887af2079450f3314e59e07bb6e2b7693a8069f8c6ed9.",
+            "title": "Conservation support for the Berbera Museum and Darole district",
+            "uri": "https://www.mwomersleys.co.uk/blog/report-on-the-support-given-by-m-womersleys-to-jabir-mohamed-at-berbera-museum-berbera-somaliland-over-two-weeks-from-the-end-of-october-2024"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The published settlement list and district map identify Berbera/Daarole as a named neighbourhood.",
+            "id": "auth:so-public:berbera-darole-historic-district:so-berbera-unocha-atlas.pdf",
+            "license": null,
+            "publisher": "United Nations Office for the Coordination of Humanitarian Affairs (OCHA)",
+            "revision": "Public atlas, physical PDF pp. 25 and 39, settlement P01-001 Original SHA-256 af13afb7608a0a114cfc5e72381a8a6d7ab97caeca72decb9d13e4a44b3e171f.",
+            "title": "Somalia administrative atlas: Berbera District",
+            "uri": "https://humanitarianatlas.org/somalia/assets/files/somalia_atlas_all_maps.pdf#page=25"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "This licensed reference identifies the district representative centre.",
+            "id": "auth:so-public:berbera-darole-historic-district:so-berbera-daarole-osm-v1.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 1404224743 v1; OCHA settlement P01-001 Original SHA-256 e8dfd5f94a24e6e30a2e067477c5130ec8376ba4f0ad22f9a76640a507a85570.",
+            "title": "Named public Daarole district, WGS84",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1404224743/1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The original import report records UN OCHA’s authorisation to import the populated places.",
+            "id": "auth:so-public:berbera-darole-historic-district:so-berbera-osm-import-authorisation.html",
+            "license": null,
+            "publisher": "Humanitarian OpenStreetMap Team / OpenStreetMap",
+            "revision": "OpenStreetMap imports archive, 19 August 2011 Original SHA-256 31a4eb742fa30ceab8ff0b3e8d69f23c97b663a239046e5bbef48849dc0f7175.",
+            "title": "Somalia populated places imported from the UN OCHA common operational dataset",
+            "uri": "https://lists.openstreetmap.org/pipermail/imports/2011-August/002708.html"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "OpenStreetMap data is attributed to contributors under ODbL 1.0.",
+            "id": "auth:so-public:berbera-darole-historic-district:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://unhabitat.org/sites/default/files/download-manager-files/Berbera%20Profile%20%2C%20First%20Steps%20Towards%20Strategic%20Urban%20Planning.pdf#page=24",
+        "title": "Darole Historic District, Berbera",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "so-berbera-un-habitat-plan.pdf",
+          "sha256": "0d105839760c51833033566fd3943054d7943345ee29ba72a953db44a7bb86b4",
+          "uri": "https://unhabitat.org/sites/default/files/download-manager-files/Berbera%20Profile%20%2C%20First%20Steps%20Towards%20Strategic%20Urban%20Planning.pdf#page=24"
+        },
+        {
+          "filename": "so-berbera-daarole-conservation-project.html",
+          "sha256": "7da0fb8b8c10916acbb887af2079450f3314e59e07bb6e2b7693a8069f8c6ed9",
+          "uri": "https://www.mwomersleys.co.uk/blog/report-on-the-support-given-by-m-womersleys-to-jabir-mohamed-at-berbera-museum-berbera-somaliland-over-two-weeks-from-the-end-of-october-2024"
+        },
+        {
+          "filename": "so-berbera-unocha-atlas.pdf",
+          "sha256": "af13afb7608a0a114cfc5e72381a8a6d7ab97caeca72decb9d13e4a44b3e171f",
+          "uri": "https://humanitarianatlas.org/somalia/assets/files/somalia_atlas_all_maps.pdf#page=25"
+        },
+        {
+          "filename": "so-berbera-daarole-osm-v1.xml",
+          "sha256": "e8dfd5f94a24e6e30a2e067477c5130ec8376ba4f0ad22f9a76640a507a85570",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1404224743/1"
+        },
+        {
+          "filename": "so-berbera-osm-import-authorisation.html",
+          "sha256": "31a4eb742fa30ceab8ff0b3e8d69f23c97b663a239046e5bbef48849dc0f7175",
+          "uri": "https://lists.openstreetmap.org/pipermail/imports/2011-August/002708.html"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the fixed building outline named Victoria Public Library. The independently photographed outside heritage sign and government location entry corroborate the library building on Front Street.",
+        "point": [
+          -71.14658,
+          21.46854
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/412178556/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the national library history and government branch directory. Verified the historical marker position on the named building, and separately recomputed the old prison footprint to confirm the two public buildings are disjoint.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the fixed building outline named Victoria Public Library. The independently photographed outside heritage sign and government location entry corroborate the library building on Front Street.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Turks and Caicos Islands Library Service",
+          "Government of the Turks and Caicos Islands",
+          "Historical Marker Database / photographed heritage marker",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Turks and Caicos Library Service records that the Victoria Jubilee Library was built between 1887 and 1889. The historical building on Front Street is now the Victoria Public Library.",
+        "description_zh": "特克斯和凯科斯群岛图书馆服务机构记载，维多利亚禧年图书馆建于1887至1889年。前街这座历史馆舍如今仍是维多利亚公共图书馆。",
+        "details": "特克斯和凯科斯群岛图书馆服务机构记载，维多利亚禧年图书馆建于1887至1889年。前街这座历史馆舍如今仍是维多利亚公共图书馆。",
+        "geography": {
+          "authority_id": "supplement:auth:tc-public:victoria-jubilee-public-library-building",
+          "countries": [
+            "TC"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Records construction between 1887 and 1889 and identifies the historical building as the Victoria Public Library.",
+            "id": "auth:tc-public:victoria-jubilee-public-library-building:w13-tc-victoria-library-official-history.html",
+            "license": null,
+            "publisher": "Turks and Caicos Islands Library Service",
+            "revision": "Official historical account, Victoria Jubilee Library subsection Original SHA-256 c7e86e180d3700755e41303d077fde3cd73f0f1947413c448d63016b95ac0aad.",
+            "title": "History of the Turks and Caicos Islands Library Service",
+            "uri": "https://publishing.gov.tc/tcilibrary/about"
+          }
+        },
+        "id": "auth:tc-public:victoria-jubilee-public-library-building",
+        "location_precision": null,
+        "names": [
+          "Historic Victoria Public Library, Grand Turk",
+          "特克斯和凯科斯大特克岛维多利亚公共图书馆",
+          "大特克岛维多利亚银禧图书馆",
+          "Victoria Jubilee Library",
+          "Victoria Public Library",
+          "Historic Grand Turk Library"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -71.14658,
+          21.46854
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records construction between 1887 and 1889 and identifies the historical building as the Victoria Public Library.",
+            "id": "auth:tc-public:victoria-jubilee-public-library-building:w13-tc-victoria-library-official-history.html",
+            "license": null,
+            "publisher": "Turks and Caicos Islands Library Service",
+            "revision": "Official historical account, Victoria Jubilee Library subsection Original SHA-256 c7e86e180d3700755e41303d077fde3cd73f0f1947413c448d63016b95ac0aad.",
+            "title": "History of the Turks and Caicos Islands Library Service",
+            "uri": "https://publishing.gov.tc/tcilibrary/about"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies Victoria Public Library as the public library building on Front Street.",
+            "id": "auth:tc-public:victoria-jubilee-public-library-building:w13-tc-victoria-library-government-directory.html",
+            "license": null,
+            "publisher": "Government of the Turks and Caicos Islands",
+            "revision": "Official directory of public library locations on Grand Turk Original SHA-256 ff17e7e0e0895a70251d8d41b053ba0f2133f5657f3e2be4c5afe92b31308dd7.",
+            "title": "Victoria Public Library",
+            "uri": "https://treasury.gov.tc/tcilibrary/locations/victoria"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Locates the exterior marker at the named Front Street historical library and confirms the construction dates.",
+            "id": "auth:tc-public:victoria-jubilee-public-library-building:w13-tc-victoria-library-public-marker.html",
+            "license": null,
+            "publisher": "Historical Marker Database / photographed heritage marker",
+            "revision": "Documentary field photograph and transcription of exterior marker no. 14 Original SHA-256 4cd4e0a59acca38ae357f3a84248e166a5b6e4eead8fb163f24b53eb883404d8.",
+            "title": "Victoria Public Library municipal heritage marker",
+            "uri": "https://www.hmdb.org/m.asp?m=30354"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Locates the public library building independently of its nearby historic neighbours.",
+            "id": "auth:tc-public:victoria-jubilee-public-library-building:w13-tc-victoria-library-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 412178556 v2, full nodes Original SHA-256 cf7652c54b6ca7d9fec809606735c6afd85fb9fb755358d91a3dcaeb0fa7a727.",
+            "title": "Named public Victoria Public Library exterior outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/412178556/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the heritage library footprint and ordered vertices.",
+            "id": "auth:tc-public:victoria-jubilee-public-library-building:w13-tc-victoria-library-osm-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 412178556 v2 Original SHA-256 ec0cc9216a8c2df5dc72ebc3520a8fcae27850178a6f9dd39e57aff988b2e14a.",
+            "title": "Pinned public-library footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/412178556/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:tc-public:victoria-jubilee-public-library-building:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://publishing.gov.tc/tcilibrary/about",
+        "title": "Historic Victoria Public Library, Grand Turk",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w13-tc-victoria-library-official-history.html",
+          "sha256": "c7e86e180d3700755e41303d077fde3cd73f0f1947413c448d63016b95ac0aad",
+          "uri": "https://publishing.gov.tc/tcilibrary/about"
+        },
+        {
+          "filename": "w13-tc-victoria-library-government-directory.html",
+          "sha256": "ff17e7e0e0895a70251d8d41b053ba0f2133f5657f3e2be4c5afe92b31308dd7",
+          "uri": "https://treasury.gov.tc/tcilibrary/locations/victoria"
+        },
+        {
+          "filename": "w13-tc-victoria-library-public-marker.html",
+          "sha256": "4cd4e0a59acca38ae357f3a84248e166a5b6e4eead8fb163f24b53eb883404d8",
+          "uri": "https://www.hmdb.org/m.asp?m=30354"
+        },
+        {
+          "filename": "w13-tc-victoria-library-osm-full.xml",
+          "sha256": "cf7652c54b6ca7d9fec809606735c6afd85fb9fb755358d91a3dcaeb0fa7a727",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/412178556/full"
+        },
+        {
+          "filename": "w13-tc-victoria-library-osm-v2.xml",
+          "sha256": "ec0cc9216a8c2df5dc72ebc3520a8fcae27850178a6f9dd39e57aff988b2e14a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/412178556/2"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior point of the separately named ODbL public heritage park outline, rounded at park scale. It represents the converted public part of the former estate.",
+        "point": [
+          -61.2612,
+          13.2478
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1164025614/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the national parks authority brochure at physical page 6 from the scanned original. It distinguishes the former plantation estate from the surrounding bay, and the rounded point falls inside the named public park boundary.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Interior point of the separately named ODbL public heritage park outline, rounded at park scale. It represents the converted public part of the former estate.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saint Vincent and the Grenadines National Parks, Rivers and Beaches Authority",
+          "Searchlight, eyewitness coverage of the public opening",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The national heritage visitor guide records that Wallilabou Estate grew cocoa, cotton and arrowroot. Part of the former estate is now the public heritage park near Wallilabou Bay on Saint Vincent.",
+        "description_zh": "国家历史景点指南记载，沃利拉布庄园曾种植可可、棉花和竹芋。原庄园的一部分现为圣文森特岛沃利拉布湾附近的公共遗产公园。",
+        "details": "国家历史景点指南记载，沃利拉布庄园曾种植可可、棉花和竹芋。原庄园的一部分现为圣文森特岛沃利拉布湾附近的公共遗产公园。",
+        "geography": {
+          "authority_id": "supplement:auth:vc-public:wallilabou-historic-estate-public-park",
+          "countries": [
+            "VC"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the estate’s earlier agricultural role and its conversion into the public heritage park.",
+            "id": "auth:vc-public:wallilabou-historic-estate-public-park:w12-vc-wallilabou-historic-estate-nationalparks.pdf",
+            "license": null,
+            "publisher": "Saint Vincent and the Grenadines National Parks, Rivers and Beaches Authority",
+            "revision": "Printed and physical PDF page 6, original official visitor heritage brochure Original SHA-256 8e48d5e92b07c65a31a06fb400befbe88f2ce846fa4f6ad15f76776289d72cfd.",
+            "title": "Historic Saint Vincent: Wallilabou Heritage Park",
+            "uri": "https://nationalparks.gov.vc/nationalparks/images/brochures/Historic_svg.pdf#page=6"
+          }
+        },
+        "id": "auth:vc-public:wallilabou-historic-estate-public-park",
+        "location_precision": null,
+        "names": [
+          "Wallilabou Historic Estate Park, Saint Vincent",
+          "圣文森特沃利拉布历史庄园公园",
+          "沃利拉布庄园历史景观",
+          "Wallilabou Heritage Park",
+          "Wallilabou Estate Historic Park",
+          "Wallilabou Estate recreation grounds"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.2612,
+          13.2478
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the estate’s earlier agricultural role and its conversion into the public heritage park.",
+            "id": "auth:vc-public:wallilabou-historic-estate-public-park:w12-vc-wallilabou-historic-estate-nationalparks.pdf",
+            "license": null,
+            "publisher": "Saint Vincent and the Grenadines National Parks, Rivers and Beaches Authority",
+            "revision": "Printed and physical PDF page 6, original official visitor heritage brochure Original SHA-256 8e48d5e92b07c65a31a06fb400befbe88f2ce846fa4f6ad15f76776289d72cfd.",
+            "title": "Historic Saint Vincent: Wallilabou Heritage Park",
+            "uri": "https://nationalparks.gov.vc/nationalparks/images/brochures/Historic_svg.pdf#page=6"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Reports the park’s public opening as a named heritage facility in October 2009.",
+            "id": "auth:vc-public:wallilabou-historic-estate-public-park:w13-vc-wallilabou-national-park-open.html",
+            "license": null,
+            "publisher": "Searchlight, eyewitness coverage of the public opening",
+            "revision": "23 October 2009 public-park official opening coverage Original SHA-256 733d65df3a6281c84568d2c518e277e2ac4f2e36a071f11d56e23165fbb89b1a.",
+            "title": "Wallilabou Heritage Park opens to public",
+            "uri": "https://www.searchlight.vc/news/2009/10/23/wallilabou-heritage-park-opens-to-public/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the public inland park footprint for the separate whole-park representative point.",
+            "id": "auth:vc-public:wallilabou-historic-estate-public-park:w13-vc-wallilabou-historic-park-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1164025614 v3, full nodes Original SHA-256 f9a81d8ce63bb1dc24555be6965fa8701bb0f6b98a2b0138991bc598cb1bb157.",
+            "title": "Named public Wallilabou Heritage Park outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1164025614/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the current heritage park name and its ordered park outline vertices.",
+            "id": "auth:vc-public:wallilabou-historic-estate-public-park:w13-vc-wallilabou-historic-park-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1164025614 v3 Original SHA-256 6ad1fcbd7e0d9620adea6593531f241458ff8ecd386f94696b26a16538efa474.",
+            "title": "Pinned Wallilabou public park extent",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1164025614/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:vc-public:wallilabou-historic-estate-public-park:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://nationalparks.gov.vc/nationalparks/images/brochures/Historic_svg.pdf#page=6",
+        "title": "Wallilabou Historic Estate Park, Saint Vincent",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w12-vc-wallilabou-historic-estate-nationalparks.pdf",
+          "sha256": "8e48d5e92b07c65a31a06fb400befbe88f2ce846fa4f6ad15f76776289d72cfd",
+          "uri": "https://nationalparks.gov.vc/nationalparks/images/brochures/Historic_svg.pdf#page=6"
+        },
+        {
+          "filename": "w13-vc-wallilabou-national-park-open.html",
+          "sha256": "733d65df3a6281c84568d2c518e277e2ac4f2e36a071f11d56e23165fbb89b1a",
+          "uri": "https://www.searchlight.vc/news/2009/10/23/wallilabou-heritage-park-opens-to-public/"
+        },
+        {
+          "filename": "w13-vc-wallilabou-historic-park-osm-full.xml",
+          "sha256": "f9a81d8ce63bb1dc24555be6965fa8701bb0f6b98a2b0138991bc598cb1bb157",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1164025614/full"
+        },
+        {
+          "filename": "w13-vc-wallilabou-historic-park-osm-v3.xml",
+          "sha256": "6ad1fcbd7e0d9620adea6593531f241458ff8ecd386f94696b26a16538efa474",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1164025614/3"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Sixteen independently verified public landmarks, historic civic sites and cultural landscapes from fifteen low-coverage countries and territories."
+}
