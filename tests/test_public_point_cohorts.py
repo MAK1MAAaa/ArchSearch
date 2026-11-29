@@ -102,7 +102,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("IN", "auth:in-public:", 51),
             ("LK", "auth:lk-public:", 6),
             ("BD", "auth:bd-public:", 6),
-            ("NP", "auth:np-public:", 2),
+            ("NP", "auth:np-public:", 6),
             ("PK", "auth:pk-public:", 5),
             ("CR", "auth:public-americas:cr-", 4),
             ("PA", "auth:public-americas:pa-", 1),
@@ -123,7 +123,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("SV", "auth:sv-public:", 4),
             ("TO", "auth:to-public:", 3),
             ("WS", "auth:ws-public:", 4),
-            ("FJ", "auth:fj-public:", 4),
+            ("FJ", "auth:fj-public:", 5),
             ("VU", "auth:vu-public:", 4),
             ("TZ", "auth:tz-public:", 5),
             ("UG", "auth:ug-public:", 8),
@@ -143,7 +143,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("JP", "auth:jp-public:", 20),
             ("NA", "auth:na-public:", 5),
             ("BW", "auth:bw-public:", 5),
-            ("ZW", "auth:zw-public:", 1),
+            ("ZW", "auth:zw-public:", 4),
             ("ZM", "auth:zm-public:", 3),
             ("ID", "auth:id-public:", 19),
             ("KG", "auth:kg-public:", 6),
@@ -190,7 +190,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("VE", "auth:ve-public:", 4),
             ("CN", "auth:cn-public:", 10),
             ("TR", "auth:tr-public:", 13),
-            ("MZ", "auth:mz-public:", 3),
+            ("MZ", "auth:mz-public:", 6),
             ("AO", "auth:ao-public:", 5),
             ("CZ", "auth:cz-npu:", 28),
             ("SL", "auth:sl-public:", 3),
@@ -212,7 +212,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("CW", "auth:cw-public:", 5),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
-            ("FO", "auth:fo-public:", 4),
+            ("FO", "auth:fo-public:", 7),
             ("GL", "auth:gl-public:", 6),
             ("IS", "auth:is-public:", 4),
         ):
@@ -262,7 +262,7 @@ def test_public_point_search_catalogue_and_provenance(
         rumicucho = client.get("/api/sites/auth:ec-public:Q6090782").json()
         assert rumicucho["repr_point"] == [-78.43145357121273, 0.011500124966946818]
         assert rumicucho["geography"]["countries"] == ["EC"]
-        assert {"id": "FO", "label": "Faroe Islands", "count": 4} in countries
+        assert {"id": "FO", "label": "Faroe Islands", "count": 7} in countries
         assert {"id": "GL", "label": "Greenland", "count": 6} in countries
         nuuk = client.get("/api/sites/auth:gl-public:Q3117388").json()
         assert nuuk["repr_point"] == [-51.7462, 64.1772]
