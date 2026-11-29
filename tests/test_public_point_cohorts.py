@@ -172,7 +172,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("MD", "auth:md-public:", 10),
             ("RO", "auth:ro-public:", 10),
             ("BM", "auth:bm-public:", 4),
-            ("KY", "auth:ky-public:", 2),
+            ("KY", "auth:ky-public:", 3),
             ("NU", "auth:nu-public:", 3),
             ("KR", "auth:kr-khs:", 21),
             ("BG", "auth:bg-public:", 9),
@@ -283,7 +283,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert malindi["geography"]["countries"] == ["KE"]
         assert malindi["chronology"]["status"] == "insufficient"
         assert {"id": "PR", "label": "Puerto Rico", "count": 5} in countries
-        assert {"id": "VI", "label": "United States Virgin Islands", "count": 2} in countries
+        assert {"id": "VI", "label": "United States Virgin Islands", "count": 5} in countries
         lighthouse = client.get("/api/sites/auth:nps-caribbean:81000560").json()
         assert lighthouse["repr_point"] == [-67.270805, 18.361977777777778]
         assert client.get("/api/sites/auth:nps-caribbean:97001269").status_code == 404
@@ -483,7 +483,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert "its own ticketed route" in pelisor["details"]
 
         assert {"id": "BM", "label": "Bermuda", "count": 4} in countries
-        assert {"id": "KY", "label": "Cayman Islands", "count": 2} in countries
+        assert {"id": "KY", "label": "Cayman Islands", "count": 3} in countries
         talava = client.get("/api/sites/auth:nu-public:talava-arches").json()
         assert talava["repr_point"] == [-169.87741666666668, -18.95925]
         assert any(

@@ -96,7 +96,7 @@ def test_original_municipality_facets_preserve_old_country_memberships(
     client = minas_client
     districts = client.get("/api/subdivisions?country=BR").json()
     assert districts["ready"] and districts["supported"]
-    assert districts["subdivision_version"] == "source-subdivisions-v10"
+    assert districts["subdivision_version"] == "source-subdivisions-v11"
     assert (districts["total"], districts["assigned"], districts["unassigned"]) == (157, 133, 24)
     assert len(districts["subdivisions"]) == 67
     compound = next(row for row in districts["subdivisions"]
@@ -136,5 +136,5 @@ def test_paired_diagnostics_leave_unconfirmed_relevance_metrics_null(tmp_path: P
                                                          for number in range(1, 21)]
     result = evaluate_corpus(tmp_path / "missing-model", tmp_path / "rankings.json",
                              queries=queries)
-    assert result["corpus_count"] == 5568 and result["metrics"] is None
+    assert result["corpus_count"] == 5611 and result["metrics"] is None
     assert not result["qrels"]["confirmed"] and not result["runs_complete"]
