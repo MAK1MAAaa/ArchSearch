@@ -195,7 +195,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("CZ", "auth:cz-npu:", 28),
             ("SL", "auth:sl-public:", 5),
             ("LR", "auth:lr-public:", 6),
-            ("GM", "auth:gm-public:", 5),
+            ("GM", "auth:gm-public:", 6),
             ("MR", "auth:mr-public:", 7),
             ("ML", "auth:ml-public:", 3),
             ("MU", "auth:mu-public:", 5),
@@ -213,7 +213,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
             ("FO", "auth:fo-public:", 8),
-            ("GL", "auth:gl-public:", 7),
+            ("GL", "auth:gl-public:", 9),
             ("IS", "auth:is-public:", 6),
         ):
             points = client.get(f"/api/catalogue?country={country}").json()["points"]
@@ -263,7 +263,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert rumicucho["repr_point"] == [-78.43145357121273, 0.011500124966946818]
         assert rumicucho["geography"]["countries"] == ["EC"]
         assert {"id": "FO", "label": "Faroe Islands", "count": 8} in countries
-        assert {"id": "GL", "label": "Greenland", "count": 7} in countries
+        assert {"id": "GL", "label": "Greenland", "count": 9} in countries
         nuuk = client.get("/api/sites/auth:gl-public:Q3117388").json()
         assert nuuk["repr_point"] == [-51.7462, 64.1772]
         assert nuuk["geography"]["countries"] == ["GL"]
