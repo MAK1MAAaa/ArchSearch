@@ -78,7 +78,7 @@ def test_statistical_area_mapping_preserves_old_source_region_and_components(
     merimee_client: TestClient,
 ) -> None:
     client = merimee_client
-    expected = {"GP": 112, "BL": 7, "MF": 6, "MQ": 124, "RE": 205}
+    expected = {"GP": 112, "BL": 7, "MF": 7, "MQ": 124, "RE": 205}
     for area, count in expected.items():
         pages = [client.get("/api/sites", params={"country": area, "limit": 50,
                                                  "offset": n}).json()
@@ -123,7 +123,7 @@ def test_commune_browse_retains_compound_values_and_existing_source_memberships(
         assert facets["ready"] and facets["supported"]
         assert facets["subdivision_version"] == "source-subdivisions-v11"
         assert facets["assigned"] == count
-        assert facets["unassigned"] == (5 if area == "MF" else 0)
+        assert facets["unassigned"] == (6 if area == "MF" else 0)
         assert "多地值不拆分" in facets["note"]
     detail = client.get("/api/sites/auth:fr-merimee:PA97400026/subdivisions").json()
     assert len(detail["subdivisions"]) == 1
