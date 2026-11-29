@@ -172,7 +172,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("MD", "auth:md-public:", 10),
             ("RO", "auth:ro-public:", 10),
             ("BM", "auth:bm-public:", 8),
-            ("KY", "auth:ky-public:", 8),
+            ("KY", "auth:ky-public:", 9),
             ("NU", "auth:nu-public:", 7),
             ("KR", "auth:kr-khs:", 21),
             ("BG", "auth:bg-public:", 9),
@@ -209,7 +209,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("US", "auth:us-southwest:", 14),
             ("AZ", "auth:az-public:", 5),
             ("AW", "auth:aw-public:", 7),
-            ("CW", "auth:cw-public:", 7),
+            ("CW", "auth:cw-public:", 8),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
             ("FO", "auth:fo-public:", 8),
@@ -244,7 +244,7 @@ def test_public_point_search_catalogue_and_provenance(
             for source in elizabeth_farm["source_refs"]
         )
         assert {"id": "AW", "label": "Aruba", "count": 7} in countries
-        assert {"id": "CW", "label": "Curaçao", "count": 7} in countries
+        assert {"id": "CW", "label": "Curaçao", "count": 8} in countries
         bushiribana = client.get("/api/sites/auth:aw-public:geonames-10280574").json()
         assert bushiribana["repr_point"] == [-69.97677, 12.55355]
         assert any(
@@ -282,8 +282,8 @@ def test_public_point_search_catalogue_and_provenance(
         assert malindi["repr_point"] == [40.12965, -3.22395]
         assert malindi["geography"]["countries"] == ["KE"]
         assert malindi["chronology"]["status"] == "insufficient"
-        assert {"id": "PR", "label": "Puerto Rico", "count": 7} in countries
-        assert {"id": "VI", "label": "United States Virgin Islands", "count": 7} in countries
+        assert {"id": "PR", "label": "Puerto Rico", "count": 8} in countries
+        assert {"id": "VI", "label": "United States Virgin Islands", "count": 8} in countries
         lighthouse = client.get("/api/sites/auth:nps-caribbean:81000560").json()
         assert lighthouse["repr_point"] == [-67.270805, 18.361977777777778]
         assert client.get("/api/sites/auth:nps-caribbean:97001269").status_code == 404
@@ -486,7 +486,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert "its own ticketed route" in pelisor["details"]
 
         assert {"id": "BM", "label": "Bermuda", "count": 8} in countries
-        assert {"id": "KY", "label": "Cayman Islands", "count": 8} in countries
+        assert {"id": "KY", "label": "Cayman Islands", "count": 9} in countries
         talava = client.get("/api/sites/auth:nu-public:talava-arches").json()
         assert talava["repr_point"] == [-169.87741666666668, -18.95925]
         assert any(
