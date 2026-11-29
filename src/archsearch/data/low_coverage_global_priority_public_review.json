@@ -2185,25 +2185,25 @@
     },
     {
       "coordinate": {
-        "globe": "http://www.wikidata.org/entity/Q2",
-        "method": "wikidata",
-        "note": "The preferred same-object coordinate represents the temple, not the Mrauk U city centre.",
+        "globe": null,
+        "method": "authority",
+        "note": "Building-scale representative point for the separately named historic Koethaung Pagoda in Mrauk U.",
         "point": [
-          93.211,
-          20.59827
+          93.2110245,
+          20.59832878
         ],
-        "precision": 1e-05,
-        "rank": "preferred",
-        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q4236435.json?revision=2399966380",
-        "statement_id": "Q4236435$AE1D415A-2E42-4159-87F0-B7F314F1120B"
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://overturemapswestus2.blob.core.windows.net/release/2026-11-18.0/theme=places/type=place/part-00014-7dfad6f5-bf36-5e3f-b949-220c653f97d4-c000.zstd.parquet",
+        "statement_id": null
       },
       "independent_review": {
-        "method": "Independent review confirmed the same-place preferred statement for the named Koethaung temple documented in the official authority account.",
+        "method": "Confirmed the government's named Koethaung historic temple against the separately published open coordinate and the publicly mapped same building footprint.",
         "reviewed_at": "2026-11-29",
         "reviewer": "Codex independent source audit",
         "status": "approved"
       },
-      "scope_note": "The preferred same-object coordinate represents the temple, not the Mrauk U city centre.",
+      "scope_note": "Building-scale representative point for the separately named historic Koethaung Pagoda in Mrauk U.",
       "site": {
         "chronology": {
           "default_phase_id": null,
@@ -2215,7 +2215,7 @@
         },
         "contributors": [
           "Ministry of Hotels and Tourism, Myanmar",
-          "Wikidata contributors"
+          "Overture Maps Foundation"
         ],
         "description": "The regional tourism authority identifies Koethaung as the largest temple in the Mrauk U archaeological landscape.",
         "description_zh": "地方旅游主管机构将九万佛塔列为妙乌考古景观中规模最大的寺院。",
@@ -2252,8 +2252,8 @@
         "period_evidence": [],
         "periods": [],
         "repr_point": [
-          93.211,
-          20.59827
+          93.2110245,
+          20.59832878
         ],
         "source_kind": "supplement",
         "source_refs": [
@@ -2269,13 +2269,13 @@
           },
           {
             "accessed": "2026-11-29",
-            "excerpt": "Longitude 93.211, latitude 20.59827.",
-            "id": "wikidata:Q4236435",
-            "license": "CC0",
-            "publisher": "Wikidata contributors",
-            "revision": "Wikidata revision 2399966380; P625 Q4236435$AE1D415A-2E42-4159-87F0-B7F314F1120B.",
-            "title": "Koethaung Pagoda, Mrauk U representative coordinates",
-            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q4236435.json?revision=2399966380"
+            "excerpt": "Koe Thaung Pagoda: longitude 93.2110245, latitude 20.59832878.",
+            "id": "auth:mm-public:Q4236435:mm-koethaung-overture-exact.json",
+            "license": "CDLA-Permissive-2.0 (https://cdla.dev/permissive-2-0/)",
+            "publisher": "Overture Maps Foundation",
+            "revision": "Places 2026-11-18.0; GERS 3eb8a412-4633-49f6-99c7-60b8982b19eb v9; row group 170; ETag 0x8DF4597A8F59930; original source attribution [{\"property\":\"\",\"dataset\":\"meta\",\"license\":\"CDLA-Permissive-2.0\",\"record_id\":\"1368714679880149\",\"update_time\":\"2026-11-02T00:00:00.000Z\",\"confidence\":0.7839300632476807,\"between\":null,\"provider\":\"meta\",\"resource\":\"meta\",\"version\":\"2026-11-02\"},{\"property\":\"/properties/confidence\",\"dataset\":\"Overture\",\"license\":\"CDLA-Permissive-2.0\",\"record_id\":null,\"update_time\":\"2026-11-11T15:48:27Z\",\"confidence\":null,\"between\":null,\"provider\":\"overture\",\"resource\":\"confidence_calculation\",\"version\":\"2026-11-11\"}]; extracted row SHA-256 c13fbc680ec43eaaa27d7ff98b989b6a6574f59d4ef9cfa496442ffcf595798c.",
+            "title": "Overture fixed same-temple representative point",
+            "uri": "https://overturemapswestus2.blob.core.windows.net/release/2026-11-18.0/theme=places/type=place/part-00014-7dfad6f5-bf36-5e3f-b949-220c653f97d4-c000.zstd.parquet"
           }
         ],
         "source_uri": "https://tourism.gov.mm/en/regions/rakhine",
@@ -2291,9 +2291,9 @@
           "uri": "https://tourism.gov.mm/en/regions/rakhine"
         },
         {
-          "filename": "Q4236435-r2399966380.json",
-          "sha256": "2e3bc96614e3e7d86d625a8ed7e8d29f713f2617935ed412f6cdba8daaf9452e",
-          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q4236435.json?revision=2399966380"
+          "filename": "mm-koethaung-overture-exact.json",
+          "sha256": "c13fbc680ec43eaaa27d7ff98b989b6a6574f59d4ef9cfa496442ffcf595798c",
+          "uri": "https://overturemapswestus2.blob.core.windows.net/release/2026-11-18.0/theme=places/type=place/part-00014-7dfad6f5-bf36-5e3f-b949-220c653f97d4-c000.zstd.parquet"
         }
       ]
     },

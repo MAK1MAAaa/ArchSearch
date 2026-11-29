@@ -591,8 +591,8 @@ def test_real_api_preserves_source_country_labels_and_independent_supplement_cou
 
 @pytest.mark.parametrize(("code", "identifier", "country_count"), [
     ("KI", "auth:dva:betio-coast-watchers-memorial", 4),
-    ("NR", "auth:sprep:d6eab109-2e10-4654-b3c4-5bb94f6a8867", 3),
-    ("NU", "auth:commonwealth:67579", 4),
+    ("NR", "auth:sprep:d6eab109-2e10-4654-b3c4-5bb94f6a8867", 4),
+    ("NU", "auth:commonwealth:67579", 5),
 ])
 def test_real_unknown_authority_records_remain_browsable_searchable_and_unmapped(
     bundled_client: TestClient, code: str, identifier: str, country_count: int,

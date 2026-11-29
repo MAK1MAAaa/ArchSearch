@@ -1,7 +1,7 @@
 {
   "base_count": 5693,
   "base_ids_sha256": "92b3e7e4943f234dd21f2ecdafb0a6aa5bf4d580746aee3c2eea35474de69404",
-  "base_sites_sha256": "8a834db68b3d363992b0a1e724fb2a1ade338e05d6d616f746cb341fb9a73351",
+  "base_sites_sha256": "6a546d09ec1a1d68427cc598d2b82e9f30808f343b0f60ffd405a3eb858cedff",
   "cohort_version": "low-coverage-global-followup-public-v1",
   "corpus_version": "global-v23",
   "records": [
@@ -2460,7 +2460,7 @@
       "coordinate": {
         "globe": "http://www.wikidata.org/entity/Q2",
         "method": "wikidata",
-        "note": "The museum source identifies the historic Treasury Building as its home. The selected position falls within the named building’s mapped outline.",
+        "note": "The coordinate falls within the independently mapped outline of the historic Treasury Building on the Basseterre waterfront. It represents the original museum premises. Current indoor access is unconfirmed.",
         "point": [
           -62.72372222,
           17.29458333
@@ -2471,12 +2471,12 @@
         "statement_id": "Q41575364$63614C94-5D30-4E4C-BB98-CE2CC27F4FC5"
       },
       "independent_review": {
-        "method": "Matched the national society's independently documented historic Treasury Building to the exact fixed building point.",
+        "method": "Verified the separately identified historic building and footprint, and the National Trust's restoration statement and temporary facilities notice.",
         "reviewed_at": "2026-11-29",
         "reviewer": "Codex independent source audit",
         "status": "approved"
       },
-      "scope_note": "The museum source identifies the historic Treasury Building as its home. The selected position falls within the named building’s mapped outline.",
+      "scope_note": "The coordinate falls within the independently mapped outline of the historic Treasury Building on the Basseterre waterfront. It represents the original museum premises. Current indoor access is unconfirmed.",
       "site": {
         "chronology": {
           "default_phase_id": null,
@@ -2488,12 +2488,13 @@
         },
         "contributors": [
           "St. Christopher National Trust",
+          "St. Christopher National Trust, statement reproduced by mySKN",
           "Wikidata contributors",
           "Wikimedia Foundation"
         ],
-        "description": "Basseterre’s old Treasury Building houses the National Museum of Saint Kitts. The heritage society records the building’s role on the port waterfront and its reuse as a museum.",
-        "description_zh": "巴斯特尔历史税务大楼现为圣基茨国家博物馆。当地遗产学会记录了建筑原先在港口海滨的用途及其改作博物馆的过程。",
-        "details": "Basseterre’s old Treasury Building houses the National Museum of Saint Kitts. The heritage society records the building’s role on the port waterfront and its reuse as a museum.",
+        "description": "Basseterre’s Old Treasury Building is the historic home of the National Museum of Saint Kitts. The St. Christopher National Trust reports an ongoing restoration project. Current indoor access at the old building is unconfirmed.",
+        "description_zh": "巴斯特尔旧财政大楼是圣基茨国家博物馆的历史馆舍。圣克里斯托弗国家信托发布了旧楼修缮信息。当前旧楼室内参访状态未核实。",
+        "details": "Basseterre’s Old Treasury Building is the historic home of the National Museum of Saint Kitts. The St. Christopher National Trust reports an ongoing restoration project. Current indoor access at the old building is unconfirmed.",
         "geography": {
           "authority_id": "supplement:auth:kn-public:Q41575364",
           "countries": [
@@ -2506,7 +2507,7 @@
           ],
           "source": {
             "accessed": "2026-11-29",
-            "excerpt": "The heritage society identifies the museum premises as the former Treasury Building on the Basseterre waterfront.",
+            "excerpt": "The historic account identifies the former Treasury Building as the museum’s original premises.",
             "id": "auth:kn-public:Q41575364:kn-museum-authority.html",
             "license": null,
             "publisher": "St. Christopher National Trust",
@@ -2518,9 +2519,9 @@
         "id": "auth:kn-public:Q41575364",
         "location_precision": null,
         "names": [
-          "National Museum of Saint Kitts",
+          "Historic home of the National Museum of Saint Kitts",
           "Basseterre Old Treasury",
-          "巴斯特尔历史税务大楼"
+          "巴斯特尔旧财政大楼"
         ],
         "period_evidence": [],
         "periods": [],
@@ -2532,13 +2533,33 @@
         "source_refs": [
           {
             "accessed": "2026-11-29",
-            "excerpt": "The heritage society identifies the museum premises as the former Treasury Building on the Basseterre waterfront.",
+            "excerpt": "The historic account identifies the former Treasury Building as the museum’s original premises.",
             "id": "auth:kn-public:Q41575364:kn-museum-authority.html",
             "license": null,
             "publisher": "St. Christopher National Trust",
             "revision": "Public source snapshot. SHA-256 e604827c40daa43a93344b56fe625600aa1836bd2a3e9ce3a793bed07c693369.",
             "title": "The National Museum",
             "uri": "https://www.historicstkitts.kn/places/the-national-museum"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The Trust reports that the original June 2026 completion target was missed.",
+            "id": "auth:kn-public:Q41575364:kn-old-treasury-2026-trust-statement.html",
+            "license": null,
+            "publisher": "St. Christopher National Trust, statement reproduced by mySKN",
+            "revision": "Statement 9 July 2026; reproduced 10 July 2026. SHA-256 58130b46294c0cd0a5014a43934d00a3d9a8503f66cccb9f2e3d89841faa8d7c.",
+            "title": "Restoration statement for the Old Treasury Building",
+            "uri": "https://myskn.online/news/statement-by-the-st-christopher-national-on-the-restoration-of-the-old-treasury-building/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The Trust identifies a temporary location for its shop during the Old Treasury Building renovation.",
+            "id": "auth:kn-public:Q41575364:kn-trust-temporary-shop.html",
+            "license": null,
+            "publisher": "St. Christopher National Trust",
+            "revision": "Public source snapshot. SHA-256 e467accce8d56a820dbd843da1a4d2be787a7285ad96924b2871ae052362ffcc.",
+            "title": "Gift Shop, temporary location announcement",
+            "uri": "https://stchristophernationaltrust.kn/gift-shop/"
           },
           {
             "accessed": "2026-11-29",
@@ -2572,6 +2593,16 @@
           "filename": "kn-museum-authority.html",
           "sha256": "e604827c40daa43a93344b56fe625600aa1836bd2a3e9ce3a793bed07c693369",
           "uri": "https://www.historicstkitts.kn/places/the-national-museum"
+        },
+        {
+          "filename": "kn-old-treasury-2026-trust-statement.html",
+          "sha256": "58130b46294c0cd0a5014a43934d00a3d9a8503f66cccb9f2e3d89841faa8d7c",
+          "uri": "https://myskn.online/news/statement-by-the-st-christopher-national-on-the-restoration-of-the-old-treasury-building/"
+        },
+        {
+          "filename": "kn-trust-temporary-shop.html",
+          "sha256": "e467accce8d56a820dbd843da1a4d2be787a7285ad96924b2871ae052362ffcc",
+          "uri": "https://stchristophernationaltrust.kn/gift-shop/"
         },
         {
           "filename": "kn-museum-wd-pinned.json",
