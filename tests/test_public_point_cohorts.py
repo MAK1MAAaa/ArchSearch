@@ -113,16 +113,16 @@ def test_public_point_search_catalogue_and_provenance(
             ("EG", "auth:eg-public:", 19),
             ("VN", "auth:vn-public:", 19),
             ("KH", "auth:kh-public:", 9),
-            ("TT", "auth:tt-public:", 3),
-            ("KN", "auth:kn-public:", 3),
+            ("TT", "auth:tt-public:", 6),
+            ("KN", "auth:kn-public:", 5),
             ("TN", "auth:tn-public:", 8),
             ("MA", "auth:ma-public:", 8),
             ("BZ", "auth:bz-public:", 8),
             ("GT", "auth:gt-public:", 8),
             ("HN", "auth:hn-public:", 5),
             ("SV", "auth:sv-public:", 4),
-            ("TO", "auth:to-public:", 2),
-            ("WS", "auth:ws-public:", 2),
+            ("TO", "auth:to-public:", 3),
+            ("WS", "auth:ws-public:", 4),
             ("FJ", "auth:fj-public:", 3),
             ("VU", "auth:vu-public:", 3),
             ("TZ", "auth:tz-public:", 5),
@@ -171,9 +171,9 @@ def test_public_point_search_catalogue_and_provenance(
             ("PT", "auth:pt-public:", 17),
             ("MD", "auth:md-public:", 10),
             ("RO", "auth:ro-public:", 10),
-            ("BM", "auth:bm-public:", 4),
+            ("BM", "auth:bm-public:", 6),
             ("KY", "auth:ky-public:", 4),
-            ("NU", "auth:nu-public:", 3),
+            ("NU", "auth:nu-public:", 4),
             ("KR", "auth:kr-khs:", 21),
             ("BG", "auth:bg-public:", 9),
             ("RS", "auth:rs-public:", 10),
@@ -199,7 +199,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("MR", "auth:mr-public:", 3),
             ("ML", "auth:ml-public:", 2),
             ("MU", "auth:mu-public:", 4),
-            ("SC", "auth:sc-public:", 4),
+            ("SC", "auth:sc-public:", 5),
             ("MG", "auth:mg-public:", 4),
             ("MV", "auth:mv-public:", 3),
             ("AU", "auth:au-ga2012:", 16),
@@ -311,7 +311,10 @@ def test_public_point_search_catalogue_and_provenance(
         assert client.get("/api/sites/auth:vn-public:Q10825838").status_code == 404
         king_george = client.get("/api/sites/auth:tt-public:geonames-3574520").json()
         assert king_george["repr_point"] == [-60.72697, 11.17777]
-        assert client.get("/api/sites/auth:kn-public:Q41575364").status_code == 404
+        treasury = client.get("/api/sites/auth:kn-public:Q41575364")
+        assert treasury.status_code == 200
+        assert treasury.json()["repr_point"] == [-62.72372222, 17.29458333]
+        assert treasury.json()["source_uri"] == "https://www.historicstkitts.kn/places/the-national-museum"
         bulla_regia = client.get("/api/sites/auth:tn-public:Q1004205").json()
         assert bulla_regia["repr_point"] == [8.757016, 36.558893]
         search = client.post("/api/search", json={
@@ -482,7 +485,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert pelisor["repr_point"] == [25.53915, 45.36057]
         assert "its own ticketed route" in pelisor["details"]
 
-        assert {"id": "BM", "label": "Bermuda", "count": 4} in countries
+        assert {"id": "BM", "label": "Bermuda", "count": 6} in countries
         assert {"id": "KY", "label": "Cayman Islands", "count": 4} in countries
         talava = client.get("/api/sites/auth:nu-public:talava-arches").json()
         assert talava["repr_point"] == [-169.87741666666668, -18.95925]
