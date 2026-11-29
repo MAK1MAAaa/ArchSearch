@@ -1,0 +1,1817 @@
+{
+  "base_count": 6192,
+  "base_ids_sha256": "f887b4cc3b0cd3012d97379785b3c5c2a2193767bbe2f87b9c21a85092b25993",
+  "base_sites_sha256": "552e00a15fdd4b069e0d9f3393de34aa58b300affc5c31fdcb8c1083b9659bc9",
+  "cohort_version": "sparse-public-institutional-site-registers-v1",
+  "corpus_version": "global-v24",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded CC0 named museum location, checked within the separately mapped historic building at the royal wharf. The scope is the public former customs building.",
+        "point": [
+          114.942916,
+          4.886824
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q115946015.json?revision=1800815952",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently compared the Brunei Museums Department’s protected-site entry and public museum profile with the official heritage river trail leaflet. Rechecked the fixed CC0 named museum coordinate and the independently published map-coordinate comparison within the historic ODbL wharf building, distinct from the current administrative department, and screened nearby corpus points.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded CC0 named museum location, checked within the separately mapped historic building at the royal wharf. The scope is the public former customs building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Museums Department, Brunei Darussalam",
+          "Ministry of Primary Resources and Tourism, Brunei Darussalam",
+          "Wikidata contributors",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Brunei’s Museums Department lists the former Royal Customs and Excise Building on Jalan McArthur. Brunei Tourism documents its former trading-wharf role and reuse as a public energy museum.",
+        "description_zh": "文莱博物馆部门将麦克阿瑟路的皇家海关及消费税大楼列入历史遗产名录。文莱旅游主管部门记录了它作为商业码头的历史，以及改作公共能源博物馆的用途。",
+        "details": "文莱博物馆部门将麦克阿瑟路的皇家海关及消费税大楼列入历史遗产名录。文莱旅游主管部门记录了它作为商业码头的历史，以及改作公共能源博物馆的用途。",
+        "geography": {
+          "authority_id": "supplement:auth:bn-public:bandar-seri-begawan-former-royal-customs",
+          "countries": [
+            "BN"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the historic customs building at Jalan McArthur near the Brunei River.",
+            "id": "auth:bn-public:bandar-seri-begawan-former-royal-customs:bn-customs-2026-jmm.html",
+            "license": null,
+            "publisher": "Museums Department, Brunei Darussalam",
+            "revision": "Protected buildings list, item 4 Original SHA-256 f45b7bca0b5fa99295c7719718499f58a9aa39b497acd18c560531e39d59cc7a.",
+            "title": "Monuments and Archaeological Sites",
+            "uri": "https://www.jmm.gov.bn/monumen-monumen-dan-tapak-tapak-arkeologi/"
+          }
+        },
+        "id": "auth:bn-public:bandar-seri-begawan-former-royal-customs",
+        "location_precision": null,
+        "names": [
+          "Former Royal Customs and Excise Building, Bandar Seri Begawan",
+          "斯里巴加湾市皇家海关及消费税大楼旧址",
+          "文莱皇家海关旧楼",
+          "Bangunan Kastam dan Eksais Diraja",
+          "Brunei Energy Hub Dermaga Diraja",
+          "Royal Customs and Excise Building"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          114.942916,
+          4.886824
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the historic customs building at Jalan McArthur near the Brunei River.",
+            "id": "auth:bn-public:bandar-seri-begawan-former-royal-customs:bn-customs-2026-jmm.html",
+            "license": null,
+            "publisher": "Museums Department, Brunei Darussalam",
+            "revision": "Protected buildings list, item 4 Original SHA-256 f45b7bca0b5fa99295c7719718499f58a9aa39b497acd18c560531e39d59cc7a.",
+            "title": "Monuments and Archaeological Sites",
+            "uri": "https://www.jmm.gov.bn/monumen-monumen-dan-tapak-tapak-arkeologi/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the public museum in the former customs building at the royal wharf.",
+            "id": "auth:bn-public:bandar-seri-begawan-former-royal-customs:bn-customs-tourism.pdf",
+            "license": null,
+            "publisher": "Ministry of Primary Resources and Tourism, Brunei Darussalam",
+            "revision": "Official tourism leaflet, item 27 Original SHA-256 ad191f674a1bc71ae3295fac26e5b36086bfb7ff5e1ac10c902b60798b4dc6d6.",
+            "title": "Life on the Brunei River: Public heritage river trail",
+            "uri": "https://www.bruneitourism.com/wp-content/uploads/2025/03/Brunei-Heritage-River-Trail.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Gives the named public museum coordinate used for the representative point.",
+            "id": "auth:bn-public:bandar-seri-begawan-former-royal-customs:bn-energy-hub-wd-exact.json",
+            "license": "CC0 1.0",
+            "publisher": "Wikidata contributors",
+            "revision": "Q115946015 revision 1800815952, P625 Original SHA-256 fb347982e3443bcf9abe12ec21729a54bf439eaec6af177dfdcbf1b4f65e7785.",
+            "title": "Brunei Energy Hub (Q115946015)",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q115946015.json?revision=1800815952"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Gives the historic building footprint for independent containment.",
+            "id": "auth:bn-public:bandar-seri-begawan-former-royal-customs:bn-customs-footprint-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 508067587 version 3 full node snapshot Original SHA-256 91654c132ea5512a54eda45a81396a8e4515e18a3bb7b7becd4f681a4373ac5d.",
+            "title": "Historic wharf building geography",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/508067587/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the historic building and its ordered outside references.",
+            "id": "auth:bn-public:bandar-seri-begawan-former-royal-customs:bn-customs-footprint-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 508067587 version 3 Original SHA-256 8fc430726951702e350e9438a993eac121fc565320667f59a096cf21619672ae.",
+            "title": "Historic wharf building fixed revision",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/508067587/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Gives the database terms and attribution.",
+            "id": "auth:bn-public:bandar-seri-begawan-former-royal-customs:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL 1.0 licence notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.jmm.gov.bn/monumen-monumen-dan-tapak-tapak-arkeologi/",
+        "title": "Former Royal Customs and Excise Building, Bandar Seri Begawan",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bn-customs-2026-jmm.html",
+          "sha256": "f45b7bca0b5fa99295c7719718499f58a9aa39b497acd18c560531e39d59cc7a",
+          "uri": "https://www.jmm.gov.bn/monumen-monumen-dan-tapak-tapak-arkeologi/"
+        },
+        {
+          "filename": "bn-customs-tourism.pdf",
+          "sha256": "ad191f674a1bc71ae3295fac26e5b36086bfb7ff5e1ac10c902b60798b4dc6d6",
+          "uri": "https://www.bruneitourism.com/wp-content/uploads/2025/03/Brunei-Heritage-River-Trail.pdf"
+        },
+        {
+          "filename": "bn-energy-hub-wd-exact.json",
+          "sha256": "fb347982e3443bcf9abe12ec21729a54bf439eaec6af177dfdcbf1b4f65e7785",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q115946015.json?revision=1800815952"
+        },
+        {
+          "filename": "bn-customs-footprint-full.xml",
+          "sha256": "91654c132ea5512a54eda45a81396a8e4515e18a3bb7b7becd4f681a4373ac5d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/508067587/full"
+        },
+        {
+          "filename": "bn-customs-footprint-v3.xml",
+          "sha256": "8fc430726951702e350e9438a993eac121fc565320667f59a096cf21619672ae",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/508067587/3"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point computed within the named college grounds of fixed ODbL way 207000207 version 5. The reference represents the campus landscape, including its documented main historic building, and excludes adjacent cultural institutions or the neighbouring church.",
+        "point": [
+          -159.772471,
+          -21.208921
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/207000207/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently compared the public tourism authority’s campus description and 1843 completion with the dated Auckland Libraries archival image entry for the Mission House, then recalculated the point inside verified ODbL college grounds and checked the distinct Avarua church, library/museum, palace, and other corpus coordinates.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point computed within the named college grounds of fixed ODbL way 207000207 version 5. The reference represents the campus landscape, including its documented main historic building, and excludes adjacent cultural institutions or the neighbouring church.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cook Islands Tourism Corporation",
+          "Auckland Libraries / Digital Pasifik",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Cook Islands Tourism documents the completion of Takamoa Theological College in 1843. A dated image in Auckland Libraries records the Mission House in Avarua in 1907. The college grounds include the historically documented Mission House and other educational buildings.",
+        "description_zh": "库克群岛旅游部门记载，阿瓦鲁阿的塔卡莫阿神学院于1843年建成。奥克兰图书馆保存的1907年照片记录了其中的传教士之家。院区包括这座历史建筑和其他教学建筑。",
+        "details": "库克群岛旅游部门记载，阿瓦鲁阿的塔卡莫阿神学院于1843年建成。奥克兰图书馆保存的1907年照片记录了其中的传教士之家。院区包括这座历史建筑和其他教学建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:ck-public:avarua-takamoa-historic-college-grounds",
+          "countries": [
+            "CK"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Gives the date of college completion and distinguishes the historic Mission House from the surrounding campus buildings.",
+            "id": "auth:ck-public:avarua-takamoa-historic-college-grounds:ck-takamoa-tourism-authority.html",
+            "license": null,
+            "publisher": "Cook Islands Tourism Corporation",
+            "revision": "Official tourism profile of campus and main Mission House Original SHA-256 9e6c8379ea94afdd80b846bb3699c4aed6474fdc9d4ce53cad63f69be39b1e2d.",
+            "title": "Takamoa Theological College",
+            "uri": "https://cookislands.travel/takamoa-college"
+          }
+        },
+        "id": "auth:ck-public:avarua-takamoa-historic-college-grounds",
+        "location_precision": null,
+        "names": [
+          "Takamoa Historic College Grounds, Avarua",
+          "阿瓦鲁阿塔卡莫阿历史学院院区",
+          "塔卡莫阿神学院历史院区",
+          "Takamoa Theological College",
+          "Takamoa Mission House campus",
+          "Takamoa, Rarotonga"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -159.772471,
+          -21.208921
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Gives the date of college completion and distinguishes the historic Mission House from the surrounding campus buildings.",
+            "id": "auth:ck-public:avarua-takamoa-historic-college-grounds:ck-takamoa-tourism-authority.html",
+            "license": null,
+            "publisher": "Cook Islands Tourism Corporation",
+            "revision": "Official tourism profile of campus and main Mission House Original SHA-256 9e6c8379ea94afdd80b846bb3699c4aed6474fdc9d4ce53cad63f69be39b1e2d.",
+            "title": "Takamoa Theological College",
+            "uri": "https://cookislands.travel/takamoa-college"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historic Mission House and locates it on Makea Tinirau Road, Avarua.",
+            "id": "auth:ck-public:avarua-takamoa-historic-college-grounds:ck-takamoa-archival-photo-pasifik.html",
+            "license": null,
+            "publisher": "Auckland Libraries / Digital Pasifik",
+            "revision": "Auckland Libraries Accession 236, August 1907 photograph catalogue Original SHA-256 d562447ad1130304abdc0dd3cfd7cba8ea8ca7435bbc2c07803d13c202334687.",
+            "title": "Takamoa Mission House, Avarua, Rarotonga, 1907",
+            "uri": "https://digitalpasifik.org/items/876321"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named college grounds.",
+            "id": "auth:ck-public:avarua-takamoa-historic-college-grounds:ck-takamoa-college-osm-v5.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 207000207 version 5 Original SHA-256 7aec78ca7fb1245121a1a9b26dc45f6cb5fb915d882ef617523f3ecf59b320a4.",
+            "title": "Takamoa Theological College fixed public map area",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/207000207/5"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Complete named perimeter supports the location of the college grounds.",
+            "id": "auth:ck-public:avarua-takamoa-historic-college-grounds:ck-takamoa-college-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Archived supporting nodes of OpenStreetMap way 207000207 version 5 Original SHA-256 558d53e43ba785b43d7539d409d20340553f51b47a469df46d4ad5770564bbd0.",
+            "title": "Takamoa Theological College grounds node geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/207000207/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies ODbL 1.0 and the OpenStreetMap contributor credit.",
+            "id": "auth:ck-public:avarua-takamoa-historic-college-grounds:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap database licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://cookislands.travel/takamoa-college",
+        "title": "Takamoa Historic College Grounds, Avarua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ck-takamoa-tourism-authority.html",
+          "sha256": "9e6c8379ea94afdd80b846bb3699c4aed6474fdc9d4ce53cad63f69be39b1e2d",
+          "uri": "https://cookislands.travel/takamoa-college"
+        },
+        {
+          "filename": "ck-takamoa-archival-photo-pasifik.html",
+          "sha256": "d562447ad1130304abdc0dd3cfd7cba8ea8ca7435bbc2c07803d13c202334687",
+          "uri": "https://digitalpasifik.org/items/876321"
+        },
+        {
+          "filename": "ck-takamoa-college-osm-v5.xml",
+          "sha256": "7aec78ca7fb1245121a1a9b26dc45f6cb5fb915d882ef617523f3ecf59b320a4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/207000207/5"
+        },
+        {
+          "filename": "ck-takamoa-college-osm-full.xml",
+          "sha256": "558d53e43ba785b43d7539d409d20340553f51b47a469df46d4ad5770564bbd0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/207000207/full"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the named ODbL archaeological area, outside the separately mapped reconstruction. It is a public archaeological area locator.",
+        "point": [
+          32.4058733,
+          34.8131001
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/104915866/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently checked the Cyprus Deputy Ministry’s archaeology and interpretation description and Department of Antiquities’ published Lemba-Lakkous identification, recalculated the ODbL archaeological-area point, and verified it lies outside the independently mapped reconstructed village. Primary and alternate corpus locations were screened.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the named ODbL archaeological area, outside the separately mapped reconstruction. It is a public archaeological area locator.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Deputy Ministry of Tourism, Cyprus",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Cyprus’s Deputy Ministry of Tourism identifies Lempa near Pafos as the site of a Chalcolithic settlement. Excavated remains and interpreted house reconstructions are documented as distinct parts of the public site.",
+        "description_zh": "塞浦路斯旅游主管部门将帕福斯附近的伦巴列为铜石并用时代聚落。这里的考古遗迹和用于展示的复建房屋分别记录。",
+        "details": "塞浦路斯旅游主管部门将帕福斯附近的伦巴列为铜石并用时代聚落。这里的考古遗迹和用于展示的复建房屋分别记录。",
+        "geography": {
+          "authority_id": "supplement:auth:cy-public:lempa-lakkoi-prehistoric-settlement",
+          "countries": [
+            "CY"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the Chalcolithic archaeological settlement near Pafos and describes the separate interpretive replicas.",
+            "id": "auth:cy-public:lempa-lakkoi-prehistoric-settlement:cy-lemba-tourism-exa.txt",
+            "license": null,
+            "publisher": "Deputy Ministry of Tourism, Cyprus",
+            "revision": "Government public heritage listing, text snapshot Original SHA-256 017d5b48d59ababbb08130dbafc4dfa43ea67f3c99a7b4df325dfe854bf4c111.",
+            "title": "Lempa Prehistoric Settlement",
+            "uri": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/lempa-prehistoric-settlement/"
+          }
+        },
+        "id": "auth:cy-public:lempa-lakkoi-prehistoric-settlement",
+        "location_precision": null,
+        "names": [
+          "Lempa–Lakkoi Prehistoric Settlement",
+          "塞浦路斯伦巴拉科伊史前聚落",
+          "伦巴铜石并用时代聚落",
+          "Lempa Prehistoric Village",
+          "Lemba-Lakkous",
+          "Lemba – Lakkoi"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.4058733,
+          34.8131001
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the Chalcolithic archaeological settlement near Pafos and describes the separate interpretive replicas.",
+            "id": "auth:cy-public:lempa-lakkoi-prehistoric-settlement:cy-lemba-tourism-exa.txt",
+            "license": null,
+            "publisher": "Deputy Ministry of Tourism, Cyprus",
+            "revision": "Government public heritage listing, text snapshot Original SHA-256 017d5b48d59ababbb08130dbafc4dfa43ea67f3c99a7b4df325dfe854bf4c111.",
+            "title": "Lempa Prehistoric Settlement",
+            "uri": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/lempa-prehistoric-settlement/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the full named outline used to calculate the representative point.",
+            "id": "auth:cy-public:lempa-lakkoi-prehistoric-settlement:cy-lemba-prehistoric-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 104915866 with full node geometries Original SHA-256 20fd68bfe90b58c9af794c392d9e4db46fdbca2a25d7def3d3de5a8f3b3de0c0.",
+            "title": "Lempa Prehistoric Village mapped historic outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/104915866/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Preserves the mapped identity and ordered node references.",
+            "id": "auth:cy-public:lempa-lakkoi-prehistoric-settlement:cy-lemba-prehistoric-v6.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 104915866 version 6 Original SHA-256 82232e5b870f3c29b7c39c43641b535767d6e53454aec080f8a63c90a37c178e.",
+            "title": "Lempa Prehistoric Village fixed outline revision",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/104915866/6"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Gives the database terms and attribution.",
+            "id": "auth:cy-public:lempa-lakkoi-prehistoric-settlement:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL 1.0 licence notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/lempa-prehistoric-settlement/",
+        "title": "Lempa–Lakkoi Prehistoric Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cy-lemba-tourism-exa.txt",
+          "sha256": "017d5b48d59ababbb08130dbafc4dfa43ea67f3c99a7b4df325dfe854bf4c111",
+          "uri": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/lempa-prehistoric-settlement/"
+        },
+        {
+          "filename": "cy-lemba-prehistoric-full.xml",
+          "sha256": "20fd68bfe90b58c9af794c392d9e4db46fdbca2a25d7def3d3de5a8f3b3de0c0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/104915866/full"
+        },
+        {
+          "filename": "cy-lemba-prehistoric-v6.xml",
+          "sha256": "82232e5b870f3c29b7c39c43641b535767d6e53454aec080f8a63c90a37c178e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/104915866/6"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the fixed named ODbL historic battery outline. The object is the public heritage site on the north side of Rosia Bay.",
+        "point": [
+          -5.3540265,
+          36.1226797
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/257481151/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently compared the Gibraltar Heritage and Antiquities Act entry with the Ministry’s visitor heritage profile, recalculated the point of the fixed ODbL Napier outline, and checked the separate scheduled Parson’s Lodge Battery outline and nearby corpus points. Approved at public historic heritage complex scale.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the fixed named ODbL historic battery outline. The object is the public heritage site on the north side of Rosia Bay.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Gibraltar",
+          "Ministry for Heritage, Government of Gibraltar",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Gibraltar’s heritage authorities identify Napier of Magdala Battery on the north side of Rosia Bay as a listed historic fortification. Its surviving public heritage complex documents the coastal defence of the bay.",
+        "description_zh": "直布罗陀遗产主管部门将罗西亚湾北侧的马格达拉纳皮尔炮台列为历史防御遗产。现存的公共遗产建筑记录了海湾的海防历史。",
+        "details": "直布罗陀遗产主管部门将罗西亚湾北侧的马格达拉纳皮尔炮台列为历史防御遗产。现存的公共遗产建筑记录了海湾的海防历史。",
+        "geography": {
+          "authority_id": "supplement:auth:gi-public:napier-of-magdala-historic-battery",
+          "countries": [
+            "GI"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Separately names the listed historic battery on the north side of Rosia Bay.",
+            "id": "auth:gi-public:napier-of-magdala-historic-battery:gi-napier-law.pdf",
+            "license": null,
+            "publisher": "Government of Gibraltar",
+            "revision": "2018 Act, official copy hosted by Gibraltar Heritage Trust Original SHA-256 780ec868c4c6f7a73de0cb3d93863c018051e17bad82989d2879941874ba9ac9.",
+            "title": "Heritage and Antiquities Act, heritage entries",
+            "uri": "https://gibraltarheritagetrust.org.gi/uploads/documents/inline/pdf/heritage-act-2018-14o.pdf"
+          }
+        },
+        "id": "auth:gi-public:napier-of-magdala-historic-battery",
+        "location_precision": null,
+        "names": [
+          "Napier of Magdala Historic Battery, Rosia Bay",
+          "直布罗陀马格达拉纳皮尔历史炮台",
+          "纳皮尔炮台",
+          "Napier of Magdala Battery",
+          "Napier of Magdalla Battery"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.3540265,
+          36.1226797
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Separately names the listed historic battery on the north side of Rosia Bay.",
+            "id": "auth:gi-public:napier-of-magdala-historic-battery:gi-napier-law.pdf",
+            "license": null,
+            "publisher": "Government of Gibraltar",
+            "revision": "2018 Act, official copy hosted by Gibraltar Heritage Trust Original SHA-256 780ec868c4c6f7a73de0cb3d93863c018051e17bad82989d2879941874ba9ac9.",
+            "title": "Heritage and Antiquities Act, heritage entries",
+            "uri": "https://gibraltarheritagetrust.org.gi/uploads/documents/inline/pdf/heritage-act-2018-14o.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Describes the listed fortification and establishes this as a public heritage site.",
+            "id": "auth:gi-public:napier-of-magdala-historic-battery:gi-napier-ministry-exa.txt",
+            "license": null,
+            "publisher": "Ministry for Heritage, Government of Gibraltar",
+            "revision": "Public ministry history, text snapshot Original SHA-256 93fa827201c9ca65fc25dd2f9aa1a8ce36545fc218814948d66c1ad665291f75.",
+            "title": "Napier of Magdalla Battery",
+            "uri": "https://www.ministryforheritage.gi/heritage-and-antiquities/napier-of-magdalla-battery-49"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the full named outline used to calculate the representative point.",
+            "id": "auth:gi-public:napier-of-magdala-historic-battery:gi-napier-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 257481151 with full node geometries Original SHA-256 500b2f2a24944529b3abd83b963cf6c73348c095833af4c2a4ad4047a5c29e24.",
+            "title": "Napier of Magdala Battery mapped historic outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/257481151/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Preserves the mapped identity and ordered node references.",
+            "id": "auth:gi-public:napier-of-magdala-historic-battery:gi-napier-v4.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 257481151 version 4 Original SHA-256 dd27e86c68b100f4b88998301ae4f5da9fc5c91de7caf1fd78d8020b6cc12741.",
+            "title": "Napier of Magdala Battery fixed outline revision",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/257481151/4"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Gives the database terms and attribution.",
+            "id": "auth:gi-public:napier-of-magdala-historic-battery:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL 1.0 licence notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://gibraltarheritagetrust.org.gi/uploads/documents/inline/pdf/heritage-act-2018-14o.pdf",
+        "title": "Napier of Magdala Historic Battery, Rosia Bay",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gi-napier-law.pdf",
+          "sha256": "780ec868c4c6f7a73de0cb3d93863c018051e17bad82989d2879941874ba9ac9",
+          "uri": "https://gibraltarheritagetrust.org.gi/uploads/documents/inline/pdf/heritage-act-2018-14o.pdf"
+        },
+        {
+          "filename": "gi-napier-ministry-exa.txt",
+          "sha256": "93fa827201c9ca65fc25dd2f9aa1a8ce36545fc218814948d66c1ad665291f75",
+          "uri": "https://www.ministryforheritage.gi/heritage-and-antiquities/napier-of-magdalla-battery-49"
+        },
+        {
+          "filename": "gi-napier-full.xml",
+          "sha256": "500b2f2a24944529b3abd83b963cf6c73348c095833af4c2a4ad4047a5c29e24",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/257481151/full"
+        },
+        {
+          "filename": "gi-napier-v4.xml",
+          "sha256": "dd27e86c68b100f4b88998301ae4f5da9fc5c91de7caf1fd78d8020b6cc12741",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/257481151/4"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the fixed named ODbL turf farmhouse. It covers the museum farmhouse, separate from the neighbouring church and visitor centre.",
+        "point": [
+          -18.0718367,
+          65.8937445
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/295023751/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently checked the Akureyri Museum operator’s heritage profile and the Icelandic National Museum’s historic house listing, checked the point against the ODbL named turf museum farmhouse outline and distinct church, and screened primary and alternate corpus coordinates. Approved for the publicly visited historical farmhouse only.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the fixed named ODbL turf farmhouse. It covers the museum farmhouse, separate from the neighbouring church and visitor centre.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Akureyri Museum",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Akureyri Museum documents the historic Laufás turf farm as a former vicarage and household. The surviving turf farmhouse is part of the National Museum’s historic buildings collection.",
+        "description_zh": "阿克雷里博物馆记录了劳法斯历史农舍作为旧教区住宅的历史。保存下来的草皮农舍属于冰岛国家博物馆的历史建筑藏品。",
+        "details": "阿克雷里博物馆记录了劳法斯历史农舍作为旧教区住宅的历史。保存下来的草皮农舍属于冰岛国家博物馆的历史建筑藏品。",
+        "geography": {
+          "authority_id": "supplement:auth:is-public:laufas-historic-turf-farm",
+          "countries": [
+            "IS"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the historic turf farmhouse and the National Museum collection.",
+            "id": "auth:is-public:laufas-historic-turf-farm:is-laufas-minja-exa.txt",
+            "license": null,
+            "publisher": "Akureyri Museum",
+            "revision": "Museum operator public source snapshot Original SHA-256 e03733d1f6266f17cb6462b2f694fa7823f306e056ac2b3e22c381022dc5112e.",
+            "title": "Laufás Heritage Site and Museum",
+            "uri": "https://www.minjasafnid.is/en/moya/page/laufas_heritage"
+          }
+        },
+        "id": "auth:is-public:laufas-historic-turf-farm",
+        "location_precision": null,
+        "names": [
+          "Laufás Historic Turf Farm Museum",
+          "冰岛劳法斯历史草皮农舍",
+          "劳法斯草皮屋",
+          "Gamli bærinn Laufás",
+          "Old Turfhouse Laufás",
+          "Laufás turf farm"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -18.0718367,
+          65.8937445
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the historic turf farmhouse and the National Museum collection.",
+            "id": "auth:is-public:laufas-historic-turf-farm:is-laufas-minja-exa.txt",
+            "license": null,
+            "publisher": "Akureyri Museum",
+            "revision": "Museum operator public source snapshot Original SHA-256 e03733d1f6266f17cb6462b2f694fa7823f306e056ac2b3e22c381022dc5112e.",
+            "title": "Laufás Heritage Site and Museum",
+            "uri": "https://www.minjasafnid.is/en/moya/page/laufas_heritage"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the full named outline used to calculate the representative point.",
+            "id": "auth:is-public:laufas-historic-turf-farm:is-laufas-map-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 295023751 with full node geometries Original SHA-256 4922b96ffc53adb2cc6531d3efaff3d8971104b919d563a240ba363eedaefada.",
+            "title": "Gamli bærinn Laufás mapped historic outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/295023751/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Preserves the mapped identity and ordered node references.",
+            "id": "auth:is-public:laufas-historic-turf-farm:is-laufas-map-v7.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 295023751 version 7 Original SHA-256 189103e67c31589c35579c4b1b884c531e9ff46a736da1baf194c32fdd23ecc4.",
+            "title": "Gamli bærinn Laufás fixed outline revision",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/295023751/7"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Gives the database terms and attribution.",
+            "id": "auth:is-public:laufas-historic-turf-farm:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL 1.0 licence notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.minjasafnid.is/en/moya/page/laufas_heritage",
+        "title": "Laufás Historic Turf Farm Museum",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "is-laufas-minja-exa.txt",
+          "sha256": "e03733d1f6266f17cb6462b2f694fa7823f306e056ac2b3e22c381022dc5112e",
+          "uri": "https://www.minjasafnid.is/en/moya/page/laufas_heritage"
+        },
+        {
+          "filename": "is-laufas-map-full.xml",
+          "sha256": "4922b96ffc53adb2cc6531d3efaff3d8971104b919d563a240ba363eedaefada",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/295023751/full"
+        },
+        {
+          "filename": "is-laufas-map-v7.xml",
+          "sha256": "189103e67c31589c35579c4b1b884c531e9ff46a736da1baf194c32fdd23ecc4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/295023751/7"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point computed inside the fixed ODbL outline explicitly naming the Sacred Heart Cathedral. It identifies the current documented cathedral building site, and the historical ceremony evidence does not establish the date of the current fabric.",
+        "point": [
+          173.0072126,
+          1.3325998
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/90810971/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently reconciled the University of the South Pacific documented named headquarters and cathedral with the Australian National University archived first-person ceremony in 1980. Verified a representative point inside the exclusive historic public cathedral. No construction year is inferred.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point computed inside the fixed ODbL outline explicitly naming the Sacred Heart Cathedral. It identifies the current documented cathedral building site, and the historical ceremony evidence does not establish the date of the current fabric.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "University of the South Pacific Repository",
+          "Alaima Talu / Australian National University Press",
+          "The Catholic Leader / Archdiocese of Brisbane",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The historical survey of the Kiribati Catholic Church places Sacred Heart Cathedral at its headquarters in Teaoraereke. A first-person account published by ANU Press records a January 1980 ceremony at the cathedral, and Catholic archival reporting documents the same named cathedral in 2009.",
+        "description_zh": "基里巴斯宗教史资料记载，圣心主教座堂位于南塔拉瓦特阿奥拉雷克的天主教会总部。澳大利亚国立大学出版社出版的亲历记记录了1980年1月在座堂举行的仪式，天主教会出版物也记录了2009年在同名座堂举行的活动。",
+        "details": "基里巴斯宗教史资料记载，圣心主教座堂位于南塔拉瓦特阿奥拉雷克的天主教会总部。澳大利亚国立大学出版社出版的亲历记记录了1980年1月在座堂举行的仪式，天主教会出版物也记录了2009年在同名座堂举行的活动。",
+        "geography": {
+          "authority_id": "supplement:auth:ki-public:teaoraereke-historic-sacred-heart-cathedral",
+          "countries": [
+            "KI"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the Sacred Heart Cathedral at the Kiribati Catholic Church headquarters in Teaoraereke.",
+            "id": "auth:ki-public:teaoraereke-historic-sacred-heart-cathedral:ki-cathedral-usp-original.pdf",
+            "license": null,
+            "publisher": "University of the South Pacific Repository",
+            "revision": "Worldmark Encyclopedia of Religious Practices, second edition, vol. 3, printed p. 230, PDF p. 3 Original SHA-256 4ef70a94bcc5ba98a22b6c4bec9862d191be322db693600f0f4aaba55a4e6fa5.",
+            "title": "Kiribati: Houses of Worship and Holy Places",
+            "uri": "https://repository.usp.ac.fj/id/eprint/7832/1/Kiribati_Vol_3_pg_228_to_236.pdf#page=3"
+          }
+        },
+        "id": "auth:ki-public:teaoraereke-historic-sacred-heart-cathedral",
+        "location_precision": null,
+        "names": [
+          "Sacred Heart Historic Cathedral Site, Teaoraereke",
+          "特阿奥拉雷克圣心主教座堂历史场所",
+          "南塔拉瓦圣心主教座堂",
+          "Sacred Heart Cathedral",
+          "Teaoraereke Cathedral",
+          "Sacred Heart Cathedral, South Tarawa"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          173.0072126,
+          1.3325998
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the Sacred Heart Cathedral at the Kiribati Catholic Church headquarters in Teaoraereke.",
+            "id": "auth:ki-public:teaoraereke-historic-sacred-heart-cathedral:ki-cathedral-usp-original.pdf",
+            "license": null,
+            "publisher": "University of the South Pacific Repository",
+            "revision": "Worldmark Encyclopedia of Religious Practices, second edition, vol. 3, printed p. 230, PDF p. 3 Original SHA-256 4ef70a94bcc5ba98a22b6c4bec9862d191be322db693600f0f4aaba55a4e6fa5.",
+            "title": "Kiribati: Houses of Worship and Holy Places",
+            "uri": "https://repository.usp.ac.fj/id/eprint/7832/1/Kiribati_Vol_3_pg_228_to_236.pdf#page=3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The author recalls a documented 12 January 1980 religious ceremony at the Catholic Cathedral in Tarawa.",
+            "id": "auth:ki-public:teaoraereke-historic-sacred-heart-cathedral:ki-nun-anu-memoir-1980-cathedral.html",
+            "license": null,
+            "publisher": "Alaima Talu / Australian National University Press",
+            "revision": "Primary retrospective, Chapter 9 Original SHA-256 5d4c3130ed2a250cc93891bef2f1638a455438a6ddeaa2292c8f4223fa564432.",
+            "title": "My History: My Calling",
+            "uri": "https://press.anu.edu.au/downloads/press/p22891/mobile/ch09.html"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the same named Sacred Heart Cathedral in South Tarawa as the venue of the community ceremony.",
+            "id": "auth:ki-public:teaoraereke-historic-sacred-heart-cathedral:ki-cathedral-catholic-leader-2009.html",
+            "license": null,
+            "publisher": "The Catholic Leader / Archdiocese of Brisbane",
+            "revision": "14 June 2009, archived institutional report Original SHA-256 023f346bd6345e892ab120629dea6392a88c4f21a0c8c26b633a69c4af2f947c.",
+            "title": "Historic day for Good Samaritans",
+            "uri": "https://catholicleader.com.au/news/historic-day-for-good-samaritans_48755/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the Roman Catholic Cathedral façade and closed perimeter.",
+            "id": "auth:ki-public:teaoraereke-historic-sacred-heart-cathedral:ki-cathedral-open-map-v5.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 90810971 version 5 Original SHA-256 7fd4e958156812cde149de7a1a61e621108f428b16f0ead3ea9aa9bf2f95638f.",
+            "title": "Sacred Heart Cathedral fixed named outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/90810971/5"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The complete named geometry supports a repeatable cathedral representative point.",
+            "id": "auth:ki-public:teaoraereke-historic-sacred-heart-cathedral:ki-cathedral-open-map-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Archived supporting nodes of OpenStreetMap way 90810971 version 5 Original SHA-256 62514425852b48cb72db9a45f04a874df956d16f75f196a9f8b367d2c964746e.",
+            "title": "Sacred Heart Cathedral full outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/90810971/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies ODbL 1.0 and the OpenStreetMap contributor credit.",
+            "id": "auth:ki-public:teaoraereke-historic-sacred-heart-cathedral:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap database licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://repository.usp.ac.fj/id/eprint/7832/1/Kiribati_Vol_3_pg_228_to_236.pdf#page=3",
+        "title": "Sacred Heart Historic Cathedral Site, Teaoraereke",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ki-cathedral-usp-original.pdf",
+          "sha256": "4ef70a94bcc5ba98a22b6c4bec9862d191be322db693600f0f4aaba55a4e6fa5",
+          "uri": "https://repository.usp.ac.fj/id/eprint/7832/1/Kiribati_Vol_3_pg_228_to_236.pdf#page=3"
+        },
+        {
+          "filename": "ki-nun-anu-memoir-1980-cathedral.html",
+          "sha256": "5d4c3130ed2a250cc93891bef2f1638a455438a6ddeaa2292c8f4223fa564432",
+          "uri": "https://press.anu.edu.au/downloads/press/p22891/mobile/ch09.html"
+        },
+        {
+          "filename": "ki-cathedral-catholic-leader-2009.html",
+          "sha256": "023f346bd6345e892ab120629dea6392a88c4f21a0c8c26b633a69c4af2f947c",
+          "uri": "https://catholicleader.com.au/news/historic-day-for-good-samaritans_48755/"
+        },
+        {
+          "filename": "ki-cathedral-open-map-v5.xml",
+          "sha256": "7fd4e958156812cde149de7a1a61e621108f428b16f0ead3ea9aa9bf2f95638f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/90810971/5"
+        },
+        {
+          "filename": "ki-cathedral-open-map-full.xml",
+          "sha256": "62514425852b48cb72db9a45f04a874df956d16f75f196a9f8b367d2c964746e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/90810971/full"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point at the midpoint of the fixed ODbL footway named Passerelle Marguerite. This agrees with the provincial tourism geographic reference at bridge scale and is separately located from the modern Pont de La Foa on route RT1.",
+        "point": [
+          165.8289449,
+          -21.7146928
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/66644889/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently read the public education authority history and South Province heritage listing for the original suspension footbridge. The representative point falls on the fixed named bridge line, separate from the modern adjacent road crossing.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point at the midpoint of the fixed ODbL footway named Passerelle Marguerite. This agrees with the provincial tourism geographic reference at bridge scale and is separately located from the modern Pont de La Foa on route RT1.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Académie de Nouvelle-Calédonie",
+          "Province Sud Tourism / Office de tourisme de La Foa",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Académie de Nouvelle-Calédonie identifies the historic Marguerite suspension footbridge as a La Foa river crossing assembled in 1909. The Southern Province tourism authority records its protection as a historic monument in 1984 and subsequent restoration.",
+        "description_zh": "新喀里多尼亚学区历史资料记载，跨越拉福阿河的玛格丽特悬索人行桥于1909年在当地组装。南省旅游部门记录了该桥于1984年列入历史古迹，之后完成修复。",
+        "details": "新喀里多尼亚学区历史资料记载，跨越拉福阿河的玛格丽特悬索人行桥于1909年在当地组装。南省旅游部门记录了该桥于1984年列入历史古迹，之后完成修复。",
+        "geography": {
+          "authority_id": "supplement:auth:nc-public:la-foa-passerelle-marguerite-historic-footbridge",
+          "countries": [
+            "NC"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historic suspension bridge on the La Foa River and records its assembly in 1909.",
+            "id": "auth:nc-public:la-foa-passerelle-marguerite-historic-footbridge:nc-lafoa-bridge-academie.html",
+            "license": null,
+            "publisher": "Académie de Nouvelle-Calédonie",
+            "revision": "Teaching heritage record updated 17 March 2025 Original SHA-256 2ab1860059e1a16ce2a746b568cfaad3e8c12b6b52df621a4ad9070a5df6b2da.",
+            "title": "La Passerelle Marguerite",
+            "uri": "https://histoire-geo.ac-noumea.nc/spip.php?article531="
+          }
+        },
+        "id": "auth:nc-public:la-foa-passerelle-marguerite-historic-footbridge",
+        "location_precision": null,
+        "names": [
+          "Passerelle Marguerite Historic Footbridge, La Foa",
+          "拉福阿玛格丽特历史人行桥",
+          "玛格丽特人行桥",
+          "Passerelle Marguerite",
+          "Marguerite Footbridge",
+          "La Foa historic suspension footbridge"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          165.8289449,
+          -21.7146928
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historic suspension bridge on the La Foa River and records its assembly in 1909.",
+            "id": "auth:nc-public:la-foa-passerelle-marguerite-historic-footbridge:nc-lafoa-bridge-academie.html",
+            "license": null,
+            "publisher": "Académie de Nouvelle-Calédonie",
+            "revision": "Teaching heritage record updated 17 March 2025 Original SHA-256 2ab1860059e1a16ce2a746b568cfaad3e8c12b6b52df621a4ad9070a5df6b2da.",
+            "title": "La Passerelle Marguerite",
+            "uri": "https://histoire-geo.ac-noumea.nc/spip.php?article531="
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records historic monument protection, restoration, and the footbridge’s position at the southern entrance to La Foa.",
+            "id": "auth:nc-public:la-foa-passerelle-marguerite-historic-footbridge:nc-lafoa-bridge-sud-tourism.html",
+            "license": null,
+            "publisher": "Province Sud Tourism / Office de tourisme de La Foa",
+            "revision": "Public heritage profile 2772061, including published geographic information Original SHA-256 176dc85edbca816415f176036aff97e2a9ab666c7a20c7284edb76d38ed2efd3.",
+            "title": "Passerelle Marguerite",
+            "uri": "https://www.sudtourisme.nc/en/plan-your-trip/what-to-do-in-the-southern-province/culture-and-heritage/passerelle-marguerite-la-foa-en-2772061/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named suspension footbridge separately from the road bridge.",
+            "id": "auth:nc-public:la-foa-passerelle-marguerite-historic-footbridge:nc-lafoa-bridge-way-v6.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 66644889 version 6 Original SHA-256 07db7aa83001269ec70b8bcf2fd0e8dd2304dad7496c3c5d907e85e10a1a7024.",
+            "title": "Passerelle Marguerite fixed pedestrian crossing",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/66644889/6"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The named crossing can be used to recompute the published representative point.",
+            "id": "auth:nc-public:la-foa-passerelle-marguerite-historic-footbridge:nc-lafoa-bridge-way-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Archived geometry of OpenStreetMap way 66644889 version 6 Original SHA-256 8918853daac2c73a8a573a1bec56cde578b0b95fe795e8c8f650acc68def1a86.",
+            "title": "Passerelle Marguerite full node values",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/66644889/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies ODbL 1.0 and the OpenStreetMap contributor credit.",
+            "id": "auth:nc-public:la-foa-passerelle-marguerite-historic-footbridge:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap database licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://histoire-geo.ac-noumea.nc/spip.php?article531=",
+        "title": "Passerelle Marguerite Historic Footbridge, La Foa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nc-lafoa-bridge-academie.html",
+          "sha256": "2ab1860059e1a16ce2a746b568cfaad3e8c12b6b52df621a4ad9070a5df6b2da",
+          "uri": "https://histoire-geo.ac-noumea.nc/spip.php?article531="
+        },
+        {
+          "filename": "nc-lafoa-bridge-sud-tourism.html",
+          "sha256": "176dc85edbca816415f176036aff97e2a9ab666c7a20c7284edb76d38ed2efd3",
+          "uri": "https://www.sudtourisme.nc/en/plan-your-trip/what-to-do-in-the-southern-province/culture-and-heritage/passerelle-marguerite-la-foa-en-2772061/"
+        },
+        {
+          "filename": "nc-lafoa-bridge-way-v6.xml",
+          "sha256": "07db7aa83001269ec70b8bcf2fd0e8dd2304dad7496c3c5d907e85e10a1a7024",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/66644889/6"
+        },
+        {
+          "filename": "nc-lafoa-bridge-way-full.xml",
+          "sha256": "8918853daac2c73a8a573a1bec56cde578b0b95fe795e8c8f650acc68def1a86",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/66644889/full"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside a fixed, named ODbL polygon for the monolith terraces, checked against the named approach road and independent regional gazetteer. It represents the public archaeological landscape without identifying any individual monolith or the full protected boundary.",
+        "point": [
+          134.631893,
+          7.709865
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/205166532/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently checked the Palau heritage ministry’s public whole-landscape description and official register page 6 row B:NE-4:4; recomputed the representative point inside the licensed, fixed named terrace polygon; checked nearby existing primary and alternate points. Approved at site scale without a stone-level locator or an inferred legal boundary.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside a fixed, named ODbL polygon for the monolith terraces, checked against the named approach road and independent regional gazetteer. It represents the public archaeological landscape without identifying any individual monolith or the full protected boundary.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Palau Ministry of Human Resources, Culture, Tourism, and Development / Bureau of Cultural and Historical Preservation",
+          "Palau Bureau of Cultural and Historical Preservation",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Palau’s heritage ministry documents the Badrulchau stone monoliths on ancient terraces between Ollei and Mengellang. The National Register lists this archaeological site under B:NE-4:4, registered in 1989.",
+        "description_zh": "帕劳文化主管部门记录了位于奥莱和门格朗两个聚落之间古代台地上的巴德鲁尔乔石柱群。帕劳国家历史名录于1989年登记这处考古遗址，编号为 B:NE-4:4。",
+        "details": "帕劳文化主管部门记录了位于奥莱和门格朗两个聚落之间古代台地上的巴德鲁尔乔石柱群。帕劳国家历史名录于1989年登记这处考古遗址，编号为 B:NE-4:4。",
+        "geography": {
+          "authority_id": "supplement:auth:pw-public:badrulchau-archaeological-monolith-terraces",
+          "countries": [
+            "PW"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the public monolith terraces between Ollei and Mengellang and documents their formal registration.",
+            "id": "auth:pw-public:badrulchau-archaeological-monolith-terraces:pw-badrulchau-government-registered.html",
+            "license": null,
+            "publisher": "Palau Ministry of Human Resources, Culture, Tourism, and Development / Bureau of Cultural and Historical Preservation",
+            "revision": "Official site description and register entry B:NE-4:4 Original SHA-256 4448bda3fc3b754aee24070ab78cdff38cedda73427f626a367216134011f74e.",
+            "title": "The Stone Monoliths of Ngarchelong",
+            "uri": "https://ministryofhrctd.pw/badrulchau-stone-monoliths/"
+          }
+        },
+        "id": "auth:pw-public:badrulchau-archaeological-monolith-terraces",
+        "location_precision": null,
+        "names": [
+          "Badrulchau Archaeological Monolith Terraces, Ngarchelong",
+          "恩加切隆巴德鲁尔乔古石柱台地",
+          "巴德鲁尔乔石柱区",
+          "Badrulchau Stone Monoliths",
+          "Ngerulechau stone monoliths",
+          "Ngerchelong stone monoliths"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          134.631893,
+          7.709865
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the public monolith terraces between Ollei and Mengellang and documents their formal registration.",
+            "id": "auth:pw-public:badrulchau-archaeological-monolith-terraces:pw-badrulchau-government-registered.html",
+            "license": null,
+            "publisher": "Palau Ministry of Human Resources, Culture, Tourism, and Development / Bureau of Cultural and Historical Preservation",
+            "revision": "Official site description and register entry B:NE-4:4 Original SHA-256 4448bda3fc3b754aee24070ab78cdff38cedda73427f626a367216134011f74e.",
+            "title": "The Stone Monoliths of Ngarchelong",
+            "uri": "https://ministryofhrctd.pw/badrulchau-stone-monoliths/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the class Stone Feature and the registration date 13 September 1989 under B:NE-4:4.",
+            "id": "auth:pw-public:badrulchau-archaeological-monolith-terraces:pw-national-register-2022.pdf",
+            "license": null,
+            "publisher": "Palau Bureau of Cultural and Historical Preservation",
+            "revision": "Updated 9 March 2022, PDF page 6, Ngarchelong row 1 Original SHA-256 bfd86010a41ef7fea013433d0aca1993cbd1e0c06dd045eab1c84a11c9bc2667.",
+            "title": "Palau Register of Historic Places: Ngarchelong",
+            "uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/List-of-Palau-Register-of-Historic-Places-Updated-March-09-2022.pdf#page=6"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Confirms the reproducible, named closed site geometry.",
+            "id": "auth:pw-public:badrulchau-archaeological-monolith-terraces:pw-badrulchau-way-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 205166532 version 2 Original SHA-256 1008f8d70c5dbc2b7d2a623e4cd21abce533ea627297aed2ed9c6dc254236db0.",
+            "title": "Named Ngerchelong stone monolith terraces",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/205166532/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The representative point lies inside the publicly mapped terrace area.",
+            "id": "auth:pw-public:badrulchau-archaeological-monolith-terraces:pw-badrulchau-way-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Archived supporting nodes of OpenStreetMap way 205166532 version 2 Original SHA-256 c8777243fd07fe7acb6b45e404b0dae95100b073059e77622368aaacede53c0b.",
+            "title": "Ngerchelong stone monolith terraces geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/205166532/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies ODbL 1.0 and the OpenStreetMap contributor credit.",
+            "id": "auth:pw-public:badrulchau-archaeological-monolith-terraces:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap database licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://ministryofhrctd.pw/badrulchau-stone-monoliths/",
+        "title": "Badrulchau Archaeological Monolith Terraces, Ngarchelong",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pw-badrulchau-government-registered.html",
+          "sha256": "4448bda3fc3b754aee24070ab78cdff38cedda73427f626a367216134011f74e",
+          "uri": "https://ministryofhrctd.pw/badrulchau-stone-monoliths/"
+        },
+        {
+          "filename": "pw-national-register-2022.pdf",
+          "sha256": "bfd86010a41ef7fea013433d0aca1993cbd1e0c06dd045eab1c84a11c9bc2667",
+          "uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/List-of-Palau-Register-of-Historic-Places-Updated-March-09-2022.pdf#page=6"
+        },
+        {
+          "filename": "pw-badrulchau-way-v2.xml",
+          "sha256": "1008f8d70c5dbc2b7d2a623e4cd21abce533ea627297aed2ed9c6dc254236db0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/205166532/2"
+        },
+        {
+          "filename": "pw-badrulchau-way-full.xml",
+          "sha256": "c8777243fd07fe7acb6b45e404b0dae95100b073059e77622368aaacede53c0b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/205166532/full"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point within the fixed mapped public museum footprint at the official former-court address. A separately mapped field-survey marker for the named museum falls within the same building. The point identifies the former-court site as used by the museum.",
+        "point": [
+          125.5775691,
+          -8.5556948
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/169392013/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the official former court listing and the 2014 gazette confirming museum creation and address. Recomputed containment and confirmed agreement with the independently mapped survey point for the public museum in this distinct historic court building.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point within the fixed mapped public museum footprint at the official former-court address. A separately mapped field-survey marker for the named museum falls within the same building. The point identifies the former-court site as used by the museum.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Timor-Leste",
+          "Democratic Republic of Timor-Leste / Jornal da República",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Timor-Leste’s government identifies the former Díli court on Avenida Cidade de Lisboa as the site of the Archive and Museum of Timorese Resistance. The government gazette records the creation of the museum in December 2005 to preserve the country’s historical memory.",
+        "description_zh": "东帝汶政府名录记载，帝力里斯本城大道的旧法院是东帝汶抵抗运动档案馆和博物馆的所在地。政府公报记录了档案馆和博物馆为保存国家历史记忆于2005年12月设立。",
+        "details": "东帝汶政府名录记载，帝力里斯本城大道的旧法院是东帝汶抵抗运动档案馆和博物馆的所在地。政府公报记录了档案馆和博物馆为保存国家历史记忆于2005年12月设立。",
+        "geography": {
+          "authority_id": "supplement:auth:tl-public:dili-former-court-resistance-museum",
+          "countries": [
+            "TL"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the public archive and museum at the former Díli court on Avenida Cidade de Lisboa.",
+            "id": "auth:tl-public:dili-former-court-resistance-museum:tl-dili-amrt-government-institutions.html",
+            "license": null,
+            "publisher": "Government of Timor-Leste",
+            "revision": "Official national institutions directory, AMRT entry Original SHA-256 5f0ca2a68e48e2814e86928bed1e3379179d31cece4474c983857c266e1bd78f.",
+            "title": "State Institutions: Archive and Museum of Timorese Resistance",
+            "uri": "https://timor-leste.gov.tl/?l=1&lang=pt&p=98"
+          }
+        },
+        "id": "auth:tl-public:dili-former-court-resistance-museum",
+        "location_precision": null,
+        "names": [
+          "Timorese Resistance Museum at the Former Court, Díli",
+          "帝力旧法院与东帝汶抵抗运动博物馆",
+          "东帝汶抵抗运动档案馆与博物馆",
+          "Arquivo e Museu da Resistência Timorense",
+          "Antigo Tribunal de Díli",
+          "Timorese Resistance Archive and Museum"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          125.5775691,
+          -8.5556948
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the public archive and museum at the former Díli court on Avenida Cidade de Lisboa.",
+            "id": "auth:tl-public:dili-former-court-resistance-museum:tl-dili-amrt-government-institutions.html",
+            "license": null,
+            "publisher": "Government of Timor-Leste",
+            "revision": "Official national institutions directory, AMRT entry Original SHA-256 5f0ca2a68e48e2814e86928bed1e3379179d31cece4474c983857c266e1bd78f.",
+            "title": "State Institutions: Archive and Museum of Timorese Resistance",
+            "uri": "https://timor-leste.gov.tl/?l=1&lang=pt&p=98"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Confirms the archive and museum’s founding on 7 December 2005 and its public legal address in Díli.",
+            "id": "auth:tl-public:dili-former-court-resistance-museum:tl-dili-amrt-jornal-2014-law.pdf",
+            "license": null,
+            "publisher": "Democratic Republic of Timor-Leste / Jornal da República",
+            "revision": "Series I No. 30, 3 September 2014, physical PDF pages 1–2, printed pp. 7440–7441 Original SHA-256 8d527a12f2e3883d72f5e7ae881273a6ab21e4074c9615c4a8971d3a7a6b920e.",
+            "title": "Decree-Law No. 22/2014: Statute of the Archive and Museum of Timorese Resistance",
+            "uri": "https://mj.gov.tl/jornal/public/docs/2014/serie_1/SERIE_I_NO_30.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named museum building.",
+            "id": "auth:tl-public:dili-former-court-resistance-museum:tl-dili-amrt-exact-building-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 169392013 version 3 Original SHA-256 7e717d32144cd51729a7a4e11d26aad7adba2f0de862f4ff21208ab611cb5e69.",
+            "title": "Museu de Resistência fixed building outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/169392013/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The located point is computed within the named museum building.",
+            "id": "auth:tl-public:dili-former-court-resistance-museum:tl-dili-amrt-exact-building-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Archived supporting node values for OpenStreetMap way 169392013 version 3 Original SHA-256 c6f373b43abe86cd7459792e961f1b0c069b72289fc37741bf95fe2979b7ae3f.",
+            "title": "Museu de Resistência building node geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/169392013/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "A separate field-survey museum object is located inside the named building on the government’s stated street.",
+            "id": "auth:tl-public:dili-former-court-resistance-museum:tl-dili-amrt-exact-node-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 11664509259 version 3 with field survey attribution Original SHA-256 e6a7971075da9d78b259d6ed7e694c4a01798da31b6db04c444993dc9f943de6.",
+            "title": "Museum of Timorese Resistance field-survey marker",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/11664509259/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies ODbL 1.0 and the OpenStreetMap contributor credit.",
+            "id": "auth:tl-public:dili-former-court-resistance-museum:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap database licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://timor-leste.gov.tl/?l=1&lang=pt&p=98",
+        "title": "Timorese Resistance Museum at the Former Court, Díli",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tl-dili-amrt-government-institutions.html",
+          "sha256": "5f0ca2a68e48e2814e86928bed1e3379179d31cece4474c983857c266e1bd78f",
+          "uri": "https://timor-leste.gov.tl/?l=1&lang=pt&p=98"
+        },
+        {
+          "filename": "tl-dili-amrt-jornal-2014-law.pdf",
+          "sha256": "8d527a12f2e3883d72f5e7ae881273a6ab21e4074c9615c4a8971d3a7a6b920e",
+          "uri": "https://mj.gov.tl/jornal/public/docs/2014/serie_1/SERIE_I_NO_30.pdf"
+        },
+        {
+          "filename": "tl-dili-amrt-exact-building-v3.xml",
+          "sha256": "7e717d32144cd51729a7a4e11d26aad7adba2f0de862f4ff21208ab611cb5e69",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/169392013/3"
+        },
+        {
+          "filename": "tl-dili-amrt-exact-building-full.xml",
+          "sha256": "c6f373b43abe86cd7459792e961f1b0c069b72289fc37741bf95fe2979b7ae3f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/169392013/full"
+        },
+        {
+          "filename": "tl-dili-amrt-exact-node-v3.xml",
+          "sha256": "e6a7971075da9d78b259d6ed7e694c4a01798da31b6db04c444993dc9f943de6",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/11664509259/3"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Round the whole-island GeoNames point 5854914 to 0.001 degrees and verify the result lies inside the fixed named Eastern Island coastline. The representative point is at island-landscape scale and is separate from facilities or monuments on Sand Island.",
+        "point": [
+          -177.33,
+          28.208
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/5854914/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently matched the former 1940s airfield on Eastern Island to the National Park Service and the Fish and Wildlife Service island descriptions. The rounded licensed position represents the whole named island and lies on the fixed land polygon, distinct from Sand Island.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Round the whole-island GeoNames point 5854914 to 0.001 degrees and verify the result lies inside the fixed named Eastern Island coastline. The representative point is at island-landscape scale and is separate from facilities or monuments on Sand Island.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "U.S. National Park Service",
+          "U.S. Fish and Wildlife Service",
+          "GeoNames",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The U.S. National Park Service records construction of land runways on Midway Atoll’s Eastern Island and their wartime use. Regular air operations there ended in 1945. The national wildlife refuge identifies Eastern Island as a separate island from Sand Island.",
+        "description_zh": "美国国家公园管理局记录了在中途岛环礁东岛修建陆上跑道以及二战期间的使用情况。东岛的常规航空活动在1945年结束。保护区资料将东岛与沙岛分别列出。",
+        "details": "美国国家公园管理局记录了在中途岛环礁东岛修建陆上跑道以及二战期间的使用情况。东岛的常规航空活动在1945年结束。保护区资料将东岛与沙岛分别列出。",
+        "geography": {
+          "authority_id": "supplement:auth:um-public:midway-eastern-island-historic-airfield-landscape",
+          "countries": [
+            "UM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the wartime runway landscape and explicitly distinguishes the Eastern Island runways from Sand Island properties.",
+            "id": "auth:um-public:midway-eastern-island-historic-airfield-landscape:um-midway-eastern-nps-history.html",
+            "license": null,
+            "publisher": "U.S. National Park Service",
+            "revision": "Official public history and National Historic Landmark background Original SHA-256 4294a0e7794a9c0bd130c81848de8d2cb01c935664744a94499064b0e293e8ad.",
+            "title": "World War II Facilities at Midway",
+            "uri": "https://www.nps.gov/articles/world-war-ii-facilities-at-midway.htm"
+          }
+        },
+        "id": "auth:um-public:midway-eastern-island-historic-airfield-landscape",
+        "location_precision": null,
+        "names": [
+          "Eastern Island Historic Airfield Landscape, Midway Atoll",
+          "中途岛环礁东岛历史机场景观",
+          "中途岛环礁东岛历史航空遗址",
+          "Eastern Island, Midway",
+          "Eastern Island Midway Airfield",
+          "Midway Eastern Island"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -177.33,
+          28.208
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the wartime runway landscape and explicitly distinguishes the Eastern Island runways from Sand Island properties.",
+            "id": "auth:um-public:midway-eastern-island-historic-airfield-landscape:um-midway-eastern-nps-history.html",
+            "license": null,
+            "publisher": "U.S. National Park Service",
+            "revision": "Official public history and National Historic Landmark background Original SHA-256 4294a0e7794a9c0bd130c81848de8d2cb01c935664744a94499064b0e293e8ad.",
+            "title": "World War II Facilities at Midway",
+            "uri": "https://www.nps.gov/articles/world-war-ii-facilities-at-midway.htm"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Distinguishes Eastern Island, Sand Island and Spit Island within the atoll and documents the historical landscape.",
+            "id": "auth:um-public:midway-eastern-island-historic-airfield-landscape:um-midway-eastern-fws-history.html",
+            "license": null,
+            "publisher": "U.S. Fish and Wildlife Service",
+            "revision": "National Wildlife Refuge overview updated 6 May 2026 Original SHA-256 f7d90769a22901eeedfe96121b550aec6ebddd47e3054ac095f9036e3341f40d.",
+            "title": "Midway Atoll National Wildlife Refuge: About Us",
+            "uri": "https://www.fws.gov/locations/midway-atoll-national-wildlife-refuge/about-us"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the named island’s geographic point separate from Sand Island.",
+            "id": "auth:um-public:midway-eastern-island-historic-airfield-landscape:um-midway-eastern-geonames-5854914.rdf",
+            "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+            "publisher": "GeoNames",
+            "revision": "Whole-island GeoNames feature 5854914, T.ISL Original SHA-256 a97328a47b2affd81718494b5a148cad79d1fd5f2f9323a091de0f0153697ec6.",
+            "title": "Eastern Island, Midway Islands",
+            "uri": "https://sws.geonames.org/5854914/about.rdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Fixes the named island boundary and supporting node order.",
+            "id": "auth:um-public:midway-eastern-island-historic-airfield-landscape:um-midway-eastern-way-v34.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 42062497 version 34 Original SHA-256 d43caaed60cd054c292101abafdab3b90e49aaed4296b4fe8a460b3f7d7a4a07.",
+            "title": "Eastern Island fixed coastline outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/42062497/34"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The whole-island representative point lies inside the public mapped coastline.",
+            "id": "auth:um-public:midway-eastern-island-historic-airfield-landscape:um-midway-eastern-way-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Archived full node values for way 42062497 version 34 Original SHA-256 0ae3d26bf887098beaa71ab484f4ac13e494877f77fbd7e2a17f4e9a51dfdd27.",
+            "title": "Eastern Island coastline node geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/42062497/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the Creative Commons attribution terms for gazetteer coordinates.",
+            "id": "auth:um-public:midway-eastern-island-historic-airfield-landscape:geonames-license.html",
+            "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+            "publisher": "GeoNames",
+            "revision": "Public geographic dataset licence Original SHA-256 f04a7f6ffeacc6acd6520b359d5070839be045ac0e035de202f1afb90fcdfbb6.",
+            "title": "GeoNames geographical gazetteer data terms",
+            "uri": "https://www.geonames.org/about.html"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies ODbL 1.0 and the OpenStreetMap contributor credit.",
+            "id": "auth:um-public:midway-eastern-island-historic-airfield-landscape:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap database licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.nps.gov/articles/world-war-ii-facilities-at-midway.htm",
+        "title": "Eastern Island Historic Airfield Landscape, Midway Atoll",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "um-midway-eastern-nps-history.html",
+          "sha256": "4294a0e7794a9c0bd130c81848de8d2cb01c935664744a94499064b0e293e8ad",
+          "uri": "https://www.nps.gov/articles/world-war-ii-facilities-at-midway.htm"
+        },
+        {
+          "filename": "um-midway-eastern-fws-history.html",
+          "sha256": "f7d90769a22901eeedfe96121b550aec6ebddd47e3054ac095f9036e3341f40d",
+          "uri": "https://www.fws.gov/locations/midway-atoll-national-wildlife-refuge/about-us"
+        },
+        {
+          "filename": "um-midway-eastern-geonames-5854914.rdf",
+          "sha256": "a97328a47b2affd81718494b5a148cad79d1fd5f2f9323a091de0f0153697ec6",
+          "uri": "https://sws.geonames.org/5854914/about.rdf"
+        },
+        {
+          "filename": "um-midway-eastern-way-v34.xml",
+          "sha256": "d43caaed60cd054c292101abafdab3b90e49aaed4296b4fe8a460b3f7d7a4a07",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/42062497/34"
+        },
+        {
+          "filename": "um-midway-eastern-way-full.xml",
+          "sha256": "0ae3d26bf887098beaa71ab484f4ac13e494877f77fbd7e2a17f4e9a51dfdd27",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/42062497/full"
+        },
+        {
+          "filename": "geonames-license.html",
+          "sha256": "f04a7f6ffeacc6acd6520b359d5070839be045ac0e035de202f1afb90fcdfbb6",
+          "uri": "https://www.geonames.org/about.html"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Thousandth-degree rounding of a fixed named ODbL major waterfall only. It represents the larger public cultural landscape in the named river section.",
+        "point": [
+          30.915,
+          -10.112
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/918841789/2",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently compared the national heritage agency’s archived profile with the public Zambia Tourism Agency description of the three falls, verified the fixed ODbL major waterfall and thousandth-degree rounding, and checked primary and alternate corpus coordinates. Approved for the public cultural landscape without a ritual location or infrastructure locator.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Thousandth-degree rounding of a fixed named ODbL major waterfall only. It represents the larger public cultural landscape in the named river section.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Zambia National Heritage Conservation Commission",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Zambia’s National Heritage Commission records the Chishimba Waterfalls National Monument as a landscape of national cultural significance on the Luombe River. It describes the three named successive falls.",
+        "description_zh": "赞比亚国家遗产委员会将卢翁贝河上的奇辛巴瀑布国家纪念地列为具有全国文化意义的景观，并记载了三处连续瀑布的名称。",
+        "details": "赞比亚国家遗产委员会将卢翁贝河上的奇辛巴瀑布国家纪念地列为具有全国文化意义的景观，并记载了三处连续瀑布的名称。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:chishimba-falls-cultural-landscape",
+          "countries": [
+            "ZM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the national monument and describes the three named falls and national traditions.",
+            "id": "auth:zm-public:chishimba-falls-cultural-landscape:zm-chishimba-nhcc-primary-exa.txt",
+            "license": null,
+            "publisher": "Zambia National Heritage Conservation Commission",
+            "revision": "National heritage agency public site profile, text snapshot Original SHA-256 cb3e02be94bca86ee89ba7d2d674822f8cd96951b4295d1697ab5586f7f1d04d.",
+            "title": "Northern Region: Chishimba Falls",
+            "uri": "https://www.nationalheritagezm.com/northern-region/"
+          }
+        },
+        "id": "auth:zm-public:chishimba-falls-cultural-landscape",
+        "location_precision": null,
+        "names": [
+          "Chishimba Falls National Monument Cultural Landscape",
+          "赞比亚奇辛巴瀑布国家纪念地文化景观",
+          "奇辛巴瀑布文化景观",
+          "Chishimba Waterfalls National Monument",
+          "Chisimba Falls"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          30.915,
+          -10.112
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the national monument and describes the three named falls and national traditions.",
+            "id": "auth:zm-public:chishimba-falls-cultural-landscape:zm-chishimba-nhcc-primary-exa.txt",
+            "license": null,
+            "publisher": "Zambia National Heritage Conservation Commission",
+            "revision": "National heritage agency public site profile, text snapshot Original SHA-256 cb3e02be94bca86ee89ba7d2d674822f8cd96951b4295d1697ab5586f7f1d04d.",
+            "title": "Northern Region: Chishimba Falls",
+            "uri": "https://www.nationalheritagezm.com/northern-region/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the named place coordinate used to place the historical site.",
+            "id": "auth:zm-public:chishimba-falls-cultural-landscape:zm-chishimba-names-osm-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM node 918841789 version 2 Original SHA-256 77277dc3ad843dc373af3328b83782902f219824a7b7aa3effddf60d6cbfda91.",
+            "title": "Chishimba Falls mapped representative point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/918841789/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Gives the database terms and attribution.",
+            "id": "auth:zm-public:chishimba-falls-cultural-landscape:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL 1.0 licence notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.nationalheritagezm.com/northern-region/",
+        "title": "Chishimba Falls National Monument Cultural Landscape",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-chishimba-nhcc-primary-exa.txt",
+          "sha256": "cb3e02be94bca86ee89ba7d2d674822f8cd96951b4295d1697ab5586f7f1d04d",
+          "uri": "https://www.nationalheritagezm.com/northern-region/"
+        },
+        {
+          "filename": "zm-chishimba-names-osm-v2.xml",
+          "sha256": "77277dc3ad843dc373af3328b83782902f219824a7b7aa3effddf60d6cbfda91",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/918841789/2"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Eleven individually documented public heritage, museum, original infrastructure and archaeological landscapes with checked historic place identity."
+}

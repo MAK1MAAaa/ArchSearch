@@ -144,7 +144,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("NA", "auth:na-public:", 9),
             ("BW", "auth:bw-public:", 6),
             ("ZW", "auth:zw-public:", 4),
-            ("ZM", "auth:zm-public:", 7),
+            ("ZM", "auth:zm-public:", 8),
             ("ID", "auth:id-public:", 19),
             ("KG", "auth:kg-public:", 6),
             ("TJ", "auth:tj-public:", 4),
@@ -214,7 +214,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("AT", "auth:at-public:", 5),
             ("FO", "auth:fo-public:", 8),
             ("GL", "auth:gl-public:", 9),
-            ("IS", "auth:is-public:", 6),
+            ("IS", "auth:is-public:", 7),
         ):
             points = client.get(f"/api/catalogue?country={country}").json()["points"]
             added = [point for point in points if point["id"].startswith(prefix)]
