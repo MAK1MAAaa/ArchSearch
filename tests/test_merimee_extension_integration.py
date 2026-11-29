@@ -85,10 +85,10 @@ def test_three_statistical_area_directories_paginate_without_country_inference(
         assert all(s["repr_point"] is not None and s["geography"]["countries"] == [area]
                    for p in pages for s in p["sites"])
     coverage = client.get("/api/coverage").json()
-    assert coverage["corpus_version"] == "global-v24" and coverage["total"] == 6064
+    assert coverage["corpus_version"] == "global-v24" and coverage["total"] == 6073
     assert len(coverage["countries"]) == 248
-    assert coverage["locations"] == {"mapped": 5668, "polar": 3, "unknown": 393}
-    assert coverage["spatial_locations"]["display_points"] == 10071
+    assert coverage["locations"] == {"mapped": 5677, "polar": 3, "unknown": 393}
+    assert coverage["spatial_locations"]["display_points"] == 10080
     assert client.get("/api/sites/auth:fr-merimee:PA97300012").status_code == 404
     whole = client.get("/api/sites/auth:fr-merimee:PA97300021").json()
     assert whole["title"] == "Entités archéologiques de l’Inselberg de la Mamilipann"
@@ -146,5 +146,5 @@ def test_new_diagnostic_queries_preserve_the_unconfirmed_relevance_gate(tmp_path
     queries = cohort.DATA_DIR / "queries-merimee-extension.json"
     assert [p.id for p in load_queries(queries)] == [f"mx{i:02}" for i in range(1, 21)]
     report = evaluate_corpus(tmp_path / "no-model", tmp_path / "rankings.json", queries=queries)
-    assert report["corpus_count"] == 6064 and report["metrics"] is None
+    assert report["corpus_count"] == 6073 and report["metrics"] is None
     assert not report["qrels"]["confirmed"] and not report["runs_complete"]
