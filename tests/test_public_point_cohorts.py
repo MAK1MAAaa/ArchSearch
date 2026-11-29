@@ -185,7 +185,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("SE", "auth:se-raa:", 2),
             ("PL", "auth:pl-public:", 20),
             ("CV", "auth:cv-public:", 8),
-            ("CM", "auth:cm-public:", 6),
+            ("CM", "auth:cm-public:", 7),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 7),
             ("CN", "auth:cn-public:", 10),
