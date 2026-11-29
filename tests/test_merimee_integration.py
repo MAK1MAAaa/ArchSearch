@@ -78,7 +78,7 @@ def test_statistical_area_mapping_preserves_old_source_region_and_components(
     merimee_client: TestClient,
 ) -> None:
     client = merimee_client
-    expected = {"GP": 112, "BL": 7, "MF": 5, "MQ": 124, "RE": 205}
+    expected = {"GP": 112, "BL": 7, "MF": 6, "MQ": 124, "RE": 205}
     for area, count in expected.items():
         pages = [client.get("/api/sites", params={"country": area, "limit": 50,
                                                  "offset": n}).json()
@@ -93,8 +93,8 @@ def test_statistical_area_mapping_preserves_old_source_region_and_components(
     assert client.get("/api/sites/auth:fr-merimee:PA97400023").status_code == 404
     assert client.get("/api/sites/auth:fr-merimee:PA97400026").status_code == 200
     coverage = client.get("/api/coverage").json()
-    assert coverage["total"] == 5839 and len(coverage["countries"]) == 248
-    assert coverage["locations"] == {"mapped": 5443, "polar": 3, "unknown": 393}
+    assert coverage["total"] == 5869 and len(coverage["countries"]) == 248
+    assert coverage["locations"] == {"mapped": 5473, "polar": 3, "unknown": 393}
 
 
 def test_source_wgs84_axis_and_missing_points_do_not_become_guessed_centres(
@@ -123,7 +123,7 @@ def test_commune_browse_retains_compound_values_and_existing_source_memberships(
         assert facets["ready"] and facets["supported"]
         assert facets["subdivision_version"] == "source-subdivisions-v11"
         assert facets["assigned"] == count
-        assert facets["unassigned"] == (4 if area == "MF" else 0)
+        assert facets["unassigned"] == (5 if area == "MF" else 0)
         assert "多地值不拆分" in facets["note"]
     detail = client.get("/api/sites/auth:fr-merimee:PA97400026/subdivisions").json()
     assert len(detail["subdivisions"]) == 1
@@ -149,5 +149,5 @@ def test_original_name_bm25_works_without_model_and_evaluation_stays_unscored(
     query_file = Path(__file__).parents[1] / "src/archsearch/data/queries-merimee.json"
     assert [q.id for q in load_queries(query_file)] == [f"me{i:02}" for i in range(1, 21)]
     report = evaluate_corpus(tmp_path / "no-model", tmp_path / "rankings.json", queries=query_file)
-    assert report["corpus_count"] == 5839 and report["metrics"] is None
+    assert report["corpus_count"] == 5869 and report["metrics"] is None
     assert not report["qrels"]["confirmed"] and not report["runs_complete"]
