@@ -198,7 +198,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("GM", "auth:gm-public:", 7),
             ("MR", "auth:mr-public:", 7),
             ("ML", "auth:ml-public:", 3),
-            ("MU", "auth:mu-public:", 5),
+            ("MU", "auth:mu-public:", 11),
             ("SC", "auth:sc-public:", 7),
             ("MG", "auth:mg-public:", 7),
             ("MV", "auth:mv-public:", 6),
