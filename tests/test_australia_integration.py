@@ -53,10 +53,10 @@ def test_published_text_derivatives_rebuild_twice_without_network(tmp_path: Path
 def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(tmp_path: Path) -> None:
     with TestClient(create_app(home=tmp_path)) as client:
         coverage = client.get("/api/coverage").json()
-        assert coverage["total"] == 6090 and coverage["corpus_version"] == "global-v24"
+        assert coverage["total"] == 6097 and coverage["corpus_version"] == "global-v24"
         assert len(coverage["countries"]) == 248 and len(coverage["regions"]) == 7
         countries = {row["id"]: row["count"] for row in coverage["countries"]}
-        assert countries["AU"] == 113 and countries["NF"] == 8
+        assert countries["AU"] == 113 and countries["NF"] == 9
         nf = client.get("/api/sites", params={"country": "NF"}).json()
         mapped_ids = {
             "auth:nf-public:Q103403723", "auth:nf-public:Q85806395",
@@ -64,8 +64,9 @@ def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(tmp_pat
             "auth:nf-public:kingston-commissariat-store", "auth:nf-public:kingston-new-gaol",
             "auth:nf-public:kingston-pier-store",
             "auth:nf-public:kingston-old-military-barracks-heritage-compound",
+            "auth:nf-public:kingston-no10-quality-row-house-museum",
         }
-        assert nf["total"] == 8 and {row["id"] for row in nf["sites"]} == {
+        assert nf["total"] == 9 and {row["id"] for row in nf["sites"]} == {
             *mapped_ids, "auth:au-nhl:106167",
         }
         sirius = client.get("/api/sites/auth:au-nhl:106167").json()
@@ -74,7 +75,7 @@ def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(tmp_pat
         mapped = client.get("/api/sites", params={
             "country": "NF", "bbox": "-180,-90,180,90",
         }).json()
-        assert mapped["total"] == 7 and {row["id"] for row in mapped["sites"]} == mapped_ids
+        assert mapped["total"] == 8 and {row["id"] for row in mapped["sites"]} == mapped_ids
         areas = client.get("/api/sites/auth:au-nhl:106167/areas").json()
         assert areas["ready"] and areas["features"] and areas["label"] == "现代遗产登记范围"
         assert "不是古代遗址轮廓" in areas["note"]
