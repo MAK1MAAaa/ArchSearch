@@ -172,7 +172,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("MD", "auth:md-public:", 10),
             ("RO", "auth:ro-public:", 10),
             ("BM", "auth:bm-public:", 6),
-            ("KY", "auth:ky-public:", 5),
+            ("KY", "auth:ky-public:", 6),
             ("NU", "auth:nu-public:", 5),
             ("KR", "auth:kr-khs:", 21),
             ("BG", "auth:bg-public:", 9),
@@ -200,7 +200,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("ML", "auth:ml-public:", 2),
             ("MU", "auth:mu-public:", 4),
             ("SC", "auth:sc-public:", 5),
-            ("MG", "auth:mg-public:", 4),
+            ("MG", "auth:mg-public:", 5),
             ("MV", "auth:mv-public:", 5),
             ("AU", "auth:au-ga2012:", 16),
             ("AU", "auth:au-public:", 11),
@@ -283,7 +283,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert malindi["geography"]["countries"] == ["KE"]
         assert malindi["chronology"]["status"] == "insufficient"
         assert {"id": "PR", "label": "Puerto Rico", "count": 7} in countries
-        assert {"id": "VI", "label": "United States Virgin Islands", "count": 5} in countries
+        assert {"id": "VI", "label": "United States Virgin Islands", "count": 6} in countries
         lighthouse = client.get("/api/sites/auth:nps-caribbean:81000560").json()
         assert lighthouse["repr_point"] == [-67.270805, 18.361977777777778]
         assert client.get("/api/sites/auth:nps-caribbean:97001269").status_code == 404
@@ -486,7 +486,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert "its own ticketed route" in pelisor["details"]
 
         assert {"id": "BM", "label": "Bermuda", "count": 6} in countries
-        assert {"id": "KY", "label": "Cayman Islands", "count": 5} in countries
+        assert {"id": "KY", "label": "Cayman Islands", "count": 6} in countries
         talava = client.get("/api/sites/auth:nu-public:talava-arches").json()
         assert talava["repr_point"] == [-169.87741666666668, -18.95925]
         assert any(
