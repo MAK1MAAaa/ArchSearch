@@ -891,6 +891,204 @@ LOW_COVERAGE_BOUVET_ARCHIVE_PUBLIC = NamedPlaceCohort(
         ("BV", "Bouvet Island"),
     ),
 )
+LOW_COVERAGE_GLOBAL_PRIORITY_PUBLIC = NamedPlaceCohort(
+    "low-coverage-global-priority-public-v1",
+    "global-v23",
+    "low_coverage_global_priority_public",
+    "df527a9a59ff2e6de2ee0984f9917e27a45acc729956b2e6b75379f1b59668a1",
+    "dd0c97807bc3373b2179bf07e2b182dbb2d745406f94163b3f3a3e0b97b13c96",
+)
+
+
+LOW_COVERAGE_ISLANDS_AND_HERITAGE_PUBLIC = NamedPlaceCohort(
+    "low-coverage-islands-and-heritage-public-v1",
+    "global-v23",
+    "low_coverage_islands_and_heritage_public",
+    "6f3e584876dd86281eee3375487ffce4866bbbcffcaa89edcfab85a5cbed195a",
+    "5efae8bb088752143c17fba6c0d029eecbfa76375c407fb437e0816501496a21",
+)
+
+
+LOW_COVERAGE_ATLANTIC_AFRICA_PACIFIC_PUBLIC = NamedPlaceCohort(
+    "low-coverage-atlantic-africa-pacific-public-v1",
+    "global-v23",
+    "low_coverage_atlantic_africa_pacific_public",
+    "524a1b8be08dc693f053032b7d565e81839a5aef08c2164c52873f49e594769b",
+    "1879c2dec67d02207c7e983675ab0d40eab25d1d1aa13f116bd72a8832ca41f3",
+)
+
+
+LOW_COVERAGE_EUROPE_AND_KOREA_PUBLIC = NamedPlaceCohort(
+    "low-coverage-europe-and-korea-public-v1",
+    "global-v23",
+    "low_coverage_europe_and_korea_public",
+    "41e2321ac1cb3331e0a9e242cec8405b4a13fe6f93f7e3f0b5e08197ccd2cbb6",
+    "86096515e2e78b44077c7a360299f1238648d3c93704ef8c514f4db4685d97d1",
+)
+
+
+LOW_COVERAGE_GLOBAL_FOLLOWUP_PUBLIC = NamedPlaceCohort(
+    "low-coverage-global-followup-public-v1",
+    "global-v23",
+    "low_coverage_global_followup_public",
+    "730a49a9625e0b23f2d39ad03d470c43970ff0be11d2112c26c65a46880dd31d",
+    "7ed2d2deaaf1cf373cd0c238c5668f55404bdf4dc02934a820dd449f5e6055ec",
+)
+
+
+LOW_COVERAGE_ISLANDS_AND_LANDSCAPES_PUBLIC = NamedPlaceCohort(
+    "low-coverage-islands-and-landscapes-public-v1",
+    "global-v23",
+    "low_coverage_islands_and_landscapes_public",
+    "90262179b015942422a9b79b6ea3caf25422c3a31a39cb11468565e48e6b290b",
+    "e42bfb9b7a00b84d0088e2628c972efc901596e9c3255ba0ff974fed4e6ac669",
+)
+
+
+LOW_COVERAGE_REGIONAL_HERITAGE_PUBLIC = NamedPlaceCohort(
+    "low-coverage-regional-heritage-public-v1",
+    "global-v23",
+    "low_coverage_regional_heritage_public",
+    "d868066704d11c207b7612a0e0b581948c9e59597bd0a1d4f5caaf4928b73e26",
+    "287bd8f8c3c1642d82d5664a880e3a29ed4a1a315e9506179a49c468d63d39c0",
+)
+
+
+LOW_COVERAGE_LOCAL_CULTURE_PUBLIC = NamedPlaceCohort(
+    "low-coverage-local-culture-public-v1",
+    "global-v23",
+    "low_coverage_local_culture_public",
+    "aa4ecab4bae128d4d07a0ecc14fed9e71f423fd32aeb4d748b3a70068bee982a",
+    "b5d6857fdf7e5e57e6666ba048f5bb87ca7c78cd87cf2070c0b224b9bcd92bc0",
+)
+
+
+LOW_COVERAGE_REGIONAL_SITES_PUBLIC = NamedPlaceCohort(
+    "low-coverage-regional-sites-public-v1",
+    "global-v23",
+    "low_coverage_regional_sites_public",
+    "009669991d11a81340c6ebba92f4a36e146df378e118dc71cadb37d9a010c0b5",
+    "d84a98c943008bdb5589a4cce9f54262dfb53a6ca11a5680ff6b4e9b0db1102f",
+)
+
+
+LOW_COVERAGE_PUBLIC_PLACES = NamedPlaceCohort(
+    "low-coverage-public-places-v1",
+    "global-v23",
+    "low_coverage_public_places",
+    "dde177789c774001304674592bc5b75944007045fbecc51882b3a50c20076c31",
+    "b0dac797ec03fcf19415d4150eb7d646b656ca88292f54d72753ec10d6f7b1ad",
+)
+
+
+LOW_COVERAGE_REMOTE_AND_CIVIC_PUBLIC = NamedPlaceCohort(
+    "low-coverage-remote-and-civic-public-v1",
+    "global-v23",
+    "low_coverage_remote_and_civic_public",
+    "f50f5bd9076ea0a20bb620d44f1c231e484ebda4a956b71a02bb26bf2f4c91d3",
+    "c2514a7ce453bcd386bb7861c36e72c21f1cba4820a5ad8b22ca885a2db269d2",
+)
+
+
+LOW_COVERAGE_PUBLIC_LANDSCAPES = NamedPlaceCohort(
+    "low-coverage-public-landscapes-v1",
+    "global-v23",
+    "low_coverage_public_landscapes",
+    "fa405306c9ea761031762d9889bd1c7669c612d33009d839ca79ee7185207677",
+    "1ca9dde3a2e7c3285d15ece5f2a6bb7dd5730bcd02084e8d62e001550aaad362",
+)
+
+
+LOW_COVERAGE_PLACES_AND_LANDSCAPES_PUBLIC = NamedPlaceCohort(
+    "low-coverage-places-and-landscapes-public-v1",
+    "global-v23",
+    "low_coverage_places_and_landscapes_public",
+    "fb903102b1e8565fc54e58208aabad27e7cc898620c3b1da9d9e5bb631f5e435",
+    "ba4e24fb3b1175c999a0fd75ca7409bdfe4fd4f355e71bb53845332240b7c2a4",
+)
+
+
+LOW_COVERAGE_PUBLIC_HERITAGE_PRECINCTS = NamedPlaceCohort(
+    "low-coverage-public-heritage-precincts-v1",
+    "global-v23",
+    "low_coverage_public_heritage_precincts",
+    "5f8967ba73d32a3542e1d61576723674e605f02d94064b5e577cb689091cf9d7",
+    "cb2887ae0845f7868dbdad28d42862faa88d0ac695fb2066aba0c81c1375b90a",
+)
+
+
+LOW_COVERAGE_PUBLIC_HERITAGE_SITES = NamedPlaceCohort(
+    "low-coverage-public-heritage-sites-v1",
+    "global-v23",
+    "low_coverage_public_heritage_sites",
+    "c816d70211fa511292087aea56ad81b525e7f3464d4978f991f71db5cecf0338",
+    "6aa8c2c8e1258e1e2126b322c1730322e58736d51c765c3347af705ead06c945",
+)
+
+
+LOW_COVERAGE_HERITAGE_BUILDINGS_AND_PLACES = NamedPlaceCohort(
+    "low-coverage-heritage-buildings-and-places-v1",
+    "global-v23",
+    "low_coverage_heritage_buildings_and_places",
+    "80d92b9d50dbd231b953c283f2fc0a5da70f0d9533041e90b0cbbb0f6826942f",
+    "c64bb692493838bf9960d32001ec3003add9d3d5ce42ee7230c56aba33641987",
+)
+
+
+LOW_COVERAGE_CIVIC_AND_CULTURAL_HERITAGE = NamedPlaceCohort(
+    "low-coverage-civic-and-cultural-heritage-v1",
+    "global-v23",
+    "low_coverage_civic_and_cultural_heritage",
+    "afd6c69292a33d1f505d6302ef8eba5dd54dfb06a03b3d427de697b91c9e21df",
+    "1a67a9448c140a521842e0e2c9df1cc0c754d9f9033fcd1524d56d3d9c314c92",
+)
+
+
+LOW_COVERAGE_HISTORIC_COMMUNITIES_AND_STRUCTURES = NamedPlaceCohort(
+    "low-coverage-historic-communities-and-structures-v1",
+    "global-v23",
+    "low_coverage_historic_communities_and_structures",
+    "275ff64739ccd9a75dc89ce26d27c868c91df7e302568ad8593cc39c680c3928",
+    "4914f2a311bade41be665f2e1959aef76c2e7180814f62be74dc5c198ff1fe7d",
+)
+
+
+LOW_COVERAGE_ISLAND_GARDENS_AND_PUBLIC_SITES = NamedPlaceCohort(
+    "low-coverage-island-gardens-and-public-sites-v1",
+    "global-v23",
+    "low_coverage_island_gardens_and_public_sites",
+    "16d0b20da9a86eda003d4a47c329ba21f28e503e692ab09aba404dbe7012017f",
+    "cfe25589d8b69b13fe53243bdbb0845256ef547a344d60868b4f43907255d449",
+)
+
+
+LOW_COVERAGE_AFRICAN_SETTLEMENTS_AND_BUILDINGS = NamedPlaceCohort(
+    "low-coverage-african-settlements-and-buildings-v1",
+    "global-v23",
+    "low_coverage_african_settlements_and_buildings",
+    "2c36b0d131dd18f28c70e4e66b31b46c39cfbf0704acabd07cf72de1b8f8a190",
+    "ca4ca4c0c8dee269b386aa5e85b9a80b97038da3fde5031818ddf2d0ef5c37cc",
+)
+
+
+LOW_COVERAGE_CATALOGUED_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "low-coverage-catalogued-public-heritage-v1",
+    "global-v23",
+    "low_coverage_catalogued_public_heritage",
+    "c074c0f7c802d0c84670f2d1f15cfb4b547eb3805228e7618e5c3eebb3438d04",
+    "bc337f9ff620b33ba587cf0a3cea955cfb23cba59e3798e84c9ad9ed27e6a0ac",
+)
+
+
+LOW_COVERAGE_HISTORIC_CHURCH_SITES = NamedPlaceCohort(
+    "low-coverage-historic-church-sites-v1",
+    "global-v23",
+    "low_coverage_historic_church_sites",
+    "93fbe123f4c503b54b19a6a530e86bf56b1a3708b34694e372e567d7988669ec",
+    "071a6be7627445ab9ae11a835752beac22f872b43848851536368a955e0ece80",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -972,6 +1170,28 @@ POINT_COHORTS = (
     LOW_COVERAGE_NORFOLK_BRUNEI_VANUATU_SAINT_MARTIN_PUBLIC,
     LOW_COVERAGE_CENTRAL_AFRICA_CARIBBEAN_FOLLOWUP_PUBLIC,
     LOW_COVERAGE_BOUVET_ARCHIVE_PUBLIC,
+    LOW_COVERAGE_GLOBAL_PRIORITY_PUBLIC,
+    LOW_COVERAGE_ISLANDS_AND_HERITAGE_PUBLIC,
+    LOW_COVERAGE_ATLANTIC_AFRICA_PACIFIC_PUBLIC,
+    LOW_COVERAGE_EUROPE_AND_KOREA_PUBLIC,
+    LOW_COVERAGE_GLOBAL_FOLLOWUP_PUBLIC,
+    LOW_COVERAGE_ISLANDS_AND_LANDSCAPES_PUBLIC,
+    LOW_COVERAGE_REGIONAL_HERITAGE_PUBLIC,
+    LOW_COVERAGE_LOCAL_CULTURE_PUBLIC,
+    LOW_COVERAGE_REGIONAL_SITES_PUBLIC,
+    LOW_COVERAGE_PUBLIC_PLACES,
+    LOW_COVERAGE_REMOTE_AND_CIVIC_PUBLIC,
+    LOW_COVERAGE_PUBLIC_LANDSCAPES,
+    LOW_COVERAGE_PLACES_AND_LANDSCAPES_PUBLIC,
+    LOW_COVERAGE_PUBLIC_HERITAGE_PRECINCTS,
+    LOW_COVERAGE_PUBLIC_HERITAGE_SITES,
+    LOW_COVERAGE_HERITAGE_BUILDINGS_AND_PLACES,
+    LOW_COVERAGE_CIVIC_AND_CULTURAL_HERITAGE,
+    LOW_COVERAGE_HISTORIC_COMMUNITIES_AND_STRUCTURES,
+    LOW_COVERAGE_ISLAND_GARDENS_AND_PUBLIC_SITES,
+    LOW_COVERAGE_AFRICAN_SETTLEMENTS_AND_BUILDINGS,
+    LOW_COVERAGE_CATALOGUED_PUBLIC_HERITAGE,
+    LOW_COVERAGE_HISTORIC_CHURCH_SITES,
 )
 
 

@@ -1,0 +1,1163 @@
+{
+  "base_count": 6035,
+  "base_ids_sha256": "3c9f0a480e6fe34920dd75f0df83c4b62f4385836bed20cb1cbb72b4d6ec374c",
+  "base_sites_sha256": "c22f45847010070616af67c8e4a554428ad17734bc9e6366ba41dea3283572d1",
+  "cohort_version": "low-coverage-african-settlements-and-buildings-v1",
+  "corpus_version": "global-v23",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The named riverside village stands as the representative settlement point. A historical fort, former administrative building or current facility is not individually located.",
+        "point": [
+          19.2584773,
+          5.0288617
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2485435483/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Cross-checked the diplomatic archive and published source chronology for Fort-de-Possel and the 1906 capital transfer. Confirmed the licensed named settlement marker at river-settlement scale.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "French diplomatic archives identify Fort-de-Possel as a historical settlement on the Ubangi River. A historical chronology documents its brief role as the colonial administrative seat in 1906 before the seat moved to Bangui.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "French Ministry for Europe and Foreign Affairs, Archives diplomatiques",
+          "Council for the Development of Social Science Research in Africa (CODESRIA)",
+          "Published territorial history, Répertoire de l’administration territoriale de la République centrafricaine",
+          "OpenStreetMap Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "French diplomatic archives identify Fort-de-Possel as a historical settlement on the Ubangi River. A historical chronology documents its brief role as the colonial administrative seat in 1906 before the seat moved to Bangui.",
+        "description_zh": "法国外交档案将波塞尔堡记为乌班吉河畔的历史聚落。历史年表记载，波塞尔在1906年短期充当殖民行政中心，之后该中心迁至班吉。",
+        "details": "法国外交档案将波塞尔堡记为乌班吉河畔的历史聚落。历史年表记载，波塞尔在1906年短期充当殖民行政中心，之后该中心迁至班吉。",
+        "geography": {
+          "authority_id": "supplement:auth:cf-public:possel-historic-river-settlement",
+          "countries": [
+            "CF"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The historical archive inventory names Fort-de-Possel as a settlement on the Ubangi River, separately from Fort-Sibut, Bangui and Mobaye.",
+            "id": "auth:cf-public:possel-historic-river-settlement:cf-possel-capital-diplomatic-archive.pdf",
+            "license": null,
+            "publisher": "French Ministry for Europe and Foreign Affairs, Archives diplomatiques",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 b6ba4843af428aaee7add5890ddff849dd836038554c828c9bb17d27b16b44bf.",
+            "title": "Bangui, administration française en Oubangui-Chari, historical introduction to FR MAE 67PO/1",
+            "uri": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/faee8287-d8a8-454b-8c4b-1a6b1a0d5d2b.pdf"
+          }
+        },
+        "id": "auth:cf-public:possel-historic-river-settlement",
+        "location_precision": null,
+        "names": [
+          "Fort-de-Possel",
+          "波塞尔历史河岸聚落"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          19.2584773,
+          5.0288617
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The historical archive inventory names Fort-de-Possel as a settlement on the Ubangi River, separately from Fort-Sibut, Bangui and Mobaye.",
+            "id": "auth:cf-public:possel-historic-river-settlement:cf-possel-capital-diplomatic-archive.pdf",
+            "license": null,
+            "publisher": "French Ministry for Europe and Foreign Affairs, Archives diplomatiques",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 b6ba4843af428aaee7add5890ddff849dd836038554c828c9bb17d27b16b44bf.",
+            "title": "Bangui, administration française en Oubangui-Chari, historical introduction to FR MAE 67PO/1",
+            "uri": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/faee8287-d8a8-454b-8c4b-1a6b1a0d5d2b.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The historical chronology explicitly identifies Fort-de-Possel as the administrative seat in 1906 and identifies the later transfer to Bangui.",
+            "id": "auth:cf-public:possel-historic-river-settlement:cf-possel-capital-codesria-history.pdf",
+            "license": null,
+            "publisher": "Council for the Development of Social Science Research in Africa (CODESRIA)",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 879e10dede200cce9f5d4a624d7f18e175305fee2bfce4bd27d958b221fc2df0.",
+            "title": "Historical chronology of Ubangi-Chari, entry for 1906",
+            "uri": "https://publication.codesria.org/index.php/pub/catalog/download/104/832/2445?inline=1"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The institutional history records Fort-de-Possel as a distinct named place in Kémo.",
+            "id": "auth:cf-public:possel-historic-river-settlement:cf-possel-territorial-reference.pdf",
+            "license": null,
+            "publisher": "Published territorial history, Répertoire de l’administration territoriale de la République centrafricaine",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 f6a9736cbb1f33ba0c7162e26ff4fc846cb3cfa358fe93c9e4cedc39ed21144c.",
+            "title": "Historical jurisdictional tables, 1910 and 1930",
+            "uri": "https://api.pageplace.de/preview/DT0400.9782336355801_A24327786/preview-9782336355801_A24327786.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Provides the coordinate database licence and attribution requirements.",
+            "id": "auth:cf-public:possel-historic-river-settlement:sl-regent-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02.",
+            "title": "Copyright and License",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The source records the named inhabited settlement rather than a building or local establishment.",
+            "id": "openstreetmap:node:2485435483:3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 2485435483 v3; SHA-256 fc704d2efe89b3d34f932526c60d9091f2c61a31b0658f0d27d762f81d90b333.",
+            "title": "Possel, frozen named settlement point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2485435483/3"
+          }
+        ],
+        "source_uri": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/faee8287-d8a8-454b-8c4b-1a6b1a0d5d2b.pdf",
+        "title": "Possel Historic River Settlement",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cf-possel-capital-codesria-history.pdf",
+          "sha256": "879e10dede200cce9f5d4a624d7f18e175305fee2bfce4bd27d958b221fc2df0",
+          "uri": "https://publication.codesria.org/index.php/pub/catalog/download/104/832/2445?inline=1"
+        },
+        {
+          "filename": "cf-possel-capital-diplomatic-archive.pdf",
+          "sha256": "b6ba4843af428aaee7add5890ddff849dd836038554c828c9bb17d27b16b44bf",
+          "uri": "https://archivesdiplomatiques.diplomatie.gouv.fr/media/faee8287-d8a8-454b-8c4b-1a6b1a0d5d2b.pdf"
+        },
+        {
+          "filename": "cf-possel-geonames.rdf",
+          "sha256": "ef24b0009313cd70cb52a715b7846831445bad9a1d4b3b3b6f2dc8d66e279779",
+          "uri": "https://sws.geonames.org/2386847/about.rdf"
+        },
+        {
+          "filename": "cf-possel-territorial-reference.pdf",
+          "sha256": "f6a9736cbb1f33ba0c7162e26ff4fc846cb3cfa358fe93c9e4cedc39ed21144c",
+          "uri": "https://api.pageplace.de/preview/DT0400.9782336355801_A24327786/preview-9782336355801_A24327786.pdf"
+        },
+        {
+          "filename": "cf-possel-village-osm-node-v3.xml",
+          "sha256": "fc704d2efe89b3d34f932526c60d9091f2c61a31b0658f0d27d762f81d90b333",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2485435483/3"
+        },
+        {
+          "filename": "sl-regent-osm-license.html",
+          "sha256": "ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "sl-regent-osmf-geocoding-guideline.html",
+          "sha256": "ca94e88c1036ba7ee0de39788b5863e37df73ed7b79747e7f79f6ceab6475353",
+          "uri": "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Geocoding_-_Guideline"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The named coastal village provides a place-level marker of the broader historical coast. It is not a pin for an original building, cemetery or shoreline before erosion.",
+        "point": [
+          -5.0274621,
+          5.1357897
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2995125792/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the government coastal-development plan and named village entry. Confirmed the wider Lahou-Kpanda settlement alongside the former trading town, separate from the later inland administrative settlement.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Côte d’Ivoire's coastal field studies distinguish the historic Grand-Lahou coastal area and the village of Lahou-Kpanda from the inland administrative town. The old port settlement and neighbouring village form a coastal historical landscape affected by shoreline erosion and relocation.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Republic of Côte d’Ivoire, via the World Bank",
+          "AKA Kouadio Akou and Ouattara Seydou, Université Félix Houphouët-Boigny d’Abidjan",
+          "OpenStreetMap Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Côte d’Ivoire's coastal field studies distinguish the historic Grand-Lahou coastal area and the village of Lahou-Kpanda from the inland administrative town. The old port settlement and neighbouring village form a coastal historical landscape affected by shoreline erosion and relocation.",
+        "description_zh": "科特迪瓦海岸调查区分了旧大拉乌海岸与拉乌克潘达村，以及迁往内陆的行政城镇。海岸侵蚀与迁居改变了旧港聚落和邻近村庄所在的历史景观。",
+        "details": "科特迪瓦海岸调查区分了旧大拉乌海岸与拉乌克潘达村，以及迁往内陆的行政城镇。海岸侵蚀与迁居改变了旧港聚落和邻近村庄所在的历史景观。",
+        "geography": {
+          "authority_id": "supplement:auth:ci-public:historic-lahou-kpanda-old-grand-lahou",
+          "countries": [
+            "CI"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The state coastal study separately maps the historical settlement and the current inland town, describing the historical coastal landscape.",
+            "id": "auth:ci-public:historic-lahou-kpanda-old-grand-lahou:ci-lahou-government-2017-strategic-plan.pdf",
+            "license": null,
+            "publisher": "Republic of Côte d’Ivoire, via the World Bank",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 82dc1a1fd519cf309705b3becaa1477675ccc1bdab08a2ecaa2b6a6da7167590.",
+            "title": "Grand-Lahou strategic orientations and multisector investment plan, 2017 field survey and Map 3",
+            "uri": "https://documents1.worldbank.org/curated/en/553861520966891386/pdf/Rapport-de-Synthese-Orientations-Strategiques-et-Plan-dInvestissement-Multisectoriel.pdf"
+          }
+        },
+        "id": "auth:ci-public:historic-lahou-kpanda-old-grand-lahou",
+        "location_precision": null,
+        "names": [
+          "Ancien Grand-Lahou",
+          "Vieux Grand-Lahou et Lahou-Kpanda",
+          "拉乌克潘达与旧大拉乌海岸遗产"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.0274621,
+          5.1357897
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The state coastal study separately maps the historical settlement and the current inland town, describing the historical coastal landscape.",
+            "id": "auth:ci-public:historic-lahou-kpanda-old-grand-lahou:ci-lahou-government-2017-strategic-plan.pdf",
+            "license": null,
+            "publisher": "Republic of Côte d’Ivoire, via the World Bank",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 82dc1a1fd519cf309705b3becaa1477675ccc1bdab08a2ecaa2b6a6da7167590.",
+            "title": "Grand-Lahou strategic orientations and multisector investment plan, 2017 field survey and Map 3",
+            "uri": "https://documents1.worldbank.org/curated/en/553861520966891386/pdf/Rapport-de-Synthese-Orientations-Strategiques-et-Plan-dInvestissement-Multisectoriel.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The national field report identifies today's coastal locality of Lahou-Kpanda and the earlier estuary settlement.",
+            "id": "auth:ci-public:historic-lahou-kpanda-old-grand-lahou:ci-lahou-government-coast.pdf",
+            "license": null,
+            "publisher": "Republic of Côte d’Ivoire, via the World Bank",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 1d1a08d95c61a6079a8a20fc56df5ad3654abd5cebfb114c709986906304c6e1.",
+            "title": "Grand-Lahou coastal sediment management, section 5.2.1 Lahou-Kpanda",
+            "uri": "https://documents1.worldbank.org/curated/en/099040924062535415/pdf/P16233712abc6a08b1b9901a4a4f4148259.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "This field study places the historic coastal locality of Lahou-Kpanda on the coastal sand barrier and distinguishes the administrative town.",
+            "id": "auth:ci-public:historic-lahou-kpanda-old-grand-lahou:ci-lahou-coastal-geography-research.pdf",
+            "license": null,
+            "publisher": "AKA Kouadio Akou and Ouattara Seydou, Université Félix Houphouët-Boigny d’Abidjan",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 d603665cd3dcc08643647e0c85454bed124f184c68d63378af265cce13cfd11e.",
+            "title": "Le transport fluvio-lagunaire à Grand-Lahou",
+            "uri": "https://aflash-revue-mdou.org/article/387/pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Provides the coordinate database licence and attribution requirements.",
+            "id": "auth:ci-public:historic-lahou-kpanda-old-grand-lahou:sl-regent-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02.",
+            "title": "Copyright and License",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The original resolved geometry supplies one public representative point for the named place.",
+            "id": "openstreetmap:node:2995125792:3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 2995125792 v3; SHA-256 fe67d458371019df324271d1d4bcadfc0459aba4db82793b5c8543a1c884b3a8.",
+            "title": "Lahou-Kpanda, named village on the historic coastal bar",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2995125792/3"
+          }
+        ],
+        "source_uri": "https://documents1.worldbank.org/curated/en/553861520966891386/pdf/Rapport-de-Synthese-Orientations-Strategiques-et-Plan-dInvestissement-Multisectoriel.pdf",
+        "title": "Lahou-Kpanda and Old Grand-Lahou Coastal Heritage",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ci-lahou-coastal-geography-research.pdf",
+          "sha256": "d603665cd3dcc08643647e0c85454bed124f184c68d63378af265cce13cfd11e",
+          "uri": "https://aflash-revue-mdou.org/article/387/pdf"
+        },
+        {
+          "filename": "ci-lahou-government-2017-strategic-plan.pdf",
+          "sha256": "82dc1a1fd519cf309705b3becaa1477675ccc1bdab08a2ecaa2b6a6da7167590",
+          "uri": "https://documents1.worldbank.org/curated/en/553861520966891386/pdf/Rapport-de-Synthese-Orientations-Strategiques-et-Plan-dInvestissement-Multisectoriel.pdf"
+        },
+        {
+          "filename": "ci-lahou-government-coast.pdf",
+          "sha256": "1d1a08d95c61a6079a8a20fc56df5ad3654abd5cebfb114c709986906304c6e1",
+          "uri": "https://documents1.worldbank.org/curated/en/099040924062535415/pdf/P16233712abc6a08b1b9901a4a4f4148259.pdf"
+        },
+        {
+          "filename": "ci-lahou-village-node-v3.xml",
+          "sha256": "fe67d458371019df324271d1d4bcadfc0459aba4db82793b5c8543a1c884b3a8",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2995125792/3"
+        },
+        {
+          "filename": "sl-regent-osm-license.html",
+          "sha256": "ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "sl-regent-osmf-geocoding-guideline.html",
+          "sha256": "ca94e88c1036ba7ee0de39788b5863e37df73ed7b79747e7f79f6ceab6475353",
+          "uri": "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Geocoding_-_Guideline"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The area centroid represents the whole present mosque building on the historic Silako site. The marker does not locate the earlier mosque sites or the nearby same-name petrol station, and does not date the surviving building fabric.",
+        "point": [
+          -9.2953493,
+          10.3770551
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/207832374/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the municipal mosque chronology to the named current building outline and independently repeated the centroid. Distinguished the date of relocation to this historic site from the later construction and renovations of the present building.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Kankan's municipal history records that the Great Mosque moved to Silako in 1770 and that the site saw repeated renovations. The representative point marks the present building on the historic mosque site.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Mairie de la Commune urbaine de Kankan",
+          "Guinéenews, first-hand interviews with local historians and witnesses",
+          "OpenStreetMap Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Kankan's municipal history records that the Great Mosque moved to Silako in 1770 and that the site saw repeated renovations. The representative point marks the present building on the historic mosque site.",
+        "description_zh": "康康市的历史资料记载，大清真寺于1770年迁至西拉科，此后多次整修。代表点标示这处历史旧址上的现存清真寺建筑。",
+        "details": "康康市的历史资料记载，大清真寺于1770年迁至西拉科，此后多次整修。代表点标示这处历史旧址上的现存清真寺建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:gn-public:kankan-historic-great-mosque-site",
+          "countries": [
+            "GN"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The public local history identifies earlier locations, the site established at Silako in 1770 and later remodellings.",
+            "id": "auth:gn-public:kankan-historic-great-mosque-site:gn-kankan-mosque-municipal-history.html",
+            "license": null,
+            "publisher": "Mairie de la Commune urbaine de Kankan",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 2a77d39fdadb8e34f0207efe954ebd7cbc4077a1be1064bc2b1d080c8a44933f.",
+            "title": "Histoire de Kankan, Imams de la Grande Mosquée de Kankan",
+            "uri": "https://sekoukaba2009.wixsite.com/mairiedekankan/ma-commune"
+          }
+        },
+        "id": "auth:gn-public:kankan-historic-great-mosque-site",
+        "location_precision": null,
+        "names": [
+          "Grande Mosquée de Kankan",
+          "Grande Mosquée de Kankan-Nabaya",
+          "康康历史大清真寺旧址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -9.2953493,
+          10.3770551
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The public local history identifies earlier locations, the site established at Silako in 1770 and later remodellings.",
+            "id": "auth:gn-public:kankan-historic-great-mosque-site:gn-kankan-mosque-municipal-history.html",
+            "license": null,
+            "publisher": "Mairie de la Commune urbaine de Kankan",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 2a77d39fdadb8e34f0207efe954ebd7cbc4077a1be1064bc2b1d080c8a44933f.",
+            "title": "Histoire de Kankan, Imams de la Grande Mosquée de Kankan",
+            "uri": "https://sekoukaba2009.wixsite.com/mairiedekankan/ma-commune"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Interviews on Kankan's settlement history distinguish the historic Great Mosque and its earlier community roots.",
+            "id": "auth:gn-public:kankan-historic-great-mosque-site:gn-kankan-site-history-interview.html",
+            "license": null,
+            "publisher": "Guinéenews, first-hand interviews with local historians and witnesses",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 f276c6d968d4115f92f90d044d4646417b187a799aff23f7c900a3af4871ba8b.",
+            "title": "L’histoire du peuplement de Kankan, sa création et son organisation sociale",
+            "uri": "https://guineenews.org/2022/10/06/societe-lhistoire-du-peuplement-de-kankan-sa-creation-et-son-organisation-sociale-reportage/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Provides the coordinate database licence and attribution requirements.",
+            "id": "auth:gn-public:kankan-historic-great-mosque-site:sl-regent-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02.",
+            "title": "Copyright and License",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The original resolved geometry supplies one public representative point for the named place.",
+            "id": "openstreetmap:way:207832374:7",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 207832374 v7; SHA-256 7c7d424d5bafa13bae331f4f04fa869feaf60525331dd662c14103146531baf7.",
+            "title": "Grande Mosque de Kankan, original building footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/207832374/full"
+          }
+        ],
+        "source_uri": "https://sekoukaba2009.wixsite.com/mairiedekankan/ma-commune",
+        "title": "Historic Great Mosque Site, Kankan",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gn-kankan-mosque-municipal-history.html",
+          "sha256": "2a77d39fdadb8e34f0207efe954ebd7cbc4077a1be1064bc2b1d080c8a44933f",
+          "uri": "https://sekoukaba2009.wixsite.com/mairiedekankan/ma-commune"
+        },
+        {
+          "filename": "gn-kankan-mosque-photographic-original.html",
+          "sha256": "587403badc3beb30fb800889b28762f25e064c28a37645fea03f66a13ec08dd8",
+          "uri": "https://commons.wikimedia.org/wiki/File:Grande_Mosqu%C3%A9e_de_Kankan.jpg"
+        },
+        {
+          "filename": "gn-kankan-mosque-way-full.xml",
+          "sha256": "7c7d424d5bafa13bae331f4f04fa869feaf60525331dd662c14103146531baf7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/207832374/full"
+        },
+        {
+          "filename": "gn-kankan-mosque-way-v7.xml",
+          "sha256": "a478d91efb1c652fd6dc7ef36437c678c3fccb744130937bbd951ff3e96ae151",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/207832374/7"
+        },
+        {
+          "filename": "gn-kankan-site-history-interview.html",
+          "sha256": "f276c6d968d4115f92f90d044d4646417b187a799aff23f7c900a3af4871ba8b",
+          "uri": "https://guineenews.org/2022/10/06/societe-lhistoire-du-peuplement-de-kankan-sa-creation-et-son-organisation-sociale-reportage/"
+        },
+        {
+          "filename": "sl-regent-osm-license.html",
+          "sha256": "ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "sl-regent-osmf-geocoding-guideline.html",
+          "sha256": "ca94e88c1036ba7ee0de39788b5863e37df73ed7b79747e7f79f6ceab6475353",
+          "uri": "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Geocoding_-_Guideline"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The public town point represents the wide Sima historical landscape, outside the older archaeological locality. It does not locate buried fabric, ritual structures, graves or individual buildings.",
+        "point": [
+          44.2732653,
+          -12.1981154
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2317281174/5",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Compared the ICOMOS assessment and historical sources with the settlement-level map reference. Confirmed the documented historic landscape and distinguished the currently mapped settlement from excavation locations and the Mutsamudu components.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The historical evaluation of the Comorian sultanates identifies Sima as an earlier capital on Anjouan, before Domoni and Mutsamudu. Research distinguishes the older settlement in the Sima landscape from the present town. The town provides a representative point for the wider historical landscape.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "ICOMOS, via the UNESCO World Heritage Centre",
+          "Musée Mutsamudu",
+          "Claude Allibert, Afriques",
+          "OpenStreetMap Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The historical evaluation of the Comorian sultanates identifies Sima as an earlier capital on Anjouan, before Domoni and Mutsamudu. Research distinguishes the older settlement in the Sima landscape from the present town. The town provides a representative point for the wider historical landscape.",
+        "description_zh": "科摩罗苏丹国的历史评估将锡马记为昂儒昂岛早期都城，其都城后来迁至多莫尼及穆察穆杜。考古研究区分了锡马地景中的早期聚落与今日城镇。地图以具名城镇作为较广历史景观的代表点。",
+        "details": "科摩罗苏丹国的历史评估将锡马记为昂儒昂岛早期都城，其都城后来迁至多莫尼及穆察穆杜。考古研究区分了锡马地景中的早期聚落与今日城镇。地图以具名城镇作为较广历史景观的代表点。",
+        "geography": {
+          "authority_id": "supplement:auth:km-public:sima-historic-settlement-landscape",
+          "countries": [
+            "KM"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The historical overview names Sima as the earlier capital before Domoni and Mutsamudu. Sima is contextual rather than a component of the listed medinas.",
+            "id": "auth:km-public:sima-historic-settlement-landscape:km-sima-unesco-serial-madinas-evaluation.pdf",
+            "license": null,
+            "publisher": "ICOMOS, via the UNESCO World Heritage Centre",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 2e291fdf7e476185beb6f3a40caba8470973c0c10188765b4961bc00d4ffe27b.",
+            "title": "Les médinas des sultanats historiques des Comores, historical contextual evaluation",
+            "uri": "https://whc.unesco.org/document/227371"
+          }
+        },
+        "id": "auth:km-public:sima-historic-settlement-landscape",
+        "location_precision": null,
+        "names": [
+          "Sima, Ndzuwani",
+          "Sima historical settlement landscape",
+          "昂儒昂岛锡马历史聚落景观"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          44.2732653,
+          -12.1981154
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The historical overview names Sima as the earlier capital before Domoni and Mutsamudu. Sima is contextual rather than a component of the listed medinas.",
+            "id": "auth:km-public:sima-historic-settlement-landscape:km-sima-unesco-serial-madinas-evaluation.pdf",
+            "license": null,
+            "publisher": "ICOMOS, via the UNESCO World Heritage Centre",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 2e291fdf7e476185beb6f3a40caba8470973c0c10188765b4961bc00d4ffe27b.",
+            "title": "Les médinas des sultanats historiques des Comores, historical contextual evaluation",
+            "uri": "https://whc.unesco.org/document/227371"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The museum's historical research identifies Sima as one of the early island settlements, with historical urban features.",
+            "id": "auth:km-public:sima-historic-settlement-landscape:km-sima-urban-history-museum.html",
+            "license": null,
+            "publisher": "Musée Mutsamudu",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 31fa9d25fa4a457245fb14e0a42198118f52d8ccd05a2818178ac465715e9383.",
+            "title": "Une île africaine au carrefour du commerce mondial: Nzwani de 750 à 1889",
+            "uri": "https://museemutsamudu.com/documents/une-ile-africaine-au-carrefour-du-commerce-mondial-lile-comorienne-de-nzwani-de-750-a-1889-apres-jc/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Historical and archaeological synthesis places the older Sima settlement within the cultural and exchange history of Anjouan.",
+            "id": "auth:km-public:sima-historic-settlement-landscape:km-sima-archeology-article.html",
+            "license": null,
+            "publisher": "Claude Allibert, Afriques",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 169550b491c2b1bd3846a7b1878cb0a8c6824fae74371f0093870d59e0432dc8.",
+            "title": "L’archipel des Comores et son histoire ancienne",
+            "uri": "https://journals.openedition.org/afriques/1721"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Provides the coordinate database licence and attribution requirements.",
+            "id": "auth:km-public:sima-historic-settlement-landscape:sl-regent-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02.",
+            "title": "Copyright and License",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The source records the named inhabited settlement rather than a building or local establishment.",
+            "id": "openstreetmap:node:2317281174:5",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 2317281174 v5; SHA-256 79ce00f87cff652e313c53b6b9ac925ee97571fdc31df1117e51b7c4c8a8f488.",
+            "title": "Sima, frozen named settlement point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2317281174/5"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/document/227371",
+        "title": "Sima Historic Settlement Landscape, Anjouan",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "km-sima-archeology-article.html",
+          "sha256": "169550b491c2b1bd3846a7b1878cb0a8c6824fae74371f0093870d59e0432dc8",
+          "uri": "https://journals.openedition.org/afriques/1721"
+        },
+        {
+          "filename": "km-sima-geonames.rdf",
+          "sha256": "a1c29f878fcc8dfb51b848e88a0df95997711338bd988110916dbb366884e44d",
+          "uri": "https://sws.geonames.org/921675/about.rdf"
+        },
+        {
+          "filename": "km-sima-historic-urban-node-v5.xml",
+          "sha256": "79ce00f87cff652e313c53b6b9ac925ee97571fdc31df1117e51b7c4c8a8f488",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2317281174/5"
+        },
+        {
+          "filename": "km-sima-national-territorial-law.pdf",
+          "sha256": "35c8b79912da39ec854ae5c511f5b3ce80ecd1d0b73fe38e0972727aae05e97f",
+          "uri": "https://justice.gouv.km/wp-content/uploads/2025/03/loi-n-11-006au-du-02-mai-2011-portant-organisation-territoriale-de-lunion-des-comores-promulguee-par-decret-n-11-148pr.pdf"
+        },
+        {
+          "filename": "km-sima-unesco-serial-madinas-evaluation.pdf",
+          "sha256": "2e291fdf7e476185beb6f3a40caba8470973c0c10188765b4961bc00d4ffe27b",
+          "uri": "https://whc.unesco.org/document/227371"
+        },
+        {
+          "filename": "km-sima-urban-history-museum.html",
+          "sha256": "31fa9d25fa4a457245fb14e0a42198118f52d8ccd05a2818178ac465715e9383",
+          "uri": "https://museemutsamudu.com/documents/une-ile-africaine-au-carrefour-du-commerce-mondial-lile-comorienne-de-nzwani-de-750-a-1889-apres-jc/"
+        },
+        {
+          "filename": "sl-regent-osm-license.html",
+          "sha256": "ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "sl-regent-osmf-geocoding-guideline.html",
+          "sha256": "ca94e88c1036ba7ee0de39788b5863e37df73ed7b79747e7f79f6ceab6475353",
+          "uri": "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Geocoding_-_Guideline"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The named public town point represents Pigg’s Peak, a distinct settlement from Bulembu. It does not locate the old reef, a mine entrance or an industrial site.",
+        "point": [
+          31.247642,
+          -25.9616997
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/59732385/5",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched governmental historical sources for the mining and later forestry town and independently checked the licensed town marker. Distinguished present settlement scale from individual mines and the documented Bulembu settlement.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Pigg’s Peak in northern Eswatini grew from a gold-mining settlement. The tourism heritage account documents the 1884 gold discovery in the nearby hills. The government history records the town’s later development around forestry and mining.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Eswatini",
+          "The Kingdom of Eswatini tourism information",
+          "OpenStreetMap Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Pigg’s Peak in northern Eswatini grew from a gold-mining settlement. The tourism heritage account documents the 1884 gold discovery in the nearby hills. The government history records the town’s later development around forestry and mining.",
+        "description_zh": "埃斯瓦蒂尼北部的皮格斯峰由金矿聚落发展而来。旅游遗产资料记载，1884年附近山区发现黄金。政府历史资料还记载了城镇随后与林业和矿业相关的发展。",
+        "details": "埃斯瓦蒂尼北部的皮格斯峰由金矿聚落发展而来。旅游遗产资料记载，1884年附近山区发现黄金。政府历史资料还记载了城镇随后与林业和矿业相关的发展。",
+        "geography": {
+          "authority_id": "supplement:auth:sz-public:piggs-peak-historic-mining-town",
+          "countries": [
+            "SZ"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The government profile identifies Pigg’s Peak as the historic town developed from a northern forestry and mining settlement.",
+            "id": "auth:sz-public:piggs-peak-historic-mining-town:sz-piggs-peak-government-history.html",
+            "license": null,
+            "publisher": "Government of Eswatini",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 79f665d9a1b093d050eab1e764b1db85098b378e247602e10226693ab6e021fb.",
+            "title": "Pigg’s Peak: from timber and tin to a town of promise",
+            "uri": "https://40years.gov.sz/piggs-peak-from-timber-and-tin-to-a-town-of-promise/"
+          }
+        },
+        "id": "auth:sz-public:piggs-peak-historic-mining-town",
+        "location_precision": null,
+        "names": [
+          "Piggs Peak",
+          "Pigg's Peak, Hhohho",
+          "皮格斯峰历史矿业镇"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          31.247642,
+          -25.9616997
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government profile identifies Pigg’s Peak as the historic town developed from a northern forestry and mining settlement.",
+            "id": "auth:sz-public:piggs-peak-historic-mining-town:sz-piggs-peak-government-history.html",
+            "license": null,
+            "publisher": "Government of Eswatini",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 79f665d9a1b093d050eab1e764b1db85098b378e247602e10226693ab6e021fb.",
+            "title": "Pigg’s Peak: from timber and tin to a town of promise",
+            "uri": "https://40years.gov.sz/piggs-peak-from-timber-and-tin-to-a-town-of-promise/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The destination profile relates the historic gold discovery to the settlement and distinguishes the separate mining town of Bulembu.",
+            "id": "auth:sz-public:piggs-peak-historic-mining-town:sz-piggs-peak-historic-tourism-place.html",
+            "license": null,
+            "publisher": "The Kingdom of Eswatini tourism information",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 5ac271433acd2e20bb71565b1fc012b4f1a6ac59c2cfbfe2ef49c84ee8601054.",
+            "title": "Pigg’s Peak, North West Eswatini",
+            "uri": "https://www.thekingdomofeswatini.com/north-west-eswatini/piggs-peak/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Provides the coordinate database licence and attribution requirements.",
+            "id": "auth:sz-public:piggs-peak-historic-mining-town:sl-regent-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02.",
+            "title": "Copyright and License",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The source records the named inhabited settlement rather than a building or local establishment.",
+            "id": "openstreetmap:node:59732385:5",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 59732385 v5; SHA-256 78de268296e96e9b3373a2f18b5a6b1a9e45b88371ea075a56377fd8485172d6.",
+            "title": "Piggs Peak, frozen named settlement point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/59732385/5"
+          }
+        ],
+        "source_uri": "https://40years.gov.sz/piggs-peak-from-timber-and-tin-to-a-town-of-promise/",
+        "title": "Pigg’s Peak Historic Mining Town",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sl-regent-osm-license.html",
+          "sha256": "ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "sl-regent-osmf-geocoding-guideline.html",
+          "sha256": "ca94e88c1036ba7ee0de39788b5863e37df73ed7b79747e7f79f6ceab6475353",
+          "uri": "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Geocoding_-_Guideline"
+        },
+        {
+          "filename": "sz-piggs-peak-geonames.rdf",
+          "sha256": "ed9867e15cc4437890532a89de959e0ae771afdf8574adeb927c2e8012a1ddda",
+          "uri": "https://sws.geonames.org/934881/about.rdf"
+        },
+        {
+          "filename": "sz-piggs-peak-government-history.html",
+          "sha256": "79f665d9a1b093d050eab1e764b1db85098b378e247602e10226693ab6e021fb",
+          "uri": "https://40years.gov.sz/piggs-peak-from-timber-and-tin-to-a-town-of-promise/"
+        },
+        {
+          "filename": "sz-piggs-peak-historic-tourism-place.html",
+          "sha256": "5ac271433acd2e20bb71565b1fc012b4f1a6ac59c2cfbfe2ef49c84ee8601054",
+          "uri": "https://www.thekingdomofeswatini.com/north-west-eswatini/piggs-peak/"
+        },
+        {
+          "filename": "sz-piggs-peak-town-osm-v5.xml",
+          "sha256": "78de268296e96e9b3373a2f18b5a6b1a9e45b88371ea075a56377fd8485172d6",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/59732385/5"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The plotted city label represents the historical settlement as a whole. It does not locate a royal residence, burial or ceremonial feature.",
+        "point": [
+          14.225115,
+          9.6587382
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4518664776/12",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Reopened the original field study and ASF regional inventory, then verified the licensed marker for the urban centre. Distinguished the named centre from the broader traditional jurisdiction and from the separately indexed town district.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Historical field research identifies Léré as the principal town of the Moundang kingdom in the area now forming southwestern Chad. A later institutional field report distinguishes the municipal settlement from the surrounding canton.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Alfred Adler, Cahiers d’études africaines, via Persée",
+          "Avocats Sans Frontières, research on the Mayo-Kebbi territorial organisation",
+          "OpenStreetMap Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Historical field research identifies Léré as the principal town of the Moundang kingdom in the area now forming southwestern Chad. A later institutional field report distinguishes the municipal settlement from the surrounding canton.",
+        "description_zh": "历史田野研究将位于今乍得西南部的莱雷记为蒙当王国的主要城镇。后来的机构调查资料区分了莱雷城镇与周边的传统辖区。",
+        "details": "历史田野研究将位于今乍得西南部的莱雷记为蒙当王国的主要城镇。后来的机构调查资料区分了莱雷城镇与周边的传统辖区。",
+        "geography": {
+          "authority_id": "supplement:auth:td-public:lere-historic-moundang-town",
+          "countries": [
+            "TD"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The field research identifies Léré as the principal town and centre of the historic Moundang polity.",
+            "id": "auth:td-public:lere-historic-moundang-town:td-lere-historical-field-adler.html",
+            "license": null,
+            "publisher": "Alfred Adler, Cahiers d’études africaines, via Persée",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 848cde33c82e1df33d4c7a4e331811e1df67afe53d55e7af3172cc29289c3a6c.",
+            "title": "Essai sur la signification des relations de dépendance personnelle dans l’ancien système politique des Mundan du Tchad",
+            "uri": "https://www.persee.fr/doc/cea_0008-0055_1969_num_9_35_3175"
+          }
+        },
+        "id": "auth:td-public:lere-historic-moundang-town",
+        "location_precision": null,
+        "names": [
+          "Historic Léré, Mayo-Kebbi",
+          "Léré, historic Moundang seat",
+          "莱雷历史蒙当王城"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          14.225115,
+          9.6587382
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The field research identifies Léré as the principal town and centre of the historic Moundang polity.",
+            "id": "auth:td-public:lere-historic-moundang-town:td-lere-historical-field-adler.html",
+            "license": null,
+            "publisher": "Alfred Adler, Cahiers d’études africaines, via Persée",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 848cde33c82e1df33d4c7a4e331811e1df67afe53d55e7af3172cc29289c3a6c.",
+            "title": "Essai sur la signification des relations de dépendance personnelle dans l’ancien système politique des Mundan du Tchad",
+            "uri": "https://www.persee.fr/doc/cea_0008-0055_1969_num_9_35_3175"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The research identifies the named urban commune as the centre of the Léré canton in Mayo-Kebbi Ouest.",
+            "id": "auth:td-public:lere-historic-moundang-town:td-lere-canton-legal-report.pdf",
+            "license": null,
+            "publisher": "Avocats Sans Frontières, research on the Mayo-Kebbi territorial organisation",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 4667a2f22c641c68401b15cdebc1694912d95ae9c0ca1c7941c1f5d92964cda5.",
+            "title": "Étude sur la gouvernance des ressources naturelles, p. 14, Présentation du découpage territorial",
+            "uri": "https://www.asf.be/wp-content/uploads/2016/10/ASF_CHAD_EGRN201609_FR.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Provides the coordinate database licence and attribution requirements.",
+            "id": "auth:td-public:lere-historic-moundang-town:sl-regent-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02.",
+            "title": "Copyright and License",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The source records the named inhabited settlement rather than a building or local establishment.",
+            "id": "openstreetmap:node:4518664776:12",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 4518664776 v12; SHA-256 5ec6f17a1d0d409fb7f136cc2e9bcdd25dbe3694fbd03df1dceb21eb361c3aae.",
+            "title": "Léré, frozen named settlement point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4518664776/12"
+          }
+        ],
+        "source_uri": "https://www.persee.fr/doc/cea_0008-0055_1969_num_9_35_3175",
+        "title": "Léré Historic Moundang Town",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sl-regent-osm-license.html",
+          "sha256": "ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "sl-regent-osmf-geocoding-guideline.html",
+          "sha256": "ca94e88c1036ba7ee0de39788b5863e37df73ed7b79747e7f79f6ceab6475353",
+          "uri": "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Geocoding_-_Guideline"
+        },
+        {
+          "filename": "td-lere-canton-legal-report.pdf",
+          "sha256": "4667a2f22c641c68401b15cdebc1694912d95ae9c0ca1c7941c1f5d92964cda5",
+          "uri": "https://www.asf.be/wp-content/uploads/2016/10/ASF_CHAD_EGRN201609_FR.pdf"
+        },
+        {
+          "filename": "td-lere-geonames.rdf",
+          "sha256": "039ad8d09a0a7e960f5bcb34e82093f1ad907f96b5dd80af7bc7d708904791e5",
+          "uri": "https://sws.geonames.org/2429158/about.rdf"
+        },
+        {
+          "filename": "td-lere-historical-adler-1998.html",
+          "sha256": "6e5a182b1bde82e2ba393bab78a2f600e7145260fc8e5aeb35cd117fb9954dcd",
+          "uri": "https://www.persee.fr/doc/hom_0439-4216_1998_num_38_145_370423"
+        },
+        {
+          "filename": "td-lere-historical-city-node-v12.xml",
+          "sha256": "5ec6f17a1d0d409fb7f136cc2e9bcdd25dbe3694fbd03df1dceb21eb361c3aae",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4518664776/12"
+        },
+        {
+          "filename": "td-lere-historical-field-adler.html",
+          "sha256": "848cde33c82e1df33d4c7a4e331811e1df67afe53d55e7af3172cc29289c3a6c",
+          "uri": "https://www.persee.fr/doc/cea_0008-0055_1969_num_9_35_3175"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The published point identifies the stone church ruins, independently shown in the field report. It does not indicate any burial or permission to enter the structure.",
+        "point": [
+          31.1169728,
+          -8.757035
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/6905630485/2",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the 1956 Gazette Notice 130 to the field report and the individually mapped stone church remains. Restricted the name and coordinate to the historic church structure.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Zambia protects the remains of the stone church at Niamkolo under Government Notice 130 of 1956. The legal register records that the church was built in 1895–1896 and that its surviving walls and tower formed a landmark on Lake Tanganyika.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Parliament of the Republic of Zambia",
+          "South African Archaeological Society",
+          "Atlas Obscura, independent illustrated record",
+          "OpenStreetMap Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Zambia protects the remains of the stone church at Niamkolo under Government Notice 130 of 1956. The legal register records that the church was built in 1895–1896 and that its surviving walls and tower formed a landmark on Lake Tanganyika.",
+        "description_zh": "赞比亚根据1956年第130号政府公告保护尼亚姆科洛石砌教堂遗址。法定名录记载，教堂于1895至1896年修建，现存的石墙与塔楼曾是坦噶尼喀湖畔的地标。",
+        "details": "赞比亚根据1956年第130号政府公告保护尼亚姆科洛石砌教堂遗址。法定名录记载，教堂于1895至1896年修建，现存的石墙与塔楼曾是坦噶尼喀湖畔的地标。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:niamkolo-stone-church-ruins",
+          "countries": [
+            "ZM"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The statutory listing identifies the original stone church, dates its construction and records the standing walls and tower.",
+            "id": "auth:zm-public:niamkolo-stone-church-ruins:zm-niamkolo-zambian-heritage-act.pdf",
+            "license": null,
+            "publisher": "Parliament of the Republic of Zambia",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "National Heritage Conservation Commission Act, Niamkolo Church: Mpulungu, Government Notice 130 of 1956",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf"
+          }
+        },
+        "id": "auth:zm-public:niamkolo-stone-church-ruins",
+        "location_precision": null,
+        "names": [
+          "Church of the Old Niamkolo Mission",
+          "Old Niamkolo Church, Mpulungu",
+          "尼亚姆科洛石砌教堂遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          31.1169728,
+          -8.757035
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The statutory listing identifies the original stone church, dates its construction and records the standing walls and tower.",
+            "id": "auth:zm-public:niamkolo-stone-church-ruins:zm-niamkolo-zambian-heritage-act.pdf",
+            "license": null,
+            "publisher": "Parliament of the Republic of Zambia",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "National Heritage Conservation Commission Act, Niamkolo Church: Mpulungu, Government Notice 130 of 1956",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The archaeological society field account verifies the named roofless ruin between the lake shore and Mpulungu.",
+            "id": "auth:zm-public:niamkolo-stone-church-ruins:zm-niamkolo-diggingstick-field-study.pdf",
+            "license": null,
+            "publisher": "South African Archaeological Society",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 b2620b28f79e70b1fea33d7db00b4aa6ec2dd950822a1c06372cd242a9afae73.",
+            "title": "The Digging Stick, 31(1), Niamkolo Church, survey of northern Zambia",
+            "uri": "https://www.archaeology.org.za/sites/default/files/attachments/publications/2015/12/27/ds_2014_april.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The illustrated field record depicts the surviving masonry and tower next to the shore of Lake Tanganyika.",
+            "id": "auth:zm-public:niamkolo-stone-church-ruins:zm-niamkolo-ruins-scene-field-source.html",
+            "license": null,
+            "publisher": "Atlas Obscura, independent illustrated record",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 a1954171fdd8e3ed79477f39827f9a385f3784ffae91390eb97ba78209eaec3b.",
+            "title": "Niamkolo Church, Mpulungu",
+            "uri": "https://www.atlasobscura.com/places/niamkolo-church"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Provides the coordinate database licence and attribution requirements.",
+            "id": "auth:zm-public:niamkolo-stone-church-ruins:sl-regent-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02.",
+            "title": "Copyright and License",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The original resolved geometry supplies one public representative point for the named place.",
+            "id": "openstreetmap:node:6905630485:2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 6905630485 v2; SHA-256 030f20f6c734499464e4b612b925d4b89a033ce2f83cd1bcbbaf959dea95710c.",
+            "title": "Niamkolo Church, original named ODbL ruins point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/6905630485/2"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf",
+        "title": "Niamkolo Stone Church Ruins",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sl-regent-osm-license.html",
+          "sha256": "ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "sl-regent-osmf-geocoding-guideline.html",
+          "sha256": "ca94e88c1036ba7ee0de39788b5863e37df73ed7b79747e7f79f6ceab6475353",
+          "uri": "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Geocoding_-_Guideline"
+        },
+        {
+          "filename": "zm-niamkolo-church-node-v2.xml",
+          "sha256": "030f20f6c734499464e4b612b925d4b89a033ce2f83cd1bcbbaf959dea95710c",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/6905630485/2"
+        },
+        {
+          "filename": "zm-niamkolo-diggingstick-field-study.pdf",
+          "sha256": "b2620b28f79e70b1fea33d7db00b4aa6ec2dd950822a1c06372cd242a9afae73",
+          "uri": "https://www.archaeology.org.za/sites/default/files/attachments/publications/2015/12/27/ds_2014_april.pdf"
+        },
+        {
+          "filename": "zm-niamkolo-ruins-scene-field-source.html",
+          "sha256": "a1954171fdd8e3ed79477f39827f9a385f3784ffae91390eb97ba78209eaec3b",
+          "uri": "https://www.atlasobscura.com/places/niamkolo-church"
+        },
+        {
+          "filename": "zm-niamkolo-zambian-heritage-act.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Verify the separately documented point scale for historic settlements, worship buildings and ruins in seven African areas with six displayable points when reviewed."
+}

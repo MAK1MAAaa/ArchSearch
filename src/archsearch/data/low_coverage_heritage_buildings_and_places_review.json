@@ -1,0 +1,1855 @@
+{
+  "base_count": 5992,
+  "base_ids_sha256": "6205994d09e23eebafdb81ddc1af88d4335f9ae463c709201a83bcea51ada605",
+  "base_sites_sha256": "c76d97058ab093140421b30cbeb63b8cd2a6e0cbfa404f3f2edf2472272dfd08",
+  "cohort_version": "low-coverage-heritage-buildings-and-places-v1",
+  "corpus_version": "global-v23",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Building-scale interior centroid of the separately named ODbL church footprint (way 306475892 v5), matching the parish address on Kvarnbo-Kyrkvägen. The representative point covers the standing church building.",
+        "point": [
+          20.0516119,
+          60.2752394
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/306475892/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently checked the parish address and building study against the named mapped church. Recomputed the fixed ODbL interior centroid for the standing church fabric.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Building-scale interior centroid of the separately named ODbL church footprint (way 306475892 v5), matching the parish address on Kvarnbo-Kyrkvägen. The representative point covers the standing church building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saltviks församling",
+          "Kyrkor.ax / Åland church heritage study",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The historic stone church at Kvarnbo is dedicated to Saint Mary. The parish and building study record its medieval nave, west tower and successive architectural alterations.",
+        "description_zh": "奥兰群岛克瓦恩布的历史石砌教堂供奉圣玛利亚。教区和建筑研究记录了中世纪中殿、西塔和不同阶段的改建。",
+        "details": "奥兰群岛克瓦恩布的历史石砌教堂供奉圣玛利亚。教区和建筑研究记录了中世纪中殿、西塔和不同阶段的改建。",
+        "geography": {
+          "authority_id": "supplement:auth:ax-public:saltvik-st-mary-medieval-church",
+          "countries": [
+            "AX"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies the named church at Kvarnbo-Kyrkvägen and documents several building phases.",
+            "id": "auth:ax-public:saltvik-st-mary-medieval-church:ax-saltvik-parish.html",
+            "license": null,
+            "publisher": "Saltviks församling",
+            "revision": "Parish history and property address Original SHA-256 d880f95e7efb0c353d47fe988ab6db5fc62f4e0625edd76624ee468cb79bf539.",
+            "title": "Saltviks kyrka – S:ta Maria kyrka",
+            "uri": "https://www.saltviksforsamling.ax/kyrkor-och-lokaler/saltviks-kyrka-s-ta-maria-kyrka"
+          }
+        },
+        "id": "auth:ax-public:saltvik-st-mary-medieval-church",
+        "location_precision": null,
+        "names": [
+          "St Mary’s Medieval Church, Saltvik",
+          "奥兰萨尔特维克圣玛利亚教堂",
+          "Saltviks kyrka",
+          "Saltvik Church",
+          "S:ta Maria kyrka",
+          "Saltvikin kirkko"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          20.0516119,
+          60.2752394
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies the named church at Kvarnbo-Kyrkvägen and documents several building phases.",
+            "id": "auth:ax-public:saltvik-st-mary-medieval-church:ax-saltvik-parish.html",
+            "license": null,
+            "publisher": "Saltviks församling",
+            "revision": "Parish history and property address Original SHA-256 d880f95e7efb0c353d47fe988ab6db5fc62f4e0625edd76624ee468cb79bf539.",
+            "title": "Saltviks kyrka – S:ta Maria kyrka",
+            "uri": "https://www.saltviksforsamling.ax/kyrkor-och-lokaler/saltviks-kyrka-s-ta-maria-kyrka"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Describes the surviving building, its medieval phases and the dendrochronological dating of the western tower.",
+            "id": "auth:ax-public:saltvik-st-mary-medieval-church:ax-saltvik-heritage-study.html",
+            "license": null,
+            "publisher": "Kyrkor.ax / Åland church heritage study",
+            "revision": "Building research entry, Fortsättning and Kyrkans byggnadshistoria Original SHA-256 7ce92dfde6e6930cdddbc929a6216cc865d1f2d37ae655fdca6127f52a14ad45.",
+            "title": "Saltviks kyrka",
+            "uri": "https://www.kyrkor.ax/kyrkor/saltviks-kyrka/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The named feature or mapped street address matches the individually documented heritage building.",
+            "id": "auth:ax-public:saltvik-st-mary-medieval-church:ax-saltvik-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 306475892, version 5, and its constituent public nodes Original SHA-256 23b381438a3bff1e293aba18c26c7d6d5860d6e9b6d62ffbec300d55192bc741.",
+            "title": "OpenStreetMap historic building outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/306475892/full"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The published revision records the same identity tags and ordered vertices.",
+            "id": "auth:ax-public:saltvik-st-mary-medieval-church:ax-saltvik-osm-v5.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 306475892, version 5 Original SHA-256 78b697632ee67cbc2cb61911107bd5bc7e1a8f9cf18e68a2d2ed182ee0c28c4e.",
+            "title": "Fixed revision of OpenStreetMap way 306475892",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/306475892/5"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "This geometry is provided by OpenStreetMap contributors under the Open Database License.",
+            "id": "auth:ax-public:saltvik-st-mary-medieval-church:w16-osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap licence Original SHA-256 407d44d20cf586556d03eac62f3adb2cf0484ed99db60c0c0b3ac0d11e84630c.",
+            "title": "Copyright and Licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.saltviksforsamling.ax/kyrkor-och-lokaler/saltviks-kyrka-s-ta-maria-kyrka",
+        "title": "St Mary’s Medieval Church, Saltvik",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ax-saltvik-parish.html",
+          "sha256": "d880f95e7efb0c353d47fe988ab6db5fc62f4e0625edd76624ee468cb79bf539",
+          "uri": "https://www.saltviksforsamling.ax/kyrkor-och-lokaler/saltviks-kyrka-s-ta-maria-kyrka"
+        },
+        {
+          "filename": "ax-saltvik-heritage-study.html",
+          "sha256": "7ce92dfde6e6930cdddbc929a6216cc865d1f2d37ae655fdca6127f52a14ad45",
+          "uri": "https://www.kyrkor.ax/kyrkor/saltviks-kyrka/"
+        },
+        {
+          "filename": "ax-saltvik-osm-full.xml",
+          "sha256": "23b381438a3bff1e293aba18c26c7d6d5860d6e9b6d62ffbec300d55192bc741",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/306475892/full"
+        },
+        {
+          "filename": "ax-saltvik-osm-v5.xml",
+          "sha256": "78b697632ee67cbc2cb61911107bd5bc7e1a8f9cf18e68a2d2ed182ee0c28c4e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/306475892/5"
+        },
+        {
+          "filename": "w16-osm-terms.html",
+          "sha256": "407d44d20cf586556d03eac62f3adb2cf0484ed99db60c0c0b3ac0d11e84630c",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Uses the interior centroid of separately mapped 5 Water Street (ODbL way 181329149 v5), matching the Trust and management plan. The near ODbL museum label corroborates the address, while the centroid uses the explicitly numbered building outline.",
+        "point": [
+          -64.6784103,
+          32.3805988
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/181329149/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The independent audit traced the listed residence to 5 Water Street in the government management plan and Trust guide. Recomputed the same-address building interior centroid. The adjacent location label, garden, and old town-scale World Heritage point are separately identified.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Uses the interior centroid of separately mapped 5 Water Street (ODbL way 181329149 v5), matching the Trust and management plan. The near ODbL museum label corroborates the address, while the centroid uses the explicitly numbered building outline.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Bermuda National Trust",
+          "Government of Bermuda Department of Planning",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "This mid-eighteenth-century merchant house in St George’s later became a museum. The Bermuda National Trust documents Joseph Rainey’s barbershop in the building and lists the museum as temporarily closed for building conservation and curatorial redevelopment.",
+        "description_zh": "这座位于百慕大圣乔治镇的十八世纪中期商人住宅后来改作博物馆。百慕大国民信托记录了约瑟夫·雷尼在屋内经营理发店的历史，目前馆方标注因建筑保护和展陈改造暂停开放。",
+        "details": "这座位于百慕大圣乔治镇的十八世纪中期商人住宅后来改作博物馆。百慕大国民信托记录了约瑟夫·雷尼在屋内经营理发店的历史，目前馆方标注因建筑保护和展陈改造暂停开放。",
+        "geography": {
+          "authority_id": "supplement:auth:bm-public:tucker-house-rainey-historic-museum",
+          "countries": [
+            "BM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies 5 Water Street, documents the house and its occupants, and lists a conservation closure.",
+            "id": "auth:bm-public:tucker-house-rainey-historic-museum:bm-tucker-trust.html",
+            "license": null,
+            "publisher": "Bermuda National Trust",
+            "revision": "Trust site listing, retrieved 29 November 2026 Original SHA-256 409f9eda6c73487a6e3a8c516d8b7de69939c7af59fd73e3270061c9dc1273b6.",
+            "title": "Trust Museums: Tucker House Museum",
+            "uri": "https://www.bnt.bm/heritage/historic_houses/"
+          }
+        },
+        "id": "auth:bm-public:tucker-house-rainey-historic-museum",
+        "location_precision": null,
+        "names": [
+          "Tucker House Historic Museum, St George’s",
+          "百慕大塔克故居博物馆",
+          "Tucker House Museum",
+          "Historic Tucker House",
+          "Tucker House, 5 Water Street"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -64.6784103,
+          32.3805988
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies 5 Water Street, documents the house and its occupants, and lists a conservation closure.",
+            "id": "auth:bm-public:tucker-house-rainey-historic-museum:bm-tucker-trust.html",
+            "license": null,
+            "publisher": "Bermuda National Trust",
+            "revision": "Trust site listing, retrieved 29 November 2026 Original SHA-256 409f9eda6c73487a6e3a8c516d8b7de69939c7af59fd73e3270061c9dc1273b6.",
+            "title": "Trust Museums: Tucker House Museum",
+            "uri": "https://www.bnt.bm/heritage/historic_houses/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Presents the building history and identifies the merchant residence in the historical town.",
+            "id": "auth:bm-public:tucker-house-rainey-historic-museum:bm-tucker-2025-guide.pdf",
+            "license": null,
+            "publisher": "Bermuda National Trust",
+            "revision": "Trust publication served in July 2025, house history and property plan Original SHA-256 420142cd23e366014e314d5ddaa8a7038bfc28cadfdbc195c38925d1b549c9e0.",
+            "title": "Tucker House visitor and school guide",
+            "uri": "https://www.bnt.bm/wp-content/uploads/2025/07/tucker-house-2025-WEB.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The adopted heritage management material separately names Tucker House on Water Street.",
+            "id": "auth:bm-public:tucker-house-rainey-historic-museum:bm-st-george-management.pdf",
+            "license": null,
+            "publisher": "Government of Bermuda Department of Planning",
+            "revision": "The built heritage section records Tucker House Original SHA-256 5581c04d411fa8d95619777dae898c502ec984299e939c0e75e7d9d3e9b3ba53.",
+            "title": "Historic Town of St George and Related Fortifications management plan",
+            "uri": "https://planning.gov.bm/wp-content/uploads/2018/11/world_heritage_site_management_plan.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies the museum on Water Street, close to the individually mapped same-address building.",
+            "id": "auth:bm-public:tucker-house-rainey-historic-museum:bm-tucker-osm-node-v5.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM node 2223135867, version 5 Original SHA-256 32370dff0a13515a8ad06fe7fb09d0988ebd2f4cd6d866023f415dff75ae4ed3.",
+            "title": "Tucker House Museum same-address label",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2223135867/5"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The named feature or mapped street address matches the individually documented heritage building.",
+            "id": "auth:bm-public:tucker-house-rainey-historic-museum:bm-tucker-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 181329149, version 5, and its constituent public nodes Original SHA-256 a7c7f1f72ac8fee53bc1fab60bdf74a4b2e7665efeea9931ee3c22e144f36f34.",
+            "title": "OpenStreetMap historic building outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/181329149/full"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The published revision records the same identity tags and ordered vertices.",
+            "id": "auth:bm-public:tucker-house-rainey-historic-museum:bm-tucker-osm-v5.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 181329149, version 5 Original SHA-256 52276b63f5dbbdab2e397c226ba22302b1c30393d04dd6fcf8141d724f30384f.",
+            "title": "Fixed revision of OpenStreetMap way 181329149",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/181329149/5"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "This geometry is provided by OpenStreetMap contributors under the Open Database License.",
+            "id": "auth:bm-public:tucker-house-rainey-historic-museum:w16-osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap licence Original SHA-256 407d44d20cf586556d03eac62f3adb2cf0484ed99db60c0c0b3ac0d11e84630c.",
+            "title": "Copyright and Licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.bnt.bm/heritage/historic_houses/",
+        "title": "Tucker House Historic Museum, St George’s",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bm-tucker-trust.html",
+          "sha256": "409f9eda6c73487a6e3a8c516d8b7de69939c7af59fd73e3270061c9dc1273b6",
+          "uri": "https://www.bnt.bm/heritage/historic_houses/"
+        },
+        {
+          "filename": "bm-tucker-2025-guide.pdf",
+          "sha256": "420142cd23e366014e314d5ddaa8a7038bfc28cadfdbc195c38925d1b549c9e0",
+          "uri": "https://www.bnt.bm/wp-content/uploads/2025/07/tucker-house-2025-WEB.pdf"
+        },
+        {
+          "filename": "bm-st-george-management.pdf",
+          "sha256": "5581c04d411fa8d95619777dae898c502ec984299e939c0e75e7d9d3e9b3ba53",
+          "uri": "https://planning.gov.bm/wp-content/uploads/2018/11/world_heritage_site_management_plan.pdf"
+        },
+        {
+          "filename": "bm-tucker-osm-node-v5.xml",
+          "sha256": "32370dff0a13515a8ad06fe7fb09d0988ebd2f4cd6d866023f415dff75ae4ed3",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2223135867/5"
+        },
+        {
+          "filename": "bm-tucker-osm-full.xml",
+          "sha256": "a7c7f1f72ac8fee53bc1fab60bdf74a4b2e7665efeea9931ee3c22e144f36f34",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/181329149/full"
+        },
+        {
+          "filename": "bm-tucker-osm-v5.xml",
+          "sha256": "52276b63f5dbbdab2e397c226ba22302b1c30393d04dd6fcf8141d724f30384f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/181329149/5"
+        },
+        {
+          "filename": "w16-osm-terms.html",
+          "sha256": "407d44d20cf586556d03eac62f3adb2cf0484ed99db60c0c0b3ac0d11e84630c",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The building-scale centroid of ODbL way 408036393 v4 represents the surveyed historic museum premises at Bay Street by George Street. The official historical and planning material distinguishes the premises from the market square and other public museums.",
+        "point": [
+          -77.344289,
+          25.0784182
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/408036393/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the government and heritage operator’s descriptions to the original Bay Street building and the named surveyed footprint. The representative point is within the licensed building outline, and the separate Balcony House and market square have different identities.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The building-scale centroid of ODbL way 408036393 v4 represents the surveyed historic museum premises at Bay Street by George Street. The official historical and planning material distinguishes the premises from the market square and other public museums.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "The Bahamas Ministry of Tourism",
+          "Antiquities, Monuments and Museums Corporation, The Bahamas",
+          "Water and Sewerage Corporation, The Bahamas",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Nassau’s historic Vendue House served as a marketplace, including sales of enslaved people. The site became the Pompey Museum of Slavery and Emancipation in 1992. The heritage operator documented damage from the 2011 fire.",
+        "description_zh": "拿骚旧拍卖所曾是市场，也是贩卖被奴役者的场所。此处于 1992 年改作庞培奴隶制与解放博物馆，文保机构记录了馆址在 2011 年火灾中的受损情况。",
+        "details": "拿骚旧拍卖所曾是市场，也是贩卖被奴役者的场所。此处于 1992 年改作庞培奴隶制与解放博物馆，文保机构记录了馆址在 2011 年火灾中的受损情况。",
+        "geography": {
+          "authority_id": "supplement:auth:bs-public:vendue-house-pompey-museum",
+          "countries": [
+            "BS"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "Documents the historic Vendue House marketplace and the present museum identity.",
+            "id": "auth:bs-public:vendue-house-pompey-museum:bs-pompey-tourism.html",
+            "license": null,
+            "publisher": "The Bahamas Ministry of Tourism",
+            "revision": "Government visitor and heritage site description Original SHA-256 8a4bf9557f0fa0a1f72ea285f65db78fa52792746c8a08f93941da6434f03f61.",
+            "title": "Pompey Museum of Slavery & Emancipation at Vendue House",
+            "uri": "https://www.bahamas.com/plan-your-trip/things-to-do/pompey-museum-of-slavery-emancipation-at-vendue-house"
+          }
+        },
+        "id": "auth:bs-public:vendue-house-pompey-museum",
+        "location_precision": null,
+        "names": [
+          "Vendue House (Pompey Museum), Nassau",
+          "拿骚旧拍卖所庞培博物馆",
+          "庞培博物馆",
+          "Vendue House",
+          "Pompey Museum of Slavery and Emancipation",
+          "The Bourse, Nassau"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -77.344289,
+          25.0784182
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Documents the historic Vendue House marketplace and the present museum identity.",
+            "id": "auth:bs-public:vendue-house-pompey-museum:bs-pompey-tourism.html",
+            "license": null,
+            "publisher": "The Bahamas Ministry of Tourism",
+            "revision": "Government visitor and heritage site description Original SHA-256 8a4bf9557f0fa0a1f72ea285f65db78fa52792746c8a08f93941da6434f03f61.",
+            "title": "Pompey Museum of Slavery & Emancipation at Vendue House",
+            "uri": "https://www.bahamas.com/plan-your-trip/things-to-do/pompey-museum-of-slavery-emancipation-at-vendue-house"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The heritage operator identifies the historic museum at Bay and George Streets and records the December 2011 fire.",
+            "id": "auth:bs-public:vendue-house-pompey-museum:bs-pompey-ammc-2012.pdf",
+            "license": null,
+            "publisher": "Antiquities, Monuments and Museums Corporation, The Bahamas",
+            "revision": "Published authority statement, Museums Association of the Caribbean newsletter, January 2012, p.10 Original SHA-256 396251b300c40cff89f24f7430e9e2277305ce70f872327cd56af8daaf44b8b2.",
+            "title": "Fire at the Pompey Museum of Slavery and Emancipation",
+            "uri": "https://caribbeanmuseums.com/wp-content/uploads/2017/10/MAC-Newsletter-2012-January.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Names the Pompey Museum and Balcony House separately within the recognized cultural resources of central Nassau.",
+            "id": "auth:bs-public:vendue-house-pompey-museum:bs-pompey-wsc-2024.pdf",
+            "license": null,
+            "publisher": "Water and Sewerage Corporation, The Bahamas",
+            "revision": "Public preliminary report, August 2024, cultural baseline Original SHA-256 10aee5c79dbd4f02e1f93bb55e2e4296c941a72cf304f60b37e5e46c803b5ff6.",
+            "title": "BH-L1061 Strategic Environmental and Social Assessment",
+            "uri": "https://wsc.com.bs/wp-content/uploads/2024/08/BH-L1061-SESA-Preliminary-Version-3-WSC-Publication.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The named feature or mapped street address matches the individually documented heritage building.",
+            "id": "auth:bs-public:vendue-house-pompey-museum:bs-pompey-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 408036393, version 4, and its constituent public nodes Original SHA-256 f7c692da069b2d8dc8b69482f8afed70ca7802aafcb06ea14bae0c913cd1fecd.",
+            "title": "OpenStreetMap historic building outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/408036393/full"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The published revision records the same identity tags and ordered vertices.",
+            "id": "auth:bs-public:vendue-house-pompey-museum:bs-pompey-osm-v4.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 408036393, version 4 Original SHA-256 085226780472aae07bb774b2e1c2539c20f867772ba6f3f16d53248dbd198693.",
+            "title": "Fixed revision of OpenStreetMap way 408036393",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/408036393/4"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "This geometry is provided by OpenStreetMap contributors under the Open Database License.",
+            "id": "auth:bs-public:vendue-house-pompey-museum:w16-osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap licence Original SHA-256 407d44d20cf586556d03eac62f3adb2cf0484ed99db60c0c0b3ac0d11e84630c.",
+            "title": "Copyright and Licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.bahamas.com/plan-your-trip/things-to-do/pompey-museum-of-slavery-emancipation-at-vendue-house",
+        "title": "Vendue House (Pompey Museum), Nassau",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bs-pompey-tourism.html",
+          "sha256": "8a4bf9557f0fa0a1f72ea285f65db78fa52792746c8a08f93941da6434f03f61",
+          "uri": "https://www.bahamas.com/plan-your-trip/things-to-do/pompey-museum-of-slavery-emancipation-at-vendue-house"
+        },
+        {
+          "filename": "bs-pompey-ammc-2012.pdf",
+          "sha256": "396251b300c40cff89f24f7430e9e2277305ce70f872327cd56af8daaf44b8b2",
+          "uri": "https://caribbeanmuseums.com/wp-content/uploads/2017/10/MAC-Newsletter-2012-January.pdf"
+        },
+        {
+          "filename": "bs-pompey-wsc-2024.pdf",
+          "sha256": "10aee5c79dbd4f02e1f93bb55e2e4296c941a72cf304f60b37e5e46c803b5ff6",
+          "uri": "https://wsc.com.bs/wp-content/uploads/2024/08/BH-L1061-SESA-Preliminary-Version-3-WSC-Publication.pdf"
+        },
+        {
+          "filename": "bs-pompey-osm-full.xml",
+          "sha256": "f7c692da069b2d8dc8b69482f8afed70ca7802aafcb06ea14bae0c913cd1fecd",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/408036393/full"
+        },
+        {
+          "filename": "bs-pompey-osm-v4.xml",
+          "sha256": "085226780472aae07bb774b2e1c2539c20f867772ba6f3f16d53248dbd198693",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/408036393/4"
+        },
+        {
+          "filename": "w16-osm-terms.html",
+          "sha256": "407d44d20cf586556d03eac62f3adb2cf0484ed99db60c0c0b3ac0d11e84630c",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The representative point is inside the individually mapped Catholic church (ODbL way 902670200 v3) and matches the nominated property card and diocese. The adjacent presbytery and the separately indexed whole historic port are larger or different referenced entities.",
+        "point": [
+          178.8342039,
+          -17.6826839
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/902670200/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The State Party property card and its figure independently identify the church and adjacent presbytery. Recomputed the ODbL building centroid and checked its scale against the separate whole-town World Heritage point.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The representative point is inside the individually mapped Catholic church (ODbL way 902670200 v3) and matches the nominated property card and diocese. The adjacent presbytery and the separately indexed whole historic port are larger or different referenced entities.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Republic of Fiji / Department of National Heritage, Culture and Arts",
+          "UNESCO World Heritage Centre",
+          "Roman Catholic Archdiocese of Suva",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The nineteenth-century Sacred Heart church is a named heritage building on Beach Street in Levuka, Ovalau. The Fiji nomination catalogues the church building and identifies the associated presbytery in the historical port town.",
+        "description_zh": "莱武卡圣心教堂是斐济奥瓦劳岛海滨街的一处十九世纪历史建筑。斐济遗产申报对教堂建筑作单独记录，并注明其相邻的司铎住宅及在历史港镇中的位置。",
+        "details": "莱武卡圣心教堂是斐济奥瓦劳岛海滨街的一处十九世纪历史建筑。斐济遗产申报对教堂建筑作单独记录，并注明其相邻的司铎住宅及在历史港镇中的位置。",
+        "geography": {
+          "authority_id": "supplement:auth:fj-public:levuka-sacred-heart-historic-church",
+          "countries": [
+            "FJ"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies the nominated built heritage church and presbytery at Beach Street and distinguishes their individual forms.",
+            "id": "auth:fj-public:levuka-sacred-heart-historic-church:fj-levuka-state-nomination.pdf",
+            "license": null,
+            "publisher": "Republic of Fiji / Department of National Heritage, Culture and Arts",
+            "revision": "State Party nomination, sacred heart church property card, figure 72 Original SHA-256 b194f5f66566b6cb8d4df6934cca52185ebdfe5286e5ec45e28e021840a40cea.",
+            "title": "Nomination of the Levuka Historical Port Town",
+            "uri": "https://whc.unesco.org/uploads/nominations/1399.pdf"
+          }
+        },
+        "id": "auth:fj-public:levuka-sacred-heart-historic-church",
+        "location_precision": null,
+        "names": [
+          "Sacred Heart Historic Church, Levuka",
+          "莱武卡圣心教堂",
+          "Church of the Sacred Heart, Levuka",
+          "Sacred Heart Church, Beach Street",
+          "Sacred Heart Cathedral, Levuka"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          178.8342039,
+          -17.6826839
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies the nominated built heritage church and presbytery at Beach Street and distinguishes their individual forms.",
+            "id": "auth:fj-public:levuka-sacred-heart-historic-church:fj-levuka-state-nomination.pdf",
+            "license": null,
+            "publisher": "Republic of Fiji / Department of National Heritage, Culture and Arts",
+            "revision": "State Party nomination, sacred heart church property card, figure 72 Original SHA-256 b194f5f66566b6cb8d4df6934cca52185ebdfe5286e5ec45e28e021840a40cea.",
+            "title": "Nomination of the Levuka Historical Port Town",
+            "uri": "https://whc.unesco.org/uploads/nominations/1399.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies the Sacred Heart Cathedral and Presbytery as named components of the broader town.",
+            "id": "auth:fj-public:levuka-sacred-heart-historic-church:fj-levuka-whc.html",
+            "license": null,
+            "publisher": "UNESCO World Heritage Centre",
+            "revision": "World Heritage property 1399, inscribed 2013 Original SHA-256 8c519dbe57fa7425da7f0f83f212330c97696eee1b41bcb6720e638af752b21d.",
+            "title": "Levuka Historical Port Town",
+            "uri": "https://whc.unesco.org/en/list/1399/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Lists the separately named Sacred Heart parish and Catholic church at Levuka.",
+            "id": "auth:fj-public:levuka-sacred-heart-historic-church:fj-levuka-parish.html",
+            "license": null,
+            "publisher": "Roman Catholic Archdiocese of Suva",
+            "revision": "Diocese parish register Original SHA-256 740fb8439c7702426ba549ca58413349c61cc7bcd9d47c5ef8177493b13b245a.",
+            "title": "Sacred Heart Parish, Levuka",
+            "uri": "https://aosfiji.org/parish-contact-list/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The named feature or mapped street address matches the individually documented heritage building.",
+            "id": "auth:fj-public:levuka-sacred-heart-historic-church:fj-levuka-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 902670200, version 3, and its constituent public nodes Original SHA-256 e165f482addfccb4b8f1ed4fb3fa66216dafb960feada2c9f57e865be36589f6.",
+            "title": "OpenStreetMap historic building outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/902670200/full"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The published revision records the same identity tags and ordered vertices.",
+            "id": "auth:fj-public:levuka-sacred-heart-historic-church:fj-levuka-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 902670200, version 3 Original SHA-256 61415aed6c23ab04cfc52317315469682b9d6473c639e5136fce1e56e6a20353.",
+            "title": "Fixed revision of OpenStreetMap way 902670200",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/902670200/3"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "This geometry is provided by OpenStreetMap contributors under the Open Database License.",
+            "id": "auth:fj-public:levuka-sacred-heart-historic-church:w16-osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap licence Original SHA-256 407d44d20cf586556d03eac62f3adb2cf0484ed99db60c0c0b3ac0d11e84630c.",
+            "title": "Copyright and Licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/uploads/nominations/1399.pdf",
+        "title": "Sacred Heart Historic Church, Levuka",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fj-levuka-state-nomination.pdf",
+          "sha256": "b194f5f66566b6cb8d4df6934cca52185ebdfe5286e5ec45e28e021840a40cea",
+          "uri": "https://whc.unesco.org/uploads/nominations/1399.pdf"
+        },
+        {
+          "filename": "fj-levuka-whc.html",
+          "sha256": "8c519dbe57fa7425da7f0f83f212330c97696eee1b41bcb6720e638af752b21d",
+          "uri": "https://whc.unesco.org/en/list/1399/"
+        },
+        {
+          "filename": "fj-levuka-parish.html",
+          "sha256": "740fb8439c7702426ba549ca58413349c61cc7bcd9d47c5ef8177493b13b245a",
+          "uri": "https://aosfiji.org/parish-contact-list/"
+        },
+        {
+          "filename": "fj-levuka-osm-full.xml",
+          "sha256": "e165f482addfccb4b8f1ed4fb3fa66216dafb960feada2c9f57e865be36589f6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/902670200/full"
+        },
+        {
+          "filename": "fj-levuka-osm-v3.xml",
+          "sha256": "61415aed6c23ab04cfc52317315469682b9d6473c639e5136fce1e56e6a20353",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/902670200/3"
+        },
+        {
+          "filename": "w16-osm-terms.html",
+          "sha256": "407d44d20cf586556d03eac62f3adb2cf0484ed99db60c0c0b3ac0d11e84630c",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The marker is within the historic building now housing the main museum, separate from the Arch 22 satellite exhibit and the museum garden.",
+        "point": [
+          -16.5757845,
+          13.4559781
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/255612670/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The National Centre for Arts and Culture confirms the national museum occupies the former Bathurst Club at the same Independence Drive address. All footprint nodes were revised together from Bing aerial imagery in changeset 79322213 specifically for the museum. Recomputed centroid of named ODbL way 255612670 v3 lies inside the museum footprint, separate from the Arch 22 satellite exhibit.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The Gambian National Centre for Arts and Culture locates the national museum in the original colonial building used as the Bathurst Club in the 1920s. It later housed the Legislative Assembly and National Library before the museum opened in 1985.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Centre for Arts and Culture, The Gambia",
+          "OpenStreetMap Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Gambian National Centre for Arts and Culture locates the national museum in the original colonial building used as the Bathurst Club in the 1920s. It later housed the Legislative Assembly and National Library before the museum opened in 1985.",
+        "description_zh": "冈比亚国家艺术与文化中心记载，该国国家博物馆位于班珠尔一座殖民时期旧建筑内，20世纪20年代曾用作巴瑟斯特俱乐部，后来曾是立法议会和国家图书馆的驻地，1985年改作博物馆。",
+        "details": "冈比亚国家艺术与文化中心记载，该国国家博物馆位于班珠尔一座殖民时期旧建筑内，20世纪20年代曾用作巴瑟斯特俱乐部，后来曾是立法议会和国家图书馆的驻地，1985年改作博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:gm-public:historic-bathurst-club-national-museum",
+          "countries": [
+            "GM"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The heritage department gives successive uses of the old colonial main museum building and separately identifies its satellite museums.",
+            "id": "auth:gm-public:historic-bathurst-club-national-museum:gm-banjul-bathurst-club-national-museum-ncac.html",
+            "license": null,
+            "publisher": "National Centre for Arts and Culture, The Gambia",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 a0fb89f47ef458209f5a8ada6dc76efc1449954c76c33b733c74df643f134c6a.",
+            "title": "Department of Cultural Heritage: national museums",
+            "uri": "https://ncac.gm/cultural-heritage/"
+          }
+        },
+        "id": "auth:gm-public:historic-bathurst-club-national-museum",
+        "location_precision": null,
+        "names": [
+          "Historic national museum building, Banjul",
+          "Bathurst Club building",
+          "冈比亚班珠尔原巴瑟斯特俱乐部建筑"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -16.5757845,
+          13.4559781
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The heritage department gives successive uses of the old colonial main museum building and separately identifies its satellite museums.",
+            "id": "auth:gm-public:historic-bathurst-club-national-museum:gm-banjul-bathurst-club-national-museum-ncac.html",
+            "license": null,
+            "publisher": "National Centre for Arts and Culture, The Gambia",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 a0fb89f47ef458209f5a8ada6dc76efc1449954c76c33b733c74df643f134c6a.",
+            "title": "Department of Cultural Heritage: national museums",
+            "uri": "https://ncac.gm/cultural-heritage/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Names the main national museum premises in Banjul on Independence Drive.",
+            "id": "auth:gm-public:historic-bathurst-club-national-museum:gm-banjul-bathurst-club-ncac-address.html",
+            "license": null,
+            "publisher": "National Centre for Arts and Culture, The Gambia",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 b61b6d18606bdf16f36bd2fbab2e0578863360bf80dbde7b64210ab34434e369.",
+            "title": "National Museum premises, Independence Drive, Banjul",
+            "uri": "https://ncac.gm/contact/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Provides the coordinate database licence and attribution requirements.",
+            "id": "auth:gm-public:historic-bathurst-club-national-museum:sl-regent-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02.",
+            "title": "Copyright and License",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The centre of the named building footprint represents the former Bathurst Club building.",
+            "id": "openstreetmap:way:255612670:3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 255612670 v3; SHA-256 15f1c968410c956c1f8b9db5d8b2bf8ae129a1ae5fbcf97a46fdaa79a4b67ea2.",
+            "title": "Main National Museum historical building footprint in Banjul",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/255612670/full"
+          }
+        ],
+        "source_uri": "https://ncac.gm/cultural-heritage/",
+        "title": "Former Bathurst Club, Gambia National Museum",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gm-banjul-bathurst-club-national-museum-ncac.html",
+          "sha256": "a0fb89f47ef458209f5a8ada6dc76efc1449954c76c33b733c74df643f134c6a",
+          "uri": "https://ncac.gm/cultural-heritage/"
+        },
+        {
+          "filename": "gm-banjul-bathurst-club-ncac-address.html",
+          "sha256": "b61b6d18606bdf16f36bd2fbab2e0578863360bf80dbde7b64210ab34434e369",
+          "uri": "https://ncac.gm/contact/"
+        },
+        {
+          "filename": "gm-banjul-bathurst-club-osm-full.xml",
+          "sha256": "15f1c968410c956c1f8b9db5d8b2bf8ae129a1ae5fbcf97a46fdaa79a4b67ea2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/255612670/full"
+        },
+        {
+          "filename": "gm-banjul-bathurst-club-osm-v3.xml",
+          "sha256": "0ce4fa69adde9a96290d9c085e14139ec83d08b4140c3ec7f6d0617c176a40f0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/255612670/3"
+        },
+        {
+          "filename": "sl-regent-osm-license.html",
+          "sha256": "ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "sl-regent-osmf-geocoding-guideline.html",
+          "sha256": "ca94e88c1036ba7ee0de39788b5863e37df73ed7b79747e7f79f6ceab6475353",
+          "uri": "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Geocoding_-_Guideline"
+        },
+        {
+          "filename": "gm-w28-geometry-edit.xml",
+          "sha256": "b45097519ebc58d39c13b1f62dc5bf4e81cb07babd2eb5dbb78ac94ee72bf063",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/79322213"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The point is inside the historic Catholic building mapped near the official heritage property's locator.",
+        "point": [
+          49.8491383,
+          -17.005889
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/53763264/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the national protection decree specifically names this historic Catholic church. An independent computation, using the fixed ODbL church outline, confirms the representative point. The original published place name and registration separately identify other island sites.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Madagascar identifies the Catholic Church of Ambodifotatra as an early stone church on Sainte-Marie. The national heritage submission describes its nineteenth-century building, and a ministerial order names it among the island’s listed monuments.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "République de Madagascar, Secrétariat Général du Gouvernement",
+          "Ministry of Culture, Promotion of Crafts and Heritage of Madagascar, via UNESCO World Heritage Centre",
+          "Commission de l’Océan Indien",
+          "OpenStreetMap Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Madagascar identifies the Catholic Church of Ambodifotatra as an early stone church on Sainte-Marie. The national heritage submission describes its nineteenth-century building, and a ministerial order names it among the island’s listed monuments.",
+        "description_zh": "马达加斯加将安博迪福塔特拉天主教堂登记为圣玛丽岛早期石砌教堂。国家遗产申报记载了这座19世纪建筑，文化部门法令将其列入该岛受保护古迹。",
+        "details": "马达加斯加将安博迪福塔特拉天主教堂登记为圣玛丽岛早期石砌教堂。国家遗产申报记载了这座19世纪建筑，文化部门法令将其列入该岛受保护古迹。",
+        "geography": {
+          "authority_id": "supplement:auth:mg-public:historic-church-ambodifotatra",
+          "countries": [
+            "MG"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The order explicitly names the Catholic Church of Ambodifotatra among the island’s protected national heritage properties.",
+            "id": "auth:mg-public:historic-church-ambodifotatra:mg-sainte-marie-church-national-legal.pdf",
+            "license": null,
+            "publisher": "République de Madagascar, Secrétariat Général du Gouvernement",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 a66dfbb7b014cc5d66dcae8e6db2bc92d37daf8b4a2118d2b2a5809d2cc85c83.",
+            "title": "Arrêté 5806/2021, protection and co-management of listed monuments on Sainte-Marie",
+            "uri": "https://cnlegis.gov.mg/uploads/A5806-2021-VF.pdf"
+          }
+        },
+        "id": "auth:mg-public:historic-church-ambodifotatra",
+        "location_precision": null,
+        "names": [
+          "Église catholique d’Ambodifotatra de Sainte Marie",
+          "Historic Catholic Church of Sainte-Marie",
+          "圣玛丽岛安博迪福塔特拉历史石堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          49.8491383,
+          -17.005889
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The order explicitly names the Catholic Church of Ambodifotatra among the island’s protected national heritage properties.",
+            "id": "auth:mg-public:historic-church-ambodifotatra:mg-sainte-marie-church-national-legal.pdf",
+            "license": null,
+            "publisher": "République de Madagascar, Secrétariat Général du Gouvernement",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 a66dfbb7b014cc5d66dcae8e6db2bc92d37daf8b4a2118d2b2a5809d2cc85c83.",
+            "title": "Arrêté 5806/2021, protection and co-management of listed monuments on Sainte-Marie",
+            "uri": "https://cnlegis.gov.mg/uploads/A5806-2021-VF.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Documents the location above the bay and the nineteenth-century stone church's architecture.",
+            "id": "auth:mg-public:historic-church-ambodifotatra:mg-sainte-marie-national-tentative.html",
+            "license": null,
+            "publisher": "Ministry of Culture, Promotion of Crafts and Heritage of Madagascar, via UNESCO World Heritage Centre",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 090adf0b2ccabfc282dcdb0adc67e539ea63a3c3e02ee817ee0c4945690843e4.",
+            "title": "Eglise catholique d’Ambodifotatra de Sainte Marie, national tentative-list record 6303",
+            "uri": "https://whc.unesco.org/en/tentativelists/6303/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Separately identifies the listed church on Sainte-Marie and records its national heritage designation.",
+            "id": "auth:mg-public:historic-church-ambodifotatra:mg-sainte-marie-church-ocean-commission.pdf",
+            "license": null,
+            "publisher": "Commission de l’Océan Indien",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 c25ae8467abcd8fee72737cde90844d700a758a7609accd255fc2007b3735be5.",
+            "title": "Patrimoines partagés: l'église catholique d'Ambodifotatra",
+            "uri": "https://www.commissionoceanindien.org/wp-content/uploads/2019/05/COI-PATRIMOINES-PARTAGES-INT-OK.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Records the licence and contributor attribution for the map feature.",
+            "id": "auth:mg-public:historic-church-ambodifotatra:sl-regent-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02.",
+            "title": "Copyright and License",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The mapped historical church footprint yields a single representative point.",
+            "id": "openstreetmap:way:53763264:3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 53763264 v3 with resolved nodes; SHA-256 b4bb6a4548e6557fcb14694e4797c7535d3445946d70f95f24bce9d628bed13a.",
+            "title": "Historic Roman Catholic church of Sainte-Marie, way 53763264",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/53763264/full"
+          }
+        ],
+        "source_uri": "https://cnlegis.gov.mg/uploads/A5806-2021-VF.pdf",
+        "title": "Historic Catholic Church of Ambodifotatra",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mg-sainte-marie-church-national-legal.pdf",
+          "sha256": "a66dfbb7b014cc5d66dcae8e6db2bc92d37daf8b4a2118d2b2a5809d2cc85c83",
+          "uri": "https://cnlegis.gov.mg/uploads/A5806-2021-VF.pdf"
+        },
+        {
+          "filename": "mg-sainte-marie-church-ocean-commission.pdf",
+          "sha256": "c25ae8467abcd8fee72737cde90844d700a758a7609accd255fc2007b3735be5",
+          "uri": "https://www.commissionoceanindien.org/wp-content/uploads/2019/05/COI-PATRIMOINES-PARTAGES-INT-OK.pdf"
+        },
+        {
+          "filename": "mg-sainte-marie-church-way-full.xml",
+          "sha256": "b4bb6a4548e6557fcb14694e4797c7535d3445946d70f95f24bce9d628bed13a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/53763264/full"
+        },
+        {
+          "filename": "mg-sainte-marie-church-way-v3.xml",
+          "sha256": "718bddb0b5eeab2270441f8f926baa9fe90fdf35719b199562d63ff7505eb79d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/53763264/3"
+        },
+        {
+          "filename": "mg-sainte-marie-national-tentative.html",
+          "sha256": "090adf0b2ccabfc282dcdb0adc67e539ea63a3c3e02ee817ee0c4945690843e4",
+          "uri": "https://whc.unesco.org/en/tentativelists/6303/"
+        },
+        {
+          "filename": "sl-regent-osm-license.html",
+          "sha256": "ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "sl-regent-osmf-geocoding-guideline.html",
+          "sha256": "ca94e88c1036ba7ee0de39788b5863e37df73ed7b79747e7f79f6ceab6475353",
+          "uri": "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Geocoding_-_Guideline"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The rounded public mapped ruins marker represents the named historic fort in the Namwera hills. It does not represent a burial or a point elsewhere in the broad corridor.",
+        "point": [
+          35.4837,
+          -14.4429
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/5567228129/1",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Malawi’s High Commission and the St Andrews partnership independently identify the Namwera hills ruins as a Yao stronghold subsequently used by colonial forces. The Ministry’s tentative corridor is site context only, and its regional coordinates are not used. Version 1 of the independent ODbL named ruins point was rounded to four decimals and is within 200 metres of a separate GeoNames ruin observation. The position is a representative ruin location, without an entrance, route, feature-specific position or current-access assertion.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Fort Mangochi is a historic ruin on the Namwera hills in southern Malawi. The protected site marks a former Yao stronghold and preserves ruins of later nineteenth-century British colonial construction.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Malawi High Commission",
+          "Malawi Ministry of Local Government, Unity and Culture, via UNESCO World Heritage Centre",
+          "OpenStreetMap Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Fort Mangochi is a historic ruin on the Namwera hills in southern Malawi. The protected site marks a former Yao stronghold and preserves ruins of later nineteenth-century British colonial construction.",
+        "description_zh": "曼戈切堡位于马拉维南部南韦拉山地。这里曾是尧族据点，也是受保护的19世纪末英国殖民时期堡垒遗址。",
+        "details": "曼戈切堡位于马拉维南部南韦拉山地。这里曾是尧族据点，也是受保护的19世纪末英国殖民时期堡垒遗址。",
+        "geography": {
+          "authority_id": "supplement:auth:mw-public:historic-fort-mangochi-ruins",
+          "countries": [
+            "MW"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The diplomatic heritage catalogue identifies the historic Yao stronghold, subsequent fort construction, surviving ruins and national monument protection.",
+            "id": "auth:mw-public:historic-fort-mangochi-ruins:mw-mangochi-fort-ministry-published-history.html",
+            "license": null,
+            "publisher": "Malawi High Commission",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 1de99cbd104e5e9421fcb552dd189649b608ffc7a368b8a9dea532331769741f.",
+            "title": "Tangible heritage: Fort Mangochi",
+            "uri": "https://malawi-india.org/tangible.html"
+          }
+        },
+        "id": "auth:mw-public:historic-fort-mangochi-ruins",
+        "location_precision": null,
+        "names": [
+          "Fort Mangochi",
+          "Fort Mangoche",
+          "Fort Mangochi ruins, Namwera",
+          "曼戈切堡历史遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          35.4837,
+          -14.4429
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The diplomatic heritage catalogue identifies the historic Yao stronghold, subsequent fort construction, surviving ruins and national monument protection.",
+            "id": "auth:mw-public:historic-fort-mangochi-ruins:mw-mangochi-fort-ministry-published-history.html",
+            "license": null,
+            "publisher": "Malawi High Commission",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 1de99cbd104e5e9421fcb552dd189649b608ffc7a368b8a9dea532331769741f.",
+            "title": "Tangible heritage: Fort Mangochi",
+            "uri": "https://malawi-india.org/tangible.html"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The state submission presents Fort Mangochi as one separately identified surviving component of the historic corridor.",
+            "id": "auth:mw-public:historic-fort-mangochi-ruins:mw-mangochi-fort-ministry-unesco-record.html",
+            "license": null,
+            "publisher": "Malawi Ministry of Local Government, Unity and Culture, via UNESCO World Heritage Centre",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 987ef60fa8af0f9826eb740b0bcdb43f22843e4b4be1a5b1ce8d2d432a64dc39.",
+            "title": "Fort Mangochi and Makanjira Historical Corridor, tentative list 6907",
+            "uri": "https://whc.unesco.org/en/tentativelists/6907/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Provides the coordinate database licence and attribution requirements.",
+            "id": "auth:mw-public:historic-fort-mangochi-ruins:sl-regent-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02.",
+            "title": "Copyright and License",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The open named ruins node supplies a four-decimal site-scale representative point.",
+            "id": "openstreetmap:node:5567228129:1",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 5567228129 v1; SHA-256 edf75b16fee5f88b6847150e5e1a94ae346085c4951b2ecf400f16a5e7a2a04f.",
+            "title": "Fort Mangochi named ruin, OSM node",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/5567228129/1"
+          }
+        ],
+        "source_uri": "https://malawi-india.org/tangible.html",
+        "title": "Fort Mangochi Historic Ruins",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mw-mangochi-fort-geonames.rdf",
+          "sha256": "723a760c4f1f9c4b0b4f77dad87be3eafc6685abd63842e3d92f605767c7bb2c",
+          "uri": "https://sws.geonames.org/929846/about.rdf"
+        },
+        {
+          "filename": "mw-mangochi-fort-ministry-published-history.html",
+          "sha256": "1de99cbd104e5e9421fcb552dd189649b608ffc7a368b8a9dea532331769741f",
+          "uri": "https://malawi-india.org/tangible.html"
+        },
+        {
+          "filename": "mw-mangochi-fort-ministry-unesco-record.html",
+          "sha256": "987ef60fa8af0f9826eb740b0bcdb43f22843e4b4be1a5b1ce8d2d432a64dc39",
+          "uri": "https://whc.unesco.org/en/tentativelists/6907/"
+        },
+        {
+          "filename": "mw-mangochi-fort-osm-v1.xml",
+          "sha256": "edf75b16fee5f88b6847150e5e1a94ae346085c4951b2ecf400f16a5e7a2a04f",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/5567228129/1"
+        },
+        {
+          "filename": "sl-regent-osm-license.html",
+          "sha256": "ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "sl-regent-osmf-geocoding-guideline.html",
+          "sha256": "ca94e88c1036ba7ee0de39788b5863e37df73ed7b79747e7f79f6ceab6475353",
+          "uri": "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Geocoding_-_Guideline"
+        },
+        {
+          "filename": "mw-w28-fort-original-edit.xml",
+          "sha256": "31d7216c7664ff759ec90b39574cfdb60345cc7b894dd9b856d4b9f9014e8ad0",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/58271372"
+        },
+        {
+          "filename": "mw-w28-fort-st-andrews.html",
+          "sha256": "3107eb22aa0985bf9efe67f4021817ac9ebec12045338ec5b659973b522576a4",
+          "uri": "https://straylight.cs.st-andrews.ac.uk/malawi/galleries/contents.php?id=56&layerid=2&title=Malawi+-+Archaeological+Sites+Gallery"
+        },
+        {
+          "filename": "mw-w28-fort-conservancy.html",
+          "sha256": "5810fee19b4c88efcf8107f65700236d46a5933180126b6540341a903ff66302",
+          "uri": "https://www.africanparks.org/the-parks/mangochi"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The unique named monument node identifies the historic tower itself, separate from other memorials and the museum.",
+        "point": [
+          35.2725147,
+          -14.4788856
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/902487978/2",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The Malawi government Gazette register entry 12 distinguishes the named Mangochi clock tower from the Blantyre hall while also listing associated objects. The Malawi National Statistical Office chronology and St Andrews survey independently identify the same Mangochi tower. Its dedicated ODbL node 902487978 v2 was adjusted 14 metres in a Bing comparison edit; it represents the tower alone, separate from the nearby memorial and museum.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The brick memorial tower in Mangochi dates to the early twentieth century. Malawi’s monuments register names it among the protected monuments in the town.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Malawi Ministry of Tourism and Culture, via UNESCO World Heritage Centre",
+          "Malawi National Statistical Office, via United Nations DESA",
+          "University of St Andrews and Malawi heritage partners",
+          "OpenStreetMap Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The brick memorial tower in Mangochi dates to the early twentieth century. Malawi’s monuments register names it among the protected monuments in the town.",
+        "description_zh": "曼戈切的砖砌纪念钟塔建于20世纪初，并列入马拉维国家古迹名录。",
+        "details": "曼戈切的砖砌纪念钟塔建于20世纪初，并列入马拉维国家古迹名录。",
+        "geography": {
+          "authority_id": "supplement:auth:mw-public:mangochi-victoria-memorial-tower",
+          "countries": [
+            "MW"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The government register lists the Queen Victoria Memorial Tower together with nearby related objects under Gazette 234, Vol. V No. 11.",
+            "id": "auth:mw-public:mangochi-victoria-memorial-tower:mw-mangochi-tower-department-register.pdf",
+            "license": null,
+            "publisher": "Malawi Ministry of Tourism and Culture, via UNESCO World Heritage Centre",
+            "revision": "Original PDF page 155; source SHA-256 ee46549b64122533812761790c43f766ed62a94431e76d24851ac4d10b49bcba; page text SHA-256 04b1bc9fd53d7c9b0804b88ea575af728186cfe261f0f889f38955545cd1d212.",
+            "title": "Protection of Malawi’s Monuments and Historical Structures, Mangochi item 12",
+            "uri": "https://whc.unesco.org/document/208928#page=155"
+          }
+        },
+        "id": "auth:mw-public:mangochi-victoria-memorial-tower",
+        "location_precision": null,
+        "names": [
+          "Mangochi Clock Tower",
+          "Queen Victoria Memorial Tower",
+          "曼戈切维多利亚女王纪念钟塔"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          35.2725147,
+          -14.4788856
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government register lists the Queen Victoria Memorial Tower together with nearby related objects under Gazette 234, Vol. V No. 11.",
+            "id": "auth:mw-public:mangochi-victoria-memorial-tower:mw-mangochi-tower-department-register.pdf",
+            "license": null,
+            "publisher": "Malawi Ministry of Tourism and Culture, via UNESCO World Heritage Centre",
+            "revision": "Original PDF page 155; source SHA-256 ee46549b64122533812761790c43f766ed62a94431e76d24851ac4d10b49bcba; page text SHA-256 04b1bc9fd53d7c9b0804b88ea575af728186cfe261f0f889f38955545cd1d212.",
+            "title": "Protection of Malawi’s Monuments and Historical Structures, Mangochi item 12",
+            "uri": "https://whc.unesco.org/document/208928#page=155"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The Mangochi district chronology names the construction of the memorial tower in the early twentieth century.",
+            "id": "auth:mw-public:mangochi-victoria-memorial-tower:mw-mangochi-tower-state-calendar-via-un.pdf",
+            "license": null,
+            "publisher": "Malawi National Statistical Office, via United Nations DESA",
+            "revision": "Original PDF page 89; source SHA-256 83bf49fe69b6cdae192cde27812bc6d844d5f176774b1a44a1265bbe7d6e97f5; page text SHA-256 b25a746992e725f2962b210c430e5cccc3308adad8b7a351b4d12d3a1c702cc5.",
+            "title": "Mangochi district calendar of historical events",
+            "uri": "https://www.un.org/development/desa/ageing/wp-content/uploads/sites/24/2019/04/Interviewers-manual-8-June-17.pdf#page=89"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The survey identifies the historic clock tower and distinguishes the adjacent separate memorial.",
+            "id": "auth:mw-public:mangochi-victoria-memorial-tower:mw-mangochi-tower-st-andrews-site-survey.html",
+            "license": null,
+            "publisher": "University of St Andrews and Malawi heritage partners",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 aadc00b0289d00a16b8ef107ffdc9cf258a091a008564fbf87bbef9bff22b095.",
+            "title": "Malawi Archaeological Sites Gallery: Queen Victoria and Viphya Memorial Tower",
+            "uri": "https://straylight.cs.st-andrews.ac.uk/malawi/galleries/layergallery.php?id=2&title=Archaeological+Sites"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Provides the coordinate database licence and attribution requirements.",
+            "id": "auth:mw-public:mangochi-victoria-memorial-tower:sl-regent-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02.",
+            "title": "Copyright and License",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The named open monument node represents the protected tower in Mangochi.",
+            "id": "openstreetmap:node:902487978:2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 902487978 v2; SHA-256 b61d80a918a45af2f5546a90170dde389defc80320851aff880f2ecde41b0e40.",
+            "title": "Queen Victoria Memorial Tower, Mangochi, OSM monument node",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/902487978/2"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/document/208928#page=155",
+        "title": "Queen Victoria Memorial Tower, Mangochi",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mw-mangochi-tower-osm-v2.xml",
+          "sha256": "b61d80a918a45af2f5546a90170dde389defc80320851aff880f2ecde41b0e40",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/902487978/2"
+        },
+        {
+          "filename": "mw-mangochi-tower-st-andrews-site-survey.html",
+          "sha256": "aadc00b0289d00a16b8ef107ffdc9cf258a091a008564fbf87bbef9bff22b095",
+          "uri": "https://straylight.cs.st-andrews.ac.uk/malawi/galleries/layergallery.php?id=2&title=Archaeological+Sites"
+        },
+        {
+          "filename": "sl-regent-osm-license.html",
+          "sha256": "ec69cafc044dc6552005dd6d89caa1dc794c5ded15d6ce557a20345fd1017c02",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "sl-regent-osmf-geocoding-guideline.html",
+          "sha256": "ca94e88c1036ba7ee0de39788b5863e37df73ed7b79747e7f79f6ceab6475353",
+          "uri": "https://osmfoundation.org/wiki/Licence/Community_Guidelines/Geocoding_-_Guideline"
+        },
+        {
+          "filename": "mw-w28-clocktower-national-register-p155.txt",
+          "sha256": "04b1bc9fd53d7c9b0804b88ea575af728186cfe261f0f889f38955545cd1d212",
+          "uri": "https://whc.unesco.org/document/208928#page=155"
+        },
+        {
+          "filename": "mw-w28-clocktower-statistical-calendar-p89.txt",
+          "sha256": "b25a746992e725f2962b210c430e5cccc3308adad8b7a351b4d12d3a1c702cc5",
+          "uri": "https://www.un.org/development/desa/ageing/wp-content/uploads/sites/24/2019/04/Interviewers-manual-8-June-17.pdf#page=89"
+        },
+        {
+          "filename": "mw-w28-tower-node-origin.xml",
+          "sha256": "322b18873eaab3289d28d4c067c197a1c3487cd29e2a5a58f304e9c262469a73",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/902487978/1"
+        },
+        {
+          "filename": "mw-w28-tower-edit-v2.xml",
+          "sha256": "3fd992d8f3eee43b4cad8b35846d416a5a3ec3b62bc2563b4c3e7dd7d7b37c24",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/19347406"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Round the OpenStreetMap village-label point to three decimals for a broad representative position for Fatiau Tuai, the historic settlement separate from current Vaiea. The map record describes the named village district overall; it does not give the location of graves or individual ruins, or represent permission to enter.",
+        "point": [
+          -169.892,
+          -19.138
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/9140808455/1",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The independent review cross-checked the official visitor guide and community report for the former Fatiau Tuai settlement. The rounded ODbL locality point represents the old village area and is separate from current Vaiea.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Round the OpenStreetMap village-label point to three decimals for a broad representative position for Fatiau Tuai, the historic settlement separate from current Vaiea. The map record describes the named village district overall; it does not give the location of graves or individual ruins, or represent permission to enter.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Niue Tourism",
+          "Christina Newport et al. / University of Auckland Waipapa Taumata Rau and Vaiea community",
+          "Ngā Taonga Sound & Vision / Tagata Pasifika",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Fatiau Tuai is the former village associated with present-day Vaiea in southern Niue. The public heritage interpretation records the late nineteenth-century establishment and the community's eventual move to a different site.",
+        "description_zh": "法蒂奥图艾是纽埃南部、与今日瓦伊埃阿村有关的旧村址。公开遗产解说记载当地村落于19世纪末形成，其后村民迁往另一处聚居地。",
+        "details": "法蒂奥图艾是纽埃南部、与今日瓦伊埃阿村有关的旧村址。公开遗产解说记载当地村落于19世纪末形成，其后村民迁往另一处聚居地。",
+        "geography": {
+          "authority_id": "supplement:auth:nu-public:fatiau-tuai-historic-village",
+          "countries": [
+            "NU"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "Niue Tourism lists Fatiau Tuai Vaiea as the old village settlement, separately from present-day Vaiea.",
+            "id": "auth:nu-public:fatiau-tuai-historic-village:nu-fatiau-tuai-tourism-2022.pdf",
+            "license": null,
+            "publisher": "Niue Tourism",
+            "revision": "November 2022 edition, Places of Interest Original SHA-256 19b2789d613c0e16482c1d08090ede04d1fc2668e565bf4f6df4da32890ee670.",
+            "title": "Niue Island Guide",
+            "uri": "https://www.niueisland.com/library/files/d2952niuislandguideupdatesnov2022-449.pdf"
+          }
+        },
+        "id": "auth:nu-public:fatiau-tuai-historic-village",
+        "location_precision": null,
+        "names": [
+          "Fatiau Tuai Historic Village",
+          "Fatiau Tuai Vaiea",
+          "Fatiau Tuai Abandoned Village",
+          "法蒂奥图艾旧村遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -169.892,
+          -19.138
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Niue Tourism lists Fatiau Tuai Vaiea as the old village settlement, separately from present-day Vaiea.",
+            "id": "auth:nu-public:fatiau-tuai-historic-village:nu-fatiau-tuai-tourism-2022.pdf",
+            "license": null,
+            "publisher": "Niue Tourism",
+            "revision": "November 2022 edition, Places of Interest Original SHA-256 19b2789d613c0e16482c1d08090ede04d1fc2668e565bf4f6df4da32890ee670.",
+            "title": "Niue Island Guide",
+            "uri": "https://www.niueisland.com/library/files/d2952niuislandguideupdatesnov2022-449.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "A community study reproduces the public interpretation identifying the historic footprint and separate later village.",
+            "id": "auth:nu-public:fatiau-tuai-historic-village:nu-fatiau-tuai-community.pdf",
+            "license": null,
+            "publisher": "Christina Newport et al. / University of Auckland Waipapa Taumata Rau and Vaiea community",
+            "revision": "2024, ISBN 978-1-0670224-4-0, p. 8, Figure 3 Original SHA-256 6e4b9ee5809e0bfc76df4505133a786d9af9e21a8aa3905a0f5784cd95cc6ddd.",
+            "title": "Vaiea: A community case study on climate (im)mobility from Niue",
+            "uri": "https://www.pacific-climate-research.auckland.ac.nz/files/2024/07/Vaiea.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The archived programme catalogues the old inland settlement and its documented heritage recognition.",
+            "id": "auth:nu-public:fatiau-tuai-historic-village:nu-fatiau-tuai-nz-archive.html",
+            "license": null,
+            "publisher": "Ngā Taonga Sound & Vision / Tagata Pasifika",
+            "revision": "Archive TZP432796 Original SHA-256 c85244e08f99b09c45646d4c9ed33dba89ad6cac80f4c37910494e59b8e8d814.",
+            "title": "Tagata Pasifika – Niue Village",
+            "uri": "https://www.ngataonga.org.nz/search-use-collection/search/TZP432796/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "This named hamlet feature supports a three-decimal representative point for the historic settlement generally.",
+            "id": "auth:nu-public:fatiau-tuai-historic-village:nu-fatiau-tuai-osm-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Fixed node 9140808455 version 1 dated 2021-10-03T00:29:31Z Original SHA-256 93be0039bcb1677c8bb7e38a2884597e57ca2b1f8157ce1f9894b602216bb029.",
+            "title": "OpenStreetMap Fatiau Tuai node",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/9140808455/1"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The OpenStreetMap source database uses ODbL and credits OpenStreetMap contributors.",
+            "id": "auth:nu-public:fatiau-tuai-historic-village:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.niueisland.com/library/files/d2952niuislandguideupdatesnov2022-449.pdf",
+        "title": "Fatiau Tuai Historic Village",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nu-fatiau-tuai-tourism-2022.pdf",
+          "sha256": "19b2789d613c0e16482c1d08090ede04d1fc2668e565bf4f6df4da32890ee670",
+          "uri": "https://www.niueisland.com/library/files/d2952niuislandguideupdatesnov2022-449.pdf"
+        },
+        {
+          "filename": "nu-fatiau-tuai-community.pdf",
+          "sha256": "6e4b9ee5809e0bfc76df4505133a786d9af9e21a8aa3905a0f5784cd95cc6ddd",
+          "uri": "https://www.pacific-climate-research.auckland.ac.nz/files/2024/07/Vaiea.pdf"
+        },
+        {
+          "filename": "nu-fatiau-tuai-nz-archive.html",
+          "sha256": "c85244e08f99b09c45646d4c9ed33dba89ad6cac80f4c37910494e59b8e8d814",
+          "uri": "https://www.ngataonga.org.nz/search-use-collection/search/TZP432796/"
+        },
+        {
+          "filename": "nu-fatiau-tuai-osm-v1.xml",
+          "sha256": "93be0039bcb1677c8bb7e38a2884597e57ca2b1f8157ce1f9894b602216bb029",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/9140808455/1"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The GeoNames settlement point represents the named town on the eastern bank of the Nile, close to the independently mapped town marker.",
+        "point": [
+          31.76877,
+          5.19945
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/369893/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the historical administrative record and the Durham thesis identify Mongalla as the former provincial headquarters. The independent GeoNames town-scale point matches the separately named historical settlement.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Mongalla is a historical settlement on the White Nile and was the capital of the former Mongalla Province. Historical research and Juba’s municipal account document the role of the old town before provincial administration moved to Juba.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Durham University, research thesis repository",
+          "Juba City Council",
+          "GeoNames"
+        ],
+        "description": "Mongalla is a historical settlement on the White Nile and was the capital of the former Mongalla Province. Historical research and Juba’s municipal account document the role of the old town before provincial administration moved to Juba.",
+        "description_zh": "蒙加拉是白尼罗河畔的历史城镇，曾是原蒙加拉省的省会。历史研究和朱巴市政府资料记录了省治迁往朱巴之前这座旧城的作用。",
+        "details": "蒙加拉是白尼罗河畔的历史城镇，曾是原蒙加拉省的省会。历史研究和朱巴市政府资料记录了省治迁往朱巴之前这座旧城的作用。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:geonames-369893",
+          "countries": [
+            "SS"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The historical research identifies the settlement of Mongalla as the provincial capital northeast of Juba.",
+            "id": "auth:ss-public:geonames-369893:ss-mongalla-historical-durham-study.pdf",
+            "license": null,
+            "publisher": "Durham University, research thesis repository",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 777257bc209a6e84fd2dfafd6c79519f17339e18d79b4a7ac672f6bdb7fc5faa.",
+            "title": "Town development and Mongalla provincial capital",
+            "uri": "https://etheses.dur.ac.uk/7536/1/7536_4601.PDF"
+          }
+        },
+        "id": "auth:ss-public:geonames-369893",
+        "location_precision": null,
+        "names": [
+          "Mongalla",
+          "Mangalla",
+          "Mongala",
+          "Historic Mongalla town",
+          "蒙加拉历史省治城镇"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          31.76877,
+          5.19945
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The historical research identifies the settlement of Mongalla as the provincial capital northeast of Juba.",
+            "id": "auth:ss-public:geonames-369893:ss-mongalla-historical-durham-study.pdf",
+            "license": null,
+            "publisher": "Durham University, research thesis repository",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 777257bc209a6e84fd2dfafd6c79519f17339e18d79b4a7ac672f6bdb7fc5faa.",
+            "title": "Town development and Mongalla provincial capital",
+            "uri": "https://etheses.dur.ac.uk/7536/1/7536_4601.PDF"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The municipal timeline records provincial administration moving from Mongalla to Juba.",
+            "id": "auth:ss-public:geonames-369893:ss-juba-city-historical-municipality.html",
+            "license": null,
+            "publisher": "Juba City Council",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 097c422289af5b74c6d56a68b8b812bd808c8cc4df917b01cc9e0e2acdce8a90.",
+            "title": "History of Juba",
+            "uri": "https://jcc.gov.ss/en/about-juba/history"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "GeoNames 369893 names Mongalla. Longitude 31.76877, latitude 5.19945.",
+            "id": "geonames:369893",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 369893, modified 2022-01-10; RDF SHA-256 21da8f758296f43262b93ee804e3aac68555a1950146761496b922c173816c47.",
+            "title": "Mongalla, public gazetteer toponym",
+            "uri": "https://sws.geonames.org/369893/about.rdf"
+          }
+        ],
+        "source_uri": "https://etheses.dur.ac.uk/7536/1/7536_4601.PDF",
+        "title": "Historic Provincial Town of Mongalla",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-juba-city-historical-municipality.html",
+          "sha256": "097c422289af5b74c6d56a68b8b812bd808c8cc4df917b01cc9e0e2acdce8a90",
+          "uri": "https://jcc.gov.ss/en/about-juba/history"
+        },
+        {
+          "filename": "ss-mongalla-historical-durham-study.pdf",
+          "sha256": "777257bc209a6e84fd2dfafd6c79519f17339e18d79b4a7ac672f6bdb7fc5faa",
+          "uri": "https://etheses.dur.ac.uk/7536/1/7536_4601.PDF"
+        },
+        {
+          "filename": "ss-mongalla-historical-town-geonames.rdf",
+          "sha256": "21da8f758296f43262b93ee804e3aac68555a1950146761496b922c173816c47",
+          "uri": "https://sws.geonames.org/369893/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The OpenStreetMap outline of the named church site provides the representative centroid. Government of Samoa, Table H2 map item 16 identifies the same frontage separately from other churches, the old courthouse and monuments. The single point describes the historic church, without mapping any interior burial, memorial or adjacent structure.",
+        "point": [
+          -171.7623961,
+          -13.8336225
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/569855989/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The independent review matched the dated church archive and Samoa’s urban heritage plan entry H2 item 16 to the named versioned church site outline. The point represents the public historical church premises as a group.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The OpenStreetMap outline of the named church site provides the representative centroid. Government of Samoa, Table H2 map item 16 identifies the same frontage separately from other churches, the old courthouse and monuments. The single point describes the historic church, without mapping any interior burial, memorial or adjacent structure.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Samoa, Planning and Urban Management Agency / Ministry of Natural Resources and Environment",
+          "Peone Fuimaono and Latu Latai, EFKS Apia Parish / Malua Theological College",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Apia Congregational Christian Church is known as Taimane o le Vasa Laolao. The parish history records construction beginning in 1892 and dedication in 1898. Samoa's urban design standards list the building as a heritage item.",
+        "description_zh": "阿皮亚公理会教堂又称塔伊马内教堂。教区史记载教堂于1892年开始建造，1898年举行落成仪式。萨摩亚政府的市区设计标准将这座建筑列为具有遗产价值的对象。",
+        "details": "阿皮亚公理会教堂又称塔伊马内教堂。教区史记载教堂于1892年开始建造，1898年举行落成仪式。萨摩亚政府的市区设计标准将这座建筑列为具有遗产价值的对象。",
+        "geography": {
+          "authority_id": "supplement:auth:ws-public:apia-taimane-century-church",
+          "countries": [
+            "WS"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The government heritage inventory identifies Apia EFKS Church separately from other institutions and structures.",
+            "id": "auth:ws-public:apia-taimane-century-church:ws-apia-heritage-planning.pdf",
+            "license": null,
+            "publisher": "Government of Samoa, Planning and Urban Management Agency / Ministry of Natural Resources and Environment",
+            "revision": "28 February 2018, Annex H2, p. 69, map item 16 Original SHA-256 7ab044dfb0474161e11b78d3af9c4f4b6080c0a557a71a841b60f0e88703e68d.",
+            "title": "Apia Central Business District and Waterfront Areas Urban Design Standards",
+            "uri": "https://www.mwti.gov.ws/wp-content/uploads/2022/09/Apia-Urban-Design-Standards_Final.pdf"
+          }
+        },
+        "id": "auth:ws-public:apia-taimane-century-church",
+        "location_precision": null,
+        "names": [
+          "Taimane o le Vasa Laolao Historic Church",
+          "Apia Congregational Christian Church",
+          "Apia EFKS Church",
+          "Apia Centennial Church",
+          "阿皮亚塔伊马内历史教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -171.7623961,
+          -13.8336225
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government heritage inventory identifies Apia EFKS Church separately from other institutions and structures.",
+            "id": "auth:ws-public:apia-taimane-century-church:ws-apia-heritage-planning.pdf",
+            "license": null,
+            "publisher": "Government of Samoa, Planning and Urban Management Agency / Ministry of Natural Resources and Environment",
+            "revision": "28 February 2018, Annex H2, p. 69, map item 16 Original SHA-256 7ab044dfb0474161e11b78d3af9c4f4b6080c0a557a71a841b60f0e88703e68d.",
+            "title": "Apia Central Business District and Waterfront Areas Urban Design Standards",
+            "uri": "https://www.mwti.gov.ws/wp-content/uploads/2022/09/Apia-Urban-Design-Standards_Final.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The parish authors equate the historical name and institution, distinguish the dates of first works and dedication, and identify the extant building.",
+            "id": "auth:ws-public:apia-taimane-century-church:ws-apia-efks-mtc-journal.pdf",
+            "license": null,
+            "publisher": "Peone Fuimaono and Latu Latai, EFKS Apia Parish / Malua Theological College",
+            "revision": "Samoa Journal of Theology Vol. 2 no. 1, 2023, pp. 1–2 Original SHA-256 b2a61b9f2b9264b05113c09a49e7ff2a7beda488ca5e99dd6732ef1c30b44c58.",
+            "title": "O le Taimane e Vivi’i ai: A History of the Congregational Christian Church Samoa Apia Church",
+            "uri": "https://malua.edu.ws/wp-content/uploads/2023/06/Samoa-Journal-of-Theology-Vol2-No.1-2023.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The centroid represents the footprint of the named Apia church site as an area, without locating its interior features.",
+            "id": "auth:ws-public:apia-taimane-century-church:ws-apia-efks-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Version 5, archived original way 569855989 and node members Original SHA-256 2b0b05cf5b8f96d11281d8b42dd7bc0c1a01d080b5ebc80e485b8d21a78b31a9.",
+            "title": "OpenStreetMap Apia Congregational Christian Church site geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/569855989/full"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The fixed named feature identifies a separate place of worship.",
+            "id": "auth:ws-public:apia-taimane-century-church:ws-apia-efks-osm-v5.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Way 569855989, version 5, 25 February 2026 Original SHA-256 6b9589329ac22129f904aa96f83ac24bd654d8b6654393a58afc404e62d284fc.",
+            "title": "OpenStreetMap Apia Congregational Christian Church fixed geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/569855989/5"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The OpenStreetMap source database uses ODbL and credits OpenStreetMap contributors.",
+            "id": "auth:ws-public:apia-taimane-century-church:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.mwti.gov.ws/wp-content/uploads/2022/09/Apia-Urban-Design-Standards_Final.pdf",
+        "title": "Taimane o le Vasa Laolao Historic Church",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ws-apia-heritage-planning.pdf",
+          "sha256": "7ab044dfb0474161e11b78d3af9c4f4b6080c0a557a71a841b60f0e88703e68d",
+          "uri": "https://www.mwti.gov.ws/wp-content/uploads/2022/09/Apia-Urban-Design-Standards_Final.pdf"
+        },
+        {
+          "filename": "ws-apia-efks-mtc-journal.pdf",
+          "sha256": "b2a61b9f2b9264b05113c09a49e7ff2a7beda488ca5e99dd6732ef1c30b44c58",
+          "uri": "https://malua.edu.ws/wp-content/uploads/2023/06/Samoa-Journal-of-Theology-Vol2-No.1-2023.pdf"
+        },
+        {
+          "filename": "ws-apia-efks-osm-full.xml",
+          "sha256": "2b0b05cf5b8f96d11281d8b42dd7bc0c1a01d080b5ebc80e485b8d21a78b31a9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/569855989/full"
+        },
+        {
+          "filename": "ws-apia-efks-osm-v5.xml",
+          "sha256": "6b9589329ac22129f904aa96f83ac24bd654d8b6654393a58afc404e62d284fc",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/569855989/5"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Continue adding historically documented landmarks and named places in areas with relatively few representative points. Review separately listed resource scale, documented identity and closed or restricted status when specified by the source."
+}

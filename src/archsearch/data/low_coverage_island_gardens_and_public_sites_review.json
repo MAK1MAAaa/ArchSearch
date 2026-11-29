@@ -1,0 +1,1636 @@
+{
+  "base_count": 6026,
+  "base_ids_sha256": "19c2954a09fb87cc63bc2cd2f3091aac5c4e1878bbb4d389649937d95a2c9be2",
+  "base_sites_sha256": "52c187c5dc2af577b8f5f5af922285685426e18a5a97ba65ec32bec8e4fe4bb9",
+  "cohort_version": "low-coverage-island-gardens-and-public-sites-v1",
+  "corpus_version": "global-v23",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The representative point is the centre of the named, publicly described stone church in Pålsböle. It covers the church building only, separate from the churchyard, school and any historic burials.",
+        "point": [
+          19.9308278,
+          60.2635345
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/329842876/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the parish’s name and Pålsböle address to published church research. Recomputed the pinned church footprint from the licensed map and distinguished the separate medieval churches at Saltvik and Jomala.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The representative point is the centre of the named, publicly described stone church in Pålsböle. It covers the church building only, separate from the churchyard, school and any historic burials.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity and public representative point evaluated.",
+          "note": "This point and source update adds no historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Norra Ålands församling",
+          "Kyrkor.ax, Åsa Ringbom research",
+          "OpenStreetMap contributors",
+          "National Land Survey of Finland",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The stone church of St Michael stands in Pålsböle, Finström. The parish and published research describe the medieval construction and a major rebuilding in the fifteenth century, when the church acquired its extensive wall paintings.",
+        "description_zh": "圣米迦勒石砌教堂位于奥兰群岛芬斯特伦的波尔斯伯勒。当地教区与建筑史研究记录了中世纪石堂及15世纪的大规模改建。教堂现存大面积壁画与那次改建有关。",
+        "details": "圣米迦勒石砌教堂位于奥兰群岛芬斯特伦的波尔斯伯勒。当地教区与建筑史研究记录了中世纪石堂及15世纪的大规模改建。教堂现存大面积壁画与那次改建有关。",
+        "geography": {
+          "authority_id": "supplement:auth:ax-public:finstrom-st-michael-medieval-church",
+          "countries": [
+            "AX"
+          ],
+          "note": "Present-day source area used to group the heritage record.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The operating parish identifies the church at number 258 and records its medieval masonry and later mural campaigns.",
+            "id": "auth:ax-public:finstrom-st-michael-medieval-church:ax-finstrom-congregation.html",
+            "license": null,
+            "publisher": "Norra Ålands församling",
+            "revision": "Public source snapshot. SHA-256 02185df74ee076b7a0bffa61f9c09f2d5543483c8e93b73c94738454305afa37.",
+            "title": "Finströms kyrka, Sankt Mikaels kyrka",
+            "uri": "https://www.norraalandsforsamling.ax/kyrkor-och-lokaler/finstroms-kyrka"
+          }
+        },
+        "id": "auth:ax-public:finstrom-st-michael-medieval-church",
+        "location_precision": null,
+        "names": [
+          "奥兰芬斯特伦圣米迦勒教堂",
+          "芬斯特伦石砌教堂",
+          "Finströms kyrka",
+          "Sankt Mikaels kyrka",
+          "Finströmin kirkko"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          19.9308278,
+          60.2635345
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The operating parish identifies the church at number 258 and records its medieval masonry and later mural campaigns.",
+            "id": "auth:ax-public:finstrom-st-michael-medieval-church:ax-finstrom-congregation.html",
+            "license": null,
+            "publisher": "Norra Ålands församling",
+            "revision": "Public source snapshot. SHA-256 02185df74ee076b7a0bffa61f9c09f2d5543483c8e93b73c94738454305afa37.",
+            "title": "Finströms kyrka, Sankt Mikaels kyrka",
+            "uri": "https://www.norraalandsforsamling.ax/kyrkor-och-lokaler/finstroms-kyrka"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The Åland church research project describes the medieval stone church and the fifteenth-century works.",
+            "id": "auth:ax-public:finstrom-st-michael-medieval-church:ax-finstrom-museum.html",
+            "license": null,
+            "publisher": "Kyrkor.ax, Åsa Ringbom research",
+            "revision": "Public source snapshot. SHA-256 4a65c78179b875be00f1127492365e47e84dec86b113d40d562f70c7211bf0d4.",
+            "title": "Finström church architectural history",
+            "uri": "https://www.kyrkor.ax/churches/finstrom-church/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The versioned amenity building has the correct church name and official address.",
+            "id": "auth:ax-public:finstrom-st-michael-medieval-church:ax-finstrom-church-v6.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OSM way 329842876 v6. SHA-256 5d74ace531e22f47a0444395049d79d1a2ca538529cf6ab77328442b300afd8e.",
+            "title": "Fixed version of Finström Church outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/329842876/6"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Reports attribution conditions for openly reusable NLS products.",
+            "id": "auth:ax-public:finstrom-st-michael-medieval-church:ax-finstrom-nls-license.html",
+            "license": "CC BY 4.0",
+            "publisher": "National Land Survey of Finland",
+            "revision": "Public source snapshot. SHA-256 a9de99238bfaa1997cd6d22380f831415e0731651ae11c22f5ffa1cafb41420f.",
+            "title": "National Land Survey open data Attribution CC 4.0 licence",
+            "uri": "https://www.maanmittauslaitos.fi/en/opendata-licence-cc40"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The public map database uses the ODbL 1.0 with contributor attribution.",
+            "id": "auth:ax-public:finstrom-st-michael-medieval-church:wave12-osm-copyright.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public source snapshot. SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The same named stone church at Pålsbölevägen 258 supplies the footprint centroid.",
+            "id": "auth:ax-public:finstrom-st-michael-medieval-church:ax-finstrom-church-current.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OSM way 329842876 v6, full node geometry. SHA-256 399a98685c5cd443b47a0852469b602dd9759a42a4e5c3f6dcc6b67f7af4f751.",
+            "title": "Finström named church building geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/329842876/full"
+          }
+        ],
+        "source_uri": "https://www.norraalandsforsamling.ax/kyrkor-och-lokaler/finstroms-kyrka",
+        "title": "St Michael’s Church, Finström",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ax-finstrom-congregation.html",
+          "sha256": "02185df74ee076b7a0bffa61f9c09f2d5543483c8e93b73c94738454305afa37",
+          "uri": "https://www.norraalandsforsamling.ax/kyrkor-och-lokaler/finstroms-kyrka"
+        },
+        {
+          "filename": "ax-finstrom-museum.html",
+          "sha256": "4a65c78179b875be00f1127492365e47e84dec86b113d40d562f70c7211bf0d4",
+          "uri": "https://www.kyrkor.ax/churches/finstrom-church/"
+        },
+        {
+          "filename": "ax-finstrom-church-v6.xml",
+          "sha256": "5d74ace531e22f47a0444395049d79d1a2ca538529cf6ab77328442b300afd8e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/329842876/6"
+        },
+        {
+          "filename": "ax-finstrom-nls-license.html",
+          "sha256": "a9de99238bfaa1997cd6d22380f831415e0731651ae11c22f5ffa1cafb41420f",
+          "uri": "https://www.maanmittauslaitos.fi/en/opendata-licence-cc40"
+        },
+        {
+          "filename": "wave12-osm-copyright.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "ax-finstrom-church-current.xml",
+          "sha256": "399a98685c5cd443b47a0852469b602dd9759a42a4e5c3f6dcc6b67f7af4f751",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/329842876/full"
+        },
+        {
+          "filename": "ax-finstrom-old-survey.xml",
+          "sha256": "322eadfd5d6b1d2eff406628fa628f8b2d0473ef2ed4bff13ec4a957035636f0",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/55900934"
+        },
+        {
+          "filename": "ax-finstrom-latest-survey.xml",
+          "sha256": "ca00246237a1efa62a2452234b7596af3a0248ed42d74a251646b937b11fe952",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/190853395"
+        },
+        {
+          "filename": "ax-finstrom-orthophoto-data.html",
+          "sha256": "28ec31c009cade2962e887dd26a4a90b4a85aa15844091873d1a8f7e9c23244d",
+          "uri": "https://www.maanmittauslaitos.fi/en/maps-and-spatial-data/datasets-and-interfaces/product-descriptions/orthophotos"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The point is the building-centre of the grade 1 listed Waterville historic house PG019. It represents the historic structure, excluding its mangrove park and grounds at large.",
+        "point": [
+          -64.7708873,
+          32.2923594
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/911575548/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Reopened the statutory Grade 1 listing PG019, the government GIS feature, and the original National Trust page. Independently reproduced the polygon centroid, within two metres of the listed-property reference, at main-building scale.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The point is the building-centre of the grade 1 listed Waterville historic house PG019. It represents the historic structure, excluding its mangrove park and grounds at large.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity and public representative point evaluated.",
+          "note": "This point and source update adds no historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Department of Planning, Government of Bermuda",
+          "Bermuda National Trust",
+          "Bermuda Tourism Authority",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Waterville is an eighteenth-century former Trimingham family house in Paget and is listed at Grade 1 in Bermuda. The Bermuda National Trust preserves and interprets the historic house, which stands by the Foot of the Lane.",
+        "description_zh": "沃特维尔是百慕大帕杰特一座18世纪旧宅，曾为特里明厄姆家族所有，列为当地一级保护建筑。百慕大国家信托负责保管与展示这座宅邸。",
+        "details": "沃特维尔是百慕大帕杰特一座18世纪旧宅，曾为特里明厄姆家族所有，列为当地一级保护建筑。百慕大国家信托负责保管与展示这座宅邸。",
+        "geography": {
+          "authority_id": "supplement:auth:bm-public:waterville-grade-one-historic-house",
+          "countries": [
+            "BM"
+          ],
+          "note": "Present-day source area used to group the heritage record.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The government register lists Waterville in Paget as Grade 1 under PG019.",
+            "id": "auth:bm-public:waterville-grade-one-historic-house:bm-waterville-government-register.pdf",
+            "license": null,
+            "publisher": "Department of Planning, Government of Bermuda",
+            "revision": "September 2023 register, PDF page 8. SHA-256 2d18c826f70203afb308140ec052491a83848d75a33de11ee58c68c17cf32506.",
+            "title": "Bermuda Listed Buildings Register: Waterville PG019",
+            "uri": "https://planning.gov.bm/wp-content/uploads/2018/11/Listed-Buildings-Register-Sep-2023.pdf"
+          }
+        },
+        "id": "auth:bm-public:waterville-grade-one-historic-house",
+        "location_precision": null,
+        "names": [
+          "百慕大帕杰特沃特维尔历史宅邸",
+          "Waterville, Bermuda National Trust",
+          "Waterville PG019",
+          "Waterville Historic House"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -64.7708873,
+          32.2923594
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government register lists Waterville in Paget as Grade 1 under PG019.",
+            "id": "auth:bm-public:waterville-grade-one-historic-house:bm-waterville-government-register.pdf",
+            "license": null,
+            "publisher": "Department of Planning, Government of Bermuda",
+            "revision": "September 2023 register, PDF page 8. SHA-256 2d18c826f70203afb308140ec052491a83848d75a33de11ee58c68c17cf32506.",
+            "title": "Bermuda Listed Buildings Register: Waterville PG019",
+            "uri": "https://planning.gov.bm/wp-content/uploads/2018/11/Listed-Buildings-Register-Sep-2023.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The Trust’s educational guide identifies its eighteenth-century house at 2 Pomander Road.",
+            "id": "auth:bm-public:waterville-grade-one-historic-house:bm-waterville-national-trust-p11.txt",
+            "license": null,
+            "publisher": "Bermuda National Trust",
+            "revision": "National Trust guide, PDF page 11; original SHA-256 8ad7729276f9541b6c3281b4dc5164ece1326c875e5b84c4cbc1012e1617eb83. SHA-256 b9a79094560a740a56a3a9b32f3eecb7a0018c9d2afe80fab535c04dca0e75c1.",
+            "title": "Waterville Historic House and Garden",
+            "uri": "https://www.bnt.bm/wp-content/uploads/2020/11/waterville.pdf#page=11"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The visitor authority distinguishes the historical house at Pomander Lane from its surrounding gardens.",
+            "id": "auth:bm-public:waterville-grade-one-historic-house:bm-waterville-new-tourism.html",
+            "license": null,
+            "publisher": "Bermuda Tourism Authority",
+            "revision": "Public source snapshot. SHA-256 07cf78ef1b4024bb3d1aa1522a3c6dbd0eaeea8f120ef7e1722e42d1faaacd4f.",
+            "title": "Waterville – Bermuda National Trust",
+            "uri": "https://www.gotobermuda.com/listings/cultural-attractions/waterville-bermuda-national-trust"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The regulatory point identifies the same listed building. It is retained solely as identity and scope evidence.",
+            "id": "auth:bm-public:waterville-grade-one-historic-house:bm-waterville-gov-feature.json",
+            "license": null,
+            "publisher": "Department of Planning, Government of Bermuda",
+            "revision": "Public source snapshot. SHA-256 21e41e2cf634d8bb342db97f12e91101855657a9fcdedb25a3ca767cda979390.",
+            "title": "Listed Buildings point registry, Waterville PG019",
+            "uri": "https://gis.planning.gov.bm/arcgis/rest/services/PlanningLayers/MapServer/1/query?where=UPPER%28NAME%29%3D%27WATERVILLE%27&outFields=OBJECTID%2CLBREFNUM%2CLISTED%2CNAME%2CDELISTED%2CGRADE&outSR=4326&returnGeometry=true&f=pjson"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The mapped building name and entry address identify the estate house.",
+            "id": "auth:bm-public:waterville-grade-one-historic-house:bm-waterville-osm-way-v4.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OSM way 911575548 v4. SHA-256 28fafe51d82a266823a761b02aba7b18ed581de452600a3d0c0ef047796a31c7.",
+            "title": "Waterville fixed building version",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/911575548/4"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The public map database uses the ODbL 1.0 with contributor attribution.",
+            "id": "auth:bm-public:waterville-grade-one-historic-house:wave12-osm-copyright.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public source snapshot. SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The published building-centre is computed from the enclosing named ODbL footprint.",
+            "id": "auth:bm-public:waterville-grade-one-historic-house:bm-waterville-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OSM way 911575548 v4, full node geometry. SHA-256 0660a273abf5184cd8ce55930c51e8ba39ded17b9c39987da92afa5bb6f2183b.",
+            "title": "Waterville listed house footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/911575548/full"
+          }
+        ],
+        "source_uri": "https://planning.gov.bm/wp-content/uploads/2018/11/Listed-Buildings-Register-Sep-2023.pdf",
+        "title": "Waterville Historic House, Paget",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bm-waterville-government-register.pdf",
+          "sha256": "2d18c826f70203afb308140ec052491a83848d75a33de11ee58c68c17cf32506",
+          "uri": "https://planning.gov.bm/wp-content/uploads/2018/11/Listed-Buildings-Register-Sep-2023.pdf"
+        },
+        {
+          "filename": "bm-waterville-national-trust-p11.txt",
+          "sha256": "b9a79094560a740a56a3a9b32f3eecb7a0018c9d2afe80fab535c04dca0e75c1",
+          "uri": "https://www.bnt.bm/wp-content/uploads/2020/11/waterville.pdf#page=11"
+        },
+        {
+          "filename": "bm-waterville-new-tourism.html",
+          "sha256": "07cf78ef1b4024bb3d1aa1522a3c6dbd0eaeea8f120ef7e1722e42d1faaacd4f",
+          "uri": "https://www.gotobermuda.com/listings/cultural-attractions/waterville-bermuda-national-trust"
+        },
+        {
+          "filename": "bm-waterville-gov-feature.json",
+          "sha256": "21e41e2cf634d8bb342db97f12e91101855657a9fcdedb25a3ca767cda979390",
+          "uri": "https://gis.planning.gov.bm/arcgis/rest/services/PlanningLayers/MapServer/1/query?where=UPPER%28NAME%29%3D%27WATERVILLE%27&outFields=OBJECTID%2CLBREFNUM%2CLISTED%2CNAME%2CDELISTED%2CGRADE&outSR=4326&returnGeometry=true&f=pjson"
+        },
+        {
+          "filename": "bm-waterville-osm-way-v4.xml",
+          "sha256": "28fafe51d82a266823a761b02aba7b18ed581de452600a3d0c0ef047796a31c7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/911575548/4"
+        },
+        {
+          "filename": "wave12-osm-copyright.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "bm-waterville-osm-full.xml",
+          "sha256": "0660a273abf5184cd8ce55930c51e8ba39ded17b9c39987da92afa5bb6f2183b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/911575548/full"
+        },
+        {
+          "filename": "bm-waterville-original-v1.xml",
+          "sha256": "a01c88b4c89b4e06035d91d3e10b983af67435347797392488d38e2e97338f70",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/911575548/1"
+        },
+        {
+          "filename": "bm-waterville-map-edit.xml",
+          "sha256": "7da4ec614ef490246ef7b6e5e1236c001fbefe2222bc54d38a0cd0d24f8de455",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/138002020"
+        },
+        {
+          "filename": "bm-waterville-map-initial-edit.xml",
+          "sha256": "2ec7a0d0d36053339e4ca1100859e58e15b2a28a603611c9b7a5a247349ed688",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/100109339"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 area centroid of the named building footprint, ODbL way 577070142 v3. The Jalan Maulana address agrees with the published body, and the point identifies the building rather than the wider grounds.",
+        "point": [
+          114.1910084,
+          4.5888198
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/577070142/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Brunei’s museum department and tourism authority identify the 1938 former District Officer’s residence at Jalan Maulana as Belait District Museum. The versioned named ODbL way 577070142 traces a single building at the correct address. All four vertices were added during the same 2018 Bing aerial and local knowledge edit, and the recalculated centroid lies within the building.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 area centroid of the named building footprint, ODbL way 577070142 v3. The Jalan Maulana address agrees with the published body, and the point identifies the building rather than the wider grounds.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Brunei Museums Department",
+          "Brunei Tourism",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Museums Department identifies this Kuala Belait building on Jalan Maulana as an official residence built in 1938. It first housed the Assistant British Resident and subsequently the Belait District Officer; the building was later adapted as a district museum.",
+        "description_zh": "文莱博物馆局记载，马来奕区这座位于毛拉纳路的官邸建于 1938 年，先供英国助理驻扎官使用，后成为马来奕区行政长官官邸，并改作马来奕区博物馆。",
+        "details": "文莱博物馆局记载，马来奕区这座位于毛拉纳路的官邸建于 1938 年，先供英国助理驻扎官使用，后成为马来奕区行政长官官邸，并改作马来奕区博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:bn-public:kuala-belait-former-district-officer-residence",
+          "countries": [
+            "BN"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies the 1938 residence and its subsequent reuse as a museum.",
+            "id": "auth:bn-public:kuala-belait-former-district-officer-residence:bn-belait-museums-department.html",
+            "license": null,
+            "publisher": "Brunei Museums Department",
+            "revision": "Museums Department historic building and collection entry Original SHA-256 f8942c5c2dd3e86f941e5bed39bfa529e20df6b7c8c83f7654553734448f314d.",
+            "title": "Muzium Daerah Belait",
+            "uri": "https://www.jmm.gov.bn/muzium-daerah-belait/"
+          }
+        },
+        "id": "auth:bn-public:kuala-belait-former-district-officer-residence",
+        "location_precision": null,
+        "names": [
+          "Belait District Museum, Former District Officer’s Residence",
+          "马来奕旧县长官邸",
+          "马来奕区博物馆",
+          "Belait District Museum",
+          "Muzium Daerah Belait",
+          "Belait District Officer’s Residence"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          114.1910084,
+          4.5888198
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies the 1938 residence and its subsequent reuse as a museum.",
+            "id": "auth:bn-public:kuala-belait-former-district-officer-residence:bn-belait-museums-department.html",
+            "license": null,
+            "publisher": "Brunei Museums Department",
+            "revision": "Museums Department historic building and collection entry Original SHA-256 f8942c5c2dd3e86f941e5bed39bfa529e20df6b7c8c83f7654553734448f314d.",
+            "title": "Muzium Daerah Belait",
+            "uri": "https://www.jmm.gov.bn/muzium-daerah-belait/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Confirms the public heritage institution, historic building and Jalan Maulana address.",
+            "id": "auth:bn-public:kuala-belait-former-district-officer-residence:bn-belait-official-tourism.html",
+            "license": null,
+            "publisher": "Brunei Tourism",
+            "revision": "Official visitor directory Original SHA-256 6fcb23757d963c081297a8d2f2725c800cb0bad77c1688186165dc1ffda21f5b.",
+            "title": "Belait District Museum",
+            "uri": "https://www.bruneitourism.com/places/belait-district-museum/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The complete named outline establishes the representative area.",
+            "id": "auth:bn-public:kuala-belait-former-district-officer-residence:bn-belait-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 577070142, version 3, with complete node geometry Original SHA-256 63a251487eeceb120382fe965ea13db3f7d06d30bc5eddb0b71e1294d9a14246.",
+            "title": "Belait District Museum building, full node snapshot",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/577070142/full"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Matches the name and ordered node references of the preserved geometry.",
+            "id": "auth:bn-public:kuala-belait-former-district-officer-residence:bn-belait-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 577070142, version 3 Original SHA-256 0aba6e57511b03df4f38f2da7f24204a42c605958b8057dee3529d0f795910e6.",
+            "title": "Belait District Museum building, pinned revision",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/577070142/3"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies ODbL and the credit for structured geodata.",
+            "id": "auth:bn-public:kuala-belait-former-district-officer-residence:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Published licence terms Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.jmm.gov.bn/muzium-daerah-belait/",
+        "title": "Belait District Museum, Former District Officer’s Residence",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bn-belait-museums-department.html",
+          "sha256": "f8942c5c2dd3e86f941e5bed39bfa529e20df6b7c8c83f7654553734448f314d",
+          "uri": "https://www.jmm.gov.bn/muzium-daerah-belait/"
+        },
+        {
+          "filename": "bn-belait-official-tourism.html",
+          "sha256": "6fcb23757d963c081297a8d2f2725c800cb0bad77c1688186165dc1ffda21f5b",
+          "uri": "https://www.bruneitourism.com/places/belait-district-museum/"
+        },
+        {
+          "filename": "bn-belait-osm-full.xml",
+          "sha256": "63a251487eeceb120382fe965ea13db3f7d06d30bc5eddb0b71e1294d9a14246",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/577070142/full"
+        },
+        {
+          "filename": "bn-belait-osm-v3.xml",
+          "sha256": "0aba6e57511b03df4f38f2da7f24204a42c605958b8057dee3529d0f795910e6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/577070142/3"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "bn-w19-museum-building-edit.xml",
+          "sha256": "9f80040eb2761957f56f19628eacd0b4417d521aaf07b3f8a6b1531f4ae51df0",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/57860574"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The public village point represents the historic New Plymouth settlement at town scale on Green Turtle Cay. It does not name or position an individual cottage, museum, grave, or district boundary.",
+        "point": [
+          -77.3291674,
+          26.7583146
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1957334632/1",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Cross-checked both official Bahamas pages and the university historic slide archive for New Plymouth on Green Turtle Cay. Confirmed the dated ODbL named settlement point at town scale, separate from individually documented cottages.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The public village point represents the historic New Plymouth settlement at town scale on Green Turtle Cay. It does not name or position an individual cottage, museum, grave, or district boundary.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity and public representative point evaluated.",
+          "note": "This point and source update adds no historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Bahamas Ministry of Tourism",
+          "University of Central Florida Libraries, Bryant Slides Collection",
+          "OpenStreetMap Foundation",
+          "OpenStreetMap contributors"
+        ],
+        "description": "New Plymouth on Green Turtle Cay preserves colonial architecture associated with Loyalist settlement in the Abacos after the American Revolution. The published point represents the historic village setting at town scale.",
+        "description_zh": "巴哈马绿龟岛的新普利茅斯保留了殖民时期建筑。美国独立战争后效忠英国王室的移民来到阿巴科群岛，并在这一带定居。地图点位代表历史聚落。",
+        "details": "巴哈马绿龟岛的新普利茅斯保留了殖民时期建筑。美国独立战争后效忠英国王室的移民来到阿巴科群岛，并在这一带定居。地图点位代表历史聚落。",
+        "geography": {
+          "authority_id": "supplement:auth:bs-public:new-plymouth-historic-settlement",
+          "countries": [
+            "BS"
+          ],
+          "note": "Present-day source area used to group the heritage record.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The Bahamas visitor authority documents New Plymouth and its Loyalist settlement history.",
+            "id": "auth:bs-public:new-plymouth-historic-settlement:bs-new-plymouth-cadastral-visitor.html",
+            "license": null,
+            "publisher": "Bahamas Ministry of Tourism",
+            "revision": "Public source snapshot. SHA-256 bb704740daab436b66807bab4809a2175ad1046c2579d15dc6c9aa18343455a6.",
+            "title": "Green Turtle Cay, historical community",
+            "uri": "https://www.bahamas.com/natural-wonders/green-turtle-cay"
+          }
+        },
+        "id": "auth:bs-public:new-plymouth-historic-settlement",
+        "location_precision": null,
+        "names": [
+          "巴哈马绿龟岛新普利茅斯历史聚落",
+          "新普利茅斯历史镇",
+          "New Plymouth, Green Turtle Cay"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -77.3291674,
+          26.7583146
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The Bahamas visitor authority documents New Plymouth and its Loyalist settlement history.",
+            "id": "auth:bs-public:new-plymouth-historic-settlement:bs-new-plymouth-cadastral-visitor.html",
+            "license": null,
+            "publisher": "Bahamas Ministry of Tourism",
+            "revision": "Public source snapshot. SHA-256 bb704740daab436b66807bab4809a2175ad1046c2579d15dc6c9aa18343455a6.",
+            "title": "Green Turtle Cay, historical community",
+            "uri": "https://www.bahamas.com/natural-wonders/green-turtle-cay"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The Abacos account identifies New Plymouth and its surviving colonial architecture.",
+            "id": "auth:bs-public:new-plymouth-historic-settlement:bs-new-plymouth-official-abacos.html",
+            "license": null,
+            "publisher": "Bahamas Ministry of Tourism",
+            "revision": "Public source snapshot. SHA-256 65546fab697c2dd9901539da805dfc513c82e6f426ed05749212b6a4faf1b5d2.",
+            "title": "About the Abacos: New Plymouth’s colonial buildings",
+            "uri": "https://www.bahamas.com/abacos/about-abacos"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The archive identifies the same historical village in its 1967 catalogue image.",
+            "id": "auth:bs-public:new-plymouth-historic-settlement:bs-new-plymouth-ufc-archive.html",
+            "license": null,
+            "publisher": "University of Central Florida Libraries, Bryant Slides Collection",
+            "revision": "Photograph catalogue only, item DP0003456. SHA-256 a406ce8223db9f0faa20b593907831b432f51ec11f4273d973bdcf8a250373ab.",
+            "title": "The town of New Plymouth, Green Turtle Cay",
+            "uri": "https://stars.library.ucf.edu/bwi-slides-hopetown/114/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The public map database uses the ODbL 1.0 with contributor attribution.",
+            "id": "auth:bs-public:new-plymouth-historic-settlement:wave12-osm-copyright.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public source snapshot. SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The public place point explicitly identifies the inhabited village on Green Turtle Cay.",
+            "id": "auth:bs-public:new-plymouth-historic-settlement:bs-new-plymouth-osm-node.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 1957334632 v1. SHA-256 45ecd1ef1cfc2e9644b612327f3e5a6d246e1f1b774a70d369145b917e4b445a.",
+            "title": "New Plymouth village place point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1957334632/1"
+          }
+        ],
+        "source_uri": "https://www.bahamas.com/natural-wonders/green-turtle-cay",
+        "title": "Historic New Plymouth Settlement, Green Turtle Cay",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bs-new-plymouth-cadastral-visitor.html",
+          "sha256": "bb704740daab436b66807bab4809a2175ad1046c2579d15dc6c9aa18343455a6",
+          "uri": "https://www.bahamas.com/natural-wonders/green-turtle-cay"
+        },
+        {
+          "filename": "bs-new-plymouth-official-abacos.html",
+          "sha256": "65546fab697c2dd9901539da805dfc513c82e6f426ed05749212b6a4faf1b5d2",
+          "uri": "https://www.bahamas.com/abacos/about-abacos"
+        },
+        {
+          "filename": "bs-new-plymouth-ufc-archive.html",
+          "sha256": "a406ce8223db9f0faa20b593907831b432f51ec11f4273d973bdcf8a250373ab",
+          "uri": "https://stars.library.ucf.edu/bwi-slides-hopetown/114/"
+        },
+        {
+          "filename": "wave12-osm-copyright.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "bs-new-plymouth-osm-node.xml",
+          "sha256": "45ecd1ef1cfc2e9644b612327f3e5a6d246e1f1b774a70d369145b917e4b445a",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1957334632/1"
+        },
+        {
+          "filename": "bs-new-plymouth-osm-edit.xml",
+          "sha256": "b5df98ee65835014c054f1f80c9e5cfa895a1871ca90fb74fd00d764c4185314",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/13446427"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The WGS84 ODbL place-of-worship node identifies the historical church plot, about six metres north of Ara Tapu’s mapped centreline. It is a surveyed-identification map marker, separate from the school hall across the road, and supplies neither a building centroid nor an entrance.",
+        "point": [
+          -159.7575383,
+          -21.2714969
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2077634041/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Cook Islands Tourism identifies the 1835–1841 church as Betela and places the hall across the road. The congregation’s own newsletter confirms the separate Sunday School Hall housed temporary worship during restoration. The ODbL CICC marker is unchanged from 2012 to the 2025 field verification. It lies north of Ara Tapu, within nine metres of the independently named Overture church point on the same side. The representative point remains the historical site label.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Fixed WGS84 ODbL node 2077634041 v3 identifies the local Congregationalist CICC place of worship. The pin represents the church at site scale, separate from the Sunday School Hall referred to in the branch’s restoration report.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cook Islands Tourism Corporation",
+          "Cook Islands Christian Church",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Cook Islands Tourism documents the start of construction in 1835 and opening in 1841. The Cook Islands Christian Church identifies the historic Betela as its Titikaveka branch and records a later restoration project.",
+        "description_zh": "库克群岛旅游机构记载，蒂蒂卡韦卡伯特利教堂始建于 1835 年，1841 年启用。库克群岛基督教会确认这座伯特利教堂属于蒂蒂卡韦卡分会，并记录了后来的修缮工程。",
+        "details": "库克群岛旅游机构记载，蒂蒂卡韦卡伯特利教堂始建于 1835 年，1841 年启用。库克群岛基督教会确认这座伯特利教堂属于蒂蒂卡韦卡分会，并记录了后来的修缮工程。",
+        "geography": {
+          "authority_id": "supplement:auth:ck-public:titikaveka-betela-historic-cicc-church",
+          "countries": [
+            "CK"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies Betela and the dates recorded for construction and opening.",
+            "id": "auth:ck-public:titikaveka-betela-historic-cicc-church:ck-titikaveka-tourism.html",
+            "license": null,
+            "publisher": "Cook Islands Tourism Corporation",
+            "revision": "Official heritage attraction page Original SHA-256 1fadf958e9af9ec35e990f34d9eb7e0993af372778b43feef9e304df665baf50.",
+            "title": "Titikaveka CICC",
+            "uri": "https://cookislands.travel/titikaveka-cicc"
+          }
+        },
+        "id": "auth:ck-public:titikaveka-betela-historic-cicc-church",
+        "location_precision": null,
+        "names": [
+          "Titikaveka Betela Historic Church",
+          "蒂蒂卡韦卡伯特利历史教堂",
+          "Titikaveka CICC",
+          "Betela Titikaveka",
+          "Betela i Teimurimotia"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -159.7575383,
+          -21.2714969
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies Betela and the dates recorded for construction and opening.",
+            "id": "auth:ck-public:titikaveka-betela-historic-cicc-church:ck-titikaveka-tourism.html",
+            "license": null,
+            "publisher": "Cook Islands Tourism Corporation",
+            "revision": "Official heritage attraction page Original SHA-256 1fadf958e9af9ec35e990f34d9eb7e0993af372778b43feef9e304df665baf50.",
+            "title": "Titikaveka CICC",
+            "uri": "https://cookislands.travel/titikaveka-cicc"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies Betela as the Titikaveka branch and separately names the Sunday School Hall.",
+            "id": "auth:ck-public:titikaveka-betela-historic-cicc-church:ck-titikaveka-cicc-operator.pdf",
+            "license": null,
+            "publisher": "Cook Islands Christian Church",
+            "revision": "Original SHA-256 e2ac6bf299786242a19343033c456c9362e5ee80ae9e2027c612d228fc9f79ca; PDF page 30; archived quotation SHA-256 3f59aac772d1200a4be1a7f81d01f4a6c91f45780efd7bb216e2519b24cef2d8.",
+            "title": "CICC Newsletter 87: Akaouanga ia Betela i Teimurimotia",
+            "uri": "https://www.cicc.net.ck/images/newsletter/CICC-Newsletter-87.pdf#page=30"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "A named Titikaveka Congregationalist place of worship tagged as CICC.",
+            "id": "auth:ck-public:titikaveka-betela-historic-cicc-church:ck-titikaveka-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM node 2077634041 version 3, checked in 2025 Original SHA-256 bd9a62b9113eca7fecff6c5156b09aa9130d200097cec6bda1a6c348975038f0.",
+            "title": "Titikaveka CICC named worship point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2077634041/3"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies ODbL and the credit for structured geodata.",
+            "id": "auth:ck-public:titikaveka-betela-historic-cicc-church:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Published licence terms Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://cookislands.travel/titikaveka-cicc",
+        "title": "Titikaveka Betela Historic Church",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ck-titikaveka-tourism.html",
+          "sha256": "1fadf958e9af9ec35e990f34d9eb7e0993af372778b43feef9e304df665baf50",
+          "uri": "https://cookislands.travel/titikaveka-cicc"
+        },
+        {
+          "filename": "ck-titikaveka-osm-v3.xml",
+          "sha256": "bd9a62b9113eca7fecff6c5156b09aa9130d200097cec6bda1a6c348975038f0",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2077634041/3"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "ck-w19-cicc-betela-newsletter-p30.txt",
+          "sha256": "3f59aac772d1200a4be1a7f81d01f4a6c91f45780efd7bb216e2519b24cef2d8",
+          "uri": "https://www.cicc.net.ck/images/newsletter/CICC-Newsletter-87.pdf#page=30"
+        },
+        {
+          "filename": "ck-w19-church-mapping-v3.xml",
+          "sha256": "50e15b1e055028461d4efb50c755a37cc8c2aebcc3f6492814a1d24618ac310a",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/164837223"
+        },
+        {
+          "filename": "ck-w19-church-survey-node-v1.xml",
+          "sha256": "263e03644bac75e674753150fef91dae7f17d9159f0ca14d617cbe6788fe5366",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2077634041/1"
+        },
+        {
+          "filename": "ck-w19-church-original-drawing.xml",
+          "sha256": "a3e68353a5e1e16e797f0944338f0d4690d837b4ae222c376c34c10b7bead59d",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/14356423"
+        },
+        {
+          "filename": "ck-w19-titikaveka-overture-fixed.json",
+          "sha256": "8c0adacbb2bf1975714e59dbfb6c9ebfbe12b4f9733b33d206527db76b17aaaf",
+          "uri": "https://overturemapswestus2.blob.core.windows.net/release/2026-11-18.0/theme=places/type=place/part-00000-047b6c4a-e1ce-54ab-895f-b2ed88289785-c000.zstd.parquet"
+        },
+        {
+          "filename": "overture-license-cdla-2-permissive.html",
+          "sha256": "2c24cb58cfd85e6e8bbebb6c9d37496c4a3b7399725a10fccfc7ebd4b3dbd23b",
+          "uri": "https://cdla.dev/permissive-2-0/"
+        },
+        {
+          "filename": "overture-places-attribution.html",
+          "sha256": "46b8d50fd08126a36d77f5bb84e989da2fa56908ad91e633114b316c6357485e",
+          "uri": "https://docs.overturemaps.org/attribution/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The centroid represents the ODbL public-site feature within the west acropolis, at the scale of the publicly interpreted area.",
+        "point": [
+          33.4230188,
+          35.0158568
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/190472832/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The Cyprus antiquities department describes the officially interpreted west acropolis at Ampeleri. The 2024 expedition report independently places its research on the separate eastern plateau. The named ODbL feature supplies the point for the public area within the western acropolis.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The published point lies in the publicly interpreted western archaeological area of Idalion. It is representative at the visitor-area scale, excluding the separate eastern acropolis, excavation sectors and individual findings.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Deputy Ministry of Tourism, Republic of Cyprus",
+          "University of Chicago, OCHRE Data Service",
+          "Pleiades",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation",
+          "Department of Antiquities, Republic of Cyprus"
+        ],
+        "description": "The Cyprus Department of Antiquities presents the west acropolis of the ancient city-kingdom of Idalion at Ampeleri, south of present-day Dali, as a public archaeological area. The University of Chicago retains historical field records from Idalion.",
+        "description_zh": "塞浦路斯文物部门在达利以南的安佩莱里丘展示古伊达利翁城邦的西卫城遗迹。芝加哥大学保存了有关伊达利翁的考古研究档案。",
+        "details": "塞浦路斯文物部门在达利以南的安佩莱里丘展示古伊达利翁城邦的西卫城遗迹。芝加哥大学保存了有关伊达利翁的考古研究档案。",
+        "geography": {
+          "authority_id": "supplement:auth:cy-public:idalion-public-archaeological-site",
+          "countries": [
+            "CY"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies the named site in Dali and the excavated evidence of the ancient capital.",
+            "id": "auth:cy-public:idalion-public-archaeological-site:cy-idalion-public-site-tourism.html",
+            "license": null,
+            "publisher": "Deputy Ministry of Tourism, Republic of Cyprus",
+            "revision": "Official Sites and Monuments directory Original SHA-256 30a5280f082d0991c09447f346fbb7c72db353e9c970bda519e853541470e181.",
+            "title": "Ancient Idalion Archaeological Site",
+            "uri": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/ancient-idalion-archaeological-site/"
+          }
+        },
+        "id": "auth:cy-public:idalion-public-archaeological-site",
+        "location_precision": null,
+        "names": [
+          "Ancient Idalion Archaeological Site",
+          "古伊达利翁考古遗址",
+          "伊达利翁",
+          "Idalion",
+          "Idalium",
+          "Ancient Idalion"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          33.4230188,
+          35.0158568
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies the named site in Dali and the excavated evidence of the ancient capital.",
+            "id": "auth:cy-public:idalion-public-archaeological-site:cy-idalion-public-site-tourism.html",
+            "license": null,
+            "publisher": "Deputy Ministry of Tourism, Republic of Cyprus",
+            "revision": "Official Sites and Monuments directory Original SHA-256 30a5280f082d0991c09447f346fbb7c72db353e9c970bda519e853541470e181.",
+            "title": "Ancient Idalion Archaeological Site",
+            "uri": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/ancient-idalion-archaeological-site/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Preserves the original expedition records for the same named archaeological site.",
+            "id": "auth:cy-public:idalion-public-archaeological-site:cy-idalion-university-field-archive.html",
+            "license": null,
+            "publisher": "University of Chicago, OCHRE Data Service",
+            "revision": "University digital field archive Original SHA-256 080db3cce72b55cac344258c9bc99566d097db151759a3b02be3e9a77dbf4b53.",
+            "title": "American Expedition to Idalion, Cyprus",
+            "uri": "https://ochre.lib.uchicago.edu/AEIC/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Corroborates the ancient-place name and study area at gazetteer scale.",
+            "id": "auth:cy-public:idalion-public-archaeological-site:cy-idalion-pleiades-reference.json",
+            "license": "CC BY 3.0",
+            "publisher": "Pleiades",
+            "revision": "Pleiades identity and citation, BAtlas 72 C2 Original SHA-256 e147102978692c932fdf56c3c31f65c63790c110f37b9ed8845c2e2fd2d4d79d.",
+            "title": "Idalion, place 707519",
+            "uri": "https://pleiades.stoa.org/places/707519/json"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The complete named outline establishes the representative area.",
+            "id": "auth:cy-public:idalion-public-archaeological-site:cy-idalion-public-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 190472832, version 5, with complete node geometry Original SHA-256 4fd38c99d4af31a774a0d68c57d116541c08f87e1bc36dc592cf12d29d18a208.",
+            "title": "Named public site outline, full node snapshot",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/190472832/full"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Matches the name and ordered node references of the preserved geometry.",
+            "id": "auth:cy-public:idalion-public-archaeological-site:cy-idalion-public-osm-v5.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 190472832, version 5 Original SHA-256 48419255bf86dc407418740240efa4a0a762ed2dee0099658a400446fa5dd2fd.",
+            "title": "Named public site outline, pinned revision",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/190472832/5"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies ODbL and the credit for structured geodata.",
+            "id": "auth:cy-public:idalion-public-archaeological-site:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Published licence terms Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The archaeological authority identifies the public site with the administrative acropolis of Ampeleri, south of Dali.",
+            "id": "auth:cy-public:idalion-public-archaeological-site:cy-w19-authority-west-alt.html",
+            "license": null,
+            "publisher": "Department of Antiquities, Republic of Cyprus",
+            "revision": "Archive SHA-256 b593a271922a8e2836052d67c09914d8c812ab10552d56c47ab644670e7e9822.",
+            "title": "Official public Archaeological Site of Idalion, Ampeleri",
+            "uri": "https://www.culture.gov.cy/dmculture/DA/DA.nsf/All/1415F272540A21FBC22585B20028A6FE?OpenDocument"
+          }
+        ],
+        "source_uri": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/ancient-idalion-archaeological-site/",
+        "title": "Ancient Idalion, West Acropolis Public Archaeological Area",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cy-idalion-public-site-tourism.html",
+          "sha256": "30a5280f082d0991c09447f346fbb7c72db353e9c970bda519e853541470e181",
+          "uri": "https://www.visitcyprus.com/discover-cyprus/culture/sites-and-monuments/ancient-idalion-archaeological-site/"
+        },
+        {
+          "filename": "cy-idalion-university-field-archive.html",
+          "sha256": "080db3cce72b55cac344258c9bc99566d097db151759a3b02be3e9a77dbf4b53",
+          "uri": "https://ochre.lib.uchicago.edu/AEIC/"
+        },
+        {
+          "filename": "cy-idalion-pleiades-reference.json",
+          "sha256": "e147102978692c932fdf56c3c31f65c63790c110f37b9ed8845c2e2fd2d4d79d",
+          "uri": "https://pleiades.stoa.org/places/707519/json"
+        },
+        {
+          "filename": "cy-idalion-public-osm-full.xml",
+          "sha256": "4fd38c99d4af31a774a0d68c57d116541c08f87e1bc36dc592cf12d29d18a208",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/190472832/full"
+        },
+        {
+          "filename": "cy-idalion-public-osm-v5.xml",
+          "sha256": "48419255bf86dc407418740240efa4a0a762ed2dee0099658a400446fa5dd2fd",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/190472832/5"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "cy-w19-authority-west-alt.html",
+          "sha256": "b593a271922a8e2836052d67c09914d8c812ab10552d56c47ab644670e7e9822",
+          "uri": "https://www.culture.gov.cy/dmculture/DA/DA.nsf/All/1415F272540A21FBC22585B20028A6FE?OpenDocument"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The representative point lies in the historic public garden. It is derived from a mapped part of the park (OSM way 145400476 v4), whose geometry does not give the extent of the historic garden.",
+        "point": [
+          -61.3826221,
+          15.3000366
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/145400476/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The public garden history dates the proposal to 1889 and the hurricane damage to 1979. Dominica’s government tourism plan independently describes and maps the 40-acre garden. The ODbL mapped garden sector is smaller than that described area. Its centroid is a representative point within the publicly described garden landscape.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The catalogue entry describes Roseau’s historical public garden landscape. The plotted point lies within the mapped garden sector. The date of the founding proposal is documented as 1889 by the public garden history.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Dominica Ministry of Tourism",
+          "Dominica Botanic Gardens site and Forestry and Wildlife Division references",
+          "Dominica Botanic Gardens site",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Dominica’s public garden grew from a British Crown Government proposal in 1889. The site has housed plant collections and open space in Roseau, and its surviving landscape records the effects of Hurricane David in 1979.",
+        "description_zh": "多米尼克首都罗索的这座公共植物园源自英国殖民当局 1889 年的提议，园内设有植物收藏和公共绿地，现存景观见证了 1979 年飓风戴维对园区的影响。",
+        "details": "多米尼克首都罗索的这座公共植物园源自英国殖民当局 1889 年的提议，园内设有植物收藏和公共绿地，现存景观见证了 1979 年飓风戴维对园区的影响。",
+        "geography": {
+          "authority_id": "supplement:auth:dm-public:roseau-botanic-gardens-historic-landscape",
+          "countries": [
+            "DM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "Documents the site in the capital and includes a map of the gardens.",
+            "id": "auth:dm-public:roseau-botanic-gardens-historic-landscape:dm-roseau-official-tourism-plan.pdf",
+            "license": null,
+            "publisher": "Dominica Ministry of Tourism",
+            "revision": "Original SHA-256 170e2665b1378325df9cf35c007c7415d0a3e3ca85d1166710388f1739ffba9c; PDF page 15; archived quotation SHA-256 5a86ea1442c52b320144aeba082aa3ab4bee316ec79dcf6de4c0309c1b462629.",
+            "title": "Tourism Master Plan 2013–2022, Part 3",
+            "uri": "https://mail.tourism.gov.dm/images/documents/tourism_master_plan/03_tourism_master_plan_june2013_part3.pdf#page=15"
+          }
+        },
+        "id": "auth:dm-public:roseau-botanic-gardens-historic-landscape",
+        "location_precision": null,
+        "names": [
+          "Roseau Botanic Gardens Historic Landscape",
+          "罗索植物园历史景观",
+          "罗索植物园",
+          "Roseau Botanical Gardens",
+          "Dominica Botanic Gardens"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.3826221,
+          15.3000366
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Documents the site in the capital and includes a map of the gardens.",
+            "id": "auth:dm-public:roseau-botanic-gardens-historic-landscape:dm-roseau-official-tourism-plan.pdf",
+            "license": null,
+            "publisher": "Dominica Ministry of Tourism",
+            "revision": "Original SHA-256 170e2665b1378325df9cf35c007c7415d0a3e3ca85d1166710388f1739ffba9c; PDF page 15; archived quotation SHA-256 5a86ea1442c52b320144aeba082aa3ab4bee316ec79dcf6de4c0309c1b462629.",
+            "title": "Tourism Master Plan 2013–2022, Part 3",
+            "uri": "https://mail.tourism.gov.dm/images/documents/tourism_master_plan/03_tourism_master_plan_june2013_part3.pdf#page=15"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Connects the site with the 1889 plan and 1979 damage.",
+            "id": "auth:dm-public:roseau-botanic-gardens-historic-landscape:dm-roseau-garden-history.html",
+            "license": null,
+            "publisher": "Dominica Botanic Gardens site and Forestry and Wildlife Division references",
+            "revision": "Historical account citing the Forestry and Wildlife Division’s 1999 guide Original SHA-256 f8da63230e787814d142fe8315ca6c7e3822c876380bfed176109e53c7f60ae6.",
+            "title": "Roseau Botanic Gardens: A Brief History",
+            "uri": "https://www.dominicagardens.com/a-brief-history.html"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Separately labels garden entrances, features, and grounds.",
+            "id": "auth:dm-public:roseau-botanic-gardens-historic-landscape:dm-roseau-garden-historic-plan.html",
+            "license": null,
+            "publisher": "Dominica Botanic Gardens site",
+            "revision": "Public garden plan Original SHA-256 2be0d570ea1cb3f9539111805a5cbcd628a5b9797333ffd2f3bba3e9cbcb5002.",
+            "title": "Plan of Gardens",
+            "uri": "https://www.dominicagardens.com/plan-of-gardens.html"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The named partial park outline supplies a representative point for the public garden landscape.",
+            "id": "auth:dm-public:roseau-botanic-gardens-historic-landscape:dm-roseau-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 145400476, version 4, with complete node geometry Original SHA-256 113fa01ca302c0f06ff2ced4ac118b827fd94e2295959ffbbd21aa2b245f7f06.",
+            "title": "OpenStreetMap public garden sector for Roseau Botanic Gardens",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/145400476/full"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Matches the name and ordered node references of the preserved geometry.",
+            "id": "auth:dm-public:roseau-botanic-gardens-historic-landscape:dm-roseau-osm-v4.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 145400476, version 4 Original SHA-256 a63001a0508f009989b9201aba6f09234d50804c2b85392a086dfaaaa1137569.",
+            "title": "Roseau Botanic Gardens grounds, pinned revision",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/145400476/4"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies ODbL and the credit for structured geodata.",
+            "id": "auth:dm-public:roseau-botanic-gardens-historic-landscape:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Published licence terms Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://mail.tourism.gov.dm/images/documents/tourism_master_plan/03_tourism_master_plan_june2013_part3.pdf#page=15",
+        "title": "Roseau Botanic Gardens Historic Landscape",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "dm-roseau-garden-history.html",
+          "sha256": "f8da63230e787814d142fe8315ca6c7e3822c876380bfed176109e53c7f60ae6",
+          "uri": "https://www.dominicagardens.com/a-brief-history.html"
+        },
+        {
+          "filename": "dm-roseau-garden-historic-plan.html",
+          "sha256": "2be0d570ea1cb3f9539111805a5cbcd628a5b9797333ffd2f3bba3e9cbcb5002",
+          "uri": "https://www.dominicagardens.com/plan-of-gardens.html"
+        },
+        {
+          "filename": "dm-roseau-osm-full.xml",
+          "sha256": "113fa01ca302c0f06ff2ced4ac118b827fd94e2295959ffbbd21aa2b245f7f06",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/145400476/full"
+        },
+        {
+          "filename": "dm-roseau-osm-v4.xml",
+          "sha256": "a63001a0508f009989b9201aba6f09234d50804c2b85392a086dfaaaa1137569",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/145400476/4"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "dm-w19-roseau-plan-p15-map-context.txt",
+          "sha256": "5a86ea1442c52b320144aeba082aa3ab4bee316ec79dcf6de4c0309c1b462629",
+          "uri": "https://mail.tourism.gov.dm/images/documents/tourism_master_plan/03_tourism_master_plan_june2013_part3.pdf#page=15"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The named 2015 OSM museum node represents the former ginnery museum site at Paterson Street in Hillsborough before the 2024 hurricane. The society, tourism authority and University of the West Indies corroborate the historic identity. The point does not infer a surviving footprint, relocated museum, access, opening hours, or the separate present-day Argyle business metadata coordinates.",
+        "point": [
+          -61.4574993,
+          12.4832204
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/3659561496/1",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Reopened the Historical Society’s own Paterson Street account and 2024 damage notice. Independently cross-checked the university field survey and the named 2015 ODbL museum marker with its Historical Society operator. The historical location is dated before the storm and carries no claims about present access or building condition.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The named 2015 OSM museum node represents the former ginnery museum site at Paterson Street in Hillsborough before the 2024 hurricane. The society, tourism authority and University of the West Indies corroborate the historic identity. The point does not infer a surviving footprint, relocated museum, access, opening hours, or the separate present-day Argyle business metadata coordinates.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Carriacou Historical Society",
+          "Grenada Tourism Authority",
+          "Centre for Resource Management and Environmental Studies, University of the West Indies",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Carriacou Historical Society identifies the former cotton ginnery on Paterson Street in Hillsborough as the building the museum moved into in 1989. The society reports that the ginnery ceased work in 1979 and documents damage to the museum building from Hurricane Beryl in 2024.",
+        "description_zh": "卡里亚库历史学会记录了希尔斯伯勒帕特森街一座旧棉花轧机厂。轧机厂于1979年停产，博物馆在1989年迁入。学会记录了2024年飓风贝丽尔对馆舍造成的损毁。",
+        "details": "卡里亚库历史学会记录了希尔斯伯勒帕特森街一座旧棉花轧机厂。轧机厂于1979年停产，博物馆在1989年迁入。学会记录了2024年飓风贝丽尔对馆舍造成的损毁。",
+        "geography": {
+          "authority_id": "supplement:auth:gd-public:carriacou-museum-former-cotton-ginnery-site",
+          "countries": [
+            "GD"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The society records the relocation into the old cotton ginnery on Paterson Street in 1989; the ginnery finished operating in 1979.",
+            "id": "auth:gd-public:carriacou-museum-former-cotton-ginnery-site:gd-carria-museum.html",
+            "license": null,
+            "publisher": "Carriacou Historical Society",
+            "revision": "Official institution history Original SHA-256 bf185081022c489c5fb39d80a61ec2d9635ed5d5ebe5687f953550f2fa47c9f3.",
+            "title": "The Museum",
+            "uri": "https://www.carriacoumuseum.gd/general-8"
+          }
+        },
+        "id": "auth:gd-public:carriacou-museum-former-cotton-ginnery-site",
+        "location_precision": null,
+        "names": [
+          "Carriacou Former Cotton Ginnery Site, Hillsborough",
+          "Historic Carriacou Museum Site",
+          "Carriacou Historical Museum site",
+          "卡里亚库旧棉花轧机厂遗址",
+          "希尔斯伯勒卡里亚库历史博物馆旧址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.4574993,
+          12.4832204
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The society records the relocation into the old cotton ginnery on Paterson Street in 1989; the ginnery finished operating in 1979.",
+            "id": "auth:gd-public:carriacou-museum-former-cotton-ginnery-site:gd-carria-museum.html",
+            "license": null,
+            "publisher": "Carriacou Historical Society",
+            "revision": "Official institution history Original SHA-256 bf185081022c489c5fb39d80a61ec2d9635ed5d5ebe5687f953550f2fa47c9f3.",
+            "title": "The Museum",
+            "uri": "https://www.carriacoumuseum.gd/general-8"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The society reports severe hurricane impacts and plans to rebuild the museum.",
+            "id": "auth:gd-public:carriacou-museum-former-cotton-ginnery-site:gd-carria-rebuild.html",
+            "license": null,
+            "publisher": "Carriacou Historical Society",
+            "revision": "Official hurricane recovery notice Original SHA-256 0ce309a517aa32fb61c0c0983ac37c0ee8c3b915ad202d6a64ca11cc741e2df6.",
+            "title": "Exhibitions and reconstruction notice",
+            "uri": "https://www.carriacoumuseum.gd/blank-4"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The tourism authority identifies the old Paterson Street ginnery museum in Hillsborough.",
+            "id": "auth:gd-public:carriacou-museum-former-cotton-ginnery-site:gd-carria-tourism.html",
+            "license": null,
+            "publisher": "Grenada Tourism Authority",
+            "revision": "Official Grenada Tourism Authority listing Original SHA-256 bc5b1a3694e3a115e59a1a87f1304212b2ef89bac0a6a0920d71ddc9e1ac9ebf.",
+            "title": "Carriacou Museum",
+            "uri": "https://www.puregrenada.com/carriacou-museum/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The field survey distinguishes the converted cotton ginnery museum from other heritage locations on the island.",
+            "id": "auth:gd-public:carriacou-museum-former-cotton-ginnery-site:gd-carria-uwi-map.pdf",
+            "license": null,
+            "publisher": "Centre for Resource Management and Environmental Studies, University of the West Indies",
+            "revision": "DeGraff and Baldwin (2013), CERMES Technical Report 65, section 3.1 and Appendix II Original SHA-256 997f357cecc0db9b98591dfe70119dc4ee6ab4edaa88e7b97152e12451bb194f.",
+            "title": "Participatory Mapping of Heritage Sites in the Grenadines",
+            "uri": "https://www.cavehill.uwi.edu/cermes/wp-content/uploads/sites/38/Docs/Technical_Reports/DeGraff_Baldwin_2013_GrenadinesHeritageMapping_CTR_65.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The original v1 node identifies the Carriacou Museum and names the Carriacou Historical Society as operator.",
+            "id": "auth:gd-public:carriacou-museum-former-cotton-ginnery-site:gd-carria-osm-museum-v1.xml",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 3659561496 v1 from 20 July 2015 Original SHA-256 18d4a40cb1e6e96cee7bc0a629b0a42e50e7ccaa0230d1a61894d31461f9f84e.",
+            "title": "Carriacou Museum pre-hurricane location",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/3659561496/1"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "This one-record edit consists of the original museum point.",
+            "id": "auth:gd-public:carriacou-museum-former-cotton-ginnery-site:gd-carria-osm-edit-32766276.xml",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap changeset 32766276 from 20 July 2015 Original SHA-256 4d02ec4a564a5363d0723de24162c1be46f1d14832c554121fa7129dbcf53b81.",
+            "title": "Carriacou Museum original mapping changeset",
+            "uri": "https://api.openstreetmap.org/api/0.6/changeset/32766276"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "OpenStreetMap licenses its database under ODbL and identifies the required contributor attribution.",
+            "id": "auth:gd-public:carriacou-museum-former-cotton-ginnery-site:gd-carria-osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap published current copyright and licence terms Original SHA-256 919460450d5abe838820351a1ffe64369e812fb9fda02dc57fc2c713f2297774.",
+            "title": "Copyright and Licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.carriacoumuseum.gd/general-8",
+        "title": "Carriacou Former Cotton Ginnery Site, Hillsborough",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gd-carria-museum.html",
+          "sha256": "bf185081022c489c5fb39d80a61ec2d9635ed5d5ebe5687f953550f2fa47c9f3",
+          "uri": "https://www.carriacoumuseum.gd/general-8"
+        },
+        {
+          "filename": "gd-carria-rebuild.html",
+          "sha256": "0ce309a517aa32fb61c0c0983ac37c0ee8c3b915ad202d6a64ca11cc741e2df6",
+          "uri": "https://www.carriacoumuseum.gd/blank-4"
+        },
+        {
+          "filename": "gd-carria-tourism.html",
+          "sha256": "bc5b1a3694e3a115e59a1a87f1304212b2ef89bac0a6a0920d71ddc9e1ac9ebf",
+          "uri": "https://www.puregrenada.com/carriacou-museum/"
+        },
+        {
+          "filename": "gd-carria-uwi-map.pdf",
+          "sha256": "997f357cecc0db9b98591dfe70119dc4ee6ab4edaa88e7b97152e12451bb194f",
+          "uri": "https://www.cavehill.uwi.edu/cermes/wp-content/uploads/sites/38/Docs/Technical_Reports/DeGraff_Baldwin_2013_GrenadinesHeritageMapping_CTR_65.pdf"
+        },
+        {
+          "filename": "gd-carria-osm-museum-v1.xml",
+          "sha256": "18d4a40cb1e6e96cee7bc0a629b0a42e50e7ccaa0230d1a61894d31461f9f84e",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/3659561496/1"
+        },
+        {
+          "filename": "gd-carria-osm-edit-32766276.xml",
+          "sha256": "4d02ec4a564a5363d0723de24162c1be46f1d14832c554121fa7129dbcf53b81",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/32766276"
+        },
+        {
+          "filename": "gd-carria-osm-terms.html",
+          "sha256": "919460450d5abe838820351a1ffe64369e812fb9fda02dc57fc2c713f2297774",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The rounded GeoNames Melekeok Village marker locates the inhabited coastal settlement at village scale. It does not locate the ceremonial house, any platform, any trail or the modern capital site.",
+        "point": [
+          134.6367,
+          7.4957
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/1559804/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Reopened the Ministry place-name inventory and historic register entry for Bai Melekeong. Verified the GeoNames coastal village point and excluded the differently named modern capital reference over 1.4 km away. No individual heritage structure is located.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The rounded GeoNames Melekeok Village marker locates the inhabited coastal settlement at village scale. It does not locate the ceremonial house, any platform, any trail or the modern capital site.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity and public representative point evaluated.",
+          "note": "This point and source update adds no historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Palau Bureau of Cultural and Historical Preservation",
+          "Palau Visitors Authority",
+          "GeoNames"
+        ],
+        "description": "The traditional coastal settlement of Melekeok is documented in Palau’s place-name inventory. The historic landscape includes the traditions of the chiefs’ meeting house Bai Melekeong, whose named heritage site appears in the national register. Palauan cultural authorities interpret this heritage through community-led visits.",
+        "description_zh": "帕劳地名档案收录了传统沿海聚落梅莱凯奥克。当地历史景观与首领议事会所拜·梅莱凯翁的传统有关，该会所遗产列入帕劳国家名录。当地文化机构通过社区主导的活动介绍这段历史。",
+        "details": "帕劳地名档案收录了传统沿海聚落梅莱凯奥克。当地历史景观与首领议事会所拜·梅莱凯翁的传统有关，该会所遗产列入帕劳国家名录。当地文化机构通过社区主导的活动介绍这段历史。",
+        "geography": {
+          "authority_id": "supplement:auth:pw-public:melekeok-historic-coastal-village",
+          "countries": [
+            "PW"
+          ],
+          "note": "Present-day source area used to group the heritage record.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The published place-name inventory connects the named hamlet and its traditional meeting house with Melekeok.",
+            "id": "auth:pw-public:melekeok-historic-coastal-village:pw-melekeok-authority-toponyms-p40.txt",
+            "license": null,
+            "publisher": "Palau Bureau of Cultural and Historical Preservation",
+            "revision": "Palau national toponymy, PDF page 40; original SHA-256 a9e0946f1e59fbe6194db985b9a723b587cefec220b580f6193d9865f16181de. SHA-256 636f30c514b1f3c1e0e9ed54ecb3e41909276f6933fd424f3e1213c14f0f832e.",
+            "title": "Traditional Place Names of Palau: Melekeok",
+            "uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/Place-Names-from-Ridge-to-Reef.pdf#page=40"
+          }
+        },
+        "id": "auth:pw-public:melekeok-historic-coastal-village",
+        "location_precision": null,
+        "names": [
+          "帕劳梅莱凯奥克历史沿海村落",
+          "Melekeok Village",
+          "Melekeok coastal settlement"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          134.6367,
+          7.4957
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The published place-name inventory connects the named hamlet and its traditional meeting house with Melekeok.",
+            "id": "auth:pw-public:melekeok-historic-coastal-village:pw-melekeok-authority-toponyms-p40.txt",
+            "license": null,
+            "publisher": "Palau Bureau of Cultural and Historical Preservation",
+            "revision": "Palau national toponymy, PDF page 40; original SHA-256 a9e0946f1e59fbe6194db985b9a723b587cefec220b580f6193d9865f16181de. SHA-256 636f30c514b1f3c1e0e9ed54ecb3e41909276f6933fd424f3e1213c14f0f832e.",
+            "title": "Traditional Place Names of Palau: Melekeok",
+            "uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/Place-Names-from-Ridge-to-Reef.pdf#page=40"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Melekeok lists the Bai Melekeong traditional heritage site under B:ME-2:1 f9.",
+            "id": "auth:pw-public:melekeok-historic-coastal-village:pw-melekeok-national-register.pdf",
+            "license": null,
+            "publisher": "Palau Bureau of Cultural and Historical Preservation",
+            "revision": "March 9, 2022, PDF page 5. SHA-256 bfd86010a41ef7fea013433d0aca1993cbd1e0c06dd045eab1c84a11c9bc2667.",
+            "title": "Palau Register of Historic Places, Melekeok list",
+            "uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/List-of-Palau-Register-of-Historic-Places-Updated-March-09-2022.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The authority documents guided community interpretation of the historical settlement landscape.",
+            "id": "auth:pw-public:melekeok-historic-coastal-village:pw-melekeok-tourism-authority.html",
+            "license": null,
+            "publisher": "Palau Visitors Authority",
+            "revision": "Public source snapshot. SHA-256 f0ae0f9546151682daf2eaa32fa89f7b71a8a1300ff272ede25d94735df8c1bb.",
+            "title": "Melekeok: Kingdom of the Northern Sky cultural programme",
+            "uri": "https://booking.pristineparadisepalau.com/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Coordinates identify the coastal village rather than the modern national capital.",
+            "id": "auth:pw-public:melekeok-historic-coastal-village:pw-melekeok-village-geonames.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "Named village feature 1559804; coordinates rounded to four decimals. SHA-256 215c7e5d761b6832dbfe2964e300911ad3699c11ed42503e871899557b475b58.",
+            "title": "Melekeok Village (GeoNames 1559804)",
+            "uri": "https://sws.geonames.org/1559804/about.rdf"
+          }
+        ],
+        "source_uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/Place-Names-from-Ridge-to-Reef.pdf#page=40",
+        "title": "Melekeok Historic Coastal Village",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pw-melekeok-authority-toponyms-p40.txt",
+          "sha256": "636f30c514b1f3c1e0e9ed54ecb3e41909276f6933fd424f3e1213c14f0f832e",
+          "uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/Place-Names-from-Ridge-to-Reef.pdf#page=40"
+        },
+        {
+          "filename": "pw-melekeok-national-register.pdf",
+          "sha256": "bfd86010a41ef7fea013433d0aca1993cbd1e0c06dd045eab1c84a11c9bc2667",
+          "uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/List-of-Palau-Register-of-Historic-Places-Updated-March-09-2022.pdf"
+        },
+        {
+          "filename": "pw-melekeok-tourism-authority.html",
+          "sha256": "f0ae0f9546151682daf2eaa32fa89f7b71a8a1300ff272ede25d94735df8c1bb",
+          "uri": "https://booking.pristineparadisepalau.com/"
+        },
+        {
+          "filename": "pw-melekeok-village-geonames.rdf",
+          "sha256": "215c7e5d761b6832dbfe2964e300911ad3699c11ed42503e871899557b475b58",
+          "uri": "https://sws.geonames.org/1559804/about.rdf"
+        },
+        {
+          "filename": "pw-melekeok-ngarulmud-geonames.rdf",
+          "sha256": "70ec2cbd262485abece5a8908263c0d0e393717d521de1cb23bbe365814effc4",
+          "uri": "https://sws.geonames.org/8063361/about.rdf"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Augment low-coverage areas with historic island settlements, historic houses, places of worship, a public archaeological site and a public garden at the scale supported by each independent source."
+}
