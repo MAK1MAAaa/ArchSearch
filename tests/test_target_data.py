@@ -201,6 +201,6 @@ def test_guyana_catalogue_keeps_source_scopes_and_distinct_event_precision(tmp_p
         }).json()
         assert results["results"][0]["site"]["id"] == prefixes + "stabroek-market"
         facets = client.get("/api/subdivisions?country=GY").json()
-        assert facets["ready"] and facets["subdivision_version"] == "source-subdivisions-v11"
+        assert facets["ready"] and facets["subdivision_version"] == "source-subdivisions-v12"
         assert not facets["supported"] and facets["assigned"] == 0
         assert facets["unassigned"] == expected_total
