@@ -171,7 +171,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("PT", "auth:pt-public:", 17),
             ("MD", "auth:md-public:", 10),
             ("RO", "auth:ro-public:", 10),
-            ("BM", "auth:bm-public:", 7),
+            ("BM", "auth:bm-public:", 8),
             ("KY", "auth:ky-public:", 6),
             ("NU", "auth:nu-public:", 7),
             ("KR", "auth:kr-khs:", 21),
@@ -485,7 +485,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert pelisor["repr_point"] == [25.53915, 45.36057]
         assert "its own ticketed route" in pelisor["details"]
 
-        assert {"id": "BM", "label": "Bermuda", "count": 7} in countries
+        assert {"id": "BM", "label": "Bermuda", "count": 8} in countries
         assert {"id": "KY", "label": "Cayman Islands", "count": 6} in countries
         talava = client.get("/api/sites/auth:nu-public:talava-arches").json()
         assert talava["repr_point"] == [-169.87741666666668, -18.95925]
