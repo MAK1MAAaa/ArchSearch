@@ -940,8 +940,8 @@ LOW_COVERAGE_ISLANDS_AND_LANDSCAPES_PUBLIC = NamedPlaceCohort(
     "low-coverage-islands-and-landscapes-public-v1",
     "global-v23",
     "low_coverage_islands_and_landscapes_public",
-    "53d9200a63504bd8649f0c56a69d5d5d4b96515caa92092c8f72f1104dbcbaac",
-    "b7fa591c7325c74fb4ad41b0a2a05ba8ff85588879d800352a3bcd000a59b224",
+    "8e854f7ce77b8e911cd88de46ada8bfb00e3f86e33e3dc8e28fa8ac75b93a56b",
+    "e42bfb9b7a00b84d0088e2628c972efc901596e9c3255ba0ff974fed4e6ac669",
 )
 
 
@@ -949,7 +949,7 @@ LOW_COVERAGE_REGIONAL_HERITAGE_PUBLIC = NamedPlaceCohort(
     "low-coverage-regional-heritage-public-v1",
     "global-v23",
     "low_coverage_regional_heritage_public",
-    "d913c5ff0c18050132a5151600193c77b6e4ac168353782e041d67573fb90a31",
+    "343b862fe9bea0a8e7f9aee098212cad5290d8b1ba2944c69c5712ceb4383125",
     "287bd8f8c3c1642d82d5664a880e3a29ed4a1a315e9506179a49c468d63d39c0",
 )
 
