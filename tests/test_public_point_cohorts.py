@@ -134,7 +134,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("UZ", "auth:uz-public:", 8),
             ("GB", "auth:gb-nhle:", 29),
             ("EC", "auth:ec-public:", 4),
-            ("SR", "auth:sr-public:", 4),
+            ("SR", "auth:sr-public:", 5),
             ("BO", "auth:bo-public:", 7),
             ("AR", "auth:ar-public:", 6),
             ("BR", "auth:br-public:", 3),

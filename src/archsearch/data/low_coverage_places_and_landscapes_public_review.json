@@ -1,0 +1,977 @@
+{
+  "base_count": 5954,
+  "base_ids_sha256": "5912996a6577f00dff22331920d0999a41c5f06c8c08ecbf0ef61b9cade42ebf",
+  "base_sites_sha256": "b5b051003fa3af3e24c2c0e9ee7b7b4dbdcc5419c1cb52d6e804d5353bf3e155",
+  "cohort_version": "low-coverage-places-and-landscapes-public-v1",
+  "corpus_version": "global-v23",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The named botanical garden point represents the historic Diamond estate grounds with the mineral baths as one component. The label is at estate scale and is independent of the Sulphur Springs park. It does not identify a particular bath, surviving foundation or entrance.",
+        "point": [
+          -61.0491958,
+          13.8528321
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1042617321/5",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the documented Diamond Estate mineral baths and the government Soufriere visitor inventory to the mapped bath precinct and checked the archival context. The representative point identifies the named baths at estate scale, separate from Fond Doux.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The named botanical garden point represents the historic Diamond estate grounds with the mineral baths as one component. The label is at estate scale and is independent of the Sulphur Springs park. It does not identify a particular bath, surviving foundation or entrance.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity and public representative point evaluated.",
+          "note": "This point and source update adds no historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Saint Lucia / Soufrière Regional Development Foundation",
+          "Saint Lucia Department of Finance",
+          "Diamond Falls Botanical Gardens & Mineral Baths",
+          "Government of Saint Lucia",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Saint Lucia’s heritage plan identifies the mineral baths and botanical gardens as part of Diamond Estate. The government records late-eighteenth-century establishment of the baths during French rule, and the estate documents destruction followed by later restoration.",
+        "description_zh": "圣卢西亚遗产管理规划将矿泉浴场和植物园列为钻石庄园的组成部分。政府记录了法属时期18世纪末修建矿泉浴场的经过，庄园档案载有旧浴场毁损和后续修复。",
+        "details": "圣卢西亚遗产管理规划将矿泉浴场和植物园列为钻石庄园的组成部分。政府记录了法属时期18世纪末修建矿泉浴场的经过，庄园档案载有旧浴场毁损和后续修复。",
+        "geography": {
+          "authority_id": "supplement:auth:lc-public:diamond-estate-historic-mineral-baths",
+          "countries": [
+            "LC"
+          ],
+          "note": "Present-day source area used to group the heritage record.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The management plan treats the named estate, mineral baths and botanical gardens as a historic area distinct from the main Sulphur Springs park.",
+            "id": "auth:lc-public:diamond-estate-historic-mineral-baths:lc-w14-diamond-protected-history-p32.txt",
+            "license": null,
+            "publisher": "Government of Saint Lucia / Soufrière Regional Development Foundation",
+            "revision": "Publisher PDF page 32, Table 2, cultural and historic sites; full original SHA-256 c6cce8c0431671bf5c3db653893367ffd2ca0831445aafea2548be6b66c5a82a. SHA-256 2a1a0b92a148ce9913f6760c0d0a85ff821dac6ec6e46a9f3393b1f56bc70c24.",
+            "title": "Pitons Management Area Management Plan, cultural and historic sites",
+            "uri": "https://tools.thecpag.org/sites/default/files/2021-03/Pitons%20Management%20Area%20Management%20Plan%20%282003%29.pdf#page=32"
+          }
+        },
+        "id": "auth:lc-public:diamond-estate-historic-mineral-baths",
+        "location_precision": null,
+        "names": [
+          "圣卢西亚钻石庄园历史矿泉浴场与花园",
+          "钻石庄园浴场",
+          "Diamond Falls Botanical Gardens & Mineral Baths",
+          "Diamond Baths",
+          "Soufrière Estate"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.0491958,
+          13.8528321
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The management plan treats the named estate, mineral baths and botanical gardens as a historic area distinct from the main Sulphur Springs park.",
+            "id": "auth:lc-public:diamond-estate-historic-mineral-baths:lc-w14-diamond-protected-history-p32.txt",
+            "license": null,
+            "publisher": "Government of Saint Lucia / Soufrière Regional Development Foundation",
+            "revision": "Publisher PDF page 32, Table 2, cultural and historic sites; full original SHA-256 c6cce8c0431671bf5c3db653893367ffd2ca0831445aafea2548be6b66c5a82a. SHA-256 2a1a0b92a148ce9913f6760c0d0a85ff821dac6ec6e46a9f3393b1f56bc70c24.",
+            "title": "Pitons Management Area Management Plan, cultural and historic sites",
+            "uri": "https://tools.thecpag.org/sites/default/files/2021-03/Pitons%20Management%20Area%20Management%20Plan%20%282003%29.pdf#page=32"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government outline records the founding context of the Diamond Baths and subsequent alterations.",
+            "id": "auth:lc-public:diamond-estate-historic-mineral-baths:lc-w14-diamond-finance.html",
+            "license": null,
+            "publisher": "Saint Lucia Department of Finance",
+            "revision": "Public source snapshot. SHA-256 32c8a10e9f210673c24ade6262e81fbaaf122418345352e8d67cb5d8b724b532.",
+            "title": "West-Central Quadrant, Diamond Baths",
+            "uri": "https://www.finance.gov.lc/programme_sections/view/12"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The estate operator identifies historical bathhouse destruction and later restoration on the same property.",
+            "id": "auth:lc-public:diamond-estate-historic-mineral-baths:lc-w14-diamond-owner.html",
+            "license": null,
+            "publisher": "Diamond Falls Botanical Gardens & Mineral Baths",
+            "revision": "Public source snapshot. SHA-256 2ae24bdcf3450f1ec0bd284f22c29fe48b3ad9ce44cef945f7229e184c2692b8.",
+            "title": "History of Soufriere and Diamond Estate",
+            "uri": "https://www.diamondstlucia.com/history"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The Gazette records the French governor’s historical water tests and financing for bath construction.",
+            "id": "auth:lc-public:diamond-estate-historic-mineral-baths:lc-w14-diamond-gazette-p24.txt",
+            "license": null,
+            "publisher": "Government of Saint Lucia",
+            "revision": "Publisher PDF page 24, historical Soufrière mineral waters account; full original SHA-256 01f88660feffc16cac417596c308dbec51f75a709b36c07e3772213c6976dbcb. SHA-256 54e93dbb9872034afb2c215ac1e55a3b77cfdb2bf349c7e2c4988796555b806f.",
+            "title": "Saint Lucia Government Gazette, historical mineral-water account",
+            "uri": "https://npc.govt.lc/files/documents/gazettes/2010/7/Gazette_July_5_2010.pdf#page=24"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The 2010 position is identical to the current audited map coordinates.",
+            "id": "auth:lc-public:diamond-estate-historic-mineral-baths:lc-w14-diamond-site-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Node 1042617321 version 1. SHA-256 59713eb97fcafd5f206f0250e2f31c3875df122c1bfd357a5125d75eb4def693.",
+            "title": "Diamond Botanic Garden initial map record",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1042617321/1"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The changeset identifies the initial 2010 mapping as specifically the Diamond Botanic Garden in Soufrière.",
+            "id": "auth:lc-public:diamond-estate-historic-mineral-baths:lc-w14-diamond-site-initial-edit.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "December 2010. SHA-256 22755a9250207349da8e32efff6a15d98bc38da858c78e71d99badd9ae8d6f2a.",
+            "title": "OpenStreetMap changeset 6685780",
+            "uri": "https://api.openstreetmap.org/api/0.6/changeset/6685780"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The database is published under the Open Database Licence with contributor attribution.",
+            "id": "auth:lc-public:diamond-estate-historic-mineral-baths:wave12-osm-copyright.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public source snapshot. SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The preserved label anchors the broader estate containing the historical baths.",
+            "id": "auth:lc-public:diamond-estate-historic-mineral-baths:lc-w14-diamond-site-fixed.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 1042617321 version 5. SHA-256 f5ea708a7e79f02168c09925322df93c568223f3d16cb6a9fa204e030c2e89c3.",
+            "title": "Named Diamond Botanical Garden representative point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1042617321/5"
+          }
+        ],
+        "source_uri": "https://tools.thecpag.org/sites/default/files/2021-03/Pitons%20Management%20Area%20Management%20Plan%20%282003%29.pdf#page=32",
+        "title": "Diamond Estate Historic Mineral Baths and Gardens, Soufrière",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lc-w14-diamond-protected-history-p32.txt",
+          "sha256": "2a1a0b92a148ce9913f6760c0d0a85ff821dac6ec6e46a9f3393b1f56bc70c24",
+          "uri": "https://tools.thecpag.org/sites/default/files/2021-03/Pitons%20Management%20Area%20Management%20Plan%20%282003%29.pdf#page=32"
+        },
+        {
+          "filename": "lc-w14-diamond-finance.html",
+          "sha256": "32c8a10e9f210673c24ade6262e81fbaaf122418345352e8d67cb5d8b724b532",
+          "uri": "https://www.finance.gov.lc/programme_sections/view/12"
+        },
+        {
+          "filename": "lc-w14-diamond-owner.html",
+          "sha256": "2ae24bdcf3450f1ec0bd284f22c29fe48b3ad9ce44cef945f7229e184c2692b8",
+          "uri": "https://www.diamondstlucia.com/history"
+        },
+        {
+          "filename": "lc-w14-diamond-gazette-p24.txt",
+          "sha256": "54e93dbb9872034afb2c215ac1e55a3b77cfdb2bf349c7e2c4988796555b806f",
+          "uri": "https://npc.govt.lc/files/documents/gazettes/2010/7/Gazette_July_5_2010.pdf#page=24"
+        },
+        {
+          "filename": "lc-w14-diamond-site-v1.xml",
+          "sha256": "59713eb97fcafd5f206f0250e2f31c3875df122c1bfd357a5125d75eb4def693",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1042617321/1"
+        },
+        {
+          "filename": "lc-w14-diamond-site-initial-edit.xml",
+          "sha256": "22755a9250207349da8e32efff6a15d98bc38da858c78e71d99badd9ae8d6f2a",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/6685780"
+        },
+        {
+          "filename": "wave12-osm-copyright.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "lc-w14-diamond-site-fixed.xml",
+          "sha256": "f5ea708a7e79f02168c09925322df93c568223f3d16cb6a9fa204e030c2e89c3",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1042617321/5"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Government Figure 28 marks the named Anabar–Ijuw pond landscape at area scale. Use the four-decimal interior centroid of one mapped OpenStreetMap pond in the northern cluster as a collective geographic reference. The offsets and bounding context were checked against the official map. The point is a representative of the whole historic landscape. It indicates no individual traditional enclosure, modern breeding facility, private land, access path, or implied present-date archaeological footprint.",
+        "point": [
+          166.9558,
+          -0.512
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/884199717/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "An independent audit verified all seven original source hashes. The national biodiversity map names the northern Tibinor group, and the fisheries report and historic regulation attest to traditional pond use. The checked ODbL interior pond point is used at landscape scale; the distinct Buada Lagoon lies 4.53 km away.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Government Figure 28 marks the named Anabar–Ijuw pond landscape at area scale. Use the four-decimal interior centroid of one mapped OpenStreetMap pond in the northern cluster as a collective geographic reference. The offsets and bounding context were checked against the official map. The point is a representative of the whole historic landscape. It indicates no individual traditional enclosure, modern breeding facility, private land, access path, or implied present-date archaeological footprint.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Nauru Fisheries and Marine Resources Authority / Secretariat of the Pacific Community",
+          "Government of the Republic of Nauru",
+          "Administration of Nauru / FAO FAOLEX historical legislation archive",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Tibinor Ponds are in the Anabar–Ijuw area on Naoero's northeastern coastal plain. The national fisheries authority records Anabar as a traditional milkfish cultivation locality separate from Buada Lagoon. The surviving pond landscape appears in the country’s published biodiversity survey.",
+        "description_zh": "特比诺尔鱼塘群位于瑙鲁东北部安纳巴尔和伊朱之间的沿海低地。瑙鲁渔业主管机构记录安纳巴尔曾用传统方式养殖奶鱼，与西南部的布阿达泻湖各为独立地点。瑙鲁全国调查将保留下来的鱼塘区标入公开地图。",
+        "details": "特比诺尔鱼塘群位于瑙鲁东北部安纳巴尔和伊朱之间的沿海低地。瑙鲁渔业主管机构记录安纳巴尔曾用传统方式养殖奶鱼，与西南部的布阿达泻湖各为独立地点。瑙鲁全国调查将保留下来的鱼塘区标入公开地图。",
+        "geography": {
+          "authority_id": "supplement:auth:nr-public:tibinor-ponds-historic-aquaculture-landscape",
+          "countries": [
+            "NR"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The national fisheries authority identifies Anabar as a distinct traditional aquaculture pond locality from Buada Lagoon.",
+            "id": "auth:nr-public:tibinor-ponds-historic-aquaculture-landscape:nr-anabar-pacific-2005-plan-alt.html",
+            "license": null,
+            "publisher": "Nauru Fisheries and Marine Resources Authority / Secretariat of the Pacific Community",
+            "revision": "2005, ISBN 982-00-0110-2, Physical Background and Aquaculture Background, pp. 5–7 Original SHA-256 c4e7922c00751c1fc72cf164e7750f5d6ba0d4db7ddc7db7b3d734a068ef47b8.",
+            "title": "Nauru Aquaculture Development Plan 2005–2010",
+            "uri": "https://fjdigitallib.usp.ac.fj/greenstone3/pimris/collection/pimris/document/HASH06b63b0a1b85d68a07a112?ed=1"
+          }
+        },
+        "id": "auth:nr-public:tibinor-ponds-historic-aquaculture-landscape",
+        "location_precision": null,
+        "names": [
+          "Tibinor Ponds Historic Aquaculture Landscape",
+          "Anabar Historic Milkfish Ponds",
+          "Tibinor Ponds, Anabar–Ijuw",
+          "特比诺尔历史养鱼塘区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          166.9558,
+          -0.512
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The national fisheries authority identifies Anabar as a distinct traditional aquaculture pond locality from Buada Lagoon.",
+            "id": "auth:nr-public:tibinor-ponds-historic-aquaculture-landscape:nr-anabar-pacific-2005-plan-alt.html",
+            "license": null,
+            "publisher": "Nauru Fisheries and Marine Resources Authority / Secretariat of the Pacific Community",
+            "revision": "2005, ISBN 982-00-0110-2, Physical Background and Aquaculture Background, pp. 5–7 Original SHA-256 c4e7922c00751c1fc72cf164e7750f5d6ba0d4db7ddc7db7b3d734a068ef47b8.",
+            "title": "Nauru Aquaculture Development Plan 2005–2010",
+            "uri": "https://fjdigitallib.usp.ac.fj/greenstone3/pimris/collection/pimris/document/HASH06b63b0a1b85d68a07a112?ed=1"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The national report names and locates the Tibinor pond area separately from other named coastal and inland places.",
+            "id": "auth:nr-public:tibinor-ponds-historic-aquaculture-landscape:nr-anabar-cbd-fifth-natl-report.pdf",
+            "license": null,
+            "publisher": "Government of the Republic of Nauru",
+            "revision": "March 2014, printed p. 65, PDF p. 66, Figure 28, numbered area 3 Original SHA-256 d914e5b2775787f6b652cc9db6a9636f993e76291d0cbcd310386b1687eb33db.",
+            "title": "Nauru’s Fifth National Report to the Convention on Biological Diversity",
+            "uri": "https://www.cbd.int/doc/world/nr/nr-nr-05-en.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The national strategy captions the photograph of the former Anabar milkfish pond on the eastern escarpment.",
+            "id": "auth:nr-public:tibinor-ponds-historic-aquaculture-landscape:nr-anabar-bd-strategy-2012.pdf",
+            "license": null,
+            "publisher": "Government of the Republic of Nauru",
+            "revision": "Published final draft, printed p. 18 Original SHA-256 bb20dbc7c26e12a83f4682abf3e0a9df0ede27e6e127bbd51b552f72811a7988.",
+            "title": "Nauru’s Biodiversity Strategy and Action Plan",
+            "uri": "https://www.cbd.int/doc/world/nr/nr-nbsap-01-en.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The historic regulation identifies the separate Anabar and Ijuw lagoons along with the other named settlements’ waters.",
+            "id": "auth:nr-public:tibinor-ponds-historic-aquaculture-landscape:nr-anabar-historical-laws.pdf",
+            "license": null,
+            "publisher": "Administration of Nauru / FAO FAOLEX historical legislation archive",
+            "revision": "Administration Order No. 4 of 1936, 1 August 1936 Original SHA-256 0754bddc651efcbacf05ca34ea59e30fbd077abe95431a956f0f7d6873deb3a1.",
+            "title": "Regulations governing Fishing in Lagoons 1936",
+            "uri": "https://faolex.fao.org/docs/pdf/nau74525.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The open water feature within the documented northeastern pond area supplies the generalized landscape reference point.",
+            "id": "auth:nr-public:tibinor-ponds-historic-aquaculture-landscape:nr-tibinor-osm-884199717-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Way 884199717, version 1 and its fixed public nodes Original SHA-256 fb3a0a7ffcc65a6c6edd5c73ada2d181293649d82544caea445efca4cbf31a9a.",
+            "title": "OpenStreetMap public waterbody geometry at the Tibinor ponds",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/884199717/full"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The fixed feature records a natural water body mapped as a pond.",
+            "id": "auth:nr-public:tibinor-ponds-historic-aquaculture-landscape:nr-tibinor-osm-884199717-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Way 884199717, version 1 Original SHA-256 8c46d238f5d22ba66fb0a17e9860e35ce376366e0d1bdb0d02eec7917bbcca6a.",
+            "title": "OpenStreetMap waterbody snapshot at the Tibinor ponds",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/884199717/1"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The OpenStreetMap source database uses ODbL and credits OpenStreetMap contributors.",
+            "id": "auth:nr-public:tibinor-ponds-historic-aquaculture-landscape:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://fjdigitallib.usp.ac.fj/greenstone3/pimris/collection/pimris/document/HASH06b63b0a1b85d68a07a112?ed=1",
+        "title": "Tibinor Ponds Historic Aquaculture Landscape",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nr-anabar-pacific-2005-plan-alt.html",
+          "sha256": "c4e7922c00751c1fc72cf164e7750f5d6ba0d4db7ddc7db7b3d734a068ef47b8",
+          "uri": "https://fjdigitallib.usp.ac.fj/greenstone3/pimris/collection/pimris/document/HASH06b63b0a1b85d68a07a112?ed=1"
+        },
+        {
+          "filename": "nr-anabar-cbd-fifth-natl-report.pdf",
+          "sha256": "d914e5b2775787f6b652cc9db6a9636f993e76291d0cbcd310386b1687eb33db",
+          "uri": "https://www.cbd.int/doc/world/nr/nr-nr-05-en.pdf"
+        },
+        {
+          "filename": "nr-anabar-bd-strategy-2012.pdf",
+          "sha256": "bb20dbc7c26e12a83f4682abf3e0a9df0ede27e6e127bbd51b552f72811a7988",
+          "uri": "https://www.cbd.int/doc/world/nr/nr-nbsap-01-en.pdf"
+        },
+        {
+          "filename": "nr-anabar-historical-laws.pdf",
+          "sha256": "0754bddc651efcbacf05ca34ea59e30fbd077abe95431a956f0f7d6873deb3a1",
+          "uri": "https://faolex.fao.org/docs/pdf/nau74525.pdf"
+        },
+        {
+          "filename": "nr-tibinor-osm-884199717-full.xml",
+          "sha256": "fb3a0a7ffcc65a6c6edd5c73ada2d181293649d82544caea445efca4cbf31a9a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/884199717/full"
+        },
+        {
+          "filename": "nr-tibinor-osm-884199717-v1.xml",
+          "sha256": "8c46d238f5d22ba66fb0a17e9860e35ce376366e0d1bdb0d02eec7917bbcca6a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/884199717/1"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The OpenStreetMap village-label point from June 2012 falls inside an independently documented study area on the former plantation property. It represents the historical estate landscape and does not locate a grave, religious site, historic structure or modern resort amenity.",
+        "point": [
+          -55.0658105,
+          5.1371409
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/281544578/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the independent UN gazetteer and Moravian archive references for the named Berg en Dal plantation landscape and the historical public settlement-scale ODbL point. The record is intentionally restricted to this historic named landscape.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The OpenStreetMap village-label point from June 2012 falls inside an independently documented study area on the former plantation property. It represents the historical estate landscape and does not locate a grave, religious site, historic structure or modern resort amenity.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity and public representative point evaluated.",
+          "note": "This point and source update adds no historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Suriname national submission to the United Nations Group of Experts on Geographical Names",
+          "Moravian Archives, Bethlehem",
+          "National Institute for Environment and Development in Suriname and United Nations Development Programme",
+          "Kent State University / OhioLINK",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Suriname’s geographical-names report identifies Berg en Dal as a former Moravian plantation beside the Suriname River in Brokopondo. The Moravian Archives describe its timber-plantation history and subsequent repurposing.",
+        "description_zh": "苏里南地名报告将布罗科蓬多区苏里南河畔的贝格恩达尔列为原摩拉维亚教会庄园。摩拉维亚教会档案记录了其木材庄园阶段和后续用途变化。",
+        "details": "苏里南地名报告将布罗科蓬多区苏里南河畔的贝格恩达尔列为原摩拉维亚教会庄园。摩拉维亚教会档案记录了其木材庄园阶段和后续用途变化。",
+        "geography": {
+          "authority_id": "supplement:auth:sr-public:berg-en-dal-historic-plantation-landscape",
+          "countries": [
+            "SR"
+          ],
+          "note": "Present-day source area used to group the heritage record.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The official place-name table identifies Berg en Dal as a former Moravian plantation on the Suriname River in Brokopondo.",
+            "id": "auth:sr-public:berg-en-dal-historic-plantation-landscape:sr-w14-berg-ungn.pdf",
+            "license": null,
+            "publisher": "Suriname national submission to the United Nations Group of Experts on Geographical Names",
+            "revision": "2016 conference working paper, PDF page 19, table item 10. SHA-256 ad093a4aff5e1d3a12d8b0bf90d9c94ca0e3cf8e3fb3cf10007efddb355011e2.",
+            "title": "Geographical names in Suriname, historic toponyms table",
+            "uri": "https://unstats.un.org/unsd/geoinfo/UNGEGN/docs/29th-gegn-docs/WP/WP15_18_UNGEGN%20Conference%20of%20Bangkok%202016.pdf"
+          }
+        },
+        "id": "auth:sr-public:berg-en-dal-historic-plantation-landscape",
+        "location_precision": null,
+        "names": [
+          "苏里南贝格恩达尔历史庄园",
+          "布罗科蓬多贝格恩达尔庄园",
+          "Berg en Dal",
+          "Bergendaal",
+          "Bergi"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -55.0658105,
+          5.1371409
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The official place-name table identifies Berg en Dal as a former Moravian plantation on the Suriname River in Brokopondo.",
+            "id": "auth:sr-public:berg-en-dal-historic-plantation-landscape:sr-w14-berg-ungn.pdf",
+            "license": null,
+            "publisher": "Suriname national submission to the United Nations Group of Experts on Geographical Names",
+            "revision": "2016 conference working paper, PDF page 19, table item 10. SHA-256 ad093a4aff5e1d3a12d8b0bf90d9c94ca0e3cf8e3fb3cf10007efddb355011e2.",
+            "title": "Geographical names in Suriname, historic toponyms table",
+            "uri": "https://unstats.un.org/unsd/geoinfo/UNGEGN/docs/29th-gegn-docs/WP/WP15_18_UNGEGN%20Conference%20of%20Bangkok%202016.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The church archives place the named timber plantation and Moravian settlement at the historical river locality.",
+            "id": "auth:sr-public:berg-en-dal-historic-plantation-landscape:sr-w14-berg-moravian.pdf",
+            "license": null,
+            "publisher": "Moravian Archives, Bethlehem",
+            "revision": "2010 public archival bulletin. SHA-256 773726eb7140d5e5aa925a01dc6337b5fca41d07272376096401a354505768f3.",
+            "title": "Moravian Archives, December 2010, Early Mission Work in Suriname",
+            "uri": "https://www.moravianchurcharchives.org/thismonth/10_12%20Suriname.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The national report identifies the resort locality as occupying a former plantation on the Suriname River.",
+            "id": "auth:sr-public:berg-en-dal-historic-plantation-landscape:sr-w14-berg-state-report-p60.txt",
+            "license": null,
+            "publisher": "National Institute for Environment and Development in Suriname and United Nations Development Programme",
+            "revision": "Publisher PDF page 60, public former plantation context; full original SHA-256 6caebabd802cf824788a60af49d356522c4514ee680f7db11fe479f7bc7d0799. SHA-256 39afd0cfd91fa885df153f6eff48c28fe039b63e6ec88d87b49e6b5d6149a315.",
+            "title": "Suriname State of the Environment Report, Brokopondo locality",
+            "uri": "https://dondru.sr/media/1043/2020-12-05_state-of-the-environment-report.pdf#page=60"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The field study describes the same property as a former plantation on a Suriname River bend and delineates the study area.",
+            "id": "auth:sr-public:berg-en-dal-historic-plantation-landscape:sr-w14-berg-dissertation-p33.txt",
+            "license": null,
+            "publisher": "Kent State University / OhioLINK",
+            "revision": "Publisher PDF page 33, study site and range; full original SHA-256 4c7f62eb5e78741d3a43ab7de2507adefc2ffc412f3f25d69b0a00fad5c12f95. SHA-256 a7310909d32e450846f4583727b28a53986fd241d6201b2a54153b2e00100456.",
+            "title": "The Saguwentje of Berg en Dal, study area",
+            "uri": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=kent1353550765&disposition=inline#page=33"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The geographically validated historic locality anchor is the 2012 named village version.",
+            "id": "auth:sr-public:berg-en-dal-historic-plantation-landscape:sr-w14-berg-village-change.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "June 2012. SHA-256 b9f5667585f5601c454e4ccbba86a86e59efcd7f7020e896352e66545ab6a47e.",
+            "title": "OpenStreetMap changeset 11982220",
+            "uri": "https://api.openstreetmap.org/api/0.6/changeset/11982220"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The database is published under the Open Database Licence with contributor attribution.",
+            "id": "auth:sr-public:berg-en-dal-historic-plantation-landscape:wave12-osm-copyright.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public source snapshot. SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Published village point inside the study locality of the former plantation.",
+            "id": "auth:sr-public:berg-en-dal-historic-plantation-landscape:sr-w14-berg-landscape-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 281544578 version 3; the later map label moves less than 35 m.. SHA-256 8f0387b564077b5717a9fa4cf78584d771bb9441c6ab8ae16cd1d5ef4cbdbd40.",
+            "title": "Named Berg en Dal village representative point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/281544578/3"
+          }
+        ],
+        "source_uri": "https://unstats.un.org/unsd/geoinfo/UNGEGN/docs/29th-gegn-docs/WP/WP15_18_UNGEGN%20Conference%20of%20Bangkok%202016.pdf",
+        "title": "Berg en Dal Historic Plantation Landscape, Brokopondo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sr-w14-berg-ungn.pdf",
+          "sha256": "ad093a4aff5e1d3a12d8b0bf90d9c94ca0e3cf8e3fb3cf10007efddb355011e2",
+          "uri": "https://unstats.un.org/unsd/geoinfo/UNGEGN/docs/29th-gegn-docs/WP/WP15_18_UNGEGN%20Conference%20of%20Bangkok%202016.pdf"
+        },
+        {
+          "filename": "sr-w14-berg-moravian.pdf",
+          "sha256": "773726eb7140d5e5aa925a01dc6337b5fca41d07272376096401a354505768f3",
+          "uri": "https://www.moravianchurcharchives.org/thismonth/10_12%20Suriname.pdf"
+        },
+        {
+          "filename": "sr-w14-berg-state-report-p60.txt",
+          "sha256": "39afd0cfd91fa885df153f6eff48c28fe039b63e6ec88d87b49e6b5d6149a315",
+          "uri": "https://dondru.sr/media/1043/2020-12-05_state-of-the-environment-report.pdf#page=60"
+        },
+        {
+          "filename": "sr-w14-berg-dissertation-p33.txt",
+          "sha256": "a7310909d32e450846f4583727b28a53986fd241d6201b2a54153b2e00100456",
+          "uri": "https://etd.ohiolink.edu/acprod/odb_etd/ws/send_file/send?accession=kent1353550765&disposition=inline#page=33"
+        },
+        {
+          "filename": "sr-w14-berg-village-change.xml",
+          "sha256": "b9f5667585f5601c454e4ccbba86a86e59efcd7f7020e896352e66545ab6a47e",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/11982220"
+        },
+        {
+          "filename": "wave12-osm-copyright.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "sr-w14-berg-landscape-v3.xml",
+          "sha256": "8f0387b564077b5717a9fa4cf78584d771bb9441c6ab8ae16cd1d5ef4cbdbd40",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/281544578/3"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The centroid identifies the separately surveyed Brick Building footprint, listed as P-062. It sits near the main Methodist Church on the same historic church compound, but the listed monument and building boundary are separate.",
+        "point": [
+          -63.0471376,
+          18.0246771
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/362856191/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched official property P-062 and independent museum and parish material to the named brick building. Verified the licensed survey footprint through two revisions. It is approximately 55 m from the separate P-060 church and distinct within the same property group.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The centroid identifies the separately surveyed Brick Building footprint, listed as P-062. It sits near the main Methodist Church on the same historic church compound, but the listed monument and building boundary are separate.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity and public representative point evaluated.",
+          "note": "This point and source update adds no historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Sint Maarten, Minister of Education, Culture, Youth and Sports (republished by Soualiga Newsday)",
+          "Sint Maarten National Heritage Foundation and Museum",
+          "DAL architecten",
+          "Philipsburg Methodist Chapel organizing notice (published by St. Martin News Network)",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Sint Maarten’s heritage ministry separately lists this historic brick building in the former house of Louisann Augusta Illidge. It was used for early Methodist gatherings. The designated building is distinct from the later main Methodist church on the same compound.",
+        "description_zh": "荷属圣马丁文保部门将菲利普斯堡这座历史砖楼单独列为古迹。它曾是路易斯安·奥古斯塔·伊利奇的住所，19世纪早期用于卫理公会聚会。砖楼与同一院落内后来兴建的卫理公会正堂分别立档。",
+        "details": "荷属圣马丁文保部门将菲利普斯堡这座历史砖楼单独列为古迹。它曾是路易斯安·奥古斯塔·伊利奇的住所，19世纪早期用于卫理公会聚会。砖楼与同一院落内后来兴建的卫理公会正堂分别立档。",
+        "geography": {
+          "authority_id": "supplement:auth:sx-public:p062-philipsburg-brick-building",
+          "countries": [
+            "SX"
+          ],
+          "note": "Present-day source area used to group the heritage record.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The ministry lists P-062 Brick Building separately from P-060 Methodist Church and P-061 Methodist Manse.",
+            "id": "auth:sx-public:p062-philipsburg-brick-building:sx-w14-brick-ministry-response.html",
+            "license": null,
+            "publisher": "Government of Sint Maarten, Minister of Education, Culture, Youth and Sports (republished by Soualiga Newsday)",
+            "revision": "Statement dated 10 July 2019. SHA-256 fde2276d2400f545c0ac11331f07be6a607a2910f5f43f72e3f1d34011bbd388.",
+            "title": "Minister Smith’s published monuments statement and list",
+            "uri": "https://www.soualiganewsday.com/index.php?Itemid=451&id=26767%3Aminister-smith-responds-to-mp-brison-on-monuments&option=com_k2&view=item"
+          }
+        },
+        "id": "auth:sx-public:p062-philipsburg-brick-building",
+        "location_precision": null,
+        "names": [
+          "菲利普斯堡奥古斯塔·伊利奇历史砖楼",
+          "菲利普斯堡砖楼",
+          "Augusta Illidge Building",
+          "Lousan Augusta Hall",
+          "Louisann Augusta Illidge Hall",
+          "Monument P-062"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -63.0471376,
+          18.0246771
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The ministry lists P-062 Brick Building separately from P-060 Methodist Church and P-061 Methodist Manse.",
+            "id": "auth:sx-public:p062-philipsburg-brick-building:sx-w14-brick-ministry-response.html",
+            "license": null,
+            "publisher": "Government of Sint Maarten, Minister of Education, Culture, Youth and Sports (republished by Soualiga Newsday)",
+            "revision": "Statement dated 10 July 2019. SHA-256 fde2276d2400f545c0ac11331f07be6a607a2910f5f43f72e3f1d34011bbd388.",
+            "title": "Minister Smith’s published monuments statement and list",
+            "uri": "https://www.soualiganewsday.com/index.php?Itemid=451&id=26767%3Aminister-smith-responds-to-mp-brison-on-monuments&option=com_k2&view=item"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The national museum identifies the old red-brick building separately from the reconstructed main Methodist church.",
+            "id": "auth:sx-public:p062-philipsburg-brick-building:sx-w14-brick-museum.html",
+            "license": null,
+            "publisher": "Sint Maarten National Heritage Foundation and Museum",
+            "revision": "Public source snapshot. SHA-256 de40b6385635ebea02685fb9aa566b2d5c62e5f36d14f28f520f0a9ac09cfc14.",
+            "title": "National Symbols, Brick Building",
+            "uri": "https://www.sintmaartenmuseum.org/national-symbols"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Identifies the historic house at Saint John’s Alley and Back Street as the old Brick Building first used for Methodist gatherings.",
+            "id": "auth:sx-public:p062-philipsburg-brick-building:sx-w14-brick-architecture-p11.txt",
+            "license": null,
+            "publisher": "DAL architecten",
+            "revision": "Publisher PDF page 11, church and former Brick Building study; full original SHA-256 ed77b1e8497eee605b2c2eaeaac01dac3a63ee82f3d8cdd8bfeec64da9ecd125. SHA-256 ad195bf79f9a1cf83d03789c748d6eaa32d7317ae56eaf6bd545724b0b665f27.",
+            "title": "Architectural survey of Philipsburg, Methodist Church section",
+            "uri": "https://www.dalarchitecten.nl/wp-content/uploads/2019/09/SintMaarten-A3.pdf#page=11"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The notice identifies Louisann Augusta Illidge Hall on Back Street as the Brick Building and distinguishes it from the main chapel.",
+            "id": "auth:sx-public:p062-philipsburg-brick-building:sx-w14-brick-operator-notice.html",
+            "license": null,
+            "publisher": "Philipsburg Methodist Chapel organizing notice (published by St. Martin News Network)",
+            "revision": "Public source snapshot. SHA-256 e269b0b65599e84f83719ceeed7c5fa3fba942fd2022dec2d5141d9bf081f525.",
+            "title": "Philipsburg Methodist Chapel anniversary historical exhibition notice",
+            "uri": "https://smn-news.com/index.php/st-maarten-st-martin-news/38869-philipsburg-methodist-chapel-170th-anniversary.html"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Version 3 records the same ordered footprint vertices and separately surveyed hall name.",
+            "id": "auth:sx-public:p062-philipsburg-brick-building:sx-w14-illidge-fixed-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Way 362856191 version 3. SHA-256 d0de17290c06f9287f200637320877be4d19097e758af58bd2bcf7aa3cdd178e.",
+            "title": "Illidge Hall pre-roof-survey geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/362856191/3"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The original footprint cites Bing imagery.",
+            "id": "auth:sx-public:p062-philipsburg-brick-building:sx-w14-illidge-footprint-edit.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Way 362856191 original mapping, July 2015. SHA-256 07df289064def8b9dc43f1229bb17ff26167fdb4b48b5eeb2a49705d92538828.",
+            "title": "OpenStreetMap changeset 32943933",
+            "uri": "https://api.openstreetmap.org/api/0.6/changeset/32943933"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The on-site name and geometry set are associated with this local survey revision and OpenAerialMap imagery.",
+            "id": "auth:sx-public:p062-philipsburg-brick-building:sx-w14-illidge-ground-edit.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Way 362856191 version 3, September 2017. SHA-256 fcaa44ddb3d7ce9b3273e0ddaddd2a5afb537360b38a8d4b4bb2eb1baa4d7c15.",
+            "title": "OpenStreetMap changeset 52408974",
+            "uri": "https://api.openstreetmap.org/api/0.6/changeset/52408974"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The database is published under the Open Database Licence with contributor attribution.",
+            "id": "auth:sx-public:p062-philipsburg-brick-building:wave12-osm-copyright.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public source snapshot. SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Seven-decimal interior centroid in the surveyed historic building.",
+            "id": "auth:sx-public:p062-philipsburg-brick-building:sx-w14-illidge-v4.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Way 362856191 version 4; roof tags do not change the version 3 footprint. SHA-256 f2aff2062989b8f1d327f7a9d85aac9a40f5fe61dcf760680f149bc775e0c3d7.",
+            "title": "Named Illidge Hall closed footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/362856191/full"
+          }
+        ],
+        "source_uri": "https://www.soualiganewsday.com/index.php?Itemid=451&id=26767%3Aminister-smith-responds-to-mp-brison-on-monuments&option=com_k2&view=item",
+        "title": "Historic Brick Building (Louisann Augusta Illidge Hall), Philipsburg",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sx-w14-brick-ministry-response.html",
+          "sha256": "fde2276d2400f545c0ac11331f07be6a607a2910f5f43f72e3f1d34011bbd388",
+          "uri": "https://www.soualiganewsday.com/index.php?Itemid=451&id=26767%3Aminister-smith-responds-to-mp-brison-on-monuments&option=com_k2&view=item"
+        },
+        {
+          "filename": "sx-w14-brick-museum.html",
+          "sha256": "de40b6385635ebea02685fb9aa566b2d5c62e5f36d14f28f520f0a9ac09cfc14",
+          "uri": "https://www.sintmaartenmuseum.org/national-symbols"
+        },
+        {
+          "filename": "sx-w14-brick-architecture-p11.txt",
+          "sha256": "ad195bf79f9a1cf83d03789c748d6eaa32d7317ae56eaf6bd545724b0b665f27",
+          "uri": "https://www.dalarchitecten.nl/wp-content/uploads/2019/09/SintMaarten-A3.pdf#page=11"
+        },
+        {
+          "filename": "sx-w14-brick-operator-notice.html",
+          "sha256": "e269b0b65599e84f83719ceeed7c5fa3fba942fd2022dec2d5141d9bf081f525",
+          "uri": "https://smn-news.com/index.php/st-maarten-st-martin-news/38869-philipsburg-methodist-chapel-170th-anniversary.html"
+        },
+        {
+          "filename": "sx-w14-illidge-fixed-v3.xml",
+          "sha256": "d0de17290c06f9287f200637320877be4d19097e758af58bd2bcf7aa3cdd178e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/362856191/3"
+        },
+        {
+          "filename": "sx-w14-illidge-footprint-edit.xml",
+          "sha256": "07df289064def8b9dc43f1229bb17ff26167fdb4b48b5eeb2a49705d92538828",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/32943933"
+        },
+        {
+          "filename": "sx-w14-illidge-ground-edit.xml",
+          "sha256": "fcaa44ddb3d7ce9b3273e0ddaddd2a5afb537360b38a8d4b4bb2eb1baa4d7c15",
+          "uri": "https://api.openstreetmap.org/api/0.6/changeset/52408974"
+        },
+        {
+          "filename": "wave12-osm-copyright.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "sx-w14-illidge-v4.xml",
+          "sha256": "f2aff2062989b8f1d327f7a9d85aac9a40f5fe61dcf760680f149bc775e0c3d7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/362856191/full"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The licensed GeoNames seat-of-administration point is the named Nukunonu village point. The position lies on the historical settlement islet and outside the separately mapped church building and Motuhaga. This single point represents the area-scale historical village without indicating an individual building, route, private parcel or earlier archaeological feature.",
+        "point": [
+          -171.84804,
+          -9.20045
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/7522181/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the Tokelau government village account and independently read the original 1942 plan and historical summary. The CC BY gazetteer settlement point falls inside Fale islet and outside Motuhaga; the church footprint lies about 150 m away and is a separate object.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The licensed GeoNames seat-of-administration point is the named Nukunonu village point. The position lies on the historical settlement islet and outside the separately mapped church building and Motuhaga. This single point represents the area-scale historical village without indicating an individual building, route, private parcel or earlier archaeological feature.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Tokelau",
+          "Edwin H. Bryan Jr. / Tongg Publishing Company",
+          "Roger McLean / South Pacific Regional Environment Programme",
+          "GeoNames contributors"
+        ],
+        "description": "Fale is the older village of Nukunonu Atoll, located on the southern end of its namesake islet. An early published map marks the old village separately from the neighbouring Motuhaga islet. Tokelau's government documents the original settlement area and its characteristic layout.",
+        "description_zh": "法莱是努库诺努环礁的较早聚落，位于同名小岛南端。历史地图将这处村落与相邻的莫图哈加小岛分别标示。托克劳政府记录了原村范围及其特有的聚落布局。",
+        "details": "法莱是努库诺努环礁的较早聚落，位于同名小岛南端。历史地图将这处村落与相邻的莫图哈加小岛分别标示。托克劳政府记录了原村范围及其特有的聚落布局。",
+        "geography": {
+          "authority_id": "supplement:auth:tk-public:nukunonu-fale-historic-settlement",
+          "countries": [
+            "TK"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The government identifies the Fale settlement by name and records its location and layout separately from more recent Motuhaga.",
+            "id": "auth:tk-public:nukunonu-fale-historic-settlement:tk-nukunonu-villages-government.html",
+            "license": null,
+            "publisher": "Government of Tokelau",
+            "revision": "Official village profile, Nukunonu section Original SHA-256 d4b127c3cecaded6cdfe4e2e419d173bf20eab512365926ff47123b20b5bd106.",
+            "title": "Villages: Nukunonu",
+            "uri": "https://www.tokelau.org.nz/About%2BUs/Villages.html"
+          }
+        },
+        "id": "auth:tk-public:nukunonu-fale-historic-settlement",
+        "location_precision": null,
+        "names": [
+          "Fale Historic Settlement, Nukunonu",
+          "Nukunonu Historic Village",
+          "Fale Village, Nukunonu",
+          "努库诺努法莱历史聚落"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -171.84804,
+          -9.20045
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government identifies the Fale settlement by name and records its location and layout separately from more recent Motuhaga.",
+            "id": "auth:tk-public:nukunonu-fale-historic-settlement:tk-nukunonu-villages-government.html",
+            "license": null,
+            "publisher": "Government of Tokelau",
+            "revision": "Official village profile, Nukunonu section Original SHA-256 d4b127c3cecaded6cdfe4e2e419d173bf20eab512365926ff47123b20b5bd106.",
+            "title": "Villages: Nukunonu",
+            "uri": "https://www.tokelau.org.nz/About%2BUs/Villages.html"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The historical map marks the established settlement in the southwestern part of the atoll and separately labels the adjacent islet.",
+            "id": "auth:tk-public:nukunonu-fale-historic-settlement:tk-nukunonu-history-bryan.pdf",
+            "license": null,
+            "publisher": "Edwin H. Bryan Jr. / Tongg Publishing Company",
+            "revision": "1942, chapter 23, printed pp. 76–77, PDF p. 41 Original SHA-256 a7fba7a23829d30c78777cbf6e59a4f56a0f84687554674d08aee89b432c000d.",
+            "title": "American Polynesia and the Hawaiian Chain: Nukunono Island",
+            "uri": "https://georgehbalazs.com/wp-content/uploads/2024/08/Edwin-H.-Bryan-Jr.-1942-American-Polynesia-the-Hawaiian-Chain.-Tongg-Publishing.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The original survey and figure independently distinguish the main village at the southern end of Nukunonu islet from Motuhaga across the channel.",
+            "id": "auth:tk-public:nukunonu-fale-historic-settlement:tk-nukunonu-sprep-old-settlement.pdf",
+            "license": null,
+            "publisher": "Roger McLean / South Pacific Regional Environment Programme",
+            "revision": "SPREP Reports and Studies no. 62, June 1993, section 6.1, pp. 20–21 and Figure 7 Original SHA-256 62647e2546c8365d216758d6b23b85e33628d40cadb20f392999f2e0a1b649c6.",
+            "title": "Tokelau Environmental Impact Assessment: Nukunonu island geography and map",
+            "uri": "https://archive.iwlearn.net/sprep.org/att/publication/Retro/EIA/Existing%20and%20Proposed%20Extension%20to%20Gabion%20Seawall%20Protection%20in%20Tokelau%20EIA-Reduced.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "GeoNames publishes a WGS84 representative settlement-area point under CC BY 4.0.",
+            "id": "auth:tk-public:nukunonu-fale-historic-settlement:tk-nukunonu-gn-village.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames contributors",
+            "revision": "GeoNames RDF record 7522181, P.PPLA Original SHA-256 ed1a6508b8f78113cf03e6e2b4b82e8ab043ed739c4f674ff67655a1869894bd.",
+            "title": "GeoNames 7522181 — Nukunonu",
+            "uri": "https://sws.geonames.org/7522181/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.tokelau.org.nz/About%2BUs/Villages.html",
+        "title": "Fale Historic Settlement, Nukunonu",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tk-nukunonu-villages-government.html",
+          "sha256": "d4b127c3cecaded6cdfe4e2e419d173bf20eab512365926ff47123b20b5bd106",
+          "uri": "https://www.tokelau.org.nz/About%2BUs/Villages.html"
+        },
+        {
+          "filename": "tk-nukunonu-history-bryan.pdf",
+          "sha256": "a7fba7a23829d30c78777cbf6e59a4f56a0f84687554674d08aee89b432c000d",
+          "uri": "https://georgehbalazs.com/wp-content/uploads/2024/08/Edwin-H.-Bryan-Jr.-1942-American-Polynesia-the-Hawaiian-Chain.-Tongg-Publishing.pdf"
+        },
+        {
+          "filename": "tk-nukunonu-sprep-old-settlement.pdf",
+          "sha256": "62647e2546c8365d216758d6b23b85e33628d40cadb20f392999f2e0a1b649c6",
+          "uri": "https://archive.iwlearn.net/sprep.org/att/publication/Retro/EIA/Existing%20and%20Proposed%20Extension%20to%20Gabion%20Seawall%20Protection%20in%20Tokelau%20EIA-Reduced.pdf"
+        },
+        {
+          "filename": "tk-nukunonu-gn-village.rdf",
+          "sha256": "ed1a6508b8f78113cf03e6e2b4b82e8ab043ed739c4f674ff67655a1869894bd",
+          "uri": "https://sws.geonames.org/7522181/about.rdf"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Complete the lowest coverage region group with independently confirmed public heritage, including a historic settlement area, a former fishery landscape and a separately listed building. Add two separately documented named heritage landscapes from other originally sparse regions."
+}
