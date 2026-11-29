@@ -119,9 +119,9 @@ def test_public_point_search_catalogue_and_provenance(
             ("MA", "auth:ma-public:", 8),
             ("BZ", "auth:bz-public:", 8),
             ("GT", "auth:gt-public:", 8),
-            ("HN", "auth:hn-public:", 7),
+            ("HN", "auth:hn-public:", 8),
             ("SV", "auth:sv-public:", 8),
-            ("TO", "auth:to-public:", 7),
+            ("TO", "auth:to-public:", 8),
             ("WS", "auth:ws-public:", 8),
             ("FJ", "auth:fj-public:", 8),
             ("VU", "auth:vu-public:", 8),
@@ -177,7 +177,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("KR", "auth:kr-khs:", 21),
             ("BG", "auth:bg-public:", 9),
             ("RS", "auth:rs-public:", 10),
-            ("RW", "auth:rw-public:", 7),
+            ("RW", "auth:rw-public:", 8),
             ("LA", "auth:la-public:", 9),
             ("BT", "auth:bt-public:", 9),
             ("DZ", "auth:dz-public:", 5),
@@ -187,7 +187,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("CV", "auth:cv-public:", 8),
             ("CM", "auth:cm-public:", 5),
             ("CO", "auth:co-public:", 5),
-            ("VE", "auth:ve-public:", 6),
+            ("VE", "auth:ve-public:", 7),
             ("CN", "auth:cn-public:", 10),
             ("TR", "auth:tr-public:", 13),
             ("MZ", "auth:mz-public:", 7),
@@ -282,7 +282,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert malindi["repr_point"] == [40.12965, -3.22395]
         assert malindi["geography"]["countries"] == ["KE"]
         assert malindi["chronology"]["status"] == "insufficient"
-        assert {"id": "PR", "label": "Puerto Rico", "count": 8} in countries
+        assert {"id": "PR", "label": "Puerto Rico", "count": 9} in countries
         assert {"id": "VI", "label": "United States Virgin Islands", "count": 8} in countries
         lighthouse = client.get("/api/sites/auth:nps-caribbean:81000560").json()
         assert lighthouse["repr_point"] == [-67.270805, 18.361977777777778]
