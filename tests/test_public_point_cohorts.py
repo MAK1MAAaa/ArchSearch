@@ -114,7 +114,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("VN", "auth:vn-public:", 19),
             ("KH", "auth:kh-public:", 9),
             ("TT", "auth:tt-public:", 8),
-            ("KN", "auth:kn-public:", 7),
+            ("KN", "auth:kn-public:", 8),
             ("TN", "auth:tn-public:", 8),
             ("MA", "auth:ma-public:", 8),
             ("BZ", "auth:bz-public:", 8),
@@ -208,7 +208,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("AU", "auth:au-nsw-shr:", 5),
             ("US", "auth:us-southwest:", 14),
             ("AZ", "auth:az-public:", 5),
-            ("AW", "auth:aw-public:", 8),
+            ("AW", "auth:aw-public:", 9),
             ("CW", "auth:cw-public:", 9),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
@@ -243,7 +243,7 @@ def test_public_point_search_catalogue_and_provenance(
             source["license"] == "CC BY 4.0" and "New South Wales" in source["publisher"]
             for source in elizabeth_farm["source_refs"]
         )
-        assert {"id": "AW", "label": "Aruba", "count": 8} in countries
+        assert {"id": "AW", "label": "Aruba", "count": 9} in countries
         assert {"id": "CW", "label": "Curaçao", "count": 9} in countries
         bushiribana = client.get("/api/sites/auth:aw-public:geonames-10280574").json()
         assert bushiribana["repr_point"] == [-69.97677, 12.55355]
@@ -283,7 +283,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert malindi["geography"]["countries"] == ["KE"]
         assert malindi["chronology"]["status"] == "insufficient"
         assert {"id": "PR", "label": "Puerto Rico", "count": 9} in countries
-        assert {"id": "VI", "label": "United States Virgin Islands", "count": 8} in countries
+        assert {"id": "VI", "label": "United States Virgin Islands", "count": 9} in countries
         lighthouse = client.get("/api/sites/auth:nps-caribbean:81000560").json()
         assert lighthouse["repr_point"] == [-67.270805, 18.361977777777778]
         assert client.get("/api/sites/auth:nps-caribbean:97001269").status_code == 404
