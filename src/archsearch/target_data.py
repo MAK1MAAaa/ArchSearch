@@ -913,8 +913,8 @@ LOW_COVERAGE_ATLANTIC_AFRICA_PACIFIC_PUBLIC = NamedPlaceCohort(
     "low-coverage-atlantic-africa-pacific-public-v1",
     "global-v23",
     "low_coverage_atlantic_africa_pacific_public",
-    "54f33ddc254facf15ab29a567bff1498c493d24fe63c023522c261598ac45a02",
-    "c0dd198ed3a3b1cbc53fd5513dafd5f861dafc97f76c884a85547d3cc054c766",
+    "3dc4e3b99bf89d550a3e03d72aa0255534e27c4a878fe432a539acfbc772645a",
+    "1879c2dec67d02207c7e983675ab0d40eab25d1d1aa13f116bd72a8832ca41f3",
 )
 
 
@@ -922,7 +922,7 @@ LOW_COVERAGE_EUROPE_AND_KOREA_PUBLIC = NamedPlaceCohort(
     "low-coverage-europe-and-korea-public-v1",
     "global-v23",
     "low_coverage_europe_and_korea_public",
-    "5aa9eae2f82a24b9c90c25bee8e2839e7be723611049c7bba6bcbbaead7b8601",
+    "afeb87d10a39ce2621aa63096111db0b55a8bcb3383ccc95819fd71a3b298b8c",
     "0443197a4d68ea9570cb8252b2d63871e0469b2bf78300f343c1c2aef6d0b540",
 )
 
@@ -931,8 +931,8 @@ LOW_COVERAGE_GLOBAL_FOLLOWUP_PUBLIC = NamedPlaceCohort(
     "low-coverage-global-followup-public-v1",
     "global-v23",
     "low_coverage_global_followup_public",
-    "9fe8bcbea3dbd5f3985884363e667ba7e085174847f55c2c35f86bc5304f7710",
-    "7b6cb9e157be13ef07e7daba478c9d2e402576c3cd1fd534b69434ded4b9c062",
+    "0fecc6097b846fb075437c0e57df05e1a33c34871ff84107614d1a2c7a2a14b4",
+    "7ed2d2deaaf1cf373cd0c238c5668f55404bdf4dc02934a820dd449f5e6055ec",
 )
 
 
@@ -940,7 +940,7 @@ LOW_COVERAGE_ISLANDS_AND_LANDSCAPES_PUBLIC = NamedPlaceCohort(
     "low-coverage-islands-and-landscapes-public-v1",
     "global-v23",
     "low_coverage_islands_and_landscapes_public",
-    "8e854f7ce77b8e911cd88de46ada8bfb00e3f86e33e3dc8e28fa8ac75b93a56b",
+    "2acdd66cc733f95bd7792f474d8cedd2082eff6fe9b89f329a5c698abf88d0cc",
     "e42bfb9b7a00b84d0088e2628c972efc901596e9c3255ba0ff974fed4e6ac669",
 )
 
@@ -949,7 +949,7 @@ LOW_COVERAGE_REGIONAL_HERITAGE_PUBLIC = NamedPlaceCohort(
     "low-coverage-regional-heritage-public-v1",
     "global-v23",
     "low_coverage_regional_heritage_public",
-    "343b862fe9bea0a8e7f9aee098212cad5290d8b1ba2944c69c5712ceb4383125",
+    "053d14e9e9529cd2f8d64b7f9b61fb6c726db0bb91585579a974d8d8b8cf07be",
     "287bd8f8c3c1642d82d5664a880e3a29ed4a1a315e9506179a49c468d63d39c0",
 )
 
@@ -958,7 +958,7 @@ LOW_COVERAGE_LOCAL_CULTURE_PUBLIC = NamedPlaceCohort(
     "low-coverage-local-culture-public-v1",
     "global-v23",
     "low_coverage_local_culture_public",
-    "6d60a1814a7b44dea6de892032a20ed7015188ddd360ac93fe7926d1906e64a1",
+    "44247f08c624d0131bca6bc61df072ff4c76e148109adaa3852ce821599eec87",
     "b5d6857fdf7e5e57e6666ba048f5bb87ca7c78cd87cf2070c0b224b9bcd92bc0",
 )
 
@@ -967,7 +967,7 @@ LOW_COVERAGE_REGIONAL_SITES_PUBLIC = NamedPlaceCohort(
     "low-coverage-regional-sites-public-v1",
     "global-v23",
     "low_coverage_regional_sites_public",
-    "ab14618f3900663c33cf2286d4e020d8aebcfb8c2e60192a89cfaffff08185c1",
+    "2fb419f87c675772133052a86902f74fba4df47ef3eb933047b4cf57187ba51a",
     "d84a98c943008bdb5589a4cce9f54262dfb53a6ca11a5680ff6b4e9b0db1102f",
 )
 

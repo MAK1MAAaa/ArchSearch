@@ -1,7 +1,7 @@
 {
   "base_count": 5693,
   "base_ids_sha256": "92b3e7e4943f234dd21f2ecdafb0a6aa5bf4d580746aee3c2eea35474de69404",
-  "base_sites_sha256": "6a546d09ec1a1d68427cc598d2b82e9f30808f343b0f60ffd405a3eb858cedff",
+  "base_sites_sha256": "8924239a29cbc8004c8fee1a1f720cd07514c592dcb0f4d283fb70e31614a138",
   "cohort_version": "low-coverage-global-followup-public-v1",
   "corpus_version": "global-v23",
   "records": [
@@ -169,23 +169,23 @@
       "coordinate": {
         "globe": null,
         "method": "authority",
-        "note": "The published coordinate identifies Bermuda’s standing Gibbs Hill navigation tower at its designated visitor location.",
+        "note": "A building-scale representative point inside the separately named cast-iron Gibbs Hill Lighthouse tower.",
         "point": [
-          -64.8346464127,
-          32.2527471043
+          -64.8347488,
+          32.252811
         ],
         "precision": null,
         "rank": null,
-        "source_uri": "https://www.gotobermuda.com/listings/cultural-attractions/gibbs-hill-lighthouse",
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/302925083/full",
         "statement_id": null
       },
       "independent_review": {
-        "method": "Verified the government preservation identity and tourism authority's original marker for the historic lighthouse and its distinct tower premises.",
+        "method": "Matched the Bermuda Government cast-iron tower to the named Wikidata-linked OSM polygon and separately checked the GeoNames tower listing.",
         "reviewed_at": "2026-11-29",
         "reviewer": "Codex independent source audit",
         "status": "approved"
       },
-      "scope_note": "The published coordinate identifies Bermuda’s standing Gibbs Hill navigation tower at its designated visitor location.",
+      "scope_note": "A building-scale representative point inside the separately named cast-iron Gibbs Hill Lighthouse tower.",
       "site": {
         "chronology": {
           "default_phase_id": null,
@@ -196,8 +196,9 @@
           "status": "insufficient"
         },
         "contributors": [
+          "Bermuda Tourism Authority",
           "Government of Bermuda",
-          "Bermuda Tourism Authority"
+          "OpenStreetMap contributors"
         ],
         "description": "Gibbs Hill Lighthouse is a historic cast-iron navigation tower in Bermuda. Government records identify the structure in published preservation and maintenance work.",
         "description_zh": "吉布斯山灯塔是百慕大的历史铸铁导航塔。政府公开资料记录了塔体的保护和维护工作。",
@@ -232,8 +233,8 @@
         "period_evidence": [],
         "periods": [],
         "repr_point": [
-          -64.8346464127,
-          32.2527471043
+          -64.8347488,
+          32.252811
         ],
         "source_kind": "supplement",
         "source_refs": [
@@ -249,13 +250,23 @@
           },
           {
             "accessed": "2026-11-29",
-            "excerpt": "The listing publishes the tower marker and gives its cast-iron construction history.",
+            "excerpt": "The tourism authority describes the nineteenth-century tower’s cast-iron construction and continuing landmark role.",
             "id": "auth:bm-public:gibbs-hill-lighthouse:bm-gibbs-tourism.html",
             "license": null,
             "publisher": "Bermuda Tourism Authority",
             "revision": "Individual representative map marker explicitly published by the authority. SHA-256 c15cdeffade28d2805512f8f7205ea9b76f9019398241b19d4e1288eb777c190.",
             "title": "Gibbs Hill Lighthouse map and history",
             "uri": "https://www.gotobermuda.com/listings/cultural-attractions/gibbs-hill-lighthouse"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Representative longitude -64.8347488, latitude 32.252811.",
+            "id": "auth:bm-public:gibbs-hill-lighthouse:bm-gibbs-osm-full.xml",
+            "license": "Open Database License 1.0 (ODbL) · https://www.openstreetmap.org/copyright",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "way 302925083 v7; changeset 158023609; Planar WGS84 footprint centroid rounded to seven decimals; original response SHA-256 8ec02ac4d00ad84c334ef83bb8e58f423a0b1e447f748add7c9b89c511788fb4.",
+            "title": "OpenStreetMap fixed original geographic record",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/302925083/full"
           }
         ],
         "source_uri": "https://www.gov.bm/procurement-notices/interior-and-exterior-painting-gibbs-hill-lighthouse",
@@ -274,6 +285,11 @@
           "filename": "bm-gibbs-tourism.html",
           "sha256": "c15cdeffade28d2805512f8f7205ea9b76f9019398241b19d4e1288eb777c190",
           "uri": "https://www.gotobermuda.com/listings/cultural-attractions/gibbs-hill-lighthouse"
+        },
+        {
+          "filename": "bm-gibbs-osm-full.xml",
+          "sha256": "8ec02ac4d00ad84c334ef83bb8e58f423a0b1e447f748add7c9b89c511788fb4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/302925083/full"
         }
       ]
     },
@@ -4763,23 +4779,23 @@
       "coordinate": {
         "globe": null,
         "method": "authority",
-        "note": "The Trinidad and Tobago National Trust’s published marker denotes the heritage site in St James. It represents the fortification as a whole.",
+        "note": "A representative point inside the mapped defences of the historic Fort George on the hill above St James.",
         "point": [
-          -61.5421381674,
-          10.6882703400372
+          -61.5420942,
+          10.6882627
         ],
         "precision": null,
         "rank": null,
-        "source_uri": "https://nationaltrust.tt/location/fort-george/",
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/574647722/full",
         "statement_id": null
       },
       "independent_review": {
-        "method": "Reconciled the historic military place in St James with the original published national trust position, distinct from other same-name fortifications.",
+        "method": "Matched the National Trust and ministry descriptions to the separately named historic fort polygon in St James and reproduced the point inside its footprint.",
         "reviewed_at": "2026-11-29",
         "reviewer": "Codex independent source audit",
         "status": "approved"
       },
-      "scope_note": "The Trinidad and Tobago National Trust’s published marker denotes the heritage site in St James. It represents the fortification as a whole.",
+      "scope_note": "A representative point inside the mapped defences of the historic Fort George on the hill above St James.",
       "site": {
         "chronology": {
           "default_phase_id": null,
@@ -4790,7 +4806,8 @@
           "status": "insufficient"
         },
         "contributors": [
-          "National Trust of Trinidad and Tobago"
+          "National Trust of Trinidad and Tobago",
+          "OpenStreetMap contributors"
         ],
         "description": "The historical Fort George site in St James overlooks the Port of Spain area. The National Trust of Trinidad and Tobago records the fort and its related signal-station history.",
         "description_zh": "圣詹姆斯的乔治堡遗址俯瞰西班牙港一带。特立尼达和多巴哥国家信托记录了堡垒与该地信号站的沿革。",
@@ -4825,8 +4842,8 @@
         "period_evidence": [],
         "periods": [],
         "repr_point": [
-          -61.5421381674,
-          10.6882703400372
+          -61.5420942,
+          10.6882627
         ],
         "source_kind": "supplement",
         "source_refs": [
@@ -4839,6 +4856,16 @@
             "revision": "Individual representative map marker explicitly published by the authority. SHA-256 2f1b7b16ea0a29f0aef824763ba66159c68acc4f37d53c2d14a6816ed212ce06.",
             "title": "Fort George heritage entry and map",
             "uri": "https://nationaltrust.tt/location/fort-george/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Representative longitude -61.5420942, latitude 10.6882627.",
+            "id": "auth:tt-public:fort-george-st-james:tt-fort-george-osm-full.xml",
+            "license": "Open Database License 1.0 (ODbL) · https://www.openstreetmap.org/copyright",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "way 574647722 v1; changeset 57650544; Planar WGS84 footprint centroid rounded to seven decimals; original response SHA-256 749bc07d687732f4ad587edb30b99d6ec485508673c9450a872ba4715e5a8b26.",
+            "title": "OpenStreetMap fixed original geographic record",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/574647722/full"
           }
         ],
         "source_uri": "https://nationaltrust.tt/location/fort-george/",
@@ -4852,6 +4879,11 @@
           "filename": "tt-fort-george-authority.html",
           "sha256": "2f1b7b16ea0a29f0aef824763ba66159c68acc4f37d53c2d14a6816ed212ce06",
           "uri": "https://nationaltrust.tt/location/fort-george/"
+        },
+        {
+          "filename": "tt-fort-george-osm-full.xml",
+          "sha256": "749bc07d687732f4ad587edb30b99d6ec485508673c9450a872ba4715e5a8b26",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/574647722/full"
         }
       ]
     },
@@ -4859,23 +4891,23 @@
       "coordinate": {
         "globe": null,
         "method": "authority",
-        "note": "The National Trust’s published marker identifies the Lopinot historic house in its historical complex at Arouca.",
+        "note": "A building-scale representative point for the original Lopinot estate house at the historic complex.",
         "point": [
-          -61.3238382351,
-          10.6916948056275
+          -61.3238498,
+          10.6916726
         ],
         "precision": null,
         "rank": null,
-        "source_uri": "https://nationaltrust.tt/location/lopinot-house/",
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2383470133",
         "statement_id": null
       },
       "independent_review": {
-        "method": "Matched the national trust's original named house and published locator to the separately described historical estate and surviving fabric.",
+        "method": "Matched Trust and tourism history to the named historic mansion and museum feature, about three metres from the independent Trust marker.",
         "reviewed_at": "2026-11-29",
         "reviewer": "Codex independent source audit",
         "status": "approved"
       },
-      "scope_note": "The National Trust’s published marker identifies the Lopinot historic house in its historical complex at Arouca.",
+      "scope_note": "A building-scale representative point for the original Lopinot estate house at the historic complex.",
       "site": {
         "chronology": {
           "default_phase_id": null,
@@ -4886,8 +4918,9 @@
           "status": "insufficient"
         },
         "contributors": [
-          "Tourism Trinidad",
-          "National Trust of Trinidad and Tobago"
+          "National Trust of Trinidad and Tobago",
+          "OpenStreetMap contributors",
+          "Tourism Trinidad"
         ],
         "description": "Lopinot House is associated with the historic La Reconnaissance estate in Trinidad. The National Trust describes the house and the surrounding estate’s cocoa-producing history.",
         "description_zh": "洛皮诺旧宅位于特立尼达岛拉雷科内桑斯庄园旧址。特立尼达和多巴哥国家信托记录了宅邸及周边庄园的可可生产历史。",
@@ -4922,8 +4955,8 @@
         "period_evidence": [],
         "periods": [],
         "repr_point": [
-          -61.3238382351,
-          10.6916948056275
+          -61.3238498,
+          10.6916726
         ],
         "source_kind": "supplement",
         "source_refs": [
@@ -4939,13 +4972,23 @@
           },
           {
             "accessed": "2026-11-29",
-            "excerpt": "The heritage register identifies the historic house and publishes its location in the Lopinot complex.",
+            "excerpt": "The Trust identifies the Lopinot estate house as a surviving part of the historic complex.",
             "id": "auth:tt-public:lopinot-house:tt-lopinot-authority.html",
             "license": null,
             "publisher": "National Trust of Trinidad and Tobago",
             "revision": "Individual representative map marker explicitly published by the authority. SHA-256 06724a0a5d9f34b6cf5b6487afb8a238c76ac00881d715b31363a2a83b68d0fc.",
             "title": "Lopinot House heritage entry and map",
             "uri": "https://nationaltrust.tt/location/lopinot-house/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Representative longitude -61.3238498, latitude 10.6916726.",
+            "id": "auth:tt-public:lopinot-house:tt-lopinot-osm-node.xml",
+            "license": "Open Database License 1.0 (ODbL) · https://www.openstreetmap.org/copyright",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "node 2383470133 v2; changeset 16953988; Original named building node; original response SHA-256 84180a4a6153969e15180fd2f1813d85ad7a9a0cbbcdfcaeb0560eb371ffc89a.",
+            "title": "OpenStreetMap fixed original geographic record",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2383470133"
           }
         ],
         "source_uri": "https://visittrinidad.tt/attractions/lopinot-historical-complex/",
@@ -4964,6 +5007,11 @@
           "filename": "tt-lopinot-authority.html",
           "sha256": "06724a0a5d9f34b6cf5b6487afb8a238c76ac00881d715b31363a2a83b68d0fc",
           "uri": "https://nationaltrust.tt/location/lopinot-house/"
+        },
+        {
+          "filename": "tt-lopinot-osm-node.xml",
+          "sha256": "84180a4a6153969e15180fd2f1813d85ad7a9a0cbbcdfcaeb0560eb371ffc89a",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2383470133"
         }
       ]
     },
