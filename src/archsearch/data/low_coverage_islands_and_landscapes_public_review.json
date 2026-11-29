@@ -1,0 +1,2601 @@
+{
+  "base_count": 5735,
+  "base_ids_sha256": "9461e926b34ac0a0da51f433269579e14ad759712c8bda29f79b5523b335d25d",
+  "base_sites_sha256": "693075ec5a1fc41d46cbe351cee447e4201194967201f24deafc90ea1103e519",
+  "cohort_version": "low-coverage-islands-and-landscapes-public-v1",
+  "corpus_version": "global-v23",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point for the separately named historic mausoleum in Kampong Kota Batu; GERS 7f2e9d7c-2453-4658-a5b5-3e3424ade15f.",
+        "point": [
+          114.96479842,
+          4.88142326
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://overturemapswestus2.blob.core.windows.net/release/2026-11-18.0/theme=places/type=place/part-00013-cd15f818-fe8e-59f7-97e0-52b5e8f6d887-c000.zstd.parquet",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "An independent exact-row check matched the tourism authority's separately named Bolkiah mausoleum to the released Overture point. The separate Kota Batu research-area record covers the broader historic district.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point for the separately named historic mausoleum in Kampong Kota Batu; GERS 7f2e9d7c-2453-4658-a5b5-3e3424ade15f.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity and geographic scope verified against original publications.",
+          "note": "Historical phase remains undetermined.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Brunei Tourism",
+          "Overture Maps Foundation"
+        ],
+        "description": "The riverbank mausoleum in Kota Batu commemorates Sultan Bolkiah and is individually identified by the Brunei tourism authority.",
+        "description_zh": "这座位于哥打峇都河畔的陵寝纪念苏丹博尔基亚，由文莱旅游机构作为独立历史地点介绍。",
+        "details": "The riverbank mausoleum in Kota Batu commemorates Sultan Bolkiah and is individually identified by the Brunei tourism authority.",
+        "geography": {
+          "authority_id": "supplement:auth:bn-public:sultan-bolkiah-mausoleum",
+          "countries": [
+            "BN"
+          ],
+          "note": "Publicly documented source geography in Brunei.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "the Sultan Bolkiah Mausoleum",
+            "id": "auth:bn-public:sultan-bolkiah-mausoleum:bn-bolkiah-site.html",
+            "license": null,
+            "publisher": "Brunei Tourism",
+            "revision": "Snapshot retrieved 2026-11-29; SHA-256 26a8f602165486970e35f6f62f84189d89351f9f8af15ca624e71b2a7943eb7c.",
+            "title": "Sultan Bolkiah Mausoleum",
+            "uri": "https://www.bruneitourism.com/places/sultan-bolkiah-mausoleum/"
+          }
+        },
+        "id": "auth:bn-public:sultan-bolkiah-mausoleum",
+        "location_precision": null,
+        "names": [
+          "文莱苏丹博尔基亚陵",
+          "Mausoleum of Sultan Bolkiah"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          114.96479842,
+          4.88142326
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "the Sultan Bolkiah Mausoleum",
+            "id": "auth:bn-public:sultan-bolkiah-mausoleum:bn-bolkiah-site.html",
+            "license": null,
+            "publisher": "Brunei Tourism",
+            "revision": "Snapshot retrieved 2026-11-29; SHA-256 26a8f602165486970e35f6f62f84189d89351f9f8af15ca624e71b2a7943eb7c.",
+            "title": "Sultan Bolkiah Mausoleum",
+            "uri": "https://www.bruneitourism.com/places/sultan-bolkiah-mausoleum/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Matched the separately named mausoleum point at longitude 114.96479842, latitude 4.88142326.",
+            "id": "auth:bn-public:sultan-bolkiah-mausoleum:bn-bolkiah-overture-exact.json",
+            "license": "CDLA-Permissive-2.0 (https://cdla.dev/permissive-2-0/)",
+            "publisher": "Overture Maps Foundation",
+            "revision": "Places 2026-11-18.0; GERS 7f2e9d7c-2453-4658-a5b5-3e3424ade15f v9, row group 103, ETag 0x8DF4597A8F11824; source attribution: [{\"property\":\"\",\"dataset\":\"meta\",\"license\":\"CDLA-Permissive-2.0\",\"record_id\":\"321963815253203\",\"update_time\":\"2026-11-02T00:00:00.000Z\",\"confidence\":0.5496261715888977,\"between\":null,\"provider\":\"meta\",\"resource\":\"meta\",\"version\":\"2026-11-02\"},{\"property\":\"/properties/confidence\",\"dataset\":\"Overture\",\"license\":\"CDLA-Permissive-2.0\",\"record_id\":null,\"update_time\":\"2026-11-11T15:48:27Z\",\"confidence\":null,\"between\":null,\"provider\":\"overture\",\"resource\":\"confidence_calculation\",\"version\":\"2026-11-11\"}]; SHA-256 0e7227dd03611caff3adf1dcb123373d8b333d740424addda115e689e656125a.",
+            "title": "Frozen same-site Overture point",
+            "uri": "https://overturemapswestus2.blob.core.windows.net/release/2026-11-18.0/theme=places/type=place/part-00013-cd15f818-fe8e-59f7-97e0-52b5e8f6d887-c000.zstd.parquet"
+          }
+        ],
+        "source_uri": "https://www.bruneitourism.com/places/sultan-bolkiah-mausoleum/",
+        "title": "Sultan Bolkiah Mausoleum",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bn-bolkiah-site.html",
+          "sha256": "26a8f602165486970e35f6f62f84189d89351f9f8af15ca624e71b2a7943eb7c",
+          "uri": "https://www.bruneitourism.com/places/sultan-bolkiah-mausoleum/"
+        },
+        {
+          "filename": "bn-bolkiah-overture-exact.json",
+          "sha256": "0e7227dd03611caff3adf1dcb123373d8b333d740424addda115e689e656125a",
+          "uri": "https://overturemapswestus2.blob.core.windows.net/release/2026-11-18.0/theme=places/type=place/part-00013-cd15f818-fe8e-59f7-97e0-52b5e8f6d887-c000.zstd.parquet"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point for the separately named historic mausoleum in Kampong Kota Batu; GERS 439a0442-8238-4c38-b43c-6499371d299b.",
+        "point": [
+          114.96715299866688,
+          4.883626666668841
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://overturemapswestus2.blob.core.windows.net/release/2026-11-18.0/theme=places/type=place/part-00013-cd15f818-fe8e-59f7-97e0-52b5e8f6d887-c000.zstd.parquet",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "An independent exact-row check matched the tourism authority's separately named Sharif Ali mausoleum to the independently named Overture entity and its released point.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point for the separately named historic mausoleum in Kampong Kota Batu; GERS 439a0442-8238-4c38-b43c-6499371d299b.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity and geographic scope verified against original publications.",
+          "note": "Historical phase remains undetermined.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Brunei Tourism",
+          "Overture Maps Foundation"
+        ],
+        "description": "The separately named historical mausoleum near Kota Batu commemorates Brunei’s third Sultan, Sharif Ali.",
+        "description_zh": "位于哥打峇都附近的这座历史陵寝纪念文莱第三代苏丹谢里夫·阿里，具有独立的名称和地点。",
+        "details": "The separately named historical mausoleum near Kota Batu commemorates Brunei’s third Sultan, Sharif Ali.",
+        "geography": {
+          "authority_id": "supplement:auth:bn-public:sultan-sharif-ali-mausoleum",
+          "countries": [
+            "BN"
+          ],
+          "note": "Publicly documented source geography in Brunei.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "the Sultan Sharif Ali Mausoleum commemorates the life of Brunei’s third Sultan",
+            "id": "auth:bn-public:sultan-sharif-ali-mausoleum:bn-sharif-site.html",
+            "license": null,
+            "publisher": "Brunei Tourism",
+            "revision": "Snapshot retrieved 2026-11-29; SHA-256 7c27dd168c0853607155a969c0a67a53adb9cfa3bfe8a65d8ecf1866289cdca0.",
+            "title": "Sultan Sharif Ali Mausoleum",
+            "uri": "https://www.bruneitourism.com/places/sultan-sharif-ali-mausoleum/"
+          }
+        },
+        "id": "auth:bn-public:sultan-sharif-ali-mausoleum",
+        "location_precision": null,
+        "names": [
+          "文莱苏丹谢里夫阿里陵",
+          "Makam Sultam Sharif Ali"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          114.96715299866688,
+          4.883626666668841
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "the Sultan Sharif Ali Mausoleum commemorates the life of Brunei’s third Sultan",
+            "id": "auth:bn-public:sultan-sharif-ali-mausoleum:bn-sharif-site.html",
+            "license": null,
+            "publisher": "Brunei Tourism",
+            "revision": "Snapshot retrieved 2026-11-29; SHA-256 7c27dd168c0853607155a969c0a67a53adb9cfa3bfe8a65d8ecf1866289cdca0.",
+            "title": "Sultan Sharif Ali Mausoleum",
+            "uri": "https://www.bruneitourism.com/places/sultan-sharif-ali-mausoleum/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Matched the separately named mausoleum point at longitude 114.96715299866688, latitude 4.883626666668841.",
+            "id": "auth:bn-public:sultan-sharif-ali-mausoleum:bn-sharif-overture-exact.json",
+            "license": "CDLA-Permissive-2.0 (https://cdla.dev/permissive-2-0/)",
+            "publisher": "Overture Maps Foundation",
+            "revision": "Places 2026-11-18.0; GERS 439a0442-8238-4c38-b43c-6499371d299b v11, row group 103, ETag 0x8DF4597A8F11824; source attribution: [{\"property\":\"\",\"dataset\":\"meta\",\"license\":\"CDLA-Permissive-2.0\",\"record_id\":\"320009572153050\",\"update_time\":\"2026-11-02T00:00:00.000Z\",\"confidence\":0.6766319274902344,\"between\":null,\"provider\":\"meta\",\"resource\":\"meta\",\"version\":\"2026-11-02\"},{\"property\":\"/properties/confidence\",\"dataset\":\"Overture\",\"license\":\"CDLA-Permissive-2.0\",\"record_id\":null,\"update_time\":\"2026-11-11T15:48:27Z\",\"confidence\":null,\"between\":null,\"provider\":\"overture\",\"resource\":\"confidence_calculation\",\"version\":\"2026-11-11\"}]; SHA-256 76843ff40259effd11a9d600904cdc7e8f2f9db46a8a064c5ad5c39274134c2b.",
+            "title": "Frozen same-site Overture point",
+            "uri": "https://overturemapswestus2.blob.core.windows.net/release/2026-11-18.0/theme=places/type=place/part-00013-cd15f818-fe8e-59f7-97e0-52b5e8f6d887-c000.zstd.parquet"
+          }
+        ],
+        "source_uri": "https://www.bruneitourism.com/places/sultan-sharif-ali-mausoleum/",
+        "title": "Sultan Sharif Ali Mausoleum",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bn-sharif-site.html",
+          "sha256": "7c27dd168c0853607155a969c0a67a53adb9cfa3bfe8a65d8ecf1866289cdca0",
+          "uri": "https://www.bruneitourism.com/places/sultan-sharif-ali-mausoleum/"
+        },
+        {
+          "filename": "bn-sharif-overture-exact.json",
+          "sha256": "76843ff40259effd11a9d600904cdc7e8f2f9db46a8a064c5ad5c39274134c2b",
+          "uri": "https://overturemapswestus2.blob.core.windows.net/release/2026-11-18.0/theme=places/type=place/part-00013-cd15f818-fe8e-59f7-97e0-52b5e8f6d887-c000.zstd.parquet"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": "http://www.wikidata.org/entity/Q2",
+        "method": "wikidata",
+        "note": "Two active Earth coordinates refer to the town. The selected coordinate agrees with the separately named GeoNames town record 237379 within about 11 metres.",
+        "point": [
+          20.647222222222,
+          8.4108333333333
+        ],
+        "precision": 0.00027777777777778,
+        "rank": "normal",
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q612713.json",
+        "statement_id": "Q612713$58BA3A34-553B-46F3-BE8D-7570BD6FC075"
+      },
+      "independent_review": {
+        "method": "Matched the Central African Republic's tentative heritage submission for the historic town, palace and surroundings with the referenced same-town public claim and GeoNames corroboration.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Ndélé is a historic town associated with Sultan Sénoussi. The Central African Republic’s heritage submission lists the town together with the fortified palace and surrounding cultural remains. The point represents the town.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Central African Republic State Party / UNESCO World Heritage Centre",
+          "Wikidata contributors"
+        ],
+        "description": "Ndélé is a historic town associated with Sultan Sénoussi. The Central African Republic’s heritage submission lists the town together with the fortified palace and surrounding cultural remains. The point represents the town.",
+        "description_zh": "恩代莱是与塞努西苏丹有关的历史城镇。中非共和国将城镇、设防宫殿和周边遗存一同列入申报资料。代表点对应城镇范围。",
+        "details": "恩代莱是与塞努西苏丹有关的历史城镇。中非共和国将城镇、设防宫殿和周边遗存一同列入申报资料。代表点对应城镇范围。",
+        "geography": {
+          "authority_id": "supplement:auth:cf-public:Q612713",
+          "countries": [
+            "CF"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The official submission includes the town of Ndélé as one part of the historic landscape.",
+            "id": "auth:cf-public:Q612713:cf-ndele-unesco.html",
+            "license": null,
+            "publisher": "Central African Republic State Party / UNESCO World Heritage Centre",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 38bbf799aaaa7ec75bee636c74eb1f6dd312fd636caac04a1107f3bc780a893f.",
+            "title": "Le Tata du Sultan Sénoussi, les grottes de Kaga-Kpoungouvou, la ville de Ndélé",
+            "uri": "https://whc.unesco.org/en/tentativelists/4004/"
+          }
+        },
+        "id": "auth:cf-public:Q612713",
+        "location_precision": null,
+        "names": [
+          "Ndélé",
+          "N'Délé",
+          "Ville historique de Ndélé",
+          "恩代莱历史城镇"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          20.647222222222,
+          8.4108333333333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The official submission includes the town of Ndélé as one part of the historic landscape.",
+            "id": "auth:cf-public:Q612713:cf-ndele-unesco.html",
+            "license": null,
+            "publisher": "Central African Republic State Party / UNESCO World Heritage Centre",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 38bbf799aaaa7ec75bee636c74eb1f6dd312fd636caac04a1107f3bc780a893f.",
+            "title": "Le Tata du Sultan Sénoussi, les grottes de Kaga-Kpoungouvou, la ville de Ndélé",
+            "uri": "https://whc.unesco.org/en/tentativelists/4004/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Longitude 20.647222222222, latitude 8.4108333333333.",
+            "id": "wikidata:Q612713:P625",
+            "license": "CC0-1.0",
+            "publisher": "Wikidata contributors",
+            "revision": "Entity revision 2541561024, statement Q612713$58BA3A34-553B-46F3-BE8D-7570BD6FC075; SHA-256 948a3c98e49ff8e923aef5afd27814b40cd4fd50ff110359bb292efb2e5f3ee5.",
+            "title": "Q612713 Earth coordinate statement",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q612713.json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/4004/",
+        "title": "Historic town of Ndélé",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cf-ndele-town-geonames.rdf",
+          "sha256": "82963f1a702eee743028c63706a64997e799b28977e448eabe3f0c3b6f437ca2",
+          "uri": "https://sws.geonames.org/237379/about.rdf"
+        },
+        {
+          "filename": "cf-ndele-town-wd.json",
+          "sha256": "948a3c98e49ff8e923aef5afd27814b40cd4fd50ff110359bb292efb2e5f3ee5",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q612713.json"
+        },
+        {
+          "filename": "cf-ndele-unesco.html",
+          "sha256": "38bbf799aaaa7ec75bee636c74eb1f6dd312fd636caac04a1107f3bc780a893f",
+          "uri": "https://whc.unesco.org/en/tentativelists/4004/"
+        },
+        {
+          "filename": "wikidata-license.html",
+          "sha256": "306fa770f120129508989b8fe510c4812b73ba7002cc65e19da4f8e68655bbd2",
+          "uri": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The mapped representative location is the interior centroid of the mosque footprint in the named precinct. The record covers that heritage worship building only.",
+        "point": [
+          105.6719674,
+          -10.4278284
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/355226580/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Compared Australia's official heritage listing and local records for the named mosque component with the mapped building footprint.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The mapped representative location is the interior centroid of the mosque footprint in the named precinct. The record covers that heritage worship building only.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Australian Heritage Database, Commonwealth of Australia",
+          "Shire of Christmas Island",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Malay Kampong mosque in Flying Fish Cove is a historic community building identified in the Australian Commonwealth Heritage List. The heritage documentation describes it as a distinct structure in the Malay Kampong Group.",
+        "description_zh": "飞鱼湾的马来甘榜清真寺是一座历史社区建筑，列入澳大利亚联邦遗产名录。文保记录将其列为马来甘榜组群中的独立建筑。",
+        "details": "飞鱼湾的马来甘榜清真寺是一座历史社区建筑，列入澳大利亚联邦遗产名录。文保记录将其列为马来甘榜组群中的独立建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:cx-public:christmas-island-malay-kampong-mosque",
+          "countries": [
+            "CX"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The government listing names the mosque separately and documents its heritage fabric and location in Flying Fish Cove.",
+            "id": "auth:cx-public:christmas-island-malay-kampong-mosque:cx-malay-ahdb-native.html",
+            "license": null,
+            "publisher": "Australian Heritage Database, Commonwealth of Australia",
+            "revision": "Commonwealth Heritage List place ID 105402; Description and Location sections Original SHA-256 2c9f748fb48fde91341d35bd881e098a9d323e1a1c5ae18708475bcae357b742.",
+            "title": "Malay Kampong Group, Christmas Island",
+            "uri": "https://environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105402"
+          }
+        },
+        "id": "auth:cx-public:christmas-island-malay-kampong-mosque",
+        "location_precision": null,
+        "names": [
+          "Malay Kampong Historic Mosque, Christmas Island",
+          "Christmas Island Mosque",
+          "Flying Fish Cove Malay Mosque",
+          "圣诞岛马来甘榜历史清真寺"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          105.6719674,
+          -10.4278284
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government listing names the mosque separately and documents its heritage fabric and location in Flying Fish Cove.",
+            "id": "auth:cx-public:christmas-island-malay-kampong-mosque:cx-malay-ahdb-native.html",
+            "license": null,
+            "publisher": "Australian Heritage Database, Commonwealth of Australia",
+            "revision": "Commonwealth Heritage List place ID 105402; Description and Location sections Original SHA-256 2c9f748fb48fde91341d35bd881e098a9d323e1a1c5ae18708475bcae357b742.",
+            "title": "Malay Kampong Group, Christmas Island",
+            "uri": "https://environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105402"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The Shire identifies Malay Kampong as a distinct heritage precinct.",
+            "id": "auth:cx-public:christmas-island-malay-kampong-mosque:cx-local-heritage.html",
+            "license": null,
+            "publisher": "Shire of Christmas Island",
+            "revision": "Shire public heritage precinct descriptions Original SHA-256 1a3758e6b4e786e05bbdaf0a357a6174f4c0228eae581f2c70fa3424daff0942.",
+            "title": "Heritage Protection",
+            "uri": "https://www.shire.gov.cx/heritage-protection"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The archived footprint provides a centroid inside the polygonic building outline.",
+            "id": "auth:cx-public:christmas-island-malay-kampong-mosque:cx-malay-mosque-way-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Archived geometry of way 355226580 v4 with published vertex versions Original SHA-256 c66c46e638990c8676427ea4e4e807ea05dcf09eab0d4a6e58b21ba5c98b2d66.",
+            "title": "OpenStreetMap Malay Kampong Mosque building footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/355226580/full"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The building is specifically tagged as a mosque within the named official precinct.",
+            "id": "auth:cx-public:christmas-island-malay-kampong-mosque:cx-malay-mosque-way-v4.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Fixed footprint 355226580 version 4 Original SHA-256 41e2d23e26e7f36f604773e23e32a24b54348a7042922987c6aef181a80ded57.",
+            "title": "OpenStreetMap Malay Kampong mosque footprint version 4",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/355226580/4"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The OpenStreetMap source database uses ODbL and credits OpenStreetMap contributors.",
+            "id": "auth:cx-public:christmas-island-malay-kampong-mosque:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105402",
+        "title": "Malay Kampong Historic Mosque, Christmas Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cx-malay-ahdb-native.html",
+          "sha256": "2c9f748fb48fde91341d35bd881e098a9d323e1a1c5ae18708475bcae357b742",
+          "uri": "https://environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105402"
+        },
+        {
+          "filename": "cx-local-heritage.html",
+          "sha256": "1a3758e6b4e786e05bbdaf0a357a6174f4c0228eae581f2c70fa3424daff0942",
+          "uri": "https://www.shire.gov.cx/heritage-protection"
+        },
+        {
+          "filename": "cx-malay-mosque-way-full.xml",
+          "sha256": "c66c46e638990c8676427ea4e4e807ea05dcf09eab0d4a6e58b21ba5c98b2d66",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/355226580/full"
+        },
+        {
+          "filename": "cx-malay-mosque-way-v4.xml",
+          "sha256": "41e2d23e26e7f36f604773e23e32a24b54348a7042922987c6aef181a80ded57",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/355226580/4"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The interior centroid represents the whole publicly managed historic park as a group of old structures.",
+        "point": [
+          177.2665103,
+          -17.894191
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1135852851/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the National Trust of Fiji site and brochure for the surviving gun emplacements and named historic park, then compared the OSM area-centre point with the published site layout.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The interior centroid represents the whole publicly managed historic park as a group of old structures.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Trust of Fiji",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The National Trust of Fiji preserves the former Momi coastal battery as a historic park. The remains of the World War II defensive complex include original structures and emplacements across the hilltop.",
+        "description_zh": "斐济国家信托基金将莫米湾旧海岸炮台保护为历史公园。山顶保留着二战时期这组防御工事的建筑和炮位遗迹。",
+        "details": "斐济国家信托基金将莫米湾旧海岸炮台保护为历史公园。山顶保留着二战时期这组防御工事的建筑和炮位遗迹。",
+        "geography": {
+          "authority_id": "supplement:auth:fj-public:momi-bay-battery-historic-park",
+          "countries": [
+            "FJ"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The site's public caretaker identifies the historic former coastal battery and interprets the remains in situ.",
+            "id": "auth:fj-public:momi-bay-battery-historic-park:fj-momi-nt.html",
+            "license": null,
+            "publisher": "National Trust of Fiji",
+            "revision": "National Trust heritage site entry Original SHA-256 970151ca70fc82cc5240ca2da36e562eef4b4a7bdff3beaae954d9696ee5d063.",
+            "title": "Momi Battery Historic Park",
+            "uri": "https://nationaltrust.org.fj/momi_battery/"
+          }
+        },
+        "id": "auth:fj-public:momi-bay-battery-historic-park",
+        "location_precision": null,
+        "names": [
+          "Momi Bay Battery Historic Park",
+          "Momi Battery",
+          "Momi Bay Battery Historical Park",
+          "莫米湾炮台历史公园"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          177.2665103,
+          -17.894191
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The site's public caretaker identifies the historic former coastal battery and interprets the remains in situ.",
+            "id": "auth:fj-public:momi-bay-battery-historic-park:fj-momi-nt.html",
+            "license": null,
+            "publisher": "National Trust of Fiji",
+            "revision": "National Trust heritage site entry Original SHA-256 970151ca70fc82cc5240ca2da36e562eef4b4a7bdff3beaae954d9696ee5d063.",
+            "title": "Momi Battery Historic Park",
+            "uri": "https://nationaltrust.org.fj/momi_battery/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The caretaker interprets the site plan as a group of historical remains.",
+            "id": "auth:fj-public:momi-bay-battery-historic-park:fj-momi-nt-brochure.pdf",
+            "license": null,
+            "publisher": "National Trust of Fiji",
+            "revision": "Public heritage interpretation brochure Original SHA-256 b22a57b89c4fd60b48a8baabe46ee096a64b6f493918aba245fa764e7d98a693.",
+            "title": "Momi Battery Historical Site interpretation brochure",
+            "uri": "https://nationaltrust.org.fj/wp-content/uploads/2020/10/Momi-Site-Brochure.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The named historic park boundary provides the interior representative centroid for the group of remains.",
+            "id": "auth:fj-public:momi-bay-battery-historic-park:fj-momi-osm-way-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Version 1, archived original way 1135852851 and node members Original SHA-256 23111d0f4303805948fbac2cd10148ce920c9a033137134c1e1fca7c573a324d.",
+            "title": "OpenStreetMap Momi Bay Battery Historical Park grounds",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1135852851/full"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The fixed polygon names the Momi Bay Battery Historical Park.",
+            "id": "auth:fj-public:momi-bay-battery-historic-park:fj-momi-osm-way-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Fixed polygon 1135852851 version 1 Original SHA-256 808a3ff90b3bfd1006f98f54aa034707c8e927eba9983ee7df3c0ef796481876.",
+            "title": "OpenStreetMap historic park polygon version 1",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1135852851/1"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The OpenStreetMap source database uses ODbL and credits OpenStreetMap contributors.",
+            "id": "auth:fj-public:momi-bay-battery-historic-park:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://nationaltrust.org.fj/momi_battery/",
+        "title": "Momi Bay Battery Historic Park",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fj-momi-nt.html",
+          "sha256": "970151ca70fc82cc5240ca2da36e562eef4b4a7bdff3beaae954d9696ee5d063",
+          "uri": "https://nationaltrust.org.fj/momi_battery/"
+        },
+        {
+          "filename": "fj-momi-nt-brochure.pdf",
+          "sha256": "b22a57b89c4fd60b48a8baabe46ee096a64b6f493918aba245fa764e7d98a693",
+          "uri": "https://nationaltrust.org.fj/wp-content/uploads/2020/10/Momi-Site-Brochure.pdf"
+        },
+        {
+          "filename": "fj-momi-osm-way-full.xml",
+          "sha256": "23111d0f4303805948fbac2cd10148ce920c9a033137134c1e1fca7c573a324d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1135852851/full"
+        },
+        {
+          "filename": "fj-momi-osm-way-v1.xml",
+          "sha256": "808a3ff90b3bfd1006f98f54aa034707c8e927eba9983ee7df3c0ef796481876",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1135852851/1"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": "http://www.wikidata.org/entity/Q2",
+        "method": "wikidata",
+        "note": "The point identifies Elobey Chico Island at island scale, distinct from larger Elobey Grande.",
+        "point": [
+          9.5175,
+          1.0002777777778
+        ],
+        "precision": 0.00027777777777778,
+        "rank": "normal",
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q1333176.json",
+        "statement_id": "q1333176$E47AA148-00B3-44B7-BFC5-2802E3EF2C22"
+      },
+      "independent_review": {
+        "method": "Compared published field observations and state-archive context for the separate named Elobey Chico historic island landscape, then corroborated its public island-scale point.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The small island of Elobey Chico contains documented remains of a former colonial settlement. A field archaeologist describes the surviving structures. The representative point identifies the whole island.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Alfredo González-Ruibal, archaeological field team",
+          "Spanish Navy, Revista General de Marina",
+          "Wikidata contributors"
+        ],
+        "description": "The small island of Elobey Chico contains documented remains of a former colonial settlement. A field archaeologist describes the surviving structures. The representative point identifies the whole island.",
+        "description_zh": "小埃洛贝岛保存着有文献记录的殖民时期聚落遗迹。田野考古学者记录了留存建筑。代表点对应整座岛。",
+        "details": "小埃洛贝岛保存着有文献记录的殖民时期聚落遗迹。田野考古学者记录了留存建筑。代表点对应整座岛。",
+        "geography": {
+          "authority_id": "supplement:auth:gq-public:Q1333176",
+          "countries": [
+            "GQ"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The firsthand fieldwork report describes and illustrates remains of Elobey Chico’s former settlement.",
+            "id": "auth:gq-public:Q1333176:gq-elobey-chico-archaeologist-fieldwork.html",
+            "license": null,
+            "publisher": "Alfredo González-Ruibal, archaeological field team",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 23eed63efe08ecd1462fc167a8d4e5a126915046c5e7169f05b6ba2d5f0ca789.",
+            "title": "Las ruinas de un imperio",
+            "uri": "http://guerraenlauniversidad.blogspot.com/2011/02/las-ruinas-de-un-imperio.html"
+          }
+        },
+        "id": "auth:gq-public:Q1333176",
+        "location_precision": null,
+        "names": [
+          "Elobey Chico",
+          "Isla de Elobey Chico",
+          "Little Elobey",
+          "小埃洛贝岛历史聚落景观"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.5175,
+          1.0002777777778
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The firsthand fieldwork report describes and illustrates remains of Elobey Chico’s former settlement.",
+            "id": "auth:gq-public:Q1333176:gq-elobey-chico-archaeologist-fieldwork.html",
+            "license": null,
+            "publisher": "Alfredo González-Ruibal, archaeological field team",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 23eed63efe08ecd1462fc167a8d4e5a126915046c5e7169f05b6ba2d5f0ca789.",
+            "title": "Las ruinas de un imperio",
+            "uri": "http://guerraenlauniversidad.blogspot.com/2011/02/las-ruinas-de-un-imperio.html"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The historical account distinguishes Elobey Chico as a named location in the colonial period.",
+            "id": "auth:gq-public:Q1333176:gq-elobey-chico-state-archive.pdf",
+            "license": null,
+            "publisher": "Spanish Navy, Revista General de Marina",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 ac956a322d7779605bbf386af63df2447411c915c28f3db9c4ca2d9d7fc63325.",
+            "title": "Presencia y esfuerzo: la Infantería de Marina en Guinea Ecuatorial",
+            "uri": "https://armada.defensa.gob.es/archivo/rgm/2012/11/cap02.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Longitude 9.5175, latitude 1.0002777777778.",
+            "id": "wikidata:Q1333176:P625",
+            "license": "CC0-1.0",
+            "publisher": "Wikidata contributors",
+            "revision": "Entity revision 2275397940, statement q1333176$E47AA148-00B3-44B7-BFC5-2802E3EF2C22; SHA-256 79811c288d84c5fce4dc7209557146f33e578a92754a0ae7b2f30a664487a52b.",
+            "title": "Q1333176 Earth coordinate statement",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q1333176.json"
+          }
+        ],
+        "source_uri": "http://guerraenlauniversidad.blogspot.com/2011/02/las-ruinas-de-un-imperio.html",
+        "title": "Elobey Chico historic settlement landscape",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gq-elobey-chico-archaeologist-fieldwork.html",
+          "sha256": "23eed63efe08ecd1462fc167a8d4e5a126915046c5e7169f05b6ba2d5f0ca789",
+          "uri": "http://guerraenlauniversidad.blogspot.com/2011/02/las-ruinas-de-un-imperio.html"
+        },
+        {
+          "filename": "gq-elobey-chico-state-archive.pdf",
+          "sha256": "ac956a322d7779605bbf386af63df2447411c915c28f3db9c4ca2d9d7fc63325",
+          "uri": "https://armada.defensa.gob.es/archivo/rgm/2012/11/cap02.pdf"
+        },
+        {
+          "filename": "gq-elobey-chico-wd.json",
+          "sha256": "79811c288d84c5fce4dc7209557146f33e578a92754a0ae7b2f30a664487a52b",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q1333176.json"
+        },
+        {
+          "filename": "wikidata-license.html",
+          "sha256": "306fa770f120129508989b8fe510c4812b73ba7002cc65e19da4f8e68655bbd2",
+          "uri": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": "http://www.wikidata.org/entity/Q2",
+        "method": "wikidata",
+        "note": "The public island-scale point provides no locations for individual excavations or burials.",
+        "point": [
+          9.3333333333333,
+          0.91666666666667
+        ],
+        "precision": 0.016666666666667,
+        "rank": "normal",
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q749561.json",
+        "statement_id": "q749561$08B30595-0D6B-4BD7-A879-2CDDC9D3F324"
+      },
+      "independent_review": {
+        "method": "Compared original CSIC archaeological field documentation with the public coordinate for the named island; retained an island-scale geographic representative point.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Archaeological investigations document Iron Age remains on Corisco Island. The named island is the representative point's scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the history and scope of the named place in the original public sources.",
+          "note": "The location supplement retains historical context without assigning a formal phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Spanish National Research Council (CSIC), González-Ruibal et al.",
+          "Wikidata contributors"
+        ],
+        "description": "Archaeological investigations document Iron Age remains on Corisco Island. The named island is the representative point's scale.",
+        "description_zh": "考古调查记录了科里斯科岛的铁器时代遗存。代表点对应整座岛。",
+        "details": "考古调查记录了科里斯科岛的铁器时代遗存。代表点对应整座岛。",
+        "geography": {
+          "authority_id": "supplement:auth:gq-public:Q749561",
+          "countries": [
+            "GQ"
+          ],
+          "note": "Source-declared geography and a documented public representative point.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The fieldwork repository documents the Iron Age evidence and research campaign on Corisco Island.",
+            "id": "auth:gq-public:Q749561:gq-corisco-csic-fieldwork.html",
+            "license": null,
+            "publisher": "Spanish National Research Council (CSIC), González-Ruibal et al.",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 d957ba87e2ea29d71da66ff16086890773af53cff6e918e20672f122de853e68.",
+            "title": "Excavaciones arqueológicas en la isla de Corisco: Campaña de 2012",
+            "uri": "https://digital.csic.es/handle/10261/79077?locale=en"
+          }
+        },
+        "id": "auth:gq-public:Q749561",
+        "location_precision": null,
+        "names": [
+          "Corisco Island",
+          "Isla de Corisco",
+          "科里斯科岛考古景观"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.3333333333333,
+          0.91666666666667
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The fieldwork repository documents the Iron Age evidence and research campaign on Corisco Island.",
+            "id": "auth:gq-public:Q749561:gq-corisco-csic-fieldwork.html",
+            "license": null,
+            "publisher": "Spanish National Research Council (CSIC), González-Ruibal et al.",
+            "revision": "Frozen original retrieved 2026-11-29; SHA-256 d957ba87e2ea29d71da66ff16086890773af53cff6e918e20672f122de853e68.",
+            "title": "Excavaciones arqueológicas en la isla de Corisco: Campaña de 2012",
+            "uri": "https://digital.csic.es/handle/10261/79077?locale=en"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Longitude 9.3333333333333, latitude 0.91666666666667.",
+            "id": "wikidata:Q749561:P625",
+            "license": "CC0-1.0",
+            "publisher": "Wikidata contributors",
+            "revision": "Entity revision 2515706111, statement q749561$08B30595-0D6B-4BD7-A879-2CDDC9D3F324; SHA-256 51cace77556030a911b95a8137add767a44813f99e48bfac92075a4d1837871f.",
+            "title": "Q749561 Earth coordinate statement",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q749561.json"
+          }
+        ],
+        "source_uri": "https://digital.csic.es/handle/10261/79077?locale=en",
+        "title": "Corisco Island archaeological landscape",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gq-corisco-csic-fieldwork.html",
+          "sha256": "d957ba87e2ea29d71da66ff16086890773af53cff6e918e20672f122de853e68",
+          "uri": "https://digital.csic.es/handle/10261/79077?locale=en"
+        },
+        {
+          "filename": "gq-corisco-wd.json",
+          "sha256": "51cace77556030a911b95a8137add767a44813f99e48bfac92075a4d1837871f",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q749561.json"
+        },
+        {
+          "filename": "wikidata-license.html",
+          "sha256": "306fa770f120129508989b8fe510c4812b73ba7002cc65e19da4f8e68655bbd2",
+          "uri": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The named Binoinano settlement-area point represents the documented historic mission site in its village. The survey supports this location at village scale and does not establish the original building footprint.",
+        "point": [
+          173.91622,
+          0.40868
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/2110239/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the Tourism Division's field survey entry for Binoinano's early Catholic church and missionary house to GeoNames' named Binoinano locality. Retained the locality scale.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The named Binoinano settlement-area point represents the documented historic mission site in its village. The survey supports this location at village scale and does not establish the original building footprint.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kiribati Ministry of Information, Communications, Transport and Tourism Development, Tourism Division",
+          "GeoNames contributors"
+        ],
+        "description": "Kiribati’s Tourism Division identifies Binoinano as the site of Abemama’s first Catholic church and Missionaries of the Sacred Heart house. Its 2017 field survey recorded the site as a historical attraction requiring preservation.",
+        "description_zh": "基里巴斯旅游部门确认，比诺伊纳诺是阿贝马马岛第一座天主教堂及圣心会传教住所所在地。2017年的现场调查将其记录为需要保护的历史地点。",
+        "details": "基里巴斯旅游部门确认，比诺伊纳诺是阿贝马马岛第一座天主教堂及圣心会传教住所所在地。2017年的现场调查将其记录为需要保护的历史地点。",
+        "geography": {
+          "authority_id": "supplement:auth:ki-public:binoinano-early-catholic-mission-area",
+          "countries": [
+            "KI"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The field survey identifies the first Catholic church and MSC missionary house on Abemama at Binoinano.",
+            "id": "auth:ki-public:binoinano-early-catholic-mission-area:ki-abemama-mcttd.pdf",
+            "license": null,
+            "publisher": "Kiribati Ministry of Information, Communications, Transport and Tourism Development, Tourism Division",
+            "revision": "George Kum Kee Jr., 26 October to 7 November 2017; Tour Activities table, MSC Church row Original SHA-256 51b7691f50e42bf57698fcbecc32d18db87709603322b08842b0b91b993d46c0.",
+            "title": "Abemama Island Tourism Scoping Survey",
+            "uri": "https://www.adaptation-undp.org/sites/default/files/resources/kiribati_survey_report_abemama_island_tourism_scoping_by_tourism_division_ministry_of_information_communications_transport_tourism_development_mcttd_oct_to_nov_2017-compressed.pdf"
+          }
+        },
+        "id": "auth:ki-public:binoinano-early-catholic-mission-area",
+        "location_precision": null,
+        "names": [
+          "Binoinano Early Catholic Mission Site Area",
+          "Abemama First Catholic Mission",
+          "MSC Church Binoinano",
+          "比诺伊纳诺早期天主教传教旧址区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          173.91622,
+          0.40868
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The field survey identifies the first Catholic church and MSC missionary house on Abemama at Binoinano.",
+            "id": "auth:ki-public:binoinano-early-catholic-mission-area:ki-abemama-mcttd.pdf",
+            "license": null,
+            "publisher": "Kiribati Ministry of Information, Communications, Transport and Tourism Development, Tourism Division",
+            "revision": "George Kum Kee Jr., 26 October to 7 November 2017; Tour Activities table, MSC Church row Original SHA-256 51b7691f50e42bf57698fcbecc32d18db87709603322b08842b0b91b993d46c0.",
+            "title": "Abemama Island Tourism Scoping Survey",
+            "uri": "https://www.adaptation-undp.org/sites/default/files/resources/kiribati_survey_report_abemama_island_tourism_scoping_by_tourism_division_ministry_of_information_communications_transport_tourism_development_mcttd_oct_to_nov_2017-compressed.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "GeoNames publishes a WGS84 representative settlement-area point under CC BY 4.0.",
+            "id": "auth:ki-public:binoinano-early-catholic-mission-area:ki-binoinano-gn.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames contributors",
+            "revision": "GeoNames RDF record 2110239, P.PPLX Original SHA-256 757e341f75b90625657fd0ae7ba3db06263b2e90389766e4f79c7d4931dec3b7.",
+            "title": "GeoNames 2110239 — Binoinano",
+            "uri": "https://sws.geonames.org/2110239/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.adaptation-undp.org/sites/default/files/resources/kiribati_survey_report_abemama_island_tourism_scoping_by_tourism_division_ministry_of_information_communications_transport_tourism_development_mcttd_oct_to_nov_2017-compressed.pdf",
+        "title": "Binoinano Early Catholic Mission Site Area",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ki-abemama-mcttd.pdf",
+          "sha256": "51b7691f50e42bf57698fcbecc32d18db87709603322b08842b0b91b993d46c0",
+          "uri": "https://www.adaptation-undp.org/sites/default/files/resources/kiribati_survey_report_abemama_island_tourism_scoping_by_tourism_division_ministry_of_information_communications_transport_tourism_development_mcttd_oct_to_nov_2017-compressed.pdf"
+        },
+        {
+          "filename": "ki-binoinano-gn.rdf",
+          "sha256": "757e341f75b90625657fd0ae7ba3db06263b2e90389766e4f79c7d4931dec3b7",
+          "uri": "https://sws.geonames.org/2110239/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The public college marker anchors the wider historic military area at the documented Morne Fortuné campus. The campus incorporates repurposed military buildings and stands close to the historic Powder Magazine.",
+        "point": [
+          -60.99698989,
+          13.99923032
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://overturemapswestus2.blob.core.windows.net/release/2026-11-18.0/theme=places/type=place/part-00005-e25dbd2b-28db-5594-82f8-cca5c9f74641-c000.zstd.parquet",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the national trust description and the school's identification of the former barracks precinct. Checked the licensed original Overture campus row and kept a military-area representative point.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The public college marker anchors the wider historic military area at the documented Morne Fortuné campus. The campus incorporates repurposed military buildings and stands close to the historic Powder Magazine.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity and public representative point evaluated.",
+          "note": "This point and source update adds no historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saint Lucia National Trust",
+          "Sir Arthur Lewis Community College",
+          "Overture Maps Foundation",
+          "CDLA project, The Linux Foundation",
+          "Overture Maps Foundation; data from Meta"
+        ],
+        "description": "Morne Fortuné was a fortified hill above Castries and a contested site during French and British colonial rule. The Saint Lucia National Trust documents surviving military buildings, including the Powder Magazine and structures reused for education.",
+        "description_zh": "莫恩福蒂内是卡斯特里上方设有防御工事的山地，曾在法国与英国殖民统治时期多次易手。圣卢西亚国家信托记录了火药库及后来改作教育用途的历史军事建筑。",
+        "details": "Morne Fortuné was a fortified hill above Castries and a contested site during French and British colonial rule. The Saint Lucia National Trust documents surviving military buildings, including the Powder Magazine and structures reused for education.",
+        "geography": {
+          "authority_id": "supplement:auth:lc-public:morne-fortune-military-area",
+          "countries": [
+            "LC"
+          ],
+          "note": "Present-day source area used to group the heritage record.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The trust identifies the historic military area, colonial buildings reused by the college, and the Powder Magazine.",
+            "id": "auth:lc-public:morne-fortune-military-area:lc-morne.html",
+            "license": null,
+            "publisher": "Saint Lucia National Trust",
+            "revision": "Public source snapshot. SHA-256 aef40dee411117853489037a608e984f3ec342ba4ed0f3dc8fe4f0c382606163.",
+            "title": "Morne Fortuné",
+            "uri": "https://saintlucianationaltrust.com/trust-sites/morne-fortune/"
+          }
+        },
+        "id": "auth:lc-public:morne-fortune-military-area",
+        "location_precision": null,
+        "names": [
+          "Morne Fortuné",
+          "Fort Charlotte, Saint Lucia",
+          "卡斯特里莫恩福蒂内历史军事区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -60.99698989,
+          13.99923032
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The trust identifies the historic military area, colonial buildings reused by the college, and the Powder Magazine.",
+            "id": "auth:lc-public:morne-fortune-military-area:lc-morne.html",
+            "license": null,
+            "publisher": "Saint Lucia National Trust",
+            "revision": "Public source snapshot. SHA-256 aef40dee411117853489037a608e984f3ec342ba4ed0f3dc8fe4f0c382606163.",
+            "title": "Morne Fortuné",
+            "uri": "https://saintlucianationaltrust.com/trust-sites/morne-fortune/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The institution describes the adaptation of historic Morne Fortune buildings and land for education.",
+            "id": "auth:lc-public:morne-fortune-military-area:lc-salcc-about.html",
+            "license": null,
+            "publisher": "Sir Arthur Lewis Community College",
+            "revision": "Public source snapshot. SHA-256 927ab60978bd6fa64fc595151672d3b4a03cb707417e4952754931fcdf372f61.",
+            "title": "About Sir Arthur Lewis Community College",
+            "uri": "https://salcc.edu.lc/about/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The source documents places attribution and identifies the data provider.",
+            "id": "auth:lc-public:morne-fortune-military-area:overture-attribution.html",
+            "license": null,
+            "publisher": "Overture Maps Foundation",
+            "revision": "Public source snapshot. SHA-256 46b8d50fd08126a36d77f5bb84e989da2fa56908ad91e633114b316c6357485e.",
+            "title": "Overture Maps attribution",
+            "uri": "https://docs.overturemaps.org/attribution/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The publisher supplies the permissive terms for data reuse.",
+            "id": "auth:lc-public:morne-fortune-military-area:cdla-license.html",
+            "license": null,
+            "publisher": "CDLA project, The Linux Foundation",
+            "revision": "Public source snapshot. SHA-256 b9f2dc352915851c61534328f518cefcf6261691722f45f300dde02f197fa0aa.",
+            "title": "Community Data License Agreement – Permissive, Version 2.0",
+            "uri": "https://cdla.dev/permissive-2-0/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Named point for Sir Arthur Lewis Community College, longitude -60.99698989, latitude 13.99923032.",
+            "id": "auth:lc-public:morne-fortune-military-area:lc-morne-campus-exact.json",
+            "license": "CDLA-Permissive-2.0 (https://cdla.dev/permissive-2-0/)",
+            "publisher": "Overture Maps Foundation; data from Meta",
+            "revision": "2026-11-18.0; native GERS 58319a3d-cf23-40ea-8ae5-7ac1145b5959 v10; GeoParquet row group 221; Meta record 261632013865739; origin ETag 0x8DF4597A8CE0FB0; checksum applies to frozen row extract. SHA-256 b339ab91cb054b5a07970b98424649b77dc3d65f500d09f3dad06fddd000f40d.",
+            "title": "Sir Arthur Lewis Community College, Overture Places representative location",
+            "uri": "https://overturemapswestus2.blob.core.windows.net/release/2026-11-18.0/theme=places/type=place/part-00005-e25dbd2b-28db-5594-82f8-cca5c9f74641-c000.zstd.parquet"
+          }
+        ],
+        "source_uri": "https://saintlucianationaltrust.com/trust-sites/morne-fortune/",
+        "title": "Morne Fortuné Historic Military Area, Castries",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lc-morne.html",
+          "sha256": "aef40dee411117853489037a608e984f3ec342ba4ed0f3dc8fe4f0c382606163",
+          "uri": "https://saintlucianationaltrust.com/trust-sites/morne-fortune/"
+        },
+        {
+          "filename": "lc-salcc-about.html",
+          "sha256": "927ab60978bd6fa64fc595151672d3b4a03cb707417e4952754931fcdf372f61",
+          "uri": "https://salcc.edu.lc/about/"
+        },
+        {
+          "filename": "overture-attribution.html",
+          "sha256": "46b8d50fd08126a36d77f5bb84e989da2fa56908ad91e633114b316c6357485e",
+          "uri": "https://docs.overturemaps.org/attribution/"
+        },
+        {
+          "filename": "cdla-license.html",
+          "sha256": "b9f2dc352915851c61534328f518cefcf6261691722f45f300dde02f197fa0aa",
+          "uri": "https://cdla.dev/permissive-2-0/"
+        },
+        {
+          "filename": "lc-morne-campus-exact.json",
+          "sha256": "b339ab91cb054b5a07970b98424649b77dc3d65f500d09f3dad06fddd000f40d",
+          "uri": "https://overturemapswestus2.blob.core.windows.net/release/2026-11-18.0/theme=places/type=place/part-00005-e25dbd2b-28db-5594-82f8-cca5c9f74641-c000.zstd.parquet"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The GeoNames Jabor settlement point represents the named historical settlement area. The record uses town-scale geography and contains no modern address or individual military remains.",
+        "point": [
+          169.64335,
+          5.92098
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/2080422/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the archival Jabor settlement depiction and the modern Jaluit documentary account to Jabor's GeoNames settlement point and kept that geographic scale.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The GeoNames Jabor settlement point represents the named historical settlement area. The record uses town-scale geography and contains no modern address or individual military remains.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Dirk H. R. Spennemann and Micronesian Area Research Center, University of Guam, hosted by Charles Sturt University",
+          "Global Climate Change Alliance Plus Scaling Up Pacific Adaptation, Jaluit working team",
+          "GeoNames contributors"
+        ],
+        "description": "Jabor was the historic settlement at Jaluit during the German colonial administration. An archival photograph documents the settlement and its church, and a 2020 report based on local consultations documents Jaluit’s administrative role.",
+        "description_zh": "贾博尔是贾卢伊特环礁在德国殖民时期的一处历史聚落。档案照片记录了聚落和教堂，2020年一项基于当地访谈的报告记载了贾卢伊特当时的行政职能。",
+        "details": "贾博尔是贾卢伊特环礁在德国殖民时期的一处历史聚落。档案照片记录了聚落和教堂，2020年一项基于当地访谈的报告记载了贾卢伊特当时的行政职能。",
+        "geography": {
+          "authority_id": "supplement:auth:mh-public:jabor-historic-settlement-area",
+          "countries": [
+            "MH"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The archival photograph identifies the former settlement as Jabwor and depicts its early buildings.",
+            "id": "auth:mh-public:jabor-historic-settlement-area:mh-jabor-csu-archive.html",
+            "license": null,
+            "publisher": "Dirk H. R. Spennemann and Micronesian Area Research Center, University of Guam, hosted by Charles Sturt University",
+            "revision": "Original Micronesian Area Research Center historical photograph catalogue Original SHA-256 ba9f08d7684da249d75568a549a9eb8d54e07192fd3c55a1c823a46a513e8506.",
+            "title": "Historic Images of the German Marshall Islands — Settlement of Jabwor, Jaluit Atoll",
+            "uri": "https://marshall.csu.edu.au/Marshalls/html/histpix/Marc_Album_111.html"
+          }
+        },
+        "id": "auth:mh-public:jabor-historic-settlement-area",
+        "location_precision": null,
+        "names": [
+          "Jabor Historic Administrative Settlement",
+          "Jabwor",
+          "Historic Jabor, Jaluit Atoll",
+          "贾博尔历史行政聚落"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          169.64335,
+          5.92098
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The archival photograph identifies the former settlement as Jabwor and depicts its early buildings.",
+            "id": "auth:mh-public:jabor-historic-settlement-area:mh-jabor-csu-archive.html",
+            "license": null,
+            "publisher": "Dirk H. R. Spennemann and Micronesian Area Research Center, University of Guam, hosted by Charles Sturt University",
+            "revision": "Original Micronesian Area Research Center historical photograph catalogue Original SHA-256 ba9f08d7684da249d75568a549a9eb8d54e07192fd3c55a1c823a46a513e8506.",
+            "title": "Historic Images of the German Marshall Islands — Settlement of Jabwor, Jaluit Atoll",
+            "uri": "https://marshall.csu.edu.au/Marshalls/html/histpix/Marc_Album_111.html"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The review records local consultation about Jaluit’s historical role as the administrative capital.",
+            "id": "auth:mh-public:jabor-historic-settlement-area:mh-jaluit-2020-report.pdf",
+            "license": null,
+            "publisher": "Global Climate Change Alliance Plus Scaling Up Pacific Adaptation, Jaluit working team",
+            "revision": "May 2020; Site Background Original SHA-256 c3bccc41a694512717a824962e4c6d10449b394ccd18f30d6299816e0819ae70.",
+            "title": "Jaluit Atoll Desktop Review Report",
+            "uri": "https://gccasupa.org/wp-content/uploads/2021/09/Annex-10-Jaluit-Desktop-Review-Report.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "GeoNames publishes a WGS84 representative settlement-area point under CC BY 4.0.",
+            "id": "auth:mh-public:jabor-historic-settlement-area:mh-jabor-gn.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames contributors",
+            "revision": "GeoNames RDF record 2080422, P.PPLA Original SHA-256 2753119e61b5e9c671ab95af62e1a7566428f30c9a773c8aa30281f0af109415.",
+            "title": "GeoNames 2080422 — Jabor",
+            "uri": "https://sws.geonames.org/2080422/about.rdf"
+          }
+        ],
+        "source_uri": "https://marshall.csu.edu.au/Marshalls/html/histpix/Marc_Album_111.html",
+        "title": "Jabor Historic Administrative Settlement",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mh-jabor-csu-archive.html",
+          "sha256": "ba9f08d7684da249d75568a549a9eb8d54e07192fd3c55a1c823a46a513e8506",
+          "uri": "https://marshall.csu.edu.au/Marshalls/html/histpix/Marc_Album_111.html"
+        },
+        {
+          "filename": "mh-jaluit-2020-report.pdf",
+          "sha256": "c3bccc41a694512717a824962e4c6d10449b394ccd18f30d6299816e0819ae70",
+          "uri": "https://gccasupa.org/wp-content/uploads/2021/09/Annex-10-Jaluit-Desktop-Review-Report.pdf"
+        },
+        {
+          "filename": "mh-jabor-gn.rdf",
+          "sha256": "2753119e61b5e9c671ab95af62e1a7566428f30c9a773c8aa30281f0af109415",
+          "uri": "https://sws.geonames.org/2080422/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The representative point is a decimal conversion of the official Maldives Tentative List coordinates for the named mosque. It describes the named historical place at the monument scale.",
+        "point": [
+          72.7837805556,
+          3.4893472222
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5812/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the Maldivian nomination's Fenfushi component and recomputed its published signed DMS coordinate, cross-checking the named mosque independently from the Meedhoo component.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The representative point is a decimal conversion of the official Maldives Tentative List coordinates for the named mosque. It describes the named historical place at the monument scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Maldives, Department of Heritage",
+          "Coral Stone Mosques of Maldives project",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Maldives identifies the historic Friday mosque on Fenfushi as a coral-stone architectural site. The country’s World Heritage Tentative List submission distinguishes this island’s mosque from the other early mosques in the series.",
+        "description_zh": "马尔代夫将芬富希历史星期五清真寺列为珊瑚石建筑遗产。该国的世界遗产预备名录申报材料逐一列明不同岛屿的历史清真寺，单独记载这座建筑。",
+        "details": "马尔代夫将芬富希历史星期五清真寺列为珊瑚石建筑遗产。该国的世界遗产预备名录申报材料逐一列明不同岛屿的历史清真寺，单独记载这座建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:mv-public:fenfushi-old-friday-mosque",
+          "countries": [
+            "MV"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The government names Fenfushi Old Friday Mosque and publishes separate DMS coordinates for this individual mosque.",
+            "id": "auth:mv-public:fenfushi-old-friday-mosque:mv-whc-5812.html",
+            "license": null,
+            "publisher": "Government of the Maldives, Department of Heritage",
+            "revision": "Maldives World Heritage Tentative List submission 5812 Original SHA-256 b052e87791dc3603e1829dd8bf862887b0b3551764a4aac47c8d16cb70f48851.",
+            "title": "Coral Stone Mosques of Maldives",
+            "uri": "https://whc.unesco.org/en/tentativelists/5812/"
+          }
+        },
+        "id": "auth:mv-public:fenfushi-old-friday-mosque",
+        "location_precision": null,
+        "names": [
+          "Fenfushi Old Friday Mosque",
+          "Fenfushi Friday Mosque",
+          "芬富希历史星期五清真寺"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          72.7837805556,
+          3.4893472222
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government names Fenfushi Old Friday Mosque and publishes separate DMS coordinates for this individual mosque.",
+            "id": "auth:mv-public:fenfushi-old-friday-mosque:mv-whc-5812.html",
+            "license": null,
+            "publisher": "Government of the Maldives, Department of Heritage",
+            "revision": "Maldives World Heritage Tentative List submission 5812 Original SHA-256 b052e87791dc3603e1829dd8bf862887b0b3551764a4aac47c8d16cb70f48851.",
+            "title": "Coral Stone Mosques of Maldives",
+            "uri": "https://whc.unesco.org/en/tentativelists/5812/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The architectural profile documents the coral-stone building on Fenfushi.",
+            "id": "auth:mv-public:fenfushi-old-friday-mosque:mv-fenfushi-coral.html",
+            "license": null,
+            "publisher": "Coral Stone Mosques of Maldives project",
+            "revision": "Project architectural profile Original SHA-256 32af54fc5c6dcb71fa91b531be9be7ea2af386cfd5574545c7cf894f444e6b65.",
+            "title": "Fenfushi Old Friday Mosque",
+            "uri": "https://coralstonemosques.com/fenfushi-old-friday-mosque/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "A worship feature independently corroborates the immediate locality.",
+            "id": "auth:mv-public:fenfushi-old-friday-mosque:mv-fenfushi-osm-node-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Original node 13516519451 version 1 Original SHA-256 494e273c2f85ece01c7de9bdad794848b3cc95e09ea22107e24ddd3f98ca35d4.",
+            "title": "OpenStreetMap Fenfushi worship area",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/13516519451/1"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The OpenStreetMap source database uses ODbL and credits OpenStreetMap contributors.",
+            "id": "auth:mv-public:fenfushi-old-friday-mosque:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5812/",
+        "title": "Fenfushi Old Friday Mosque",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mv-whc-5812.html",
+          "sha256": "b052e87791dc3603e1829dd8bf862887b0b3551764a4aac47c8d16cb70f48851",
+          "uri": "https://whc.unesco.org/en/tentativelists/5812/"
+        },
+        {
+          "filename": "mv-fenfushi-coral.html",
+          "sha256": "32af54fc5c6dcb71fa91b531be9be7ea2af386cfd5574545c7cf894f444e6b65",
+          "uri": "https://coralstonemosques.com/fenfushi-old-friday-mosque/"
+        },
+        {
+          "filename": "mv-fenfushi-osm-node-v1.xml",
+          "sha256": "494e273c2f85ece01c7de9bdad794848b3cc95e09ea22107e24ddd3f98ca35d4",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/13516519451/1"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The representative point is a decimal conversion of the official Maldives Tentative List coordinates for the named mosque. It describes the named historical place at the monument scale.",
+        "point": [
+          72.9545583333,
+          5.4577333333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5812/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the Maldivian nomination's Meedhoo component and recomputed its published signed DMS coordinate, cross-checking the named mosque independently from the Fenfushi component.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The representative point is a decimal conversion of the official Maldives Tentative List coordinates for the named mosque. It describes the named historical place at the monument scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Maldives, Department of Heritage",
+          "Coral Stone Mosques of Maldives project",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Maldives identifies the historic Friday mosque on Meedhoo as a coral-stone architectural site. The country’s World Heritage Tentative List submission distinguishes this island’s mosque from the other early mosques in the series.",
+        "description_zh": "马尔代夫将米杜历史星期五清真寺列为珊瑚石建筑遗产。该国的世界遗产预备名录申报材料逐一列明不同岛屿的历史清真寺，单独记载这座建筑。",
+        "details": "马尔代夫将米杜历史星期五清真寺列为珊瑚石建筑遗产。该国的世界遗产预备名录申报材料逐一列明不同岛屿的历史清真寺，单独记载这座建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:mv-public:meedhoo-old-friday-mosque",
+          "countries": [
+            "MV"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The government names Meedhoo Old Friday Mosque and publishes separate DMS coordinates for this individual mosque.",
+            "id": "auth:mv-public:meedhoo-old-friday-mosque:mv-whc-5812.html",
+            "license": null,
+            "publisher": "Government of the Maldives, Department of Heritage",
+            "revision": "Maldives World Heritage Tentative List submission 5812 Original SHA-256 b052e87791dc3603e1829dd8bf862887b0b3551764a4aac47c8d16cb70f48851.",
+            "title": "Coral Stone Mosques of Maldives",
+            "uri": "https://whc.unesco.org/en/tentativelists/5812/"
+          }
+        },
+        "id": "auth:mv-public:meedhoo-old-friday-mosque",
+        "location_precision": null,
+        "names": [
+          "Meedhoo Old Friday Mosque",
+          "Meedhoo Friday Mosque",
+          "米杜历史星期五清真寺"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          72.9545583333,
+          5.4577333333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government names Meedhoo Old Friday Mosque and publishes separate DMS coordinates for this individual mosque.",
+            "id": "auth:mv-public:meedhoo-old-friday-mosque:mv-whc-5812.html",
+            "license": null,
+            "publisher": "Government of the Maldives, Department of Heritage",
+            "revision": "Maldives World Heritage Tentative List submission 5812 Original SHA-256 b052e87791dc3603e1829dd8bf862887b0b3551764a4aac47c8d16cb70f48851.",
+            "title": "Coral Stone Mosques of Maldives",
+            "uri": "https://whc.unesco.org/en/tentativelists/5812/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The architectural profile documents a coral-stone building on Meedhoo in Raa Atoll.",
+            "id": "auth:mv-public:meedhoo-old-friday-mosque:mv-meedhoo-coral.html",
+            "license": null,
+            "publisher": "Coral Stone Mosques of Maldives project",
+            "revision": "Project architectural profile Original SHA-256 0c81b8df101b3f16f39cd2d1f1d6bfc1764826e7701309b11f64d84ea64eaff1.",
+            "title": "Meedhoo Old Friday Mosque",
+            "uri": "https://coralstonemosques.com/meedhoo-old-friday-mosque/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The fixed worship-building outline independently corroborates the immediate locality.",
+            "id": "auth:mv-public:meedhoo-old-friday-mosque:mv-meedhoo-osm-way-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Original way 145235582 version 2 Original SHA-256 b471013f78d68faddada9c5473852d12760ef3da20f7a5a891250bf96ad728fc.",
+            "title": "OpenStreetMap Meedhoo mosque footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/145235582/2"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The OpenStreetMap source database uses ODbL and credits OpenStreetMap contributors.",
+            "id": "auth:mv-public:meedhoo-old-friday-mosque:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5812/",
+        "title": "Meedhoo Old Friday Mosque",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mv-whc-5812.html",
+          "sha256": "b052e87791dc3603e1829dd8bf862887b0b3551764a4aac47c8d16cb70f48851",
+          "uri": "https://whc.unesco.org/en/tentativelists/5812/"
+        },
+        {
+          "filename": "mv-meedhoo-coral.html",
+          "sha256": "0c81b8df101b3f16f39cd2d1f1d6bfc1764826e7701309b11f64d84ea64eaff1",
+          "uri": "https://coralstonemosques.com/meedhoo-old-friday-mosque/"
+        },
+        {
+          "filename": "mv-meedhoo-osm-way-v2.xml",
+          "sha256": "b471013f78d68faddada9c5473852d12760ef3da20f7a5a891250bf96ad728fc",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/145235582/2"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The GeoNames point represents the whole named inland lagoon as a cultural landscape. The record maps neither individual ponds nor present water facilities.",
+        "point": [
+          166.92226,
+          -0.5351
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/2110439/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked Nauru's biodiversity report and historical lagoon fishing regulation for the named traditional aquaculture area, then validated the same lagoon's public geographic point.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The GeoNames point represents the whole named inland lagoon as a cultural landscape. The record maps neither individual ponds nor present water facilities.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Nauru",
+          "Administration of Nauru, archived by FAOLEX",
+          "Pacific Tourism Organisation",
+          "GeoNames contributors"
+        ],
+        "description": "Nauru’s biodiversity report records historical milkfish aquaculture at Buada Lagoon. The 1936 lagoon fishing regulation identifies Buada among the named fisheries managed through local customary authority.",
+        "description_zh": "瑙鲁生物多样性国家报告记录了布阿达潟湖过去的虱目鱼养殖。1936年的潟湖捕鱼法规将布阿达列入由当地传统权威管理的渔业地点。",
+        "details": "瑙鲁生物多样性国家报告记录了布阿达潟湖过去的虱目鱼养殖。1936年的潟湖捕鱼法规将布阿达列入由当地传统权威管理的渔业地点。",
+        "geography": {
+          "authority_id": "supplement:auth:nr-public:buada-lagoon-historic-aquaculture-landscape",
+          "countries": [
+            "NR"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The government report records historical milkfish aquaculture in Buada’s lagoon and names the island’s central water body.",
+            "id": "auth:nr-public:buada-lagoon-historic-aquaculture-landscape:nr-buada-cbd-fifth-report.pdf",
+            "license": null,
+            "publisher": "Government of the Republic of Nauru",
+            "revision": "Fifth national report, cover and traditional knowledge section page 30 Original SHA-256 d914e5b2775787f6b652cc9db6a9636f993e76291d0cbcd310386b1687eb33db.",
+            "title": "Nauru’s Fifth National Report to the Convention on Biological Diversity",
+            "uri": "https://www.cbd.int/doc/world/nr/nr-nr-05-en.pdf"
+          }
+        },
+        "id": "auth:nr-public:buada-lagoon-historic-aquaculture-landscape",
+        "location_precision": null,
+        "names": [
+          "Buada Lagoon Historic Aquaculture Landscape",
+          "Buada Lagoon",
+          "Buada Traditional Milkfish Landscape",
+          "布阿达潟湖传统养鱼景观"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          166.92226,
+          -0.5351
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The government report records historical milkfish aquaculture in Buada’s lagoon and names the island’s central water body.",
+            "id": "auth:nr-public:buada-lagoon-historic-aquaculture-landscape:nr-buada-cbd-fifth-report.pdf",
+            "license": null,
+            "publisher": "Government of the Republic of Nauru",
+            "revision": "Fifth national report, cover and traditional knowledge section page 30 Original SHA-256 d914e5b2775787f6b652cc9db6a9636f993e76291d0cbcd310386b1687eb33db.",
+            "title": "Nauru’s Fifth National Report to the Convention on Biological Diversity",
+            "uri": "https://www.cbd.int/doc/world/nr/nr-nr-05-en.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The regulation identifies the named Buada lagoon in its provisions on fisheries administered by district authorities.",
+            "id": "auth:nr-public:buada-lagoon-historic-aquaculture-landscape:nr-buada-regulation-1936.pdf",
+            "license": null,
+            "publisher": "Administration of Nauru, archived by FAOLEX",
+            "revision": "Administration Order No. 4 of 1936; Gazette No. 36, 1 August 1936 Original SHA-256 0754bddc651efcbacf05ca34ea59e30fbd077abe95431a956f0f7d6873deb3a1.",
+            "title": "Native Administration Ordinance 1922 — Regulations governing fishing in lagoons 1936",
+            "uri": "https://faolex.fao.org/docs/pdf/nau74525.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The regional intergovernmental tourism body identifies Buada Lagoon as a public geographic landmark in Buada District.",
+            "id": "auth:nr-public:buada-lagoon-historic-aquaculture-landscape:nr-buada-tourism-spto.html",
+            "license": null,
+            "publisher": "Pacific Tourism Organisation",
+            "revision": "Regional tourism interpretation of named localities Original SHA-256 68ede790a97fc4a911131c0987b26f91df8c0bd9f508a2c529dbb2ece3ed6543.",
+            "title": "Exploring Nauru",
+            "uri": "https://southpacificislands.travel/exploring-nauru-your-travel-guide-to-one-of-the-least-visited-destinations/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "GeoNames gives a WGS84 representative point for the whole lagoon under CC BY 4.0.",
+            "id": "auth:nr-public:buada-lagoon-historic-aquaculture-landscape:nr-buada-gn.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames contributors",
+            "revision": "GeoNames RDF record 2110439, H.LK Original SHA-256 914f98daa23dfc0006119f5650ee5385b4f4832a2766f71ca0b9d8f2ecf31b25.",
+            "title": "GeoNames 2110439 — Buada Lagoon",
+            "uri": "https://sws.geonames.org/2110439/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.cbd.int/doc/world/nr/nr-nr-05-en.pdf",
+        "title": "Buada Lagoon Historic Aquaculture Landscape",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nr-buada-cbd-fifth-report.pdf",
+          "sha256": "d914e5b2775787f6b652cc9db6a9636f993e76291d0cbcd310386b1687eb33db",
+          "uri": "https://www.cbd.int/doc/world/nr/nr-nr-05-en.pdf"
+        },
+        {
+          "filename": "nr-buada-regulation-1936.pdf",
+          "sha256": "0754bddc651efcbacf05ca34ea59e30fbd077abe95431a956f0f7d6873deb3a1",
+          "uri": "https://faolex.fao.org/docs/pdf/nau74525.pdf"
+        },
+        {
+          "filename": "nr-buada-tourism-spto.html",
+          "sha256": "68ede790a97fc4a911131c0987b26f91df8c0bd9f508a2c529dbb2ece3ed6543",
+          "uri": "https://southpacificislands.travel/exploring-nauru-your-travel-guide-to-one-of-the-least-visited-destinations/"
+        },
+        {
+          "filename": "nr-buada-gn.rdf",
+          "sha256": "914f98daa23dfc0006119f5650ee5385b4f4832a2766f71ca0b9d8f2ecf31b25",
+          "uri": "https://sws.geonames.org/2110439/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The fixed and explicitly named OpenStreetMap node gives the representative point for this public restored monument, separate from Tahiti’s Arahurahu and Raiatea’s Taputapuātea.",
+        "point": [
+          -149.8302286,
+          -17.5347745
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/270563679/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Compared the territorial culture directorate's account of the restored original marae with the archaeologist's description and the separately named original mapped point.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The fixed and explicitly named OpenStreetMap node gives the representative point for this public restored monument, separate from Tahiti’s Arahurahu and Raiatea’s Taputapuātea.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Direction de la culture et du patrimoine, Polynésie française",
+          "Tahiti Heritage",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Ahu o Mahine is a restored marae in Moorea’s ʻŌpūnohu Valley. The French Polynesian heritage department identifies its dressed basalt, paved enclosure and three-tiered altar as features of coastal-style Society Islands architecture, even though the site is inland.",
+        "description_zh": "阿胡奥马希内是莫雷阿岛奥普诺胡谷地一处修复后的波利尼西亚祭祀遗址。法属波利尼西亚文化遗产部门指出，虽然遗址位于内陆，但其加工玄武岩、铺石围场和三级祭坛体现了社会群岛沿海式建筑的特征。",
+        "details": "阿胡奥马希内是莫雷阿岛奥普诺胡谷地一处修复后的波利尼西亚祭祀遗址。法属波利尼西亚文化遗产部门指出，虽然遗址位于内陆，但其加工玄武岩、铺石围场和三级祭坛体现了社会群岛沿海式建筑的特征。",
+        "geography": {
+          "authority_id": "supplement:auth:pf-public:opu-nohu-ahu-o-mahine-marae",
+          "countries": [
+            "PF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "DCP distinguishes the restored Ahu o Mahine with its dressed basalt, paved court and coastal architectural style.",
+            "id": "auth:pf-public:opu-nohu-ahu-o-mahine-marae:pf-opunohu-dcp.html",
+            "license": null,
+            "publisher": "Direction de la culture et du patrimoine, Polynésie française",
+            "revision": "Official heritage article, 11 February 2022; subsection Marae Ahu o Mahine Original SHA-256 2fbd2ba38ab0bbeae2958633287a9d15283e824185422a5616bba0bcec747f8c.",
+            "title": "Les sites archéologiques restaurés de la vallée d’Opunohu",
+            "uri": "https://www.service-public.pf/dcp/2022/02/11/les-sites-archeologiques-restaures-de-la-vallee-dopunohu/"
+          }
+        },
+        "id": "auth:pf-public:opu-nohu-ahu-o-mahine-marae",
+        "location_precision": null,
+        "names": [
+          "Marae Ahu o Mahine",
+          "Ahu-o-Mahine",
+          "Marae Ahu o Mahine, ʻŌpūnohu Valley",
+          "莫雷阿岛阿胡奥马希内祭祀遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -149.8302286,
+          -17.5347745
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "DCP distinguishes the restored Ahu o Mahine with its dressed basalt, paved court and coastal architectural style.",
+            "id": "auth:pf-public:opu-nohu-ahu-o-mahine-marae:pf-opunohu-dcp.html",
+            "license": null,
+            "publisher": "Direction de la culture et du patrimoine, Polynésie française",
+            "revision": "Official heritage article, 11 February 2022; subsection Marae Ahu o Mahine Original SHA-256 2fbd2ba38ab0bbeae2958633287a9d15283e824185422a5616bba0bcec747f8c.",
+            "title": "Les sites archéologiques restaurés de la vallée d’Opunohu",
+            "uri": "https://www.service-public.pf/dcp/2022/02/11/les-sites-archeologiques-restaures-de-la-vallee-dopunohu/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The public site interpretation names Ahu o Mahine separately from Titiroa and the other restored monuments.",
+            "id": "auth:pf-public:opu-nohu-ahu-o-mahine-marae:pf-opunohu-heritage.html",
+            "license": null,
+            "publisher": "Tahiti Heritage",
+            "revision": "Regional heritage interpretation Original SHA-256 e65abca1aec2ca971d9530c28e9b1e7d1cf3dfd4341bbc377d63da14c1026a95.",
+            "title": "Le sentier des ancêtres d’Opunohu à Moorea",
+            "uri": "https://www.tahitiheritage.pf/sentier-des-ancetres-opunohu/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "This fixed map feature gives the published position of Marae Ahu o Mahine.",
+            "id": "auth:pf-public:opu-nohu-ahu-o-mahine-marae:pf-ahu-mahine-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Fixed node 270563679 version 3 dated 2013-04-19T21:18:57Z Original SHA-256 1725f559f76be7e6d3e14705dd947566da706d8ec64873567e1c65f1948c4610.",
+            "title": "OpenStreetMap Marae Ahu o Mahine node",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/270563679/3"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The OpenStreetMap source database uses ODbL and credits OpenStreetMap contributors.",
+            "id": "auth:pf-public:opu-nohu-ahu-o-mahine-marae:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.service-public.pf/dcp/2022/02/11/les-sites-archeologiques-restaures-de-la-vallee-dopunohu/",
+        "title": "Marae Ahu o Mahine",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pf-opunohu-dcp.html",
+          "sha256": "2fbd2ba38ab0bbeae2958633287a9d15283e824185422a5616bba0bcec747f8c",
+          "uri": "https://www.service-public.pf/dcp/2022/02/11/les-sites-archeologiques-restaures-de-la-vallee-dopunohu/"
+        },
+        {
+          "filename": "pf-opunohu-heritage.html",
+          "sha256": "e65abca1aec2ca971d9530c28e9b1e7d1cf3dfd4341bbc377d63da14c1026a95",
+          "uri": "https://www.tahitiheritage.pf/sentier-des-ancetres-opunohu/"
+        },
+        {
+          "filename": "pf-ahu-mahine-osm-v3.xml",
+          "sha256": "1725f559f76be7e6d3e14705dd947566da706d8ec64873567e1c65f1948c4610",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/270563679/3"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The interior centroid represents the named club building. Its historical identity comes from the site’s documented building and reconstruction history.",
+        "point": [
+          152.1814844,
+          -4.2041001
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/505227891/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the local historical society's account of the New Guinea Club and rebuilding at the same Rabaul site, and matched the independently mapped museum building footprint.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The interior centroid represents the named club building. Its historical identity comes from the site’s documented building and reconstruction history.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Rabaul Historical Society",
+          "Papua New Guinea EMTV",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The historic New Guinea Club in Rabaul was rebuilt after repeated damage. The Rabaul Historical Society records its 1937 building and later rebuilding. The building houses a historical museum.",
+        "description_zh": "拉包尔的新几内亚俱乐部曾多次受损并重建。拉包尔历史学会记录了1937年建筑及其后续重建过程。现址用作历史博物馆。",
+        "details": "拉包尔的新几内亚俱乐部曾多次受损并重建。拉包尔历史学会记录了1937年建筑及其后续重建过程。现址用作历史博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:pg-public:rabaul-new-guinea-club",
+          "countries": [
+            "PG"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The original local archive documents the 1937 building and subsequent damage and reconstruction.",
+            "id": "auth:pg-public:rabaul-new-guinea-club:pg-rabaul-history.html",
+            "license": null,
+            "publisher": "Rabaul Historical Society",
+            "revision": "Historical Society archive with dated photographs Original SHA-256 c47240c4dab8bc117c0fc20804f9b9e8d970ee5d245b731699b369e3b70a0267.",
+            "title": "New Guinea Club",
+            "uri": "https://rabaulhistoricalsociety.pbworks.com/w/page/67626988/New%20Guinea%20Club"
+          }
+        },
+        "id": "auth:pg-public:rabaul-new-guinea-club",
+        "location_precision": null,
+        "names": [
+          "New Guinea Club Historic Building, Rabaul",
+          "Rabaul Historical Museum",
+          "New Guinea Club and Rabaul Museum",
+          "拉包尔新几内亚俱乐部历史建筑"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          152.1814844,
+          -4.2041001
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The original local archive documents the 1937 building and subsequent damage and reconstruction.",
+            "id": "auth:pg-public:rabaul-new-guinea-club:pg-rabaul-history.html",
+            "license": null,
+            "publisher": "Rabaul Historical Society",
+            "revision": "Historical Society archive with dated photographs Original SHA-256 c47240c4dab8bc117c0fc20804f9b9e8d970ee5d245b731699b369e3b70a0267.",
+            "title": "New Guinea Club",
+            "uri": "https://rabaulhistoricalsociety.pbworks.com/w/page/67626988/New%20Guinea%20Club"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The club’s patron confirms historical interpretation and the museum use; the report documents surviving historic wall fabric.",
+            "id": "auth:pg-public:rabaul-new-guinea-club:pg-rabaul-em.html",
+            "license": null,
+            "publisher": "Papua New Guinea EMTV",
+            "revision": "Local report and original interview with club patron Original SHA-256 10af759f3286f180d234c082c030ce727e82be95a38a7403dfb37e588f785e16.",
+            "title": "The New Guinea Club, a hub of history",
+            "uri": "https://emtv.com.pg/the-new-guinea-club-a-hub-of-history/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "A representative building point is derived by taking the interior polygon centroid.",
+            "id": "auth:pg-public:rabaul-new-guinea-club:pg-rabaul-osm-way-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Version 3, archived original way 505227891 and node members Original SHA-256 ff2b416d746e68c37051df038b06645a6fe30d111c9db4904cd5b5e5305902d7.",
+            "title": "OpenStreetMap New Guinea Club building footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/505227891/full"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The named building matches the historical society’s museum.",
+            "id": "auth:pg-public:rabaul-new-guinea-club:pg-rabaul-osm-way-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Fixed footprint 505227891 version 3 Original SHA-256 7845f87215ea70220459affe204263a64c7aeba8ba86f3dabf0462c3cd60e2ff.",
+            "title": "OpenStreetMap New Guinea Club building version 3",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/505227891/3"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The OpenStreetMap source database uses ODbL and credits OpenStreetMap contributors.",
+            "id": "auth:pg-public:rabaul-new-guinea-club:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://rabaulhistoricalsociety.pbworks.com/w/page/67626988/New%20Guinea%20Club",
+        "title": "New Guinea Club Historic Building, Rabaul",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pg-rabaul-history.html",
+          "sha256": "c47240c4dab8bc117c0fc20804f9b9e8d970ee5d245b731699b369e3b70a0267",
+          "uri": "https://rabaulhistoricalsociety.pbworks.com/w/page/67626988/New%20Guinea%20Club"
+        },
+        {
+          "filename": "pg-rabaul-em.html",
+          "sha256": "10af759f3286f180d234c082c030ce727e82be95a38a7403dfb37e588f785e16",
+          "uri": "https://emtv.com.pg/the-new-guinea-club-a-hub-of-history/"
+        },
+        {
+          "filename": "pg-rabaul-osm-way-full.xml",
+          "sha256": "ff2b416d746e68c37051df038b06645a6fe30d111c9db4904cd5b5e5305902d7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/505227891/full"
+        },
+        {
+          "filename": "pg-rabaul-osm-way-v3.xml",
+          "sha256": "7845f87215ea70220459affe204263a64c7aeba8ba86f3dabf0462c3cd60e2ff",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/505227891/3"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The GeoNames whole-island point represents a broad landscape. No individual archaeological find, deposit, burial, track or visitor landing is located by this record.",
+        "point": [
+          -128.32615,
+          -24.37368
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/4030713/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Compared published archaeological findings cited in the conservation plan and UNEP-WCMC territorial inventory, then matched the island-scale GeoNames coordinate and retained only that scale.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The GeoNames whole-island point represents a broad landscape. No individual archaeological find, deposit, burial, track or visitor landing is located by this record.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Pitcairn Islands Administration, archived by the UK Overseas Territories Conservation Forum",
+          "UNEP World Conservation Monitoring Centre",
+          "GeoNames contributors"
+        ],
+        "description": "Archaeological research on Henderson Island records pre-European Polynesian occupation. The island’s heritage management plan treats this cultural evidence alongside the protected natural environment.",
+        "description_zh": "亨德森岛的考古调查记录了欧洲人抵达前的波利尼西亚人居住活动。岛屿遗产管理计划同时关注这类人文证据与受保护的自然环境。",
+        "details": "亨德森岛的考古调查记录了欧洲人抵达前的波利尼西亚人居住活动。岛屿遗产管理计划同时关注这类人文证据与受保护的自然环境。",
+        "geography": {
+          "authority_id": "supplement:auth:pn-public:henderson-pre-european-occupation-landscape",
+          "countries": [
+            "PN"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The management plan identifies a long period of Polynesian occupation and archaeological remains at island scale.",
+            "id": "auth:pn-public:henderson-pre-european-occupation-landscape:pn-henderson-ukotcf.pdf",
+            "license": null,
+            "publisher": "Pitcairn Islands Administration, archived by the UK Overseas Territories Conservation Forum",
+            "revision": "Approved management plan; Preface and Values of Henderson sections Original SHA-256 6d0d7d40c3eef8dfacaf8df8465df4788425fed49367da39846765460ae36ca3.",
+            "title": "Henderson Island World Heritage Site Management Plan 2004–2009",
+            "uri": "https://www.ukotcf.org.uk/wp-content/uploads/2020/04/Henderson.pdf"
+          }
+        },
+        "id": "auth:pn-public:henderson-pre-european-occupation-landscape",
+        "location_precision": null,
+        "names": [
+          "Henderson Island Polynesian Occupation Landscape",
+          "Pre-European Henderson Island",
+          "Historic Henderson Island",
+          "亨德森岛波利尼西亚旧聚居遗址区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -128.32615,
+          -24.37368
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The management plan identifies a long period of Polynesian occupation and archaeological remains at island scale.",
+            "id": "auth:pn-public:henderson-pre-european-occupation-landscape:pn-henderson-ukotcf.pdf",
+            "license": null,
+            "publisher": "Pitcairn Islands Administration, archived by the UK Overseas Territories Conservation Forum",
+            "revision": "Approved management plan; Preface and Values of Henderson sections Original SHA-256 6d0d7d40c3eef8dfacaf8df8465df4788425fed49367da39846765460ae36ca3.",
+            "title": "Henderson Island World Heritage Site Management Plan 2004–2009",
+            "uri": "https://www.ukotcf.org.uk/wp-content/uploads/2020/04/Henderson.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "UNEP-WCMC separately documents the island’s archaeological significance alongside the natural World Heritage designation.",
+            "id": "auth:pn-public:henderson-pre-european-occupation-landscape:pn-henderson-wcmc.html",
+            "license": null,
+            "publisher": "UNEP World Conservation Monitoring Centre",
+            "revision": "Natural World Heritage datasheet, site 487 Original SHA-256 2df68168296f2c12bd9f4dfacf574103dc00a129c0f5b2316f2e2a71b01de35a.",
+            "title": "Henderson Island — World Heritage Datasheet",
+            "uri": "https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/henderson-island/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "GeoNames publishes a WGS84 point for Henderson Island as a whole under CC BY 4.0.",
+            "id": "auth:pn-public:henderson-pre-european-occupation-landscape:pn-henderson-gn.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames contributors",
+            "revision": "GeoNames RDF record 4030713, T.ISL Original SHA-256 02c08be0659cec63805ec67e66db93e445f9ed97af723d16c79a47bd3c9d7046.",
+            "title": "GeoNames 4030713 — Henderson Island",
+            "uri": "https://sws.geonames.org/4030713/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.ukotcf.org.uk/wp-content/uploads/2020/04/Henderson.pdf",
+        "title": "Henderson Island Polynesian Occupation Landscape",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pn-henderson-ukotcf.pdf",
+          "sha256": "6d0d7d40c3eef8dfacaf8df8465df4788425fed49367da39846765460ae36ca3",
+          "uri": "https://www.ukotcf.org.uk/wp-content/uploads/2020/04/Henderson.pdf"
+        },
+        {
+          "filename": "pn-henderson-wcmc.html",
+          "sha256": "2df68168296f2c12bd9f4dfacf574103dc00a129c0f5b2316f2e2a71b01de35a",
+          "uri": "https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/henderson-island/"
+        },
+        {
+          "filename": "pn-henderson-gn.rdf",
+          "sha256": "02c08be0659cec63805ec67e66db93e445f9ed97af723d16c79a47bd3c9d7046",
+          "uri": "https://sws.geonames.org/4030713/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The dated Wikidata statement is an islet-wide representative point for the distinct Fenuafala settlement landscape. No residence or modern public-service facility is mapped individually.",
+        "point": [
+          -171.26644,
+          -9.37546
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q2596239.json?revision=2396227273",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked that Tokelau's villages account and the 1963 vesting statute describe a separate village area, and matched the exact fixed Wikidata revision serving as the Fenuafala locality point.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The dated Wikidata statement is an islet-wide representative point for the distinct Fenuafala settlement landscape. No residence or modern public-service facility is mapped individually.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Tokelau",
+          "New Zealand Parliament, archived by FAOLEX",
+          "Wikidata contributors",
+          "Wikimedia Foundation and Wikidata contributors"
+        ],
+        "description": "Tokelau’s government records a separate settlement established on Fenuafala in 1960 as the population of nearby Fale grew. The 1963 Tokelau Amendment Act records the vesting of part of the islet in the inhabitants of Fakaofo.",
+        "description_zh": "托克劳政府记载，为缓解邻近法莱的人口增长，1960年在费努阿法拉岛建立了第二处聚落。1963年《托克劳修正法》记载，将岛上的部分土地归于法考福居民。",
+        "details": "托克劳政府记载，为缓解邻近法莱的人口增长，1960年在费努阿法拉岛建立了第二处聚落。1963年《托克劳修正法》记载，将岛上的部分土地归于法考福居民。",
+        "geography": {
+          "authority_id": "supplement:auth:tk-public:fenuafala-historical-settlement-area",
+          "countries": [
+            "TK"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The village profile distinguishes the Fenuafala settlement established in 1960 from the main Fale settlement.",
+            "id": "auth:tk-public:fenuafala-historical-settlement-area:tk-villages-official.html",
+            "license": null,
+            "publisher": "Government of Tokelau",
+            "revision": "Published official village profile with 2006 census context Original SHA-256 d4b127c3cecaded6cdfe4e2e419d173bf20eab512365926ff47123b20b5bd106.",
+            "title": "Villages — Fakaofo",
+            "uri": "https://www.tokelau.org.nz/About+Us/Villages.html"
+          }
+        },
+        "id": "auth:tk-public:fenuafala-historical-settlement-area",
+        "location_precision": null,
+        "names": [
+          "Fenuafala Historic Settlement Area",
+          "Fenua Fala",
+          "Fenuafala",
+          "费努阿法拉历史聚居区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -171.26644,
+          -9.37546
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The village profile distinguishes the Fenuafala settlement established in 1960 from the main Fale settlement.",
+            "id": "auth:tk-public:fenuafala-historical-settlement-area:tk-villages-official.html",
+            "license": null,
+            "publisher": "Government of Tokelau",
+            "revision": "Published official village profile with 2006 census context Original SHA-256 d4b127c3cecaded6cdfe4e2e419d173bf20eab512365926ff47123b20b5bd106.",
+            "title": "Villages — Fakaofo",
+            "uri": "https://www.tokelau.org.nz/About+Us/Villages.html"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The Act identifies Fenuafala as an islet of Fakaofo and documents a 1963 land vesting.",
+            "id": "auth:tk-public:fenuafala-historical-settlement-area:tk-fenuafala-nz-act.pdf",
+            "license": null,
+            "publisher": "New Zealand Parliament, archived by FAOLEX",
+            "revision": "Public Act 1963 No 15, section 2 Original SHA-256 818ee0cb2920eb5510538cefe8bb12a9039b56466116bea720e11cdb9d0d90ac.",
+            "title": "Tokelau Amendment Act 1963",
+            "uri": "https://faolex.fao.org/docs/pdf/tok74607.pdf"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The pinned WGS84 point refers to the islet as a whole.",
+            "id": "auth:tk-public:fenuafala-historical-settlement-area:tk-fenuafala-oldid.json",
+            "license": "CC0 1.0",
+            "publisher": "Wikidata contributors",
+            "revision": "Entity revision 2396227273, statement Q2596239$02672bde-447a-744d-43d6-b8e49ab7c66a Original SHA-256 6f67d2ccecfa6ac76071ada4a03158ff6b435be8d058166a75d90700aa2336ac.",
+            "title": "Wikidata Q2596239 — Fenua Fala",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q2596239.json?revision=2396227273"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Structured Wikidata records are published under CC0 1.0.",
+            "id": "auth:tk-public:fenuafala-historical-settlement-area:tk-wikidata-licence.html",
+            "license": null,
+            "publisher": "Wikimedia Foundation and Wikidata contributors",
+            "revision": "Public data licensing policy Original SHA-256 306fa770f120129508989b8fe510c4812b73ba7002cc65e19da4f8e68655bbd2.",
+            "title": "Wikidata Licensing",
+            "uri": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+          }
+        ],
+        "source_uri": "https://www.tokelau.org.nz/About+Us/Villages.html",
+        "title": "Fenuafala Historic Settlement Area",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tk-villages-official.html",
+          "sha256": "d4b127c3cecaded6cdfe4e2e419d173bf20eab512365926ff47123b20b5bd106",
+          "uri": "https://www.tokelau.org.nz/About+Us/Villages.html"
+        },
+        {
+          "filename": "tk-fenuafala-nz-act.pdf",
+          "sha256": "818ee0cb2920eb5510538cefe8bb12a9039b56466116bea720e11cdb9d0d90ac",
+          "uri": "https://faolex.fao.org/docs/pdf/tok74607.pdf"
+        },
+        {
+          "filename": "tk-fenuafala-oldid.json",
+          "sha256": "6f67d2ccecfa6ac76071ada4a03158ff6b435be8d058166a75d90700aa2336ac",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q2596239.json?revision=2396227273"
+        },
+        {
+          "filename": "tk-wikidata-licence.html",
+          "sha256": "306fa770f120129508989b8fe510c4812b73ba7002cc65e19da4f8e68655bbd2",
+          "uri": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The GeoNames Nanumea Malae plaza point represents the civic group. The airfield on the other side of the lagoon is a separate corpus record.",
+        "point": [
+          176.11611,
+          -5.67456
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/7602256/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched Tuvalu's tentative heritage submission describing the church, meeting hall and village plaza to the published plaza representative point from GeoNames.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The GeoNames Nanumea Malae plaza point represents the civic group. The airfield on the other side of the lagoon is a separate corpus record.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Tuvalu",
+          "GeoNames contributors"
+        ],
+        "description": "Nanumea’s village civic centre groups the church, the meeting hall and the plaza on the western side of the southern lagoon. Tuvalu’s heritage submission records that the church was built in the 1930s and subsequently extended.",
+        "description_zh": "纳努梅阿村落的公共中心位于南部潟湖西侧，由教堂、集会厅和广场组成。图瓦卢的遗产申报记录显示，教堂建于20世纪30年代，后来多次扩建。",
+        "details": "纳努梅阿村落的公共中心位于南部潟湖西侧，由教堂、集会厅和广场组成。图瓦卢的遗产申报记录显示，教堂建于20世纪30年代，后来多次扩建。",
+        "geography": {
+          "authority_id": "supplement:auth:tv-public:nanumea-historic-civic-core",
+          "countries": [
+            "TV"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "Tuvalu identifies the village’s historic church, meeting hall and plaza as its civic centre.",
+            "id": "auth:tv-public:nanumea-historic-civic-core:tv-nanumea-unesco.html",
+            "license": null,
+            "publisher": "Government of Tuvalu",
+            "revision": "Tuvalu submission 6707, 2023 Original SHA-256 594ce198308f383307ab0b5069e25d781308f5ad9d72b416050dff229796be16.",
+            "title": "Nanumea Island — Tuvalu State Party Tentative List",
+            "uri": "https://whc.unesco.org/en/tentativelists/6707/"
+          }
+        },
+        "id": "auth:tv-public:nanumea-historic-civic-core",
+        "location_precision": null,
+        "names": [
+          "Nanumea Historic Church and Village Plaza",
+          "Nanumea Village Civic Core",
+          "Nanumea Malae",
+          "纳努梅阿历史教堂与村落广场"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          176.11611,
+          -5.67456
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "Tuvalu identifies the village’s historic church, meeting hall and plaza as its civic centre.",
+            "id": "auth:tv-public:nanumea-historic-civic-core:tv-nanumea-unesco.html",
+            "license": null,
+            "publisher": "Government of Tuvalu",
+            "revision": "Tuvalu submission 6707, 2023 Original SHA-256 594ce198308f383307ab0b5069e25d781308f5ad9d72b416050dff229796be16.",
+            "title": "Nanumea Island — Tuvalu State Party Tentative List",
+            "uri": "https://whc.unesco.org/en/tentativelists/6707/"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "GeoNames publishes the named common or village green as a WGS84 point under CC BY 4.0.",
+            "id": "auth:tv-public:nanumea-historic-civic-core:tv-nanumea-malae-gn.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames contributors",
+            "revision": "GeoNames RDF record 7602256, L.CMN Original SHA-256 bd52ac6fc35200f0b2ab0645789cefb4f50f8d613affac6f16de4c9589f44023.",
+            "title": "GeoNames 7602256 — Nanumea Malae",
+            "uri": "https://sws.geonames.org/7602256/about.rdf"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6707/",
+        "title": "Nanumea Historic Church and Village Plaza",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tv-nanumea-unesco.html",
+          "sha256": "594ce198308f383307ab0b5069e25d781308f5ad9d72b416050dff229796be16",
+          "uri": "https://whc.unesco.org/en/tentativelists/6707/"
+        },
+        {
+          "filename": "tv-nanumea-malae-gn.rdf",
+          "sha256": "bd52ac6fc35200f0b2ab0645789cefb4f50f8d613affac6f16de4c9589f44023",
+          "uri": "https://sws.geonames.org/7602256/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The published GeoNames point represents Erakor Island as a whole. Vanuatu’s tourism office confirms the islet identity. No individual burial, trail or hospitality building is mapped.",
+        "point": [
+          168.30909,
+          -17.77546
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/2137085/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the historical Erakor mission context and the caretaker's documentation, then used the separately named island's GeoNames point at whole-island scale.",
+        "reviewed_at": "2026-11-29",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The published GeoNames point represents Erakor Island as a whole. Vanuatu’s tourism office confirms the islet identity. No individual burial, trail or hospitality building is mapped.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-29",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Erakor Island Resort and Spa",
+          "Vanuatu Tourism Office",
+          "GeoNames contributors"
+        ],
+        "description": "Erakor Island was a site of Christian missionary activity. The island’s current caretaker interprets the old open-air chapel as a historic feature and the heritage record spans the island setting.",
+        "description_zh": "埃拉科尔岛曾是基督教传教地点。岛屿管理方将旧露天礼拜堂作为历史遗迹介绍，记录采用整座岛屿的空间范围。",
+        "details": "埃拉科尔岛曾是基督教传教地点。岛屿管理方将旧露天礼拜堂作为历史遗迹介绍，记录采用整座岛屿的空间范围。",
+        "geography": {
+          "authority_id": "supplement:auth:vu-public:erakor-island-historic-mission-area",
+          "countries": [
+            "VU"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-29",
+            "excerpt": "The island operator distinguishes an on-island historic open-air chapel as a visitor heritage feature.",
+            "id": "auth:vu-public:erakor-island-historic-mission-area:vu-erakor-resort-caretaker.html",
+            "license": null,
+            "publisher": "Erakor Island Resort and Spa",
+            "revision": "Public description of the historic structure by the island caretaker Original SHA-256 2792c9dad0bcbb5f56190890db5433f65053cb21803155dd4912f4af4248f157.",
+            "title": "Erakor Island — historic chapel interpretation",
+            "uri": "https://www.erakorislandresort.com/resort.html"
+          }
+        },
+        "id": "auth:vu-public:erakor-island-historic-mission-area",
+        "location_precision": null,
+        "names": [
+          "Erakor Island Historic Mission Area",
+          "Erakor Island Mission Station",
+          "Erakor Island Historic Chapel Area",
+          "埃拉科尔岛历史传教旧址区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          168.30909,
+          -17.77546
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The island operator distinguishes an on-island historic open-air chapel as a visitor heritage feature.",
+            "id": "auth:vu-public:erakor-island-historic-mission-area:vu-erakor-resort-caretaker.html",
+            "license": null,
+            "publisher": "Erakor Island Resort and Spa",
+            "revision": "Public description of the historic structure by the island caretaker Original SHA-256 2792c9dad0bcbb5f56190890db5433f65053cb21803155dd4912f4af4248f157.",
+            "title": "Erakor Island — historic chapel interpretation",
+            "uri": "https://www.erakorislandresort.com/resort.html"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "The public tourism authority identifies the managed islet on the edge of Port Vila’s lagoon.",
+            "id": "auth:vu-public:erakor-island-historic-mission-area:vu-erakor-gov-tourism.html",
+            "license": null,
+            "publisher": "Vanuatu Tourism Office",
+            "revision": "Official Vanuatu Tourism Office island locality entry Original SHA-256 5f15b725178247fda36c044c0977c9298229c299cc91ee80c2a9addd5bc7758e.",
+            "title": "Erakor Island Resort and Spa",
+            "uri": "https://www.vanuatu.travel/en/erakor-island-resort-and-spa"
+          },
+          {
+            "accessed": "2026-11-29",
+            "excerpt": "GeoNames publishes the Erakor Island whole-islet point under CC BY 4.0.",
+            "id": "auth:vu-public:erakor-island-historic-mission-area:vu-erakor-island-gn.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames contributors",
+            "revision": "GeoNames RDF record 2137085, T.ISL Original SHA-256 df7776006b3c70dbaba61c3f7d698fa9b3d2a4c352a64b51ed26b2590bbe298b.",
+            "title": "GeoNames 2137085 — Erakor Island",
+            "uri": "https://sws.geonames.org/2137085/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.erakorislandresort.com/resort.html",
+        "title": "Erakor Island Historic Mission Area",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "vu-erakor-resort-caretaker.html",
+          "sha256": "2792c9dad0bcbb5f56190890db5433f65053cb21803155dd4912f4af4248f157",
+          "uri": "https://www.erakorislandresort.com/resort.html"
+        },
+        {
+          "filename": "vu-erakor-gov-tourism.html",
+          "sha256": "5f15b725178247fda36c044c0977c9298229c299cc91ee80c2a9addd5bc7758e",
+          "uri": "https://www.vanuatu.travel/en/erakor-island-resort-and-spa"
+        },
+        {
+          "filename": "vu-erakor-island-gn.rdf",
+          "sha256": "df7776006b3c70dbaba61c3f7d698fa9b3d2a4c352a64b51ed26b2590bbe298b",
+          "uri": "https://sws.geonames.org/2137085/about.rdf"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Reviewed historical buildings and named cultural landscapes in the least represented remaining Pacific and Caribbean areas and other low-count source areas. For broad localities, use the published representative point at that locality's scale."
+}

@@ -559,7 +559,7 @@ def test_real_api_preserves_source_country_labels_and_independent_supplement_cou
     response = bundled_client.get("/api/coverage")
     assert response.status_code == 200
     coverage = response.json()
-    assert coverage["corpus_version"] == "global-v23" and coverage["total"] == 5735
+    assert coverage["corpus_version"] == "global-v23" and coverage["total"] == 5754
     countries = {row["id"]: row for row in coverage["countries"]}
     assert len(countries) == 248
     labels = supplement.country_labels()
@@ -576,22 +576,22 @@ def test_real_api_preserves_source_country_labels_and_independent_supplement_cou
     assert len(previous["countries"]) == 159
     assert all(countries[row["id"]]["label"] == row["label"] for row in previous["countries"])
     assert {row["id"]: row["count"] for row in coverage["sources"]} == {
-        "pleiades": 500, "global": 100, "unesco": 934, "ats": 91, "supplement": 4110,
+        "pleiades": 500, "global": 100, "unesco": 934, "ats": 91, "supplement": 4129,
     }
-    assert coverage["locations"] == {"mapped": 5339, "polar": 3, "unknown": 393}
+    assert coverage["locations"] == {"mapped": 5358, "polar": 3, "unknown": 393}
     assert coverage["authority"]["covered"] == coverage["authority"]["eligible_total"] == 1033
     assert coverage["polar_authority"]["covered"] == 91
     spatial = coverage["spatial_locations"]
     assert spatial["ready"] and spatial["records"] == 1239 and spatial["points"] == 5851
-    assert spatial["display_points"] == 9742
+    assert spatial["display_points"] == 9761
     status = bundled_client.get("/api/status").json()
-    assert status["corpus"]["count"] == 5735 and status["corpus"]["version"] == "global-v23"
+    assert status["corpus"]["count"] == 5754 and status["corpus"]["version"] == "global-v23"
     assert status["semantic"]["ready"] is False and status["history"]["ready"] is False
 
 
 @pytest.mark.parametrize(("code", "identifier", "country_count"), [
-    ("KI", "auth:dva:betio-coast-watchers-memorial", 4),
-    ("NR", "auth:sprep:d6eab109-2e10-4654-b3c4-5bb94f6a8867", 4),
+    ("KI", "auth:dva:betio-coast-watchers-memorial", 5),
+    ("NR", "auth:sprep:d6eab109-2e10-4654-b3c4-5bb94f6a8867", 5),
     ("NU", "auth:commonwealth:67579", 5),
 ])
 def test_real_unknown_authority_records_remain_browsable_searchable_and_unmapped(
