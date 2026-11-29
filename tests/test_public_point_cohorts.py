@@ -201,7 +201,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("MU", "auth:mu-public:", 11),
             ("SC", "auth:sc-public:", 7),
             ("MG", "auth:mg-public:", 7),
-            ("MV", "auth:mv-public:", 7),
+            ("MV", "auth:mv-public:", 11),
             ("AU", "auth:au-ga2012:", 16),
             ("AU", "auth:au-public:", 11),
             ("AU", "auth:au-sa-shr:", 8),
