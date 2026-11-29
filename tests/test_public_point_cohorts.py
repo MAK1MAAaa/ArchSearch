@@ -144,7 +144,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("NA", "auth:na-public:", 6),
             ("BW", "auth:bw-public:", 5),
             ("ZW", "auth:zw-public:", 4),
-            ("ZM", "auth:zm-public:", 5),
+            ("ZM", "auth:zm-public:", 6),
             ("ID", "auth:id-public:", 19),
             ("KG", "auth:kg-public:", 6),
             ("TJ", "auth:tj-public:", 4),
