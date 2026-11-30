@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import pytest
 
+from archsearch.corpus import load_corpus
 from archsearch.domain import PeriodEvidence, Site
 
 
@@ -40,3 +41,9 @@ def sample_sites() -> list[Site]:
             )
         )
     return sites
+
+
+@pytest.fixture(scope="session")
+def shipped_corpus() -> list[Site]:
+    """Load and verify the immutable shipped corpus once for read-only data tests."""
+    return load_corpus()

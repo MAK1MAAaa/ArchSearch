@@ -18,6 +18,7 @@ from archsearch.corpus import (
     load_pre_merimee_extension_corpus,
     load_pre_targets_corpus,
 )
+from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.supplement_data import base_contract
 
@@ -67,8 +68,11 @@ def test_shipped_facts_rebuild_twice_without_original_csv_pages_or_model(tmp_pat
 
 
 @pytest.fixture(scope="module")
-def extension_client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient]:
-    with TestClient(create_app(home=tmp_path_factory.mktemp("extension-offline"))) as client:
+def extension_client(
+    tmp_path_factory: pytest.TempPathFactory, shipped_corpus: list[Site],
+) -> Iterator[TestClient]:
+    app = create_app(home=tmp_path_factory.mktemp("extension-offline"), sites=shipped_corpus)
+    with TestClient(app) as client:
         yield client
 
 

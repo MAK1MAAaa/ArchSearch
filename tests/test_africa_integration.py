@@ -12,7 +12,7 @@ from fastapi.testclient import TestClient
 
 from archsearch import africa_data as cohort
 from archsearch.api import create_app
-from archsearch.corpus import build_document, load_corpus, load_pre_nps_corpus
+from archsearch.corpus import build_document, load_pre_nps_corpus
 from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.supplement_data import base_contract
@@ -65,8 +65,10 @@ def test_published_derivatives_rebuild_byte_identically_offline(tmp_path: Path) 
     assert hashlib.sha256(expected[cohort.SITES_FILE]).hexdigest() == cohort.SITES_SHA256
 
 
-def test_real_api_country_browse_null_points_bounds_and_keyword_discovery(tmp_path: Path) -> None:
-    with TestClient(create_app(home=tmp_path)) as client:
+def test_real_api_country_browse_null_points_bounds_and_keyword_discovery(
+    tmp_path: Path, shipped_corpus: list[Site],
+) -> None:
+    with TestClient(create_app(home=tmp_path, sites=shipped_corpus)) as client:
         coverage = client.get("/api/coverage").json()
         assert coverage["total"] == 6395 and coverage["corpus_version"] == "global-v24"
         assert len(coverage["countries"]) == 248 and len(coverage["regions"]) == 7
@@ -81,7 +83,7 @@ def test_real_api_country_browse_null_points_bounds_and_keyword_discovery(tmp_pa
         assert len(spatial["source_groups"]) == 3
         status = client.get("/api/status").json()
         assert not status["semantic"]["ready"]
-        for site in load_corpus()[1795:1800]:
+        for site in shipped_corpus[1795:1800]:
             assert site.geography
             page = client.get("/api/sites", params={
                 "country": site.geography.countries[0], "region": "africa", "limit": 100,

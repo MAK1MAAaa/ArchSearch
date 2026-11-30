@@ -12,7 +12,8 @@ from fastapi.testclient import TestClient
 
 from archsearch import pacific_data as cohort
 from archsearch.api import create_app
-from archsearch.corpus import build_document, load_corpus, load_pre_nps_corpus
+from archsearch.corpus import build_document, load_pre_nps_corpus
+from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.supplement_data import base_contract
 
@@ -65,9 +66,9 @@ def test_published_derivatives_rebuild_twice_without_source_downloads(tmp_path: 
 
 
 def test_real_api_dot_identifier_country_browse_null_bounds_and_keyword_mode(
-    tmp_path: Path,
+    tmp_path: Path, shipped_corpus: list[Site],
 ) -> None:
-    with TestClient(create_app(home=tmp_path)) as client:
+    with TestClient(create_app(home=tmp_path, sites=shipped_corpus)) as client:
         coverage = client.get("/api/coverage").json()
         assert coverage["total"] == 6395 and coverage["corpus_version"] == "global-v24"
         assert len(coverage["countries"]) == 248 and len(coverage["regions"]) == 7
@@ -81,7 +82,7 @@ def test_real_api_dot_identifier_country_browse_null_bounds_and_keyword_mode(
         )
         assert len(spatial["source_groups"]) == 3
         assert not client.get("/api/status").json()["semantic"]["ready"]
-        for site in load_corpus()[1800:1807]:
+        for site in shipped_corpus[1800:1807]:
             assert site.geography
             params: dict[str, str | int] = {
                 "country": site.geography.countries[0], "region": site.geography.regions[0],

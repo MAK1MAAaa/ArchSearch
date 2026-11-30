@@ -11,6 +11,7 @@ from fastapi.testclient import TestClient
 from archsearch import minas_data as cohort
 from archsearch.api import create_app
 from archsearch.corpus import build_document, load_pre_merimee_corpus, load_pre_minas_corpus
+from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.supplement_data import base_contract
 
@@ -68,8 +69,11 @@ def test_shipped_review_rebuilds_twice_without_raw_pages_or_csv(tmp_path: Path) 
 
 
 @pytest.fixture(scope="module")
-def minas_client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient]:
-    with TestClient(create_app(home=tmp_path_factory.mktemp("minas-offline"))) as client:
+def minas_client(
+    tmp_path_factory: pytest.TempPathFactory, shipped_corpus: list[Site],
+) -> Iterator[TestClient]:
+    app = create_app(home=tmp_path_factory.mktemp("minas-offline"), sites=shipped_corpus)
+    with TestClient(app) as client:
         yield client
 
 

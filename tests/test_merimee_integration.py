@@ -19,6 +19,7 @@ from archsearch.corpus import (
     load_pre_merimee_corpus,
     load_pre_merimee_extension_corpus,
 )
+from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.supplement_data import base_contract
 
@@ -69,8 +70,11 @@ def test_frozen449_rebuilds_offline_twice_without_original_pages_or_csv(tmp_path
 
 
 @pytest.fixture(scope="module")
-def merimee_client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient]:
-    with TestClient(create_app(home=tmp_path_factory.mktemp("merimee-offline"))) as client:
+def merimee_client(
+    tmp_path_factory: pytest.TempPathFactory, shipped_corpus: list[Site],
+) -> Iterator[TestClient]:
+    app = create_app(home=tmp_path_factory.mktemp("merimee-offline"), sites=shipped_corpus)
+    with TestClient(app) as client:
         yield client
 
 

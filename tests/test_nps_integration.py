@@ -12,6 +12,7 @@ from archsearch import nps_data as cohort
 from archsearch import nps_spatial_data as spatial
 from archsearch.api import create_app
 from archsearch.corpus import build_document, load_pre_australia_corpus, load_pre_nps_corpus
+from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.supplement_data import base_contract
 
@@ -68,8 +69,10 @@ def test_four_published_files_rebuild_deterministically_offline(tmp_path: Path) 
         assert {name: (tmp_path / name).read_bytes() for name in expected} == expected
 
 
-def test_public_private_duplicate_names_and_second_point_in_real_api(tmp_path: Path) -> None:
-    with TestClient(create_app(home=tmp_path)) as client:
+def test_public_private_duplicate_names_and_second_point_in_real_api(
+    tmp_path: Path, shipped_corpus: list[Site],
+) -> None:
+    with TestClient(create_app(home=tmp_path, sites=shipped_corpus)) as client:
         report = client.get("/api/coverage").json()
         assert report["total"] == 6395 and report["corpus_version"] == "global-v24"
         assert len(report["countries"]) == 248 and len(report["regions"]) == 7
