@@ -6,14 +6,14 @@ import pytest
 from fastapi.testclient import TestClient
 
 from archsearch.api import create_app
-from archsearch.corpus import CORPUS_VERSION, load_corpus, load_guyana_corpus
+from archsearch.corpus import CORPUS_VERSION, load_guyana_corpus
 from archsearch.domain import Site
 from archsearch.target_data import DATA_DIR, IRELAND, load_targets, rebuild_targets
 
 
 @pytest.fixture(scope="module")
-def sites() -> list[Site]:
-    return load_corpus()
+def sites(shipped_corpus: list[Site]) -> list[Site]:
+    return shipped_corpus
 
 
 def test_irish_points_rebuild_and_preserve_the_original_corpus(

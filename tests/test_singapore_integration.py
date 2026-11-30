@@ -11,6 +11,7 @@ from fastapi.testclient import TestClient
 from archsearch import singapore_data as cohort
 from archsearch.api import create_app
 from archsearch.corpus import build_document, load_pre_minas_corpus, load_pre_singapore_corpus
+from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.supplement_data import base_contract
 
@@ -67,8 +68,11 @@ def test_shipped_facts_rebuild_twice_without_source_cache(tmp_path: Path) -> Non
 
 
 @pytest.fixture(scope="module")
-def singapore_client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient]:
-    with TestClient(create_app(home=tmp_path_factory.mktemp("sg-offline-api"))) as client:
+def singapore_client(
+    tmp_path_factory: pytest.TempPathFactory, shipped_corpus: list[Site],
+) -> Iterator[TestClient]:
+    app = create_app(home=tmp_path_factory.mktemp("sg-offline-api"), sites=shipped_corpus)
+    with TestClient(app) as client:
         yield client
 
 
@@ -144,6 +148,7 @@ def test_original_names_remain_searchable_without_model_or_external_network(
     assert missing.status_code == 503
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_twenty_paired_diagnostics_do_not_create_relevance_judgments(tmp_path: Path) -> None:
     queries = cohort.DATA_DIR / "queries-singapore.json"
     assert [pair.id for pair in load_queries(queries)] == [

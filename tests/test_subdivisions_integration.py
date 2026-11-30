@@ -5,13 +5,16 @@ from __future__ import annotations
 import hashlib
 import json
 
-from archsearch.corpus import CORPUS_VERSION, build_document, load_corpus
+from archsearch.corpus import CORPUS_VERSION, build_document
+from archsearch.domain import Site
 from archsearch.subdivisions import SubdivisionIndex
 from archsearch.supplement_data import base_contract
 
 
-def test_shipped_memberships_cover_canada_without_changing_corpus() -> None:
-    sites = load_corpus()
+def test_shipped_memberships_cover_canada_without_changing_corpus(
+    shipped_corpus: list[Site],
+) -> None:
+    sites = shipped_corpus
     original = sites[:2976]
     assert base_contract(original) == {
         "base_count": 2976,

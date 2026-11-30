@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import pytest
 
+from archsearch import evaluation
 from archsearch.corpus import load_corpus
 from archsearch.domain import PeriodEvidence, Site
 
@@ -47,3 +48,11 @@ def sample_sites() -> list[Site]:
 def shipped_corpus() -> list[Site]:
     """Load and verify the immutable shipped corpus once for read-only data tests."""
     return load_corpus()
+
+
+@pytest.fixture
+def use_shipped_evaluation_corpus(
+    monkeypatch: pytest.MonkeyPatch, shipped_corpus: list[Site],
+) -> None:
+    """Reuse real corpus facts while running the full query evaluation."""
+    monkeypatch.setattr(evaluation, "load_corpus", lambda: shipped_corpus)

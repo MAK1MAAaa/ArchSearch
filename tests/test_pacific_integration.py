@@ -8,6 +8,7 @@ from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
 
+import pytest
 from fastapi.testclient import TestClient
 
 from archsearch import pacific_data as cohort
@@ -105,6 +106,7 @@ def test_real_api_dot_identifier_country_browse_null_bounds_and_keyword_mode(
             assert result.json()["results"][0]["site"]["id"] == site.id
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_pacific_diagnostics_keep_metrics_unconfirmed_without_a_model(tmp_path: Path) -> None:
     queries = cohort.DATA_DIR / "queries-pacific.json"
     pairs = load_queries(queries)

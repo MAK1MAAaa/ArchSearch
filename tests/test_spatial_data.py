@@ -13,7 +13,7 @@ from typing import Any
 import pytest
 
 from archsearch import spatial_data as spatial
-from archsearch.corpus import load_corpus
+from archsearch.domain import Site
 
 
 def record(identifier: str = "123") -> dict[str, Any]:
@@ -135,8 +135,10 @@ def test_identity_bridge_requires_complete_unique_authority_mapping(mode: str) -
         spatial.normalize_locations(rows, bridge)
 
 
-def test_bundled_source_points_do_not_change_site_representatives() -> None:
-    sites = load_corpus()
+def test_bundled_source_points_do_not_change_site_representatives(
+    shipped_corpus: list[Site],
+) -> None:
+    sites = shipped_corpus
     originals = [site.model_dump(mode="json") for site in sites]
     locations = spatial.load_world_locations()
     assert locations.version == "world-locations-v1"

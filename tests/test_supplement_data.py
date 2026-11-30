@@ -548,8 +548,11 @@ def test_frozen_real_supplement_adds_38_countries_without_rewriting_the_1625_bas
 
 
 @pytest.fixture(scope="module")
-def bundled_client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient]:
-    with TestClient(create_app(home=tmp_path_factory.mktemp("supplement-offline"))) as client:
+def bundled_client(
+    tmp_path_factory: pytest.TempPathFactory, shipped_corpus: list[Site],
+) -> Iterator[TestClient]:
+    app = create_app(home=tmp_path_factory.mktemp("supplement-offline"), sites=shipped_corpus)
+    with TestClient(app) as client:
         yield client
 
 

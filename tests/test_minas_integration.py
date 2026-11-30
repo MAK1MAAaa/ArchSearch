@@ -134,6 +134,7 @@ def test_original_portuguese_fields_remain_searchable_without_model(
     }).status_code == 503
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_paired_diagnostics_leave_unconfirmed_relevance_metrics_null(tmp_path: Path) -> None:
     queries = cohort.DATA_DIR / "queries-minas.json"
     assert [pair.id for pair in load_queries(queries)] == [f"mg{number:02d}"

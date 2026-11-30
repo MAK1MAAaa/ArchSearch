@@ -146,6 +146,7 @@ def test_separate_mosque_minaret_scopes_do_not_create_phases_or_boundaries(
     assert all(h["site"]["id"] != "auth:fr-merimee:PA97300012" for h in hits)
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_new_diagnostic_queries_preserve_the_unconfirmed_relevance_gate(tmp_path: Path) -> None:
     queries = cohort.DATA_DIR / "queries-merimee-extension.json"
     assert [p.id for p in load_queries(queries)] == [f"mx{i:02}" for i in range(1, 21)]

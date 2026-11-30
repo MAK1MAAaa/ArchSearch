@@ -14,7 +14,6 @@ from archsearch.api import create_app
 from archsearch.corpus import (
     CORPUS_VERSION,
     build_document,
-    load_corpus,
     load_named_places_v1_corpus,
     load_pre_targets_corpus,
 )
@@ -28,8 +27,8 @@ TARGET = "auth:gb-shakespeare:grave"
 
 
 @pytest.fixture(scope="module")
-def current() -> list[Site]:
-    return load_corpus()
+def current(shipped_corpus: list[Site]) -> list[Site]:
+    return shipped_corpus
 
 
 @pytest.fixture(scope="module")
@@ -126,7 +125,7 @@ def test_named_queries_retrieve_verified_grave_without_llm_or_special_routing(
 def test_named_place_api_has_sources_phase_and_no_inferred_registered_area(
     current: list[Site], tmp_path: Path,
 ) -> None:
-    with TestClient(create_app(home=tmp_path)) as client:
+    with TestClient(create_app(home=tmp_path, sites=current)) as client:
         result = client.post("/api/search", json={
             "query": "寻找莎士比亚的坟墓", "mode": "bm25",
         }).json()
@@ -161,9 +160,11 @@ def test_guyana_batch_rebuilds_with_original_corpus_unchanged(
     ]
 
 
-def test_guyana_catalogue_keeps_source_scopes_and_distinct_event_precision(tmp_path: Path) -> None:
+def test_guyana_catalogue_keeps_source_scopes_and_distinct_event_precision(
+    current: list[Site], tmp_path: Path,
+) -> None:
     expected_total = 12
-    with TestClient(create_app(home=tmp_path)) as client:
+    with TestClient(create_app(home=tmp_path, sites=current)) as client:
         page = client.get("/api/sites", params={
             "country": "GY", "region": "latin-america-caribbean", "limit": 50,
         }).json()

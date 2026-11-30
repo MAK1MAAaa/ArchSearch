@@ -6,6 +6,7 @@ import json
 from collections import Counter
 from pathlib import Path
 
+import pytest
 from fastapi.testclient import TestClient
 
 from archsearch import nps_data as cohort
@@ -108,6 +109,7 @@ def test_public_private_duplicate_names_and_second_point_in_real_api(
         assert {"AS", "US"} <= set(blunts["geography"]["countries"])
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_nps_diagnostics_never_invent_relevance_judgments(tmp_path: Path) -> None:
     queries = cohort.DATA_DIR / "queries-nps-pacific.json"
     assert len(load_queries(queries)) == 20

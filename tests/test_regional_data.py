@@ -472,8 +472,11 @@ def test_regional_extension_preserves_all_600_original_chronology_reviews(
 
 
 @pytest.fixture(scope="module")
-def regional_client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient]:
-    with TestClient(create_app(home=tmp_path_factory.mktemp("regional-offline"))) as client:
+def regional_client(
+    tmp_path_factory: pytest.TempPathFactory, shipped_corpus: list[Site],
+) -> Iterator[TestClient]:
+    app = create_app(home=tmp_path_factory.mktemp("regional-offline"), sites=shipped_corpus)
+    with TestClient(app) as client:
         yield client
 
 
@@ -604,6 +607,7 @@ def test_shared_country_filters_preserve_separate_objects_and_source_regions(
     assert {hit["site"]["id"] for hit in search.json()["results"]} <= identifiers
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_regional_20_paired_queries_create_rankings_and_unscored_manual_template(
     tmp_path: Path,
 ) -> None:

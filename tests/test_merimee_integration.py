@@ -138,6 +138,7 @@ def test_commune_browse_retains_compound_values_and_existing_source_memberships(
     assert not client.get("/api/subdivisions?country=SG").json()["supported"]
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_original_name_bm25_works_without_model_and_evaluation_stays_unscored(
     merimee_client: TestClient, tmp_path: Path,
 ) -> None:
