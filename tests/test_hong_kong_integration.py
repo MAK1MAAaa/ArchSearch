@@ -11,6 +11,7 @@ from fastapi.testclient import TestClient
 from archsearch import hong_kong_data as cohort
 from archsearch.api import create_app
 from archsearch.corpus import build_document, load_pre_hong_kong_corpus, load_pre_singapore_corpus
+from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.hong_kong_areas import load_hong_kong_area_group
 from archsearch.supplement_data import base_contract
@@ -63,8 +64,11 @@ def test_shipped_facts_rebuild_twice_without_any_source_download(tmp_path: Path)
 
 
 @pytest.fixture(scope="module")
-def hong_kong_client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient]:
-    with TestClient(create_app(home=tmp_path_factory.mktemp("hk-offline-api"))) as client:
+def hong_kong_client(
+    tmp_path_factory: pytest.TempPathFactory, shipped_corpus: list[Site],
+) -> Iterator[TestClient]:
+    app = create_app(home=tmp_path_factory.mktemp("hk-offline-api"), sites=shipped_corpus)
+    with TestClient(app) as client:
         yield client
 
 
@@ -110,7 +114,7 @@ def test_source_polygons_are_separate_from_points_and_registration_extents(
 ) -> None:
     client = hong_kong_client
     status = client.get("/api/status").json()
-    assert status["corpus"]["count"] == 6054 and not status["semantic"]["ready"]
+    assert status["corpus"]["count"] == 6395 and not status["semantic"]["ready"]
     assert status["registered_areas"]["ready"]
     assert status["registered_areas"]["version"] == "registered-areas-v1+hong-kong-polygons-v1"
     assert (status["registered_areas"]["sites"], status["registered_areas"]["features"],
@@ -151,11 +155,12 @@ def test_original_traditional_chinese_names_are_searchable_without_a_model(
     assert missing_model.status_code == 503
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_twenty_paired_diagnostics_leave_relevance_metrics_unconfirmed(tmp_path: Path) -> None:
     queries = cohort.DATA_DIR / "queries-hong-kong.json"
     assert [pair.id for pair in load_queries(queries)] == [
         f"hk{number:02d}" for number in range(1, 21)
     ]
     report = evaluate_corpus(tmp_path / "no-model", tmp_path / "hk-rankings.json", queries=queries)
-    assert report["corpus_count"] == 6054 and report["metrics"] is None
+    assert report["corpus_count"] == 6395 and report["metrics"] is None
     assert not report["qrels"]["confirmed"] and not report["runs_complete"]

@@ -1,0 +1,1485 @@
+{
+  "base_count": 6384,
+  "base_ids_sha256": "48e756f34148cd8b779ec7052c6d7ea9609680794861e1b8e5e744f886f8331a",
+  "base_sites_sha256": "1e870987e40da992f7d273b3cff03fc2d6c3928de3d86dd04dc6ab5fb2fab9e8",
+  "cohort_version": "sparse-market-towns-and-museums-v1",
+  "corpus_version": "global-v24",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded the fixed named modern city gazetteer point to 0.001 degrees. It represents the historic Mbomou river town at settlement scale.",
+        "point": [
+          22.823,
+          4.744
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2707959938/7",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The government’s published study, physical page 76, explains the Nzakara ruler’s earlier Mbomou settlement and the village and nearby post forming the town in the early twentieth century. The article’s printed page 188 separately refers to the present town and distinguishes older capital Mbounguia. The independently rounded named city node represents the whole historic river town and omits precise plot and operational details.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded the fixed named modern city gazetteer point to 0.001 degrees. It represents the historic Mbomou river town at settlement scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Central African Ministry of Humanitarian Action and National Reconciliation and UNOPS",
+          "Jean-Noël Biraben, Cahiers d’Études africaines",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "A Central African government study traces Bangassou’s name to the Nzakara ruler who established a settlement by the Mbomou. It records the village and adjacent post forming the town in the early twentieth century.",
+        "description_zh": "中非共和国政府调查记载，班加苏因曾在姆博穆河畔建立聚落的恩扎卡拉统治者得名。20世纪初，原聚落与相邻的据点共同形成班加苏镇。",
+        "details": "中非共和国政府调查记载，班加苏因曾在姆博穆河畔建立聚落的恩扎卡拉统治者得名。20世纪初，原聚落与相邻的据点共同形成班加苏镇。",
+        "geography": {
+          "authority_id": "supplement:auth:cf-public:bangassou-historic-mbomou-river-town",
+          "countries": [
+            "CF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the Mbomou settlement, its name and early twentieth-century town formation.",
+            "id": "auth:cf-public:bangassou-historic-mbomou-river-town:cf-bangassou-national-history-study.pdf",
+            "license": null,
+            "publisher": "Central African Ministry of Humanitarian Action and National Reconciliation and UNOPS",
+            "revision": "Government and UNOPS field study, section 4.1.3.3, physical PDF page 76 Original SHA-256 958021e48c6ff47efc1589ae8c8f2e13dc7d0fa846d03b9b3d391fd58726cf0c.",
+            "title": "Étude d’Impact Environnemental et Social: Ville de Bangassou",
+            "uri": "https://documents1.worldbank.org/curated/en/783821615874541643/pdf/Etude-d-Impact-Environnemental-et-Social-pour-Realisation-des-Points-d-Eau-dans-la-Ville-de-Bangassou.pdf#page=76"
+          }
+        },
+        "id": "auth:cf-public:bangassou-historic-mbomou-river-town",
+        "location_precision": null,
+        "names": [
+          "Historic Bangassou River Town, Mbomou",
+          "中非共和国班加苏历史河镇",
+          "姆博穆河畔班加苏历史城镇",
+          "Bangassou Historic Town",
+          "Historic Bangassou",
+          "Bangassou, Mbomou"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          22.823,
+          4.744
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the Mbomou settlement, its name and early twentieth-century town formation.",
+            "id": "auth:cf-public:bangassou-historic-mbomou-river-town:cf-bangassou-national-history-study.pdf",
+            "license": null,
+            "publisher": "Central African Ministry of Humanitarian Action and National Reconciliation and UNOPS",
+            "revision": "Government and UNOPS field study, section 4.1.3.3, physical PDF page 76 Original SHA-256 958021e48c6ff47efc1589ae8c8f2e13dc7d0fa846d03b9b3d391fd58726cf0c.",
+            "title": "Étude d’Impact Environnemental et Social: Ville de Bangassou",
+            "uri": "https://documents1.worldbank.org/curated/en/783821615874541643/pdf/Etude-d-Impact-Environnemental-et-Social-pour-Realisation-des-Points-d-Eau-dans-la-Ville-de-Bangassou.pdf#page=76"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the nineteenth-century history of the Nzakara and of the ruler Bangassou.",
+            "id": "auth:cf-public:bangassou-historic-mbomou-river-town:cf-bangassou-nzakara-persee.html",
+            "license": null,
+            "publisher": "Jean-Noël Biraben, Cahiers d’Études africaines",
+            "revision": "1987 study, printed page 188 Original SHA-256 c868373b3015655f04a7932621bb0793a6aee90d8a020749346f28a93fc29ec0.",
+            "title": "Anne Retel-Laurentin et les Nzakara",
+            "uri": "https://www.persee.fr/doc/cea_0008-0055_1987_num_27_105_3200?pageId=T1_188"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies Bangassou, the named settlement on the Mbomou.",
+            "id": "auth:cf-public:bangassou-historic-mbomou-river-town:cf-bangassou-town-label-osm-v7.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM node 2707959938 v7 Original SHA-256 c14cf0a0f67c3ff86aba82e6eaed02598bad956b382edf3360b97c0448ae10f5.",
+            "title": "Bangassou fixed public gazetteer record",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2707959938/7"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Checks the town-scale point against the surrounding mapped urban context.",
+            "id": "auth:cf-public:bangassou-historic-mbomou-river-town:cf-bangassou-town-label-open-area.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Cropped current OSM city vicinity Original SHA-256 c75727122ddf7a40032d41c79521bfc4788120ed9e77ef815222947965a1bc95.",
+            "title": "Mapped Bangassou town context",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=22.820,4.740,22.826,4.748"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:cf-public:bangassou-historic-mbomou-river-town:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://documents1.worldbank.org/curated/en/783821615874541643/pdf/Etude-d-Impact-Environnemental-et-Social-pour-Realisation-des-Points-d-Eau-dans-la-Ville-de-Bangassou.pdf#page=76",
+        "title": "Historic Bangassou River Town, Mbomou",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cf-bangassou-national-history-study.pdf",
+          "sha256": "958021e48c6ff47efc1589ae8c8f2e13dc7d0fa846d03b9b3d391fd58726cf0c",
+          "uri": "https://documents1.worldbank.org/curated/en/783821615874541643/pdf/Etude-d-Impact-Environnemental-et-Social-pour-Realisation-des-Points-d-Eau-dans-la-Ville-de-Bangassou.pdf#page=76"
+        },
+        {
+          "filename": "cf-bangassou-nzakara-persee.html",
+          "sha256": "c868373b3015655f04a7932621bb0793a6aee90d8a020749346f28a93fc29ec0",
+          "uri": "https://www.persee.fr/doc/cea_0008-0055_1987_num_27_105_3200?pageId=T1_188"
+        },
+        {
+          "filename": "cf-bangassou-town-label-osm-v7.xml",
+          "sha256": "c14cf0a0f67c3ff86aba82e6eaed02598bad956b382edf3360b97c0448ae10f5",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2707959938/7"
+        },
+        {
+          "filename": "cf-bangassou-town-label-open-area.xml",
+          "sha256": "c75727122ddf7a40032d41c79521bfc4788120ed9e77ef815222947965a1bc95",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=22.820,4.740,22.826,4.748"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point from the fixed museum marker inside the matching mapped public museum building. The point represents the historic museum compound.",
+        "point": [
+          -4.0242,
+          5.3336
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/3784811219/6",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked physical page 24 of the Ivorian cultural directory and page 183 of the regional culture directorate’s original museum study. The 1942 event relates to the craft centre that preceded the state-run museum. Independent location reconstruction places both the fixed museum name point and the rounded point inside the same public museum footprint and outside differently used parcels. The draft does not assert an individual building construction year or current visitor opening.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded point from the fixed museum marker inside the matching mapped public museum building. The point represents the historic museum compound.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Côte d’Ivoire Ministry of Culture and Francophonie",
+          "Ernest Kpan, Direction Régionale de la Culture Bounkani-Bouna, in ICOFOM",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Côte d’Ivoire’s cultural statistics list the state-run Museum of Civilisations in Abidjan’s Plateau district. A study by the regional culture directorate documents its origin as a craft centre in 1942 and the layout of the museum site.",
+        "description_zh": "科特迪瓦文化统计年鉴将文明博物馆列为阿比让高原区的公立博物馆。地方文化主管机构的研究记载了其1942年作为工艺中心的历史，以及博物馆场地的布局。",
+        "details": "科特迪瓦文化统计年鉴将文明博物馆列为阿比让高原区的公立博物馆。地方文化主管机构的研究记载了其1942年作为工艺中心的历史，以及博物馆场地的布局。",
+        "geography": {
+          "authority_id": "supplement:auth:ci-public:abidjan-historic-museum-of-civilisations",
+          "countries": [
+            "CI"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the Museum of Civilisations as a public Plateau museum and records its 1942 origin.",
+            "id": "auth:ci-public:abidjan-historic-museum-of-civilisations:ci-abidjan-civilisations-ministry-directory.pdf",
+            "license": null,
+            "publisher": "Côte d’Ivoire Ministry of Culture and Francophonie",
+            "revision": "Government public museums table, physical PDF page 24 Original SHA-256 3062aec6d9e3c742cc4d06842eb0c75f3007c9d73e73aa89e61aa28acdd94f3f.",
+            "title": "Annuaire des statistiques culturelles",
+            "uri": "https://culture.gouv.ci/uploads/publications/177918948235.pdf#page=24"
+          }
+        },
+        "id": "auth:ci-public:abidjan-historic-museum-of-civilisations",
+        "location_precision": null,
+        "names": [
+          "Historic Museum of Civilisations Site, Abidjan",
+          "科特迪瓦阿比让文明博物馆历史馆区",
+          "科特迪瓦文明博物馆",
+          "Musée des Civilisations de Côte d’Ivoire",
+          "Museum of Civilisations of Côte d’Ivoire",
+          "Musée National d’Abidjan"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -4.0242,
+          5.3336
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the Museum of Civilisations as a public Plateau museum and records its 1942 origin.",
+            "id": "auth:ci-public:abidjan-historic-museum-of-civilisations:ci-abidjan-civilisations-ministry-directory.pdf",
+            "license": null,
+            "publisher": "Côte d’Ivoire Ministry of Culture and Francophonie",
+            "revision": "Government public museums table, physical PDF page 24 Original SHA-256 3062aec6d9e3c742cc4d06842eb0c75f3007c9d73e73aa89e61aa28acdd94f3f.",
+            "title": "Annuaire des statistiques culturelles",
+            "uri": "https://culture.gouv.ci/uploads/publications/177918948235.pdf#page=24"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the historic craft centre and describes the Museum of Civilisations compound.",
+            "id": "auth:ci-public:abidjan-historic-museum-of-civilisations:ci-abidjan-civilisations-icofom-history.pdf",
+            "license": null,
+            "publisher": "Ernest Kpan, Direction Régionale de la Culture Bounkani-Bouna, in ICOFOM",
+            "revision": "ICOFOM proceedings, physical PDF page 183, printed page 181 Original SHA-256 7489d3321b7cf652f4bc461a915583ee41299f6aa41e36e7cd747440b368cdee.",
+            "title": "Musées et bibliothèques en Côte d’Ivoire",
+            "uri": "https://icofom.mini.icom.museum/wp-content/uploads/sites/18/2022/03/2018_des_lieux_pour_penser_musees_bibliotheques_theatres.pdf#page=183"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the fixed museum identity and location on the Plateau site.",
+            "id": "auth:ci-public:abidjan-historic-museum-of-civilisations:ci-abidjan-civilisations-osm-marker-v6.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM node 3784811219 v6 Original SHA-256 d4a9a71e6ee8a6791ed8e833807feaf0d3d9fe33e08b2da7a8ed1df637a7eb74.",
+            "title": "Named Museum of Civilisations public map marker",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/3784811219/6"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies the public site outline and the representative position.",
+            "id": "auth:ci-public:abidjan-historic-museum-of-civilisations:ci-abidjan-civilisations-osm-building-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 322322634 v1 with ordered nodes Original SHA-256 b19092de1e0fd80617c9a919b95d2fc58c08a2c1406e434e62f6fb6c7262821d.",
+            "title": "Mapped public building containing the Museum of Civilisations marker",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/322322634/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the feature identity and ordered boundary nodes.",
+            "id": "auth:ci-public:abidjan-historic-museum-of-civilisations:ci-abidjan-civilisations-osm-building-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 322322634 v1 Original SHA-256 8bbd5baf5a8ee0315806d30f1fb1a1d423cc4e548940141a1cb7e93320a2a33e.",
+            "title": "Mapped public building containing the Museum of Civilisations marker, fixed version",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/322322634/1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:ci-public:abidjan-historic-museum-of-civilisations:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://culture.gouv.ci/uploads/publications/177918948235.pdf#page=24",
+        "title": "Historic Museum of Civilisations Site, Abidjan",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ci-abidjan-civilisations-ministry-directory.pdf",
+          "sha256": "3062aec6d9e3c742cc4d06842eb0c75f3007c9d73e73aa89e61aa28acdd94f3f",
+          "uri": "https://culture.gouv.ci/uploads/publications/177918948235.pdf#page=24"
+        },
+        {
+          "filename": "ci-abidjan-civilisations-icofom-history.pdf",
+          "sha256": "7489d3321b7cf652f4bc461a915583ee41299f6aa41e36e7cd747440b368cdee",
+          "uri": "https://icofom.mini.icom.museum/wp-content/uploads/sites/18/2022/03/2018_des_lieux_pour_penser_musees_bibliotheques_theatres.pdf#page=183"
+        },
+        {
+          "filename": "ci-abidjan-civilisations-osm-marker-v6.xml",
+          "sha256": "d4a9a71e6ee8a6791ed8e833807feaf0d3d9fe33e08b2da7a8ed1df637a7eb74",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/3784811219/6"
+        },
+        {
+          "filename": "ci-abidjan-civilisations-osm-building-full.xml",
+          "sha256": "b19092de1e0fd80617c9a919b95d2fc58c08a2c1406e434e62f6fb6c7262821d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/322322634/full"
+        },
+        {
+          "filename": "ci-abidjan-civilisations-osm-building-v1.xml",
+          "sha256": "8bbd5baf5a8ee0315806d30f1fb1a1d423cc4e548940141a1cb7e93320a2a33e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/322322634/1"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded interior point at the named arboretum landscape scale, excluding any individual specimen.",
+        "point": [
+          9.49,
+          0.416
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/322816664/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The managing institute’s 2020 journal, page 2, records forestry development in 1931, while Gabon’s FAO-submitted national report, page 35, uses 1934. The institution’s current summary separately dates creation to 1954, and a field collections assessment confirms initial development in 1931. The draft properly describes early 1930s development and only the historic arboretum landscape. Reconstructed the pinned named park footprint and confirmed the coarse point well inside it.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded interior point at the named arboretum landscape scale, excluding any individual specimen.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "IPHAMETRA",
+          "Republic of Gabon, national report published by FAO",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Gabon’s research institute documents the early 1930s development of Sibang Arboretum for forestry research. Gabon’s national forest resources report identifies the same historic research landscape in Libreville.",
+        "description_zh": "加蓬科研机构记载，西邦树木园在20世纪30年代初开始建设，用于林业研究。加蓬国家森林资源报告也记录了利伯维尔的这片历史研究景观。",
+        "details": "加蓬科研机构记载，西邦树木园在20世纪30年代初开始建设，用于林业研究。加蓬国家森林资源报告也记录了利伯维尔的这片历史研究景观。",
+        "geography": {
+          "authority_id": "supplement:auth:ga-public:libreville-sibang-historic-arboretum",
+          "countries": [
+            "GA"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the early forestry layout of Sibang by the tropical forestry centre.",
+            "id": "auth:ga-public:libreville-sibang-historic-arboretum:ga-sibang-operating-institute-journal.pdf",
+            "license": null,
+            "publisher": "IPHAMETRA",
+            "revision": "July 2020 institutional journal, physical PDF page 2 Original SHA-256 cf0db406ed76f962dc388346d1ea70ef44a8a7901e6f6b6f1e72ad22a9cc94f6.",
+            "title": "IPHAMETRA Actu, no. 2",
+            "uri": "https://iphametra.org/app/document/JOURNAL%20IPHAMETRA%20-%20NUMERO%202%20-%20JUILLET%202020.pdf#page=2"
+          }
+        },
+        "id": "auth:ga-public:libreville-sibang-historic-arboretum",
+        "location_precision": null,
+        "names": [
+          "Historic Sibang Arboretum, Libreville",
+          "加蓬利伯维尔西邦历史树木园",
+          "西邦树木园",
+          "Arboretum de Sibang",
+          "Sibang Arboretum"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.49,
+          0.416
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the early forestry layout of Sibang by the tropical forestry centre.",
+            "id": "auth:ga-public:libreville-sibang-historic-arboretum:ga-sibang-operating-institute-journal.pdf",
+            "license": null,
+            "publisher": "IPHAMETRA",
+            "revision": "July 2020 institutional journal, physical PDF page 2 Original SHA-256 cf0db406ed76f962dc388346d1ea70ef44a8a7901e6f6b6f1e72ad22a9cc94f6.",
+            "title": "IPHAMETRA Actu, no. 2",
+            "uri": "https://iphametra.org/app/document/JOURNAL%20IPHAMETRA%20-%20NUMERO%202%20-%20JUILLET%202020.pdf#page=2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the early 1930s research arboretum and its managing institute.",
+            "id": "auth:ga-public:libreville-sibang-historic-arboretum:ga-sibang-gabon-national-fao-report.pdf",
+            "license": null,
+            "publisher": "Republic of Gabon, national report published by FAO",
+            "revision": "State country report, physical PDF page 35 Original SHA-256 3555f947d9bf39d8bb9684ca7401c9dc0b55eea81e579d99964652d6ba7c1aed.",
+            "title": "État des Ressources Génétiques Forestières dans le Monde: Gabon",
+            "uri": "https://www.fao.org/4/i3825e/i3825e27.pdf#page=35"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies the public site outline and the representative position.",
+            "id": "auth:ga-public:libreville-sibang-historic-arboretum:ga-sibang-arboretum-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 322816664 v5 with ordered nodes Original SHA-256 86947e6b1a88a3a7c12deb0b82ff65ac80d2fcbb637c2a9b5423c2916b83302b.",
+            "title": "Named Sibang Arboretum landscape",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/322816664/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the feature identity and ordered boundary nodes.",
+            "id": "auth:ga-public:libreville-sibang-historic-arboretum:ga-sibang-arboretum-osm-v5.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 322816664 v5 Original SHA-256 93bd95bc87ca2bafe9b0b3d7026dfc0626e30aeb70e1c3de361b8d4a71d770e6.",
+            "title": "Named Sibang Arboretum landscape, fixed version",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/322816664/5"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:ga-public:libreville-sibang-historic-arboretum:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://iphametra.org/app/document/JOURNAL%20IPHAMETRA%20-%20NUMERO%202%20-%20JUILLET%202020.pdf#page=2",
+        "title": "Historic Sibang Arboretum, Libreville",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ga-sibang-operating-institute-journal.pdf",
+          "sha256": "cf0db406ed76f962dc388346d1ea70ef44a8a7901e6f6b6f1e72ad22a9cc94f6",
+          "uri": "https://iphametra.org/app/document/JOURNAL%20IPHAMETRA%20-%20NUMERO%202%20-%20JUILLET%202020.pdf#page=2"
+        },
+        {
+          "filename": "ga-sibang-gabon-national-fao-report.pdf",
+          "sha256": "3555f947d9bf39d8bb9684ca7401c9dc0b55eea81e579d99964652d6ba7c1aed",
+          "uri": "https://www.fao.org/4/i3825e/i3825e27.pdf#page=35"
+        },
+        {
+          "filename": "ga-sibang-arboretum-osm-full.xml",
+          "sha256": "86947e6b1a88a3a7c12deb0b82ff65ac80d2fcbb637c2a9b5423c2916b83302b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/322816664/full"
+        },
+        {
+          "filename": "ga-sibang-arboretum-osm-v5.xml",
+          "sha256": "93bd95bc87ca2bafe9b0b3d7026dfc0626e30aeb70e1c3de361b8d4a71d770e6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/322816664/5"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded representative point inside the separately mapped public memorial museum outline at the former Casa Gouveia site.",
+        "point": [
+          -16.16595,
+          12.27773
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/991715398/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The public memorial museum and architectural conservation partner identify Casa Gouveia and the July 2016 opening. The operator identifies the permanent exhibition with the former commercial building and separately lists Fort São José. Reconstructed the fixed named public museum outline and measured separation from the independently mapped fort. The point identifies the museum at the former Casa Gouveia site, without attributing all present fabric to the original building.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded representative point inside the separately mapped public memorial museum outline at the former Casa Gouveia site.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Memorial da Escravatura e do Tráfico Negreiro, Acção para o Desenvolvimento",
+          "Fundação Mário Soares e Maria Barroso",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The museum and its conservation partner identify the former Casa Gouveia in Cacheu as a historic commercial building restored as a memorial museum. The partner records the opening of the memorial museum in 2016.",
+        "description_zh": "博物馆运营机构及参与修复的基金会指出，卡谢乌的古维亚旧商号是一处历史建筑，经修复后改为纪念馆。基金会记载，纪念馆于2016年启用。",
+        "details": "博物馆运营机构及参与修复的基金会指出，卡谢乌的古维亚旧商号是一处历史建筑，经修复后改为纪念馆。基金会记载，纪念馆于2016年启用。",
+        "geography": {
+          "authority_id": "supplement:auth:gw-public:cacheu-historic-casa-gouveia-museum",
+          "countries": [
+            "GW"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Names Casa Gouveia in Cacheu and documents the conversion of the historic premises.",
+            "id": "auth:gw-public:cacheu-historic-casa-gouveia-museum:gw-cacheu-casa-gouveia-museum.html",
+            "license": null,
+            "publisher": "Memorial da Escravatura e do Tráfico Negreiro, Acção para o Desenvolvimento",
+            "revision": "Museum operator institutional history Original SHA-256 63739c7cb07c25d58b02f8bc83608c53c95fa3ea8f738486a854773fc6001b75.",
+            "title": "O Memorial, Quem Somos",
+            "uri": "https://memorialcacheu.org/sobre.php"
+          }
+        },
+        "id": "auth:gw-public:cacheu-historic-casa-gouveia-museum",
+        "location_precision": null,
+        "names": [
+          "Historic Casa Gouveia, Cacheu Memorial Museum",
+          "几内亚比绍卡谢乌古维亚历史馆舍",
+          "卡谢乌奴隶贸易历史纪念馆",
+          "Casa Gouveia de Cacheu",
+          "Memorial da Escravatura e do Tráfico Negreiro de Cacheu",
+          "Cacheu Memorial Museum"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -16.16595,
+          12.27773
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Names Casa Gouveia in Cacheu and documents the conversion of the historic premises.",
+            "id": "auth:gw-public:cacheu-historic-casa-gouveia-museum:gw-cacheu-casa-gouveia-museum.html",
+            "license": null,
+            "publisher": "Memorial da Escravatura e do Tráfico Negreiro, Acção para o Desenvolvimento",
+            "revision": "Museum operator institutional history Original SHA-256 63739c7cb07c25d58b02f8bc83608c53c95fa3ea8f738486a854773fc6001b75.",
+            "title": "O Memorial, Quem Somos",
+            "uri": "https://memorialcacheu.org/sobre.php"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Names the historic Casa Gouveia building as the subject of the museum conversion.",
+            "id": "auth:gw-public:cacheu-historic-casa-gouveia-museum:gw-cacheu-casa-gouveia-foundation-renovation.html",
+            "license": null,
+            "publisher": "Fundação Mário Soares e Maria Barroso",
+            "revision": "Project-partner report on the restoration Original SHA-256 67667bec2c59d70356e3f352910b68bef2c8473212466c24df181cd5a6abd494.",
+            "title": "Memorial da Escravatura, Cacheu",
+            "uri": "https://fmsoaresbarroso.pt/fundacao/noticias/memorial-da-escravatura-cacheu"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the opening of the museum memorial in Cacheu.",
+            "id": "auth:gw-public:cacheu-historic-casa-gouveia-museum:gw-cacheu-casa-gouveia-foundation-opening.html",
+            "license": null,
+            "publisher": "Fundação Mário Soares e Maria Barroso",
+            "revision": "Project-partner opening report, 8 July 2016 Original SHA-256 ac92d061f894ace7e22dd7f33ca49cb197165ab4822f8b4b2aef7049ecacab9e.",
+            "title": "Inauguração do Memorial da Escravatura e do Tráfico Negreiro",
+            "uri": "https://fmsoaresbarroso.pt/fundacao/noticias/inauguracao-do-memorial-da-escravatura-e-do-trafico-negreiro"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Places the permanent exhibition in the former fortified commercial house in historic Cacheu.",
+            "id": "auth:gw-public:cacheu-historic-casa-gouveia-museum:gw-cacheu-casa-gouveia-spaces.html",
+            "license": null,
+            "publisher": "Memorial da Escravatura e do Tráfico Negreiro, Acção para o Desenvolvimento",
+            "revision": "Museum operator public venue description Original SHA-256 c538341b3c963f48223a74836f11146064434b6b08df02d7b4c0f6ebc50b3371.",
+            "title": "Espaços do Memorial",
+            "uri": "https://memorialcacheu.org/espacos.php"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies the public site outline and the representative position.",
+            "id": "auth:gw-public:cacheu-historic-casa-gouveia-museum:gw-cacheu-casa-gouveia-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 991715398 v3 with ordered nodes Original SHA-256 a7a16c158879ec8134d1777cba37b56e97f86e2166d9da659522c3e4f9b865c1.",
+            "title": "Named memorial museum building at the Casa Gouveia site",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/991715398/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the feature identity and ordered boundary nodes.",
+            "id": "auth:gw-public:cacheu-historic-casa-gouveia-museum:gw-cacheu-casa-gouveia-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 991715398 v3 Original SHA-256 844e140774e94579c1fc3a75fc25144262d9fc31d033e166f32024efea28be9c.",
+            "title": "Named memorial museum building at the Casa Gouveia site, fixed version",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/991715398/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:gw-public:cacheu-historic-casa-gouveia-museum:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://memorialcacheu.org/sobre.php",
+        "title": "Historic Casa Gouveia, Cacheu Memorial Museum",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gw-cacheu-casa-gouveia-museum.html",
+          "sha256": "63739c7cb07c25d58b02f8bc83608c53c95fa3ea8f738486a854773fc6001b75",
+          "uri": "https://memorialcacheu.org/sobre.php"
+        },
+        {
+          "filename": "gw-cacheu-casa-gouveia-foundation-renovation.html",
+          "sha256": "67667bec2c59d70356e3f352910b68bef2c8473212466c24df181cd5a6abd494",
+          "uri": "https://fmsoaresbarroso.pt/fundacao/noticias/memorial-da-escravatura-cacheu"
+        },
+        {
+          "filename": "gw-cacheu-casa-gouveia-foundation-opening.html",
+          "sha256": "ac92d061f894ace7e22dd7f33ca49cb197165ab4822f8b4b2aef7049ecacab9e",
+          "uri": "https://fmsoaresbarroso.pt/fundacao/noticias/inauguracao-do-memorial-da-escravatura-e-do-trafico-negreiro"
+        },
+        {
+          "filename": "gw-cacheu-casa-gouveia-spaces.html",
+          "sha256": "c538341b3c963f48223a74836f11146064434b6b08df02d7b4c0f6ebc50b3371",
+          "uri": "https://memorialcacheu.org/espacos.php"
+        },
+        {
+          "filename": "gw-cacheu-casa-gouveia-osm-full.xml",
+          "sha256": "a7a16c158879ec8134d1777cba37b56e97f86e2166d9da659522c3e4f9b865c1",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/991715398/full"
+        },
+        {
+          "filename": "gw-cacheu-casa-gouveia-osm-v3.xml",
+          "sha256": "844e140774e94579c1fc3a75fc25144262d9fc31d033e166f32024efea28be9c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/991715398/3"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Select the closest 0.001-degree grid point to the published village label among inland points buffered from the lake shoreline and individual buildings. It is an approximate whole-landscape reference on the inland side of the lake.",
+        "point": [
+          43.37,
+          -11.375
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/map?bbox=43.340,-11.388,43.376,-11.354",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The Comorian national research centre’s 2026 Tentative List text explicitly defines the whole sacred lake-and-mosque landscape and describes the volcanic depression and historic village mosque. Independently checked the original territorial law and visually compared the national strategy’s physical page 36 map, where the lake is immediately east of the named northern coastal village, matching the frozen ODbL coast and water geometry. The National Tourism Office separately presents this lake on Ngazidja. The tentative metadata pin is about 2.2 km away from the mapped lake and was not used. The independently reproduced inland 0.001-degree reference stands clear of water, structures, and the mosque and represents the whole cultural landscape. It includes no site access, exact sacred feature, or management-authorization claims.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Select the closest 0.001-degree grid point to the published village label among inland points buffered from the lake shoreline and individual buildings. It is an approximate whole-landscape reference on the inland side of the lake.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Centre national de documentation et de recherche scientifique (Union of the Comoros)",
+          "Ministère de l’Environnement chargé du Tourisme (Union of the Comoros)",
+          "Union of the Comoros",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Comorian national research centre describes a cultural landscape at Bangoi Kouni in its World Heritage Tentative List submission. The landscape includes a salt lake in a volcanic depression and the village’s historic Chiouda Mosque. The national biodiversity strategy maps the lake on the north coast of Ngazidja.",
+        "description_zh": "科摩罗国家文献与科研中心在世界遗产预备名录申报中描述了班戈伊库尼的文化景观。景观包括火山洼地中的盐湖与村中的历史清真寺希乌达。科摩罗国家生物多样性战略标示了大科摩罗岛北岸的盐湖。",
+        "details": "科摩罗国家文献与科研中心在世界遗产预备名录申报中描述了班戈伊库尼的文化景观。景观包括火山洼地中的盐湖与村中的历史清真寺希乌达。科摩罗国家生物多样性战略标示了大科摩罗岛北岸的盐湖。",
+        "geography": {
+          "authority_id": "supplement:auth:km-public:bangoi-kouni-lac-sale-chiouda-cultural-landscape",
+          "countries": [
+            "KM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the assembled historical and cultural landscape, its salt lake, and the historic village mosque.",
+            "id": "auth:km-public:bangoi-kouni-lac-sale-chiouda-cultural-landscape:km-bangoi-kouni-cnrd-unesco-landscape-proposal.html",
+            "license": null,
+            "publisher": "Centre national de documentation et de recherche scientifique (Union of the Comoros)",
+            "revision": "UNESCO Tentative List submission 6981, 19 March 2026 Original SHA-256 90232d113e44b19c289251f76b8c48e822c9d88e8962918016fd8326372c9609.",
+            "title": "Paysage culturel sacré du Lac Salé et de la Mosquée Chiouda de Bangoi Kouni",
+            "uri": "https://whc.unesco.org/en/tentativelists/6981/"
+          }
+        },
+        "id": "auth:km-public:bangoi-kouni-lac-sale-chiouda-cultural-landscape",
+        "location_precision": null,
+        "names": [
+          "Lac Salé and Chiouda Cultural Landscape, Bangoi Kouni",
+          "科摩罗班戈伊库尼盐湖与希乌达清真寺文化景观",
+          "班戈伊库尼盐湖文化景观",
+          "Paysage culturel du Lac Salé et de la Mosquée Chiouda de Bangoi Kouni",
+          "Bangoi-Kouni Sacred Lake and Chiouda Cultural Landscape",
+          "Lac Niamawi and Mosquée Chiounda, Bangoua Kouni"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          43.37,
+          -11.375
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the assembled historical and cultural landscape, its salt lake, and the historic village mosque.",
+            "id": "auth:km-public:bangoi-kouni-lac-sale-chiouda-cultural-landscape:km-bangoi-kouni-cnrd-unesco-landscape-proposal.html",
+            "license": null,
+            "publisher": "Centre national de documentation et de recherche scientifique (Union of the Comoros)",
+            "revision": "UNESCO Tentative List submission 6981, 19 March 2026 Original SHA-256 90232d113e44b19c289251f76b8c48e822c9d88e8962918016fd8326372c9609.",
+            "title": "Paysage culturel sacré du Lac Salé et de la Mosquée Chiouda de Bangoi Kouni",
+            "uri": "https://whc.unesco.org/en/tentativelists/6981/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Maps Lac Salé independently by the named village of Bangoi Kouni on the north coast of Ngazidja.",
+            "id": "auth:km-public:bangoi-kouni-lac-sale-chiouda-cultural-landscape:km-bangoi-kouni-comoros-2026-national-biodiversity-plan.pdf",
+            "license": null,
+            "publisher": "Ministère de l’Environnement chargé du Tourisme (Union of the Comoros)",
+            "revision": "Physical PDF p. 36, Figure 14 (national parks map, 2018) Original SHA-256 434dc4283db478e5b8884d8ac5d415e6d29c3966cd85c67e0a8b6f1df8b8f65a.",
+            "title": "Stratégie et Plan d’Actions Nationaux de la Biodiversité 2026–2030; Figure 14",
+            "uri": "https://faolex.fao.org/docs/pdf/com248015.pdf#page=36"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists Bangoi Kouni as a locality of the Cembenoi Lac Salé commune.",
+            "id": "auth:km-public:bangoi-kouni-lac-sale-chiouda-cultural-landscape:km-bangoi-kouni-national-administrative-divisions-law.pdf",
+            "license": null,
+            "publisher": "Union of the Comoros",
+            "revision": "2 May 2011; promulgated by decree No. 11-148/PR, physical PDF p. 6 Original SHA-256 35c8b79912da39ec854ae5c511f5b3ce80ecd1d0b73fe38e0972727aae05e97f.",
+            "title": "Loi no 11-006/AU sur l’organisation territoriale",
+            "uri": "https://justice.gouv.km/wp-content/uploads/2025/03/loi-n-11-006au-du-02-mai-2011-portant-organisation-territoriale-de-lunion-des-comores-promulguee-par-decret-n-11-148pr.pdf#page=6"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Preserves the named lake outline used for whole-landscape positioning.",
+            "id": "auth:km-public:bangoi-kouni-lac-sale-chiouda-cultural-landscape:km-bangoi-kouni-lac-sale-named-lake-fixed-way-v5.osm",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 222941239 v5 Original SHA-256 0898c83a8b96880ce604dba84e798c6a0498ac9fa6ffd4a74b9593ee6bc3dde8.",
+            "title": "Fixed mapped Lac Salé lake outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/222941239/5"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies lake geometry to reproduce a coarse landward landscape point.",
+            "id": "auth:km-public:bangoi-kouni-lac-sale-chiouda-cultural-landscape:km-bangoi-kouni-lac-sale-named-lake-full-way.osm",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 222941239 v5, full ordered nodes Original SHA-256 1d5c1b3531348cdd93a1b8b609a3c3c7c8587ba1551f1b76fb7a4aba6406ba97.",
+            "title": "Modern Lac Salé lake outline with ordered vertices",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/222941239/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Cross-checks the approximate cultural landscape reference with surrounding coast and buildings.",
+            "id": "auth:km-public:bangoi-kouni-lac-sale-chiouda-cultural-landscape:km-bangoi-kouni-salt-lake-open-landscape.osm",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Preserved area XML with constituent versions Original SHA-256 45fb628f734ab56d29cefeb57f7c6e4dce3f9d8de6ad3d12c1a468d5ffc7301b.",
+            "title": "Bangoi Kouni settlement and Lac Salé land context",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=43.340,-11.388,43.376,-11.354"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents map attribution and licensing.",
+            "id": "auth:km-public:bangoi-kouni-lac-sale-chiouda-cultural-landscape:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap dataset licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6981/",
+        "title": "Lac Salé and Chiouda Cultural Landscape, Bangoi Kouni",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "km-bangoi-kouni-cnrd-unesco-landscape-proposal.html",
+          "sha256": "90232d113e44b19c289251f76b8c48e822c9d88e8962918016fd8326372c9609",
+          "uri": "https://whc.unesco.org/en/tentativelists/6981/"
+        },
+        {
+          "filename": "km-bangoi-kouni-comoros-2026-national-biodiversity-plan.pdf",
+          "sha256": "434dc4283db478e5b8884d8ac5d415e6d29c3966cd85c67e0a8b6f1df8b8f65a",
+          "uri": "https://faolex.fao.org/docs/pdf/com248015.pdf#page=36"
+        },
+        {
+          "filename": "km-bangoi-kouni-national-administrative-divisions-law.pdf",
+          "sha256": "35c8b79912da39ec854ae5c511f5b3ce80ecd1d0b73fe38e0972727aae05e97f",
+          "uri": "https://justice.gouv.km/wp-content/uploads/2025/03/loi-n-11-006au-du-02-mai-2011-portant-organisation-territoriale-de-lunion-des-comores-promulguee-par-decret-n-11-148pr.pdf#page=6"
+        },
+        {
+          "filename": "km-bangoi-kouni-lac-sale-named-lake-fixed-way-v5.osm",
+          "sha256": "0898c83a8b96880ce604dba84e798c6a0498ac9fa6ffd4a74b9593ee6bc3dde8",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/222941239/5"
+        },
+        {
+          "filename": "km-bangoi-kouni-lac-sale-named-lake-full-way.osm",
+          "sha256": "1d5c1b3531348cdd93a1b8b609a3c3c7c8587ba1551f1b76fb7a4aba6406ba97",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/222941239/full"
+        },
+        {
+          "filename": "km-bangoi-kouni-salt-lake-open-landscape.osm",
+          "sha256": "45fb628f734ab56d29cefeb57f7c6e4dce3f9d8de6ad3d12c1a468d5ffc7301b",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=43.340,-11.388,43.376,-11.354"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The 0.0001-degree representative point lies in open ground within the fixed historic fort enclosure polygon. It is separate from the mapped Old Médine railway station and the burial areas that the heritage submission describes outside the enclosure.",
+        "point": [
+          -11.3684,
+          14.377
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/357484879/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Rechecked the state submission's external cemetery wording, government protection and 1855 site foundation statements, and government restoration report physical p. 23. Reconstructed the former fort wall and confirmed that selected grid point lies inside it, separated from the external historic station and individual structures.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The 0.0001-degree representative point lies in open ground within the fixed historic fort enclosure polygon. It is separate from the mapped Old Médine railway station and the burial areas that the heritage submission describes outside the enclosure.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Direction Nationale du Patrimoine Culturel du Mali / UNESCO World Heritage Centre",
+          "Gouvernorat de Kayes, Mali",
+          "Direction Nationale de la Planification du Développement, Mali",
+          "Notre Nation, public reporting of the Malian reporters’ regional visit",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Mali’s cultural heritage authority records the establishment of Fort de Médine in 1855 beside the Senegal River and its national protection in 1992. A government report documents restoration of the monument. The representative point indicates the walled fort grounds.",
+        "description_zh": "马里文化遗产主管部门记载，梅迪讷堡于1855年建在塞内加尔河畔，1992年受国家文物保护。政府报告记录了古堡的修缮。地图代表点对应整体围墙内堡区。",
+        "details": "马里文化遗产主管部门记载，梅迪讷堡于1855年建在塞内加尔河畔，1992年受国家文物保护。政府报告记录了古堡的修缮。地图代表点对应整体围墙内堡区。",
+        "geography": {
+          "authority_id": "supplement:auth:ml-public:medine-historic-fort-enclosure",
+          "countries": [
+            "ML"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the fort’s 1855 establishment, enclosed compound and national protection under Decree 92-240/P-RM.",
+            "id": "auth:ml-public:medine-historic-fort-enclosure:w25-ml-medine-tentative-state-submission-5439.html",
+            "license": null,
+            "publisher": "Direction Nationale du Patrimoine Culturel du Mali / UNESCO World Heritage Centre",
+            "revision": "19 March 2009, state party submission record Original SHA-256 236259f0d089b53a41dcb62296c601c5da283c226252a716ebd40c94f7e6dcb2.",
+            "title": "Le Fort de Médine: Mali’s Tentative List submission 5439",
+            "uri": "https://whc.unesco.org/fr/listesindicatives/5439/"
+          }
+        },
+        "id": "auth:ml-public:medine-historic-fort-enclosure",
+        "location_precision": null,
+        "names": [
+          "Fort de Médine Historic Enclosure, Mali",
+          "马里梅迪讷历史堡区",
+          "梅迪讷堡",
+          "Fort de Médine",
+          "Médine Fort",
+          "Medina Fort, Kayes"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -11.3684,
+          14.377
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the fort’s 1855 establishment, enclosed compound and national protection under Decree 92-240/P-RM.",
+            "id": "auth:ml-public:medine-historic-fort-enclosure:w25-ml-medine-tentative-state-submission-5439.html",
+            "license": null,
+            "publisher": "Direction Nationale du Patrimoine Culturel du Mali / UNESCO World Heritage Centre",
+            "revision": "19 March 2009, state party submission record Original SHA-256 236259f0d089b53a41dcb62296c601c5da283c226252a716ebd40c94f7e6dcb2.",
+            "title": "Le Fort de Médine: Mali’s Tentative List submission 5439",
+            "uri": "https://whc.unesco.org/fr/listesindicatives/5439/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the fort as national heritage and distinguishes related features outside its walls.",
+            "id": "auth:ml-public:medine-historic-fort-enclosure:w25-ml-medine-kayes-official-cultural-register.html",
+            "license": null,
+            "publisher": "Gouvernorat de Kayes, Mali",
+            "revision": "Government regional cultural inventory, Fort de Médine section Original SHA-256 e25cdb35e9dad3665029f85eb56c866309a128242dac76edb3efdc58df67e650.",
+            "title": "Culture: Carte culturelle de la Région de Kayes",
+            "uri": "https://kayes.gouv.ml/culture/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records conservation work that Mali began in 2006.",
+            "id": "auth:ml-public:medine-historic-fort-enclosure:w25-ml-medine-government-restoration-report.pdf",
+            "license": null,
+            "publisher": "Direction Nationale de la Planification du Développement, Mali",
+            "revision": "2015 project mission report, physical and printed p. 23 Original SHA-256 33106dea45ff30bdf1cce16accc53bd6ba08058a9180a3ee881fde20e97187d6.",
+            "title": "Rapport de mission de suivi: restauration du fort de Médine",
+            "uri": "https://finances.ml/sites/default/files/2019-03/Rapport%20de%20mission_4_2014.pdf#page=23"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Reports a public heritage visit to the fort as a separate place from the old railway station.",
+            "id": "auth:ml-public:medine-historic-fort-enclosure:w25-ml-medine-tour-public-primary.html",
+            "license": null,
+            "publisher": "Notre Nation, public reporting of the Malian reporters’ regional visit",
+            "revision": "Firsthand report on the 2022 public heritage visit to the fort Original SHA-256 6da22586a2576a9e635b097f3a078831f8e8e1e558e451757c2e6793a1e2e1a1.",
+            "title": "Fort de Médine: une grande page de l’histoire du Mali et de l’époque coloniale",
+            "uri": "https://notrenation.com/Fort-de-Medine-une-grande-page-de-l-histoire-du-Mali-et-de-l-epoque-coloniale-a"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named heritage fort inside its enclosure.",
+            "id": "auth:ml-public:medine-historic-fort-enclosure:w25-ml-medine-osm-246518962-v13.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 246518962 v13 Original SHA-256 fa93696d5273053e60f8fc53bb7eb635422478fc96cc614192f7d89050a49076.",
+            "title": "Fixed named heritage fort landmark",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/246518962/13"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the closed polygon of the fortified enclosure.",
+            "id": "auth:ml-public:medine-historic-fort-enclosure:w25-ml-medine-wall-357484879-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 357484879 v2 Original SHA-256 d9ae3f3dc16c9753a6f62f4b2dd00350383f0454e26b867270a7b31a3a8ef6e3.",
+            "title": "Fixed surviving fort walls",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/357484879/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Defines the open enclosure representative point.",
+            "id": "auth:ml-public:medine-historic-fort-enclosure:w25-ml-medine-wall-357484879-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full ordered vertices of OpenStreetMap way 357484879 v2 Original SHA-256 a38fa5ec7c48cf994e389629cb95fd9300bc6e983b271160ce05a5ad2dc148b7.",
+            "title": "Complete fort enclosure coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/357484879/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Checks mapped buildings and verifies that the former station is a separate site.",
+            "id": "auth:ml-public:medine-historic-fort-enclosure:w25-ml-medine-settlement-area.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap area matching the fixed fort wall and former station way 533564570 v3 Original SHA-256 7ab6d63dca88234c4d7d9d65ac1d06cbc0a99af4dbc8bdd4dffa61452f6dfced.",
+            "title": "Médine context for fort versus old railway station",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-11.372,14.372,-11.363,14.382"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:ml-public:medine-historic-fort-enclosure:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/fr/listesindicatives/5439/",
+        "title": "Fort de Médine Historic Enclosure, Mali",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w25-ml-medine-tentative-state-submission-5439.html",
+          "sha256": "236259f0d089b53a41dcb62296c601c5da283c226252a716ebd40c94f7e6dcb2",
+          "uri": "https://whc.unesco.org/fr/listesindicatives/5439/"
+        },
+        {
+          "filename": "w25-ml-medine-kayes-official-cultural-register.html",
+          "sha256": "e25cdb35e9dad3665029f85eb56c866309a128242dac76edb3efdc58df67e650",
+          "uri": "https://kayes.gouv.ml/culture/"
+        },
+        {
+          "filename": "w25-ml-medine-government-restoration-report.pdf",
+          "sha256": "33106dea45ff30bdf1cce16accc53bd6ba08058a9180a3ee881fde20e97187d6",
+          "uri": "https://finances.ml/sites/default/files/2019-03/Rapport%20de%20mission_4_2014.pdf#page=23"
+        },
+        {
+          "filename": "w25-ml-medine-tour-public-primary.html",
+          "sha256": "6da22586a2576a9e635b097f3a078831f8e8e1e558e451757c2e6793a1e2e1a1",
+          "uri": "https://notrenation.com/Fort-de-Medine-une-grande-page-de-l-histoire-du-Mali-et-de-l-epoque-coloniale-a"
+        },
+        {
+          "filename": "w25-ml-medine-osm-246518962-v13.xml",
+          "sha256": "fa93696d5273053e60f8fc53bb7eb635422478fc96cc614192f7d89050a49076",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/246518962/13"
+        },
+        {
+          "filename": "w25-ml-medine-wall-357484879-v2.xml",
+          "sha256": "d9ae3f3dc16c9753a6f62f4b2dd00350383f0454e26b867270a7b31a3a8ef6e3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/357484879/2"
+        },
+        {
+          "filename": "w25-ml-medine-wall-357484879-full.xml",
+          "sha256": "a38fa5ec7c48cf994e389629cb95fd9300bc6e983b271160ce05a5ad2dc148b7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/357484879/full"
+        },
+        {
+          "filename": "w25-ml-medine-settlement-area.xml",
+          "sha256": "7ab6d63dca88234c4d7d9d65ac1d06cbc0a99af4dbc8bdd4dffa61452f6dfced",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-11.372,14.372,-11.363,14.382"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Town-scale 0.001-degree representative point near the pinned locality and open local road. The marker shows the broader historical settlement, whose documented river crossing has no separate mapped point in this record.",
+        "point": [
+          2.362,
+          13.103
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2042002374/11",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently checked scans of Barth physical pp. 283–284 showing the named town, crossing, grain supply and historical harbour official, and LASDEL physical pp. 9–10 spelling Saayi and identifying its historic religious role. Verified fixed town name and coarse representative point against the full map and spatial registry. The point represents the town as a whole.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Town-scale 0.001-degree representative point near the pinned locality and open local road. The marker shows the broader historical settlement, whose documented river crossing has no separate mapped point in this record.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Heinrich Barth / Longman, Brown, Green, Longmans & Roberts, digitized by Internet Archive",
+          "LASDEL, Laboratoire d’études et de recherches sur les dynamiques sociales et le développement local, Niger",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Heinrich Barth’s 1853 travel record describes the river crossing, harbour oversight and grain transport at Say. A Niger-based research institution documents the historical religious centre of Saayi. The representative point indicates the town as a whole.",
+        "description_zh": "海因里希·巴特的1853年行记记载了沙伊的渡运、港口管理与粮食运输。尼日尔研究机构记载了这座又称萨伊（Saayi）的历史宗教中心。地图代表点对应整个城镇。",
+        "details": "海因里希·巴特的1853年行记记载了沙伊的渡运、港口管理与粮食运输。尼日尔研究机构记载了这座又称萨伊（Saayi）的历史宗教中心。地图代表点对应整个城镇。",
+        "geography": {
+          "authority_id": "supplement:auth:ne-public:say-historic-niger-river-town",
+          "countries": [
+            "NE"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the Niger crossing opposite Say and grain transport to the town.",
+            "id": "auth:ne-public:say-historic-niger-river-town:w25-ne-say-barth-1858-archive-org-scan.pdf",
+            "license": "Public-domain original (1858)",
+            "publisher": "Heinrich Barth / Longman, Brown, Green, Longmans & Roberts, digitized by Internet Archive",
+            "revision": "1858 London imprint, physical pp. 283–284, printed pp. 241–242, travels in June 1853 Original SHA-256 77512f61080c5a2e89d34e7faf9175233871617ff2b23a5342f1ad9c29af321b.",
+            "title": "Travels and Discoveries in North and Central Africa, vol. IV: Reach the Niger",
+            "uri": "https://archive.org/download/travelsdiscoveri41858bart/travelsdiscoveri41858bart.pdf#page=283"
+          }
+        },
+        "id": "auth:ne-public:say-historic-niger-river-town",
+        "location_precision": null,
+        "names": [
+          "Historic River Town of Say (Saayi), Niger",
+          "尼日尔沙伊历史河畔城镇",
+          "沙伊历史城镇",
+          "Say, Niger",
+          "Say",
+          "Saayi"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          2.362,
+          13.103
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the Niger crossing opposite Say and grain transport to the town.",
+            "id": "auth:ne-public:say-historic-niger-river-town:w25-ne-say-barth-1858-archive-org-scan.pdf",
+            "license": "Public-domain original (1858)",
+            "publisher": "Heinrich Barth / Longman, Brown, Green, Longmans & Roberts, digitized by Internet Archive",
+            "revision": "1858 London imprint, physical pp. 283–284, printed pp. 241–242, travels in June 1853 Original SHA-256 77512f61080c5a2e89d34e7faf9175233871617ff2b23a5342f1ad9c29af321b.",
+            "title": "Travels and Discoveries in North and Central Africa, vol. IV: Reach the Niger",
+            "uri": "https://archive.org/download/travelsdiscoveri41858bart/travelsdiscoveri41858bart.pdf#page=283"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Reviews the older name Saayi and the historic town’s role as a religious centre.",
+            "id": "auth:ne-public:say-historic-niger-river-town:w25-ne-say-lasdel-field-report.pdf",
+            "license": null,
+            "publisher": "LASDEL, Laboratoire d’études et de recherches sur les dynamiques sociales et le développement local, Niger",
+            "revision": "April 2007 original field and research report, physical pp. 9–10, printed pp. 8–9 Original SHA-256 ef12846b714db03d9d948d0e731018f205a00468d4c386b7b40c53e79d27019d.",
+            "title": "Les services publics dans la commune urbaine de Say, Niger: contexte historique",
+            "uri": "https://base.afrique-gouvernance.net/docs/rapportfinal_lasdelspsay2007_fr.pdf#page=9"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the current named town on the Niger River.",
+            "id": "auth:ne-public:say-historic-niger-river-town:w25-ne-say-osm-town-2042002374-v11.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 2042002374 v11 Original SHA-256 8109c5d16218c1f086a719e8d186d4c69f95a08f1b3008d0625a8190bc256e1c.",
+            "title": "Fixed named locality Say",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2042002374/11"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Checks the rounded town marker by a local public road and outside mapped building footprints.",
+            "id": "auth:ne-public:say-historic-niger-river-town:w25-ne-say-open-settlement-area.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap area matching residential road 518411398 v2 Original SHA-256 769d44b86a15198101b551e5e4d3b5e581f9daaba7d7962b5415cc7aee6a16b7.",
+            "title": "Say town and public road context",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=2.357,13.09,2.378,13.115"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:ne-public:say-historic-niger-river-town:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://archive.org/download/travelsdiscoveri41858bart/travelsdiscoveri41858bart.pdf#page=283",
+        "title": "Historic River Town of Say (Saayi), Niger",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w25-ne-say-barth-1858-archive-org-scan.pdf",
+          "sha256": "77512f61080c5a2e89d34e7faf9175233871617ff2b23a5342f1ad9c29af321b",
+          "uri": "https://archive.org/download/travelsdiscoveri41858bart/travelsdiscoveri41858bart.pdf#page=283"
+        },
+        {
+          "filename": "w25-ne-say-lasdel-field-report.pdf",
+          "sha256": "ef12846b714db03d9d948d0e731018f205a00468d4c386b7b40c53e79d27019d",
+          "uri": "https://base.afrique-gouvernance.net/docs/rapportfinal_lasdelspsay2007_fr.pdf#page=9"
+        },
+        {
+          "filename": "w25-ne-say-osm-town-2042002374-v11.xml",
+          "sha256": "8109c5d16218c1f086a719e8d186d4c69f95a08f1b3008d0625a8190bc256e1c",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2042002374/11"
+        },
+        {
+          "filename": "w25-ne-say-open-settlement-area.xml",
+          "sha256": "769d44b86a15198101b551e5e4d3b5e581f9daaba7d7962b5415cc7aee6a16b7",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=2.357,13.09,2.378,13.115"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Town-scale 0.001-degree representative point near the pinned Mao locality and a public local road. It shows the historical settlement and is separate from the former capital Ndjimi and from specific institutions within Mao.",
+        "point": [
+          15.311,
+          14.123
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/469211942/15",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently read Nachtigal's 1881 printed p. 442 (physical p. 450) and the 1908 Oxford manuscript metadata. Official gazette and final 2018 corroboration support modern locality identification, with Mao apart from proposed historical locations for Ndjimi. Verified fixed town coordinates and surrounding public context.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Town-scale 0.001-degree representative point near the pinned Mao locality and a public local road. It shows the historical settlement and is separate from the former capital Ndjimi and from specific institutions within Mao.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Gustave Nachtigal, translated by Jules Gourdault / Hachette; facsimile hosted by cbexlibris",
+          "Pitt Rivers Museum, University of Oxford",
+          "Territoire du Tchad, official order archived by Légitchad",
+          "International Crisis Group, published report archived by ecoi.net",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Gustav Nachtigal’s nineteenth-century travel account describes Mao as an important settlement of Kanem and the seat of its local Alifa. An early twentieth-century manuscript map also identifies Mao. The representative point indicates the historical town as a whole.",
+        "description_zh": "古斯塔夫·纳赫蒂加尔的十九世纪行记把马奥记为加奈姆的重要城镇，当地阿利法居于此地。二十世纪初的手绘地图也标注了马奥。地图代表点对应整个历史城镇。",
+        "details": "古斯塔夫·纳赫蒂加尔的十九世纪行记把马奥记为加奈姆的重要城镇，当地阿利法居于此地。二十世纪初的手绘地图也标注了马奥。地图代表点对应整个历史城镇。",
+        "geography": {
+          "authority_id": "supplement:auth:td-public:mao-historic-kanem-town",
+          "countries": [
+            "TD"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Records visiting the named settlement of Mao and the presence of the local Alifa.",
+            "id": "auth:td-public:mao-historic-kanem-town:w25-td-mao-nachtigal-original-french-scan.pdf",
+            "license": "Public-domain original publication (1881)",
+            "publisher": "Gustave Nachtigal, translated by Jules Gourdault / Hachette; facsimile hosted by cbexlibris",
+            "revision": "Paris, 1881 original French edition, physical p. 450 and printed p. 442 Original SHA-256 699c939726bf8b850b193f4a7d8c24637533a4fcce3ca3fdfb462436d3562ed1.",
+            "title": "Sahara et Soudan, t. I: Excursion au sud du Kanem",
+            "uri": "https://cbexlibris.org/col_deomnire/Nachtigal_SaharaSoudan_TI_nlufv.pdf#page=450"
+          }
+        },
+        "id": "auth:td-public:mao-historic-kanem-town",
+        "location_precision": null,
+        "names": [
+          "Historic Town of Mao, Kanem, Chad",
+          "乍得加奈姆马奥历史城镇",
+          "马奥历史城镇",
+          "Mao, Chad",
+          "Mao, Kanem",
+          "Mào",
+          "ماو"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          15.311,
+          14.123
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records visiting the named settlement of Mao and the presence of the local Alifa.",
+            "id": "auth:td-public:mao-historic-kanem-town:w25-td-mao-nachtigal-original-french-scan.pdf",
+            "license": "Public-domain original publication (1881)",
+            "publisher": "Gustave Nachtigal, translated by Jules Gourdault / Hachette; facsimile hosted by cbexlibris",
+            "revision": "Paris, 1881 original French edition, physical p. 450 and printed p. 442 Original SHA-256 699c939726bf8b850b193f4a7d8c24637533a4fcce3ca3fdfb462436d3562ed1.",
+            "title": "Sahara et Soudan, t. I: Excursion au sud du Kanem",
+            "uri": "https://cbexlibris.org/col_deomnire/Nachtigal_SaharaSoudan_TI_nlufv.pdf#page=450"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Catalogues the regional manuscript map drawn at Mao and depicts the named town.",
+            "id": "auth:td-public:mao-historic-kanem-town:w25-td-mao-1908-oxford-original-map.html",
+            "license": null,
+            "publisher": "Pitt Rivers Museum, University of Oxford",
+            "revision": "Hottot Papers 1/2n, original manuscript from 26 November 1908; map bears 1907 as noted by the museum Original SHA-256 1d194f60f0289c51559d1ffb7569339d588a33b5e955d3c245d8c7534a282508.",
+            "title": "Carte du Cercle du Kanem",
+            "uri": "https://web.prm.ox.ac.uk/congojourney/map-kanem-mao-chad.htm"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies Mao as a separate civil registration centre and district in Kanem.",
+            "id": "auth:td-public:mao-historic-kanem-town:w25-td-mao-civil-register-1960.html",
+            "license": null,
+            "publisher": "Territoire du Tchad, official order archived by Légitchad",
+            "revision": "Journal officiel de la République du Tchad order as archived on Legitchad Original SHA-256 5cd46abad1e16e0204b5efbbb219cf23ca27213b568d18e5677705b400c3f8cd.",
+            "title": "Arrêté n° 1993 of 21 July 1960",
+            "uri": "https://legitchad.org/textes/arretes/arrete-60-1993-1960-07-21-int-adg-60/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Distinguishes present Mao from the former Kanem capital Ndjimi.",
+            "id": "auth:td-public:mao-historic-kanem-town:w25-td-mao-crisisgroup-2018-final.pdf",
+            "license": null,
+            "publisher": "International Crisis Group, published report archived by ecoi.net",
+            "revision": "Final Africa Report 266, 5 December 2018, physical p. 7 Original SHA-256 c1297ebfe4235f73f277edee05d4923603d44cc49dd56d456c82ab0f93552238.",
+            "title": "Tchad: désamorcer les tensions dans la bande sahélienne",
+            "uri": "https://www.ecoi.net/en/file/local/1455866/5351_1546858362_266-tchad-desamorcer-les-tensions.pdf#page=7"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins Mao’s locality in present Kanem.",
+            "id": "auth:td-public:mao-historic-kanem-town:w25-td-mao-open-town-node-v15.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 469211942 v15 Original SHA-256 e40cb56da38d357230b896b93dfd6ccf52c53759201211abe0274413f119f0c1.",
+            "title": "Fixed named locality Mao",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/469211942/15"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Checks the rounded settlement marker by a public road and away from mapped buildings.",
+            "id": "auth:td-public:mao-historic-kanem-town:w25-td-mao-open-town-area.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap area matching local road 277703004 v6 Original SHA-256 dcd062322b3dde7c019f1aa9081004d2fad5ff9c27d7803a460780c61a8288a9.",
+            "title": "Mao public town context",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=15.30,14.11,15.327,14.137"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:td-public:mao-historic-kanem-town:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://cbexlibris.org/col_deomnire/Nachtigal_SaharaSoudan_TI_nlufv.pdf#page=450",
+        "title": "Historic Town of Mao, Kanem, Chad",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w25-td-mao-nachtigal-original-french-scan.pdf",
+          "sha256": "699c939726bf8b850b193f4a7d8c24637533a4fcce3ca3fdfb462436d3562ed1",
+          "uri": "https://cbexlibris.org/col_deomnire/Nachtigal_SaharaSoudan_TI_nlufv.pdf#page=450"
+        },
+        {
+          "filename": "w25-td-mao-1908-oxford-original-map.html",
+          "sha256": "1d194f60f0289c51559d1ffb7569339d588a33b5e955d3c245d8c7534a282508",
+          "uri": "https://web.prm.ox.ac.uk/congojourney/map-kanem-mao-chad.htm"
+        },
+        {
+          "filename": "w25-td-mao-civil-register-1960.html",
+          "sha256": "5cd46abad1e16e0204b5efbbb219cf23ca27213b568d18e5677705b400c3f8cd",
+          "uri": "https://legitchad.org/textes/arretes/arrete-60-1993-1960-07-21-int-adg-60/"
+        },
+        {
+          "filename": "w25-td-mao-crisisgroup-2018-final.pdf",
+          "sha256": "c1297ebfe4235f73f277edee05d4923603d44cc49dd56d456c82ab0f93552238",
+          "uri": "https://www.ecoi.net/en/file/local/1455866/5351_1546858362_266-tchad-desamorcer-les-tensions.pdf#page=7"
+        },
+        {
+          "filename": "w25-td-mao-open-town-node-v15.xml",
+          "sha256": "e40cb56da38d357230b896b93dfd6ccf52c53759201211abe0274413f119f0c1",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/469211942/15"
+        },
+        {
+          "filename": "w25-td-mao-open-town-area.xml",
+          "sha256": "dcd062322b3dde7c019f1aa9081004d2fad5ff9c27d7803a460780c61a8288a9",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=15.30,14.11,15.327,14.137"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Eight independently reviewed historic public sites from eight areas with eight mapped points each before the batch. The dataset distinguishes protected individual structures and historic city or landscape scale."
+}

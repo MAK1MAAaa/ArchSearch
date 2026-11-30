@@ -1,0 +1,511 @@
+{
+  "base_count": 6087,
+  "base_ids_sha256": "8676a427665567546d70a466929f05e931c1fbf23a50610409a5e79804215832",
+  "base_sites_sha256": "199b531f6355cd2e0a0254b1fce9a90ad11a15c66e2612b58eb78a8d950aef53",
+  "cohort_version": "sparse-bouvet-expedition-sites-v1",
+  "corpus_version": "global-v24",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The official NPI place name Moseryggen (35dcb3c8-899f-5e73-b089-cc27ad3942fc) provides a WGS84 terrain reference. The published longitude and latitude are rounded to three decimal degrees as the representative point for the named historical landscape. The position represents an area without placement of instruments, modern facilities or routes.",
+        "point": [
+          3.343,
+          -54.447
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.npolar.no/placename/35dcb3c8-899f-5e73-b089-cc27ad3942fc",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently read Fossum’s original field report in Norsk Polarinstitutt Skrifter 175, pages 11–12, and checked the separate Moseryggen location on the 1981 survey map. His table explicitly lists Moseryggen among three observation localities used for field satellite geodesy in 1978–1979. The representative point was independently recomputed from the official open and separately named terrain record, with rounding to three decimal degrees. The original WGS72 survey-instrument position was used for historical corroboration only and is not published as the representative point.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The official NPI place name Moseryggen (35dcb3c8-899f-5e73-b089-cc27ad3942fc) provides a WGS84 terrain reference. The published longitude and latitude are rounded to three decimal degrees as the representative point for the named historical landscape. The position represents an area without placement of instruments, modern facilities or routes.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Bjørn A. Fossum / Norwegian Polar Institute",
+          "Norwegian Polar Institute",
+          "Norwegian Polar Institute / Norwegian national data catalogue"
+        ],
+        "description": "In the 1978–1979 Norwegian Antarctic Research Expedition, Moseryggen was one of three observation places used to determine Bouvet Island’s position by satellite geodesy.",
+        "description_zh": "1978至1979年挪威南极研究考察期间，莫瑟岭是考察队使用卫星大地测量法确定布韦岛地理位置的三个观测点之一。",
+        "details": "1978至1979年挪威南极研究考察期间，莫瑟岭是考察队使用卫星大地测量法确定布韦岛地理位置的三个观测点之一。",
+        "geography": {
+          "authority_id": "supplement:auth:bv-public:moseryggen-1978-geodetic-survey-area",
+          "countries": [
+            "BV"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The survey chapter gives Moseryggen’s separate Doppler observation record.",
+            "id": "auth:bv-public:moseryggen-1978-geodetic-survey-area:bv-nva-skrifter175.pdf",
+            "license": null,
+            "publisher": "Bjørn A. Fossum / Norwegian Polar Institute",
+            "revision": "Skrifter 175, 1981, Geodetic determination of Bouvetøya, table 1; NVA open attachment Skrifter175.pdf Original SHA-256 e1eef30e7e905ec045619b6a5205e6596ff6ca96d9cc45c068f9dbe52caf934e.",
+            "title": "Bouvetøya, South Atlantic Ocean: results from the Norwegian Antarctic Research Expeditions 1976/77 and 1978/79",
+            "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+          }
+        },
+        "id": "auth:bv-public:moseryggen-1978-geodetic-survey-area",
+        "location_precision": null,
+        "names": [
+          "Moseryggen Historic Geodetic Survey Area",
+          "Moseryggen",
+          "Moseryggen geodetic observation area",
+          "布韦岛莫瑟岭历史大地测量区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          3.343,
+          -54.447
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The survey chapter gives Moseryggen’s separate Doppler observation record.",
+            "id": "auth:bv-public:moseryggen-1978-geodetic-survey-area:bv-nva-skrifter175.pdf",
+            "license": null,
+            "publisher": "Bjørn A. Fossum / Norwegian Polar Institute",
+            "revision": "Skrifter 175, 1981, Geodetic determination of Bouvetøya, table 1; NVA open attachment Skrifter175.pdf Original SHA-256 e1eef30e7e905ec045619b6a5205e6596ff6ca96d9cc45c068f9dbe52caf934e.",
+            "title": "Bouvetøya, South Atlantic Ocean: results from the Norwegian Antarctic Research Expeditions 1976/77 and 1978/79",
+            "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The expedition map labels the named landscape at Moseryggen.",
+            "id": "auth:bv-public:moseryggen-1978-geodetic-survey-area:bv-nva-skrifter175-map2.pdf",
+            "license": null,
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Skrifter 175, 1981, NVA open attachment Skrifter175Map2.pdf Original SHA-256 29e2ba7d72a0ecf8e0fd1f26bba9a3f814187bc46ed01f8e5b056f272bf3480d.",
+            "title": "Bouvetøya 1:20,000 expedition map",
+            "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The public official feature documents the named terrain at Moseryggen with a representative geographic point.",
+            "id": "auth:bv-public:moseryggen-1978-geodetic-survey-area:bv-npi-moseryggen-official.json",
+            "license": "CC BY 4.0",
+            "publisher": "Norwegian Polar Institute",
+            "revision": "NPI B0 Stedsnavn, 2018-08-22 revision Original SHA-256 345dccb4c84a1544ca3f3cd1c5898fbe8505b85a9f846a1b6ff895f737be67b7.",
+            "title": "Official Moseryggen place name and terrain reference",
+            "uri": "https://api.npolar.no/placename/35dcb3c8-899f-5e73-b089-cc27ad3942fc"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The national catalogue gives the official Bouvetøya place-name dataset and its open attribution licence.",
+            "id": "auth:bv-public:moseryggen-1978-geodetic-survey-area:bv-npi-dataset-placenames-license.html",
+            "license": "CC BY 4.0",
+            "publisher": "Norwegian Polar Institute / Norwegian national data catalogue",
+            "revision": "Public national catalogue distribution, checked 30 November 2026 Original SHA-256 f943c3f0a967b2643fbbbfc5943d64ba6c11f192451394e187e58b501825f20d.",
+            "title": "B0 Stedsnavn (Bouvetøya) dataset and licence",
+            "uri": "https://data.norge.no/en/datasets/37b6dd78-cd94-31ee-bf0c-9a4bf6a56a1e/b0-stedsnavn-bouvetoya"
+          }
+        ],
+        "source_uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928",
+        "title": "Moseryggen Historic Geodetic Survey Area",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bv-nva-skrifter175.pdf",
+          "sha256": "e1eef30e7e905ec045619b6a5205e6596ff6ca96d9cc45c068f9dbe52caf934e",
+          "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+        },
+        {
+          "filename": "bv-nva-skrifter175-map2.pdf",
+          "sha256": "29e2ba7d72a0ecf8e0fd1f26bba9a3f814187bc46ed01f8e5b056f272bf3480d",
+          "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+        },
+        {
+          "filename": "bv-npi-moseryggen-official.json",
+          "sha256": "345dccb4c84a1544ca3f3cd1c5898fbe8505b85a9f846a1b6ff895f737be67b7",
+          "uri": "https://api.npolar.no/placename/35dcb3c8-899f-5e73-b089-cc27ad3942fc"
+        },
+        {
+          "filename": "bv-npi-dataset-placenames-license.html",
+          "sha256": "f943c3f0a967b2643fbbbfc5943d64ba6c11f192451394e187e58b501825f20d",
+          "uri": "https://data.norge.no/en/datasets/37b6dd78-cd94-31ee-bf0c-9a4bf6a56a1e/b0-stedsnavn-bouvetoya"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The official Norwegian Polar Institute place-name record supplies a WGS84 representative point for the named cape on the west coast. The publication concerns 1927 expedition use of this coastal area; it does not assign the first landing or depot to a particular spot, locate any present facility, or provide navigation or access details.",
+        "point": [
+          3.2916667,
+          -54.433
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.npolar.no/placename/9e8365b8-f40f-5f56-8c10-f84159dc324f",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently read Mosby’s 1928 text on printed page 329 and retrospective printed page 33. Matched Cape Norvegia to the separate Norvegiaodden on the NPI 1981 survey map. Confirmed Baker’s Table II lists it separately from Larsøya and Sjøelefantstranda, and recalculated distances using the independently retrieved CC BY 4.0 official cape point. Approved only at named-shore scale.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The official Norwegian Polar Institute place-name record supplies a WGS84 representative point for the named cape on the west coast. The publication concerns 1927 expedition use of this coastal area; it does not assign the first landing or depot to a particular spot, locate any present facility, or provide navigation or access details.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Haakon Mosby and University of Bergen Library",
+          "Haakon Mosby and Norwegian Polar Club",
+          "P. E. Baker, British Antarctic Survey and NERC Open Research Archive",
+          "Norwegian Polar Institute",
+          "Norwegian Digitalisation Agency",
+          "Norwegian Ministry of Climate and Environment and Lovdata"
+        ],
+        "description": "Norvegia expedition member Haakon Mosby recorded repeated visits to the coastal area at Cape Norvegia on Bouvet Island, including in December 1927. A later field report lists the cape as a separate sample locality from Larsøya and Sjøelefantstranda. The mapped point represents the named cape.",
+        "description_zh": "诺尔韦吉亚号考察队员哈康·莫斯比记载，考察队曾多次来到布韦岛的诺尔韦吉亚角海岸，包括1927年12月的一次考察。后续实地报告把该海角与拉尔斯岛、舍埃莱凡特海滩分别列为采样地点。地图代表点采用官方海角地名坐标。",
+        "details": "诺尔韦吉亚号考察队员哈康·莫斯比记载，考察队曾多次来到布韦岛的诺尔韦吉亚角海岸，包括1927年12月的一次考察。后续实地报告把该海角与拉尔斯岛、舍埃莱凡特海滩分别列为采样地点。地图代表点采用官方海角地名坐标。",
+        "geography": {
+          "authority_id": "supplement:auth:bv-public:norvegiaodden-historic-expedition-shore",
+          "countries": [
+            "BV"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Expedition member Mosby documents repeated landings along the shore below Cape Norvegia.",
+            "id": "auth:bv-public:norvegiaodden-historic-expedition-shore:review-bv-uib-mosby-0011.jpg",
+            "license": null,
+            "publisher": "Haakon Mosby and University of Bergen Library",
+            "revision": "Naturen volume 52, 1928, printed page 329 and institutional scan 0011 Original SHA-256 395a4c90efc57892678f4076b2cf6fe4b9748fa8bb8dca85831cf8fb534dedf4.",
+            "title": "Bouvet-øen og Norvegia-ekspedisjonen 1927–28, page 329",
+            "uri": "https://data.ub.uib.no/files/manlib/ubb/ubb-tskr/ubb-tskr-naturen/ubb-tskr-naturen-1928/ubb-tskr-naturen-1928-11/jpg/ubb-tskr-naturen-1928-11_p0011_md.jpg"
+          }
+        },
+        "id": "auth:bv-public:norvegiaodden-historic-expedition-shore",
+        "location_precision": null,
+        "names": [
+          "Norvegiaodden Historic Expedition Shore, Bouvet Island",
+          "Norvegiaodden",
+          "Kapp Norvegia",
+          "Cape Norvegia expedition shore",
+          "布韦岛诺尔韦吉亚角历史考察海岸"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          3.2916667,
+          -54.433
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Expedition member Mosby documents repeated landings along the shore below Cape Norvegia.",
+            "id": "auth:bv-public:norvegiaodden-historic-expedition-shore:review-bv-uib-mosby-0011.jpg",
+            "license": null,
+            "publisher": "Haakon Mosby and University of Bergen Library",
+            "revision": "Naturen volume 52, 1928, printed page 329 and institutional scan 0011 Original SHA-256 395a4c90efc57892678f4076b2cf6fe4b9748fa8bb8dca85831cf8fb534dedf4.",
+            "title": "Bouvet-øen og Norvegia-ekspedisjonen 1927–28, page 329",
+            "uri": "https://data.ub.uib.no/files/manlib/ubb/ubb-tskr/ubb-tskr-naturen/ubb-tskr-naturen-1928/ubb-tskr-naturen-1928-11/jpg/ubb-tskr-naturen-1928-11_p0011_md.jpg"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Mosby recounts a December 1927 visit to Cape Norvegia and separately recounts a visit to Larsøya.",
+            "id": "auth:bv-public:norvegiaodden-historic-expedition-shore:review-bv-mosby-fifty-years-1978.pdf",
+            "license": null,
+            "publisher": "Haakon Mosby and Norwegian Polar Club",
+            "revision": "Polarboken 1977–1978, printed pages 30, 33 and 35 Original SHA-256 8bb8a584cd53591d58197f9cd95e3d071bf43a8396d7d76c09a90fec2a3cd5f1.",
+            "title": "Bouvet norsk i 50 år den 1. desember 1977",
+            "uri": "https://polarklubben.org/wp-content/uploads/2016/10/PB_1977-1978.pdf#page=32"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The field report distinguishes Norvegiaodden from Larsøya and Sjøelefantstranda as separate sampling localities.",
+            "id": "auth:bv-public:norvegiaodden-historic-expedition-shore:review-bv-kapp-norvegia-baker-bas1967.pdf",
+            "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+            "publisher": "P. E. Baker, British Antarctic Survey and NERC Open Research Archive",
+            "revision": "British Antarctic Survey Bulletin 13, 1967, printed page 74 Original SHA-256 7af186327d05ad0e849947e91e90163c2f0e963b5df00caafabe6aab0c22ce09.",
+            "title": "Historical and geological notes on Bouvetøya, Table II",
+            "uri": "https://nora.nerc.ac.uk/id/eprint/539679/1/bulletin13_06.pdf#page=4"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the contemporary name and its representative west-coast position in the Norwegian Polar Institute register.",
+            "id": "auth:bv-public:norvegiaodden-historic-expedition-shore:review-bv-kapp-norvegia-npi-record.json",
+            "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+            "publisher": "Norwegian Polar Institute",
+            "revision": "NPI placename 9e8365b8-f40f-5f56-8c10-f84159dc324f, modified 2017-02-10T13:43:04.008984Z Original SHA-256 3c28cb912b2f51b0f29b1c77087ba27fc62d0074db159a345fd7d186e1a6fcf1.",
+            "title": "Norvegiaodden official Bouvetøya geographic record",
+            "uri": "https://api.npolar.no/placename/9e8365b8-f40f-5f56-8c10-f84159dc324f"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Norway’s official data catalogue lists the Bouvetøya place-name distribution under Creative Commons Attribution 4.0.",
+            "id": "auth:bv-public:norvegiaodden-historic-expedition-shore:review-bv-kapp-norvegia-data-licence.html",
+            "license": null,
+            "publisher": "Norwegian Digitalisation Agency",
+            "revision": "Dataset B0 Stedsnavn Bouvetøya, Geonorge record ff76986a-4f8f-42fb-b68d-0e1275460c14 Original SHA-256 f8758033e49100e2dbb9e3b98f2fada823cce2ff95e79c91aec5601862c4363b.",
+            "title": "Bouvetøya geographical names dataset and licence",
+            "uri": "https://data.norge.no/en/datasets/37b6dd78-cd94-31ee-bf0c-9a4bf6a56a1e/b0-stedsnavn-bouvetoya"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The regulation designates Bouvetøya and its adjoining waters as a nature reserve.",
+            "id": "auth:bv-public:norvegiaodden-historic-expedition-shore:review-bv-administrative-nature-reserve.html",
+            "license": null,
+            "publisher": "Norwegian Ministry of Climate and Environment and Lovdata",
+            "revision": "Norwegian regulation FOR-1971-12-17-9 Original SHA-256 136438f9bdeec4352d1d55f3a060a9f454bbeea877c43622d8d2213ed1f39953.",
+            "title": "Bouvetøya nature reserve designation",
+            "uri": "https://lovdata.no/dokument/SF/forskrift/1971-12-17-9"
+          }
+        ],
+        "source_uri": "https://data.ub.uib.no/files/manlib/ubb/ubb-tskr/ubb-tskr-naturen/ubb-tskr-naturen-1928/ubb-tskr-naturen-1928-11/jpg/ubb-tskr-naturen-1928-11_p0011_md.jpg",
+        "title": "Norvegiaodden Historic Expedition Shore, Bouvet Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "review-bv-uib-mosby-0011.jpg",
+          "sha256": "395a4c90efc57892678f4076b2cf6fe4b9748fa8bb8dca85831cf8fb534dedf4",
+          "uri": "https://data.ub.uib.no/files/manlib/ubb/ubb-tskr/ubb-tskr-naturen/ubb-tskr-naturen-1928/ubb-tskr-naturen-1928-11/jpg/ubb-tskr-naturen-1928-11_p0011_md.jpg"
+        },
+        {
+          "filename": "review-bv-mosby-fifty-years-1978.pdf",
+          "sha256": "8bb8a584cd53591d58197f9cd95e3d071bf43a8396d7d76c09a90fec2a3cd5f1",
+          "uri": "https://polarklubben.org/wp-content/uploads/2016/10/PB_1977-1978.pdf#page=32"
+        },
+        {
+          "filename": "review-bv-kapp-norvegia-baker-bas1967.pdf",
+          "sha256": "7af186327d05ad0e849947e91e90163c2f0e963b5df00caafabe6aab0c22ce09",
+          "uri": "https://nora.nerc.ac.uk/id/eprint/539679/1/bulletin13_06.pdf#page=4"
+        },
+        {
+          "filename": "review-bv-kapp-norvegia-npi-record.json",
+          "sha256": "3c28cb912b2f51b0f29b1c77087ba27fc62d0074db159a345fd7d186e1a6fcf1",
+          "uri": "https://api.npolar.no/placename/9e8365b8-f40f-5f56-8c10-f84159dc324f"
+        },
+        {
+          "filename": "review-bv-kapp-norvegia-data-licence.html",
+          "sha256": "f8758033e49100e2dbb9e3b98f2fada823cce2ff95e79c91aec5601862c4363b",
+          "uri": "https://data.norge.no/en/datasets/37b6dd78-cd94-31ee-bf0c-9a4bf6a56a1e/b0-stedsnavn-bouvetoya"
+        },
+        {
+          "filename": "review-bv-administrative-nature-reserve.html",
+          "sha256": "136438f9bdeec4352d1d55f3a060a9f454bbeea877c43622d8d2213ed1f39953",
+          "uri": "https://lovdata.no/dokument/SF/forskrift/1971-12-17-9"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The official NPI place name Nyrøysa (f5eed730-cd8d-5f86-9064-826ae4ded35e) provides a WGS84 terrain reference. The published longitude and latitude are rounded to three decimal degrees as the representative point for the named historical landscape. The position represents an area without placement of instruments, modern facilities or routes.",
+        "point": [
+          3.287,
+          -54.41
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.npolar.no/placename/f5eed730-cd8d-5f86-9064-826ae4ded35e",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently read the Norwegian Polar Institute’s original Skrifter 175 report, especially the foreword and Vinje’s historical meteorology chapter, and checked the 1981 survey map and Mosby’s contemporary 1978 retrospective. The sources document a 1977 automatic station and 1979 GARP weather expedition at the historic terrace. The Norwegian Ministry’s White Paper chapter 3 box 3.1 distinguishes the lost 1979 shelters and 1996 replacement from the 2014 station. Independently checked the 2014–2015 expedition field report on the newer infrastructure on the northern slope and compared separate published gazetteer entries. The proposed rough official terrain point locates a historical area and does not supply modern infrastructure, instrument or access data.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The official NPI place name Nyrøysa (f5eed730-cd8d-5f86-9064-826ae4ded35e) provides a WGS84 terrain reference. The published longitude and latitude are rounded to three decimal degrees as the representative point for the named historical landscape. The position represents an area without placement of instruments, modern facilities or routes.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Olav Orheim and Torgny E. Vinje / Norwegian Polar Institute",
+          "Norwegian Polar Institute",
+          "Norwegian Polar Institute / Norwegian national data catalogue",
+          "Norwegian Ministry of Climate and Environment / Lovdata"
+        ],
+        "description": "The Norwegian Antarctic Research Expedition set up an automatic weather station at Nyrøysa in 1977. In 1979, another expedition used the western terrace for atmospheric observations during the Global Weather Experiment.",
+        "description_zh": "挪威南极研究考察队于1977年在布韦岛西岸的尼勒伊萨台地设立自动气象站。1979年另一支考察队在这片台地开展全球天气试验的大气观测。",
+        "details": "挪威南极研究考察队于1977年在布韦岛西岸的尼勒伊萨台地设立自动气象站。1979年另一支考察队在这片台地开展全球天气试验的大气观测。",
+        "geography": {
+          "authority_id": "supplement:auth:bv-public:nyroysa-1977-weather-expedition-area",
+          "countries": [
+            "BV"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Expedition observations document the 1977 instrument and 1979 camp at Nyrøysa.",
+            "id": "auth:bv-public:nyroysa-1977-weather-expedition-area:bv-nva-skrifter175.pdf",
+            "license": null,
+            "publisher": "Olav Orheim and Torgny E. Vinje / Norwegian Polar Institute",
+            "revision": "Skrifter 175, 1981, foreword and Meteorological observations, pp. 85–89; NVA open attachment Skrifter175.pdf Original SHA-256 e1eef30e7e905ec045619b6a5205e6596ff6ca96d9cc45c068f9dbe52caf934e.",
+            "title": "Bouvetøya, South Atlantic Ocean: results from the Norwegian Antarctic Research Expeditions 1976/77 and 1978/79",
+            "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+          }
+        },
+        "id": "auth:bv-public:nyroysa-1977-weather-expedition-area",
+        "location_precision": null,
+        "names": [
+          "Nyrøysa Historic Weather Expedition Area",
+          "Nyrøysa",
+          "Nyrøysa 1977–1979 weather expeditions",
+          "布韦岛尼勒伊萨历史气象考察区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          3.287,
+          -54.41
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Expedition observations document the 1977 instrument and 1979 camp at Nyrøysa.",
+            "id": "auth:bv-public:nyroysa-1977-weather-expedition-area:bv-nva-skrifter175.pdf",
+            "license": null,
+            "publisher": "Olav Orheim and Torgny E. Vinje / Norwegian Polar Institute",
+            "revision": "Skrifter 175, 1981, foreword and Meteorological observations, pp. 85–89; NVA open attachment Skrifter175.pdf Original SHA-256 e1eef30e7e905ec045619b6a5205e6596ff6ca96d9cc45c068f9dbe52caf934e.",
+            "title": "Bouvetøya, South Atlantic Ocean: results from the Norwegian Antarctic Research Expeditions 1976/77 and 1978/79",
+            "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The expedition map labels the named landscape at Nyrøysa.",
+            "id": "auth:bv-public:nyroysa-1977-weather-expedition-area:bv-nva-skrifter175-map2.pdf",
+            "license": null,
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Skrifter 175, 1981, NVA open attachment Skrifter175Map2.pdf Original SHA-256 29e2ba7d72a0ecf8e0fd1f26bba9a3f814187bc46ed01f8e5b056f272bf3480d.",
+            "title": "Bouvetøya 1:20,000 expedition map",
+            "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The public official feature documents the named terrain at Nyrøysa with a representative geographic point.",
+            "id": "auth:bv-public:nyroysa-1977-weather-expedition-area:bv-nyroysa-official-record.json",
+            "license": "CC BY 4.0",
+            "publisher": "Norwegian Polar Institute",
+            "revision": "NPI B0 Stedsnavn, 2017-02-10 revision Original SHA-256 372116dc100b46c6a602eb656d3231dd1b6772ad9e3771cf6f33d8b415eadb7f.",
+            "title": "Official Nyrøysa place name and terrain reference",
+            "uri": "https://api.npolar.no/placename/f5eed730-cd8d-5f86-9064-826ae4ded35e"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The national catalogue gives the official Bouvetøya place-name dataset and its open attribution licence.",
+            "id": "auth:bv-public:nyroysa-1977-weather-expedition-area:bv-npi-dataset-placenames-license.html",
+            "license": "CC BY 4.0",
+            "publisher": "Norwegian Polar Institute / Norwegian national data catalogue",
+            "revision": "Public national catalogue distribution, checked 30 November 2026 Original SHA-256 f943c3f0a967b2643fbbbfc5943d64ba6c11f192451394e187e58b501825f20d.",
+            "title": "B0 Stedsnavn (Bouvetøya) dataset and licence",
+            "uri": "https://data.norge.no/en/datasets/37b6dd78-cd94-31ee-bf0c-9a4bf6a56a1e/b0-stedsnavn-bouvetoya"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The institute describes the loss of 1979 huts and distinguishes them from the 1996 station, also later lost.",
+            "id": "auth:bv-public:nyroysa-1977-weather-expedition-area:bv-npi-old-ridge-2007.html",
+            "license": null,
+            "publisher": "Norwegian Polar Institute",
+            "revision": "NPI South Pole centenary archive, 2011 Original SHA-256 1938d72275bf73efd0a8f294df1164c963feb47aceb497a267a19b6fa7320894.",
+            "title": "Bouvetøya expedition history (archived)",
+            "uri": "https://nettarkiv.npolar.no/sorpolen2011.npolar.no/en/did-you-know/2011-11-18-bouvetoya-is-the-most-isolated-island-in-the-world.html"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Specific nature protection applies at Nyrøysa.",
+            "id": "auth:bv-public:nyroysa-1977-weather-expedition-area:bv-nyroysa-regulations.html",
+            "license": null,
+            "publisher": "Norwegian Ministry of Climate and Environment / Lovdata",
+            "revision": "Consolidated regulations, accessed 30 November 2026 Original SHA-256 aac3c49eee95605d9e9e9768f807d08b034347ad91ce818ef66a1de697f67f92.",
+            "title": "Nyrøysa reserve movement restrictions",
+            "uri": "https://lovdata.no/dokument/SFE/forskrift/2005-06-24-687"
+          }
+        ],
+        "source_uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928",
+        "title": "Nyrøysa Historic Weather Expedition Area",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bv-nva-skrifter175.pdf",
+          "sha256": "e1eef30e7e905ec045619b6a5205e6596ff6ca96d9cc45c068f9dbe52caf934e",
+          "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+        },
+        {
+          "filename": "bv-nva-skrifter175-map2.pdf",
+          "sha256": "29e2ba7d72a0ecf8e0fd1f26bba9a3f814187bc46ed01f8e5b056f272bf3480d",
+          "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+        },
+        {
+          "filename": "bv-nyroysa-official-record.json",
+          "sha256": "372116dc100b46c6a602eb656d3231dd1b6772ad9e3771cf6f33d8b415eadb7f",
+          "uri": "https://api.npolar.no/placename/f5eed730-cd8d-5f86-9064-826ae4ded35e"
+        },
+        {
+          "filename": "bv-npi-dataset-placenames-license.html",
+          "sha256": "f943c3f0a967b2643fbbbfc5943d64ba6c11f192451394e187e58b501825f20d",
+          "uri": "https://data.norge.no/en/datasets/37b6dd78-cd94-31ee-bf0c-9a4bf6a56a1e/b0-stedsnavn-bouvetoya"
+        },
+        {
+          "filename": "bv-npi-old-ridge-2007.html",
+          "sha256": "1938d72275bf73efd0a8f294df1164c963feb47aceb497a267a19b6fa7320894",
+          "uri": "https://nettarkiv.npolar.no/sorpolen2011.npolar.no/en/did-you-know/2011-11-18-bouvetoya-is-the-most-isolated-island-in-the-world.html"
+        },
+        {
+          "filename": "bv-nyroysa-regulations.html",
+          "sha256": "aac3c49eee95605d9e9e9768f807d08b034347ad91ce818ef66a1de697f67f92",
+          "uri": "https://lovdata.no/dokument/SFE/forskrift/2005-06-24-687"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Documented historic expedition shore and terrain-scale research localities on initially sparsely represented Bouvet Island, checked against original polar survey maps and separately named gazetteer records."
+}

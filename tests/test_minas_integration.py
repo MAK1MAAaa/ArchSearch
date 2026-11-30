@@ -11,6 +11,7 @@ from fastapi.testclient import TestClient
 from archsearch import minas_data as cohort
 from archsearch.api import create_app
 from archsearch.corpus import build_document, load_pre_merimee_corpus, load_pre_minas_corpus
+from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.supplement_data import base_contract
 
@@ -68,8 +69,11 @@ def test_shipped_review_rebuilds_twice_without_raw_pages_or_csv(tmp_path: Path) 
 
 
 @pytest.fixture(scope="module")
-def minas_client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient]:
-    with TestClient(create_app(home=tmp_path_factory.mktemp("minas-offline"))) as client:
+def minas_client(
+    tmp_path_factory: pytest.TempPathFactory, shipped_corpus: list[Site],
+) -> Iterator[TestClient]:
+    app = create_app(home=tmp_path_factory.mktemp("minas-offline"), sites=shipped_corpus)
+    with TestClient(app) as client:
         yield client
 
 
@@ -96,7 +100,7 @@ def test_original_municipality_facets_preserve_old_country_memberships(
     client = minas_client
     districts = client.get("/api/subdivisions?country=BR").json()
     assert districts["ready"] and districts["supported"]
-    assert districts["subdivision_version"] == "source-subdivisions-v11"
+    assert districts["subdivision_version"] == "source-subdivisions-v12"
     assert (districts["total"], districts["assigned"], districts["unassigned"]) == (157, 133, 24)
     assert len(districts["subdivisions"]) == 67
     compound = next(row for row in districts["subdivisions"]
@@ -130,11 +134,12 @@ def test_original_portuguese_fields_remain_searchable_without_model(
     }).status_code == 503
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_paired_diagnostics_leave_unconfirmed_relevance_metrics_null(tmp_path: Path) -> None:
     queries = cohort.DATA_DIR / "queries-minas.json"
     assert [pair.id for pair in load_queries(queries)] == [f"mg{number:02d}"
                                                          for number in range(1, 21)]
     result = evaluate_corpus(tmp_path / "missing-model", tmp_path / "rankings.json",
                              queries=queries)
-    assert result["corpus_count"] == 6054 and result["metrics"] is None
+    assert result["corpus_count"] == 6395 and result["metrics"] is None
     assert not result["qrels"]["confirmed"] and not result["runs_complete"]

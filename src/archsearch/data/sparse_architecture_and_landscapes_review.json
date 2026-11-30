@@ -1,0 +1,1277 @@
+{
+  "base_count": 6372,
+  "base_ids_sha256": "8974595b8e16ec454c379b92c4779e31ddacccc2c04a4e4ae8a1c7961bdd4019",
+  "base_sites_sha256": "8d491c716fb7802042a486eed8bae1f4c5f80011a3c66c246bdd17bf391b37e7",
+  "cohort_version": "sparse-architecture-and-landscapes-v1",
+  "corpus_version": "global-v24",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded representative position inside the named public civic building outline, at whole-building scale.",
+        "point": [
+          -1.5236,
+          12.3722
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/312542369/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently read the World Monuments Fund project history and the Burkina Faso national catalogue index for decree 1976-298/PRES/MF. Only the catalogue-level decree evidence is claimed. Reconstructed the named public building footprint. Compared names and source identifiers including unmapped entries and rechecked the nearest existing place against the full spatial registry.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded representative position inside the named public civic building outline, at whole-building scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "World Monuments Fund",
+          "LegiBurkina, Burkina Faso national decree catalogue",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "World Monuments Fund records that this civic building, designed by René Faublée, was inaugurated in 1965. The national decree catalogue identifies the Maison du Peuple in a 1976 statute.",
+        "description_zh": "世界古迹基金会记载，这座由勒内·福布莱设计的公共建筑于1965年启用。布基纳法索官方法令目录收录了1976年关于人民之家的章程。",
+        "details": "世界古迹基金会记载，这座由勒内·福布莱设计的公共建筑于1965年启用。布基纳法索官方法令目录收录了1976年关于人民之家的章程。",
+        "geography": {
+          "authority_id": "supplement:auth:bf-public:ouagadougou-historic-maison-du-peuple",
+          "countries": [
+            "BF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies René Faublée’s civic building and its 1965 inauguration.",
+            "id": "auth:bf-public:ouagadougou-historic-maison-du-peuple:bf-ouaga-maison-du-peuple-wmf.html",
+            "license": null,
+            "publisher": "World Monuments Fund",
+            "revision": "World Monuments Watch 2022 project and conservation record Original SHA-256 aa04f2cf97fcb0b29ca0b8ce0000e8d213ce1254d941eabeae557767ac6fa281.",
+            "title": "La Maison du Peuple, Ouagadougou",
+            "uri": "https://www.wmf.org/projects/la-maison-du-peuple-ouagadougou"
+          }
+        },
+        "id": "auth:bf-public:ouagadougou-historic-maison-du-peuple",
+        "location_precision": null,
+        "names": [
+          "Historic Maison du Peuple, Ouagadougou",
+          "布基纳法索瓦加杜古人民之家",
+          "瓦加杜古人民宫历史建筑",
+          "La Maison du Peuple",
+          "House of the People, Ouagadougou"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -1.5236,
+          12.3722
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies René Faublée’s civic building and its 1965 inauguration.",
+            "id": "auth:bf-public:ouagadougou-historic-maison-du-peuple:bf-ouaga-maison-du-peuple-wmf.html",
+            "license": null,
+            "publisher": "World Monuments Fund",
+            "revision": "World Monuments Watch 2022 project and conservation record Original SHA-256 aa04f2cf97fcb0b29ca0b8ce0000e8d213ce1254d941eabeae557767ac6fa281.",
+            "title": "La Maison du Peuple, Ouagadougou",
+            "uri": "https://www.wmf.org/projects/la-maison-du-peuple-ouagadougou"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records a 1976 decree concerning the Maison du Peuple.",
+            "id": "auth:bf-public:ouagadougou-historic-maison-du-peuple:bf-ouaga-maison-du-peuple-national-statute-index.html",
+            "license": null,
+            "publisher": "LegiBurkina, Burkina Faso national decree catalogue",
+            "revision": "Document 1976-298/PRES/MF, 19 August 1976, catalogue metadata Original SHA-256 aa3ecd15fab705eff34434756d88aec47a0d78ee6d8e4195e7f4049ef151cc0b.",
+            "title": "Statut particulier de la Maison du Peuple",
+            "uri": "https://legiburkina.gov.bf/documents-publics?page=576"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies the identified public venue outline and corresponding representative location.",
+            "id": "auth:bf-public:ouagadougou-historic-maison-du-peuple:bf-ouaga-maison-du-peuple-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 312542369 v4 with ordered nodes Original SHA-256 26f1193556b357d058ef38cb1e8f0475e093747e3c6ab9d21a36439c79788c6c.",
+            "title": "Maison du Peuple historic civic building",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/312542369/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the source object identity and ordered nodes.",
+            "id": "auth:bf-public:ouagadougou-historic-maison-du-peuple:bf-ouaga-maison-du-peuple-osm-v4.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 312542369 v4 Original SHA-256 e989616405f367dbde3907127d8c29b399e2580495b12f22ef08d2becd60b5c1.",
+            "title": "Maison du Peuple historic civic building, fixed version",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/312542369/4"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:bf-public:ouagadougou-historic-maison-du-peuple:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.wmf.org/projects/la-maison-du-peuple-ouagadougou",
+        "title": "Historic Maison du Peuple, Ouagadougou",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bf-ouaga-maison-du-peuple-wmf.html",
+          "sha256": "aa04f2cf97fcb0b29ca0b8ce0000e8d213ce1254d941eabeae557767ac6fa281",
+          "uri": "https://www.wmf.org/projects/la-maison-du-peuple-ouagadougou"
+        },
+        {
+          "filename": "bf-ouaga-maison-du-peuple-national-statute-index.html",
+          "sha256": "aa3ecd15fab705eff34434756d88aec47a0d78ee6d8e4195e7f4049ef151cc0b",
+          "uri": "https://legiburkina.gov.bf/documents-publics?page=576"
+        },
+        {
+          "filename": "bf-ouaga-maison-du-peuple-osm-full.xml",
+          "sha256": "26f1193556b357d058ef38cb1e8f0475e093747e3c6ab9d21a36439c79788c6c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/312542369/full"
+        },
+        {
+          "filename": "bf-ouaga-maison-du-peuple-osm-v4.xml",
+          "sha256": "e989616405f367dbde3907127d8c29b399e2580495b12f22ef08d2becd60b5c1",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/312542369/4"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "A 0.001-degree grid point represents the named arts-campus ensemble documented in the academy catalogue. Building-specific ages are outside this point's scope.",
+        "point": [
+          15.293,
+          -4.321
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/109431897/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently checked the academy institutional history and its director's signed essay in physical PDF page 15. The Congolese national press records continued use of the Kinshasa site after the transfer and the operator independently publishes the current gallery address. Reconstructed the university outline and distinguished it from neighbouring roads, education units and individual buildings. The institution dates are separate from physical construction dates. Compared names and source identifiers including unmapped entries and rechecked the nearest existing place against the full spatial registry.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "A 0.001-degree grid point represents the named arts-campus ensemble documented in the academy catalogue. Building-specific ages are outside this point's scope.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Académie des Beaux-Arts de Kinshasa",
+          "Academy of Fine Arts, in the Imago Mundi catalogue",
+          "Agence Congolaise de Presse",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Academy documents its predecessor’s transfer to Kinshasa in 1949 and its renaming as the Academy of Fine Arts in 1957. The mapped location represents the arts campus as a whole.",
+        "description_zh": "金沙萨美术学院记载，其前身于1949年迁至金沙萨，1957年改名为美术学院。地图采用该艺术校园整体的近似代表点。",
+        "details": "金沙萨美术学院记载，其前身于1949年迁至金沙萨，1957年改名为美术学院。地图采用该艺术校园整体的近似代表点。",
+        "geography": {
+          "authority_id": "supplement:auth:cd-public:kinshasa-fine-arts-historic-campus",
+          "countries": [
+            "CD"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Separately dates the move to Kinshasa and the renaming as the Academy of Fine Arts.",
+            "id": "auth:cd-public:kinshasa-fine-arts-historic-campus:cd-kinshasa-fine-arts-operator.html",
+            "license": null,
+            "publisher": "Académie des Beaux-Arts de Kinshasa",
+            "revision": "Academy public institutional history Original SHA-256 f1f20c31cd1f255f2639a48d808cf81e7e3d4c624e9c9f3ab22f746691f5009d.",
+            "title": "Notre Histoire",
+            "uri": "https://academie-kinshasa.cd/index.php/about-us/"
+          }
+        },
+        "id": "auth:cd-public:kinshasa-fine-arts-historic-campus",
+        "location_precision": null,
+        "names": [
+          "Historic Academy of Fine Arts Campus, Kinshasa",
+          "刚果民主共和国金沙萨美术学院历史校址",
+          "金沙萨美术学院历史校园",
+          "Académie des Beaux-Arts de Kinshasa",
+          "ABA Kinshasa",
+          "Academy of Fine Arts, Kinshasa"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          15.293,
+          -4.321
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Separately dates the move to Kinshasa and the renaming as the Academy of Fine Arts.",
+            "id": "auth:cd-public:kinshasa-fine-arts-historic-campus:cd-kinshasa-fine-arts-operator.html",
+            "license": null,
+            "publisher": "Académie des Beaux-Arts de Kinshasa",
+            "revision": "Academy public institutional history Original SHA-256 f1f20c31cd1f255f2639a48d808cf81e7e3d4c624e9c9f3ab22f746691f5009d.",
+            "title": "Notre Histoire",
+            "uri": "https://academie-kinshasa.cd/index.php/about-us/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the predecessor school and the identity of the arts academy in Kinshasa.",
+            "id": "auth:cd-public:kinshasa-fine-arts-historic-campus:cd-kinshasa-fine-arts-public-catalogue.pdf",
+            "license": null,
+            "publisher": "Academy of Fine Arts, in the Imago Mundi catalogue",
+            "revision": "Physical PDF page 15, published academy account Original SHA-256 34d28e6b58a3256a40f7957b6bc0c5f3b2de38c0d8e9c0a785049d1a0e13136a.",
+            "title": "Académie des Beaux-Arts de Kinshasa, catalogue essay",
+            "uri": "https://imagomundi-wp.s3.eu-west-1.amazonaws.com/catalogues-pdf/catalogue-congo.pdf#page=15"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Confirms that the institution continues to occupy the site to which it moved in 1949.",
+            "id": "auth:cd-public:kinshasa-fine-arts-historic-campus:cd-kinshasa-fine-arts-acp.html",
+            "license": null,
+            "publisher": "Agence Congolaise de Presse",
+            "revision": "Congolese national press report on the academy’s history Original SHA-256 a98075fc182db55817483f2f7c2a3d8bcf398f135b326eb952422bbc09ef0605.",
+            "title": "La première école africaine d’initiation aux arts plastiques",
+            "uri": "https://acp.cd/be/leducation-la-premiere-ecole-africaine-dinitiation-aux-arts-plastiques-oeuvre-dun-frere-des-ecoles-chretiennes-serge-ngoy/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies the identified public venue outline and corresponding representative location.",
+            "id": "auth:cd-public:kinshasa-fine-arts-historic-campus:cd-kinshasa-fine-arts-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 109431897 v8 with ordered nodes Original SHA-256 476f8df3895e486f7377944716b3ad7a1ea17671aee87051f4aa57e275bf77c2.",
+            "title": "Kinshasa Academy of Fine Arts named campus",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/109431897/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the source object identity and ordered nodes.",
+            "id": "auth:cd-public:kinshasa-fine-arts-historic-campus:cd-kinshasa-fine-arts-osm-v8.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 109431897 v8 Original SHA-256 165e5a95ce90ba7d259a0e932c6dba9b41c1c7f7eaa9ac305332a37165dbd3be.",
+            "title": "Kinshasa Academy of Fine Arts named campus, fixed version",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/109431897/8"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:cd-public:kinshasa-fine-arts-historic-campus:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://academie-kinshasa.cd/index.php/about-us/",
+        "title": "Historic Academy of Fine Arts Campus, Kinshasa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cd-kinshasa-fine-arts-operator.html",
+          "sha256": "f1f20c31cd1f255f2639a48d808cf81e7e3d4c624e9c9f3ab22f746691f5009d",
+          "uri": "https://academie-kinshasa.cd/index.php/about-us/"
+        },
+        {
+          "filename": "cd-kinshasa-fine-arts-public-catalogue.pdf",
+          "sha256": "34d28e6b58a3256a40f7957b6bc0c5f3b2de38c0d8e9c0a785049d1a0e13136a",
+          "uri": "https://imagomundi-wp.s3.eu-west-1.amazonaws.com/catalogues-pdf/catalogue-congo.pdf#page=15"
+        },
+        {
+          "filename": "cd-kinshasa-fine-arts-acp.html",
+          "sha256": "a98075fc182db55817483f2f7c2a3d8bcf398f135b326eb952422bbc09ef0605",
+          "uri": "https://acp.cd/be/leducation-la-premiere-ecole-africaine-dinitiation-aux-arts-plastiques-oeuvre-dun-frere-des-ecoles-chretiennes-serge-ngoy/"
+        },
+        {
+          "filename": "cd-kinshasa-fine-arts-osm-full.xml",
+          "sha256": "476f8df3895e486f7377944716b3ad7a1ea17671aee87051f4aa57e275bf77c2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/109431897/full"
+        },
+        {
+          "filename": "cd-kinshasa-fine-arts-osm-v8.xml",
+          "sha256": "165e5a95ce90ba7d259a0e932c6dba9b41c1c7f7eaa9ac305332a37165dbd3be",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/109431897/8"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded representative position within the named public historic cathedral footprint, at building scale.",
+        "point": [
+          9.69259,
+          4.04417
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/212641141/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently checked the Territorial Administration public visitor list and physical page 21 of the architectural account. The current cathedral was consecrated in March 1936 and is distinct from the earlier lost church and the nearby Manga Bell palace. Reconstructed the fixed named church footprint. Compared names and source identifiers including unmapped entries and rechecked the nearest existing place against the full spatial registry.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded representative position within the named public historic cathedral footprint, at building scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cameroon Ministry of Territorial Administration",
+          "Kaze Nguefouet Doriane, University of Valle d’Aosta repository",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Cameroonian Ministry of Territorial Administration identifies the cathedral as a named public visitor site in Douala. The published architectural account records the dedication of the extant cathedral in March 1936.",
+        "description_zh": "喀麦隆国土管理部将这座主教座堂列为杜阿拉的公开参观点。相关建筑史资料记载，现存教堂于1936年3月举行奉献礼。",
+        "details": "喀麦隆国土管理部将这座主教座堂列为杜阿拉的公开参观点。相关建筑史资料记载，现存教堂于1936年3月举行奉献礼。",
+        "geography": {
+          "authority_id": "supplement:auth:cm-public:douala-historic-saints-peter-paul-cathedral",
+          "countries": [
+            "CM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the named cathedral among the public destinations of the Littoral region.",
+            "id": "auth:cm-public:douala-historic-saints-peter-paul-cathedral:cm-douala-cathedral-state-minat.html",
+            "license": null,
+            "publisher": "Cameroon Ministry of Territorial Administration",
+            "revision": "Government regional profile for Douala and Littoral Original SHA-256 e13d6b657a1454b61e3e9133e085d128985038e2f915b8561e1840ed5079e0f6.",
+            "title": "Littoral, administrative and visitor profile",
+            "uri": "https://minat.gov.cm/presentation/carte-des-regions/littoral/"
+          }
+        },
+        "id": "auth:cm-public:douala-historic-saints-peter-paul-cathedral",
+        "location_precision": null,
+        "names": [
+          "Historic Saints Peter and Paul Cathedral, Douala",
+          "喀麦隆杜阿拉圣彼得圣保罗主教座堂",
+          "杜阿拉历史大教堂",
+          "Cathédrale Saint-Pierre-et-Saint-Paul de Douala",
+          "Cathédrale Saint Pierre et Saint Paul",
+          "Cathedral of Saints Peter and Paul, Bonadibong"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.69259,
+          4.04417
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the named cathedral among the public destinations of the Littoral region.",
+            "id": "auth:cm-public:douala-historic-saints-peter-paul-cathedral:cm-douala-cathedral-state-minat.html",
+            "license": null,
+            "publisher": "Cameroon Ministry of Territorial Administration",
+            "revision": "Government regional profile for Douala and Littoral Original SHA-256 e13d6b657a1454b61e3e9133e085d128985038e2f915b8561e1840ed5079e0f6.",
+            "title": "Littoral, administrative and visitor profile",
+            "uri": "https://minat.gov.cm/presentation/carte-des-regions/littoral/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Distinguishes the surviving cathedral consecrated in 1936 from the earlier, lost church.",
+            "id": "auth:cm-public:douala-historic-saints-peter-paul-cathedral:cm-douala-cathedral-field-thesis.pdf",
+            "license": null,
+            "publisher": "Kaze Nguefouet Doriane, University of Valle d’Aosta repository",
+            "revision": "Physical PDF page 21, landmark inventory Original SHA-256 f3e0a440529ae3cef001930b96eb9a850815c543c4c9d742e9d2d184eb469049.",
+            "title": "L’Écotourisme au Cameroun",
+            "uri": "https://univda.unitesi.cineca.it/retrieve/d4b9e41c-dc89-4597-84a8-dd3e1254b0f9/MEMOIRE%2520Kaze%2520Doriane.pdf#page=21"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies the identified public venue outline and corresponding representative location.",
+            "id": "auth:cm-public:douala-historic-saints-peter-paul-cathedral:cm-douala-cathedral-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 212641141 v6 with ordered nodes Original SHA-256 fdaec0b2a95f2cac0f01fb85c3387d33073b2b8148551d1d61f1a6da93159f4c.",
+            "title": "Named historic cathedral in Douala",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/212641141/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the source object identity and ordered nodes.",
+            "id": "auth:cm-public:douala-historic-saints-peter-paul-cathedral:cm-douala-cathedral-osm-v6.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 212641141 v6 Original SHA-256 82895b523b4f616dee5ab096bc06e9085a3428b36689089f75f2bd5096ab7b7a.",
+            "title": "Named historic cathedral in Douala, fixed version",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/212641141/6"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:cm-public:douala-historic-saints-peter-paul-cathedral:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://minat.gov.cm/presentation/carte-des-regions/littoral/",
+        "title": "Historic Saints Peter and Paul Cathedral, Douala",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cm-douala-cathedral-state-minat.html",
+          "sha256": "e13d6b657a1454b61e3e9133e085d128985038e2f915b8561e1840ed5079e0f6",
+          "uri": "https://minat.gov.cm/presentation/carte-des-regions/littoral/"
+        },
+        {
+          "filename": "cm-douala-cathedral-field-thesis.pdf",
+          "sha256": "f3e0a440529ae3cef001930b96eb9a850815c543c4c9d742e9d2d184eb469049",
+          "uri": "https://univda.unitesi.cineca.it/retrieve/d4b9e41c-dc89-4597-84a8-dd3e1254b0f9/MEMOIRE%2520Kaze%2520Doriane.pdf#page=21"
+        },
+        {
+          "filename": "cm-douala-cathedral-osm-full.xml",
+          "sha256": "fdaec0b2a95f2cac0f01fb85c3387d33073b2b8148551d1d61f1a6da93159f4c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/212641141/full"
+        },
+        {
+          "filename": "cm-douala-cathedral-osm-v6.xml",
+          "sha256": "82895b523b4f616dee5ab096bc06e9085a3428b36689089f75f2bd5096ab7b7a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/212641141/6"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Choose the 0.0005-degree grid point nearest the mapped area’s point-on-surface while inside the named precinct and spaced from individual features. It represents the pilgrimage landscape.",
+        "point": [
+          38.4685,
+          15.794
+        ],
+        "precision": 0.0005,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/529701692/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently verified the Ministry of Information's named public pilgrimage account and its separate list of the Debre Sina and Mariam Dearit destinations. The public historical description attributes the nineteenth-century context to the Ministry; the source's later reported legend and the age estimate of the tree are absent. Reconstructed the fixed named ODbL polygon and reproduced the independently projected enclosure margins and excluded individual features, and checked all active catalogue names, sources and secondary coordinates including records lacking primary points.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Choose the 0.0005-degree grid point nearest the mapped area’s point-on-surface while inside the named precinct and spaced from individual features. It represents the pilgrimage landscape.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Eritrea Ministry of Information",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Eritrean Ministry of Information identifies Mariam Dearit near Keren as a place of pilgrimage. Its history links the shrine built in a baobab tree to a nineteenth-century mission in the area.",
+        "description_zh": "厄立特里亚新闻部将克伦附近的玛利亚姆德阿里特记载为朝圣地。该部门的历史记述将猴面包树内的圣龛与当地十九世纪的传教活动相联系。",
+        "details": "厄立特里亚新闻部将克伦附近的玛利亚姆德阿里特记载为朝圣地。该部门的历史记述将猴面包树内的圣龛与当地十九世纪的传教活动相联系。",
+        "geography": {
+          "authority_id": "supplement:auth:er-public:keren-mariam-dearit-pilgrimage-landscape",
+          "countries": [
+            "ER"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historical pilgrimage landscape and links the shrine to nineteenth-century religious activity near Keren.",
+            "id": "auth:er-public:keren-mariam-dearit-pilgrimage-landscape:er-dearit-ministry-2014-shrine-history.html",
+            "license": null,
+            "publisher": "Eritrea Ministry of Information",
+            "revision": "30 May 2014, official place history Original SHA-256 97bf1a1e75ba012de1da3e4ea0a96606b18be673c696ebe0e6eae2c915ecb5c4.",
+            "title": "Mariam Dearit",
+            "uri": "https://shabait.com/2014/05/30/mariam-dearit/"
+          }
+        },
+        "id": "auth:er-public:keren-mariam-dearit-pilgrimage-landscape",
+        "location_precision": null,
+        "names": [
+          "Mariam Dearit Historic Pilgrimage Landscape, Keren",
+          "克伦玛利亚姆德阿里特历史朝圣地",
+          "Mariam Dearit Shrine",
+          "Maryam Dearit, Keren",
+          "Sanctuary of Mariam Dearit",
+          "ضريح دير مريم"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          38.4685,
+          15.794
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historical pilgrimage landscape and links the shrine to nineteenth-century religious activity near Keren.",
+            "id": "auth:er-public:keren-mariam-dearit-pilgrimage-landscape:er-dearit-ministry-2014-shrine-history.html",
+            "license": null,
+            "publisher": "Eritrea Ministry of Information",
+            "revision": "30 May 2014, official place history Original SHA-256 97bf1a1e75ba012de1da3e4ea0a96606b18be673c696ebe0e6eae2c915ecb5c4.",
+            "title": "Mariam Dearit",
+            "uri": "https://shabait.com/2014/05/30/mariam-dearit/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Names Mariam Dearit as a historical destination separate from the Debre Sina monastery.",
+            "id": "auth:er-public:keren-mariam-dearit-pilgrimage-landscape:er-dearit-official-monastery-distinction.html",
+            "license": null,
+            "publisher": "Eritrea Ministry of Information",
+            "revision": "14 February 2014, official cultural heritage account Original SHA-256 73161ca71b9233b0dfdbc0285fb12b7707bf1416e8a68d61eaad0b3bc3d03723.",
+            "title": "Debre Sina: Pilgrimage to One of the Oldest Eritrean Monasteries Part I",
+            "uri": "https://shabait.com/2014/02/14/debre-sina-pilgrimage-to-one-of-the-oldest-eritrean-monasteries-part-i/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The full WGS84 enclosure provides the mapped position of the historic destination as a whole.",
+            "id": "auth:er-public:keren-mariam-dearit-pilgrimage-landscape:er-dearit-culture-precinct-osm-full.json",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Way 529701692 v10, named mapped historic pilgrimage precinct Original SHA-256 5265ed64e17ac04c481763f28c2d0c055971769971cad36b5d3dff109f4d12e4.",
+            "title": "Public Mariam Dearit pilgrimage enclosure, full map geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/529701692/full.json"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Preserves the same mapped public place name and ordered outline nodes.",
+            "id": "auth:er-public:keren-mariam-dearit-pilgrimage-landscape:er-dearit-culture-precinct-osm-v10.json",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Way 529701692 v10 Original SHA-256 68b1086881000fc07b7cd1d7ae94a6f3e2cbfaf3ba14cd2b726b6bcee989fc48.",
+            "title": "Fixed named Mariam Dearit pilgrimage precinct outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/529701692/10.json"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "OpenStreetMap data is attributed to contributors under ODbL 1.0.",
+            "id": "auth:er-public:keren-mariam-dearit-pilgrimage-landscape:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://shabait.com/2014/05/30/mariam-dearit/",
+        "title": "Mariam Dearit Historic Pilgrimage Landscape, Keren",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "er-dearit-ministry-2014-shrine-history.html",
+          "sha256": "97bf1a1e75ba012de1da3e4ea0a96606b18be673c696ebe0e6eae2c915ecb5c4",
+          "uri": "https://shabait.com/2014/05/30/mariam-dearit/"
+        },
+        {
+          "filename": "er-dearit-official-monastery-distinction.html",
+          "sha256": "73161ca71b9233b0dfdbc0285fb12b7707bf1416e8a68d61eaad0b3bc3d03723",
+          "uri": "https://shabait.com/2014/02/14/debre-sina-pilgrimage-to-one-of-the-oldest-eritrean-monasteries-part-i/"
+        },
+        {
+          "filename": "er-dearit-culture-precinct-osm-full.json",
+          "sha256": "5265ed64e17ac04c481763f28c2d0c055971769971cad36b5d3dff109f4d12e4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/529701692/full.json"
+        },
+        {
+          "filename": "er-dearit-culture-precinct-osm-v10.json",
+          "sha256": "68b1086881000fc07b7cd1d7ae94a6f3e2cbfaf3ba14cd2b726b6bcee989fc48",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/529701692/10.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Use the nearest covered 0.0001-degree grid point to the point-on-surface of the mapped circular present-day mosque. The Archnet public locator and dated field photographs corroborate its identity.",
+        "point": [
+          -10.7108,
+          11.2899
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/269861184/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Compared the Guinean Government’s religious-site account and embassy history to the 2011 OMVS field report and the rendered original photograph page. Verified the rounded ODbL point inside the independently corroborated present domed building. The approximate institutional founding period and later rebuilding remain distinct.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Use the nearest covered 0.0001-degree grid point to the point-on-surface of the mapped circular present-day mosque. The Archnet public locator and dated field photographs corroborate its identity.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Guinea",
+          "Embassy of Guinea to the United Kingdom",
+          "Organisation pour la mise en valeur du fleuve Sénégal (OMVS)",
+          "Archnet",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Guinea’s government identifies the Great Mosque of Dinguiraye with the institution founded by El Hadj Oumar Tall in the mid-nineteenth century. A 2011 field survey records substantial later rebuilding. The point represents the present mosque associated with that history.",
+        "description_zh": "几内亚政府将丁吉拉耶大清真寺与哈吉·乌马尔·塔尔在十九世纪中叶创建的宗教场所相联系。2011年的实地调查记载了后来大规模翻修。点位代表延续这一历史的现存清真寺。",
+        "details": "几内亚政府将丁吉拉耶大清真寺与哈吉·乌马尔·塔尔在十九世纪中叶创建的宗教场所相联系。2011年的实地调查记载了后来大规模翻修。点位代表延续这一历史的现存清真寺。",
+        "geography": {
+          "authority_id": "supplement:auth:gn-public:historic-dinguiraye-great-mosque",
+          "countries": [
+            "GN"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The first-hand government report identifies the existing mosque connected to founder El Hadj Oumar Tall.",
+            "id": "auth:gn-public:historic-dinguiraye-great-mosque:gn-dinguiraye-oss-heritage-visit.html",
+            "license": null,
+            "publisher": "Government of Guinea",
+            "revision": "Official 2023 site visit Original SHA-256 9ad54c58a9b81cc271c5f88a5d1f6929b77db55c7cc30b29d7e82419a512baa7.",
+            "title": "Dinguiraye: Dr Bernard Goumou transmet le message du Président de la transition",
+            "uri": "https://gouvernement.gov.gn/dinguiraye-dr-bernard-goumou-transmet-le-message-du-president-de-la-transition/"
+          }
+        },
+        "id": "auth:gn-public:historic-dinguiraye-great-mosque",
+        "location_precision": null,
+        "names": [
+          "Dinguiraye Historic Mosque, Guinea",
+          "几内亚丁吉拉耶历史清真寺",
+          "Grande Mosquée de Dinguiraye",
+          "Great Mosque of Dinguiraye",
+          "Mosquée d’El Hadj Oumar Tall, Dinguiraye",
+          "Dinguiraye Mosque"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -10.7108,
+          11.2899
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The first-hand government report identifies the existing mosque connected to founder El Hadj Oumar Tall.",
+            "id": "auth:gn-public:historic-dinguiraye-great-mosque:gn-dinguiraye-oss-heritage-visit.html",
+            "license": null,
+            "publisher": "Government of Guinea",
+            "revision": "Official 2023 site visit Original SHA-256 9ad54c58a9b81cc271c5f88a5d1f6929b77db55c7cc30b29d7e82419a512baa7.",
+            "title": "Dinguiraye: Dr Bernard Goumou transmet le message du Président de la transition",
+            "uri": "https://gouvernement.gov.gn/dinguiraye-dr-bernard-goumou-transmet-le-message-du-president-de-la-transition/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records the mid-nineteenth-century origins of El Hadj Oumar Tall’s mosque in Dinguiraye.",
+            "id": "auth:gn-public:historic-dinguiraye-great-mosque:gn-dinguiraye-gov-embassy-heritage.html",
+            "license": null,
+            "publisher": "Embassy of Guinea to the United Kingdom",
+            "revision": "Public embassy site profile, Dinguiraye entry Original SHA-256 3b58aa04b0eebef88886d65c1837ea4ecfc840638c3b8c4a662c250a9eab13c0.",
+            "title": "Tourisme: Dinguiraye",
+            "uri": "https://gb.ambaguinee.org/?page_id=5840"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The survey documents substantial later renovation and illustrates the present Great Mosque separately from neighboring features.",
+            "id": "auth:gn-public:historic-dinguiraye-great-mosque:gn-dinguiraye-environment-field-omvs-2011.pdf",
+            "license": null,
+            "publisher": "Organisation pour la mise en valeur du fleuve Sénégal (OMVS)",
+            "revision": "September 2011, physical PDF pp. 57–58, field inventory and photographs Original SHA-256 4f4caee58228d7ae65850c27d83c9dd4b6779235733e1b1e318b168c9893a2a7.",
+            "title": "Aménagement hydroélectrique de Bouréya: évaluation initiale environnementale et sociale",
+            "uri": "https://cda-omvs.org/wp-content/uploads/2023/08/15039_Reealisation-de-letude-de-faisbilite-APS-etude_de_faisabilite_Amenagement-hydroelectrique-de-Boureya_septembre_2011.pdf#page=57"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The institutional architectural entry describes the circular plan and provides a public named location with a direction link.",
+            "id": "auth:gn-public:historic-dinguiraye-great-mosque:gn-dinguiraye-archnet-indexed-locator.txt",
+            "license": null,
+            "publisher": "Archnet",
+            "revision": "Indexed public source text and locator snapshot SHA-256 58bb242af51e1ff02057df57cad40580e95165c24f0038e5f8822dd0dc4ca53c.",
+            "title": "Great Mosque of Dinguiraye",
+            "uri": "https://next.archnet.org/sites/5768"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The licensed polygon contains the identified public location and supplies its representative point.",
+            "id": "auth:gn-public:historic-dinguiraye-great-mosque:gn-dinguiraye-mosque-circular-osm-full.json",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Way 269861184 v2, complete WGS84 ordered nodes Original SHA-256 e2ded0a522aea5808b8cbda68cff05dd515148e1b901e78202d6c5f7a357632e.",
+            "title": "Mapped circular building matched to the named Dinguiraye mosque",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/269861184/full.json"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The fixed version preserves the same ordered nodes of the matching footprint.",
+            "id": "auth:gn-public:historic-dinguiraye-great-mosque:gn-dinguiraye-mosque-circular-osm-v2.json",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Way 269861184 v2 Original SHA-256 ed6a8d04051424afe8b5185af960322a7a52b581fa47ebdd57547d888c89c9e7.",
+            "title": "Fixed Dinguiraye mosque candidate geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/269861184/2.json"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "OpenStreetMap data is attributed to contributors under ODbL 1.0.",
+            "id": "auth:gn-public:historic-dinguiraye-great-mosque:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://gouvernement.gov.gn/dinguiraye-dr-bernard-goumou-transmet-le-message-du-president-de-la-transition/",
+        "title": "Dinguiraye Historic Mosque, Guinea",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gn-dinguiraye-oss-heritage-visit.html",
+          "sha256": "9ad54c58a9b81cc271c5f88a5d1f6929b77db55c7cc30b29d7e82419a512baa7",
+          "uri": "https://gouvernement.gov.gn/dinguiraye-dr-bernard-goumou-transmet-le-message-du-president-de-la-transition/"
+        },
+        {
+          "filename": "gn-dinguiraye-gov-embassy-heritage.html",
+          "sha256": "3b58aa04b0eebef88886d65c1837ea4ecfc840638c3b8c4a662c250a9eab13c0",
+          "uri": "https://gb.ambaguinee.org/?page_id=5840"
+        },
+        {
+          "filename": "gn-dinguiraye-environment-field-omvs-2011.pdf",
+          "sha256": "4f4caee58228d7ae65850c27d83c9dd4b6779235733e1b1e318b168c9893a2a7",
+          "uri": "https://cda-omvs.org/wp-content/uploads/2023/08/15039_Reealisation-de-letude-de-faisbilite-APS-etude_de_faisabilite_Amenagement-hydroelectrique-de-Boureya_septembre_2011.pdf#page=57"
+        },
+        {
+          "filename": "gn-dinguiraye-archnet-indexed-locator.txt",
+          "sha256": "58bb242af51e1ff02057df57cad40580e95165c24f0038e5f8822dd0dc4ca53c",
+          "uri": "https://next.archnet.org/sites/5768"
+        },
+        {
+          "filename": "gn-dinguiraye-mosque-circular-osm-full.json",
+          "sha256": "e2ded0a522aea5808b8cbda68cff05dd515148e1b901e78202d6c5f7a357632e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/269861184/full.json"
+        },
+        {
+          "filename": "gn-dinguiraye-mosque-circular-osm-v2.json",
+          "sha256": "ed6a8d04051424afe8b5185af960322a7a52b581fa47ebdd57547d888c89c9e7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/269861184/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Use a rounded representative point inside the fixed closed circuit of the named roundabout and check it against the memory foundation's published memorial marker. The record represents the current statue location.",
+        "point": [
+          -63.0789,
+          18.0756
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.086,18.068,-63.071,18.083",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Reviewed two original Collectivity public commemorations and the national remembrance foundation record for the 2007 memorial and its commemoration of abolition in 1848. Verified the rounded point within the named traffic circle from both fixed segments and confirmed the scope is the current memorial alone.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Use a rounded representative point inside the fixed closed circuit of the named roundabout and check it against the memory foundation's published memorial marker. The record represents the current statue location.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Collectivité de Saint-Martin",
+          "Fondation pour la mémoire de l’esclavage",
+          "St. Maarten Hospitality and Trade Association / Visit St. Maarten",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Lady Liberty memorial at the Agrément roundabout in Marigot was unveiled in 2007 to commemorate the abolition of slavery in French Saint-Martin in 1848. The territorial government records commemorations at this named memorial.",
+        "description_zh": "马里戈阿格雷芒环岛上的自由女神纪念像于2007年揭幕，纪念法属圣马丁1848年废除奴隶制。圣马丁属地政府记录了在这座纪念像举行的纪念活动。",
+        "details": "马里戈阿格雷芒环岛上的自由女神纪念像于2007年揭幕，纪念法属圣马丁1848年废除奴隶制。圣马丁属地政府记录了在这座纪念像举行的纪念活动。",
+        "geography": {
+          "authority_id": "supplement:auth:mf-public:marigot-agrement-lady-liberty-memorial",
+          "countries": [
+            "MF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Names Lady Liberty and explicitly places the territorial commemoration at the Agrément roundabout.",
+            "id": "auth:mf-public:marigot-agrement-lady-liberty-memorial:mf-agrement-lady-liberty-collectivite-2016-archive.html",
+            "license": null,
+            "publisher": "Collectivité de Saint-Martin",
+            "revision": "Territorial government archive, commemoration of 27 May 2016; archive publication 15 September 2023 Original SHA-256 2eafd334d263c52f093f5f0a87e1479d9ddd90b4639cdc60e182cf2bb0d9078c.",
+            "title": "Commémorer pour ne pas oublier notre histoire",
+            "uri": "https://www.com-saint-martin.fr/actualites/commemorer_pour_ne_pas_oublier_notre_histoire"
+          }
+        },
+        "id": "auth:mf-public:marigot-agrement-lady-liberty-memorial",
+        "location_precision": null,
+        "names": [
+          "Lady Liberty Emancipation Memorial, Agrément",
+          "法属圣马丁阿格雷芒自由女神纪念像",
+          "阿格雷芒废奴纪念像",
+          "Lady Liberty, Marigot",
+          "Monument Lady Liberty, Saint-Martin",
+          "Statue Lady Liberty, Rond-Point d’Agrément",
+          "Statue de la Liberté d’Agrément"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -63.0789,
+          18.0756
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Names Lady Liberty and explicitly places the territorial commemoration at the Agrément roundabout.",
+            "id": "auth:mf-public:marigot-agrement-lady-liberty-memorial:mf-agrement-lady-liberty-collectivite-2016-archive.html",
+            "license": null,
+            "publisher": "Collectivité de Saint-Martin",
+            "revision": "Territorial government archive, commemoration of 27 May 2016; archive publication 15 September 2023 Original SHA-256 2eafd334d263c52f093f5f0a87e1479d9ddd90b4639cdc60e182cf2bb0d9078c.",
+            "title": "Commémorer pour ne pas oublier notre histoire",
+            "uri": "https://www.com-saint-martin.fr/actualites/commemorer_pour_ne_pas_oublier_notre_histoire"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the Lady Liberty roundabout in Agrément as a designated venue.",
+            "id": "auth:mf-public:marigot-agrement-lady-liberty-memorial:mf-agrement-lady-liberty-collectivite-2024-archive.html",
+            "license": null,
+            "publisher": "Collectivité de Saint-Martin",
+            "revision": "Territorial government commemoration programme, May 2024 Original SHA-256 6586964ec72591b074caad5758163f593477a032b108bc51f13df3440cbc0dba.",
+            "title": "Commémoration du 176e anniversaire de l’abolition de l’esclavage à Saint-Martin",
+            "uri": "https://www.com-saint-martin.fr/evenements/commemoration-du-176e-anniversaire-de-labolition-de-lesclavage-a-saint-martin"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the artist, the 2007 commemorative statue and a point within the named roundabout.",
+            "id": "auth:mf-public:marigot-agrement-lady-liberty-memorial:mf-agrement-lady-liberty-national-memory-foundation-original.html",
+            "license": null,
+            "publisher": "Fondation pour la mémoire de l’esclavage",
+            "revision": "Memorial inventory entry for Agrément, Saint-Martin Original SHA-256 31577512d73e04f2f45e0e485e962d375a84ea736f14548d4d05a14e42cdaced.",
+            "title": "Lady Liberty",
+            "uri": "https://memoire-esclavage.org/lady-liberty"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the statue in French Saint-Martin and records its unveiling in 2007.",
+            "id": "auth:mf-public:marigot-agrement-lady-liberty-memorial:mf-agrement-lady-liberty-tourism-original.html",
+            "license": null,
+            "publisher": "St. Maarten Hospitality and Trade Association / Visit St. Maarten",
+            "revision": "Public island heritage visitor entry Original SHA-256 508cbed21fda838b4180d1d88ed720d5a1e97b34673cc12bb3a184913aba04c6.",
+            "title": "Lady Liberty Statue",
+            "uri": "https://www.visitstmaarten.com/monuments/lady-liberty-statue/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins one named segment of the roundabout enclosing the marker.",
+            "id": "auth:mf-public:marigot-agrement-lady-liberty-memorial:mf-agrement-lady-liberty-ring-west-fixed-v20.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 23179653 v20 Original SHA-256 51a8572fc7229e2080f11acafc47c28a1bdee972fc4d0917038f44a12e1dda8f.",
+            "title": "Fixed western segment of Agrément roundabout",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/23179653/20"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the second segment of the same named roundabout.",
+            "id": "auth:mf-public:marigot-agrement-lady-liberty-memorial:mf-agrement-lady-liberty-ring-east-fixed-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1476354508 v1 Original SHA-256 5e7445bde0bb865f5270190c2f063027923d90711adcbdd528959ad421263dcf.",
+            "title": "Fixed eastern segment of Agrément roundabout",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1476354508/1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Allows a reproducible representative point in the centre of the named traffic island.",
+            "id": "auth:mf-public:marigot-agrement-lady-liberty-memorial:mf-agrement-lady-liberty-district-open-area.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Preserved local area XML, ordered vertices in ways 23179653 v20 and 1476354508 v1 Original SHA-256 381aba427635d5f96836fbea8a4f29d72d158382edc6f819e7b395fa0ae7b858.",
+            "title": "Complete named Agrément roundabout geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.086,18.068,-63.071,18.083"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents attribution and map licensing.",
+            "id": "auth:mf-public:marigot-agrement-lady-liberty-memorial:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap dataset licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.com-saint-martin.fr/actualites/commemorer_pour_ne_pas_oublier_notre_histoire",
+        "title": "Lady Liberty Emancipation Memorial, Agrément",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mf-agrement-lady-liberty-collectivite-2016-archive.html",
+          "sha256": "2eafd334d263c52f093f5f0a87e1479d9ddd90b4639cdc60e182cf2bb0d9078c",
+          "uri": "https://www.com-saint-martin.fr/actualites/commemorer_pour_ne_pas_oublier_notre_histoire"
+        },
+        {
+          "filename": "mf-agrement-lady-liberty-collectivite-2024-archive.html",
+          "sha256": "6586964ec72591b074caad5758163f593477a032b108bc51f13df3440cbc0dba",
+          "uri": "https://www.com-saint-martin.fr/evenements/commemoration-du-176e-anniversaire-de-labolition-de-lesclavage-a-saint-martin"
+        },
+        {
+          "filename": "mf-agrement-lady-liberty-national-memory-foundation-original.html",
+          "sha256": "31577512d73e04f2f45e0e485e962d375a84ea736f14548d4d05a14e42cdaced",
+          "uri": "https://memoire-esclavage.org/lady-liberty"
+        },
+        {
+          "filename": "mf-agrement-lady-liberty-tourism-original.html",
+          "sha256": "508cbed21fda838b4180d1d88ed720d5a1e97b34673cc12bb3a184913aba04c6",
+          "uri": "https://www.visitstmaarten.com/monuments/lady-liberty-statue/"
+        },
+        {
+          "filename": "mf-agrement-lady-liberty-ring-west-fixed-v20.xml",
+          "sha256": "51a8572fc7229e2080f11acafc47c28a1bdee972fc4d0917038f44a12e1dda8f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/23179653/20"
+        },
+        {
+          "filename": "mf-agrement-lady-liberty-ring-east-fixed-v1.xml",
+          "sha256": "5e7445bde0bb865f5270190c2f063027923d90711adcbdd528959ad421263dcf",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1476354508/1"
+        },
+        {
+          "filename": "mf-agrement-lady-liberty-district-open-area.xml",
+          "sha256": "381aba427635d5f96836fbea8a4f29d72d158382edc6f819e7b395fa0ae7b858",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.086,18.068,-63.071,18.083"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Use a 0.001-degree, landward representative grid point near the named public interpretive area. The point denotes the traditional village as a whole, away from the sign and separately mapped remains.",
+        "point": [
+          134.639,
+          7.634
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/map?bbox=134.630,7.626,134.645,7.643",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently cross-checked physical page 6 of the 2022 Palau register, the preservation bureau’s whole-place history and visitor conduct, physical page 31 of the 2025–2028 tourism strategy, and the JICA inventory’s Ngaraard row. The cross-references describe the same named traditional village. The official register provides the controlling B:NA-4:9 number. Recomputed the broad point on Babeldaob and verified that the chosen grid cell is spatially separate from the interpretive board, the historical path and any individually located heritage object in the geographic sources. The scope is the whole historic public place, with no burial, settlement household or access-route location. The complete catalogue and PR #56 baseline were checked for both mapped and unmapped same-site identities.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Use a 0.001-degree, landward representative grid point near the named public interpretive area. The point denotes the traditional village as a whole, away from the sign and separately mapped remains.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Palau Ministry of Human Resources, Culture, Tourism and Development",
+          "Palau Bureau of Cultural and Historical Preservation",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Palau’s historic register lists the traditional village site at Ngebuked, Ngaraard, including the area of its historic community meeting house. The preservation bureau describes surviving stone platforms and paths. The site was registered in 1993 and the register records conservation in 1996 and 2020.",
+        "description_zh": "帕劳历史遗址名录将恩加拉尔德州恩格布克德的传统村址及其历史议事场所登记在册。文化与历史保护局记录了留存的石筑台基和石道。村址于1993年登记，名录记录了1996年和2020年的保护工作。",
+        "details": "帕劳历史遗址名录将恩加拉尔德州恩格布克德的传统村址及其历史议事场所登记在册。文化与历史保护局记录了留存的石筑台基和石道。村址于1993年登记，名录记录了1996年和2020年的保护工作。",
+        "geography": {
+          "authority_id": "supplement:auth:pw-public:ngebuked-bai-ngeruau-traditional-village",
+          "countries": [
+            "PW"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the village site under B:NA-4:9, separately from the neighboring registered features.",
+            "id": "auth:pw-public:ngebuked-bai-ngeruau-traditional-village:pw-ngebuked-bai-ngeruau-national-register.pdf",
+            "license": null,
+            "publisher": "Palau Ministry of Human Resources, Culture, Tourism and Development",
+            "revision": "Updated 9 March 2022, physical PDF p. 6, Ngaraard item 3 Original SHA-256 bfd86010a41ef7fea013433d0aca1993cbd1e0c06dd045eab1c84a11c9bc2667.",
+            "title": "Palau Register of Historic Places: Ngebuked",
+            "uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/List-of-Palau-Register-of-Historic-Places-Updated-March-09-2022.pdf#page=6"
+          }
+        },
+        "id": "auth:pw-public:ngebuked-bai-ngeruau-traditional-village",
+        "location_precision": null,
+        "names": [
+          "Bai er a Ngeruau Traditional Village Site, Ngebuked",
+          "帕劳恩格布克德恩格鲁奥传统村址",
+          "恩格布克德传统村址",
+          "Bai er a Ngeruau ma Chelsel a Beluu er a Ngebuked",
+          "Bai ra Ngeruau",
+          "Bai ra Ngaruau",
+          "Bai er a Ngaruau",
+          "B:NA-4:9"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          134.639,
+          7.634
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the village site under B:NA-4:9, separately from the neighboring registered features.",
+            "id": "auth:pw-public:ngebuked-bai-ngeruau-traditional-village:pw-ngebuked-bai-ngeruau-national-register.pdf",
+            "license": null,
+            "publisher": "Palau Ministry of Human Resources, Culture, Tourism and Development",
+            "revision": "Updated 9 March 2022, physical PDF p. 6, Ngaraard item 3 Original SHA-256 bfd86010a41ef7fea013433d0aca1993cbd1e0c06dd045eab1c84a11c9bc2667.",
+            "title": "Palau Register of Historic Places: Ngebuked",
+            "uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/List-of-Palau-Register-of-Historic-Places-Updated-March-09-2022.pdf#page=6"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Describes the whole registered village area and its historical meeting house and preserves published visitor conduct guidance.",
+            "id": "auth:pw-public:ngebuked-bai-ngeruau-traditional-village:pw-ngebuked-bai-ngeruau-authority-original.html",
+            "license": null,
+            "publisher": "Palau Bureau of Cultural and Historical Preservation",
+            "revision": "Public site profile by McMichael Mutok Jr.; visit and preservation guidelines Original SHA-256 be17e3af2e7e0d63a0439c09d40568a0fd83a5bad2c66442568d5105ca74b5f5.",
+            "title": "Bai er a Ngeruau, Me a Chelsel a Beluu er a Ngebuked",
+            "uri": "https://ministryofhrctd.pw/bai-er-a-ngeruau-ngebuked/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the traditional village under the variant spelling Bai er a Ngaruau, as a distinct Ngaraard visitor attraction.",
+            "id": "auth:pw-public:ngebuked-bai-ngeruau-traditional-village:pw-tourism-strategy-2025-28-authority-canonical.pdf",
+            "license": null,
+            "publisher": "Palau Ministry of Human Resources, Culture, Tourism and Development",
+            "revision": "Public national strategy, physical PDF p. 31 Original SHA-256 4bcc072f88ea0de6acaf62c265a718dcc5630039c2786cb81d611ec917a4de03.",
+            "title": "Palau Sustainable Tourism Strategy 2025–2028: Ngaraard",
+            "uri": "https://ministryofhrctd.pw/wp-content/uploads/2025/06/Palau-Sustainable-Tourism-Strategy-2025-2028.pdf#page=31"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the public interpretive area.",
+            "id": "auth:pw-public:ngebuked-bai-ngeruau-traditional-village:pw-ngebuked-bai-ngeruau-fixed-sign-node-v3.osm",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 7141296205 v3 Original SHA-256 2b2a69e7cd2b9b229b74756b8b1dadcd3de76885b056238fd88ae577659abf5c.",
+            "title": "Named public interpretation of Bai ra Ngaruau",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/7141296205/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides spatial context for the named village area.",
+            "id": "auth:pw-public:ngebuked-bai-ngeruau-traditional-village:pw-ngebuked-bai-ngeruau-public-area-walk-fixed-way-v1.osm",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 764422016 v1 Original SHA-256 12e37b25a638dae328704b02dcdf7dd04f2146797014c9fe473ef8bc42d47b29.",
+            "title": "Mapped historical path in the village area",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/764422016/1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supports the repeatable coarse grid construction and confirms the point lies inland on Babeldaob.",
+            "id": "auth:pw-public:ngebuked-bai-ngeruau-traditional-village:pw-ngebuked-historic-neighborhood.osm",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Preserved area XML with ordered nodes and constituent versions Original SHA-256 feb8a15c370bfe7978d48da4445a9d16ae079deeb8e868dd1caf921b391dcedf.",
+            "title": "Surrounding terrain of the public interpretive area",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=134.630,7.626,134.645,7.643"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents ODbL data licensing and contributor attribution.",
+            "id": "auth:pw-public:ngebuked-bai-ngeruau-traditional-village:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap dataset licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/List-of-Palau-Register-of-Historic-Places-Updated-March-09-2022.pdf#page=6",
+        "title": "Bai er a Ngeruau Traditional Village Site, Ngebuked",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pw-ngebuked-bai-ngeruau-national-register.pdf",
+          "sha256": "bfd86010a41ef7fea013433d0aca1993cbd1e0c06dd045eab1c84a11c9bc2667",
+          "uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/List-of-Palau-Register-of-Historic-Places-Updated-March-09-2022.pdf#page=6"
+        },
+        {
+          "filename": "pw-ngebuked-bai-ngeruau-authority-original.html",
+          "sha256": "be17e3af2e7e0d63a0439c09d40568a0fd83a5bad2c66442568d5105ca74b5f5",
+          "uri": "https://ministryofhrctd.pw/bai-er-a-ngeruau-ngebuked/"
+        },
+        {
+          "filename": "pw-tourism-strategy-2025-28-authority-canonical.pdf",
+          "sha256": "4bcc072f88ea0de6acaf62c265a718dcc5630039c2786cb81d611ec917a4de03",
+          "uri": "https://ministryofhrctd.pw/wp-content/uploads/2025/06/Palau-Sustainable-Tourism-Strategy-2025-2028.pdf#page=31"
+        },
+        {
+          "filename": "pw-ngebuked-bai-ngeruau-fixed-sign-node-v3.osm",
+          "sha256": "2b2a69e7cd2b9b229b74756b8b1dadcd3de76885b056238fd88ae577659abf5c",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/7141296205/3"
+        },
+        {
+          "filename": "pw-ngebuked-bai-ngeruau-public-area-walk-fixed-way-v1.osm",
+          "sha256": "12e37b25a638dae328704b02dcdf7dd04f2146797014c9fe473ef8bc42d47b29",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/764422016/1"
+        },
+        {
+          "filename": "pw-ngebuked-historic-neighborhood.osm",
+          "sha256": "feb8a15c370bfe7978d48da4445a9d16ae079deeb8e868dd1caf921b391dcedf",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=134.630,7.626,134.645,7.643"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Independent source checks for seven public heritage landmarks and cultural landscapes in seven areas with eight mapped sites each before this batch."
+}

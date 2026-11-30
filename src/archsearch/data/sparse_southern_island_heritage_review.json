@@ -1,0 +1,960 @@
+{
+  "base_count": 6054,
+  "base_ids_sha256": "ca6e4b81f1e3e631fe69357c85e95f14a2a8f733c259719d26682f92da25f24f",
+  "base_sites_sha256": "4509be3a9be8799128d3c44503c0950b55b0471dd2535815dd3c28e4ecf5959e",
+  "cohort_version": "sparse-southern-island-heritage-v1",
+  "corpus_version": "global-v24",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "South Georgia GIS, accessed 2026. The Historic_sites.csv row for Jason Harbour, heritage reference 194, gives the longitude and latitude for this named historic locality. The coordinate represents the site area and carries no boundary, entrance or access implications.",
+        "point": [
+          -36.58371,
+          -54.19296
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched Government/BAS historic-site row 194, the documented hut and approximately 1909 lease, and the government heritage framework’s dedicated report. Reproduced the locality point from the CC BY 4.0 release.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "South Georgia GIS, accessed 2026. The Historic_sites.csv row for Jason Harbour, heritage reference 194, gives the longitude and latitude for this named historic locality. The coordinate represents the site area and carries no boundary, entrance or access implications.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of South Georgia and the South Sandwich Islands and British Antarctic Survey",
+          "Government of South Georgia and the South Sandwich Islands"
+        ],
+        "description": "The government historic-sites inventory records a former whalers’ hut at Jason Harbour. It dates the hut to about 1909, when a whaling company leased the site.",
+        "description_zh": "南乔治亚政府历史地点清录记载，杰森港保留一座原捕鲸者小屋，约建于1909年，当时当地由捕鲸公司租用。",
+        "details": "南乔治亚政府历史地点清录记载，杰森港保留一座原捕鲸者小屋，约建于1909年，当时当地由捕鲸公司租用。",
+        "geography": {
+          "authority_id": "supplement:auth:gs-public:jason-harbour-historic-whalers-hut-area",
+          "countries": [
+            "GS"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "South Georgia GIS, accessed 2026, identifies the historical site at Jason Harbour and publishes its longitude and latitude.",
+            "id": "auth:gs-public:jason-harbour-historic-whalers-hut-area:gs-sites.csv",
+            "license": "CC BY 4.0",
+            "publisher": "Government of South Georgia and the South Sandwich Islands and British Antarctic Survey",
+            "revision": "Publisher export dated 2019-08-29, historic site reference 194 Original SHA-256 3720930a0e289d8900c50d43c044bffb012b40c2d3aa5cb4e3b4d27e098c2020.",
+            "title": "South Georgia GIS, Historic sites",
+            "uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv"
+          }
+        },
+        "id": "auth:gs-public:jason-harbour-historic-whalers-hut-area",
+        "location_precision": null,
+        "names": [
+          "Jason Harbour Historic Whalers’ Hut Area",
+          "Jason Harbour",
+          "Jason Harbour Whalers Hut",
+          "杰森港历史捕鲸者小屋区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -36.58371,
+          -54.19296
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "South Georgia GIS, accessed 2026, identifies the historical site at Jason Harbour and publishes its longitude and latitude.",
+            "id": "auth:gs-public:jason-harbour-historic-whalers-hut-area:gs-sites.csv",
+            "license": "CC BY 4.0",
+            "publisher": "Government of South Georgia and the South Sandwich Islands and British Antarctic Survey",
+            "revision": "Publisher export dated 2019-08-29, historic site reference 194 Original SHA-256 3720930a0e289d8900c50d43c044bffb012b40c2d3aa5cb4e3b4d27e098c2020.",
+            "title": "South Georgia GIS, Historic sites",
+            "uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The government strategy catalogues a dedicated inspection report on the historic Jason Harbour hut.",
+            "id": "auth:gs-public:jason-harbour-historic-whalers-hut-area:gs-heritage-framework.pdf",
+            "license": null,
+            "publisher": "Government of South Georgia and the South Sandwich Islands",
+            "revision": "Government cultural heritage framework Original SHA-256 607be5b1ec670b997cce92df21f6a34b6fde4c080deeec6b660cfeb90c99f204.",
+            "title": "South Georgia & the South Sandwich Islands Cultural Heritage Framework and Strategy",
+            "uri": "https://gov.gs/wp-content/uploads/2023/03/SGSSI-Heritage-Framework-and-Strategy.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The GIS notice identifies the heritage datasets as CC BY 4.0 and gives the required form of attribution.",
+            "id": "auth:gs-public:jason-harbour-historic-whalers-hut-area:gs-gis-readme.html",
+            "license": null,
+            "publisher": "Government of South Georgia and the South Sandwich Islands and British Antarctic Survey",
+            "revision": "Public heritage data licence notice Original SHA-256 6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb.",
+            "title": "South Georgia GIS Licensing and citation",
+            "uri": "https://sggis.gov.gs/data/README.html"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The official visitor guide explicitly relates the named Jason Harbour locality to the hut.",
+            "id": "auth:gs-public:jason-harbour-historic-whalers-hut-area:gs-current-visitors.pdf",
+            "license": null,
+            "publisher": "Government of South Georgia and the South Sandwich Islands",
+            "revision": "Historical guide, area locator catalogue Original SHA-256 6e01b6a5060a3869a5a2ccb42443518ec6b8afef42e48e72c82b020c3778a72c.",
+            "title": "Visiting South Georgia 2025–26",
+            "uri": "https://gov.gs/wp-content/uploads/2026/01/Visiting-South-Georgia-25-26-FINAL.pdf"
+          }
+        ],
+        "source_uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv",
+        "title": "Jason Harbour Historic Whalers’ Hut Area",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gs-sites.csv",
+          "sha256": "3720930a0e289d8900c50d43c044bffb012b40c2d3aa5cb4e3b4d27e098c2020",
+          "uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv"
+        },
+        {
+          "filename": "gs-heritage-framework.pdf",
+          "sha256": "607be5b1ec670b997cce92df21f6a34b6fde4c080deeec6b660cfeb90c99f204",
+          "uri": "https://gov.gs/wp-content/uploads/2023/03/SGSSI-Heritage-Framework-and-Strategy.pdf"
+        },
+        {
+          "filename": "gs-gis-readme.html",
+          "sha256": "6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb",
+          "uri": "https://sggis.gov.gs/data/README.html"
+        },
+        {
+          "filename": "gs-current-visitors.pdf",
+          "sha256": "6e01b6a5060a3869a5a2ccb42443518ec6b8afef42e48e72c82b020c3778a72c",
+          "uri": "https://gov.gs/wp-content/uploads/2026/01/Visiting-South-Georgia-25-26-FINAL.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "South Georgia GIS, accessed 2026. The Historic_sites.csv row for Köppen Point, heritage reference 198, gives the longitude and latitude for this named historic locality. The coordinate represents the site area and carries no boundary, entrance or access implications.",
+        "point": [
+          -36.051,
+          -54.518
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified Government/BAS historic-site row 198 for the German International Polar Year expedition and the 1882 station. Matched the published locator and the independent CC BY 4.0 data notice.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "South Georgia GIS, accessed 2026. The Historic_sites.csv row for Köppen Point, heritage reference 198, gives the longitude and latitude for this named historic locality. The coordinate represents the site area and carries no boundary, entrance or access implications.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of South Georgia and the South Sandwich Islands and British Antarctic Survey",
+          "Government of South Georgia and the South Sandwich Islands"
+        ],
+        "description": "South Georgia’s first scientific research station was established at Köppen Point in Moltke Harbour by a German expedition for the first International Polar Year, 1882–1883.",
+        "description_zh": "1882至1883年首届国际极地年期间，一支德国考察队在南乔治亚岛莫尔特克港的克彭角设立科学考察站。该地为当地最早的科学考察站址。",
+        "details": "1882至1883年首届国际极地年期间，一支德国考察队在南乔治亚岛莫尔特克港的克彭角设立科学考察站。该地为当地最早的科学考察站址。",
+        "geography": {
+          "authority_id": "supplement:auth:gs-public:koppen-point-international-polar-year-station",
+          "countries": [
+            "GS"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "South Georgia GIS, accessed 2026, identifies the historical site at Köppen Point and publishes its longitude and latitude.",
+            "id": "auth:gs-public:koppen-point-international-polar-year-station:gs-sites.csv",
+            "license": "CC BY 4.0",
+            "publisher": "Government of South Georgia and the South Sandwich Islands and British Antarctic Survey",
+            "revision": "Publisher export dated 2019-08-29, historic site reference 198 Original SHA-256 3720930a0e289d8900c50d43c044bffb012b40c2d3aa5cb4e3b4d27e098c2020.",
+            "title": "South Georgia GIS, Historic sites",
+            "uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv"
+          }
+        },
+        "id": "auth:gs-public:koppen-point-international-polar-year-station",
+        "location_precision": null,
+        "names": [
+          "Köppen Point International Polar Year Expedition Site",
+          "Köppen Point",
+          "Koppen Point",
+          "Moltke Harbour German Expedition Site",
+          "克彭角国际极地年考察站旧址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -36.051,
+          -54.518
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "South Georgia GIS, accessed 2026, identifies the historical site at Köppen Point and publishes its longitude and latitude.",
+            "id": "auth:gs-public:koppen-point-international-polar-year-station:gs-sites.csv",
+            "license": "CC BY 4.0",
+            "publisher": "Government of South Georgia and the South Sandwich Islands and British Antarctic Survey",
+            "revision": "Publisher export dated 2019-08-29, historic site reference 198 Original SHA-256 3720930a0e289d8900c50d43c044bffb012b40c2d3aa5cb4e3b4d27e098c2020.",
+            "title": "South Georgia GIS, Historic sites",
+            "uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The government strategy identifies the German expedition stationed in Moltke Harbour in 1882–1883.",
+            "id": "auth:gs-public:koppen-point-international-polar-year-station:gs-heritage-framework.pdf",
+            "license": null,
+            "publisher": "Government of South Georgia and the South Sandwich Islands",
+            "revision": "Government cultural heritage framework Original SHA-256 607be5b1ec670b997cce92df21f6a34b6fde4c080deeec6b660cfeb90c99f204.",
+            "title": "South Georgia & the South Sandwich Islands Cultural Heritage Framework and Strategy",
+            "uri": "https://gov.gs/wp-content/uploads/2023/03/SGSSI-Heritage-Framework-and-Strategy.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The GIS notice identifies the heritage datasets as CC BY 4.0 and gives the required form of attribution.",
+            "id": "auth:gs-public:koppen-point-international-polar-year-station:gs-gis-readme.html",
+            "license": null,
+            "publisher": "Government of South Georgia and the South Sandwich Islands and British Antarctic Survey",
+            "revision": "Public heritage data licence notice Original SHA-256 6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb.",
+            "title": "South Georgia GIS Licensing and citation",
+            "uri": "https://sggis.gov.gs/data/README.html"
+          }
+        ],
+        "source_uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv",
+        "title": "Köppen Point International Polar Year Expedition Site",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gs-sites.csv",
+          "sha256": "3720930a0e289d8900c50d43c044bffb012b40c2d3aa5cb4e3b4d27e098c2020",
+          "uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv"
+        },
+        {
+          "filename": "gs-heritage-framework.pdf",
+          "sha256": "607be5b1ec670b997cce92df21f6a34b6fde4c080deeec6b660cfeb90c99f204",
+          "uri": "https://gov.gs/wp-content/uploads/2023/03/SGSSI-Heritage-Framework-and-Strategy.pdf"
+        },
+        {
+          "filename": "gs-gis-readme.html",
+          "sha256": "6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb",
+          "uri": "https://sggis.gov.gs/data/README.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "South Georgia GIS, accessed 2026. The Historic_sites.csv row for Peggotty Bluff, heritage reference 212, gives the longitude and latitude for this named historic locality. The coordinate represents the site area and carries no boundary, entrance or access implications.",
+        "point": [
+          -37.282,
+          -54.146
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Compared Government/BAS historic site 212 with government source references for the named Peggotty Camp in May 1916. Matched the original point and scope at the head of King Haakon Bay.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "South Georgia GIS, accessed 2026. The Historic_sites.csv row for Peggotty Bluff, heritage reference 212, gives the longitude and latitude for this named historic locality. The coordinate represents the site area and carries no boundary, entrance or access implications.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of South Georgia and the South Sandwich Islands and British Antarctic Survey",
+          "Government of South Georgia and the South Sandwich Islands"
+        ],
+        "description": "The government’s historic-sites inventory records Peggotty Camp near the head of King Haakon Bay. Shackleton’s party camped here in May 1916 after reaching South Georgia.",
+        "description_zh": "南乔治亚政府历史地点清录记载，沙克尔顿一行于1916年5月抵达南乔治亚岛后，在哈康国王湾内湾的佩戈蒂崖附近设营。",
+        "details": "南乔治亚政府历史地点清录记载，沙克尔顿一行于1916年5月抵达南乔治亚岛后，在哈康国王湾内湾的佩戈蒂崖附近设营。",
+        "geography": {
+          "authority_id": "supplement:auth:gs-public:peggotty-bluff-1916-camp-area",
+          "countries": [
+            "GS"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "South Georgia GIS, accessed 2026, identifies the historical site at Peggotty Bluff and publishes its longitude and latitude.",
+            "id": "auth:gs-public:peggotty-bluff-1916-camp-area:gs-sites.csv",
+            "license": "CC BY 4.0",
+            "publisher": "Government of South Georgia and the South Sandwich Islands and British Antarctic Survey",
+            "revision": "Publisher export dated 2019-08-29, historic site reference 212 Original SHA-256 3720930a0e289d8900c50d43c044bffb012b40c2d3aa5cb4e3b4d27e098c2020.",
+            "title": "South Georgia GIS, Historic sites",
+            "uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv"
+          }
+        },
+        "id": "auth:gs-public:peggotty-bluff-1916-camp-area",
+        "location_precision": null,
+        "names": [
+          "Peggotty Bluff Historic Expedition Camp Area",
+          "Peggotty Bluff",
+          "Peggotty Camp",
+          "佩戈蒂崖历史考察营地"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -37.282,
+          -54.146
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "South Georgia GIS, accessed 2026, identifies the historical site at Peggotty Bluff and publishes its longitude and latitude.",
+            "id": "auth:gs-public:peggotty-bluff-1916-camp-area:gs-sites.csv",
+            "license": "CC BY 4.0",
+            "publisher": "Government of South Georgia and the South Sandwich Islands and British Antarctic Survey",
+            "revision": "Publisher export dated 2019-08-29, historic site reference 212 Original SHA-256 3720930a0e289d8900c50d43c044bffb012b40c2d3aa5cb4e3b4d27e098c2020.",
+            "title": "South Georgia GIS, Historic sites",
+            "uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The strategy records Shackleton’s 1916 return to South Georgia as part of the island’s exploration heritage.",
+            "id": "auth:gs-public:peggotty-bluff-1916-camp-area:gs-heritage-framework.pdf",
+            "license": null,
+            "publisher": "Government of South Georgia and the South Sandwich Islands",
+            "revision": "Government cultural heritage framework Original SHA-256 607be5b1ec670b997cce92df21f6a34b6fde4c080deeec6b660cfeb90c99f204.",
+            "title": "South Georgia & the South Sandwich Islands Cultural Heritage Framework and Strategy",
+            "uri": "https://gov.gs/wp-content/uploads/2023/03/SGSSI-Heritage-Framework-and-Strategy.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The GIS notice identifies the heritage datasets as CC BY 4.0 and gives the required form of attribution.",
+            "id": "auth:gs-public:peggotty-bluff-1916-camp-area:gs-gis-readme.html",
+            "license": null,
+            "publisher": "Government of South Georgia and the South Sandwich Islands and British Antarctic Survey",
+            "revision": "Public heritage data licence notice Original SHA-256 6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb.",
+            "title": "South Georgia GIS Licensing and citation",
+            "uri": "https://sggis.gov.gs/data/README.html"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The official visitor guide names Peggotty Bluff separately from Cave Cove and Cape Rosa.",
+            "id": "auth:gs-public:peggotty-bluff-1916-camp-area:gs-current-visitors.pdf",
+            "license": null,
+            "publisher": "Government of South Georgia and the South Sandwich Islands",
+            "revision": "Historical guide, area locator catalogue Original SHA-256 6e01b6a5060a3869a5a2ccb42443518ec6b8afef42e48e72c82b020c3778a72c.",
+            "title": "Visiting South Georgia 2025–26",
+            "uri": "https://gov.gs/wp-content/uploads/2026/01/Visiting-South-Georgia-25-26-FINAL.pdf"
+          }
+        ],
+        "source_uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv",
+        "title": "Peggotty Bluff Historic Expedition Camp Area",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gs-sites.csv",
+          "sha256": "3720930a0e289d8900c50d43c044bffb012b40c2d3aa5cb4e3b4d27e098c2020",
+          "uri": "https://sggis.gov.gs/data/heritage/csv/Historic_sites.csv"
+        },
+        {
+          "filename": "gs-heritage-framework.pdf",
+          "sha256": "607be5b1ec670b997cce92df21f6a34b6fde4c080deeec6b660cfeb90c99f204",
+          "uri": "https://gov.gs/wp-content/uploads/2023/03/SGSSI-Heritage-Framework-and-Strategy.pdf"
+        },
+        {
+          "filename": "gs-gis-readme.html",
+          "sha256": "6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb",
+          "uri": "https://sggis.gov.gs/data/README.html"
+        },
+        {
+          "filename": "gs-current-visitors.pdf",
+          "sha256": "6e01b6a5060a3869a5a2ccb42443518ec6b8afef42e48e72c82b020c3778a72c",
+          "uri": "https://gov.gs/wp-content/uploads/2026/01/Visiting-South-Georgia-25-26-FINAL.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Geoscience Australia serves named point feature AAD_2207 supplied by the Australian Antarctic Division. Round the published WGS84 longitude and latitude to three decimal degrees as the representative point for the beach or headland. No individual archaeological features are located.",
+        "point": [
+          73.726,
+          -53.109
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Sealers%20Beach'%2C'Trypot%20Beach'%2C'Oil%20Barrel%20Point'%2C'Skua%20Beach'%2C'Doppler%20Hill'%2C'Nullarbor'%2C'Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Cross-checked the original logbook study and archaeology field report, then reproduced the rounded Gazetteer point AAD_2207 for the named headland. The marker represents the coastal place.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Geoscience Australia serves named point feature AAD_2207 supplied by the Australian Antarctic Division. Round the published WGS84 longitude and latitude to three decimal degrees as the representative point for the beach or headland. No individual archaeological features are located.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Max Downes / Australian Antarctic Division",
+          "Angela McGowan / Royal Society of Tasmania",
+          "© Commonwealth of Australia (Geoscience Australia and Australian Antarctic Division)",
+          "Geoscience Australia",
+          "Australian Government Federal Register of Legislation",
+          "Australian Antarctic Division"
+        ],
+        "description": "Historical logbook research and later fieldwork document a nineteenth-century sealing cache in the coastal landscape now called Oil Barrel Point on Heard Island.",
+        "description_zh": "航海日志和后来的实地考古研究记载，十九世纪捕海豹人员曾在赫德岛现称油桶角的海岸地带存放加工物资。",
+        "details": "航海日志和后来的实地考古研究记载，十九世纪捕海豹人员曾在赫德岛现称油桶角的海岸地带存放加工物资。",
+        "geography": {
+          "authority_id": "supplement:auth:hm-public:oil-barrel-point-historic-sealing-landscape",
+          "countries": [
+            "HM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The indexed nineteenth-century logbooks document the final sealing period at the east end and associate it with Oil Barrel Point.",
+            "id": "auth:hm-public:oil-barrel-point-historic-sealing-landscape:hm-sealers-corner-anare-097-complete.pdf",
+            "license": null,
+            "publisher": "Max Downes / Australian Antarctic Division",
+            "revision": "ANARE Research Notes 97, December 1996, Sections 2.2 and 2.3 Original SHA-256 7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001.",
+            "title": "Indexing Sealers’ Logbooks from Heard Island",
+            "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+          }
+        },
+        "id": "auth:hm-public:oil-barrel-point-historic-sealing-landscape",
+        "location_precision": null,
+        "names": [
+          "Oil Barrel Point Historic Sealing Landscape, Heard Island",
+          "Oil Barrel Point",
+          "赫德岛油桶角历史捕海豹区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          73.726,
+          -53.109
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The indexed nineteenth-century logbooks document the final sealing period at the east end and associate it with Oil Barrel Point.",
+            "id": "auth:hm-public:oil-barrel-point-historic-sealing-landscape:hm-sealers-corner-anare-097-complete.pdf",
+            "license": null,
+            "publisher": "Max Downes / Australian Antarctic Division",
+            "revision": "ANARE Research Notes 97, December 1996, Sections 2.2 and 2.3 Original SHA-256 7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001.",
+            "title": "Indexing Sealers’ Logbooks from Heard Island",
+            "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The field survey records a historical sealing-period cache at the named headland, distinct from other sites across the eastern coast.",
+            "id": "auth:hm-public:oil-barrel-point-historic-sealing-landscape:hm-archaeo-pub.pdf",
+            "license": null,
+            "publisher": "Angela McGowan / Royal Society of Tasmania",
+            "revision": "Papers and Proceedings of the Royal Society of Tasmania, 133(2), 2000, Figures 1–5 Original SHA-256 9dea417ae46da0cffc3fba8957f989eaa50a2300502eedbeacce2440fe954ac2.",
+            "title": "On Their Own: Towards an Analysis of Sealers’ Sites on Heard Island",
+            "uri": "https://doi.org/10.26749/rstpp.133.2.61"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Feature AAD_2207 represents Oil Barrel Point at named-coast scale in the Australian Antarctic Gazetteer.",
+            "id": "auth:hm-public:oil-barrel-point-historic-sealing-landscape:hm-eastern-coast-gazetteer.geojson",
+            "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+            "publisher": "© Commonwealth of Australia (Geoscience Australia and Australian Antarctic Division)",
+            "revision": "WGS84 export, named Antarctic feature AAD_2207 Original SHA-256 750696602dbd9b7b3feba5689897e2b20caf47d6baa1a28d547b0c2ca2872a4f.",
+            "title": "Composite Gazetteer of Australia, Oil Barrel Point",
+            "uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Sealers%20Beach'%2C'Trypot%20Beach'%2C'Oil%20Barrel%20Point'%2C'Skua%20Beach'%2C'Doppler%20Hill'%2C'Nullarbor'%2C'Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The source is distributed under Creative Commons Attribution 4.0.",
+            "id": "auth:hm-public:oil-barrel-point-historic-sealing-landscape:hm-sealers-corner-ga-licence.xml",
+            "license": null,
+            "publisher": "Geoscience Australia",
+            "revision": "Dataset metadata for eCat 7cf21762-2599-4b25-816a-a9afe06dce37 Original SHA-256 a86b104e75030d4141fdc446ed0717b5b222127cfda1d653be4d393522555cee.",
+            "title": "Composite Gazetteer data licensing",
+            "uri": "https://ecat.ga.gov.au/geonetwork/srv/api/records/7cf21762-2599-4b25-816a-a9afe06dce37/formatters/xml"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Archived management material identifies separate historic coastal places around Heard Island.",
+            "id": "auth:hm-public:oil-barrel-point-historic-sealing-landscape:hm-sealers-corner-legal-official.pdf",
+            "license": null,
+            "publisher": "Australian Government Federal Register of Legislation",
+            "revision": "Historical plan as made, section 6. Cultural heritage management Original SHA-256 ac8af37222ef450eedc68bcd709cbe30442ead15a37b6d76dd829f7b5a1d14a1.",
+            "title": "Heard Island and McDonald Islands Marine Reserve Management Plan 2014–2024",
+            "uri": "https://www.legislation.gov.au/F2014L01346/asmade/2014-10-13/text/original/pdf/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The Australian Antarctic Division describes the applicable transitional management arrangements.",
+            "id": "auth:hm-public:oil-barrel-point-historic-sealing-landscape:hm-transitional-plan.html",
+            "license": null,
+            "publisher": "Australian Antarctic Division",
+            "revision": "Arrangement effective from January 2025, accessed 30 November 2026 Original SHA-256 79e5ee46cfcfbbbdcc98a3eb1632dca1cc25e49871f405b51c0cce5fc01e7ca0.",
+            "title": "Heard Island and McDonald Islands Marine Reserve transitional management arrangements",
+            "uri": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/management-plan/transitional-management-arrangements/"
+          }
+        ],
+        "source_uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf",
+        "title": "Oil Barrel Point Historic Sealing Landscape, Heard Island",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "hm-sealers-corner-anare-097-complete.pdf",
+          "sha256": "7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001",
+          "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+        },
+        {
+          "filename": "hm-archaeo-pub.pdf",
+          "sha256": "9dea417ae46da0cffc3fba8957f989eaa50a2300502eedbeacce2440fe954ac2",
+          "uri": "https://doi.org/10.26749/rstpp.133.2.61"
+        },
+        {
+          "filename": "hm-eastern-coast-gazetteer.geojson",
+          "sha256": "750696602dbd9b7b3feba5689897e2b20caf47d6baa1a28d547b0c2ca2872a4f",
+          "uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Sealers%20Beach'%2C'Trypot%20Beach'%2C'Oil%20Barrel%20Point'%2C'Skua%20Beach'%2C'Doppler%20Hill'%2C'Nullarbor'%2C'Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson"
+        },
+        {
+          "filename": "hm-sealers-corner-ga-licence.xml",
+          "sha256": "a86b104e75030d4141fdc446ed0717b5b222127cfda1d653be4d393522555cee",
+          "uri": "https://ecat.ga.gov.au/geonetwork/srv/api/records/7cf21762-2599-4b25-816a-a9afe06dce37/formatters/xml"
+        },
+        {
+          "filename": "hm-sealers-corner-legal-official.pdf",
+          "sha256": "ac8af37222ef450eedc68bcd709cbe30442ead15a37b6d76dd829f7b5a1d14a1",
+          "uri": "https://www.legislation.gov.au/F2014L01346/asmade/2014-10-13/text/original/pdf/2"
+        },
+        {
+          "filename": "hm-transitional-plan.html",
+          "sha256": "79e5ee46cfcfbbbdcc98a3eb1632dca1cc25e49871f405b51c0cce5fc01e7ca0",
+          "uri": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/management-plan/transitional-management-arrangements/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Geoscience Australia serves named beach feature AAD_159 supplied by the Australian Antarctic Division. Round the published WGS84 longitude and latitude to three decimal degrees as the representative point for the beach or headland. No individual archaeological features are located.",
+        "point": [
+          73.726,
+          -53.134
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Sealers%20Beach'%2C'Trypot%20Beach'%2C'Oil%20Barrel%20Point'%2C'Skua%20Beach'%2C'Doppler%20Hill'%2C'Nullarbor'%2C'Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched field report’s former huts and processing landscape and reproduced the rounded coordinates from Gazetteer feature AAD_159. Historical sources separate the south-eastern beach from the existing Corinthian Bay Sealers Corner.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Geoscience Australia serves named beach feature AAD_159 supplied by the Australian Antarctic Division. Round the published WGS84 longitude and latitude to three decimal degrees as the representative point for the beach or headland. No individual archaeological features are located.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Max Downes / Australian Antarctic Division",
+          "Angela McGowan / Royal Society of Tasmania",
+          "© Commonwealth of Australia (Geoscience Australia and Australian Antarctic Division)",
+          "Geoscience Australia",
+          "Australian Government Federal Register of Legislation",
+          "Australian Antarctic Division"
+        ],
+        "description": "A field survey documented historic nineteenth-century sealing works and remains of huts in the Sealers Beach coastal landscape on the southeast side of Heard Island.",
+        "description_zh": "实地考古调查在赫德岛东南岸的捕猎者海滩记录到十九世纪捕海豹作业及旧棚舍遗存。这片海岸与科林斯湾的捕猎者角相距较远。",
+        "details": "实地考古调查在赫德岛东南岸的捕猎者海滩记录到十九世纪捕海豹作业及旧棚舍遗存。这片海岸与科林斯湾的捕猎者角相距较远。",
+        "geography": {
+          "authority_id": "supplement:auth:hm-public:sealers-beach-historic-sealing-landscape",
+          "countries": [
+            "HM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Downes’s archival research distinguishes the sealing places at the eastern end of Heard Island from the older beaches in Corinthian Bay.",
+            "id": "auth:hm-public:sealers-beach-historic-sealing-landscape:hm-sealers-corner-anare-097-complete.pdf",
+            "license": null,
+            "publisher": "Max Downes / Australian Antarctic Division",
+            "revision": "ANARE Research Notes 97, December 1996, Sections 2.2 and 2.3 Original SHA-256 7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001.",
+            "title": "Indexing Sealers’ Logbooks from Heard Island",
+            "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+          }
+        },
+        "id": "auth:hm-public:sealers-beach-historic-sealing-landscape",
+        "location_precision": null,
+        "names": [
+          "Sealers Beach Historic Sealing Landscape, Heard Island",
+          "Sealers Beach",
+          "赫德岛捕猎者海滩历史捕海豹区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          73.726,
+          -53.134
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Downes’s archival research distinguishes the sealing places at the eastern end of Heard Island from the older beaches in Corinthian Bay.",
+            "id": "auth:hm-public:sealers-beach-historic-sealing-landscape:hm-sealers-corner-anare-097-complete.pdf",
+            "license": null,
+            "publisher": "Max Downes / Australian Antarctic Division",
+            "revision": "ANARE Research Notes 97, December 1996, Sections 2.2 and 2.3 Original SHA-256 7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001.",
+            "title": "Indexing Sealers’ Logbooks from Heard Island",
+            "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "McGowan’s field survey places nineteenth-century processing and former huts at Sealers Beach, on Heard Island’s eastern end.",
+            "id": "auth:hm-public:sealers-beach-historic-sealing-landscape:hm-archaeo-pub.pdf",
+            "license": null,
+            "publisher": "Angela McGowan / Royal Society of Tasmania",
+            "revision": "Papers and Proceedings of the Royal Society of Tasmania, 133(2), 2000, Figures 1–5 Original SHA-256 9dea417ae46da0cffc3fba8957f989eaa50a2300502eedbeacce2440fe954ac2.",
+            "title": "On Their Own: Towards an Analysis of Sealers’ Sites on Heard Island",
+            "uri": "https://doi.org/10.26749/rstpp.133.2.61"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Feature AAD_159 represents Sealers Beach at named-coast scale in the Australian Antarctic Gazetteer.",
+            "id": "auth:hm-public:sealers-beach-historic-sealing-landscape:hm-eastern-coast-gazetteer.geojson",
+            "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+            "publisher": "© Commonwealth of Australia (Geoscience Australia and Australian Antarctic Division)",
+            "revision": "WGS84 export, named Antarctic feature AAD_159 Original SHA-256 750696602dbd9b7b3feba5689897e2b20caf47d6baa1a28d547b0c2ca2872a4f.",
+            "title": "Composite Gazetteer of Australia, Sealers Beach",
+            "uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Sealers%20Beach'%2C'Trypot%20Beach'%2C'Oil%20Barrel%20Point'%2C'Skua%20Beach'%2C'Doppler%20Hill'%2C'Nullarbor'%2C'Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The source is distributed under Creative Commons Attribution 4.0.",
+            "id": "auth:hm-public:sealers-beach-historic-sealing-landscape:hm-sealers-corner-ga-licence.xml",
+            "license": null,
+            "publisher": "Geoscience Australia",
+            "revision": "Dataset metadata for eCat 7cf21762-2599-4b25-816a-a9afe06dce37 Original SHA-256 a86b104e75030d4141fdc446ed0717b5b222127cfda1d653be4d393522555cee.",
+            "title": "Composite Gazetteer data licensing",
+            "uri": "https://ecat.ga.gov.au/geonetwork/srv/api/records/7cf21762-2599-4b25-816a-a9afe06dce37/formatters/xml"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Archived management material identifies separate historic coastal places around Heard Island.",
+            "id": "auth:hm-public:sealers-beach-historic-sealing-landscape:hm-sealers-corner-legal-official.pdf",
+            "license": null,
+            "publisher": "Australian Government Federal Register of Legislation",
+            "revision": "Historical plan as made, section 6. Cultural heritage management Original SHA-256 ac8af37222ef450eedc68bcd709cbe30442ead15a37b6d76dd829f7b5a1d14a1.",
+            "title": "Heard Island and McDonald Islands Marine Reserve Management Plan 2014–2024",
+            "uri": "https://www.legislation.gov.au/F2014L01346/asmade/2014-10-13/text/original/pdf/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The Australian Antarctic Division describes the applicable transitional management arrangements.",
+            "id": "auth:hm-public:sealers-beach-historic-sealing-landscape:hm-transitional-plan.html",
+            "license": null,
+            "publisher": "Australian Antarctic Division",
+            "revision": "Arrangement effective from January 2025, accessed 30 November 2026 Original SHA-256 79e5ee46cfcfbbbdcc98a3eb1632dca1cc25e49871f405b51c0cce5fc01e7ca0.",
+            "title": "Heard Island and McDonald Islands Marine Reserve transitional management arrangements",
+            "uri": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/management-plan/transitional-management-arrangements/"
+          }
+        ],
+        "source_uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf",
+        "title": "Sealers Beach Historic Sealing Landscape, Heard Island",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "hm-sealers-corner-anare-097-complete.pdf",
+          "sha256": "7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001",
+          "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+        },
+        {
+          "filename": "hm-archaeo-pub.pdf",
+          "sha256": "9dea417ae46da0cffc3fba8957f989eaa50a2300502eedbeacce2440fe954ac2",
+          "uri": "https://doi.org/10.26749/rstpp.133.2.61"
+        },
+        {
+          "filename": "hm-eastern-coast-gazetteer.geojson",
+          "sha256": "750696602dbd9b7b3feba5689897e2b20caf47d6baa1a28d547b0c2ca2872a4f",
+          "uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Sealers%20Beach'%2C'Trypot%20Beach'%2C'Oil%20Barrel%20Point'%2C'Skua%20Beach'%2C'Doppler%20Hill'%2C'Nullarbor'%2C'Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson"
+        },
+        {
+          "filename": "hm-sealers-corner-ga-licence.xml",
+          "sha256": "a86b104e75030d4141fdc446ed0717b5b222127cfda1d653be4d393522555cee",
+          "uri": "https://ecat.ga.gov.au/geonetwork/srv/api/records/7cf21762-2599-4b25-816a-a9afe06dce37/formatters/xml"
+        },
+        {
+          "filename": "hm-sealers-corner-legal-official.pdf",
+          "sha256": "ac8af37222ef450eedc68bcd709cbe30442ead15a37b6d76dd829f7b5a1d14a1",
+          "uri": "https://www.legislation.gov.au/F2014L01346/asmade/2014-10-13/text/original/pdf/2"
+        },
+        {
+          "filename": "hm-transitional-plan.html",
+          "sha256": "79e5ee46cfcfbbbdcc98a3eb1632dca1cc25e49871f405b51c0cce5fc01e7ca0",
+          "uri": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/management-plan/transitional-management-arrangements/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Geoscience Australia serves named beach feature AAD_161 supplied by the Australian Antarctic Division. Round the published WGS84 longitude and latitude to three decimal degrees as the representative point for the beach or headland. No individual archaeological features are located.",
+        "point": [
+          73.676,
+          -53.084
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Sealers%20Beach'%2C'Trypot%20Beach'%2C'Oil%20Barrel%20Point'%2C'Skua%20Beach'%2C'Doppler%20Hill'%2C'Nullarbor'%2C'Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched Downes’s logbook identification of today’s Skua Beach and distinguished today’s separate Fairchild Beach. Reproduced the rounded representative point from Gazetteer feature AAD_161.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Geoscience Australia serves named beach feature AAD_161 supplied by the Australian Antarctic Division. Round the published WGS84 longitude and latitude to three decimal degrees as the representative point for the beach or headland. No individual archaeological features are located.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Max Downes / Australian Antarctic Division",
+          "Angela McGowan / Royal Society of Tasmania",
+          "© Commonwealth of Australia (Geoscience Australia and Australian Antarctic Division)",
+          "Geoscience Australia",
+          "Australian Government Federal Register of Legislation",
+          "Australian Antarctic Division"
+        ],
+        "description": "Historical logbooks document nineteenth-century sealing parties on the shoreline now called Skua Beach. Contemporary logbooks called this beach Fairchilds Beach.",
+        "description_zh": "十九世纪的航海日志记载了现称贼鸥海滩的岸段曾有捕海豹队活动。历史日志中的费尔柴尔德海滩指贼鸥海滩，与现代同名的费尔柴尔德海滩不同。",
+        "details": "十九世纪的航海日志记载了现称贼鸥海滩的岸段曾有捕海豹队活动。历史日志中的费尔柴尔德海滩指贼鸥海滩，与现代同名的费尔柴尔德海滩不同。",
+        "geography": {
+          "authority_id": "supplement:auth:hm-public:skua-beach-historic-sealing-shore",
+          "countries": [
+            "HM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Downes matches the nineteenth-century name Fairchilds Beach in the logbooks to modern Skua Beach, distinct from modern Fairchild Beach.",
+            "id": "auth:hm-public:skua-beach-historic-sealing-shore:hm-sealers-corner-anare-097-complete.pdf",
+            "license": null,
+            "publisher": "Max Downes / Australian Antarctic Division",
+            "revision": "ANARE Research Notes 97, December 1996, Sections 2.2 and 2.3 Original SHA-256 7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001.",
+            "title": "Indexing Sealers’ Logbooks from Heard Island",
+            "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+          }
+        },
+        "id": "auth:hm-public:skua-beach-historic-sealing-shore",
+        "location_precision": null,
+        "names": [
+          "Skua Beach Historic Sealing Shore, Heard Island",
+          "Skua Beach",
+          "赫德岛贼鸥海滩历史捕海豹岸段"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          73.676,
+          -53.084
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Downes matches the nineteenth-century name Fairchilds Beach in the logbooks to modern Skua Beach, distinct from modern Fairchild Beach.",
+            "id": "auth:hm-public:skua-beach-historic-sealing-shore:hm-sealers-corner-anare-097-complete.pdf",
+            "license": null,
+            "publisher": "Max Downes / Australian Antarctic Division",
+            "revision": "ANARE Research Notes 97, December 1996, Sections 2.2 and 2.3 Original SHA-256 7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001.",
+            "title": "Indexing Sealers’ Logbooks from Heard Island",
+            "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The field survey discusses historic sealing and maritime evidence on the northeast coast of Heard Island.",
+            "id": "auth:hm-public:skua-beach-historic-sealing-shore:hm-archaeo-pub.pdf",
+            "license": null,
+            "publisher": "Angela McGowan / Royal Society of Tasmania",
+            "revision": "Papers and Proceedings of the Royal Society of Tasmania, 133(2), 2000, Figures 1–5 Original SHA-256 9dea417ae46da0cffc3fba8957f989eaa50a2300502eedbeacce2440fe954ac2.",
+            "title": "On Their Own: Towards an Analysis of Sealers’ Sites on Heard Island",
+            "uri": "https://doi.org/10.26749/rstpp.133.2.61"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Feature AAD_161 represents Skua Beach at named-coast scale in the Australian Antarctic Gazetteer.",
+            "id": "auth:hm-public:skua-beach-historic-sealing-shore:hm-eastern-coast-gazetteer.geojson",
+            "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
+            "publisher": "© Commonwealth of Australia (Geoscience Australia and Australian Antarctic Division)",
+            "revision": "WGS84 export, named Antarctic feature AAD_161 Original SHA-256 750696602dbd9b7b3feba5689897e2b20caf47d6baa1a28d547b0c2ca2872a4f.",
+            "title": "Composite Gazetteer of Australia, Skua Beach",
+            "uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Sealers%20Beach'%2C'Trypot%20Beach'%2C'Oil%20Barrel%20Point'%2C'Skua%20Beach'%2C'Doppler%20Hill'%2C'Nullarbor'%2C'Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The source is distributed under Creative Commons Attribution 4.0.",
+            "id": "auth:hm-public:skua-beach-historic-sealing-shore:hm-sealers-corner-ga-licence.xml",
+            "license": null,
+            "publisher": "Geoscience Australia",
+            "revision": "Dataset metadata for eCat 7cf21762-2599-4b25-816a-a9afe06dce37 Original SHA-256 a86b104e75030d4141fdc446ed0717b5b222127cfda1d653be4d393522555cee.",
+            "title": "Composite Gazetteer data licensing",
+            "uri": "https://ecat.ga.gov.au/geonetwork/srv/api/records/7cf21762-2599-4b25-816a-a9afe06dce37/formatters/xml"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Archived management material identifies separate historic coastal places around Heard Island.",
+            "id": "auth:hm-public:skua-beach-historic-sealing-shore:hm-sealers-corner-legal-official.pdf",
+            "license": null,
+            "publisher": "Australian Government Federal Register of Legislation",
+            "revision": "Historical plan as made, section 6. Cultural heritage management Original SHA-256 ac8af37222ef450eedc68bcd709cbe30442ead15a37b6d76dd829f7b5a1d14a1.",
+            "title": "Heard Island and McDonald Islands Marine Reserve Management Plan 2014–2024",
+            "uri": "https://www.legislation.gov.au/F2014L01346/asmade/2014-10-13/text/original/pdf/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The Australian Antarctic Division describes the applicable transitional management arrangements.",
+            "id": "auth:hm-public:skua-beach-historic-sealing-shore:hm-transitional-plan.html",
+            "license": null,
+            "publisher": "Australian Antarctic Division",
+            "revision": "Arrangement effective from January 2025, accessed 30 November 2026 Original SHA-256 79e5ee46cfcfbbbdcc98a3eb1632dca1cc25e49871f405b51c0cce5fc01e7ca0.",
+            "title": "Heard Island and McDonald Islands Marine Reserve transitional management arrangements",
+            "uri": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/management-plan/transitional-management-arrangements/"
+          }
+        ],
+        "source_uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf",
+        "title": "Skua Beach Historic Sealing Shore, Heard Island",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "hm-sealers-corner-anare-097-complete.pdf",
+          "sha256": "7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001",
+          "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+        },
+        {
+          "filename": "hm-archaeo-pub.pdf",
+          "sha256": "9dea417ae46da0cffc3fba8957f989eaa50a2300502eedbeacce2440fe954ac2",
+          "uri": "https://doi.org/10.26749/rstpp.133.2.61"
+        },
+        {
+          "filename": "hm-eastern-coast-gazetteer.geojson",
+          "sha256": "750696602dbd9b7b3feba5689897e2b20caf47d6baa1a28d547b0c2ca2872a4f",
+          "uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Sealers%20Beach'%2C'Trypot%20Beach'%2C'Oil%20Barrel%20Point'%2C'Skua%20Beach'%2C'Doppler%20Hill'%2C'Nullarbor'%2C'Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson"
+        },
+        {
+          "filename": "hm-sealers-corner-ga-licence.xml",
+          "sha256": "a86b104e75030d4141fdc446ed0717b5b222127cfda1d653be4d393522555cee",
+          "uri": "https://ecat.ga.gov.au/geonetwork/srv/api/records/7cf21762-2599-4b25-816a-a9afe06dce37/formatters/xml"
+        },
+        {
+          "filename": "hm-sealers-corner-legal-official.pdf",
+          "sha256": "ac8af37222ef450eedc68bcd709cbe30442ead15a37b6d76dd829f7b5a1d14a1",
+          "uri": "https://www.legislation.gov.au/F2014L01346/asmade/2014-10-13/text/original/pdf/2"
+        },
+        {
+          "filename": "hm-transitional-plan.html",
+          "sha256": "79e5ee46cfcfbbbdcc98a3eb1632dca1cc25e49871f405b51c0cce5fc01e7ca0",
+          "uri": "https://www.antarctica.gov.au/antarctic-operations/stations-and-field-locations/heard-island/protection-and-management/management-plan/transitional-management-arrangements/"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Published historical coast and expedition sites in the two sparsely represented southern island areas, independently matched to source coordinates."
+}

@@ -1,0 +1,3071 @@
+{
+  "base_count": 6290,
+  "base_ids_sha256": "afb840d9eedfe35774e0ef83c8befd58839a5fd6b98b81d78fdd04f90ff4082f",
+  "base_sites_sha256": "89ba8d050c6be92de7273170756c8313eeb47f242c093a97fd2406c1c175712e",
+  "cohort_version": "sparse-public-museums-and-archaeology-v1",
+  "corpus_version": "global-v24",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Coarse interior representative point of the individually named historic fortress outline. It represents the whole fort enclosure at site scale.",
+        "point": [
+          64.356,
+          31.502
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/565550782/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently matched the public whole fortress to the historic nomination and fixed polygon. Computed the representative point 137 m inside the fort outline and verified the broader Pleiades identity is absent from the active corpus.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Coarse interior representative point of the individually named historic fortress outline. It represents the whole fort enclosure at site scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Afghanistan Ministry of Information and Culture",
+          "Mehrdad Shokoohy / University of Edinburgh Research Archive",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Afghanistan’s Ministry of Information and Culture records the Fortress of Bost as a historical monument in Helmand. Architectural field research documents the medieval fort enclosure separately from the nearby site of Lashkari Bazar.",
+        "description_zh": "阿富汗信息与文化部将布斯特堡列为赫尔曼德的历史古迹。建筑实地研究把这座中世纪堡垒与附近的拉什卡里巴扎尔遗址分别记载。",
+        "details": "阿富汗信息与文化部将布斯特堡列为赫尔曼德的历史古迹。建筑实地研究把这座中世纪堡垒与附近的拉什卡里巴扎尔遗址分别记载。",
+        "geography": {
+          "authority_id": "supplement:auth:af-public:bost-historic-fortress",
+          "countries": [
+            "AF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the Fortress of Bost as a historical monument in Helmand Province.",
+            "id": "auth:af-public:bost-historic-fortress:w14-af-bost-ministry-conservation.html",
+            "license": null,
+            "publisher": "Afghanistan Ministry of Information and Culture",
+            "revision": "7 January 2026 official announcement, named historical property Original SHA-256 7098d07701ad88083335c375ec0c6019a8edcdf07bd92c128c9d6bb2e7d2862c.",
+            "title": "Fortress of Bost heritage notice",
+            "uri": "https://moic.gov.af/en/deputy-minister-tourism-finance-and-administrative-affairs-inaugurates-major-restoration-project"
+          }
+        },
+        "id": "auth:af-public:bost-historic-fortress",
+        "location_precision": null,
+        "names": [
+          "Historic Fortress of Bost, Helmand",
+          "阿富汗赫尔曼德布斯特历史堡垒",
+          "布斯特堡",
+          "Fortress of Bost",
+          "Bost Castle",
+          "Qala-e-Bost",
+          "Qalʿa-ye Bost",
+          "قلعه بست"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          64.356,
+          31.502
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the Fortress of Bost as a historical monument in Helmand Province.",
+            "id": "auth:af-public:bost-historic-fortress:w14-af-bost-ministry-conservation.html",
+            "license": null,
+            "publisher": "Afghanistan Ministry of Information and Culture",
+            "revision": "7 January 2026 official announcement, named historical property Original SHA-256 7098d07701ad88083335c375ec0c6019a8edcdf07bd92c128c9d6bb2e7d2862c.",
+            "title": "Fortress of Bost heritage notice",
+            "uri": "https://moic.gov.af/en/deputy-minister-tourism-finance-and-administrative-affairs-inaugurates-major-restoration-project"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents field study of the fort of Bost and differentiates it from Lashkari Bazar nearby.",
+            "id": "auth:af-public:bost-historic-fortress:w14-af-bost-edinburgh-field-research.html",
+            "license": null,
+            "publisher": "Mehrdad Shokoohy / University of Edinburgh Research Archive",
+            "revision": "1978 dissertation abstract, section 7 on the monuments of Bost Original SHA-256 f77de85c57c32aba047548bf99099b94fa6adb7286800b4ba66518dcf1338f15.",
+            "title": "Studies in the early mediaeval architecture of Iran and Afghanistan",
+            "uri": "https://era.ed.ac.uk/items/37ee42ba-e001-4acb-ba6b-b765bc079327"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the named fortification site outline used for the coarse representative point.",
+            "id": "auth:af-public:bost-historic-fortress:w14-af-bost-castle-geo-pinned-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 565550782 v3, full nodes Original SHA-256 db50783c4de5b20f32b3462742f11ae1ed46971ca05a41ea43d87234a5bb1692.",
+            "title": "Named historical Fortress of Bost enclosure",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/565550782/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the individual historic fort name, classification and ordered perimeter references.",
+            "id": "auth:af-public:bost-historic-fortress:w14-af-bost-castle-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 565550782 v3 Original SHA-256 4ec4a8152969247bd2d958e43213f9ede5f6611604d52af30e982d29299a4001.",
+            "title": "Pinned Bost Castle historic fort outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/565550782/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:af-public:bost-historic-fortress:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://moic.gov.af/en/deputy-minister-tourism-finance-and-administrative-affairs-inaugurates-major-restoration-project",
+        "title": "Historic Fortress of Bost, Helmand",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w14-af-bost-ministry-conservation.html",
+          "sha256": "7098d07701ad88083335c375ec0c6019a8edcdf07bd92c128c9d6bb2e7d2862c",
+          "uri": "https://moic.gov.af/en/deputy-minister-tourism-finance-and-administrative-affairs-inaugurates-major-restoration-project"
+        },
+        {
+          "filename": "w14-af-bost-edinburgh-field-research.html",
+          "sha256": "f77de85c57c32aba047548bf99099b94fa6adb7286800b4ba66518dcf1338f15",
+          "uri": "https://era.ed.ac.uk/items/37ee42ba-e001-4acb-ba6b-b765bc079327"
+        },
+        {
+          "filename": "w14-af-bost-castle-geo-pinned-full.xml",
+          "sha256": "db50783c4de5b20f32b3462742f11ae1ed46971ca05a41ea43d87234a5bb1692",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/565550782/full"
+        },
+        {
+          "filename": "w14-af-bost-castle-v3.xml",
+          "sha256": "4ec4a8152969247bd2d958e43213f9ede5f6611604d52af30e982d29299a4001",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/565550782/3"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point of the independently mapped Grenade Hall historic station. The point represents the station site separately from the nearby wildlife reserve.",
+        "point": [
+          -59.5921,
+          13.267
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2611288562/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the tourism planning report at physical page 59 and the Crown Lands statute at page 7, with the National Trust history. Verified the named station marker against the distinct publicly mapped wildlife reserve.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded point of the independently mapped Grenade Hall historic station. The point represents the station site separately from the nearby wildlife reserve.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Barbados Ministry of Tourism and International Transport",
+          "Government of Barbados / Barbados Judiciary",
+          "Barbados National Trust",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Barbados’s National Trust records Grenade Hall as part of the nineteenth-century island signal network. The national tourism master plan identifies the restored signal station as a historic communications site beside the Grenade Hall forest.",
+        "description_zh": "巴巴多斯国家信托机构记载，格雷纳德霍尔曾是岛上十九世纪信号网络的一站。国家旅游总体规划记载，这座修复后的历史通信站坐落在格雷纳德霍尔森林旁。",
+        "details": "巴巴多斯国家信托机构记载，格雷纳德霍尔曾是岛上十九世纪信号网络的一站。国家旅游总体规划记载，这座修复后的历史通信站坐落在格雷纳德霍尔森林旁。",
+        "geography": {
+          "authority_id": "supplement:auth:bb-public:grenade-hall-historic-signal-station",
+          "countries": [
+            "BB"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the restored historic communications station beside the forest and wildlife reserve.",
+            "id": "auth:bb-public:grenade-hall-historic-signal-station:w15-bb-grenade-hall-national-tourism-plan.pdf",
+            "license": null,
+            "publisher": "Barbados Ministry of Tourism and International Transport",
+            "revision": "Report VI Part B, section 8.3.5, printed page 264, physical page 59 Original SHA-256 612c3df9157ed97e6dee7bcbb3845aac7951e3c8b33997cd0a17154849de28c1.",
+            "title": "Barbados Tourism Master Plan 2014–2023: Grenade Hall Signal Station",
+            "uri": "https://www.tourism.gov.bb/publications/TMP-Report-VI-Part-B.pdf#page=59"
+          }
+        },
+        "id": "auth:bb-public:grenade-hall-historic-signal-station",
+        "location_precision": null,
+        "names": [
+          "Grenade Hall Historic Signal Station, Barbados",
+          "巴巴多斯格雷纳德霍尔历史信号站",
+          "格雷纳德霍尔信号塔",
+          "Grenade Hall Signal Station"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -59.5921,
+          13.267
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the restored historic communications station beside the forest and wildlife reserve.",
+            "id": "auth:bb-public:grenade-hall-historic-signal-station:w15-bb-grenade-hall-national-tourism-plan.pdf",
+            "license": null,
+            "publisher": "Barbados Ministry of Tourism and International Transport",
+            "revision": "Report VI Part B, section 8.3.5, printed page 264, physical page 59 Original SHA-256 612c3df9157ed97e6dee7bcbb3845aac7951e3c8b33997cd0a17154849de28c1.",
+            "title": "Barbados Tourism Master Plan 2014–2023: Grenade Hall Signal Station",
+            "uri": "https://www.tourism.gov.bb/publications/TMP-Report-VI-Part-B.pdf#page=59"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Names Grenade Hall individually among the island’s historical signal station properties.",
+            "id": "auth:bb-public:grenade-hall-historic-signal-station:w15-bb-grenade-hall-crown-lands-gazette.pdf",
+            "license": null,
+            "publisher": "Government of Barbados / Barbados Judiciary",
+            "revision": "Chapter 225, Part V, article 14, printed and physical page 7 Original SHA-256 5a33e70293f55d5f69997d09df1afc29dc60840ff34d4afc51046cf8b2b2bdb4.",
+            "title": "Crown Lands (Vesting and Disposal) Act: historic signal stations",
+            "uri": "https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/statutes/CrownLands%28VestingandDisposal%29CAP225.pdf#page=7"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Names Grenade Hall separately from Gun Hill, describing the historical chain of island signal stations.",
+            "id": "auth:bb-public:grenade-hall-historic-signal-station:w15-bb-grenade-hall-national-trust.html",
+            "license": null,
+            "publisher": "Barbados National Trust",
+            "revision": "Trust account of island signal-station development, list of six stations Original SHA-256 dea57ba411fddcf83278310859536dd6f39d08de4b35392bcd7d3116d57cfc55.",
+            "title": "Gun Hill and the historic signal-station network",
+            "uri": "https://barbadosnationaltrust.com/gun-hill/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named station attraction as a distinct site beside the forest.",
+            "id": "auth:bb-public:grenade-hall-historic-signal-station:w15-bb-grenade-hall-signal-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 2611288562 v3 Original SHA-256 326a48236d386566dd29226342c31010bf117de57bf50827927b7178f83643ca.",
+            "title": "Named historic Grenade Hall Signal Station map point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2611288562/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:bb-public:grenade-hall-historic-signal-station:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.tourism.gov.bb/publications/TMP-Report-VI-Part-B.pdf#page=59",
+        "title": "Grenade Hall Historic Signal Station, Barbados",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w15-bb-grenade-hall-national-tourism-plan.pdf",
+          "sha256": "612c3df9157ed97e6dee7bcbb3845aac7951e3c8b33997cd0a17154849de28c1",
+          "uri": "https://www.tourism.gov.bb/publications/TMP-Report-VI-Part-B.pdf#page=59"
+        },
+        {
+          "filename": "w15-bb-grenade-hall-crown-lands-gazette.pdf",
+          "sha256": "5a33e70293f55d5f69997d09df1afc29dc60840ff34d4afc51046cf8b2b2bdb4",
+          "uri": "https://www.barbadoslawcourts.gov.bb/assets/content/pdfs/statutes/CrownLands%28VestingandDisposal%29CAP225.pdf#page=7"
+        },
+        {
+          "filename": "w15-bb-grenade-hall-national-trust.html",
+          "sha256": "dea57ba411fddcf83278310859536dd6f39d08de4b35392bcd7d3116d57cfc55",
+          "uri": "https://barbadosnationaltrust.com/gun-hill/"
+        },
+        {
+          "filename": "w15-bb-grenade-hall-signal-v3.xml",
+          "sha256": "326a48236d386566dd29226342c31010bf117de57bf50827927b7178f83643ca",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2611288562/3"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Round the interior point of the named fixed ODbL mosque building. Compare the outline with the separately identified public destination linked by the national tourism handbook.",
+        "point": [
+          88.14321,
+          24.81372
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/827551117/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the archaeology department and district heritage accounts and followed the national visitor handbook locator from physical page 62. The independent locator and point both fall within the same named mosque footprint; the existing larger namesake is separate.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Round the interior point of the named fixed ODbL mosque building. Compare the outline with the separately identified public destination linked by the national tourism handbook.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Department of Archaeology, Bangladesh",
+          "Chapainawabganj District Administration",
+          "Bangladesh Tourism Board",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Bangladesh’s Department of Archaeology records the Choto Sona Mosque in Shibganj as a Sultanate-period stone-decorated monument. The building inscription does not retain its exact construction year. The department places it during Sultan Husain Shah’s reign, between 1493 and 1519.",
+        "description_zh": "孟加拉国考古部将希布甘杰的小金清真寺记为孟加拉苏丹国时期的石雕建筑。现存铭文缺少确切建造年份，主管部门根据铭文将其建造年代归在侯赛因沙阿苏丹在位的1493至1519年之间。",
+        "details": "孟加拉国考古部将希布甘杰的小金清真寺记为孟加拉苏丹国时期的石雕建筑。现存铭文缺少确切建造年份，主管部门根据铭文将其建造年代归在侯赛因沙阿苏丹在位的1493至1519年之间。",
+        "geography": {
+          "authority_id": "supplement:auth:bd-public:choto-sona-mosque-shibganj",
+          "countries": [
+            "BD"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the mosque in Shibganj, describes its stone carving and gives the reign-based date range from the damaged inscription.",
+            "id": "auth:bd-public:choto-sona-mosque-shibganj:bd-choto-sona-archaeology-operator-original.html",
+            "license": null,
+            "publisher": "Department of Archaeology, Bangladesh",
+            "revision": "Official archaeological monument description, Choto Sona Mosque Original SHA-256 f36dc5861057ec1b4553f62f7a9a8135391fca900cbc66a2475fa23a37ae960b.",
+            "title": "ছোট সোনা মসজিদ",
+            "uri": "https://archaeology.gov.bd/pages/static-pages/6922defc933eb65569e1eef0"
+          }
+        },
+        "id": "auth:bd-public:choto-sona-mosque-shibganj",
+        "location_precision": null,
+        "names": [
+          "Choto Sona Mosque, Shibganj",
+          "希布甘杰小金清真寺",
+          "小金清真寺",
+          "ছোট সোনা মসজিদ",
+          "Small Golden Mosque",
+          "Chhota Sona Mosque",
+          "Choto Shona Masjid",
+          "Sona Mosjid"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          88.14321,
+          24.81372
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the mosque in Shibganj, describes its stone carving and gives the reign-based date range from the damaged inscription.",
+            "id": "auth:bd-public:choto-sona-mosque-shibganj:bd-choto-sona-archaeology-operator-original.html",
+            "license": null,
+            "publisher": "Department of Archaeology, Bangladesh",
+            "revision": "Official archaeological monument description, Choto Sona Mosque Original SHA-256 f36dc5861057ec1b4553f62f7a9a8135391fca900cbc66a2475fa23a37ae960b.",
+            "title": "ছোট সোনা মসজিদ",
+            "uri": "https://archaeology.gov.bd/pages/static-pages/6922defc933eb65569e1eef0"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the mosque among the historical monuments of Shibganj and records the 1493–1519 interval.",
+            "id": "auth:bd-public:choto-sona-mosque-shibganj:bd-choto-sona-district-heritage-original.html",
+            "license": null,
+            "publisher": "Chapainawabganj District Administration",
+            "revision": "District heritage inventory, 7 June 2022 update Original SHA-256 45d52f97ca8068d4246844d54a86d9e56f7873f6f21f7f8fdcd5b371124cd2ea.",
+            "title": "চাঁপাইনবাবগঞ্জ জেলার ঐতিহ্যসমূহ",
+            "uri": "https://chapainawabganj.gov.bd/pages/static-pages/697fb32535ce18e1c06ca94a"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the public monument under its Small Golden Mosque name and links to its public map location.",
+            "id": "auth:bd-public:choto-sona-mosque-shibganj:bd-national-tourism-handbook.pdf",
+            "license": null,
+            "publisher": "Bangladesh Tourism Board",
+            "revision": "National visitor handbook, physical PDF p. 62 Original SHA-256 f7f94802736536f6f34806a47e9af58607f03b45c1836a25286b94d1484ddf6f.",
+            "title": "Bangladesh Tourist Hand Book: Choto Sona Mosque",
+            "uri": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tourismboard/2024/12/39676297d79342e5aed6ba4a921f5930.pdf#page=62"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the standing historic mosque footprint.",
+            "id": "auth:bd-public:choto-sona-mosque-shibganj:bd-choto-sona-building-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 827551117 v2 Original SHA-256 d6be3cec1da345af08412f79eb073cf2b320ccaac2b8d870bc1971dce127b647.",
+            "title": "Fixed individually named Sona Mosjid building",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/827551117/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the polygon used for the historic building representative point.",
+            "id": "auth:bd-public:choto-sona-mosque-shibganj:bd-choto-sona-building-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way and nodes checked against v2 Original SHA-256 744b623d17e5eee39f71883060f365b53a817bcbb02533e7aeb007d74f485413.",
+            "title": "Full building outline of Sona Mosjid",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/827551117/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the fixed open mapping attribution and licence.",
+            "id": "auth:bd-public:choto-sona-mosque-shibganj:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap dataset licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://archaeology.gov.bd/pages/static-pages/6922defc933eb65569e1eef0",
+        "title": "Choto Sona Mosque, Shibganj",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bd-choto-sona-archaeology-operator-original.html",
+          "sha256": "f36dc5861057ec1b4553f62f7a9a8135391fca900cbc66a2475fa23a37ae960b",
+          "uri": "https://archaeology.gov.bd/pages/static-pages/6922defc933eb65569e1eef0"
+        },
+        {
+          "filename": "bd-choto-sona-district-heritage-original.html",
+          "sha256": "45d52f97ca8068d4246844d54a86d9e56f7873f6f21f7f8fdcd5b371124cd2ea",
+          "uri": "https://chapainawabganj.gov.bd/pages/static-pages/697fb32535ce18e1c06ca94a"
+        },
+        {
+          "filename": "bd-national-tourism-handbook.pdf",
+          "sha256": "f7f94802736536f6f34806a47e9af58607f03b45c1836a25286b94d1484ddf6f",
+          "uri": "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-tourismboard/2024/12/39676297d79342e5aed6ba4a921f5930.pdf#page=62"
+        },
+        {
+          "filename": "bd-choto-sona-building-v2.xml",
+          "sha256": "d6be3cec1da345af08412f79eb073cf2b320ccaac2b8d870bc1971dce127b647",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/827551117/2"
+        },
+        {
+          "filename": "bd-choto-sona-building-full.xml",
+          "sha256": "744b623d17e5eee39f71883060f365b53a817bcbb02533e7aeb007d74f485413",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/827551117/full"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Select the nearest covered four-decimal position within the fixed named main palace outline. The point represents this historic building.",
+        "point": [
+          88.8365,
+          24.3617
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1085938384/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the Bangladesh archaeology department’s inscription transcription at physical page 4 and the tourism authority listing. Recomputed the interior point in the fixed named palace outline inside the larger Puthia ensemble.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Select the nearest covered four-decimal position within the fixed named main palace outline. The point represents this historic building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Mst. Naheed Sultana / Department of Archaeology, Ministry of Cultural Affairs, Bangladesh",
+          "Bangladesh Tourism Board",
+          "Department of Archaeology, Ministry of Cultural Affairs, Bangladesh",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Department of Archaeology records an inscription that identifies the existing Puthia Rajbari palace as built in 1895 by Rani Hemanta Kumari Devi. The palace is a separately documented monument within the wider Puthia ensemble.",
+        "description_zh": "孟加拉国考古部门记录，现存普蒂亚王宫的题记记载该宫由赫曼塔·库马丽·德维于1895年营建。王宫是普蒂亚建筑群中有单独记录的一处历史建筑。",
+        "details": "孟加拉国考古部门记录，现存普蒂亚王宫的题记记载该宫由赫曼塔·库马丽·德维于1895年营建。王宫是普蒂亚建筑群中有单独记录的一处历史建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:bd-public:puthia-rajbari-historic-palace",
+          "countries": [
+            "BD"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The department’s report names the Puthia Rajbari building and transcribes its 1895 plaque.",
+            "id": "auth:bd-public:puthia-rajbari-historic-palace:bd-puthia-department-conservation-study.pdf",
+            "license": null,
+            "publisher": "Mst. Naheed Sultana / Department of Archaeology, Ministry of Cultural Affairs, Bangladesh",
+            "revision": "ACCU Nara Twenty-third Regular Report, physical PDF p. 4 Original SHA-256 6d4833379977acf9d03e2b2063322e7c3fbd53610b2ba228818e06e67148c38d.",
+            "title": "Puthia Group of Monuments of Rajshahi in Bangladesh",
+            "uri": "https://www.nara.accu.or.jp/img/dissemination/23th.pdf#page=4"
+          }
+        },
+        "id": "auth:bd-public:puthia-rajbari-historic-palace",
+        "location_precision": null,
+        "names": [
+          "Puthia Rajbari Historic Palace, Rajshahi",
+          "孟加拉国普蒂亚王宫",
+          "Puthia Rajbari",
+          "Puthia Palace",
+          "পুঠিয়া রাজবাড়ী"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          88.8365,
+          24.3617
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The department’s report names the Puthia Rajbari building and transcribes its 1895 plaque.",
+            "id": "auth:bd-public:puthia-rajbari-historic-palace:bd-puthia-department-conservation-study.pdf",
+            "license": null,
+            "publisher": "Mst. Naheed Sultana / Department of Archaeology, Ministry of Cultural Affairs, Bangladesh",
+            "revision": "ACCU Nara Twenty-third Regular Report, physical PDF p. 4 Original SHA-256 6d4833379977acf9d03e2b2063322e7c3fbd53610b2ba228818e06e67148c38d.",
+            "title": "Puthia Group of Monuments of Rajshahi in Bangladesh",
+            "uri": "https://www.nara.accu.or.jp/img/dissemination/23th.pdf#page=4"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the surviving Rajbari palace separately from other protected temple buildings.",
+            "id": "auth:bd-public:puthia-rajbari-historic-palace:bd-puthia-bangladesh-tourism-board.html",
+            "license": null,
+            "publisher": "Bangladesh Tourism Board",
+            "revision": "Government visitor heritage listing Original SHA-256 29cfe0fe8b4eee623f95f43a7419921d1734996bfa8f8b4b8aead65012716969.",
+            "title": "Puthia Rajbari",
+            "uri": "https://beautifulbangladesh.gov.bd/district-destination/rajshahi/heritage/114"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists the Puthia Rajbari Museum as a separately named public heritage object.",
+            "id": "auth:bd-public:puthia-rajbari-historic-palace:bd-puthia-archaeology-current-museum-directory.html",
+            "license": null,
+            "publisher": "Department of Archaeology, Ministry of Cultural Affairs, Bangladesh",
+            "revision": "Official current public museum inventory, Rajshahi Original SHA-256 bf944248cb0e8049c61a38f85088496d46733c6fa0dca5395b1e00e5497a5e5e.",
+            "title": "Museums and archaeological sites: Puthia Rajbari Museum",
+            "uri": "https://archaeology.gov.bd/pages/static-pages/6922e0fd933eb65569e29704"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the named heritage structure outline used to calculate the site-scale representative point.",
+            "id": "auth:bd-public:puthia-rajbari-historic-palace:bd-puthia-main-palace-way-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1085938384 version 2, full geometry Original SHA-256 97bf7814bcbce95b8f17102d56cce9e67924b9f0143d2d959a4bfdc0317191ec.",
+            "title": "Puthia Rajbari, complete mapped public exterior",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1085938384/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the mapped public structure’s name, location references and ordered geometry.",
+            "id": "auth:bd-public:puthia-rajbari-historic-palace:bd-puthia-main-palace-way-v2.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1085938384 version 2 Original SHA-256 fa396b5f9bbf73a08e66d28e586c46e0039e65cb375916efb8c052de39366e66.",
+            "title": "Puthia Rajbari, fixed outline object",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1085938384/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "OpenStreetMap data is attributed to contributors under ODbL 1.0.",
+            "id": "auth:bd-public:puthia-rajbari-historic-palace:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.nara.accu.or.jp/img/dissemination/23th.pdf#page=4",
+        "title": "Puthia Rajbari Historic Palace, Rajshahi",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bd-puthia-department-conservation-study.pdf",
+          "sha256": "6d4833379977acf9d03e2b2063322e7c3fbd53610b2ba228818e06e67148c38d",
+          "uri": "https://www.nara.accu.or.jp/img/dissemination/23th.pdf#page=4"
+        },
+        {
+          "filename": "bd-puthia-bangladesh-tourism-board.html",
+          "sha256": "29cfe0fe8b4eee623f95f43a7419921d1734996bfa8f8b4b8aead65012716969",
+          "uri": "https://beautifulbangladesh.gov.bd/district-destination/rajshahi/heritage/114"
+        },
+        {
+          "filename": "bd-puthia-archaeology-current-museum-directory.html",
+          "sha256": "bf944248cb0e8049c61a38f85088496d46733c6fa0dca5395b1e00e5497a5e5e",
+          "uri": "https://archaeology.gov.bd/pages/static-pages/6922e0fd933eb65569e29704"
+        },
+        {
+          "filename": "bd-puthia-main-palace-way-full.xml",
+          "sha256": "97bf7814bcbce95b8f17102d56cce9e67924b9f0143d2d959a4bfdc0317191ec",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1085938384/full"
+        },
+        {
+          "filename": "bd-puthia-main-palace-way-v2.xml",
+          "sha256": "fa396b5f9bbf73a08e66d28e586c46e0039e65cb375916efb8c052de39366e66",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1085938384/2"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Round the fixed ODbL node named Shilaidaha Kuthibari and confirm that it and the GeoNames house coordinate both lie inside the main mapped building in the named museum grounds.",
+        "point": [
+          89.22008,
+          23.91982
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4748459057/1",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the archaeology operator and tourism authority accounts and checked the Asiatic Society field report by physical page. The named mapped museum marker and GeoNames position fall in the same public main building, apart from the separate former office.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Round the fixed ODbL node named Shilaidaha Kuthibari and confirm that it and the GeoNames house coordinate both lie inside the main mapped building in the named museum grounds.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Department of Archaeology, Bangladesh",
+          "Bangladesh Tourism Board",
+          "Asiatic Society of Bangladesh",
+          "GeoNames",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Bangladesh’s Department of Archaeology identifies this historic country house in Shilaidaha, Kushtia, as a former residence of Rabindranath Tagore and a public museum. The representative point marks the main residence building within its garden grounds.",
+        "description_zh": "孟加拉国考古部将库什蒂亚县希莱达哈的这处历史宅邸列为拉宾德拉纳特·泰戈尔故居，现为公共博物馆。代表点位于园区内的故居主建筑。",
+        "details": "孟加拉国考古部将库什蒂亚县希莱达哈的这处历史宅邸列为拉宾德拉纳特·泰戈尔故居，现为公共博物馆。代表点位于园区内的故居主建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:bd-public:shilaidaha-rabindra-kuthibari",
+          "countries": [
+            "BD"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies Tagore’s house in Khorshedpur, Shilaidaha, Kumarkhali and describes its conversion into a museum.",
+            "id": "auth:bd-public:shilaidaha-rabindra-kuthibari:bd-shilaidaha-archaeology-operator-original.html",
+            "license": null,
+            "publisher": "Department of Archaeology, Bangladesh",
+            "revision": "Official Shilaidaha Rabindra Kuthi Bari Museum profile, Kushtia Original SHA-256 cba23092d6c110bc7b2c1b4a77227d982654441020191875facc679c130ae7c2.",
+            "title": "শিলাইদহ রবীন্দ্র কুঠি বাড়ি জাদুঘর, কুষ্টিয়া",
+            "uri": "https://archaeology.gov.bd/pages/static-pages/6922dc89933eb65569e10e09"
+          }
+        },
+        "id": "auth:bd-public:shilaidaha-rabindra-kuthibari",
+        "location_precision": null,
+        "names": [
+          "Rabindranath Tagore’s Shilaidaha Kuthibari",
+          "希莱达哈泰戈尔故居博物馆",
+          "泰戈尔希莱达哈故居",
+          "শিলাইদহ রবীন্দ্র কুঠিবাড়ি",
+          "Shilaidaha Rabindra Kuthibari",
+          "Rabindra Kuthibari of Shelaidaha",
+          "Tagore’s Shilaidaha country house"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          89.22008,
+          23.91982
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies Tagore’s house in Khorshedpur, Shilaidaha, Kumarkhali and describes its conversion into a museum.",
+            "id": "auth:bd-public:shilaidaha-rabindra-kuthibari:bd-shilaidaha-archaeology-operator-original.html",
+            "license": null,
+            "publisher": "Department of Archaeology, Bangladesh",
+            "revision": "Official Shilaidaha Rabindra Kuthi Bari Museum profile, Kushtia Original SHA-256 cba23092d6c110bc7b2c1b4a77227d982654441020191875facc679c130ae7c2.",
+            "title": "শিলাইদহ রবীন্দ্র কুঠি বাড়ি জাদুঘর, কুষ্টিয়া",
+            "uri": "https://archaeology.gov.bd/pages/static-pages/6922dc89933eb65569e10e09"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Describes the historic house and Tagore’s association with the estate.",
+            "id": "auth:bd-public:shilaidaha-rabindra-kuthibari:bd-shilaidaha-national-tourism-original.html",
+            "license": null,
+            "publisher": "Bangladesh Tourism Board",
+            "revision": "National destination register, Kushtia heritage no. 66 Original SHA-256 8ceb6d486f22ee1dd7efd91127aae0ab848322db2f7e65a237f5cd104ffac7ba.",
+            "title": "Shilaidaha Kuthibari",
+            "uri": "https://beautifulbangladesh.gov.bd/index.php/district-destination/kushtia/heritage/66"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Separately describes the public residence museum and the Kachhari house estate office in Kasba.",
+            "id": "auth:bd-public:shilaidaha-rabindra-kuthibari:bd-shilaidaha-asiatic-journal-2020.pdf",
+            "license": null,
+            "publisher": "Asiatic Society of Bangladesh",
+            "revision": "Journal of the Asiatic Society of Bangladesh, June 2020, printed p. 87, PDF p. 89 Original SHA-256 213edc6e3f51e0ca37b86ac6c87d36ec570a645ac32ac813dd9141be31bce0c1.",
+            "title": "শিলাইদহের প্রাচীন ঐতিহ্য ও রবীন্দ্রনাথ",
+            "uri": "https://asiaticsociety.org.bd/wp-content/uploads/2022/05/Bangla_June_2020.pdf#page=89"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Corroborates the named historic house location.",
+            "id": "auth:bd-public:shilaidaha-rabindra-kuthibari:bd-shilaidaha-geo-11204158.rdf",
+            "license": "CC BY 4.0 (https://www.geonames.org/about.html)",
+            "publisher": "GeoNames",
+            "revision": "11204158, Bangladesh, feature S.HSE Original SHA-256 6c3a24409ad7466fcfd1e4ee397ede23d02e9c8a087f12fe87449c34d26a5553.",
+            "title": "Rabindranath Tagore's Shilaidaha Kuthibari",
+            "uri": "https://sws.geonames.org/11204158/about.rdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies the representative position within the standing main house.",
+            "id": "auth:bd-public:shilaidaha-rabindra-kuthibari:bd-shilaidaha-museum-node-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 4748459057 v1 Original SHA-256 6f0afddf7e3f2f3916b5f7746920998f4b9cdb0aa3f2fd168b5d9682f7f2485d.",
+            "title": "Fixed named public museum site point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4748459057/1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Verifies the named public grounds around the house.",
+            "id": "auth:bd-public:shilaidaha-rabindra-kuthibari:bd-shilaidaha-museum-named-area-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 481972947 v3, checked against fixed way and full nodes Original SHA-256 a4c817fd8e3de9b0ae8a94defaa9eec364a799abb77e389d19a4acccc4192cb6.",
+            "title": "Named museum grounds footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/481972947/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Verifies that both published points refer to the same physically identifiable public museum building.",
+            "id": "auth:bd-public:shilaidaha-rabindra-kuthibari:bd-shilaidaha-museum-public-building-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1551515495 v1, checked against fixed way and full nodes Original SHA-256 185d06dd3b4cd55fdf2c8ed0df4a3a6f52156310f58f8d81722b0858781d1eab.",
+            "title": "Main museum building footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1551515495/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the fixed open mapping attribution and licence.",
+            "id": "auth:bd-public:shilaidaha-rabindra-kuthibari:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap dataset licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://archaeology.gov.bd/pages/static-pages/6922dc89933eb65569e10e09",
+        "title": "Rabindranath Tagore’s Shilaidaha Kuthibari",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bd-shilaidaha-archaeology-operator-original.html",
+          "sha256": "cba23092d6c110bc7b2c1b4a77227d982654441020191875facc679c130ae7c2",
+          "uri": "https://archaeology.gov.bd/pages/static-pages/6922dc89933eb65569e10e09"
+        },
+        {
+          "filename": "bd-shilaidaha-national-tourism-original.html",
+          "sha256": "8ceb6d486f22ee1dd7efd91127aae0ab848322db2f7e65a237f5cd104ffac7ba",
+          "uri": "https://beautifulbangladesh.gov.bd/index.php/district-destination/kushtia/heritage/66"
+        },
+        {
+          "filename": "bd-shilaidaha-asiatic-journal-2020.pdf",
+          "sha256": "213edc6e3f51e0ca37b86ac6c87d36ec570a645ac32ac813dd9141be31bce0c1",
+          "uri": "https://asiaticsociety.org.bd/wp-content/uploads/2022/05/Bangla_June_2020.pdf#page=89"
+        },
+        {
+          "filename": "bd-shilaidaha-geo-11204158.rdf",
+          "sha256": "6c3a24409ad7466fcfd1e4ee397ede23d02e9c8a087f12fe87449c34d26a5553",
+          "uri": "https://sws.geonames.org/11204158/about.rdf"
+        },
+        {
+          "filename": "bd-shilaidaha-museum-node-v1.xml",
+          "sha256": "6f0afddf7e3f2f3916b5f7746920998f4b9cdb0aa3f2fd168b5d9682f7f2485d",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4748459057/1"
+        },
+        {
+          "filename": "bd-shilaidaha-museum-named-area-full.xml",
+          "sha256": "a4c817fd8e3de9b0ae8a94defaa9eec364a799abb77e389d19a4acccc4192cb6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/481972947/full"
+        },
+        {
+          "filename": "bd-shilaidaha-museum-public-building-full.xml",
+          "sha256": "185d06dd3b4cd55fdf2c8ed0df4a3a6f52156310f58f8d81722b0858781d1eab",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1551515495/full"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior point of the named fort tower outline, representing the Fort Beekenburg component on Caracasbaai. The registry and tourism study distinguish the later quarantine building.",
+        "point": [
+          -68.86205,
+          12.07247
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/520899797/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the heritage register and physical page 10 of the tourism board survey. Verified the point in the named historic tower outline and the listing that distinguishes the later quarantine building.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Interior point of the named fort tower outline, representing the Fort Beekenburg component on Caracasbaai. The registry and tourism study distinguish the later quarantine building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Curaçao Monuments / Stichting Monumentenfonds Curaçao",
+          "Curaçao Tourist Board",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Curaçao’s heritage register dates Fort Beekenburg to the early eighteenth century. The fort’s masonry tower and adjoining lower battery occupy a promontory on Caracasbaai. The register documents the later quarantine building as a separate component of the wider complex.",
+        "description_zh": "库拉索文物名录记载，贝肯堡建于十八世纪初。堡垒的石砌塔楼和相连的低位炮台位于加拉加斯湾岬角。名录另列同一历史建筑群中较晚修建的检疫楼。",
+        "details": "库拉索文物名录记载，贝肯堡建于十八世纪初。堡垒的石砌塔楼和相连的低位炮台位于加拉加斯湾岬角。名录另列同一历史建筑群中较晚修建的检疫楼。",
+        "geography": {
+          "authority_id": "supplement:auth:cw-public:fort-beekenburg-historic-tower",
+          "countries": [
+            "CW"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Describes the early eighteenth-century seaward fort tower and adjoining battery as a separately identified component.",
+            "id": "auth:cw-public:fort-beekenburg-historic-tower:w15-cw-fort-beekenburg-listed-register.html",
+            "license": null,
+            "publisher": "Curaçao Monuments / Stichting Monumentenfonds Curaçao",
+            "revision": "Public protected site register, individual Fort Beekenburg component Original SHA-256 c140eda7b711f66745f35a8da107bb9ca0962408ad284b2f4b48b8017b097988.",
+            "title": "Register: Complex Beekenburg, Fort Beekenburg and Quarantine Building",
+            "uri": "https://curacaomonuments.org/sites/beekenburg-complex-schiereiland-caracasbaai/"
+          }
+        },
+        "id": "auth:cw-public:fort-beekenburg-historic-tower",
+        "location_precision": null,
+        "names": [
+          "Fort Beekenburg, Caracasbaai",
+          "库拉索加拉加斯湾贝肯堡",
+          "贝肯堡历史要塞",
+          "Fort Beekenburg",
+          "Fort Bekenburg",
+          "Het Kasteel, Caracasbaai"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -68.86205,
+          12.07247
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Describes the early eighteenth-century seaward fort tower and adjoining battery as a separately identified component.",
+            "id": "auth:cw-public:fort-beekenburg-historic-tower:w15-cw-fort-beekenburg-listed-register.html",
+            "license": null,
+            "publisher": "Curaçao Monuments / Stichting Monumentenfonds Curaçao",
+            "revision": "Public protected site register, individual Fort Beekenburg component Original SHA-256 c140eda7b711f66745f35a8da107bb9ca0962408ad284b2f4b48b8017b097988.",
+            "title": "Register: Complex Beekenburg, Fort Beekenburg and Quarantine Building",
+            "uri": "https://curacaomonuments.org/sites/beekenburg-complex-schiereiland-caracasbaai/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies Fort Beekenburg on the bay and differentiates it from the later quarantine building.",
+            "id": "auth:cw-public:fort-beekenburg-historic-tower:w15-cw-fort-beekenburg-tourism-board-2022.pdf",
+            "license": null,
+            "publisher": "Curaçao Tourist Board",
+            "revision": "September 2022 peninsula study, p. 10, historical outline and figure 2-6 Original SHA-256 4f704f33b2ebd1b630b2f51a09182a264405f30bbd5d9b2be9ccd8f5ce18a35e.",
+            "title": "Urban Development & Densification: Caracas Bay Peninsula",
+            "uri": "https://www.curacaotouristboard.com/wp-content/uploads/2024/01/Visie-Peninsula-CBay_Report_Final_09_2022-for-the-link.pdf#page=10"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the outer outline of the named fort tower used to calculate an interior point.",
+            "id": "auth:cw-public:fort-beekenburg-historic-tower:w15-cw-fort-beekenburg-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 520899797 v3, full nodes Original SHA-256 3581e3853984539561949c7121abc4b1d2ebd8b74a74d3af2436dd4e06aa4b8b.",
+            "title": "Named Fort Beekenburg standing tower geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/520899797/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the distinct named tower and ordered outline vertices used for map location.",
+            "id": "auth:cw-public:fort-beekenburg-historic-tower:w15-cw-fort-beekenburg-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 520899797 v3 Original SHA-256 d4ed8fc83849ee556dcff8cda476422cd21ed1f5ef0d7e78d77c679ee0bb893e.",
+            "title": "Pinned Fort Beekenburg tower outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/520899797/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:cw-public:fort-beekenburg-historic-tower:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://curacaomonuments.org/sites/beekenburg-complex-schiereiland-caracasbaai/",
+        "title": "Fort Beekenburg, Caracasbaai",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w15-cw-fort-beekenburg-listed-register.html",
+          "sha256": "c140eda7b711f66745f35a8da107bb9ca0962408ad284b2f4b48b8017b097988",
+          "uri": "https://curacaomonuments.org/sites/beekenburg-complex-schiereiland-caracasbaai/"
+        },
+        {
+          "filename": "w15-cw-fort-beekenburg-tourism-board-2022.pdf",
+          "sha256": "4f704f33b2ebd1b630b2f51a09182a264405f30bbd5d9b2be9ccd8f5ce18a35e",
+          "uri": "https://www.curacaotouristboard.com/wp-content/uploads/2024/01/Visie-Peninsula-CBay_Report_Final_09_2022-for-the-link.pdf#page=10"
+        },
+        {
+          "filename": "w15-cw-fort-beekenburg-osm-full.xml",
+          "sha256": "3581e3853984539561949c7121abc4b1d2ebd8b74a74d3af2436dd4e06aa4b8b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/520899797/full"
+        },
+        {
+          "filename": "w15-cw-fort-beekenburg-osm-v3.xml",
+          "sha256": "d4ed8fc83849ee556dcff8cda476422cd21ed1f5ef0d7e78d77c679ee0bb893e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/520899797/3"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior point of the named former library footprint on Victoria Street. The photographed exterior plaque confirms the historic site independently of the relocated library service.",
+        "point": [
+          -61.38582,
+          15.29522
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/361451975/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the 11 April 1906 archival letter on physical page 13 and the government history and preservation account. The completion date precedes the formal opening. Tested the exterior plaque locator against the fixed named historical library building.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Interior point of the named former library footprint on Victoria Street. The photographed exterior plaque confirms the historic site independently of the relocated library service.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Dominica Library and Information Service",
+          "Acting Administrator of Dominica, archival correspondence",
+          "Commonwealth of Dominica",
+          "J. Makali Bruton / Historical Marker Database",
+          "DOM767, July 2026 preservation statement coverage",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "An original letter from Dominica’s acting administrator confirms that the Carnegie-funded Free Library building in Roseau was complete by April 1906. The former public library on Victoria Street was damaged by Hurricane Maria in 2017.",
+        "description_zh": "多米尼克代理行政官的原始信函证实，由卡内基捐助修建的罗索免费图书馆馆舍于1906年4月已竣工。维多利亚街这座原公共图书馆在2017年飓风玛丽亚中受损。",
+        "details": "多米尼克代理行政官的原始信函证实，由卡内基捐助修建的罗索免费图书馆馆舍于1906年4月已竣工。维多利亚街这座原公共图书馆在2017年飓风玛丽亚中受损。",
+        "geography": {
+          "authority_id": "supplement:auth:dm-public:roseau-carnegie-former-library-building",
+          "countries": [
+            "DM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Records that the new Carnegie library building was completed in April 1906.",
+            "id": "auth:dm-public:roseau-carnegie-former-library-building:w15-dm-roseau-library-dlis-history.html",
+            "license": null,
+            "publisher": "Dominica Library and Information Service",
+            "revision": "Official library service history, old Carnegie building entry Original SHA-256 766c84424b59bd5e7dbddc7d014034588aa3720cb807334e17e4863ccea39974.",
+            "title": "History of the Roseau Public Library",
+            "uri": "https://www.dlis.gov.dm/library-services/roseau-public-library/history.html"
+          }
+        },
+        "id": "auth:dm-public:roseau-carnegie-former-library-building",
+        "location_precision": null,
+        "names": [
+          "Former Carnegie Public Library, Roseau",
+          "多米尼克罗索卡内基公共图书馆旧馆",
+          "罗索卡内基图书馆旧馆",
+          "Carnegie Free Library, Roseau",
+          "Carnegie Library of Roseau",
+          "Old Roseau Public Library on Victoria Street"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.38582,
+          15.29522
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records that the new Carnegie library building was completed in April 1906.",
+            "id": "auth:dm-public:roseau-carnegie-former-library-building:w15-dm-roseau-library-dlis-history.html",
+            "license": null,
+            "publisher": "Dominica Library and Information Service",
+            "revision": "Official library service history, old Carnegie building entry Original SHA-256 766c84424b59bd5e7dbddc7d014034588aa3720cb807334e17e4863ccea39974.",
+            "title": "History of the Roseau Public Library",
+            "uri": "https://www.dlis.gov.dm/library-services/roseau-public-library/history.html"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Confirms completion of the donated building, with opening arrangements still pending.",
+            "id": "auth:dm-public:roseau-carnegie-former-library-building:w15-dm-roseau-library-1905-original-letter.pdf",
+            "license": null,
+            "publisher": "Acting Administrator of Dominica, archival correspondence",
+            "revision": "Original letter dated 11 April 1906, preserved in a public archival scan, physical PDF page 13 Original SHA-256 3e6a12a62fb395b9688030d6141bc19446f3630f365daff47b1a9cfa7557dfb2.",
+            "title": "Letter to Andrew Carnegie confirming completion of the Roseau library",
+            "uri": "https://dominicanewsonline.com/news/wp-content/uploads/2025/12/Carnegie-donation-Dominica-Roseau-Public-Library-Carnegie_IIA1a_Roseau_BritishWestIndies.pdf#page=13"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the old library building on Victoria Street as historic heritage damaged by Hurricane Maria.",
+            "id": "auth:dm-public:roseau-carnegie-former-library-building:w15-dm-roseau-library-design-brief.pdf",
+            "license": null,
+            "publisher": "Commonwealth of Dominica",
+            "revision": "2022 public design brief, physical p. 1, Victoria Street site description Original SHA-256 551b9feea3af98223e54af1494583a8ceecc62fc44cb85d6f45b3783a54bc094.",
+            "title": "Architect Competition for Dominica National Library: government concept brief",
+            "uri": "https://dominicanewsonline.com/news/wp-content/uploads/2022/03/Library-Design-Brief.pdf#page=1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Photographs the Carnegie dedication attached to the former library building on Victoria Street.",
+            "id": "auth:dm-public:roseau-carnegie-former-library-building:w15-dm-roseau-library-marker-exterior.html",
+            "license": null,
+            "publisher": "J. Makali Bruton / Historical Marker Database",
+            "revision": "Public photographic record 94399, 2016 nameplate and 2019 condition Original SHA-256 2afefcfd2fbefd1bbba702437ad0247493bb05e62d467f9e8fdbae5b3d8905d8.",
+            "title": "Carnegie Library of Roseau exterior marker photographs",
+            "uri": "https://www.hmdb.org/m.asp?m=94399"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the Old Roseau Public Library on Victoria Street as a site discussed for preservation.",
+            "id": "auth:dm-public:roseau-carnegie-former-library-building:w15-dm-roseau-library-2026-preservation.html",
+            "license": null,
+            "publisher": "DOM767, July 2026 preservation statement coverage",
+            "revision": "9 July 2026 local report on public preservation advocacy Original SHA-256 821466c526e4a20d4c1ea27b66a88f0dbe46873441668293432c8c8701ce3b5b.",
+            "title": "Call to preserve historic buildings in Roseau",
+            "uri": "https://www.dom767.com/news/anita-bully-urges-government-to-restore-historic-buildings-in-roseau/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the named Victoria Street footprint from which the whole-building representative point is calculated.",
+            "id": "auth:dm-public:roseau-carnegie-former-library-building:w15-dm-roseau-library-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 361451975 v3, full nodes Original SHA-256 89032e20cfb6b792a1525071e6b9a605b4971acff32b2118adf74717bf8920a5.",
+            "title": "Former Roseau Public Library building outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/361451975/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the map object, name and outline separate from the relocated institution.",
+            "id": "auth:dm-public:roseau-carnegie-former-library-building:w15-dm-roseau-library-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 361451975 v3 Original SHA-256 17c5aaf6aa8cdae42049b4f3677172855aa6634be2049db82a69136937aa683d.",
+            "title": "Pinned Carnegie library building footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/361451975/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:dm-public:roseau-carnegie-former-library-building:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.dlis.gov.dm/library-services/roseau-public-library/history.html",
+        "title": "Former Carnegie Public Library, Roseau",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w15-dm-roseau-library-dlis-history.html",
+          "sha256": "766c84424b59bd5e7dbddc7d014034588aa3720cb807334e17e4863ccea39974",
+          "uri": "https://www.dlis.gov.dm/library-services/roseau-public-library/history.html"
+        },
+        {
+          "filename": "w15-dm-roseau-library-1905-original-letter.pdf",
+          "sha256": "3e6a12a62fb395b9688030d6141bc19446f3630f365daff47b1a9cfa7557dfb2",
+          "uri": "https://dominicanewsonline.com/news/wp-content/uploads/2025/12/Carnegie-donation-Dominica-Roseau-Public-Library-Carnegie_IIA1a_Roseau_BritishWestIndies.pdf#page=13"
+        },
+        {
+          "filename": "w15-dm-roseau-library-design-brief.pdf",
+          "sha256": "551b9feea3af98223e54af1494583a8ceecc62fc44cb85d6f45b3783a54bc094",
+          "uri": "https://dominicanewsonline.com/news/wp-content/uploads/2022/03/Library-Design-Brief.pdf#page=1"
+        },
+        {
+          "filename": "w15-dm-roseau-library-marker-exterior.html",
+          "sha256": "2afefcfd2fbefd1bbba702437ad0247493bb05e62d467f9e8fdbae5b3d8905d8",
+          "uri": "https://www.hmdb.org/m.asp?m=94399"
+        },
+        {
+          "filename": "w15-dm-roseau-library-2026-preservation.html",
+          "sha256": "821466c526e4a20d4c1ea27b66a88f0dbe46873441668293432c8c8701ce3b5b",
+          "uri": "https://www.dom767.com/news/anita-bully-urges-government-to-restore-historic-buildings-in-roseau/"
+        },
+        {
+          "filename": "w15-dm-roseau-library-osm-full.xml",
+          "sha256": "89032e20cfb6b792a1525071e6b9a605b4971acff32b2118adf74717bf8920a5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/361451975/full"
+        },
+        {
+          "filename": "w15-dm-roseau-library-osm-v3.xml",
+          "sha256": "17c5aaf6aa8cdae42049b4f3677172855aa6634be2049db82a69136937aa683d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/361451975/3"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point inside the uniquely named public heritage building footprint. The heritage authority and leisure-area legislation identify the same repurposed historic public site.",
+        "point": [
+          -5.35548,
+          36.13971
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/952588383/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the Ministry’s 1773 date, the Gibraltar Heritage Trust’s account of the monument’s conversion, and public designation LN.2008/002 for Crown Property 471 on PDF p1. Rebuilt fixed ODbL outline 952588383 v3 and confirmed the candidate is inside the distinct publicly repurposed King's Bastion, 125.12 m from the nearest indexed Moorish Baths point. No current military facility is represented.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded point inside the uniquely named public heritage building footprint. The heritage authority and leisure-area legislation identify the same repurposed historic public site.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Gibraltar Ministry for Heritage",
+          "Gibraltar Heritage Trust",
+          "Government of Gibraltar",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Gibraltar’s heritage ministry identifies the King’s Bastion as a historic 1773 structure on the former waterfront. It was later adapted as a public leisure centre, whose site is designated in Gibraltar’s legislative notice.",
+        "description_zh": "直布罗陀文物部门将国王堡垒记为1773年的历史建筑，位于旧海滨一带。堡垒后来改作公共休闲中心，该场所见于直布罗陀政府公告。",
+        "details": "直布罗陀文物部门将国王堡垒记为1773年的历史建筑，位于旧海滨一带。堡垒后来改作公共休闲中心，该场所见于直布罗陀政府公告。",
+        "geography": {
+          "authority_id": "supplement:auth:gi-public:line-wall-historic-kings-bastion",
+          "countries": [
+            "GI"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Distinguishes and dates the historic King’s Bastion to 1773.",
+            "id": "auth:gi-public:line-wall-historic-kings-bastion:gi-kings-bastion-ministry-history.html",
+            "license": null,
+            "publisher": "Gibraltar Ministry for Heritage",
+            "revision": "Heritage authority description naming King's Bastion Original SHA-256 2621370708784d6c9ceca09d36af93529aa0589c933cf7e05ae23878feb5bb51.",
+            "title": "King Street / Callejón de la Paloma",
+            "uri": "https://www.ministryforheritage.gi/heritage-and-antiquities/king-street-callejon-de-la-paloma-1648"
+          }
+        },
+        "id": "auth:gi-public:line-wall-historic-kings-bastion",
+        "location_precision": null,
+        "names": [
+          "Historic King’s Bastion, Gibraltar",
+          "直布罗陀国王堡垒旧址",
+          "国王堡垒历史建筑",
+          "King's Bastion",
+          "King’s Bastion Leisure Centre",
+          "Baluarte del Rey"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.35548,
+          36.13971
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Distinguishes and dates the historic King’s Bastion to 1773.",
+            "id": "auth:gi-public:line-wall-historic-kings-bastion:gi-kings-bastion-ministry-history.html",
+            "license": null,
+            "publisher": "Gibraltar Ministry for Heritage",
+            "revision": "Heritage authority description naming King's Bastion Original SHA-256 2621370708784d6c9ceca09d36af93529aa0589c933cf7e05ae23878feb5bb51.",
+            "title": "King Street / Callejón de la Paloma",
+            "uri": "https://www.ministryforheritage.gi/heritage-and-antiquities/king-street-callejon-de-la-paloma-1648"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the preserved historic site and its new public leisure use.",
+            "id": "auth:gi-public:line-wall-historic-kings-bastion:gi-kings-bastion-trust.html",
+            "license": null,
+            "publisher": "Gibraltar Heritage Trust",
+            "revision": "Heritage Trust whole building case Original SHA-256 77dddfb4c364c2d5cd1cd8a78489c1328ae70296d0e94df768489d5629261394.",
+            "title": "King’s Bastion",
+            "uri": "https://gibraltarheritagetrust.org.gi/explore/places-to-visit/kings-bastion"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Establishes the designation of the historic site’s public leisure use.",
+            "id": "auth:gi-public:line-wall-historic-kings-bastion:gi-kings-bastion-public-law.pdf",
+            "license": null,
+            "publisher": "Government of Gibraltar",
+            "revision": "2008 notice, current published PDF Original SHA-256 421168de4a811908cb3c930a759f9e0218cfd30750ef65ef2f877ba92f9e0b2d.",
+            "title": "Designation of Leisure Area (Kings Bastion Leisure Centre) Notice",
+            "uri": "https://www.gibraltarlaws.gov.gi/legislations/designation-of-leisure-area-kings-bastion-leisure-centre-notice-2008-2146/download#page=1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies the separately named historical structure outline for the interior point.",
+            "id": "auth:gi-public:line-wall-historic-kings-bastion:gi-kings-bastion-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 952588383 v3 with complete nodes Original SHA-256 64ccdbfb5432bb00baf96fe55b219a5ca639ebf8ef12ac5d463f24c81486bab4.",
+            "title": "King's Bastion public heritage building footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/952588383/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the distinct named historic public site.",
+            "id": "auth:gi-public:line-wall-historic-kings-bastion:gi-kings-bastion-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 952588383 v3 Original SHA-256 5c85d4f566055028f420f30dfdc936a68ee73a99d84174ca0152a32e3da3d131.",
+            "title": "King's Bastion fixed historic footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/952588383/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:gi-public:line-wall-historic-kings-bastion:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.ministryforheritage.gi/heritage-and-antiquities/king-street-callejon-de-la-paloma-1648",
+        "title": "Historic King’s Bastion, Gibraltar",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gi-kings-bastion-ministry-history.html",
+          "sha256": "2621370708784d6c9ceca09d36af93529aa0589c933cf7e05ae23878feb5bb51",
+          "uri": "https://www.ministryforheritage.gi/heritage-and-antiquities/king-street-callejon-de-la-paloma-1648"
+        },
+        {
+          "filename": "gi-kings-bastion-trust.html",
+          "sha256": "77dddfb4c364c2d5cd1cd8a78489c1328ae70296d0e94df768489d5629261394",
+          "uri": "https://gibraltarheritagetrust.org.gi/explore/places-to-visit/kings-bastion"
+        },
+        {
+          "filename": "gi-kings-bastion-public-law.pdf",
+          "sha256": "421168de4a811908cb3c930a759f9e0218cfd30750ef65ef2f877ba92f9e0b2d",
+          "uri": "https://www.gibraltarlaws.gov.gi/legislations/designation-of-leisure-area-kings-bastion-leisure-centre-notice-2008-2146/download#page=1"
+        },
+        {
+          "filename": "gi-kings-bastion-osm-full.xml",
+          "sha256": "64ccdbfb5432bb00baf96fe55b219a5ca639ebf8ef12ac5d463f24c81486bab4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/952588383/full"
+        },
+        {
+          "filename": "gi-kings-bastion-osm-v3.xml",
+          "sha256": "5c85d4f566055028f420f30dfdc936a68ee73a99d84174ca0152a32e3da3d131",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/952588383/3"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point inside the mapped public heritage site outline. The authority’s public grid reference for the farmstead agrees with the rounded whole-site point.",
+        "point": [
+          -4.5663,
+          54.1574
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1145362174/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked Manx National Heritage’s public profile, 2021 access guide p1 and physical site reference SC 3252 7656. Independently transformed the grid reference and verified it and the candidate both fall within named ODbL whole-site outline 1145362174 v2 at a separation of 8.86 m. The point is the combined historic farmstead and not a feature-level reading.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded point inside the mapped public heritage site outline. The authority’s public grid reference for the farmstead agrees with the rounded whole-site point.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Manx National Heritage",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Manx National Heritage documents an Iron Age roundhouse and two Norse-style longhouses in the publicly interpreted farmstead at The Braaid. The point represents the combined historic farmstead.",
+        "description_zh": "马恩岛国家遗产机构记载，布拉伊德历史农庄遗存包含一座铁器时代的圆形房屋和两座诺斯式长屋。代表点对应公开展示的整体农庄。",
+        "details": "马恩岛国家遗产机构记载，布拉伊德历史农庄遗存包含一座铁器时代的圆形房屋和两座诺斯式长屋。代表点对应公开展示的整体农庄。",
+        "geography": {
+          "authority_id": "supplement:auth:im-public:the-braaid-historic-farmstead",
+          "countries": [
+            "IM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the deserted farmstead and its separate surviving structures.",
+            "id": "auth:im-public:the-braaid-historic-farmstead:im-braaid-manx-heritage.html",
+            "license": null,
+            "publisher": "Manx National Heritage",
+            "revision": "Public monument profile Original SHA-256 a35f078028bcc81b5c45560afd26bb36dce4d32f022ba9c841eddd9b143b4fa9.",
+            "title": "The Braaid",
+            "uri": "https://manxnationalheritage.im/our-sites/the-braaid-2/"
+          }
+        },
+        "id": "auth:im-public:the-braaid-historic-farmstead",
+        "location_precision": null,
+        "names": [
+          "The Braaid Historic Farmstead, Marown",
+          "马恩岛布拉伊德历史农庄",
+          "布拉伊德铁器时代与诺斯人农庄",
+          "The Braaid",
+          "Braaid settlement",
+          "The Braaid archaeological farmstead"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -4.5663,
+          54.1574
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the deserted farmstead and its separate surviving structures.",
+            "id": "auth:im-public:the-braaid-historic-farmstead:im-braaid-manx-heritage.html",
+            "license": null,
+            "publisher": "Manx National Heritage",
+            "revision": "Public monument profile Original SHA-256 a35f078028bcc81b5c45560afd26bb36dce4d32f022ba9c841eddd9b143b4fa9.",
+            "title": "The Braaid",
+            "uri": "https://manxnationalheritage.im/our-sites/the-braaid-2/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Names the Iron Age and Norse farmstead and provides its public grid reference.",
+            "id": "auth:im-public:the-braaid-historic-farmstead:im-braaid-manx-guide.pdf",
+            "license": null,
+            "publisher": "Manx National Heritage",
+            "revision": "2021 authority guide, physical page 1, precise public site reference Original SHA-256 497088f443669454c0f6071ef981d63673ab31ab43c2ac5986991584f6ff2617.",
+            "title": "Access Guide to the Braaid",
+            "uri": "https://manxnationalheritage.im/wp-content/uploads/2021/07/The-Braaid-Access-Guide-2021.pdf#page=1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the named overall site outline for the rounded representative point.",
+            "id": "auth:im-public:the-braaid-historic-farmstead:im-braaid-odbl-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 1145362174 v2 with complete exterior Original SHA-256 86538823d4f5a9293c6c1119b676cd91ce9eecc30c659fe77e7cf3b953b1d0fc.",
+            "title": "The Braaid mapped public historic compound",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1145362174/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the publicly mapped farmstead identity and boundaries.",
+            "id": "auth:im-public:the-braaid-historic-farmstead:im-braaid-odbl-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 1145362174 v2 Original SHA-256 4f55ebdba89f2ddaf609ab0d68563cf9738265fad42951f66b79c95aea16c4d1.",
+            "title": "The Braaid fixed overall outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1145362174/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:im-public:the-braaid-historic-farmstead:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://manxnationalheritage.im/our-sites/the-braaid-2/",
+        "title": "The Braaid Historic Farmstead, Marown",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "im-braaid-manx-heritage.html",
+          "sha256": "a35f078028bcc81b5c45560afd26bb36dce4d32f022ba9c841eddd9b143b4fa9",
+          "uri": "https://manxnationalheritage.im/our-sites/the-braaid-2/"
+        },
+        {
+          "filename": "im-braaid-manx-guide.pdf",
+          "sha256": "497088f443669454c0f6071ef981d63673ab31ab43c2ac5986991584f6ff2617",
+          "uri": "https://manxnationalheritage.im/wp-content/uploads/2021/07/The-Braaid-Access-Guide-2021.pdf#page=1"
+        },
+        {
+          "filename": "im-braaid-odbl-full.xml",
+          "sha256": "86538823d4f5a9293c6c1119b676cd91ce9eecc30c659fe77e7cf3b953b1d0fc",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1145362174/full"
+        },
+        {
+          "filename": "im-braaid-odbl-v2.xml",
+          "sha256": "4f55ebdba89f2ddaf609ab0d68563cf9738265fad42951f66b79c95aea16c4d1",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1145362174/2"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Round the fixed listed-address marker, cross-checking the Government of Jersey listed property map and the combined museum outline. The point identifies the historic house by its specific registered street number.",
+        "point": [
+          -2.10694,
+          49.18254
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2179584640/5",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked Jersey government’s historic entry HE0396 and Jersey Heritage’s Victorian House interpretation, confirming the house at 9 Pier Road and the new museum addition as distinct scopes. Compared the entry-specific embedded map point with the fixed ODbL address node 2179584640 v5; they are 3.92 m apart and inside the combined municipal museum estate. The registered public historic house is the record scope.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Round the fixed listed-address marker, cross-checking the Government of Jersey listed property map and the combined museum outline. The point identifies the historic house by its specific registered street number.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Jersey",
+          "Jersey Heritage",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Government of Jersey heritage entry HE0396 identifies the early nineteenth-century merchant’s house at 9 Pier Road and its later use as Jersey’s first museum. Jersey Heritage interprets the house as part of its museum precinct.",
+        "description_zh": "泽西政府文保名录HE0396登记了码头路9号的19世纪初商人宅邸，并记载这里后来成为泽西第一座对公众开放的博物馆。泽西遗产机构将这座旧宅作为博物馆场馆的一部分展示。",
+        "details": "泽西政府文保名录HE0396登记了码头路9号的19世纪初商人宅邸，并记载这里后来成为泽西第一座对公众开放的博物馆。泽西遗产机构将这座旧宅作为博物馆场馆的一部分展示。",
+        "geography": {
+          "authority_id": "supplement:auth:je-public:st-helier-pier-road-nine-historic-merchant-museum",
+          "countries": [
+            "JE"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historic merchant’s house and its museum use at the exact registered street address.",
+            "id": "auth:je-public:st-helier-pier-road-nine-historic-merchant-museum:je-merchant-house-register.html",
+            "license": null,
+            "publisher": "Government of Jersey",
+            "revision": "Historic Environment Record HE0396 and embedded location map Original SHA-256 ef8ce8ff54fbedaec24a82f97509558fa660c0228386cb956c9372dc4532aaed.",
+            "title": "Listed Building Grade 1, 9 Pier Road, St Helier",
+            "uri": "https://www.gov.je/citizen/Planning/Pages/HistoricEnvironmentDetail.aspx?r=HE0396&s=3"
+          }
+        },
+        "id": "auth:je-public:st-helier-pier-road-nine-historic-merchant-museum",
+        "location_precision": null,
+        "names": [
+          "Historic Merchant’s House and Early Museum, 9 Pier Road, Jersey",
+          "泽西圣赫利尔码头路9号历史商人宅邸",
+          "泽西博物馆旧商人宅",
+          "No. 9 Pier Road, St Helier",
+          "Merchant’s House, Jersey Museum",
+          "Jersey Museum Victorian House"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.10694,
+          49.18254
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historic merchant’s house and its museum use at the exact registered street address.",
+            "id": "auth:je-public:st-helier-pier-road-nine-historic-merchant-museum:je-merchant-house-register.html",
+            "license": null,
+            "publisher": "Government of Jersey",
+            "revision": "Historic Environment Record HE0396 and embedded location map Original SHA-256 ef8ce8ff54fbedaec24a82f97509558fa660c0228386cb956c9372dc4532aaed.",
+            "title": "Listed Building Grade 1, 9 Pier Road, St Helier",
+            "uri": "https://www.gov.je/citizen/Planning/Pages/HistoricEnvironmentDetail.aspx?r=HE0396&s=3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the historic merchant’s house now interpreted within Jersey Museum.",
+            "id": "auth:je-public:st-helier-pier-road-nine-historic-merchant-museum:je-merchant-house-walk.html",
+            "license": null,
+            "publisher": "Jersey Heritage",
+            "revision": "Holder’s public interpretation of the listed historic house Original SHA-256 8d86175017eea4dd6a9c4b1bbbcab5cb4a8e0921b86a4b96d7d510aabeb7771b.",
+            "title": "The Yard Walk: 9 Pier Road",
+            "uri": "https://www.jerseyheritage.org/visit/walks/the-yard-walk/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the mapped location for the specifically listed street address.",
+            "id": "auth:je-public:st-helier-pier-road-nine-historic-merchant-museum:je-pier-road-9-osm-v5.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Node 2179584640 v5 Original SHA-256 82ae8fd21d6ef124834a2d58a3fd5d4d5f13d0fdbcf6c25e958f456b9215779b.",
+            "title": "Pier Road 9 fixed address reference",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2179584640/5"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the combined museum site used only to verify the location of the numbered historic house.",
+            "id": "auth:je-public:st-helier-pier-road-nine-historic-merchant-museum:je-jersey-museum-osm-v11.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 207708344 v11 Original SHA-256 f006880258080fcd3cf6afd301f6df8ba0fd1779a0101f033bc9f21e11b4d162.",
+            "title": "Jersey Museum overall estate fixed map outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/207708344/11"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:je-public:st-helier-pier-road-nine-historic-merchant-museum:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.gov.je/citizen/Planning/Pages/HistoricEnvironmentDetail.aspx?r=HE0396&s=3",
+        "title": "Historic Merchant’s House and Early Museum, 9 Pier Road, Jersey",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "je-merchant-house-register.html",
+          "sha256": "ef8ce8ff54fbedaec24a82f97509558fa660c0228386cb956c9372dc4532aaed",
+          "uri": "https://www.gov.je/citizen/Planning/Pages/HistoricEnvironmentDetail.aspx?r=HE0396&s=3"
+        },
+        {
+          "filename": "je-merchant-house-walk.html",
+          "sha256": "8d86175017eea4dd6a9c4b1bbbcab5cb4a8e0921b86a4b96d7d510aabeb7771b",
+          "uri": "https://www.jerseyheritage.org/visit/walks/the-yard-walk/"
+        },
+        {
+          "filename": "je-pier-road-9-osm-v5.xml",
+          "sha256": "82ae8fd21d6ef124834a2d58a3fd5d4d5f13d0fdbcf6c25e958f456b9215779b",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2179584640/5"
+        },
+        {
+          "filename": "je-jersey-museum-osm-v11.xml",
+          "sha256": "f006880258080fcd3cf6afd301f6df8ba0fd1779a0101f033bc9f21e11b4d162",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/207708344/11"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Select an interior four-decimal representative point from the fixed named caravanserai exterior. The coordinate represents the historic building at site scale.",
+        "point": [
+          75.2887,
+          40.8232
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/353624535/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the state classifier page 77 and the community heritage account for the same Tash-Rabat complex. Used only the fixed public caravanserai footprint for the interior marker and checked existing surrounding records.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Select an interior four-decimal representative point from the fixed named caravanserai exterior. The coordinate represents the historic building at site scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Statistical Committee of the Kyrgyz Republic",
+          "V. A. Kolchenko",
+          "Kyrgyz Community Based Tourism Association",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Tash Rabat is a medieval stone complex associated with caravan travel in the At-Bashy district. Kyrgyzstan’s state register names it as a historic and cultural complex, and the building is documented as a caravanserai.",
+        "description_zh": "塔什拉巴特是阿特巴什地区一处与商旅往来有关的中世纪石构建筑群。吉尔吉斯斯坦国家名录将其登记为历史文化建筑群，公开资料记载其商队驿站用途。",
+        "details": "塔什拉巴特是阿特巴什地区一处与商旅往来有关的中世纪石构建筑群。吉尔吉斯斯坦国家名录将其登记为历史文化建筑群，公开资料记载其商队驿站用途。",
+        "geography": {
+          "authority_id": "supplement:auth:kg-public:at-bashy-tash-rabat-historic-caravanserai",
+          "countries": [
+            "KG"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The state register identifies the historical-cultural object in Kara-Suu, At-Bashy district.",
+            "id": "auth:kg-public:at-bashy-tash-rabat-historic-caravanserai:kg-tash-rabat-official-state-registrar.pdf",
+            "license": null,
+            "publisher": "National Statistical Committee of the Kyrgyz Republic",
+            "revision": "Official GK 003-2025 edition, physical p. 77; code 41704 220 825 00 94 01 Original SHA-256 0eed58e31467607a61b2a9b11caaed25c346afbc5f4feaae34343e6340ea2a31.",
+            "title": "State classification of territorial objects: Tash-Rabat historical-cultural complex",
+            "uri": "https://www.stat.gov.kg/media/files/8aade110-761f-4fc1-b7ed-8bc9232ac8b8.pdf#page=77"
+          }
+        },
+        "id": "auth:kg-public:at-bashy-tash-rabat-historic-caravanserai",
+        "location_precision": null,
+        "names": [
+          "Tash Rabat Historic Caravanserai, Naryn",
+          "吉尔吉斯斯坦塔什拉巴特古商站",
+          "Tash-Rabat",
+          "Таш-Рабат",
+          "Tash Rabat Caravanserai"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          75.2887,
+          40.8232
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The state register identifies the historical-cultural object in Kara-Suu, At-Bashy district.",
+            "id": "auth:kg-public:at-bashy-tash-rabat-historic-caravanserai:kg-tash-rabat-official-state-registrar.pdf",
+            "license": null,
+            "publisher": "National Statistical Committee of the Kyrgyz Republic",
+            "revision": "Official GK 003-2025 edition, physical p. 77; code 41704 220 825 00 94 01 Original SHA-256 0eed58e31467607a61b2a9b11caaed25c346afbc5f4feaae34343e6340ea2a31.",
+            "title": "State classification of territorial objects: Tash-Rabat historical-cultural complex",
+            "uri": "https://www.stat.gov.kg/media/files/8aade110-761f-4fc1-b7ed-8bc9232ac8b8.pdf#page=77"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Discusses Tash-Rabat as a historic structure documented in the archaeological inventory.",
+            "id": "auth:kg-public:at-bashy-tash-rabat-historic-caravanserai:kg-tash-rabat-academic-review.pdf",
+            "license": null,
+            "publisher": "V. A. Kolchenko",
+            "revision": "Published historical research, physical PDF p. 2 Original SHA-256 667e606006d0c258ebee031255e5d09831b0b922ed23b07b05cae8791859b7a1.",
+            "title": "Исследование, учёт и охрана древностей Кыргызстана в предвоенные годы",
+            "uri": "https://dergipark.org.tr/tr/download/article-file/844397#page=2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the medieval stone site, its caravanserai identity and historic use by travellers.",
+            "id": "auth:kg-public:at-bashy-tash-rabat-historic-caravanserai:kg-tash-rabat-community-tourism.html",
+            "license": null,
+            "publisher": "Kyrgyz Community Based Tourism Association",
+            "revision": "Public community heritage profile of the At-Bashy monument Original SHA-256 451e766d900899dd78a3dc4173190c9ed8bdbc04255c8b8176e0929221d1aaf2.",
+            "title": "Таш-Рабат Каравансарай",
+            "uri": "https://cbtkyrgyzstan.kg/ru/destinations/tash-rabat-karavansaraj/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the named heritage structure outline used to calculate the site-scale representative point.",
+            "id": "auth:kg-public:at-bashy-tash-rabat-historic-caravanserai:kg-tash-rabat-public-exterior-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 353624535 version 9, full geometry Original SHA-256 ba9fa525a6a9accbd3f42d72045571add1e6ac01f3f335701fc38aa30d2adbb1.",
+            "title": "Tash Rabat caravanserai, complete mapped public exterior",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/353624535/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the mapped public structure’s name, location references and ordered geometry.",
+            "id": "auth:kg-public:at-bashy-tash-rabat-historic-caravanserai:kg-tash-rabat-public-exterior-v9.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 353624535 version 9 Original SHA-256 efe27989ca77246b3e5743112df1ff8656a84074da230bccbaa109f487d289d8.",
+            "title": "Tash Rabat caravanserai, fixed outline object",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/353624535/9"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "OpenStreetMap data is attributed to contributors under ODbL 1.0.",
+            "id": "auth:kg-public:at-bashy-tash-rabat-historic-caravanserai:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.stat.gov.kg/media/files/8aade110-761f-4fc1-b7ed-8bc9232ac8b8.pdf#page=77",
+        "title": "Tash Rabat Historic Caravanserai, Naryn",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kg-tash-rabat-official-state-registrar.pdf",
+          "sha256": "0eed58e31467607a61b2a9b11caaed25c346afbc5f4feaae34343e6340ea2a31",
+          "uri": "https://www.stat.gov.kg/media/files/8aade110-761f-4fc1-b7ed-8bc9232ac8b8.pdf#page=77"
+        },
+        {
+          "filename": "kg-tash-rabat-academic-review.pdf",
+          "sha256": "667e606006d0c258ebee031255e5d09831b0b922ed23b07b05cae8791859b7a1",
+          "uri": "https://dergipark.org.tr/tr/download/article-file/844397#page=2"
+        },
+        {
+          "filename": "kg-tash-rabat-community-tourism.html",
+          "sha256": "451e766d900899dd78a3dc4173190c9ed8bdbc04255c8b8176e0929221d1aaf2",
+          "uri": "https://cbtkyrgyzstan.kg/ru/destinations/tash-rabat-karavansaraj/"
+        },
+        {
+          "filename": "kg-tash-rabat-public-exterior-full.xml",
+          "sha256": "ba9fa525a6a9accbd3f42d72045571add1e6ac01f3f335701fc38aa30d2adbb1",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/353624535/full"
+        },
+        {
+          "filename": "kg-tash-rabat-public-exterior-v9.xml",
+          "sha256": "efe27989ca77246b3e5743112df1ff8656a84074da230bccbaa109f487d289d8",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/353624535/9"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Use the rounded centre of the fixed ODbL outline of the museum’s named visitor ticket booth and compare it with the independently published visitor map position. The point represents the public museum as a whole.",
+        "point": [
+          77.05687,
+          42.65804
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/711397915/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the national classifier row 94 02 and its separate 94 01 entry, with the field publication physical pages 1 and 8. Rechecked the named visitor booth marker inside its fixed exterior geometry; it represents the entrance to the public site.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Use the rounded centre of the fixed ODbL outline of the museum’s named visitor ticket booth and compare it with the independently published visitor map position. The point represents the public museum as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Statistical Committee of the Kyrgyz Republic",
+          "Leyla Kaderli and Chynara Alieva, Cedrus",
+          "Archaeology, Ethnography and Ecology Museum of Siberia, Kemerovo State University",
+          "I Love KG visitor guide",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Kyrgyzstan’s national statistical classifier identifies the named open-air rock art museum at Cholpon-Ata. Field researchers establish that the protected and publicly exhibited museum zone comprises part of a larger petroglyph landscape northwest of the town. The representative point uses the public entrance facility.",
+        "description_zh": "吉尔吉斯斯坦国家统计分类名录单列乔尔蓬阿塔露天岩画博物馆。研究人员记录，受保护并对公众开放的博物馆范围是城区西北侧较大岩画分布区的一部分。代表点取自公开入口设施。",
+        "details": "吉尔吉斯斯坦国家统计分类名录单列乔尔蓬阿塔露天岩画博物馆。研究人员记录，受保护并对公众开放的博物馆范围是城区西北侧较大岩画分布区的一部分。代表点取自公开入口设施。",
+        "geography": {
+          "authority_id": "supplement:auth:kg-public:cholpon-ata-open-air-petroglyph-museum",
+          "countries": [
+            "KG"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the open-air petroglyph museum separately from the Issyk-Kul state museum and reserve headquarters.",
+            "id": "auth:kg-public:cholpon-ata-open-air-petroglyph-museum:kg-cholpon-ata-stat-com-heritage-inventory.pdf",
+            "license": null,
+            "publisher": "National Statistical Committee of the Kyrgyz Republic",
+            "revision": "SOATE national classifier, physical PDF p. 85, entry 41702 215 600 01 94 02 Original SHA-256 17d074b873273bc168e96010c6ad65b9f725aa75edf42c1c7c8f0cca89791545.",
+            "title": "СОАТЕ: official territorial classifier, Cholpon-Ata open-air museum",
+            "uri": "https://stat.gov.kg/stat.files/class.files/%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%20%D0%A1%D0%9E%D0%90%D0%A2%D0%95.pdf#page=85"
+          }
+        },
+        "id": "auth:kg-public:cholpon-ata-open-air-petroglyph-museum",
+        "location_precision": null,
+        "names": [
+          "Cholpon-Ata Open-Air Petroglyph Museum",
+          "乔尔蓬阿塔露天岩画博物馆",
+          "乔尔蓬阿塔岩画保护区",
+          "Музей под открытым небом г. Чолпон-Ата с наскальными рисунками",
+          "Cholpon-Ata rock art open-air museum"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          77.05687,
+          42.65804
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the open-air petroglyph museum separately from the Issyk-Kul state museum and reserve headquarters.",
+            "id": "auth:kg-public:cholpon-ata-open-air-petroglyph-museum:kg-cholpon-ata-stat-com-heritage-inventory.pdf",
+            "license": null,
+            "publisher": "National Statistical Committee of the Kyrgyz Republic",
+            "revision": "SOATE national classifier, physical PDF p. 85, entry 41702 215 600 01 94 02 Original SHA-256 17d074b873273bc168e96010c6ad65b9f725aa75edf42c1c7c8f0cca89791545.",
+            "title": "СОАТЕ: official territorial classifier, Cholpon-Ata open-air museum",
+            "uri": "https://stat.gov.kg/stat.files/class.files/%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%20%D0%A1%D0%9E%D0%90%D0%A2%D0%95.pdf#page=85"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Field study defines the publicly displayed open-air museum within the wider petroglyph distribution and describes its protection in 1993.",
+            "id": "auth:kg-public:cholpon-ata-open-air-petroglyph-museum:kg-cholpon-ata-cedrus-full-paper.pdf",
+            "license": null,
+            "publisher": "Leyla Kaderli and Chynara Alieva, Cedrus",
+            "revision": "Cedrus 10 (2022), pp. 69–93, DOI 10.13113/CEDRUS.202204 Original SHA-256 5bda75872acd8fe2a9f057e64d99f0a4bc945ea3b8498ccb84a52333d6cc4f33.",
+            "title": "An Evaluation of the Detection Study of the Petroglyphs in the Region of Cholpon-Ata, Kyrgyzstan",
+            "uri": "https://dergipark.org.tr/en/download/article-file/2454911"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Summarises field investigation at Cholpon-Ata and establishment of the separately designated open-air museum.",
+            "id": "auth:kg-public:cholpon-ata-open-air-petroglyph-museum:kg-cholpon-ata-kemgu-research-original.html",
+            "license": null,
+            "publisher": "Archaeology, Ethnography and Ecology Museum of Siberia, Kemerovo State University",
+            "revision": "University museum field collection, 1987–1988 investigations archive Original SHA-256 96da39f53f2874ca8e92e4f0e5719782ba73a0f1abd75541be52b903fe7a2abb.",
+            "title": "Петроглифы Чолпон-Аты",
+            "uri": "https://museum.kemsu.ru/kol33.html"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Publishes an independent visitor map location for the museum attraction in the northwestern outskirts.",
+            "id": "auth:kg-public:cholpon-ata-open-air-petroglyph-museum:kg-cholpon-ata-attraction-map-original.html",
+            "license": null,
+            "publisher": "I Love KG visitor guide",
+            "revision": "English visitor listing, embedded public visitor map Original SHA-256 824e377fdb35a1650e3ff7e568f5af9e71990f910fc337954f05e041c46dde49.",
+            "title": "Petroglyph Museum public visitor map",
+            "uri": "https://ilovekg.com/en/culture/petr/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named visitor ticket booth as the representative entrance facility.",
+            "id": "auth:kg-public:cholpon-ata-open-air-petroglyph-museum:kg-cholpon-ata-visitor-booth-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 711397915 v1 Original SHA-256 129cbec9865ae953ad5d02ea15b0b0e3c82b77a292a37ceeb0893ed78af6f3a4.",
+            "title": "Fixed outline of the public museum visitor booth",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/711397915/1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies the named public footprint used for the representative point.",
+            "id": "auth:kg-public:cholpon-ata-open-air-petroglyph-museum:kg-cholpon-ata-visitor-booth-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way and full nodes verified against v1 Original SHA-256 ecb97031467882220f3bd9fb05a26209c306e18bb01245b4d39a4a6a8c9abc28.",
+            "title": "Full node geometry of the museum visitor booth",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/711397915/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Explains the fixed coordinate-source designation and attribution.",
+            "id": "auth:kg-public:cholpon-ata-open-air-petroglyph-museum:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap dataset licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://stat.gov.kg/stat.files/class.files/%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%20%D0%A1%D0%9E%D0%90%D0%A2%D0%95.pdf#page=85",
+        "title": "Cholpon-Ata Open-Air Petroglyph Museum",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kg-cholpon-ata-stat-com-heritage-inventory.pdf",
+          "sha256": "17d074b873273bc168e96010c6ad65b9f725aa75edf42c1c7c8f0cca89791545",
+          "uri": "https://stat.gov.kg/stat.files/class.files/%D0%9A%D0%BE%D0%BF%D0%B8%D1%8F%20%D0%BA%D0%BB%D0%B0%D1%81%D1%81%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%82%D0%BE%D1%80%20%D0%A1%D0%9E%D0%90%D0%A2%D0%95.pdf#page=85"
+        },
+        {
+          "filename": "kg-cholpon-ata-cedrus-full-paper.pdf",
+          "sha256": "5bda75872acd8fe2a9f057e64d99f0a4bc945ea3b8498ccb84a52333d6cc4f33",
+          "uri": "https://dergipark.org.tr/en/download/article-file/2454911"
+        },
+        {
+          "filename": "kg-cholpon-ata-kemgu-research-original.html",
+          "sha256": "96da39f53f2874ca8e92e4f0e5719782ba73a0f1abd75541be52b903fe7a2abb",
+          "uri": "https://museum.kemsu.ru/kol33.html"
+        },
+        {
+          "filename": "kg-cholpon-ata-attraction-map-original.html",
+          "sha256": "824e377fdb35a1650e3ff7e568f5af9e71990f910fc337954f05e041c46dde49",
+          "uri": "https://ilovekg.com/en/culture/petr/"
+        },
+        {
+          "filename": "kg-cholpon-ata-visitor-booth-v1.xml",
+          "sha256": "129cbec9865ae953ad5d02ea15b0b0e3c82b77a292a37ceeb0893ed78af6f3a4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/711397915/1"
+        },
+        {
+          "filename": "kg-cholpon-ata-visitor-booth-full.xml",
+          "sha256": "ecb97031467882220f3bd9fb05a26209c306e18bb01245b4d39a4a6a8c9abc28",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/711397915/full"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Round the named public place-of-worship map marker to thousandths of a degree. The Korean location index independently separates this Inner Chilbo temple from a different site with a similar name.",
+        "point": [
+          129.597,
+          41.054
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2450567404/2",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the State Party’s Inner Chilbo nomination and UNESCO MAB’s founding date against the Korean government Bochon-ri location entry. Recomputed the thousandth-degree value from fixed ODbL node 2450567404 v2, independently within 20.43 m of the matching GeoNames public Kaesim-sa item. The public compound is separate from the broad mountain sites and no ancillary structures or current facilities are mapped.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Round the named public place-of-worship map marker to thousandths of a degree. The Korean location index independently separates this Inner Chilbo temple from a different site with a similar name.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Permanent Delegation of the Democratic People’s Republic of Korea to UNESCO",
+          "UNESCO Man and the Biosphere Programme",
+          "Ministry of Unification, Republic of Korea / Korea Tourism Organization",
+          "Ministry of Culture, Sports and Tourism, Republic of Korea",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The DPR Korea World Heritage Tentative List submission documents Kaesim Temple in Inner Chilbo as a ninth-century foundation. The biosphere reserve profile records 826 for the historic temple. The point represents the named temple compound.",
+        "description_zh": "朝鲜提交的世界遗产预备名录资料将内七宝的开心寺记为始建于9世纪的寺院。七宝山生物圈保护区资料载始建于826年。代表点对应具名寺院范围。",
+        "details": "朝鲜提交的世界遗产预备名录资料将内七宝的开心寺记为始建于9世纪的寺院。七宝山生物圈保护区资料载始建于826年。代表点对应具名寺院范围。",
+        "geography": {
+          "authority_id": "supplement:auth:kp-public:chilbo-kaesim-historic-temple",
+          "countries": [
+            "KP"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies Kaesim Temple in Inner Chilbo and dates the original foundation to the ninth century.",
+            "id": "auth:kp-public:chilbo-kaesim-historic-temple:kp-kaesim-chilbo-state-submission-exa.txt",
+            "license": null,
+            "publisher": "Permanent Delegation of the Democratic People’s Republic of Korea to UNESCO",
+            "revision": "Submission 6960, 6 February 2026, cached source text snapshot SHA-256 2945d26ab223b0bceda1261e68670028558ab3a4afe28d316c787393efa70377.",
+            "title": "Mt. Chilbo Tentative List submission: Kaesim Temple",
+            "uri": "https://whc.unesco.org/en/tentativelists/6960/"
+          }
+        },
+        "id": "auth:kp-public:chilbo-kaesim-historic-temple",
+        "location_precision": null,
+        "names": [
+          "Kaesim Historic Temple, Inner Chilbo",
+          "朝鲜七宝山开心寺",
+          "七宝山開心寺",
+          "明川开心寺",
+          "개심사",
+          "Kaesim-sa",
+          "Gaesimsa",
+          "Kaesim Temple, Mount Chilbo"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          129.597,
+          41.054
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies Kaesim Temple in Inner Chilbo and dates the original foundation to the ninth century.",
+            "id": "auth:kp-public:chilbo-kaesim-historic-temple:kp-kaesim-chilbo-state-submission-exa.txt",
+            "license": null,
+            "publisher": "Permanent Delegation of the Democratic People’s Republic of Korea to UNESCO",
+            "revision": "Submission 6960, 6 February 2026, cached source text snapshot SHA-256 2945d26ab223b0bceda1261e68670028558ab3a4afe28d316c787393efa70377.",
+            "title": "Mt. Chilbo Tentative List submission: Kaesim Temple",
+            "uri": "https://whc.unesco.org/en/tentativelists/6960/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Names Kaesim Temple among the mountain’s cultural heritage and gives 826 for the original foundation.",
+            "id": "auth:kp-public:chilbo-kaesim-historic-temple:kp-kaesim-unesco-biosphere-exa.txt",
+            "license": null,
+            "publisher": "UNESCO Man and the Biosphere Programme",
+            "revision": "Mount Chilbo, official MAB listing, cached source text snapshot SHA-256 87eb3115be0e1e6637ffaee5867136dede461d70c5b55ef48070426e00f5784e.",
+            "title": "Mount Chilbo Biosphere Reserve profile",
+            "uri": "https://www.unesco.org/en/mab/mount-chilbo"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Names the Inner Chilbo compound and separates it from other similarly named places.",
+            "id": "auth:kp-public:chilbo-kaesim-historic-temple:kp-kaesim-ministry-korean.html",
+            "license": null,
+            "publisher": "Ministry of Unification, Republic of Korea / Korea Tourism Organization",
+            "revision": "Official compiled regional location index citing 북한관광자원 (2004) Original SHA-256 a8bf3d29f57d1a10fb649d94b7db8b29d97afa5c5eac155a4dc8f0f4ed275823.",
+            "title": "북한지도: 개심사",
+            "uri": "https://nkinfo.unikorea.go.kr/nkp/search/search.do?query=%EA%B0%9C%EC%8B%AC%EC%82%AC"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies Gaesimsa Temple as an historic landscape landmark depicted on the nineteenth-century folding screen.",
+            "id": "auth:kp-public:chilbo-kaesim-historic-temple:kp-kaesim-cultural-folding-screen.html",
+            "license": null,
+            "publisher": "Ministry of Culture, Sports and Tourism, Republic of Korea",
+            "revision": "Cultural exhibition account of the historic Chilbosan folding screen Original SHA-256 d313d61c7c7970b21197d98bd09636314b9781cda26c5ec96afa7f382bba4411.",
+            "title": "Into the Seven Jeweled Mountain",
+            "uri": "https://www.mcst.go.kr/english/policy/kocis/newsView.jsp?pSeq=213"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named place of worship, with Korean, English and Chinese names.",
+            "id": "auth:kp-public:chilbo-kaesim-historic-temple:kp-kaesim-temple-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Node 2450567404 v2 Original SHA-256 73a6f9cd1690ef17cee3d8f283528c298e9c715362c713557f52a2c5b19ee809.",
+            "title": "Named Kaesim Temple public map reference",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2450567404/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:kp-public:chilbo-kaesim-historic-temple:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6960/",
+        "title": "Kaesim Historic Temple, Inner Chilbo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kp-kaesim-chilbo-state-submission-exa.txt",
+          "sha256": "2945d26ab223b0bceda1261e68670028558ab3a4afe28d316c787393efa70377",
+          "uri": "https://whc.unesco.org/en/tentativelists/6960/"
+        },
+        {
+          "filename": "kp-kaesim-unesco-biosphere-exa.txt",
+          "sha256": "87eb3115be0e1e6637ffaee5867136dede461d70c5b55ef48070426e00f5784e",
+          "uri": "https://www.unesco.org/en/mab/mount-chilbo"
+        },
+        {
+          "filename": "kp-kaesim-ministry-korean.html",
+          "sha256": "a8bf3d29f57d1a10fb649d94b7db8b29d97afa5c5eac155a4dc8f0f4ed275823",
+          "uri": "https://nkinfo.unikorea.go.kr/nkp/search/search.do?query=%EA%B0%9C%EC%8B%AC%EC%82%AC"
+        },
+        {
+          "filename": "kp-kaesim-cultural-folding-screen.html",
+          "sha256": "d313d61c7c7970b21197d98bd09636314b9781cda26c5ec96afa7f382bba4411",
+          "uri": "https://www.mcst.go.kr/english/policy/kocis/newsView.jsp?pSeq=213"
+        },
+        {
+          "filename": "kp-kaesim-temple-v2.xml",
+          "sha256": "73a6f9cd1690ef17cee3d8f283528c298e9c715362c713557f52a2c5b19ee809",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2450567404/2"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Town-scale representative point derived from the fixed Djewol settlement node and placed on the nearby mapped public street corridor at a coarse grid point. It represents the riverside settlement named by ICESCO and the field survey.",
+        "point": [
+          -13.374,
+          16.062
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/3650230301/13",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Reviewed the Mauritanian heritage scope and checked the point near a public street inside the town, approximately 85 m from the fixed municipality marker.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Town-scale representative point derived from the fixed Djewol settlement node and placed on the nearby mapped public street corridor at a coarse grid point. It represents the riverside settlement named by ICESCO and the field survey.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "ICESCO",
+          "Mauritanian Ministry of Rural Development / CNRADA, preserved by EU Joint Research Centre",
+          "Agence Mauritanienne d’Information",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "ICESCO documents the historic town of Djéol on its Islamic World Heritage List. Mauritanian field research identifies the heritage town as the settlement of Djéwol near the Senegal River, southeast of Kaédi.",
+        "description_zh": "伊斯兰世界教育、科学及文化组织将杰奥勒历史城镇列入伊斯兰世界遗产名录。毛里塔尼亚实地调查把它定位为卡埃迪东南、塞内加尔河畔的杰沃勒聚落。",
+        "details": "伊斯兰世界教育、科学及文化组织将杰奥勒历史城镇列入伊斯兰世界遗产名录。毛里塔尼亚实地调查把它定位为卡埃迪东南、塞内加尔河畔的杰沃勒聚落。",
+        "geography": {
+          "authority_id": "supplement:auth:mr-public:djeol-historic-riverside-town",
+          "countries": [
+            "MR"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies historic Djéol as a town included on the Islamic World Heritage List.",
+            "id": "auth:mr-public:djeol-historic-riverside-town:w14-mr-djeol-icesco-site.html",
+            "license": null,
+            "publisher": "ICESCO",
+            "revision": "20 March 2023 institutional publication, heritage site named in the official report Original SHA-256 822714bc06f5cb19af415c721be5b9c15eec458884320c77deac9a8380c194f4.",
+            "title": "ICESCO participates in the Djéol Cultural Festival",
+            "uri": "https://icesco.org/fr/2023/03/20/licesco-prend-part-en-mauritanie-au-festival-de-djeol/"
+          }
+        },
+        "id": "auth:mr-public:djeol-historic-riverside-town",
+        "location_precision": null,
+        "names": [
+          "Djéol Historic Town, Gorgol",
+          "毛里塔尼亚戈尔戈勒杰奥勒历史城镇",
+          "Djéol",
+          "Djewol",
+          "Djowol",
+          "جول"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -13.374,
+          16.062
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies historic Djéol as a town included on the Islamic World Heritage List.",
+            "id": "auth:mr-public:djeol-historic-riverside-town:w14-mr-djeol-icesco-site.html",
+            "license": null,
+            "publisher": "ICESCO",
+            "revision": "20 March 2023 institutional publication, heritage site named in the official report Original SHA-256 822714bc06f5cb19af415c721be5b9c15eec458884320c77deac9a8380c194f4.",
+            "title": "ICESCO participates in the Djéol Cultural Festival",
+            "uri": "https://icesco.org/fr/2023/03/20/licesco-prend-part-en-mauritanie-au-festival-de-djeol/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Locates the old settlement of Djéwol as the chief town of the modern commune southeast of Kaédi.",
+            "id": "auth:mr-public:djeol-historic-riverside-town:w14-mr-djeol-jrc-regional-survey.pdf",
+            "license": null,
+            "publisher": "Mauritanian Ministry of Rural Development / CNRADA, preserved by EU Joint Research Centre",
+            "revision": "April 2021 original field report, printed and physical PDF page 14, section 3.1 and map Original SHA-256 de8f1bc56e58c1c265aa7246ae460d95d780474b22af852c3b5295fe6e4d95eb.",
+            "title": "Diagnostic participatif des systèmes de production dans la vallée du fleuve Sénégal: sites de Mauritanie",
+            "uri": "https://aquaknow.jrc.ec.europa.eu/sites/default/files/Rapport%20Diagnostic%20rive%20droite%20%20Mauritanie.pdf#page=14"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Names the present riverside town as the historic settlement and places it southeast of Kaédi.",
+            "id": "auth:mr-public:djeol-historic-riverside-town:w14-mr-djeol-ami-history.html",
+            "license": null,
+            "publisher": "Agence Mauritanienne d’Information",
+            "revision": "March 2023 state news archive, historical and geographic profile Original SHA-256 65ec71192607d306308e0ffc8f36f0995bb10145c36fd42a9510ac0d0ea50166.",
+            "title": "Djéol: géographie, société et histoire",
+            "uri": "https://ami.mr/fr/archives/218367"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the multilingual town name and map reference point for the settlement of Djewol.",
+            "id": "auth:mr-public:djeol-historic-riverside-town:w14-mr-djeol-osm-town-v13.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 3650230301 v13 Original SHA-256 4f193ccba9df4386ad6be6217f57cf8dea57eb4fc53acab2beefc621420e40fd.",
+            "title": "Named Djewol settlement representative point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/3650230301/13"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the nearby mapped street context for the town-scale grid point.",
+            "id": "auth:mr-public:djeol-historic-riverside-town:w14-mr-djeol-open-town-shape.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Download snapshot aligned with node 3650230301 v13 Original SHA-256 173ffa17940fa7837f2456ca358f4e41f00ebb97ee7ed8c960922eb06cabd8a4.",
+            "title": "Djewol public street and town context",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-13.382,16.051,-13.365,16.071"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:mr-public:djeol-historic-riverside-town:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://icesco.org/fr/2023/03/20/licesco-prend-part-en-mauritanie-au-festival-de-djeol/",
+        "title": "Djéol Historic Town, Gorgol",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w14-mr-djeol-icesco-site.html",
+          "sha256": "822714bc06f5cb19af415c721be5b9c15eec458884320c77deac9a8380c194f4",
+          "uri": "https://icesco.org/fr/2023/03/20/licesco-prend-part-en-mauritanie-au-festival-de-djeol/"
+        },
+        {
+          "filename": "w14-mr-djeol-jrc-regional-survey.pdf",
+          "sha256": "de8f1bc56e58c1c265aa7246ae460d95d780474b22af852c3b5295fe6e4d95eb",
+          "uri": "https://aquaknow.jrc.ec.europa.eu/sites/default/files/Rapport%20Diagnostic%20rive%20droite%20%20Mauritanie.pdf#page=14"
+        },
+        {
+          "filename": "w14-mr-djeol-ami-history.html",
+          "sha256": "65ec71192607d306308e0ffc8f36f0995bb10145c36fd42a9510ac0d0ea50166",
+          "uri": "https://ami.mr/fr/archives/218367"
+        },
+        {
+          "filename": "w14-mr-djeol-osm-town-v13.xml",
+          "sha256": "4f193ccba9df4386ad6be6217f57cf8dea57eb4fc53acab2beefc621420e40fd",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/3650230301/13"
+        },
+        {
+          "filename": "w14-mr-djeol-open-town-shape.xml",
+          "sha256": "173ffa17940fa7837f2456ca358f4e41f00ebb97ee7ed8c960922eb06cabd8a4",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-13.382,16.051,-13.365,16.071"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Whole-town representative point near the fixed Lo Manthang town node and a mapped public path, within the historic town scope verified against the State Party position and two pinned wall segments.",
+        "point": [
+          83.9565,
+          29.1828
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/973481984/7",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked Nepal's State Party evidence and reconstructed the open map enclosure using the two fixed wall segments. The chosen representative point is inside the named whole enclosure, around 71 m from the independently published nomination location.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Whole-town representative point near the fixed Lo Manthang town node and a mapped public path, within the historic town scope verified against the State Party position and two pinned wall segments.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Nepal Department of Archaeology / UNESCO World Heritage Centre",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Nepal’s Department of Archaeology identifies Lo Manthang as the fifteenth-century walled capital of the former Kingdom of Lo. The surviving earthen-walled urban settlement is documented in Nepal’s World Heritage Tentative List.",
+        "description_zh": "尼泊尔考古部门将洛曼塘记为原洛王国的十五世纪筑城都邑。尼泊尔的世界遗产预备名单收录了这处保有土筑城墙的历史聚落。",
+        "details": "尼泊尔考古部门将洛曼塘记为原洛王国的十五世纪筑城都邑。尼泊尔的世界遗产预备名单收录了这处保有土筑城墙的历史聚落。",
+        "geography": {
+          "authority_id": "supplement:auth:np-public:lo-manthang-historic-walled-town",
+          "countries": [
+            "NP"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies Lo Manthang as the former Kingdom of Lo’s fifteenth-century capital and describes its surviving earthen-walled town.",
+            "id": "auth:np-public:lo-manthang-historic-walled-town:w14-np-lomanthang-stateparty.html",
+            "license": null,
+            "publisher": "Nepal Department of Archaeology / UNESCO World Heritage Centre",
+            "revision": "State Party Tentative List 5256, submitted 30 January 2008 Original SHA-256 7a240424d25b5e70ad6a6c0acaff2df6278fc95916d39e13d9d8664f44e8825c.",
+            "title": "Medieval Earthern Walled City of Lo Manthang",
+            "uri": "https://whc.unesco.org/en/tentativelists/5256/"
+          }
+        },
+        "id": "auth:np-public:lo-manthang-historic-walled-town",
+        "location_precision": null,
+        "names": [
+          "Medieval Walled Town of Lo Manthang",
+          "尼泊尔洛曼塘中世纪古城",
+          "洛曼塘古城",
+          "Lo Manthang",
+          "Lo Mantang",
+          "लो मन्थाङ"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          83.9565,
+          29.1828
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies Lo Manthang as the former Kingdom of Lo’s fifteenth-century capital and describes its surviving earthen-walled town.",
+            "id": "auth:np-public:lo-manthang-historic-walled-town:w14-np-lomanthang-stateparty.html",
+            "license": null,
+            "publisher": "Nepal Department of Archaeology / UNESCO World Heritage Centre",
+            "revision": "State Party Tentative List 5256, submitted 30 January 2008 Original SHA-256 7a240424d25b5e70ad6a6c0acaff2df6278fc95916d39e13d9d8664f44e8825c.",
+            "title": "Medieval Earthern Walled City of Lo Manthang",
+            "uri": "https://whc.unesco.org/en/tentativelists/5256/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named historical town map reference point as a whole settlement.",
+            "id": "auth:np-public:lo-manthang-historic-walled-town:w14-np-lomanthang-town-v7.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 973481984 v7 Original SHA-256 a5ae50dd880e2deb41ea9e4debcfc3d2b80145ce48e694eada769dac5c5e585a.",
+            "title": "Named Lo Manthang town point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/973481984/7"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides one of the mapped town-wall segments for a settlement extent check.",
+            "id": "auth:np-public:lo-manthang-historic-walled-town:w14-np-lomanthang-wall-outer-a-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1254822600 v2, full nodes Original SHA-256 36770ce11b22ecd2b58ddf394ce732132a83d18d2a8f0efb3d49087ddbd60e15.",
+            "title": "Historic wall, west and south segment",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1254822600/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides the second mapped town-wall segment for the settlement scope check.",
+            "id": "auth:np-public:lo-manthang-historic-walled-town:w14-np-lomanthang-wall-outer-b-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1254822603 v5, full nodes Original SHA-256 a6b008c40fecd2bfde97520f0e01e820e4edd41d92530b15e8b360f4f0f354a6.",
+            "title": "Historic wall, north and east segment",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1254822603/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Confirms the position is near a mapped public path inside the historical urban enclosure.",
+            "id": "auth:np-public:lo-manthang-historic-walled-town:w14-np-lomanthang-small-map.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Download snapshot with town node 973481984 v7 Original SHA-256 53bc30cde624933a84cde9137367c421498fdbe3ab859d288fba28ffe6afc7ab.",
+            "title": "Historic Lo Manthang town path context",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=83.9525,29.178,83.9615,29.188"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:np-public:lo-manthang-historic-walled-town:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5256/",
+        "title": "Medieval Walled Town of Lo Manthang",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w14-np-lomanthang-stateparty.html",
+          "sha256": "7a240424d25b5e70ad6a6c0acaff2df6278fc95916d39e13d9d8664f44e8825c",
+          "uri": "https://whc.unesco.org/en/tentativelists/5256/"
+        },
+        {
+          "filename": "w14-np-lomanthang-town-v7.xml",
+          "sha256": "a5ae50dd880e2deb41ea9e4debcfc3d2b80145ce48e694eada769dac5c5e585a",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/973481984/7"
+        },
+        {
+          "filename": "w14-np-lomanthang-wall-outer-a-full.xml",
+          "sha256": "36770ce11b22ecd2b58ddf394ce732132a83d18d2a8f0efb3d49087ddbd60e15",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1254822600/full"
+        },
+        {
+          "filename": "w14-np-lomanthang-wall-outer-b-full.xml",
+          "sha256": "a6b008c40fecd2bfde97520f0e01e820e4edd41d92530b15e8b360f4f0f354a6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1254822603/full"
+        },
+        {
+          "filename": "w14-np-lomanthang-small-map.xml",
+          "sha256": "53bc30cde624933a84cde9137367c421498fdbe3ab859d288fba28ffe6afc7ab",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=83.9525,29.178,83.9615,29.188"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Round the fixed, named public Rani Mahal heritage marker to four decimal places. The position identifies the palace precinct as a whole.",
+        "point": [
+          83.5278,
+          27.9267
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/3359338503/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the province and national tourism board originals, physical pages 80 and 73, about the palace at Ranighat. Rechecked the fixed named public monument marker and separation from the historic Tansen entry.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Round the fixed, named public Rani Mahal heritage marker to four decimal places. The position identifies the palace precinct as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Lumbini Province Government",
+          "Nepal Tourism Board",
+          "The Kathmandu Post",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Rani Mahal is the historic Rana palace at Ranighat on the Kali Gandaki river. The Lumbini provincial guide records that Khadga Shumsher built the palace in memory of his wife in the late nineteenth century.",
+        "description_zh": "拉尼玛哈尔是卡利甘达基河畔拉尼加特的拉纳时期历史宫殿。蓝毗尼省指南记载，卡德加·尚谢尔于十九世纪末为纪念妻子修建了这座宫殿。",
+        "details": "拉尼玛哈尔是卡利甘达基河畔拉尼加特的拉纳时期历史宫殿。蓝毗尼省指南记载，卡德加·尚谢尔于十九世纪末为纪念妻子修建了这座宫殿。",
+        "geography": {
+          "authority_id": "supplement:auth:np-public:palpa-rani-mahal-historic-ranighat-palace",
+          "countries": [
+            "NP"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Describes the memorial palace at Ranighat and the circumstances of its late nineteenth-century construction.",
+            "id": "auth:np-public:palpa-rani-mahal-historic-ranighat-palace:np-rani-mahal-province-visitor-guide.pdf",
+            "license": null,
+            "publisher": "Lumbini Province Government",
+            "revision": "Government visitor guide, physical PDF p. 80 Original SHA-256 1f77be2fc9f90e5302027d94d844584cc1727d9c77f5882719199c4206d728ae.",
+            "title": "Lumbini Visitor Guide Book: Ranimahal",
+            "uri": "https://molwcsc.lumbini.gov.np/media/downloads/Lumbini_Visitor_Guide_Book.pdf#page=80"
+          }
+        },
+        "id": "auth:np-public:palpa-rani-mahal-historic-ranighat-palace",
+        "location_precision": null,
+        "names": [
+          "Rani Mahal Historic Palace, Palpa",
+          "尼泊尔帕尔帕拉尼玛哈尔王后宫",
+          "Rani Mahal (Palpa)",
+          "Ranighat Palace",
+          "Ranimahal",
+          "रानीमहल"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          83.5278,
+          27.9267
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Describes the memorial palace at Ranighat and the circumstances of its late nineteenth-century construction.",
+            "id": "auth:np-public:palpa-rani-mahal-historic-ranighat-palace:np-rani-mahal-province-visitor-guide.pdf",
+            "license": null,
+            "publisher": "Lumbini Province Government",
+            "revision": "Government visitor guide, physical PDF p. 80 Original SHA-256 1f77be2fc9f90e5302027d94d844584cc1727d9c77f5882719199c4206d728ae.",
+            "title": "Lumbini Visitor Guide Book: Ranimahal",
+            "uri": "https://molwcsc.lumbini.gov.np/media/downloads/Lumbini_Visitor_Guide_Book.pdf#page=80"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historical Rani Mahal riverside palace as a separate destination outside the historic urban centre.",
+            "id": "auth:np-public:palpa-rani-mahal-historic-ranighat-palace:np-rani-mahal-ntb-infocus.pdf",
+            "license": null,
+            "publisher": "Nepal Tourism Board",
+            "revision": "2022 tourism study, physical PDF p. 73 Original SHA-256 ba12496f22d89cefe33b8eab2e68b88cf72f82d17ec2d35a34ee9c15eadb9d85.",
+            "title": "InFocus 2022: Integrated ecotourism study in Palpa",
+            "uri": "https://trade.ntb.gov.np/wp-content/uploads/2024/01/InFocus-2022.pdf#page=73"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies and depicts the historic palace precinct in Palpa after recent flooding.",
+            "id": "auth:np-public:palpa-rani-mahal-historic-ranighat-palace:np-rani-mahal-current-site-report-2026.html",
+            "license": null,
+            "publisher": "The Kathmandu Post",
+            "revision": "On-site reporting, 17 November 2026 Original SHA-256 df97ff046c4ef1c45bc8b7846e3bc71644f7d40a91140991a9f928e6daf5f4e7.",
+            "title": "Flood-hit Rani Mahal still awaits cleanup two months on",
+            "uri": "https://kathmandupost.com/province-no-5/2026/11/17/flood-hit-rani-mahal-still-awaits-cleanup-two-months-on"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the licensed, explicitly named palace representative point.",
+            "id": "auth:np-public:palpa-rani-mahal-historic-ranighat-palace:np-rani-mahal-palace-v3.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 3359338503 version 3; Q13185406 Original SHA-256 1f6b11a3d60648eac992ff9e21cada9158f85b49fe44de946d67260b05bb4b0f.",
+            "title": "Rani Mahal Palace named monument locality, WGS84",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/3359338503/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "OpenStreetMap data is attributed to contributors under ODbL 1.0.",
+            "id": "auth:np-public:palpa-rani-mahal-historic-ranighat-palace:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL attribution notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://molwcsc.lumbini.gov.np/media/downloads/Lumbini_Visitor_Guide_Book.pdf#page=80",
+        "title": "Rani Mahal Historic Palace, Palpa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "np-rani-mahal-province-visitor-guide.pdf",
+          "sha256": "1f77be2fc9f90e5302027d94d844584cc1727d9c77f5882719199c4206d728ae",
+          "uri": "https://molwcsc.lumbini.gov.np/media/downloads/Lumbini_Visitor_Guide_Book.pdf#page=80"
+        },
+        {
+          "filename": "np-rani-mahal-ntb-infocus.pdf",
+          "sha256": "ba12496f22d89cefe33b8eab2e68b88cf72f82d17ec2d35a34ee9c15eadb9d85",
+          "uri": "https://trade.ntb.gov.np/wp-content/uploads/2024/01/InFocus-2022.pdf#page=73"
+        },
+        {
+          "filename": "np-rani-mahal-current-site-report-2026.html",
+          "sha256": "df97ff046c4ef1c45bc8b7846e3bc71644f7d40a91140991a9f928e6daf5f4e7",
+          "uri": "https://kathmandupost.com/province-no-5/2026/11/17/flood-hit-rani-mahal-still-awaits-cleanup-two-months-on"
+        },
+        {
+          "filename": "np-rani-mahal-palace-v3.xml",
+          "sha256": "1f6b11a3d60648eac992ff9e21cada9158f85b49fe44de946d67260b05bb4b0f",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/3359338503/3"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Round a point on the interior of the named ODbL archaeological enclosure after excluding its explicit inner ring. Check the main wall enclosure against the early historic site description and the State Party’s aerial nomination photo. The point represents the public walled core.",
+        "point": [
+          83.055,
+          27.576
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/relation/19990298/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the government research report, ICOMOS physical pages 177–178 and formal deferral decision. Inspected the official nomination aerial and recomputed the bounded core enclosure after excluding the mapped inner ring, apart from the larger nomination and Lumbini.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Round a point on the interior of the named ODbL archaeological enclosure after excluding its explicit inner ring. Check the main wall enclosure against the early historic site description and the State Party’s aerial nomination photo. The point represents the public walled core.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Nepal Department of Archaeology and Lumbini Development Trust",
+          "ICOMOS via UNESCO World Heritage Centre",
+          "Nepal Department of Archaeology via UNESCO World Heritage Centre",
+          "Government of Nepal Department of Archaeology via UNESCO World Heritage Centre",
+          "UNESCO World Heritage Committee",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Nepal’s archaeological assessments describe Tilaurakot as an early historic settlement, with an urban fortified citadel taking shape from the sixth century BCE. The representative point identifies the main walled city as a whole. UNESCO deferred the wider Tilaurakot nomination in 2025.",
+        "description_zh": "尼泊尔考古报告记载提劳拉科特是一处早期历史聚落，中心设防城址自公元前6世纪逐步成形。代表点对应城墙围合的核心古城整体。2025年，联合国教科文组织世界遗产委员会决定暂缓审议范围更大的提劳拉科特申报。",
+        "details": "尼泊尔考古报告记载提劳拉科特是一处早期历史聚落，中心设防城址自公元前6世纪逐步成形。代表点对应城墙围合的核心古城整体。2025年，联合国教科文组织世界遗产委员会决定暂缓审议范围更大的提劳拉科特申报。",
+        "geography": {
+          "authority_id": "supplement:auth:np-public:tilaurakot-fortified-citadel",
+          "countries": [
+            "NP"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Summarises separate investigations at Tilaurakot and the archaeological sequence of the fortified city.",
+            "id": "auth:np-public:tilaurakot-fortified-citadel:np-tilaurakot-state-report-2019.pdf",
+            "license": null,
+            "publisher": "Government of Nepal Department of Archaeology and Lumbini Development Trust",
+            "revision": "2019 project report, section 1.1, begins physical PDF p. 97 Original SHA-256 0b76f5a87a0efcbdb2e05f13976e84c4a7d448ac7268a6d97b7d22ce19d92e09.",
+            "title": "UNESCO Lumbini project report, section 1.1: Tilaurakot / Kapilavastu",
+            "uri": "https://whc.unesco.org/document/185683#page=97"
+          }
+        },
+        "id": "auth:np-public:tilaurakot-fortified-citadel",
+        "location_precision": null,
+        "names": [
+          "Tilaurakot-Kapilavastu Fortified Citadel",
+          "提劳拉科特—迦毗罗卫古城核心城垣",
+          "提劳拉科特古城",
+          "तिलौराकोट",
+          "Tilaurakot Kapilavastu fortified city",
+          "Tilaurakot citadel"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          83.055,
+          27.576
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Summarises separate investigations at Tilaurakot and the archaeological sequence of the fortified city.",
+            "id": "auth:np-public:tilaurakot-fortified-citadel:np-tilaurakot-state-report-2019.pdf",
+            "license": null,
+            "publisher": "Government of Nepal Department of Archaeology and Lumbini Development Trust",
+            "revision": "2019 project report, section 1.1, begins physical PDF p. 97 Original SHA-256 0b76f5a87a0efcbdb2e05f13976e84c4a7d448ac7268a6d97b7d22ce19d92e09.",
+            "title": "UNESCO Lumbini project report, section 1.1: Tilaurakot / Kapilavastu",
+            "uri": "https://whc.unesco.org/document/185683#page=97"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Describes the protected main citadel, sixth-century BCE urban development and the larger nomination's wider landscape and components.",
+            "id": "auth:np-public:tilaurakot-fortified-citadel:np-tilaurakot-icomos-assessment-2025.pdf",
+            "license": null,
+            "publisher": "ICOMOS via UNESCO World Heritage Centre",
+            "revision": "WHC/25/47.COM/INF.8B1, 2025, physical PDF pp. 177–178 Original SHA-256 d109fc696ec563c8f902b3affefb2c57267b817ef3c0baf03c07a96cd0e6634d.",
+            "title": "Tilaurakot-Kapilavastu, No. 1741, ICOMOS evaluation for the 47th session",
+            "uri": "https://whc.unesco.org/document/221034#page=177"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "State Party aerial documentation distinguishes the main walled city from the suburb and nearby stupa and monastic areas.",
+            "id": "auth:np-public:tilaurakot-fortified-citadel:np-tilaurakot-aerial-nomination-original.html",
+            "license": null,
+            "publisher": "Nepal Department of Archaeology via UNESCO World Heritage Centre",
+            "revision": "Candidature documentation, WHC photograph record 220610 Original SHA-256 087155aa8a3bbfcd8749a2c9f381d1965a4b4a9ffbff1305d30dc6e1cfd42808.",
+            "title": "Aerial view of the fortified city of Tilaurakot-Kapilavastu",
+            "uri": "https://whc.unesco.org/en/documents/220610"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies Tilaurakot as an archaeological place distinct from the separate Lumbini property.",
+            "id": "auth:np-public:tilaurakot-fortified-citadel:np-tilaurakot-whc-tentative-original.html",
+            "license": null,
+            "publisher": "Government of Nepal Department of Archaeology via UNESCO World Heritage Centre",
+            "revision": "UNESCO Tentative List 840, submitted in 1996 Original SHA-256 540bcd93526051bb1567131479f72c157f9a88bf9c9e8bca58b5bd0f3bdaa557.",
+            "title": "Tilaurakot, the archaeological remains of ancient Shakya Kingdom",
+            "uri": "https://whc.unesco.org/en/tentativelists/840/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Records that the wider nomination was deferred and sets out conditions for possible future presentation with Lumbini.",
+            "id": "auth:np-public:tilaurakot-fortified-citadel:np-tilaurakot-whc-decision-47com-original.html",
+            "license": null,
+            "publisher": "UNESCO World Heritage Committee",
+            "revision": "47th session, 2025, decision 8953 Original SHA-256 b73f9d88aa903950397bc78e8297069fc7010c866d66089219738e4cc5648abb.",
+            "title": "Decision 47 COM 8B.19: Tilaurakot-Kapilavastu",
+            "uri": "https://whc.unesco.org/en/decisions/8953/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the main fortified enclosure with an explicit outer ring and inner ring.",
+            "id": "auth:np-public:tilaurakot-fortified-citadel:np-tilaurakot-archaeological-area-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap relation 19990298 v1 Original SHA-256 48e824e92feedf85effb78936a4fa3bb807f1a51694c1d04263911f258d655a1.",
+            "title": "Fixed named archaeological enclosure of Tilaurakot",
+            "uri": "https://api.openstreetmap.org/api/0.6/relation/19990298/1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies the fixed enclosure geometry used to calculate the whole-site representative position.",
+            "id": "auth:np-public:tilaurakot-fortified-citadel:np-tilaurakot-archaeological-area-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Relation and full nodes verified against v1 Original SHA-256 986adb606dee0b3be628c5eea2b36db0c11a17450f1f09562ecd6a91cda5537f.",
+            "title": "Full geometry of the Tilaurakot archaeological enclosure",
+            "uri": "https://api.openstreetmap.org/api/0.6/relation/19990298/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Explains the fixed coordinate-source designation and attribution.",
+            "id": "auth:np-public:tilaurakot-fortified-citadel:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap dataset licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/document/185683#page=97",
+        "title": "Tilaurakot-Kapilavastu Fortified Citadel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "np-tilaurakot-state-report-2019.pdf",
+          "sha256": "0b76f5a87a0efcbdb2e05f13976e84c4a7d448ac7268a6d97b7d22ce19d92e09",
+          "uri": "https://whc.unesco.org/document/185683#page=97"
+        },
+        {
+          "filename": "np-tilaurakot-icomos-assessment-2025.pdf",
+          "sha256": "d109fc696ec563c8f902b3affefb2c57267b817ef3c0baf03c07a96cd0e6634d",
+          "uri": "https://whc.unesco.org/document/221034#page=177"
+        },
+        {
+          "filename": "np-tilaurakot-aerial-nomination-original.html",
+          "sha256": "087155aa8a3bbfcd8749a2c9f381d1965a4b4a9ffbff1305d30dc6e1cfd42808",
+          "uri": "https://whc.unesco.org/en/documents/220610"
+        },
+        {
+          "filename": "np-tilaurakot-whc-tentative-original.html",
+          "sha256": "540bcd93526051bb1567131479f72c157f9a88bf9c9e8bca58b5bd0f3bdaa557",
+          "uri": "https://whc.unesco.org/en/tentativelists/840/"
+        },
+        {
+          "filename": "np-tilaurakot-whc-decision-47com-original.html",
+          "sha256": "b73f9d88aa903950397bc78e8297069fc7010c866d66089219738e4cc5648abb",
+          "uri": "https://whc.unesco.org/en/decisions/8953/"
+        },
+        {
+          "filename": "np-tilaurakot-archaeological-area-v1.xml",
+          "sha256": "48e824e92feedf85effb78936a4fa3bb807f1a51694c1d04263911f258d655a1",
+          "uri": "https://api.openstreetmap.org/api/0.6/relation/19990298/1"
+        },
+        {
+          "filename": "np-tilaurakot-archaeological-area-full.xml",
+          "sha256": "986adb606dee0b3be628c5eea2b36db0c11a17450f1f09562ecd6a91cda5537f",
+          "uri": "https://api.openstreetmap.org/api/0.6/relation/19990298/full"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Seventeen independently verified heritage points across twelve historically low-coverage countries and territories."
+}

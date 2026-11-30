@@ -472,8 +472,11 @@ def test_regional_extension_preserves_all_600_original_chronology_reviews(
 
 
 @pytest.fixture(scope="module")
-def regional_client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient]:
-    with TestClient(create_app(home=tmp_path_factory.mktemp("regional-offline"))) as client:
+def regional_client(
+    tmp_path_factory: pytest.TempPathFactory, shipped_corpus: list[Site],
+) -> Iterator[TestClient]:
+    app = create_app(home=tmp_path_factory.mktemp("regional-offline"), sites=shipped_corpus)
+    with TestClient(app) as client:
         yield client
 
 
@@ -481,7 +484,7 @@ def test_real_current_api_preserves_regional_locations_and_source_membership(
     regional_client: TestClient, unchanged_real1663: list[Site],
 ) -> None:
     coverage = regional_client.get("/api/coverage").json()
-    assert coverage["corpus_version"] == "global-v23" and coverage["total"] == 6054
+    assert coverage["corpus_version"] == "global-v24" and coverage["total"] == 6395
     new_country_codes = {
         code for cohort in POINT_COHORTS if cohort.corpus_version == "global-v22"
         for code, _ in cohort.country_labels
@@ -492,22 +495,22 @@ def test_real_current_api_preserves_regional_locations_and_source_membership(
          "TW", "PR", "VI", "BM", "KY", "AW", "CW", "FO", "GL"} | new_country_codes
     assert len(coverage["countries"]) == 248 and len(coverage["regions"]) == 7
     assert {row["id"]: row["count"] for row in coverage["sources"]} == {
-        "pleiades": 500, "global": 100, "unesco": 934, "ats": 91, "supplement": 4429,
+        "pleiades": 500, "global": 100, "unesco": 934, "ats": 91, "supplement": 4770,
     }
-    assert coverage["locations"] == {"mapped": 5658, "polar": 3, "unknown": 393}
+    assert coverage["locations"] == {"mapped": 5999, "polar": 3, "unknown": 393}
     assert coverage["spatial_locations"]["ready"] is True
     assert coverage["spatial_locations"]["points"] == 5851
-    assert coverage["spatial_locations"]["display_points"] == 10061
+    assert coverage["spatial_locations"]["display_points"] == 10402
     assert coverage["authority"]["covered"] == coverage["authority"]["eligible_total"] == 1033
     assert coverage["polar_authority"]["covered"] == 91
     status = regional_client.get("/api/status").json()
-    assert status["corpus"]["count"] == 6054 and status["corpus"]["version"] == "global-v23"
+    assert status["corpus"]["count"] == 6395 and status["corpus"]["version"] == "global-v24"
     assert status["semantic"]["ready"] is False
     assert status["history"]["ready"] is False
     catalogue = regional_client.get("/api/catalogue").json()
-    assert catalogue["total"] == len(catalogue["points"]) == 6054
+    assert catalogue["total"] == len(catalogue["points"]) == 6395
     assert Counter(point["location_status"] for point in catalogue["points"]) == {
-        "mapped": 5658, "polar": 3, "unknown": 393,
+        "mapped": 5999, "polar": 3, "unknown": 393,
     }
 
 
@@ -604,6 +607,7 @@ def test_shared_country_filters_preserve_separate_objects_and_source_regions(
     assert {hit["site"]["id"] for hit in search.json()["results"]} <= identifiers
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_regional_20_paired_queries_create_rankings_and_unscored_manual_template(
     tmp_path: Path,
 ) -> None:
@@ -615,7 +619,7 @@ def test_regional_20_paired_queries_create_rankings_and_unscored_manual_template
                and pair.query_en.isascii() and pair.query_zh != pair.query_en for pair in pairs)
     report = evaluate_corpus(tmp_path / "empty-home", tmp_path / "regional.json",
                              queries=queries_file)
-    assert report["corpus_count"] == 6054
+    assert report["corpus_count"] == 6395
     assert report["query_contract_sha256"] == query_contract_hash(pairs)
     assert report["metrics"] is None and report["metric_gate_reasons"]
     assert report["status"] == "retrieval_incomplete" and report["runs_complete"] is False

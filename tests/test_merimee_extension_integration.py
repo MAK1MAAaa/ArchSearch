@@ -18,6 +18,7 @@ from archsearch.corpus import (
     load_pre_merimee_extension_corpus,
     load_pre_targets_corpus,
 )
+from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.supplement_data import base_contract
 
@@ -67,8 +68,11 @@ def test_shipped_facts_rebuild_twice_without_original_csv_pages_or_model(tmp_pat
 
 
 @pytest.fixture(scope="module")
-def extension_client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient]:
-    with TestClient(create_app(home=tmp_path_factory.mktemp("extension-offline"))) as client:
+def extension_client(
+    tmp_path_factory: pytest.TempPathFactory, shipped_corpus: list[Site],
+) -> Iterator[TestClient]:
+    app = create_app(home=tmp_path_factory.mktemp("extension-offline"), sites=shipped_corpus)
+    with TestClient(app) as client:
         yield client
 
 
@@ -85,10 +89,10 @@ def test_three_statistical_area_directories_paginate_without_country_inference(
         assert all(s["repr_point"] is not None and s["geography"]["countries"] == [area]
                    for p in pages for s in p["sites"])
     coverage = client.get("/api/coverage").json()
-    assert coverage["corpus_version"] == "global-v23" and coverage["total"] == 6054
+    assert coverage["corpus_version"] == "global-v24" and coverage["total"] == 6395
     assert len(coverage["countries"]) == 248
-    assert coverage["locations"] == {"mapped": 5658, "polar": 3, "unknown": 393}
-    assert coverage["spatial_locations"]["display_points"] == 10061
+    assert coverage["locations"] == {"mapped": 5999, "polar": 3, "unknown": 393}
+    assert coverage["spatial_locations"]["display_points"] == 10402
     assert client.get("/api/sites/auth:fr-merimee:PA97300012").status_code == 404
     whole = client.get("/api/sites/auth:fr-merimee:PA97300021").json()
     assert whole["title"] == "Entités archéologiques de l’Inselberg de la Mamilipann"
@@ -100,7 +104,7 @@ def test_literal_commune_variants_survive_same_cog_and_old_memberships_remain(
 ) -> None:
     client = extension_client
     facets = client.get("/api/subdivisions?country=GF").json()
-    assert facets["ready"] and facets["subdivision_version"] == "source-subdivisions-v11"
+    assert facets["ready"] and facets["subdivision_version"] == "source-subdivisions-v12"
     assert facets["assigned"] == 90 and len(facets["subdivisions"]) == 15
     variants = [row for row in facets["subdivisions"] if row["label"] in {
         "Montsinéry-Tonnegrande", "Montsinéry-Tonnégrande",
@@ -142,9 +146,10 @@ def test_separate_mosque_minaret_scopes_do_not_create_phases_or_boundaries(
     assert all(h["site"]["id"] != "auth:fr-merimee:PA97300012" for h in hits)
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_new_diagnostic_queries_preserve_the_unconfirmed_relevance_gate(tmp_path: Path) -> None:
     queries = cohort.DATA_DIR / "queries-merimee-extension.json"
     assert [p.id for p in load_queries(queries)] == [f"mx{i:02}" for i in range(1, 21)]
     report = evaluate_corpus(tmp_path / "no-model", tmp_path / "rankings.json", queries=queries)
-    assert report["corpus_count"] == 6054 and report["metrics"] is None
+    assert report["corpus_count"] == 6395 and report["metrics"] is None
     assert not report["qrels"]["confirmed"] and not report["runs_complete"]

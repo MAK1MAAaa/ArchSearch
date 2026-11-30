@@ -8,11 +8,13 @@ from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
 
+import pytest
 from fastapi.testclient import TestClient
 
 from archsearch import pacific_data as cohort
 from archsearch.api import create_app
-from archsearch.corpus import build_document, load_corpus, load_pre_nps_corpus
+from archsearch.corpus import build_document, load_pre_nps_corpus
+from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.supplement_data import base_contract
 
@@ -65,23 +67,23 @@ def test_published_derivatives_rebuild_twice_without_source_downloads(tmp_path: 
 
 
 def test_real_api_dot_identifier_country_browse_null_bounds_and_keyword_mode(
-    tmp_path: Path,
+    tmp_path: Path, shipped_corpus: list[Site],
 ) -> None:
-    with TestClient(create_app(home=tmp_path)) as client:
+    with TestClient(create_app(home=tmp_path, sites=shipped_corpus)) as client:
         coverage = client.get("/api/coverage").json()
-        assert coverage["total"] == 6054 and coverage["corpus_version"] == "global-v23"
+        assert coverage["total"] == 6395 and coverage["corpus_version"] == "global-v24"
         assert len(coverage["countries"]) == 248 and len(coverage["regions"]) == 7
-        assert coverage["locations"] == {"mapped": 5658, "polar": 3, "unknown": 393}
+        assert coverage["locations"] == {"mapped": 5999, "polar": 3, "unknown": 393}
         assert coverage["chronology"] == {
-            "reviewed": 156, "insufficient": 2601, "not_reviewed": 3297,
+            "reviewed": 156, "insufficient": 2942, "not_reviewed": 3297,
         }
         spatial = coverage["spatial_locations"]
         assert (spatial["records"], spatial["points"], spatial["display_points"]) == (
-            1239, 5851, 10061,
+            1239, 5851, 10402,
         )
         assert len(spatial["source_groups"]) == 3
         assert not client.get("/api/status").json()["semantic"]["ready"]
-        for site in load_corpus()[1800:1807]:
+        for site in shipped_corpus[1800:1807]:
             assert site.geography
             params: dict[str, str | int] = {
                 "country": site.geography.countries[0], "region": site.geography.regions[0],
@@ -104,13 +106,14 @@ def test_real_api_dot_identifier_country_browse_null_bounds_and_keyword_mode(
             assert result.json()["results"][0]["site"]["id"] == site.id
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_pacific_diagnostics_keep_metrics_unconfirmed_without_a_model(tmp_path: Path) -> None:
     queries = cohort.DATA_DIR / "queries-pacific.json"
     pairs = load_queries(queries)
     assert len(pairs) == len({pair.id for pair in pairs}) == 20
     assert [pair.id for pair in pairs] == [f"p{index:02d}" for index in range(1, 21)]
     report = evaluate_corpus(tmp_path / "missing-model", tmp_path / "report.json", queries=queries)
-    assert report["corpus_count"] == 6054 and report["metrics"] is None
+    assert report["corpus_count"] == 6395 and report["metrics"] is None
     assert report["qrels"]["confirmed"] is False and report["runs_complete"] is False
     assert set(report["runs"]) == {"bm25_zh", "bm25_en", "semantic_zh", "semantic_en"}
     assert all(row["error"] is None for key, run in report["runs"].items()

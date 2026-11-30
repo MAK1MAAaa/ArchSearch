@@ -6,12 +6,14 @@ import json
 from collections import Counter
 from pathlib import Path
 
+import pytest
 from fastapi.testclient import TestClient
 
 from archsearch import nps_data as cohort
 from archsearch import nps_spatial_data as spatial
 from archsearch.api import create_app
 from archsearch.corpus import build_document, load_pre_australia_corpus, load_pre_nps_corpus
+from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.supplement_data import base_contract
 
@@ -68,14 +70,16 @@ def test_four_published_files_rebuild_deterministically_offline(tmp_path: Path) 
         assert {name: (tmp_path / name).read_bytes() for name in expected} == expected
 
 
-def test_public_private_duplicate_names_and_second_point_in_real_api(tmp_path: Path) -> None:
-    with TestClient(create_app(home=tmp_path)) as client:
+def test_public_private_duplicate_names_and_second_point_in_real_api(
+    tmp_path: Path, shipped_corpus: list[Site],
+) -> None:
+    with TestClient(create_app(home=tmp_path, sites=shipped_corpus)) as client:
         report = client.get("/api/coverage").json()
-        assert report["total"] == 6054 and report["corpus_version"] == "global-v23"
+        assert report["total"] == 6395 and report["corpus_version"] == "global-v24"
         assert len(report["countries"]) == 248 and len(report["regions"]) == 7
         countries = {row["id"]: row["count"] for row in report["countries"]}
         assert {key: countries[key] for key in ["AS", "GU", "MP", "UM", "FM", "MH", "PW"]} == {
-            "AS": 14, "GU": 74, "MP": 22, "UM": 7, "FM": 23, "MH": 8, "PW": 9,
+            "AS": 14, "GU": 74, "MP": 22, "UM": 10, "FM": 23, "MH": 10, "PW": 11,
         }
         page = client.get("/api/sites", params={"region": "nps-pacific", "limit": 100}).json()
         assert page["total"] == 138
@@ -105,11 +109,12 @@ def test_public_private_duplicate_names_and_second_point_in_real_api(tmp_path: P
         assert {"AS", "US"} <= set(blunts["geography"]["countries"])
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_nps_diagnostics_never_invent_relevance_judgments(tmp_path: Path) -> None:
     queries = cohort.DATA_DIR / "queries-nps-pacific.json"
     assert len(load_queries(queries)) == 20
     result = evaluate_corpus(tmp_path / "missing-model", tmp_path / "report.json", queries=queries)
-    assert result["corpus_count"] == 6054 and result["metrics"] is None
+    assert result["corpus_count"] == 6395 and result["metrics"] is None
     assert not result["qrels"]["confirmed"] and not result["runs_complete"]
     assert all(row["error"] is None for key, group in result["runs"].items()
                if key.startswith("bm25_") for row in group["queries"])

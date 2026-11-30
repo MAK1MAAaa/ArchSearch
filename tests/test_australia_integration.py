@@ -10,6 +10,7 @@ from fastapi.testclient import TestClient
 from archsearch import australia_data as cohort
 from archsearch.api import create_app
 from archsearch.corpus import build_document, load_pre_australia_corpus, load_pre_canada_corpus
+from archsearch.domain import Site
 from archsearch.registered_areas import RegisteredAreasIndex
 from archsearch.supplement_data import base_contract
 
@@ -50,13 +51,15 @@ def test_published_text_derivatives_rebuild_twice_without_network(tmp_path: Path
         assert {name: (tmp_path / name).read_bytes() for name in names} == expected
 
 
-def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(tmp_path: Path) -> None:
-    with TestClient(create_app(home=tmp_path)) as client:
+def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(
+    tmp_path: Path, shipped_corpus: list[Site],
+) -> None:
+    with TestClient(create_app(home=tmp_path, sites=shipped_corpus)) as client:
         coverage = client.get("/api/coverage").json()
-        assert coverage["total"] == 6054 and coverage["corpus_version"] == "global-v23"
+        assert coverage["total"] == 6395 and coverage["corpus_version"] == "global-v24"
         assert len(coverage["countries"]) == 248 and len(coverage["regions"]) == 7
         countries = {row["id"]: row["count"] for row in coverage["countries"]}
-        assert countries["AU"] == 113 and countries["NF"] == 8
+        assert countries["AU"] == 113 and countries["NF"] == 13
         nf = client.get("/api/sites", params={"country": "NF"}).json()
         mapped_ids = {
             "auth:nf-public:Q103403723", "auth:nf-public:Q85806395",
@@ -64,8 +67,13 @@ def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(tmp_pat
             "auth:nf-public:kingston-commissariat-store", "auth:nf-public:kingston-new-gaol",
             "auth:nf-public:kingston-pier-store",
             "auth:nf-public:kingston-old-military-barracks-heritage-compound",
+            "auth:nf-public:kingston-no10-quality-row-house-museum",
+            "auth:nf-public:cascade-reserve-phillipsburgh-landscape",
+            "auth:nf-public:emily-bay-polynesian-coastal-landscape",
+            "auth:nf-public:kingston-bloody-bridge",
+            "auth:nf-public:kingston-salt-house-ruins",
         }
-        assert nf["total"] == 8 and {row["id"] for row in nf["sites"]} == {
+        assert nf["total"] == 13 and {row["id"] for row in nf["sites"]} == {
             *mapped_ids, "auth:au-nhl:106167",
         }
         sirius = client.get("/api/sites/auth:au-nhl:106167").json()
@@ -74,7 +82,7 @@ def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(tmp_pat
         mapped = client.get("/api/sites", params={
             "country": "NF", "bbox": "-180,-90,180,90",
         }).json()
-        assert mapped["total"] == 7 and {row["id"] for row in mapped["sites"]} == mapped_ids
+        assert mapped["total"] == 12 and {row["id"] for row in mapped["sites"]} == mapped_ids
         areas = client.get("/api/sites/auth:au-nhl:106167/areas").json()
         assert areas["ready"] and areas["features"] and areas["label"] == "现代遗产登记范围"
         assert "不是古代遗址轮廓" in areas["note"]
@@ -86,7 +94,9 @@ def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(tmp_pat
         assert coverage["spatial_locations"]["points"] == 5851
 
 
-def test_multistate_original_features_and_all_source_rings_survive_the_api(tmp_path: Path) -> None:
+def test_multistate_original_features_and_all_source_rings_survive_the_api(
+    tmp_path: Path, shipped_corpus: list[Site],
+) -> None:
     index = RegisteredAreasIndex()
     state = index.status()
     assert state.ready and (state.sites, state.features, state.rings, state.coordinate_records) == (
@@ -97,10 +107,10 @@ def test_multistate_original_features_and_all_source_rings_survive_the_api(tmp_p
     burke = records["auth:au-nhl:106061"]
     assert {row.state for row in burke.source_features} == {"SA", "QLD"}
     assert len(burke.source_features) == 2
-    with TestClient(create_app(home=tmp_path, areas=index)) as client:
+    with TestClient(create_app(home=tmp_path, sites=shipped_corpus, areas=index)) as client:
         for identifier in ["auth:au-nhl:106061", "auth:au-nhl:105919"]:
             body = client.get("/api/sites/" + identifier + "/areas").json()
-            expected = index.response(identifier, "global-v23").model_dump(mode="json")
+            expected = index.response(identifier, "global-v24").model_dump(mode="json")
             assert body == expected
             assert [row["provider_object_id"] for row in body["features"]] == (
                 records[identifier].registered_range.feature_ids

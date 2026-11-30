@@ -1,0 +1,1621 @@
+{
+  "base_count": 6095,
+  "base_ids_sha256": "5e40868809df21d0fe665882f1f52dc0515b093e73c74be28c20f15e7c50ef5d",
+  "base_sites_sha256": "f7a47686ed74dbffec3a5b9ca500b2124e2a97fc0ac68ade8dfe4fc162b6ba36",
+  "cohort_version": "sparse-public-archaeological-landscapes-v1",
+  "corpus_version": "global-v24",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point within the fixed named ODbL building geometry for the historic gate in Kuwait City. A public photographic record checks the identity independently.",
+        "point": [
+          47.9637412,
+          29.3607939
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1043265719/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently matched the Kuwait National Council’s gate register and KUNA’s photograph to the individual city gate. Recomputed the pinned ODbL polygon point and checked the photographer’s separate named position about 25 m away.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point within the fixed named ODbL building geometry for the historic gate in Kuwait City. A public photographic record checks the identity independently.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Council for Culture, Arts and Letters of Kuwait",
+          "Kuwait News Agency",
+          "Abdulaziz A. Al-Shalabi / The World Wide Panorama",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Al Jahra Gate was one of the five entrances in Kuwait City’s third wall. The national cultural council documents the gate’s retention after the wall was demolished and its later restoration.",
+        "description_zh": "贾赫拉门是科威特城第三道城墙的五座城门之一。国家文化主管机构记载，城墙拆除后城门获得保留，并于后来修复。",
+        "details": "贾赫拉门是科威特城第三道城墙的五座城门之一。国家文化主管机构记载，城墙拆除后城门获得保留，并于后来修复。",
+        "geography": {
+          "authority_id": "supplement:auth:kw-public:kuwait-city-al-jahra-third-wall-gate",
+          "countries": [
+            "KW"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the five gates of the third wall, its demolition and the restoration of the individually named Jahra Gate.",
+            "id": "auth:kw-public:kuwait-city-al-jahra-third-wall-gate:kw-nccal-third-wall-exa.txt",
+            "license": null,
+            "publisher": "National Council for Culture, Arts and Letters of Kuwait",
+            "revision": "Official catalogue text snapshot Original SHA-256 0a7450ddd9ad2d0616613845e7b42f24619eef04b2df6399123191d55d6ff6b6.",
+            "title": "Kuwait City wall gates, official Arabic catalogue",
+            "uri": "https://www.nccal.gov.kw/pages/monumentsandmuseums/%d8%a8%d9%88%d8%a7%d8%a8%d8%a7%d8%aa-%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa"
+          }
+        },
+        "id": "auth:kw-public:kuwait-city-al-jahra-third-wall-gate",
+        "location_precision": null,
+        "names": [
+          "Al Jahra Gate of the Third Wall, Kuwait City",
+          "科威特城第三城墙贾赫拉门",
+          "贾赫拉城门",
+          "Al Jahra Gate",
+          "Aljahrah Gate",
+          "بوابة الجهراء",
+          "دروازة الجهراء"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          47.9637412,
+          29.3607939
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the five gates of the third wall, its demolition and the restoration of the individually named Jahra Gate.",
+            "id": "auth:kw-public:kuwait-city-al-jahra-third-wall-gate:kw-nccal-third-wall-exa.txt",
+            "license": null,
+            "publisher": "National Council for Culture, Arts and Letters of Kuwait",
+            "revision": "Official catalogue text snapshot Original SHA-256 0a7450ddd9ad2d0616613845e7b42f24619eef04b2df6399123191d55d6ff6b6.",
+            "title": "Kuwait City wall gates, official Arabic catalogue",
+            "uri": "https://www.nccal.gov.kw/pages/monumentsandmuseums/%d8%a8%d9%88%d8%a7%d8%a8%d8%a7%d8%aa-%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Names and photographs the surviving Al-Jahra Gate as a specific landmark in Kuwait City.",
+            "id": "auth:kw-public:kuwait-city-al-jahra-third-wall-gate:kw-kuna-third-wall-exa.txt",
+            "license": null,
+            "publisher": "Kuwait News Agency",
+            "revision": "21 August 2018, text snapshot Original SHA-256 f507fcc8af8871db51a60b862cf4fb1c5f8de100dfa9c1f88fc5d2914ab25a23.",
+            "title": "Third wall gates historical photographic survey",
+            "uri": "https://www.kuna.net.kw/ArticleDetails.aspx?id=2743090"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Publicly associates the separately named Kuwait City gate with a photographed point in the vicinity.",
+            "id": "auth:kw-public:kuwait-city-al-jahra-third-wall-gate:kw-worldwide-jahra.html",
+            "license": null,
+            "publisher": "Abdulaziz A. Al-Shalabi / The World Wide Panorama",
+            "revision": "2008 geolocated photographic record Original SHA-256 3b60bb8939cb7a19fa17063f6859ae677ba4f2cf866442a590036e82ce9766a1.",
+            "title": "Al Jahra Gate photographic survey",
+            "uri": "https://worldwidepanorama.org/wwp308/AbdulazizAAlShalabi-4539.html"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies the mapped geometry used to calculate the representative point.",
+            "id": "auth:kw-public:kuwait-city-al-jahra-third-wall-gate:kw-jahra-gate-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 1043265719, full nodes Original SHA-256 243e5c138ebc31ec73b42fb20fc6293b0aea24007afc08dd1472f27381dc63b3.",
+            "title": "Aljahrah Gate mapped boundary",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1043265719/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named outline and its node sequence.",
+            "id": "auth:kw-public:kuwait-city-al-jahra-third-wall-gate:kw-jahra-gate-osm-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 1043265719 revision 2 Original SHA-256 142e013f788d79944e2cc5b482cd5d5d4f4b8dd3d99f57ada94467a814ff9975.",
+            "title": "Aljahrah Gate fixed feature version",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1043265719/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the reuse licence and required attribution for the open geodata.",
+            "id": "auth:kw-public:kuwait-city-al-jahra-third-wall-gate:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL 1.0 licence notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.nccal.gov.kw/pages/monumentsandmuseums/%d8%a8%d9%88%d8%a7%d8%a8%d8%a7%d8%aa-%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa",
+        "title": "Al Jahra Gate of the Third Wall, Kuwait City",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kw-nccal-third-wall-exa.txt",
+          "sha256": "0a7450ddd9ad2d0616613845e7b42f24619eef04b2df6399123191d55d6ff6b6",
+          "uri": "https://www.nccal.gov.kw/pages/monumentsandmuseums/%d8%a8%d9%88%d8%a7%d8%a8%d8%a7%d8%aa-%d8%b3%d9%88%d8%b1-%d8%a7%d9%84%d9%83%d9%88%d9%8a%d8%aa"
+        },
+        {
+          "filename": "kw-kuna-third-wall-exa.txt",
+          "sha256": "f507fcc8af8871db51a60b862cf4fb1c5f8de100dfa9c1f88fc5d2914ab25a23",
+          "uri": "https://www.kuna.net.kw/ArticleDetails.aspx?id=2743090"
+        },
+        {
+          "filename": "kw-worldwide-jahra.html",
+          "sha256": "3b60bb8939cb7a19fa17063f6859ae677ba4f2cf866442a590036e82ce9766a1",
+          "uri": "https://worldwidepanorama.org/wwp308/AbdulazizAAlShalabi-4539.html"
+        },
+        {
+          "filename": "kw-jahra-gate-osm-full.xml",
+          "sha256": "243e5c138ebc31ec73b42fb20fc6293b0aea24007afc08dd1472f27381dc63b3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1043265719/full"
+        },
+        {
+          "filename": "kw-jahra-gate-osm-v2.xml",
+          "sha256": "142e013f788d79944e2cc5b482cd5d5d4f4b8dd3d99f57ada94467a814ff9975",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1043265719/2"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Closest covered WGS84 0.001-degree grid point to the area representative point of the mapped and publicly named rock-art landscape. It marks the whole site area.",
+        "point": [
+          51.401,
+          25.955
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/226440679/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently matched the mapped outline to the Qatar Museums heritage entry. Confirmed the closest internal 0.001-degree grid point to the polygon centre as the site-wide marker.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Closest covered WGS84 0.001-degree grid point to the area representative point of the mapped and publicly named rock-art landscape. It marks the whole site area.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Qatar Museums",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Qatar Museums records a concentration of petroglyphs in the low limestone hills at Al Jassasiya and describes the archaeological survey of the public heritage area.",
+        "description_zh": "卡塔尔博物馆记载，阿尔贾萨西亚的低矮石灰岩丘陵集中分布岩刻，并记录了这片文保遗址区的考古调查。",
+        "details": "卡塔尔博物馆记载，阿尔贾萨西亚的低矮石灰岩丘陵集中分布岩刻，并记录了这片文保遗址区的考古调查。",
+        "geography": {
+          "authority_id": "supplement:auth:qa-public:al-jassasiya-rock-art-landscape",
+          "countries": [
+            "QA"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The national museums authority identifies the mapped landscape and describes the field inventory of its rock carvings.",
+            "id": "auth:qa-public:al-jassasiya-rock-art-landscape:qa-museums-jassasiya-exa.txt",
+            "license": null,
+            "publisher": "Qatar Museums",
+            "revision": "Heritage site official entry, text snapshot Original SHA-256 ba209155ff2ae2bb214f8e330b46cebd20a97106810d3fdbb8aba09b5b0ca817.",
+            "title": "Al Jassasiya Rock Art Site",
+            "uri": "https://qm.org.qa/en/visit/heritage-sites/al-jassasiya-rock-art-site/"
+          }
+        },
+        "id": "auth:qa-public:al-jassasiya-rock-art-landscape",
+        "location_precision": null,
+        "names": [
+          "Al Jassasiya Rock Art Landscape",
+          "阿尔贾萨西亚岩刻遗址",
+          "贾萨西亚岩画区",
+          "Al Jassasiya Rock Art Site",
+          "Al Jassasiya Petroglyphs",
+          "الجساسية"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          51.401,
+          25.955
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The national museums authority identifies the mapped landscape and describes the field inventory of its rock carvings.",
+            "id": "auth:qa-public:al-jassasiya-rock-art-landscape:qa-museums-jassasiya-exa.txt",
+            "license": null,
+            "publisher": "Qatar Museums",
+            "revision": "Heritage site official entry, text snapshot Original SHA-256 ba209155ff2ae2bb214f8e330b46cebd20a97106810d3fdbb8aba09b5b0ca817.",
+            "title": "Al Jassasiya Rock Art Site",
+            "uri": "https://qm.org.qa/en/visit/heritage-sites/al-jassasiya-rock-art-site/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies the mapped geometry used to calculate the representative point.",
+            "id": "auth:qa-public:al-jassasiya-rock-art-landscape:qa-jassasiya-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 226440679, full nodes Original SHA-256 f39a551001e09b5c951ccc68291d34ad9a82f2ed44b2cf5e80b09eefd319f59c.",
+            "title": "Al Jassasiya Petroglyphs mapped boundary",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/226440679/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named outline and its node sequence.",
+            "id": "auth:qa-public:al-jassasiya-rock-art-landscape:qa-jassasiya-osm-v8.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 226440679 revision 8 Original SHA-256 7c0956b33d8015c9fd020cafb461c583badee22a30cccb5413ac5b7127ce9de5.",
+            "title": "Al Jassasiya Petroglyphs fixed feature version",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/226440679/8"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the reuse licence and required attribution for the open geodata.",
+            "id": "auth:qa-public:al-jassasiya-rock-art-landscape:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL 1.0 licence notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://qm.org.qa/en/visit/heritage-sites/al-jassasiya-rock-art-site/",
+        "title": "Al Jassasiya Rock Art Landscape",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "qa-museums-jassasiya-exa.txt",
+          "sha256": "ba209155ff2ae2bb214f8e330b46cebd20a97106810d3fdbb8aba09b5b0ca817",
+          "uri": "https://qm.org.qa/en/visit/heritage-sites/al-jassasiya-rock-art-site/"
+        },
+        {
+          "filename": "qa-jassasiya-osm-full.xml",
+          "sha256": "f39a551001e09b5c951ccc68291d34ad9a82f2ed44b2cf5e80b09eefd319f59c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/226440679/full"
+        },
+        {
+          "filename": "qa-jassasiya-osm-v8.xml",
+          "sha256": "7c0956b33d8015c9fd020cafb461c583badee22a30cccb5413ac5b7127ce9de5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/226440679/8"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point computed within the fixed ODbL outline of the individually named restored fort. It identifies the fort rather than a separate village.",
+        "point": [
+          51.1304026,
+          26.0512925
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1376405860/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read Qatar Museums’ account of the distinct fort and its restoration and recalculated the pinned ODbL outline point. The attributed date of original construction remains unsettled.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point computed within the fixed ODbL outline of the individually named restored fort. It identifies the fort rather than a separate village.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Qatar Museums",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Qatar Museums documents this northwest Qatari fort and its courtyard, towers and conservation. The precise date of its original construction remains uncertain.",
+        "description_zh": "卡塔尔博物馆记录了这座位于卡塔尔西北部的堡垒及其庭院、塔楼和修复情况。堡垒初建的确切年代尚未确定。",
+        "details": "卡塔尔博物馆记录了这座位于卡塔尔西北部的堡垒及其庭院、塔楼和修复情况。堡垒初建的确切年代尚未确定。",
+        "geography": {
+          "authority_id": "supplement:auth:qa-public:al-rekayat-historic-fort",
+          "countries": [
+            "QA"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the separate fort, its architecture and conservation, and the uncertainty of the original construction date.",
+            "id": "auth:qa-public:al-rekayat-historic-fort:qa-museums-rekayat-exa.txt",
+            "license": null,
+            "publisher": "Qatar Museums",
+            "revision": "Heritage site official entry, text snapshot Original SHA-256 417e548607adc5005eea4f88a6fa38a34fb596d181ec8b5a8cb27ec9bb634719.",
+            "title": "Al Rekayat Fort",
+            "uri": "https://qm.org.qa/en/visit/heritage-sites/al-rekayat-fort/"
+          }
+        },
+        "id": "auth:qa-public:al-rekayat-historic-fort",
+        "location_precision": null,
+        "names": [
+          "Al Rekayat Historic Fort",
+          "阿尔雷卡亚特历史堡垒",
+          "雷卡亚特堡",
+          "Al Rekayat Fort",
+          "Al Rakayat Fort",
+          "Kalet Al Rakay",
+          "قلعة الركيات"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          51.1304026,
+          26.0512925
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the separate fort, its architecture and conservation, and the uncertainty of the original construction date.",
+            "id": "auth:qa-public:al-rekayat-historic-fort:qa-museums-rekayat-exa.txt",
+            "license": null,
+            "publisher": "Qatar Museums",
+            "revision": "Heritage site official entry, text snapshot Original SHA-256 417e548607adc5005eea4f88a6fa38a34fb596d181ec8b5a8cb27ec9bb634719.",
+            "title": "Al Rekayat Fort",
+            "uri": "https://qm.org.qa/en/visit/heritage-sites/al-rekayat-fort/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies the mapped geometry used to calculate the representative point.",
+            "id": "auth:qa-public:al-rekayat-historic-fort:qa-rekayat-fort-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 1376405860, full nodes Original SHA-256 ecd830354043e3cae34e735b0c0cb2e748e587c4b4e53cf9d7f1c95d01343459.",
+            "title": "Kalet Al Rakay mapped boundary",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1376405860/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named outline and its node sequence.",
+            "id": "auth:qa-public:al-rekayat-historic-fort:qa-rekayat-fort-osm-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 1376405860 revision 2 Original SHA-256 9b77e5c4f43d226f6bd7c180e368504e87c78a58189e7d0d8cfbfdbe21024414.",
+            "title": "Kalet Al Rakay fixed feature version",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1376405860/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the reuse licence and required attribution for the open geodata.",
+            "id": "auth:qa-public:al-rekayat-historic-fort:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL 1.0 licence notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://qm.org.qa/en/visit/heritage-sites/al-rekayat-fort/",
+        "title": "Al Rekayat Historic Fort",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "qa-museums-rekayat-exa.txt",
+          "sha256": "417e548607adc5005eea4f88a6fa38a34fb596d181ec8b5a8cb27ec9bb634719",
+          "uri": "https://qm.org.qa/en/visit/heritage-sites/al-rekayat-fort/"
+        },
+        {
+          "filename": "qa-rekayat-fort-osm-full.xml",
+          "sha256": "ecd830354043e3cae34e735b0c0cb2e748e587c4b4e53cf9d7f1c95d01343459",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1376405860/full"
+        },
+        {
+          "filename": "qa-rekayat-fort-osm-v2.xml",
+          "sha256": "9b77e5c4f43d226f6bd7c180e368504e87c78a58189e7d0d8cfbfdbe21024414",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1376405860/2"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Named ODbL ancient town point rounded to three decimal degrees. The fieldwork booklet and a separate specialist study identify the settlement on the east bank south of Dongola, with independent control from the published bridge inventory.",
+        "point": [
+          30.498,
+          19.122
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/6039124685/1",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Recalculated the rounded ODbL town point and compared it with Harrell’s site position and independent bridge geography. Verified agreement with Welsby’s placement on the east bank about seven kilometres south of Dongola Bridge, and rejected conflicting gazetteer points.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Named ODbL ancient town point rounded to three decimal degrees. The fieldwork booklet and a separate specialist study identify the settlement on the east bank south of Dongola, with independent control from the published bridge inventory.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Derek A. Welsby / Sudan Archaeological Research Society",
+          "James A. Harrell / Journal of Ancient Egyptian Architecture",
+          "Nile Basin Initiative Secretariat",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The fieldwork of the Sudan Archaeological Research Society records Kawa, known in Egyptian as Gematon, as an ancient town on the east bank of the Nile. Surveys describe the settlement mound and its former monumental precincts.",
+        "description_zh": "苏丹考古研究学会的田野调查记载，卡瓦古城又称杰马通，位于尼罗河东岸。调查记录了古城土丘及其历史建筑遗存。",
+        "details": "苏丹考古研究学会的田野调查记载，卡瓦古城又称杰马通，位于尼罗河东岸。调查记录了古城土丘及其历史建筑遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:sd-public:kawa-gematon-archaeological-town",
+          "countries": [
+            "SD"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the ancient town mound immediately east of the Nile, approximately seven kilometres south of the Dongola bridge.",
+            "id": "auth:sd-public:kawa-gematon-archaeological-town:sd-kawa-derek-welsby.pdf",
+            "license": null,
+            "publisher": "Derek A. Welsby / Sudan Archaeological Research Society",
+            "revision": "Qatar–Sudan Archaeological Project booklet, p. 3 Original SHA-256 ff588555ab378e04c3a2aaed82067c24bdc680e1664875c926e002f7218884ff.",
+            "title": "Kawa: The History and Archaeology of the Site",
+            "uri": "https://www.sudarchrs.org.uk/wp-content/uploads/2018/07/Kawa_QSAP_English_booklet.pdf"
+          }
+        },
+        "id": "auth:sd-public:kawa-gematon-archaeological-town",
+        "location_precision": null,
+        "names": [
+          "Kawa (Gematon) Archaeological Town Landscape",
+          "卡瓦古城遗址",
+          "杰马通古城",
+          "Kawa Archaeological Site",
+          "Gematon",
+          "Gem Aten",
+          "الكوة الأثرية"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          30.498,
+          19.122
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the ancient town mound immediately east of the Nile, approximately seven kilometres south of the Dongola bridge.",
+            "id": "auth:sd-public:kawa-gematon-archaeological-town:sd-kawa-derek-welsby.pdf",
+            "license": null,
+            "publisher": "Derek A. Welsby / Sudan Archaeological Research Society",
+            "revision": "Qatar–Sudan Archaeological Project booklet, p. 3 Original SHA-256 ff588555ab378e04c3a2aaed82067c24bdc680e1664875c926e002f7218884ff.",
+            "title": "Kawa: The History and Archaeology of the Site",
+            "uri": "https://www.sudarchrs.org.uk/wp-content/uploads/2018/07/Kawa_QSAP_English_booklet.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the distinct ancient Gematon locality on the east bank south of Dongola; used only to corroborate the wider site coordinate.",
+            "id": "auth:sd-public:kawa-gematon-archaeological-town:sd-kawa-harrell-2016.pdf",
+            "license": "CC BY-NC 2.0",
+            "publisher": "James A. Harrell / Journal of Ancient Egyptian Architecture",
+            "revision": "JAEA 1 (2016), p. 29 location table Original SHA-256 e7046b66c730824411d6212ec91daf84d98ff8bae751a22e0dfc1a3b7096288f.",
+            "title": "Varieties and sources of sandstone used in Ancient Egyptian temples",
+            "uri": "https://web.ujaen.es/investiga/egiptologia/journalarchitecture/downloads/JAEA1_Harrell.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides a separate geographic control for the modern bridge referenced in the archaeological publication.",
+            "id": "auth:sd-public:kawa-gematon-archaeological-town:sd-nbi-bridges.pdf",
+            "license": null,
+            "publisher": "Nile Basin Initiative Secretariat",
+            "revision": "2022 WRM-2022-02, Annex 2 Sudan bridges Original SHA-256 54dae12b49abc391d16d1ee16f2214892e1b09a6704141e03faad349b9f131f9.",
+            "title": "Nile River Navigation, bridge inventory",
+            "uri": "https://nilebasin.org/sites/default/files/2023-09/WRM-2022-02_Nile%2520River%2520Navigation.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Pins the named public geographic point for the archaeological locality.",
+            "id": "auth:sd-public:kawa-gematon-archaeological-town:sd-kawa-osm-v1.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM node 6039124685 version 1 Original SHA-256 8375056d75f5aa71b117777da3691f0d8e37e9ad015330298aac824f5b1cee87.",
+            "title": "Kawa mapped archaeological locality",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/6039124685/1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the reuse licence and required attribution for the open geodata.",
+            "id": "auth:sd-public:kawa-gematon-archaeological-town:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public ODbL 1.0 licence notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.sudarchrs.org.uk/wp-content/uploads/2018/07/Kawa_QSAP_English_booklet.pdf",
+        "title": "Kawa (Gematon) Archaeological Town Landscape",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sd-kawa-derek-welsby.pdf",
+          "sha256": "ff588555ab378e04c3a2aaed82067c24bdc680e1664875c926e002f7218884ff",
+          "uri": "https://www.sudarchrs.org.uk/wp-content/uploads/2018/07/Kawa_QSAP_English_booklet.pdf"
+        },
+        {
+          "filename": "sd-kawa-harrell-2016.pdf",
+          "sha256": "e7046b66c730824411d6212ec91daf84d98ff8bae751a22e0dfc1a3b7096288f",
+          "uri": "https://web.ujaen.es/investiga/egiptologia/journalarchitecture/downloads/JAEA1_Harrell.pdf"
+        },
+        {
+          "filename": "sd-nbi-bridges.pdf",
+          "sha256": "54dae12b49abc391d16d1ee16f2214892e1b09a6704141e03faad349b9f131f9",
+          "uri": "https://nilebasin.org/sites/default/files/2023-09/WRM-2022-02_Nile%2520River%2520Navigation.pdf"
+        },
+        {
+          "filename": "sd-kawa-osm-v1.xml",
+          "sha256": "8375056d75f5aa71b117777da3691f0d8e37e9ad015330298aac824f5b1cee87",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/6039124685/1"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": "http://www.wikidata.org/entity/Q2",
+        "method": "wikidata",
+        "note": "Active CC0 Wikidata site statement rounded to three decimal degrees as the ancient city-area point. The plotted location is consistent with the eastern-bank public archaeological polygon, checked against the Soba Bridge control.",
+        "point": [
+          32.681,
+          15.524
+        ],
+        "precision": 2.777777777778e-05,
+        "rank": "normal",
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q1247214.json?revision=2436782024",
+        "statement_id": "Q1247214$C74EE571-1D19-416C-9E4A-EC18390A6581"
+      },
+      "independent_review": {
+        "method": "Independently compared the Warsaw field project, the published eastern-bank archaeological polygon (Fig. 1) and the NBI coordinate of Soba Bridge. Recalculated local geographic scale and confirmed the rounded, fixed CC0 place point lies within the historic city area.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Active CC0 Wikidata site statement rounded to three decimal degrees as the ancient city-area point. The plotted location is consistent with the eastern-bank public archaeological polygon, checked against the Soba Bridge control.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Polish Centre of Mediterranean Archaeology, University of Warsaw",
+          "Łukasz Kurcz and Mariusz Drzewiecki / Sudan Archaeological Research Society",
+          "Nile Basin Initiative Secretariat",
+          "Wikidata contributors"
+        ],
+        "description": "The Polish Centre of Mediterranean Archaeology studies the medieval capital of Alwa at Soba. A published field survey locates the remains on the east bank of the Blue Nile within part of the modern settlement.",
+        "description_zh": "波兰地中海考古中心调查了阿尔瓦王国的中世纪都城索巴。公开考察报告将古城遗存标在青尼罗河东岸、现代聚落的一部分区域内。",
+        "details": "波兰地中海考古中心调查了阿尔瓦王国的中世纪都城索巴。公开考察报告将古城遗存标在青尼罗河东岸、现代聚落的一部分区域内。",
+        "geography": {
+          "authority_id": "supplement:auth:sd-public:soba-east-medieval-capital-archaeological-landscape",
+          "countries": [
+            "SD"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the medieval capital and the modern Soba locality as the context of research.",
+            "id": "auth:sd-public:soba-east-medieval-capital-archaeological-landscape:sd-soba-pcma-exa.txt",
+            "license": null,
+            "publisher": "Polish Centre of Mediterranean Archaeology, University of Warsaw",
+            "revision": "Official research project text snapshot Original SHA-256 0e5bf741724eb444f21c7c9419c20112511794046fe791807777229d89eeca8d.",
+            "title": "Soba East research project",
+            "uri": "https://pcma.uw.edu.pl/en/2019/01/25/soba-2/"
+          }
+        },
+        "id": "auth:sd-public:soba-east-medieval-capital-archaeological-landscape",
+        "location_precision": null,
+        "names": [
+          "Soba East Medieval Capital Archaeological Landscape",
+          "索巴东岸中世纪都城遗址",
+          "索巴古城",
+          "Ancient Soba East",
+          "Soba archaeological site",
+          "Soba, capital of Alwa",
+          "سوبا شرق"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.681,
+          15.524
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the medieval capital and the modern Soba locality as the context of research.",
+            "id": "auth:sd-public:soba-east-medieval-capital-archaeological-landscape:sd-soba-pcma-exa.txt",
+            "license": null,
+            "publisher": "Polish Centre of Mediterranean Archaeology, University of Warsaw",
+            "revision": "Official research project text snapshot Original SHA-256 0e5bf741724eb444f21c7c9419c20112511794046fe791807777229d89eeca8d.",
+            "title": "Soba East research project",
+            "uri": "https://pcma.uw.edu.pl/en/2019/01/25/soba-2/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Plots the ancient city area on the eastern bank and distinguishes the archaeological site from wider modern Soba.",
+            "id": "auth:sd-public:soba-east-medieval-capital-archaeological-landscape:sd-soba-sars-article.pdf",
+            "license": null,
+            "publisher": "Łukasz Kurcz and Mariusz Drzewiecki / Sudan Archaeological Research Society",
+            "revision": "Sudan & Nubia 26 (2022), p. 213 Fig. 1 Original SHA-256 9e7025ae98ae0bd2e277a30f2a8e1a96351533128a66a49d8a4cdcba8eff3db2.",
+            "title": "Living on the remains of a medieval capital",
+            "uri": "https://www.sudarchrs.org.uk/wp-content/uploads/2023/09/SARS_SN26_Kurcz-Drzewiecki.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Provides an independent geographic control for the road bridge shown in the published map.",
+            "id": "auth:sd-public:soba-east-medieval-capital-archaeological-landscape:sd-nbi-bridges.pdf",
+            "license": null,
+            "publisher": "Nile Basin Initiative Secretariat",
+            "revision": "2022 WRM-2022-02, Annex 2 Sudan bridges Original SHA-256 54dae12b49abc391d16d1ee16f2214892e1b09a6704141e03faad349b9f131f9.",
+            "title": "Nile River Navigation, bridge inventory",
+            "uri": "https://nilebasin.org/sites/default/files/2023-09/WRM-2022-02_Nile%2520River%2520Navigation.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the published site point used after rounding at archaeological landscape scale.",
+            "id": "auth:sd-public:soba-east-medieval-capital-archaeological-landscape:sd-soba-wd-r2436782024.json",
+            "license": "CC0",
+            "publisher": "Wikidata contributors",
+            "revision": "Q1247214 revision 2436782024, selected active P625 Original SHA-256 43d11bd923362ef45558ea1229ff71acbcf89fc8c6aa2eabd213430e92df7112.",
+            "title": "Soba structured WGS84 coordinate, fixed record",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q1247214.json?revision=2436782024"
+          }
+        ],
+        "source_uri": "https://pcma.uw.edu.pl/en/2019/01/25/soba-2/",
+        "title": "Soba East Medieval Capital Archaeological Landscape",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sd-soba-pcma-exa.txt",
+          "sha256": "0e5bf741724eb444f21c7c9419c20112511794046fe791807777229d89eeca8d",
+          "uri": "https://pcma.uw.edu.pl/en/2019/01/25/soba-2/"
+        },
+        {
+          "filename": "sd-soba-sars-article.pdf",
+          "sha256": "9e7025ae98ae0bd2e277a30f2a8e1a96351533128a66a49d8a4cdcba8eff3db2",
+          "uri": "https://www.sudarchrs.org.uk/wp-content/uploads/2023/09/SARS_SN26_Kurcz-Drzewiecki.pdf"
+        },
+        {
+          "filename": "sd-nbi-bridges.pdf",
+          "sha256": "54dae12b49abc391d16d1ee16f2214892e1b09a6704141e03faad349b9f131f9",
+          "uri": "https://nilebasin.org/sites/default/files/2023-09/WRM-2022-02_Nile%2520River%2520Navigation.pdf"
+        },
+        {
+          "filename": "sd-soba-wd-r2436782024.json",
+          "sha256": "43d11bd923362ef45558ea1229ff71acbcf89fc8c6aa2eabd213430e92df7112",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q1247214.json?revision=2436782024"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "GeoNames island feature 1547220 gives the WGS84 longitude and latitude for the entire named island. Round to three decimal degrees and confirm the position falls on the land polygon constructed from public coastline data. The point represents the island-scale historic landscape.",
+        "point": [
+          77.517,
+          -37.833
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/1547220/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The territorial archive identifies Heurtin’s 1871 farming attempt with Amsterdam Island. Independently reproduced the rounded, licensed gazetteer representative point within the whole island outline.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "GeoNames island feature 1547220 gives the WGS84 longitude and latitude for the entire named island. Round to three decimal degrees and confirm the position falls on the land polygon constructed from public coastline data. The point represents the island-scale historic landscape.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Terres australes et antarctiques françaises",
+          "GeoNames",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "In 1871 the Heurtin enterprise attempted farming and introduced livestock on Île Amsterdam. Archaeological fieldwork investigated remains associated with the former Heurtin house locality.",
+        "description_zh": "1871年，厄尔坦等人在阿姆斯特丹岛尝试开垦，并引入牲畜。考古调查研究了与旧厄尔坦住宅有关的遗存。",
+        "details": "1871年，厄尔坦等人在阿姆斯特丹岛尝试开垦，并引入牲畜。考古调查研究了与旧厄尔坦住宅有关的遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:tf-public:amsterdam-island-historic-heurtin-farming-landscape",
+          "countries": [
+            "TF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The territorial history connects the island’s early farming attempt to Heurtin in 1871.",
+            "id": "auth:tf-public:amsterdam-island-historic-heurtin-farming-landscape:tf-taaf-sites-history.html",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises",
+            "revision": "Principal historic sites inventory; accessed 30 November 2026 Original SHA-256 49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a.",
+            "title": "À la découverte des sites historiques",
+            "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+          }
+        },
+        "id": "auth:tf-public:amsterdam-island-historic-heurtin-farming-landscape",
+        "location_precision": null,
+        "names": [
+          "Amsterdam Island Historic Farming Landscape",
+          "Île Amsterdam",
+          "Maison Heurtin",
+          "Île Amsterdam Heurtin settlement attempt",
+          "阿姆斯特丹岛历史农垦景观"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          77.517,
+          -37.833
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The territorial history connects the island’s early farming attempt to Heurtin in 1871.",
+            "id": "auth:tf-public:amsterdam-island-historic-heurtin-farming-landscape:tf-taaf-sites-history.html",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises",
+            "revision": "Principal historic sites inventory; accessed 30 November 2026 Original SHA-256 49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a.",
+            "title": "À la découverte des sites historiques",
+            "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The territorial archaeological authority records survey work at the site known as Maison Heurtin.",
+            "id": "auth:tf-public:amsterdam-island-historic-heurtin-farming-landscape:tf-taaf-archaeology.html",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises",
+            "revision": "Archaeological missions of 1993–1996, accessed 30 November 2026 Original SHA-256 f5c068f9e330622f357e255fea11a695ddea67d7896658f572a76e093c66c801.",
+            "title": "Archéologie du patrimoine historique des TAAF",
+            "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/archeologie/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The geographic source gives a separate named island and its representative position.",
+            "id": "auth:tf-public:amsterdam-island-historic-heurtin-farming-landscape:tf-amsterdam-gn.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "WGS84 feature 1547220, T.ISL Original SHA-256 601a035a8b1e211bec57b64eb35a0bf250c6cbc7b5f48ea55da44905876dcada.",
+            "title": "GeoNames: Île Amsterdam",
+            "uri": "https://sws.geonames.org/1547220/about.rdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "GeoNames provides public data under a Creative Commons Attribution licence.",
+            "id": "auth:tf-public:amsterdam-island-historic-heurtin-farming-landscape:geonames-dataset-license.html",
+            "license": null,
+            "publisher": "GeoNames",
+            "revision": "GeoNames public licensing statement Original SHA-256 c319dee3b9861b0f83fe2da2efdf877699a091112c0891d815f42a8b00f9c392.",
+            "title": "Open geographic data licensing",
+            "uri": "https://www.geonames.org/export/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The open coast geometry corroborates a map point within the named island’s land area.",
+            "id": "auth:tf-public:amsterdam-island-historic-heurtin-farming-landscape:tf-amsterdam-coast.osm",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Public coastline snapshot, 30 November 2026 Original SHA-256 9ca0640066aa09ff718f3410e2f429a6e7b973d8449eec3dec589ed4a6549c5d.",
+            "title": "OpenStreetMap coastline geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=77.470,-37.890,77.604,-37.778"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Coastline verification uses an attributed OpenStreetMap extract.",
+            "id": "auth:tf-public:amsterdam-island-historic-heurtin-farming-landscape:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licensing notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright notice",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/",
+        "title": "Amsterdam Island Historic Farming Landscape",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tf-taaf-sites-history.html",
+          "sha256": "49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a",
+          "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+        },
+        {
+          "filename": "tf-taaf-archaeology.html",
+          "sha256": "f5c068f9e330622f357e255fea11a695ddea67d7896658f572a76e093c66c801",
+          "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/archeologie/"
+        },
+        {
+          "filename": "tf-amsterdam-gn.rdf",
+          "sha256": "601a035a8b1e211bec57b64eb35a0bf250c6cbc7b5f48ea55da44905876dcada",
+          "uri": "https://sws.geonames.org/1547220/about.rdf"
+        },
+        {
+          "filename": "geonames-dataset-license.html",
+          "sha256": "c319dee3b9861b0f83fe2da2efdf877699a091112c0891d815f42a8b00f9c392",
+          "uri": "https://www.geonames.org/export/"
+        },
+        {
+          "filename": "tf-amsterdam-coast.osm",
+          "sha256": "9ca0640066aa09ff718f3410e2f429a6e7b973d8449eec3dec589ed4a6549c5d",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=77.470,-37.890,77.604,-37.778"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Transform the approximate grid centre of the published terrain-model figure 4 (RGTAAF07 / UTM 39S, EPSG:7076) to longitude and latitude in WGS84. Round to two decimal degrees for a larger coastal-landscape representative point. The open coast check places the rounded point on Île de la Possession, inland of the excavated area.",
+        "point": [
+          51.8,
+          -46.39
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://hal.science/hal-04518572v1/file/2019_Motte_Vidal_Crozet_ValleeDesPhoquiers_bsr.pdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the geological and artefact context and grid on published terrain-model Figure 4, then independently transformed the grid centre from RGTAAF07 to WGS84. Checked the rounded approximate location on Île de la Possession and retained the historical landscape scale.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Transform the approximate grid centre of the published terrain-model figure 4 (RGTAAF07 / UTM 39S, EPSG:7076) to longitude and latitude in WGS84. Round to two decimal degrees for a larger coastal-landscape representative point. The open coast check places the rounded point on Île de la Possession, inland of the excavated area.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Virginie Motte and Jonhattan Vidal / Direction des affaires culturelles de La Réunion",
+          "Terres australes et antarctiques françaises",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "On Île de la Possession, the nineteenth-century sealing landscape at Baie Américaine includes the archaeological remains of an early shore camp. Archaeologists surveyed the historic activity area at Vallée des phoquiers.",
+        "description_zh": "克罗泽群岛占有岛的美利坚湾曾是十九世纪的捕海豹作业区，保留早期岸上营地遗存。考古学家调查了湾内的海豹谷历史作业区。",
+        "details": "克罗泽群岛占有岛的美利坚湾曾是十九世纪的捕海豹作业区，保留早期岸上营地遗存。考古学家调查了湾内的海豹谷历史作业区。",
+        "geography": {
+          "authority_id": "supplement:auth:tf-public:baie-americaine-historic-sealing-landscape",
+          "countries": [
+            "TF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The survey places the named shore camp within Baie Américaine. Figure 4 gives the georeferenced activity area.",
+            "id": "auth:tf-public:baie-americaine-historic-sealing-landscape:tf-crozet-field-report.pdf",
+            "license": "CC BY 4.0",
+            "publisher": "Virginie Motte and Jonhattan Vidal / Direction des affaires culturelles de La Réunion",
+            "revision": "2017–2018 fieldwork, HAL hal-04518572 v1, figures 1 and 4 Original SHA-256 821b60e2b5c8670d92ad116cd367a53a40f652d26047103634081bf230624f47.",
+            "title": "Archipel Crozet: Vallée des phoquiers, relevés topographiques et stratigraphiques",
+            "uri": "https://hal.science/hal-04518572v1/file/2019_Motte_Vidal_Crozet_ValleeDesPhoquiers_bsr.pdf"
+          }
+        },
+        "id": "auth:tf-public:baie-americaine-historic-sealing-landscape",
+        "location_precision": null,
+        "names": [
+          "Baie Américaine Historic Sealing Landscape, Crozet",
+          "Baie Américaine",
+          "Vallée des phoquiers",
+          "克罗泽群岛美利坚湾历史捕海豹区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          51.8,
+          -46.39
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The survey places the named shore camp within Baie Américaine. Figure 4 gives the georeferenced activity area.",
+            "id": "auth:tf-public:baie-americaine-historic-sealing-landscape:tf-crozet-field-report.pdf",
+            "license": "CC BY 4.0",
+            "publisher": "Virginie Motte and Jonhattan Vidal / Direction des affaires culturelles de La Réunion",
+            "revision": "2017–2018 fieldwork, HAL hal-04518572 v1, figures 1 and 4 Original SHA-256 821b60e2b5c8670d92ad116cd367a53a40f652d26047103634081bf230624f47.",
+            "title": "Archipel Crozet: Vallée des phoquiers, relevés topographiques et stratigraphiques",
+            "uri": "https://hal.science/hal-04518572v1/file/2019_Motte_Vidal_Crozet_ValleeDesPhoquiers_bsr.pdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The authority describes early nineteenth-century shore installations in the named valley.",
+            "id": "auth:tf-public:baie-americaine-historic-sealing-landscape:tf-taaf-sites-history.html",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises",
+            "revision": "Crozet chapter, accessed 30 November 2026 Original SHA-256 49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a.",
+            "title": "À la découverte des sites historiques",
+            "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The open coast geometry corroborates a map point within the named island’s land area.",
+            "id": "auth:tf-public:baie-americaine-historic-sealing-landscape:tf-crozet-possession-coast.osm",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Public coastline snapshot, 30 November 2026 Original SHA-256 59c26d487d9a24bed9388ac043b79b74f1223a669f10a31eed51aa888b8eab59.",
+            "title": "OpenStreetMap coastline geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=51.600,-46.510,51.925,-46.315"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Coastline verification uses an attributed OpenStreetMap extract.",
+            "id": "auth:tf-public:baie-americaine-historic-sealing-landscape:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licensing notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright notice",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://hal.science/hal-04518572v1/file/2019_Motte_Vidal_Crozet_ValleeDesPhoquiers_bsr.pdf",
+        "title": "Baie Américaine Historic Sealing Landscape, Crozet",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tf-crozet-field-report.pdf",
+          "sha256": "821b60e2b5c8670d92ad116cd367a53a40f652d26047103634081bf230624f47",
+          "uri": "https://hal.science/hal-04518572v1/file/2019_Motte_Vidal_Crozet_ValleeDesPhoquiers_bsr.pdf"
+        },
+        {
+          "filename": "tf-taaf-sites-history.html",
+          "sha256": "49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a",
+          "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+        },
+        {
+          "filename": "tf-crozet-possession-coast.osm",
+          "sha256": "59c26d487d9a24bed9388ac043b79b74f1223a669f10a31eed51aa888b8eab59",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=51.600,-46.510,51.925,-46.315"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "GeoNames island feature 1546959 gives the WGS84 longitude and latitude for the entire named island. Round to three decimal degrees and confirm the position falls on the land polygon constructed from public coastline data. The point represents the island-scale historic landscape.",
+        "point": [
+          70.046,
+          -49.478
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/1546959/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the territory history which independently names the Port-des-Îles residence and processing landscape on Île aux Cochons in the Kerguelen group. Confirmed the separate GeoNames record for this named island, recomputed rounded coordinates and checked containment in its public shoreline.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "GeoNames island feature 1546959 gives the WGS84 longitude and latitude for the entire named island. Round to three decimal degrees and confirm the position falls on the land polygon constructed from public coastline data. The point represents the island-scale historic landscape.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Terres australes et antarctiques françaises",
+          "GeoNames",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Île aux Cochons in Port-des-Îles was a stopping place used by nineteenth-century hunting crews. The heritage authority records evidence of oil processing and a shared depository for crews’ mail and messages.",
+        "description_zh": "十九世纪，捕海豹船队曾在凯尔盖朗莫尔比昂湾的科雄岛停留。当地遗产管理机构记录了油脂加工遗存，以及船员共用的信件和留言存放处。",
+        "details": "十九世纪，捕海豹船队曾在凯尔盖朗莫尔比昂湾的科雄岛停留。当地遗产管理机构记录了油脂加工遗存，以及船员共用的信件和留言存放处。",
+        "geography": {
+          "authority_id": "supplement:auth:tf-public:ile-aux-cochons-historic-sealing-landscape",
+          "countries": [
+            "TF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The authority assigns the documented shore activities and mail depository to the Kerguelen island’s separate landscape.",
+            "id": "auth:tf-public:ile-aux-cochons-historic-sealing-landscape:tf-taaf-sites-history.html",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises",
+            "revision": "Principal historic sites inventory; accessed 30 November 2026 Original SHA-256 49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a.",
+            "title": "À la découverte des sites historiques",
+            "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+          }
+        },
+        "id": "auth:tf-public:ile-aux-cochons-historic-sealing-landscape",
+        "location_precision": null,
+        "names": [
+          "Île aux Cochons Historic Sealing Landscape, Kerguelen",
+          "Île aux Cochons",
+          "Port-des-Îles: Île aux Cochons",
+          "凯尔盖朗群岛科雄岛历史捕海豹区"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          70.046,
+          -49.478
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The authority assigns the documented shore activities and mail depository to the Kerguelen island’s separate landscape.",
+            "id": "auth:tf-public:ile-aux-cochons-historic-sealing-landscape:tf-taaf-sites-history.html",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises",
+            "revision": "Principal historic sites inventory; accessed 30 November 2026 Original SHA-256 49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a.",
+            "title": "À la découverte des sites historiques",
+            "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The geographic source gives a separate named island and its representative position.",
+            "id": "auth:tf-public:ile-aux-cochons-historic-sealing-landscape:tf-ile-aux-cochons-kerguelen-gn.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "WGS84 feature 1546959, T.ISL Original SHA-256 178788936a3d169706bb013d8f60d3960d016e42bbc1d6ad82156d8f71b4a01c.",
+            "title": "GeoNames: Île aux Cochons",
+            "uri": "https://sws.geonames.org/1546959/about.rdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "GeoNames provides public data under a Creative Commons Attribution licence.",
+            "id": "auth:tf-public:ile-aux-cochons-historic-sealing-landscape:geonames-dataset-license.html",
+            "license": null,
+            "publisher": "GeoNames",
+            "revision": "GeoNames public licensing statement Original SHA-256 c319dee3b9861b0f83fe2da2efdf877699a091112c0891d815f42a8b00f9c392.",
+            "title": "Open geographic data licensing",
+            "uri": "https://www.geonames.org/export/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The open coast geometry corroborates a map point within the named island’s land area.",
+            "id": "auth:tf-public:ile-aux-cochons-historic-sealing-landscape:tf-ker-port-des-iles-coast.osm",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Public coastline snapshot, 30 November 2026 Original SHA-256 c62bdcc69dbe8c792e47de13846012eb889d6340e0aacf0929cfbc1299889196.",
+            "title": "OpenStreetMap coastline geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=70.011,-49.520,70.121,-49.434"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Coastline verification uses an attributed OpenStreetMap extract.",
+            "id": "auth:tf-public:ile-aux-cochons-historic-sealing-landscape:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licensing notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright notice",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/",
+        "title": "Île aux Cochons Historic Sealing Landscape, Kerguelen",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tf-taaf-sites-history.html",
+          "sha256": "49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a",
+          "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+        },
+        {
+          "filename": "tf-ile-aux-cochons-kerguelen-gn.rdf",
+          "sha256": "178788936a3d169706bb013d8f60d3960d016e42bbc1d6ad82156d8f71b4a01c",
+          "uri": "https://sws.geonames.org/1546959/about.rdf"
+        },
+        {
+          "filename": "geonames-dataset-license.html",
+          "sha256": "c319dee3b9861b0f83fe2da2efdf877699a091112c0891d815f42a8b00f9c392",
+          "uri": "https://www.geonames.org/export/"
+        },
+        {
+          "filename": "tf-ker-port-des-iles-coast.osm",
+          "sha256": "c62bdcc69dbe8c792e47de13846012eb889d6340e0aacf0929cfbc1299889196",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=70.011,-49.520,70.121,-49.434"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "GeoNames island feature 1546992 gives the WGS84 longitude and latitude for the entire named island. Round to three decimal degrees and confirm the position falls on the land polygon constructed from public coastline data. The point represents the island-scale historic landscape.",
+        "point": [
+          70.092,
+          -49.471
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/1546992/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The territorial archive describes the distinct maritime event at Île du Chat. Independently matched the named Kerguelen island and its CC BY geographic record, and verified the rounded point within the land polygon at island scale.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "GeoNames island feature 1546992 gives the WGS84 longitude and latitude for the entire named island. Round to three decimal degrees and confirm the position falls on the land polygon constructed from public coastline data. The point represents the island-scale historic landscape.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Terres australes et antarctiques françaises",
+          "GeoNames",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The official heritage inventory connects Île du Chat to the historic sealing industry. The stranded Espérance, formerly named Alberta, is documented in the island’s shore landscape.",
+        "description_zh": "官方遗产名录将猫岛与当地历史捕海豹产业联系起来。曾名阿尔伯塔号、后来更名为埃斯佩兰斯号的船只搁浅后留在岛岸一带。",
+        "details": "官方遗产名录将猫岛与当地历史捕海豹产业联系起来。曾名阿尔伯塔号、后来更名为埃斯佩兰斯号的船只搁浅后留在岛岸一带。",
+        "geography": {
+          "authority_id": "supplement:auth:tf-public:ile-du-chat-historic-maritime-landscape",
+          "countries": [
+            "TF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The inventory records the stranded former service vessel at Île du Chat, within the wider Port-des-Îles group.",
+            "id": "auth:tf-public:ile-du-chat-historic-maritime-landscape:tf-taaf-sites-history.html",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises",
+            "revision": "Principal historic sites inventory; accessed 30 November 2026 Original SHA-256 49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a.",
+            "title": "À la découverte des sites historiques",
+            "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+          }
+        },
+        "id": "auth:tf-public:ile-du-chat-historic-maritime-landscape",
+        "location_precision": null,
+        "names": [
+          "Île du Chat Historic Maritime Landscape, Kerguelen",
+          "Île du Chat",
+          "Port-des-Îles: Île du Chat",
+          "凯尔盖朗群岛猫岛历史海事景观"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          70.092,
+          -49.471
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The inventory records the stranded former service vessel at Île du Chat, within the wider Port-des-Îles group.",
+            "id": "auth:tf-public:ile-du-chat-historic-maritime-landscape:tf-taaf-sites-history.html",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises",
+            "revision": "Principal historic sites inventory; accessed 30 November 2026 Original SHA-256 49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a.",
+            "title": "À la découverte des sites historiques",
+            "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The geographic source gives a separate named island and its representative position.",
+            "id": "auth:tf-public:ile-du-chat-historic-maritime-landscape:tf-ile-du-chat-gn.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "WGS84 feature 1546992, T.ISL Original SHA-256 4bf2ea55bc57324e6acf5c4795931cb0249847665b8860ee90f895f57baf473d.",
+            "title": "GeoNames: Île du Chat",
+            "uri": "https://sws.geonames.org/1546992/about.rdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "GeoNames provides public data under a Creative Commons Attribution licence.",
+            "id": "auth:tf-public:ile-du-chat-historic-maritime-landscape:geonames-dataset-license.html",
+            "license": null,
+            "publisher": "GeoNames",
+            "revision": "GeoNames public licensing statement Original SHA-256 c319dee3b9861b0f83fe2da2efdf877699a091112c0891d815f42a8b00f9c392.",
+            "title": "Open geographic data licensing",
+            "uri": "https://www.geonames.org/export/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The open coast geometry corroborates a map point within the named island’s land area.",
+            "id": "auth:tf-public:ile-du-chat-historic-maritime-landscape:tf-ker-port-des-iles-coast.osm",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Public coastline snapshot, 30 November 2026 Original SHA-256 c62bdcc69dbe8c792e47de13846012eb889d6340e0aacf0929cfbc1299889196.",
+            "title": "OpenStreetMap coastline geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=70.011,-49.520,70.121,-49.434"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Coastline verification uses an attributed OpenStreetMap extract.",
+            "id": "auth:tf-public:ile-du-chat-historic-maritime-landscape:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licensing notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright notice",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/",
+        "title": "Île du Chat Historic Maritime Landscape, Kerguelen",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tf-taaf-sites-history.html",
+          "sha256": "49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a",
+          "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+        },
+        {
+          "filename": "tf-ile-du-chat-gn.rdf",
+          "sha256": "4bf2ea55bc57324e6acf5c4795931cb0249847665b8860ee90f895f57baf473d",
+          "uri": "https://sws.geonames.org/1546992/about.rdf"
+        },
+        {
+          "filename": "geonames-dataset-license.html",
+          "sha256": "c319dee3b9861b0f83fe2da2efdf877699a091112c0891d815f42a8b00f9c392",
+          "uri": "https://www.geonames.org/export/"
+        },
+        {
+          "filename": "tf-ker-port-des-iles-coast.osm",
+          "sha256": "c62bdcc69dbe8c792e47de13846012eb889d6340e0aacf0929cfbc1299889196",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=70.011,-49.520,70.121,-49.434"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "GeoNames island feature 1545990 gives the WGS84 longitude and latitude for the entire named island. Round to three decimal degrees and confirm the position falls on the land polygon constructed from public coastline data. The point represents the island-scale historic landscape.",
+        "point": [
+          77.517,
+          -38.717
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/1545990/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the territorial archive’s Saint-Paul fishery and canning history to the discrete island. The CC BY gazetteer point was independently read, rounded and checked within the island outline.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "GeoNames island feature 1545990 gives the WGS84 longitude and latitude for the entire named island. Round to three decimal degrees and confirm the position falls on the land polygon constructed from public coastline data. The point represents the island-scale historic landscape.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Terres australes et antarctiques françaises",
+          "GeoNames",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The official heritage inventory records historic fishery earthworks on Île Saint-Paul and the remains of a lobster cannery that operated on the island from 1928 to 1931.",
+        "description_zh": "官方遗产名录记载，圣保罗岛保留历史渔业工程痕迹，以及曾在1928至1931年间运行的龙虾罐头厂遗存。",
+        "details": "官方遗产名录记载，圣保罗岛保留历史渔业工程痕迹，以及曾在1928至1931年间运行的龙虾罐头厂遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:tf-public:saint-paul-island-historic-fishery-landscape",
+          "countries": [
+            "TF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The territory records historical fishery works and the 1928–1931 cannery’s surviving remains.",
+            "id": "auth:tf-public:saint-paul-island-historic-fishery-landscape:tf-taaf-sites-history.html",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises",
+            "revision": "Principal historic sites inventory; accessed 30 November 2026 Original SHA-256 49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a.",
+            "title": "À la découverte des sites historiques",
+            "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+          }
+        },
+        "id": "auth:tf-public:saint-paul-island-historic-fishery-landscape",
+        "location_precision": null,
+        "names": [
+          "Saint-Paul Island Historic Fishery Landscape",
+          "Île Saint-Paul",
+          "Île Saint-Paul fishery",
+          "圣保罗岛历史渔业景观"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          77.517,
+          -38.717
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The territory records historical fishery works and the 1928–1931 cannery’s surviving remains.",
+            "id": "auth:tf-public:saint-paul-island-historic-fishery-landscape:tf-taaf-sites-history.html",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises",
+            "revision": "Principal historic sites inventory; accessed 30 November 2026 Original SHA-256 49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a.",
+            "title": "À la découverte des sites historiques",
+            "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The territorial overview identifies Saint-Paul’s lobster cannery as a major industrial heritage site.",
+            "id": "auth:tf-public:saint-paul-island-historic-fishery-landscape:tf-taaf-history-heritage.html",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises",
+            "revision": "The historic site at Saint-Paul, accessed 30 November 2026 Original SHA-256 55f7df58255480de1cca7766d4edaa1eb1288a2ee61fbc1826f34388b36ee425.",
+            "title": "Gestion du patrimoine historique",
+            "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The geographic source gives a separate named island and its representative position.",
+            "id": "auth:tf-public:saint-paul-island-historic-fishery-landscape:tf-saint-paul-gn.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "WGS84 feature 1545990, T.ISL Original SHA-256 f595b7364a101a82c71b91076f08e4496f219fea2a8b8e89166ce9e224fca848.",
+            "title": "GeoNames: Île Saint-Paul",
+            "uri": "https://sws.geonames.org/1545990/about.rdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "GeoNames provides public data under a Creative Commons Attribution licence.",
+            "id": "auth:tf-public:saint-paul-island-historic-fishery-landscape:geonames-dataset-license.html",
+            "license": null,
+            "publisher": "GeoNames",
+            "revision": "GeoNames public licensing statement Original SHA-256 c319dee3b9861b0f83fe2da2efdf877699a091112c0891d815f42a8b00f9c392.",
+            "title": "Open geographic data licensing",
+            "uri": "https://www.geonames.org/export/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The open coast geometry corroborates a map point within the named island’s land area.",
+            "id": "auth:tf-public:saint-paul-island-historic-fishery-landscape:tf-saint-paul-coast.osm",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Public coastline snapshot, 30 November 2026 Original SHA-256 8af38bf2ad2ae84de6751b2da80db617657cd0ceb24d599849ea600a24aded5a.",
+            "title": "OpenStreetMap coastline geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=77.488,-38.755,77.551,-38.708"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Coastline verification uses an attributed OpenStreetMap extract.",
+            "id": "auth:tf-public:saint-paul-island-historic-fishery-landscape:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licensing notice Original SHA-256 7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33.",
+            "title": "OpenStreetMap copyright notice",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/",
+        "title": "Saint-Paul Island Historic Fishery Landscape",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tf-taaf-sites-history.html",
+          "sha256": "49c58ea863c06f071ac06aee4cc35699063045d4e97ad4bc052251e6b4a18e9a",
+          "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+        },
+        {
+          "filename": "tf-taaf-history-heritage.html",
+          "sha256": "55f7df58255480de1cca7766d4edaa1eb1288a2ee61fbc1826f34388b36ee425",
+          "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/"
+        },
+        {
+          "filename": "tf-saint-paul-gn.rdf",
+          "sha256": "f595b7364a101a82c71b91076f08e4496f219fea2a8b8e89166ce9e224fca848",
+          "uri": "https://sws.geonames.org/1545990/about.rdf"
+        },
+        {
+          "filename": "geonames-dataset-license.html",
+          "sha256": "c319dee3b9861b0f83fe2da2efdf877699a091112c0891d815f42a8b00f9c392",
+          "uri": "https://www.geonames.org/export/"
+        },
+        {
+          "filename": "tf-saint-paul-coast.osm",
+          "sha256": "8af38bf2ad2ae84de6751b2da80db617657cd0ceb24d599849ea600a24aded5a",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=77.488,-38.755,77.551,-38.708"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "7463fa700facfd6211dd08da09f11d495586778c175470f7a3ef05ddfbe3ab33",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Published archaeological site areas and historic landmarks from initially low-coverage sovereign and island areas, with independent historical and coordinate checks and generalization where a landscape is described."
+}

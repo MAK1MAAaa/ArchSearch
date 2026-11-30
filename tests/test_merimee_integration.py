@@ -19,6 +19,7 @@ from archsearch.corpus import (
     load_pre_merimee_corpus,
     load_pre_merimee_extension_corpus,
 )
+from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.supplement_data import base_contract
 
@@ -69,8 +70,11 @@ def test_frozen449_rebuilds_offline_twice_without_original_pages_or_csv(tmp_path
 
 
 @pytest.fixture(scope="module")
-def merimee_client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient]:
-    with TestClient(create_app(home=tmp_path_factory.mktemp("merimee-offline"))) as client:
+def merimee_client(
+    tmp_path_factory: pytest.TempPathFactory, shipped_corpus: list[Site],
+) -> Iterator[TestClient]:
+    app = create_app(home=tmp_path_factory.mktemp("merimee-offline"), sites=shipped_corpus)
+    with TestClient(app) as client:
         yield client
 
 
@@ -78,7 +82,7 @@ def test_statistical_area_mapping_preserves_old_source_region_and_components(
     merimee_client: TestClient,
 ) -> None:
     client = merimee_client
-    expected = {"GP": 112, "BL": 7, "MF": 7, "MQ": 124, "RE": 205}
+    expected = {"GP": 112, "BL": 9, "MF": 9, "MQ": 124, "RE": 205}
     for area, count in expected.items():
         pages = [client.get("/api/sites", params={"country": area, "limit": 50,
                                                  "offset": n}).json()
@@ -93,8 +97,8 @@ def test_statistical_area_mapping_preserves_old_source_region_and_components(
     assert client.get("/api/sites/auth:fr-merimee:PA97400023").status_code == 404
     assert client.get("/api/sites/auth:fr-merimee:PA97400026").status_code == 200
     coverage = client.get("/api/coverage").json()
-    assert coverage["total"] == 6054 and len(coverage["countries"]) == 248
-    assert coverage["locations"] == {"mapped": 5658, "polar": 3, "unknown": 393}
+    assert coverage["total"] == 6395 and len(coverage["countries"]) == 248
+    assert coverage["locations"] == {"mapped": 5999, "polar": 3, "unknown": 393}
 
 
 def test_source_wgs84_axis_and_missing_points_do_not_become_guessed_centres(
@@ -121,9 +125,9 @@ def test_commune_browse_retains_compound_values_and_existing_source_memberships(
     for area, count in {"GP": 112, "BL": 7, "MF": 1, "MQ": 124, "RE": 205}.items():
         facets = client.get("/api/subdivisions", params={"country": area}).json()
         assert facets["ready"] and facets["supported"]
-        assert facets["subdivision_version"] == "source-subdivisions-v11"
+        assert facets["subdivision_version"] == "source-subdivisions-v12"
         assert facets["assigned"] == count
-        assert facets["unassigned"] == (6 if area == "MF" else 0)
+        assert facets["unassigned"] == {"BL": 2, "MF": 8}.get(area, 0)
         assert "多地值不拆分" in facets["note"]
     detail = client.get("/api/sites/auth:fr-merimee:PA97400026/subdivisions").json()
     assert len(detail["subdivisions"]) == 1
@@ -134,6 +138,7 @@ def test_commune_browse_retains_compound_values_and_existing_source_memberships(
     assert not client.get("/api/subdivisions?country=SG").json()["supported"]
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_original_name_bm25_works_without_model_and_evaluation_stays_unscored(
     merimee_client: TestClient, tmp_path: Path,
 ) -> None:
@@ -149,5 +154,5 @@ def test_original_name_bm25_works_without_model_and_evaluation_stays_unscored(
     query_file = Path(__file__).parents[1] / "src/archsearch/data/queries-merimee.json"
     assert [q.id for q in load_queries(query_file)] == [f"me{i:02}" for i in range(1, 21)]
     report = evaluate_corpus(tmp_path / "no-model", tmp_path / "rankings.json", queries=query_file)
-    assert report["corpus_count"] == 6054 and report["metrics"] is None
+    assert report["corpus_count"] == 6395 and report["metrics"] is None
     assert not report["qrels"]["confirmed"] and not report["runs_complete"]

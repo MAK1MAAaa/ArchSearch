@@ -6,14 +6,14 @@ import pytest
 from fastapi.testclient import TestClient
 
 from archsearch.api import create_app
-from archsearch.corpus import CORPUS_VERSION, load_corpus, load_guyana_corpus
+from archsearch.corpus import CORPUS_VERSION, load_guyana_corpus
 from archsearch.domain import Site
 from archsearch.target_data import DATA_DIR, IRELAND, load_targets, rebuild_targets
 
 
 @pytest.fixture(scope="module")
-def sites() -> list[Site]:
-    return load_corpus()
+def sites(shipped_corpus: list[Site]) -> list[Site]:
+    return shipped_corpus
 
 
 def test_irish_points_rebuild_and_preserve_the_original_corpus(
@@ -101,8 +101,8 @@ def test_public_point_search_catalogue_and_provenance(
             ("PE", "auth:pe-mincul:", 9),
             ("IN", "auth:in-public:", 51),
             ("LK", "auth:lk-public:", 6),
-            ("BD", "auth:bd-public:", 6),
-            ("NP", "auth:np-public:", 6),
+            ("BD", "auth:bd-public:", 9),
+            ("NP", "auth:np-public:", 9),
             ("PK", "auth:pk-public:", 5),
             ("CR", "auth:public-americas:cr-", 4),
             ("PA", "auth:public-americas:pa-", 1),
@@ -113,56 +113,56 @@ def test_public_point_search_catalogue_and_provenance(
             ("EG", "auth:eg-public:", 19),
             ("VN", "auth:vn-public:", 19),
             ("KH", "auth:kh-public:", 9),
-            ("TT", "auth:tt-public:", 6),
-            ("KN", "auth:kn-public:", 6),
+            ("TT", "auth:tt-public:", 8),
+            ("KN", "auth:kn-public:", 8),
             ("TN", "auth:tn-public:", 8),
             ("MA", "auth:ma-public:", 8),
             ("BZ", "auth:bz-public:", 8),
             ("GT", "auth:gt-public:", 8),
-            ("HN", "auth:hn-public:", 6),
-            ("SV", "auth:sv-public:", 7),
-            ("TO", "auth:to-public:", 6),
-            ("WS", "auth:ws-public:", 6),
-            ("FJ", "auth:fj-public:", 6),
-            ("VU", "auth:vu-public:", 6),
+            ("HN", "auth:hn-public:", 8),
+            ("SV", "auth:sv-public:", 8),
+            ("TO", "auth:to-public:", 8),
+            ("WS", "auth:ws-public:", 8),
+            ("FJ", "auth:fj-public:", 8),
+            ("VU", "auth:vu-public:", 8),
             ("TZ", "auth:tz-public:", 5),
             ("UG", "auth:ug-public:", 8),
             ("KE", "auth:ke-public:", 6),
             ("UY", "auth:uy-public:", 11),
-            ("PY", "auth:py-public:", 6),
-            ("KZ", "auth:kz-public:", 3),
+            ("PY", "auth:py-public:", 8),
+            ("KZ", "auth:kz-public:", 5),
             ("UZ", "auth:uz-public:", 8),
             ("GB", "auth:gb-nhle:", 29),
-            ("EC", "auth:ec-public:", 4),
-            ("SR", "auth:sr-public:", 5),
+            ("EC", "auth:ec-public:", 6),
+            ("SR", "auth:sr-public:", 7),
             ("BO", "auth:bo-public:", 7),
             ("AR", "auth:ar-public:", 6),
             ("BR", "auth:br-public:", 3),
-            ("GY", "auth:gy-public:", 3),
+            ("GY", "auth:gy-public:", 4),
             ("NO", "auth:no-askeladden:", 8),
             ("JP", "auth:jp-public:", 20),
-            ("NA", "auth:na-public:", 6),
-            ("BW", "auth:bw-public:", 6),
-            ("ZW", "auth:zw-public:", 4),
-            ("ZM", "auth:zm-public:", 6),
+            ("NA", "auth:na-public:", 9),
+            ("BW", "auth:bw-public:", 8),
+            ("ZW", "auth:zw-public:", 6),
+            ("ZM", "auth:zm-public:", 8),
             ("ID", "auth:id-public:", 19),
-            ("KG", "auth:kg-public:", 6),
-            ("TJ", "auth:tj-public:", 4),
+            ("KG", "auth:kg-public:", 8),
+            ("TJ", "auth:tj-public:", 6),
             ("GB", "auth:gb-dfc-hed:", 60),
             ("SN", "auth:sn-public:", 8),
-            ("BJ", "auth:bj-public:", 5),
-            ("TG", "auth:tg-public:", 6),
-            ("GH", "auth:gh-public:", 5),
-            ("NG", "auth:ng-public:", 5),
+            ("BJ", "auth:bj-public:", 7),
+            ("TG", "auth:tg-public:", 8),
+            ("GH", "auth:gh-public:", 7),
+            ("NG", "auth:ng-public:", 7),
             ("PH", "auth:ph-public:", 10),
             ("MY", "auth:my-public:", 11),
             ("EE", "auth:ee-kpois:", 11),
             ("LV", "auth:lv-public:", 14),
             ("AL", "auth:al-public:", 12),
-            ("MK", "auth:mk-public:", 6),
+            ("MK", "auth:mk-public:", 8),
             ("OM", "auth:om-public:", 6),
-            ("BH", "auth:bh-public:", 4),
-            ("QA", "auth:qa-public:", 6),
+            ("BH", "auth:bh-public:", 6),
+            ("QA", "auth:qa-public:", 8),
             ("GE", "auth:ge-public:", 10),
             ("AM", "auth:am-public:", 10),
             ("LT", "auth:lt-kvr:", 12),
@@ -171,50 +171,50 @@ def test_public_point_search_catalogue_and_provenance(
             ("PT", "auth:pt-public:", 17),
             ("MD", "auth:md-public:", 10),
             ("RO", "auth:ro-public:", 10),
-            ("BM", "auth:bm-public:", 8),
-            ("KY", "auth:ky-public:", 6),
-            ("NU", "auth:nu-public:", 7),
+            ("BM", "auth:bm-public:", 9),
+            ("KY", "auth:ky-public:", 9),
+            ("NU", "auth:nu-public:", 9),
             ("KR", "auth:kr-khs:", 21),
             ("BG", "auth:bg-public:", 9),
             ("RS", "auth:rs-public:", 10),
-            ("RW", "auth:rw-public:", 6),
+            ("RW", "auth:rw-public:", 8),
             ("LA", "auth:la-public:", 9),
             ("BT", "auth:bt-public:", 9),
             ("DZ", "auth:dz-public:", 5),
             ("SE", "auth:se-public:", 26),
             ("SE", "auth:se-raa:", 2),
             ("PL", "auth:pl-public:", 20),
-            ("CV", "auth:cv-public:", 7),
-            ("CM", "auth:cm-public:", 4),
+            ("CV", "auth:cv-public:", 8),
+            ("CM", "auth:cm-public:", 7),
             ("CO", "auth:co-public:", 5),
-            ("VE", "auth:ve-public:", 5),
+            ("VE", "auth:ve-public:", 7),
             ("CN", "auth:cn-public:", 10),
             ("TR", "auth:tr-public:", 13),
-            ("MZ", "auth:mz-public:", 6),
-            ("AO", "auth:ao-public:", 5),
+            ("MZ", "auth:mz-public:", 8),
+            ("AO", "auth:ao-public:", 8),
             ("CZ", "auth:cz-npu:", 28),
-            ("SL", "auth:sl-public:", 6),
-            ("LR", "auth:lr-public:", 6),
+            ("SL", "auth:sl-public:", 8),
+            ("LR", "auth:lr-public:", 8),
             ("GM", "auth:gm-public:", 7),
-            ("MR", "auth:mr-public:", 7),
-            ("ML", "auth:ml-public:", 3),
-            ("MU", "auth:mu-public:", 5),
-            ("SC", "auth:sc-public:", 7),
-            ("MG", "auth:mg-public:", 7),
-            ("MV", "auth:mv-public:", 5),
+            ("MR", "auth:mr-public:", 8),
+            ("ML", "auth:ml-public:", 5),
+            ("MU", "auth:mu-public:", 11),
+            ("SC", "auth:sc-public:", 9),
+            ("MG", "auth:mg-public:", 8),
+            ("MV", "auth:mv-public:", 11),
             ("AU", "auth:au-ga2012:", 16),
             ("AU", "auth:au-public:", 11),
             ("AU", "auth:au-sa-shr:", 8),
             ("AU", "auth:au-nsw-shr:", 5),
             ("US", "auth:us-southwest:", 14),
             ("AZ", "auth:az-public:", 5),
-            ("AW", "auth:aw-public:", 7),
-            ("CW", "auth:cw-public:", 7),
+            ("AW", "auth:aw-public:", 9),
+            ("CW", "auth:cw-public:", 9),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
-            ("FO", "auth:fo-public:", 8),
+            ("FO", "auth:fo-public:", 9),
             ("GL", "auth:gl-public:", 9),
-            ("IS", "auth:is-public:", 6),
+            ("IS", "auth:is-public:", 8),
         ):
             points = client.get(f"/api/catalogue?country={country}").json()["points"]
             added = [point for point in points if point["id"].startswith(prefix)]
@@ -243,8 +243,8 @@ def test_public_point_search_catalogue_and_provenance(
             source["license"] == "CC BY 4.0" and "New South Wales" in source["publisher"]
             for source in elizabeth_farm["source_refs"]
         )
-        assert {"id": "AW", "label": "Aruba", "count": 7} in countries
-        assert {"id": "CW", "label": "Curaçao", "count": 7} in countries
+        assert {"id": "AW", "label": "Aruba", "count": 9} in countries
+        assert {"id": "CW", "label": "Curaçao", "count": 9} in countries
         bushiribana = client.get("/api/sites/auth:aw-public:geonames-10280574").json()
         assert bushiribana["repr_point"] == [-69.97677, 12.55355]
         assert any(
@@ -262,7 +262,7 @@ def test_public_point_search_catalogue_and_provenance(
         rumicucho = client.get("/api/sites/auth:ec-public:Q6090782").json()
         assert rumicucho["repr_point"] == [-78.43145357121273, 0.011500124966946818]
         assert rumicucho["geography"]["countries"] == ["EC"]
-        assert {"id": "FO", "label": "Faroe Islands", "count": 8} in countries
+        assert {"id": "FO", "label": "Faroe Islands", "count": 9} in countries
         assert {"id": "GL", "label": "Greenland", "count": 9} in countries
         nuuk = client.get("/api/sites/auth:gl-public:Q3117388").json()
         assert nuuk["repr_point"] == [-51.7462, 64.1772]
@@ -282,8 +282,8 @@ def test_public_point_search_catalogue_and_provenance(
         assert malindi["repr_point"] == [40.12965, -3.22395]
         assert malindi["geography"]["countries"] == ["KE"]
         assert malindi["chronology"]["status"] == "insufficient"
-        assert {"id": "PR", "label": "Puerto Rico", "count": 7} in countries
-        assert {"id": "VI", "label": "United States Virgin Islands", "count": 7} in countries
+        assert {"id": "PR", "label": "Puerto Rico", "count": 9} in countries
+        assert {"id": "VI", "label": "United States Virgin Islands", "count": 9} in countries
         lighthouse = client.get("/api/sites/auth:nps-caribbean:81000560").json()
         assert lighthouse["repr_point"] == [-67.270805, 18.361977777777778]
         assert client.get("/api/sites/auth:nps-caribbean:97001269").status_code == 404
@@ -485,8 +485,8 @@ def test_public_point_search_catalogue_and_provenance(
         assert pelisor["repr_point"] == [25.53915, 45.36057]
         assert "its own ticketed route" in pelisor["details"]
 
-        assert {"id": "BM", "label": "Bermuda", "count": 8} in countries
-        assert {"id": "KY", "label": "Cayman Islands", "count": 6} in countries
+        assert {"id": "BM", "label": "Bermuda", "count": 9} in countries
+        assert {"id": "KY", "label": "Cayman Islands", "count": 9} in countries
         talava = client.get("/api/sites/auth:nu-public:talava-arches").json()
         assert talava["repr_point"] == [-169.87741666666668, -18.95925]
         assert any(

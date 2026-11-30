@@ -19,7 +19,6 @@ from archsearch.catalogue_data import load_catalogue
 from archsearch.corpus import (
     CORPUS_VERSION,
     build_document,
-    load_corpus,
     load_curated_corpus,
     load_pre_nps_corpus,
     source_excerpts,
@@ -750,10 +749,12 @@ def test_real_components_keep_original_order_and_excluded_warehouse_evidence(
     assert source.points["auth:unesco-chp:626"] == ((36.046708, 34.5303896),)
 
 
-def test_real_combined_source_groups_preserve_world5632_sequence_and_individual_licenses() -> None:
+def test_real_combined_source_groups_preserve_world5632_sequence_and_individual_licenses(
+    shipped_corpus: list[Site],
+) -> None:
     old_locations = load_world_locations()
     new_locations = cohort.load_protection_locations()
-    index = CatalogueIndex(load_corpus(), CORPUS_VERSION)
+    index = CatalogueIndex(shipped_corpus, CORPUS_VERSION)
     combined = index.spatial
     assert combined is not None
     assert combined.version == ("world-locations-v1+protection-locations-v1+"
@@ -766,7 +767,7 @@ def test_real_combined_source_groups_preserve_world5632_sequence_and_individual_
     coverage = index.spatial_coverage()
     assert coverage is not None and coverage.ready
     assert (coverage.records, coverage.points, coverage.distinct_points,
-            coverage.duplicate_points, coverage.display_points) == (1239, 5851, 5546, 305, 10061)
+            coverage.duplicate_points, coverage.display_points) == (1239, 5851, 5546, 305, 10402)
     groups = {group.version: group for group in coverage.source_groups}
     assert set(groups) == {"world-locations-v1", "protection-locations-v1",
                            "nps-pacific-locations-v1"}
@@ -788,8 +789,10 @@ def test_real_combined_source_groups_preserve_world5632_sequence_and_individual_
     assert detail.representative_point == (36.046708, 34.5303896)
 
 
-def test_actual_warehouse_point_does_not_match_arqa_as_an_original_cultural_site() -> None:
-    index = CatalogueIndex(load_corpus(), CORPUS_VERSION)
+def test_actual_warehouse_point_does_not_match_arqa_as_an_original_cultural_site(
+    shipped_corpus: list[Site],
+) -> None:
+    index = CatalogueIndex(shipped_corpus, CORPUS_VERSION)
     excluded = SpatialBounds.from_csv("36.04907,34.53266,36.04909,34.53268")
     included = SpatialBounds.from_csv("36.04669,34.53037,36.04673,34.53041")
     assert "auth:unesco-chp:626" not in {site.id for site in index.page(bbox=excluded).sites}
@@ -798,7 +801,7 @@ def test_actual_warehouse_point_does_not_match_arqa_as_an_original_cultural_site
     assert index.page(bbox=SpatialBounds.from_csv("-180,-90,180,90")).total == (
         locations.mapped + locations.polar
     )
-    assert index.coverage().locations.model_dump() == {"mapped": 5658, "polar": 3, "unknown": 393}
+    assert index.coverage().locations.model_dump() == {"mapped": 5999, "polar": 3, "unknown": 393}
 
 
 def test_false_overlap_flag_and_component_rows_are_not_fabricated_as_new_sites() -> None:

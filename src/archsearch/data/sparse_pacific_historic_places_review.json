@@ -1,0 +1,852 @@
+{
+  "base_count": 6090,
+  "base_ids_sha256": "6b8ad6bb8e85104abf983009f1a61cf2f3abaa103c6f3c868f504f5c0dd08469",
+  "base_sites_sha256": "61819ee5d9d86f160ccec08b5447eea23434f4920f44b686a0df2058097b2919",
+  "cohort_version": "sparse-pacific-historic-places-v1",
+  "corpus_version": "global-v24",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point computed from the named ODbL house museum footprint way 334837979 v4, whose public address is 10 Quality Row. The adjacent Old Military Barracks and No. 9 building are separately mapped and separately identified in documentary sources.",
+        "point": [
+          167.9614086,
+          -29.0558244
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/334837979/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the museum’s No. 10 identity to the government management plan, which individually lists No. 9, No. 10 and the Old Military Barracks. Recomputed the fixed ODbL building centroid and confirmed neither neighbouring historic outline intersects No. 10.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point computed from the named ODbL house museum footprint way 334837979 v4, whose public address is 10 Quality Row. The adjacent Old Military Barracks and No. 9 building are separately mapped and separately identified in documentary sources.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Norfolk Island Museum Trust",
+          "Australian Government / UNESCO World Heritage Centre",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Norfolk Island Museum documents this house’s completion in 1844 as the residence for the Foreman of the Works. The building was restored and now houses the No. 10 Quality Row museum exhibition.",
+        "description_zh": "诺福克岛博物馆记载，这座住宅于1844年竣工，原供工程监工居住。建筑修复后成为夸利蒂街10号住宅博物馆的展览场所。",
+        "details": "诺福克岛博物馆记载，这座住宅于1844年竣工，原供工程监工居住。建筑修复后成为夸利蒂街10号住宅博物馆的展览场所。",
+        "geography": {
+          "authority_id": "supplement:auth:nf-public:kingston-no10-quality-row-house-museum",
+          "countries": [
+            "NF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The museum records the house completing in 1844 and distinguishes it from the adjoining Old Military Barracks.",
+            "id": "auth:nf-public:kingston-no10-quality-row-house-museum:nf-quality-row-house-museum.html",
+            "license": null,
+            "publisher": "Norfolk Island Museum Trust",
+            "revision": "Museum operator’s public building and exhibition history Original SHA-256 36e7f44ac5f2cd559c85bd5d2dbbecda2f2339d1f9ac2d7f7a7dd8c8ba030f10.",
+            "title": "No. 10 Quality Row House Museum",
+            "uri": "https://norfolkislandmuseum.com.au/index.php/exhibitions/no-10-quality-row/"
+          }
+        },
+        "id": "auth:nf-public:kingston-no10-quality-row-house-museum",
+        "location_precision": null,
+        "names": [
+          "No. 10 Quality Row Historic House Museum, Kingston",
+          "金斯敦夸利蒂街10号历史住宅博物馆",
+          "No. 10 Quality Row",
+          "10 Quality Row House Museum",
+          "No. 10 Military Row"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          167.9614086,
+          -29.0558244
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The museum records the house completing in 1844 and distinguishes it from the adjoining Old Military Barracks.",
+            "id": "auth:nf-public:kingston-no10-quality-row-house-museum:nf-quality-row-house-museum.html",
+            "license": null,
+            "publisher": "Norfolk Island Museum Trust",
+            "revision": "Museum operator’s public building and exhibition history Original SHA-256 36e7f44ac5f2cd559c85bd5d2dbbecda2f2339d1f9ac2d7f7a7dd8c8ba030f10.",
+            "title": "No. 10 Quality Row House Museum",
+            "uri": "https://norfolkislandmuseum.com.au/index.php/exhibitions/no-10-quality-row/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The plan separately identifies No. 10 Quality Row among museum buildings within Kingston.",
+            "id": "auth:nf-public:kingston-no10-quality-row-house-museum:nf-kavha-un-heritage-management.pdf",
+            "license": null,
+            "publisher": "Australian Government / UNESCO World Heritage Centre",
+            "revision": "World Heritage Centre archived management document, physical page 21; further documented on pages 36 and 108 Original SHA-256 f9915dfefc7c99119145d5d55f515c35b1137fe605fd7e2b503a117d1b38c406.",
+            "title": "Kingston and Arthur’s Vale Historic Area Management Plan",
+            "uri": "https://whc.unesco.org/download.cfm?id_document=105331#page=21"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The fixed revision preserves the mapped name and ordered outline nodes.",
+            "id": "auth:nf-public:kingston-no10-quality-row-house-museum:nf-quality-row-house-v4.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 334837979 version 4 Original SHA-256 bd3c80b7970c11970f5512278f6ee01703ba9b1eb27f439b54939279ae948ae2.",
+            "title": "No. 10 Quality Row Historic House Museum fixed outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/334837979/4"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Closed mapped outline with nodes supports the representative point.",
+            "id": "auth:nf-public:kingston-no10-quality-row-house-museum:nf-quality-row-house-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 334837979 version 4 with supporting nodes Original SHA-256 d9cc982fa05ee6b52354c8b8ba81a536acfcae12bba42a50410691725a7edbd8.",
+            "title": "No. 10 Quality Row Historic House Museum full WGS84 nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/334837979/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Explains the ODbL 1.0 license and contributor attribution.",
+            "id": "auth:nf-public:kingston-no10-quality-row-house-museum:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap database license Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://norfolkislandmuseum.com.au/index.php/exhibitions/no-10-quality-row/",
+        "title": "No. 10 Quality Row Historic House Museum, Kingston",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nf-quality-row-house-museum.html",
+          "sha256": "36e7f44ac5f2cd559c85bd5d2dbbecda2f2339d1f9ac2d7f7a7dd8c8ba030f10",
+          "uri": "https://norfolkislandmuseum.com.au/index.php/exhibitions/no-10-quality-row/"
+        },
+        {
+          "filename": "nf-kavha-un-heritage-management.pdf",
+          "sha256": "f9915dfefc7c99119145d5d55f515c35b1137fe605fd7e2b503a117d1b38c406",
+          "uri": "https://whc.unesco.org/download.cfm?id_document=105331#page=21"
+        },
+        {
+          "filename": "nf-quality-row-house-v4.xml",
+          "sha256": "bd3c80b7970c11970f5512278f6ee01703ba9b1eb27f439b54939279ae948ae2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/334837979/4"
+        },
+        {
+          "filename": "nf-quality-row-house-full.xml",
+          "sha256": "d9cc982fa05ee6b52354c8b8ba81a536acfcae12bba42a50410691725a7edbd8",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/334837979/full"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Fixed ODbL node 4896230521 v5 names the cantilever landmark in the Aiwo waterfront loading area. It anchors the historical industrial landscape at area scale. The site description does not assign the point to the surviving physical fabric or exact position of the 1930 cantilever.",
+        "point": [
+          166.9093343,
+          -0.5317365
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4896230521/5",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Confirmed the Aiwo loading waterfront through the primary University of Melbourne study, the architectural history field account and the Australian War Memorial archive caption. Matched the fixed ODbL public landmark as a representative point for the whole historic location.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Fixed ODbL node 4896230521 v5 names the cantilever landmark in the Aiwo waterfront loading area. It anchors the historical industrial landscape at area scale. The site description does not assign the point to the surviving physical fabric or exact position of the 1930 cantilever.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Jasper Ludewig / Society of Architectural Historians",
+          "University of Melbourne Minerva Access",
+          "Australian War Memorial",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Historical and site-based research documents the Aiwo waterfront as the shore-loading district developed for Nauru’s phosphate industry. The representative point marks the waterfront loading landscape at a publicly mapped landmark.",
+        "description_zh": "历史档案与实地研究记载，艾沃海滨曾发展为瑙鲁磷矿产业的岸上装船区域。代表点采用公开地图中的装船地标，标示这片工业历史地景。",
+        "details": "历史档案与实地研究记载，艾沃海滨曾发展为瑙鲁磷矿产业的岸上装船区域。代表点采用公开地图中的装船地标，标示这片工业历史地景。",
+        "geography": {
+          "authority_id": "supplement:auth:nr-public:aiwo-historic-phosphate-loading-waterfront",
+          "countries": [
+            "NR"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Field observations identify the Aiwo industrial loading coast and distinguish successive cantilever structures.",
+            "id": "auth:nr-public:aiwo-historic-phosphate-loading-waterfront:nr-sah-fieldwork-cantilevers.html",
+            "license": null,
+            "publisher": "Jasper Ludewig / Society of Architectural Historians",
+            "revision": "2024 archival and field investigation, figures 16 to 20 Original SHA-256 f9ed2fbc2ef4a7ec8fa751b9b7c2e635c947a5bc398b1bb2442e9229cc72835e.",
+            "title": "On Territory: Extractive Sovereignty and Australian Empire",
+            "uri": "https://sah.org/2024/01/19/on-territory-extractive-sovereignty-and-australian-empire/"
+          }
+        },
+        "id": "auth:nr-public:aiwo-historic-phosphate-loading-waterfront",
+        "location_precision": null,
+        "names": [
+          "Aiwo Historic Phosphate Loading Waterfront",
+          "艾沃历史磷矿装船地景",
+          "Aiwo Cantilever Loading Site",
+          "Aiwo Historic Cantilever Waterfront"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          166.9093343,
+          -0.5317365
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Field observations identify the Aiwo industrial loading coast and distinguish successive cantilever structures.",
+            "id": "auth:nr-public:aiwo-historic-phosphate-loading-waterfront:nr-sah-fieldwork-cantilevers.html",
+            "license": null,
+            "publisher": "Jasper Ludewig / Society of Architectural Historians",
+            "revision": "2024 archival and field investigation, figures 16 to 20 Original SHA-256 f9ed2fbc2ef4a7ec8fa751b9b7c2e635c947a5bc398b1bb2442e9229cc72835e.",
+            "title": "On Territory: Extractive Sovereignty and Australian Empire",
+            "uri": "https://sah.org/2024/01/19/on-territory-extractive-sovereignty-and-australian-empire/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies British Phosphate Commissioners loading operations extending through Aiwo in 1930.",
+            "id": "auth:nr-public:aiwo-historic-phosphate-loading-waterfront:nr-aiwo-unimelb-thesis.pdf",
+            "license": null,
+            "publisher": "University of Melbourne Minerva Access",
+            "revision": "University repository thesis, printed page 153, note 36 citing the Australian 1931 mandate report Original SHA-256 6ea0d14b7eda4dc24ce53434dbc8e28392c6e37464a9697e6e47d366d45bca6f.",
+            "title": "Administration of the Mandate of Nauru and phosphate infrastructure",
+            "uri": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/162ef4b3-1f0f-5a35-8fe9-1db74b42ba47/content"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The accession identifies a historical British Phosphate Commission steel loading wharf in Nauru.",
+            "id": "auth:nr-public:aiwo-historic-phosphate-loading-waterfront:nr-alt-awm-cantilever.html",
+            "license": null,
+            "publisher": "Australian War Memorial",
+            "revision": "Accession 117310; photo dated 16 September 1945, public domain image Original SHA-256 047a91c3436c51b1f82d98397cd828799603df4a73dcb565f6b673f17d64f675.",
+            "title": "Nauru Island, steel cantilever loading wharf photograph",
+            "uri": "https://www.awm.gov.au/collection/C22323"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Current mapped landmark anchors the industrial waterfront at area scale.",
+            "id": "auth:nr-public:aiwo-historic-phosphate-loading-waterfront:nr-aiwo-cranes-v5.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public named attraction node 4896230521 version 5 Original SHA-256 8c807cfd8ce5e21214dc1e4fdd723d7886d360cac8c923b112507b3ec7383a5d.",
+            "title": "Aiwo Cantilever Cranes, fixed map node",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4896230521/5"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Explains the ODbL 1.0 license and how to attribute contributors.",
+            "id": "auth:nr-public:aiwo-historic-phosphate-loading-waterfront:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap database license Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://sah.org/2024/01/19/on-territory-extractive-sovereignty-and-australian-empire/",
+        "title": "Aiwo Historic Phosphate Loading Waterfront",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nr-sah-fieldwork-cantilevers.html",
+          "sha256": "f9ed2fbc2ef4a7ec8fa751b9b7c2e635c947a5bc398b1bb2442e9229cc72835e",
+          "uri": "https://sah.org/2024/01/19/on-territory-extractive-sovereignty-and-australian-empire/"
+        },
+        {
+          "filename": "nr-aiwo-unimelb-thesis.pdf",
+          "sha256": "6ea0d14b7eda4dc24ce53434dbc8e28392c6e37464a9697e6e47d366d45bca6f",
+          "uri": "https://minerva-access.unimelb.edu.au/server/api/core/bitstreams/162ef4b3-1f0f-5a35-8fe9-1db74b42ba47/content"
+        },
+        {
+          "filename": "nr-alt-awm-cantilever.html",
+          "sha256": "047a91c3436c51b1f82d98397cd828799603df4a73dcb565f6b673f17d64f675",
+          "uri": "https://www.awm.gov.au/collection/C22323"
+        },
+        {
+          "filename": "nr-aiwo-cranes-v5.xml",
+          "sha256": "8c807cfd8ce5e21214dc1e4fdd723d7886d360cac8c923b112507b3ec7383a5d",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4896230521/5"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative area point is the centroid inside the named ODbL Old Hospital map footprint, way 310263136 v3, 10.1 metres from the independently published GeoNames Former Hospital point. It marks the Te Papa hospital locality. The mapped outline provides a geographic anchor for the historical place; the source records earlier building fabric was destroyed.",
+        "point": [
+          -171.24899,
+          -9.38371
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/310263136/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Cross-checked the Tokelau official historical account locating the former hospital at Te Papa on Fale and reporting the building lost in 1987. Independently recomputed the fixed ODbL area point and matched it to the separately catalogued GeoNames former-hospital record for this locality.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative area point is the centroid inside the named ODbL Old Hospital map footprint, way 310263136 v3, 10.1 metres from the independently published GeoNames Former Hospital point. It marks the Te Papa hospital locality. The mapped outline provides a geographic anchor for the historical place; the source records earlier building fabric was destroyed.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Tokelau Department of Economic Development, Natural Resources and Environment / Pacific Tourism Organisation",
+          "GeoNames",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Tokelau’s tourism department locates the first Fakaofo hospital at Te Papa on Fale. Hospital services later moved to Fenuafala. The historical account records that a cyclone destroyed the former establishment in 1987.",
+        "description_zh": "托克劳旅游部门将法考福最早的医院定位在法莱岛的特帕帕。医院后来迁往费努阿法拉，历史资料记载，旧设施于1987年毁于热带气旋。",
+        "details": "托克劳旅游部门将法考福最早的医院定位在法莱岛的特帕帕。医院后来迁往费努阿法拉，历史资料记载，旧设施于1987年毁于热带气旋。",
+        "geography": {
+          "authority_id": "supplement:auth:tk-public:te-papa-fakaofo-former-hospital-site",
+          "countries": [
+            "TK"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The local tourism report names Te Papa on Fale as the original Fakaofo hospital locality and documents its destruction.",
+            "id": "auth:tk-public:te-papa-fakaofo-former-hospital-site:tk-ednre-einpresswire.html",
+            "license": null,
+            "publisher": "Tokelau Department of Economic Development, Natural Resources and Environment / Pacific Tourism Organisation",
+            "revision": "Tokelau national tourism field visit, 12 September 2022 Original SHA-256 1e92802eb4d970f74aa719daf0bf35001c3c265589fcd0f803f89a8efd48e219.",
+            "title": "NTO Update – Fenuafala Island Tour",
+            "uri": "https://www.einpresswire.com/article/590414109/nto-update-fenuafala-island-tour"
+          }
+        },
+        "id": "auth:tk-public:te-papa-fakaofo-former-hospital-site",
+        "location_precision": null,
+        "names": [
+          "Te Papa Former Fakaofo Hospital Site, Fale",
+          "法莱岛特帕帕旧医院场址",
+          "Fakaofo Former Hospital",
+          "Old Hospital, Fale",
+          "Former Hospital at Te Papa"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -171.24899,
+          -9.38371
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The local tourism report names Te Papa on Fale as the original Fakaofo hospital locality and documents its destruction.",
+            "id": "auth:tk-public:te-papa-fakaofo-former-hospital-site:tk-ednre-einpresswire.html",
+            "license": null,
+            "publisher": "Tokelau Department of Economic Development, Natural Resources and Environment / Pacific Tourism Organisation",
+            "revision": "Tokelau national tourism field visit, 12 September 2022 Original SHA-256 1e92802eb4d970f74aa719daf0bf35001c3c265589fcd0f803f89a8efd48e219.",
+            "title": "NTO Update – Fenuafala Island Tour",
+            "uri": "https://www.einpresswire.com/article/590414109/nto-update-fenuafala-island-tour"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Names the former facility on Fale, near the independently mapped building outline.",
+            "id": "auth:tk-public:te-papa-fakaofo-former-hospital-site:tk-fale-former-hospital-geonames.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames record 7603109; type S.HSE; country TK Original SHA-256 589bcdaedb3089c116b7068eab031bbf6a5453c6fbe7c1d3d1b3ea52d152b069.",
+            "title": "Former Hospital, Fakaofo",
+            "uri": "https://sws.geonames.org/7603109/about.rdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the CC BY 4.0 license for GeoNames structured records.",
+            "id": "auth:tk-public:te-papa-fakaofo-former-hospital-site:geonames-license.html",
+            "license": null,
+            "publisher": "GeoNames",
+            "revision": "Published CC BY 4.0 data terms Original SHA-256 f04a7f6ffeacc6acd6520b359d5070839be045ac0e035de202f1afb90fcdfbb6.",
+            "title": "About the GeoNames database",
+            "uri": "https://www.geonames.org/about.html"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The fixed geometry revision identifies the Fale locality by its old hospital name.",
+            "id": "auth:tk-public:te-papa-fakaofo-former-hospital-site:tk-fale-310263136-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 310263136 version 3 Original SHA-256 d56682f69977fab1701f9a190eeb7e4c2ea660178d373344ac34d4e914f9c014.",
+            "title": "Old Hospital, fixed mapped outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/310263136/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Full fixed outline and nodes support a site-area representative point.",
+            "id": "auth:tk-public:te-papa-fakaofo-former-hospital-site:tk-fale-310263136-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 310263136 version 3 and archived supporting WGS84 nodes Original SHA-256 b089c25a3b29417a33c6e33d7fe98fc15a022a0aeb4287f8011369e96a39333b.",
+            "title": "Old Hospital, full mapped nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/310263136/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Explains the ODbL 1.0 license and contributor attribution.",
+            "id": "auth:tk-public:te-papa-fakaofo-former-hospital-site:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap database license Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.einpresswire.com/article/590414109/nto-update-fenuafala-island-tour",
+        "title": "Te Papa Former Fakaofo Hospital Site, Fale",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tk-ednre-einpresswire.html",
+          "sha256": "1e92802eb4d970f74aa719daf0bf35001c3c265589fcd0f803f89a8efd48e219",
+          "uri": "https://www.einpresswire.com/article/590414109/nto-update-fenuafala-island-tour"
+        },
+        {
+          "filename": "tk-fale-former-hospital-geonames.rdf",
+          "sha256": "589bcdaedb3089c116b7068eab031bbf6a5453c6fbe7c1d3d1b3ea52d152b069",
+          "uri": "https://sws.geonames.org/7603109/about.rdf"
+        },
+        {
+          "filename": "geonames-license.html",
+          "sha256": "f04a7f6ffeacc6acd6520b359d5070839be045ac0e035de202f1afb90fcdfbb6",
+          "uri": "https://www.geonames.org/about.html"
+        },
+        {
+          "filename": "tk-fale-310263136-v3.xml",
+          "sha256": "d56682f69977fab1701f9a190eeb7e4c2ea660178d373344ac34d4e914f9c014",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/310263136/3"
+        },
+        {
+          "filename": "tk-fale-310263136-full.xml",
+          "sha256": "b089c25a3b29417a33c6e33d7fe98fc15a022a0aeb4287f8011369e96a39333b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/310263136/full"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Public CC BY 4.0 GeoNames named school record 7603108 represents the longstanding Tialeniu campus. Tokelau Education identifies the institution and the UN photographic report confirms its island. The point is campus-level, distinct from the larger Fenuafala settlement and independent of building fabric.",
+        "point": [
+          -171.26409,
+          -9.37338
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/7603108/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Co-located the historic Tialeniu campus by the Tokelau education authority, historical account and the United Nations photo report, which explicitly identifies the Fenuafala island location. Independently transcribed the school’s CC BY GeoNames representative point and checked separation from Fale and the settlement point.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Public CC BY 4.0 GeoNames named school record 7603108 represents the longstanding Tialeniu campus. Tokelau Education identifies the institution and the UN photographic report confirms its island. The point is campus-level, distinct from the larger Fenuafala settlement and independent of building fabric.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Tokelau Department of Economic Development, Natural Resources and Environment / Pacific Tourism Organisation",
+          "Tokelau Department of Education",
+          "United Nations / UNICEF",
+          "GeoNames"
+        ],
+        "description": "Fakaofo’s village council relocated Tialeniu School to Fenuafala in 1969. Tokelau’s tourism department documents later replacement of the school buildings. The point represents the named campus associated with the relocation.",
+        "description_zh": "法考福村议会于1969年将蒂阿莱纽学校迁至费努阿法拉。托克劳旅游部门记载，校舍此后经过重建。代表点标示与这次迁址相关的学校园区。",
+        "details": "法考福村议会于1969年将蒂阿莱纽学校迁至费努阿法拉。托克劳旅游部门记载，校舍此后经过重建。代表点标示与这次迁址相关的学校园区。",
+        "geography": {
+          "authority_id": "supplement:auth:tk-public:tialeniu-historic-school-campus-fenuafala",
+          "countries": [
+            "TK"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The local tourism report dates the Fenuafala relocation of the school to 1969 and describes replacement school buildings.",
+            "id": "auth:tk-public:tialeniu-historic-school-campus-fenuafala:tk-ednre-einpresswire.html",
+            "license": null,
+            "publisher": "Tokelau Department of Economic Development, Natural Resources and Environment / Pacific Tourism Organisation",
+            "revision": "Tokelau national tourism field visit, 12 September 2022 Original SHA-256 1e92802eb4d970f74aa719daf0bf35001c3c265589fcd0f803f89a8efd48e219.",
+            "title": "NTO Update – Fenuafala Island Tour",
+            "uri": "https://www.einpresswire.com/article/590414109/nto-update-fenuafala-island-tour"
+          }
+        },
+        "id": "auth:tk-public:tialeniu-historic-school-campus-fenuafala",
+        "location_precision": null,
+        "names": [
+          "Historic Tialeniu School Campus, Fenuafala",
+          "费努阿法拉蒂阿莱纽历史校址",
+          "Tialeniu School",
+          "Tialeniu School, Fakaofo",
+          "Tialeniu School, Fanuafala"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -171.26409,
+          -9.37338
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The local tourism report dates the Fenuafala relocation of the school to 1969 and describes replacement school buildings.",
+            "id": "auth:tk-public:tialeniu-historic-school-campus-fenuafala:tk-ednre-einpresswire.html",
+            "license": null,
+            "publisher": "Tokelau Department of Economic Development, Natural Resources and Environment / Pacific Tourism Organisation",
+            "revision": "Tokelau national tourism field visit, 12 September 2022 Original SHA-256 1e92802eb4d970f74aa719daf0bf35001c3c265589fcd0f803f89a8efd48e219.",
+            "title": "NTO Update – Fenuafala Island Tour",
+            "uri": "https://www.einpresswire.com/article/590414109/nto-update-fenuafala-island-tour"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The ministry lists Tialeniu School as Fakaofo’s named school.",
+            "id": "auth:tk-public:tialeniu-historic-school-campus-fenuafala:tk-fenuafala-school-gov.html",
+            "license": null,
+            "publisher": "Tokelau Department of Education",
+            "revision": "Tokelau government education directory Original SHA-256 46549398b0bb71f29b598ae2c6b7fd0091732013b25aa78be7a719dca5cde941.",
+            "title": "Department of Education: Tialeniu School",
+            "uri": "https://www.tokelau.org.nz/Tokelau%2BGovernment/Government%2BDepartments/Department%2Bof%2BEducation.html"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The caption confirms Tialeniu School is located on Fanuafala Island.",
+            "id": "auth:tk-public:tialeniu-historic-school-campus-fenuafala:tk-fenuafala-school-photos-un.pdf",
+            "license": null,
+            "publisher": "United Nations / UNICEF",
+            "revision": "Revised edition 2021, physical page 31, 2016 photographic caption Original SHA-256 fa49606776cc89494e00906a75a7b5f824302bccdbaafccb3a5cd314bbdc1f14.",
+            "title": "Achieving Our Common Humanity: Tokelau",
+            "uri": "https://www.un.org/sites/un2.un.org/files/achieving_our_common_humanity.pdf#page=31"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The named open point represents this school campus.",
+            "id": "auth:tk-public:tialeniu-historic-school-campus-fenuafala:tk-fenuafala-school-geonames.rdf",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames record 7603108; type S.SCH; country TK Original SHA-256 1099c941f2ac6f5878c8d7ae08ade8dc5e4266db7dff1d001b0d401a2404a4b1.",
+            "title": "Tialeniu School, Fakaofo",
+            "uri": "https://sws.geonames.org/7603108/about.rdf"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the CC BY 4.0 license for GeoNames structured records.",
+            "id": "auth:tk-public:tialeniu-historic-school-campus-fenuafala:geonames-license.html",
+            "license": null,
+            "publisher": "GeoNames",
+            "revision": "Published CC BY 4.0 data terms Original SHA-256 f04a7f6ffeacc6acd6520b359d5070839be045ac0e035de202f1afb90fcdfbb6.",
+            "title": "About the GeoNames database",
+            "uri": "https://www.geonames.org/about.html"
+          }
+        ],
+        "source_uri": "https://www.einpresswire.com/article/590414109/nto-update-fenuafala-island-tour",
+        "title": "Historic Tialeniu School Campus, Fenuafala",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tk-ednre-einpresswire.html",
+          "sha256": "1e92802eb4d970f74aa719daf0bf35001c3c265589fcd0f803f89a8efd48e219",
+          "uri": "https://www.einpresswire.com/article/590414109/nto-update-fenuafala-island-tour"
+        },
+        {
+          "filename": "tk-fenuafala-school-gov.html",
+          "sha256": "46549398b0bb71f29b598ae2c6b7fd0091732013b25aa78be7a719dca5cde941",
+          "uri": "https://www.tokelau.org.nz/Tokelau%2BGovernment/Government%2BDepartments/Department%2Bof%2BEducation.html"
+        },
+        {
+          "filename": "tk-fenuafala-school-photos-un.pdf",
+          "sha256": "fa49606776cc89494e00906a75a7b5f824302bccdbaafccb3a5cd314bbdc1f14",
+          "uri": "https://www.un.org/sites/un2.un.org/files/achieving_our_common_humanity.pdf#page=31"
+        },
+        {
+          "filename": "tk-fenuafala-school-geonames.rdf",
+          "sha256": "1099c941f2ac6f5878c8d7ae08ade8dc5e4266db7dff1d001b0d401a2404a4b1",
+          "uri": "https://sws.geonames.org/7603108/about.rdf"
+        },
+        {
+          "filename": "geonames-license.html",
+          "sha256": "f04a7f6ffeacc6acd6520b359d5070839be045ac0e035de202f1afb90fcdfbb6",
+          "uri": "https://www.geonames.org/about.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The fixed named current cathedral footprint, ODbL way 187580849 v8, provides the centroid for the historic Mulivai site. The point falls within the separately mapped Mulivai Catholic grounds and represents the site through the rebuilt landmark. Dates of earlier structures remain outside the point claim.",
+        "point": [
+          -171.7664681,
+          -13.8322013
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/187580849/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the museum and Commonwealth heritage accounts to the Samoan government’s published waterfront plan, site 14. Confirmed the current named ODbL cathedral footprint and recalculated its representative point inside the separate church precinct.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "The fixed named current cathedral footprint, ODbL way 187580849 v8, provides the centroid for the historic Mulivai site. The point falls within the separately mapped Mulivai Catholic grounds and represents the site through the rebuilt landmark. Dates of earlier structures remain outside the point claim.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Museum of Sāmoa",
+          "Commonwealth Walkway Trust",
+          "Sāmoa Ministry of Works, Transport and Infrastructure",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The historic Catholic cathedral site at Mulivai was established in the nineteenth century. Sāmoa’s museum documents the rebuilding decision following the 2009 earthquake. The present cathedral was rebuilt on the site by 2014.",
+        "description_zh": "穆利瓦伊的历史天主教主教座堂始建于19世纪。萨摩亚博物馆记载，2009年地震后决定重建，现有座堂于2014年在原址完成重建。",
+        "details": "穆利瓦伊的历史天主教主教座堂始建于19世纪。萨摩亚博物馆记载，2009年地震后决定重建，现有座堂于2014年在原址完成重建。",
+        "geography": {
+          "authority_id": "supplement:auth:ws-public:apia-mulivai-historic-catholic-cathedral-site",
+          "countries": [
+            "WS"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "The museum documents the nineteenth-century cathedral and the rebuilding decision after the September 2009 earthquake.",
+            "id": "auth:ws-public:apia-mulivai-historic-catholic-cathedral-site:ws-museum-mulivai-guide.html",
+            "license": null,
+            "publisher": "Museum of Sāmoa",
+            "revision": "Falemata’aga Museum of Sāmoa heritage interpretation Original SHA-256 dfa04436d84f3f579663a7de2c0e0b45194b1205e8becfe297c53b9248fa595a.",
+            "title": "Immaculate Conception of Mary Cathedral",
+            "uri": "https://tmatic.travel/en/view/story/immaculate-conception-of-mary-cathedral_2ocJrPf/en"
+          }
+        },
+        "id": "auth:ws-public:apia-mulivai-historic-catholic-cathedral-site",
+        "location_precision": null,
+        "names": [
+          "Historic Mulivai Catholic Cathedral Site, Apia",
+          "阿皮亚穆利瓦伊历史天主教主教座堂场址",
+          "Mulivai Cathedral",
+          "Cathedral of the Immaculate Conception",
+          "Immaculate Conception of Mary Cathedral"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -171.7664681,
+          -13.8322013
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The museum documents the nineteenth-century cathedral and the rebuilding decision after the September 2009 earthquake.",
+            "id": "auth:ws-public:apia-mulivai-historic-catholic-cathedral-site:ws-museum-mulivai-guide.html",
+            "license": null,
+            "publisher": "Museum of Sāmoa",
+            "revision": "Falemata’aga Museum of Sāmoa heritage interpretation Original SHA-256 dfa04436d84f3f579663a7de2c0e0b45194b1205e8becfe297c53b9248fa595a.",
+            "title": "Immaculate Conception of Mary Cathedral",
+            "uri": "https://tmatic.travel/en/view/story/immaculate-conception-of-mary-cathedral_2ocJrPf/en"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the original plot and the cathedral replacement by 2014.",
+            "id": "auth:ws-public:apia-mulivai-historic-catholic-cathedral-site:ws-commonwealth-mulivai-guide.html",
+            "license": null,
+            "publisher": "Commonwealth Walkway Trust",
+            "revision": "Historic place interpretation for the Apia waterfront Original SHA-256 97c4feda3c12380a2ef34690b658c97c061af784e5246de3ffa03c09966b3346.",
+            "title": "Mulivai/Matafele",
+            "uri": "https://commonwealthwalkway.info/place/mulivai-matafele/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The government plan lists the north-facing Mulivai Cathedral as a distinct Apia waterfront heritage landmark.",
+            "id": "auth:ws-public:apia-mulivai-historic-catholic-cathedral-site:ws-gov-apia-waterfront-plan.pdf",
+            "license": null,
+            "publisher": "Sāmoa Ministry of Works, Transport and Infrastructure",
+            "revision": "Physical pages 84–85, historic waterfront timeline and land use Original SHA-256 d9e73cde9d951927782dc5a0bac05cd20628d50338bc2d7095b103bd1a93b5ca.",
+            "title": "Apia Waterfront Master Plan 2017–2026",
+            "uri": "https://www.mwti.gov.ws/wp-content/uploads/2022/09/Waterfront-Plan-2017-2026.pdf#page=84"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "The fixed revision preserves the mapped name and ordered outline nodes.",
+            "id": "auth:ws-public:apia-mulivai-historic-catholic-cathedral-site:ws-mulivai-cathedral-v8.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 187580849 version 8 Original SHA-256 b6559da29eb69a151f7b12b4db4a39b2b362edf1f720408bd6866214722bc759.",
+            "title": "Mulivai Catholic Cathedral fixed outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/187580849/8"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Closed mapped outline with nodes supports the representative point.",
+            "id": "auth:ws-public:apia-mulivai-historic-catholic-cathedral-site:ws-mulivai-cathedral-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 187580849 version 8 with supporting nodes Original SHA-256 2c62e92efaf596a236074f210acd24f14a3f904aafe37222fa1c0f494e1f1044.",
+            "title": "Mulivai Catholic Cathedral full WGS84 nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/187580849/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Explains the ODbL 1.0 license and contributor attribution.",
+            "id": "auth:ws-public:apia-mulivai-historic-catholic-cathedral-site:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap database license Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://tmatic.travel/en/view/story/immaculate-conception-of-mary-cathedral_2ocJrPf/en",
+        "title": "Historic Mulivai Catholic Cathedral Site, Apia",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ws-museum-mulivai-guide.html",
+          "sha256": "dfa04436d84f3f579663a7de2c0e0b45194b1205e8becfe297c53b9248fa595a",
+          "uri": "https://tmatic.travel/en/view/story/immaculate-conception-of-mary-cathedral_2ocJrPf/en"
+        },
+        {
+          "filename": "ws-commonwealth-mulivai-guide.html",
+          "sha256": "97c4feda3c12380a2ef34690b658c97c061af784e5246de3ffa03c09966b3346",
+          "uri": "https://commonwealthwalkway.info/place/mulivai-matafele/"
+        },
+        {
+          "filename": "ws-gov-apia-waterfront-plan.pdf",
+          "sha256": "d9e73cde9d951927782dc5a0bac05cd20628d50338bc2d7095b103bd1a93b5ca",
+          "uri": "https://www.mwti.gov.ws/wp-content/uploads/2022/09/Waterfront-Plan-2017-2026.pdf#page=84"
+        },
+        {
+          "filename": "ws-mulivai-cathedral-v8.xml",
+          "sha256": "b6559da29eb69a151f7b12b4db4a39b2b362edf1f720408bd6866214722bc759",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/187580849/8"
+        },
+        {
+          "filename": "ws-mulivai-cathedral-full.xml",
+          "sha256": "2c62e92efaf596a236074f210acd24f14a3f904aafe37222fa1c0f494e1f1044",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/187580849/full"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Five cultural sites and historic landmarks in four low-coverage Pacific areas, with separately checked historical sources and public place-scale geographical references."
+}

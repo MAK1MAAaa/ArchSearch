@@ -1,0 +1,878 @@
+{
+  "base_count": 6379,
+  "base_ids_sha256": "fafbe41dd9325032d161f6b92e69eefd9a5dc4894ec271b954af6d171950b627",
+  "base_sites_sha256": "7821e3ab353f51ccf06d98fa75b2ef03358bd1e7fa9ee707e833fe7a007b9a04",
+  "cohort_version": "sparse-park-and-river-heritage-v1",
+  "corpus_version": "global-v24",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point inside the mapped public beach polygon near the historic lighthouse. The visible historic building’s footprint and the adjacent separate memorial are outside the point scope.",
+        "point": [
+          9.9036,
+          2.9396
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/445689744/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the port authority publication date and 1906 history against the original IALA heritage profile, which independently locates the lighthouse on the south side of the Kienké and identifies the adjacent beach. Reconstructed the public foreshore polygon and the separate landmark footprint from their ordered fixed OpenStreetMap versions, confirming the point in public beach only and away from the mapped memorial and buildings. Current navigation details and technical facilities are omitted from the point and description.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded point inside the mapped public beach polygon near the historic lighthouse. The visible historic building’s footprint and the adjacent separate memorial are outside the point scope.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Port Autonome de Kribi",
+          "International Organization for Marine Aids to Navigation / Port Authority of Kribi",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Port Authority of Kribi dates the historic Margaret lighthouse at the mouth of the Kienké River to 1906 and documents its conservation as coastal heritage. The representative point is on the adjacent public beach.",
+        "description_zh": "克里比港务局记载，位于基恩凯河口的玛格丽特历史灯塔建于1906年，并介绍了这处海岸遗产的保护工作。地图代表点取在相邻的公共海滩。",
+        "details": "克里比港务局记载，位于基恩凯河口的玛格丽特历史灯塔建于1906年，并介绍了这处海岸遗产的保护工作。地图代表点取在相邻的公共海滩。",
+        "geography": {
+          "authority_id": "supplement:auth:cm-public:kribi-margaret-historic-lighthouse-foreshore",
+          "countries": [
+            "CM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Dates the historic lighthouse to 1906 and identifies its beach-side public setting.",
+            "id": "auth:cm-public:kribi-margaret-historic-lighthouse-foreshore:w24-cm-kribi-operator-nomination.html",
+            "license": null,
+            "publisher": "Port Autonome de Kribi",
+            "revision": "Port authority public conservation and heritage entry, 3 January 2024 Original SHA-256 56d6329496d3ef18f73ae4a182098d5e71be891959904312775aa00e7e3001d5.",
+            "title": "Concours du Phare Patrimonial de l’IALA 2024: Phare de Kribi (Margaret)",
+            "uri": "https://pak.cm/fr/concours-du-phare-patrimonial-de-liala-2024/"
+          }
+        },
+        "id": "auth:cm-public:kribi-margaret-historic-lighthouse-foreshore",
+        "location_precision": null,
+        "names": [
+          "Kribi Historic Lighthouse (Margaret), Cameroon",
+          "喀麦隆克里比历史灯塔",
+          "克里比玛格丽特灯塔",
+          "Phare de Kribi",
+          "Phare Margaret",
+          "Kribi Lighthouse"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.9036,
+          2.9396
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Dates the historic lighthouse to 1906 and identifies its beach-side public setting.",
+            "id": "auth:cm-public:kribi-margaret-historic-lighthouse-foreshore:w24-cm-kribi-operator-nomination.html",
+            "license": null,
+            "publisher": "Port Autonome de Kribi",
+            "revision": "Port authority public conservation and heritage entry, 3 January 2024 Original SHA-256 56d6329496d3ef18f73ae4a182098d5e71be891959904312775aa00e7e3001d5.",
+            "title": "Concours du Phare Patrimonial de l’IALA 2024: Phare de Kribi (Margaret)",
+            "uri": "https://pak.cm/fr/concours-du-phare-patrimonial-de-liala-2024/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the historic lighthouse on the south side of the Kienké and its beach approach.",
+            "id": "auth:cm-public:kribi-margaret-historic-lighthouse-foreshore:w24-cm-kribi-iala-original-nomination.html",
+            "license": null,
+            "publisher": "International Organization for Marine Aids to Navigation / Port Authority of Kribi",
+            "revision": "IALA archive of the port authority’s 2023 nomination Original SHA-256 9877363dfd773f3cbe966249d4841665615735881f39d87b4844cfa08aff7183.",
+            "title": "Kribi Lighthouse: heritage nomination profile",
+            "uri": "https://heritage.iala.int/lighthouses/kribi-lighthouse/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Locks the version of the public foreshore polygon.",
+            "id": "auth:cm-public:kribi-margaret-historic-lighthouse-foreshore:w24-cm-kribi-beach-way-445689744-v10.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 445689744 v10 Original SHA-256 e8bb2b6c415edd7d8e668e7eef0859545d2c6ff2c55184a3858abf29664e100a.",
+            "title": "Fixed beach polygon by the heritage lighthouse",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/445689744/10"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Supplies reproducible map geometry for the public beach representative point.",
+            "id": "auth:cm-public:kribi-margaret-historic-lighthouse-foreshore:w24-cm-kribi-beach-way-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 445689744 v10 verified ordered vertices Original SHA-256 166dd1075615950ed42d1153b19c4bfb6f59084e3ebc3e59d7df7da4dddbc174.",
+            "title": "Full mapped beach geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/445689744/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Confirms the historic site label and separates the structure footprint from the beach point.",
+            "id": "auth:cm-public:kribi-margaret-historic-lighthouse-foreshore:w24-cm-kribi-lighthouse-way-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 437415992 v3 Original SHA-256 1d5fccd8d0bd5d5ddaa4a498851e11d5dfb53d644e9d35eb06e250c1dfe752fc.",
+            "title": "Fixed named historic landmark identity",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/437415992/3"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Verifies that the point stays on the public beach and away from nearby buildings and memorial.",
+            "id": "auth:cm-public:kribi-margaret-historic-lighthouse-foreshore:w24-cm-kribi-beach-public-area.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap context matching beach way 445689744 v10 and lighthouse way 437415992 v3 Original SHA-256 edd8add06a7ee613dfd025765fa3507ae6f099ebf41a098dba373980a9276bbe.",
+            "title": "Public beach and neighbouring landmarks",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=9.902,2.937,9.9053,2.941"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:cm-public:kribi-margaret-historic-lighthouse-foreshore:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://pak.cm/fr/concours-du-phare-patrimonial-de-liala-2024/",
+        "title": "Kribi Historic Lighthouse (Margaret), Cameroon",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w24-cm-kribi-operator-nomination.html",
+          "sha256": "56d6329496d3ef18f73ae4a182098d5e71be891959904312775aa00e7e3001d5",
+          "uri": "https://pak.cm/fr/concours-du-phare-patrimonial-de-liala-2024/"
+        },
+        {
+          "filename": "w24-cm-kribi-iala-original-nomination.html",
+          "sha256": "9877363dfd773f3cbe966249d4841665615735881f39d87b4844cfa08aff7183",
+          "uri": "https://heritage.iala.int/lighthouses/kribi-lighthouse/"
+        },
+        {
+          "filename": "w24-cm-kribi-beach-way-445689744-v10.xml",
+          "sha256": "e8bb2b6c415edd7d8e668e7eef0859545d2c6ff2c55184a3858abf29664e100a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/445689744/10"
+        },
+        {
+          "filename": "w24-cm-kribi-beach-way-full.xml",
+          "sha256": "166dd1075615950ed42d1153b19c4bfb6f59084e3ebc3e59d7df7da4dddbc174",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/445689744/full"
+        },
+        {
+          "filename": "w24-cm-kribi-lighthouse-way-v3.xml",
+          "sha256": "1d5fccd8d0bd5d5ddaa4a498851e11d5dfb53d644e9d35eb06e250c1dfe752fc",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/437415992/3"
+        },
+        {
+          "filename": "w24-cm-kribi-beach-public-area.xml",
+          "sha256": "edd8add06a7ee613dfd025765fa3507ae6f099ebf41a098dba373980a9276bbe",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=9.902,2.937,9.9053,2.941"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Converted the State Party’s publicly released coordinates to decimal degrees and rounded to 0.001 degrees. The point represents the archaeology park at site scale.",
+        "point": [
+          35.282,
+          32.214
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6949/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the raw State of Palestine submission 6949 and confirmed its Tell Balata component, Shechem identity and Bronze Age urban remains. Eman Assi’s 2018 ICOMOS presentation distinguishes the archaeological park from historic Nablus; physical p. 16 documents public interpretation, a site museum and a visitor trail. The archaeological block shown in pp. 7 and 12 matches the independently checked town street and building context. Recomputed the submitted DMS longitude and latitude and their 0.001-degree rounding, cross-checked against pinned ODbL node 5773512482 v9. This is a whole-park marker in the same open site block, and the review makes no parcel-ownership or specific trench claim. Checked all active names and primary/secondary locations to exclude duplicate Shechem or other Nablus sites.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Converted the State Party’s publicly released coordinates to decimal degrees and rounded to 0.001 degrees. The point represents the archaeology park at site scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Permanent Delegation of the State of Palestine to UNESCO",
+          "Eman Assi, ICOMOS CIVVIH Scientific Symposium",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The State of Palestine’s Canaanite city-states Tentative List names Tell Balata, or ancient Shechem, and documents its Bronze Age urban remains. The archaeological park project documents interpretation and conservation of the site.",
+        "description_zh": "巴勒斯坦提交的迦南城邦世界遗产预备名录列有泰尔巴拉塔，也就是古示剑，并记录这里的青铜时代城市遗存。考古公园项目资料记载了场址的保护和展示工作。",
+        "details": "巴勒斯坦提交的迦南城邦世界遗产预备名录列有泰尔巴拉塔，也就是古示剑，并记录这里的青铜时代城市遗存。考古公园项目资料记载了场址的保护和展示工作。",
+        "geography": {
+          "authority_id": "supplement:auth:ps-public:tell-balata-shechem-archaeological-park",
+          "countries": [
+            "PS"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies and locates the Tell Balata component and documents Bronze Age urban remains.",
+            "id": "auth:ps-public:tell-balata-shechem-archaeological-park:ps-balata-state-nomination-original.html",
+            "license": null,
+            "publisher": "Permanent Delegation of the State of Palestine to UNESCO",
+            "revision": "State Party Tentative List submission 6949, 13 January 2026 Original SHA-256 8e4b0e575169b321a4571019e352cc0868035c58a8009c918158d1eed48f7625.",
+            "title": "Canaanite city-states, Tell Balata component",
+            "uri": "https://whc.unesco.org/en/tentativelists/6949/"
+          }
+        },
+        "id": "auth:ps-public:tell-balata-shechem-archaeological-park",
+        "location_precision": null,
+        "names": [
+          "Tell Balata Archaeological Park, Nablus",
+          "泰尔巴拉塔考古公园",
+          "纳布卢斯泰尔巴拉塔遗址",
+          "Tell Balata",
+          "Tell Balatah",
+          "Ancient Shechem",
+          "Sichem",
+          "تل بلاطة"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          35.282,
+          32.214
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies and locates the Tell Balata component and documents Bronze Age urban remains.",
+            "id": "auth:ps-public:tell-balata-shechem-archaeological-park:ps-balata-state-nomination-original.html",
+            "license": null,
+            "publisher": "Permanent Delegation of the State of Palestine to UNESCO",
+            "revision": "State Party Tentative List submission 6949, 13 January 2026 Original SHA-256 8e4b0e575169b321a4571019e352cc0868035c58a8009c918158d1eed48f7625.",
+            "title": "Canaanite city-states, Tell Balata component",
+            "uri": "https://whc.unesco.org/en/tentativelists/6949/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents the management context and visitor interpretation of the archaeology park.",
+            "id": "auth:ps-public:tell-balata-shechem-archaeological-park:ps-balata-icomos-public-site-figure.pdf",
+            "license": null,
+            "publisher": "Eman Assi, ICOMOS CIVVIH Scientific Symposium",
+            "revision": "2018 original presentation, physical PDF pages 7–16 Original SHA-256 9b86f7498585e3c8ea738233470ce9d1669b63128ef6e37198b93ae20598fd5d.",
+            "title": "Tel Balata Archeological Park",
+            "uri": "https://civvih.icomos.org/wp-content/uploads/2022/10/Eman-Assi-CIVVIH-Nimes-presentation-2018.pdf#page=16"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Independently locates the same archaeology park at site scale.",
+            "id": "auth:ps-public:tell-balata-shechem-archaeological-park:ps-balata-osm-node-v9.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM node 5773512482 v9 Original SHA-256 263d688522f5d4f846457a9d45052b5b94cf81987d140c36ace00f00b08a3ed2.",
+            "title": "Tell Balata named public archaeological park cross-check",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/5773512482/9"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents terms and contributor attribution.",
+            "id": "auth:ps-public:tell-balata-shechem-archaeological-park:osm-terms.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "ODbL 1.0 notice Original SHA-256 aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6949/",
+        "title": "Tell Balata Archaeological Park, Nablus",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ps-balata-state-nomination-original.html",
+          "sha256": "8e4b0e575169b321a4571019e352cc0868035c58a8009c918158d1eed48f7625",
+          "uri": "https://whc.unesco.org/en/tentativelists/6949/"
+        },
+        {
+          "filename": "ps-balata-icomos-public-site-figure.pdf",
+          "sha256": "9b86f7498585e3c8ea738233470ce9d1669b63128ef6e37198b93ae20598fd5d",
+          "uri": "https://civvih.icomos.org/wp-content/uploads/2022/10/Eman-Assi-CIVVIH-Nimes-presentation-2018.pdf#page=16"
+        },
+        {
+          "filename": "ps-balata-osm-node-v9.xml",
+          "sha256": "263d688522f5d4f846457a9d45052b5b94cf81987d140c36ace00f00b08a3ed2",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/5773512482/9"
+        },
+        {
+          "filename": "osm-terms.html",
+          "sha256": "aaf690c934bc9af4a6806e4f4cb1e67bab760cb622da51bdb76f6aac987fabcc",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Hill-scale point rounded from the fixed named Fort Hill peak inside the mapped hillside and away from mapped structures. The historical walking map independently places the old fort on this hill above Little Bay.",
+        "point": [
+          -63.06,
+          18.025
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/6460982650/7",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the national-symbols museum account of the 1801 Fort Trigge, the minister’s B-005 designation response and physical page 1 of the original heritage guide. The sources distinguish Fort Willem from Fort Amsterdam and verify historical wall remnants on the hill. Recomputed the 0.001-degree grid from the fixed named peak and checked the surrounding hillside polygon. The coarse location excludes individual remains and present-day buildings or communications infrastructure.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Hill-scale point rounded from the fixed named Fort Hill peak inside the mapped hillside and away from mapped structures. The historical walking map independently places the old fort on this hill above Little Bay.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Sint Maarten National Heritage Foundation & Museum",
+          "Minister of Education, Culture, Youth and Sports, Sint Maarten, parliamentary reply reproduced by Soualiga Newsday",
+          "Environmental Protection in the Caribbean / St. Maarten Hospitality and Trade Association",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The local heritage museum records the hilltop fort as Fort Trigge in 1801 and later Fort Willem. Sint Maarten designated it as monument B-005 in 2009. A published heritage trail describes the surviving walls; the point represents the historical hill setting.",
+        "description_zh": "圣马丁当地遗产博物馆记载，这处山顶堡垒建于1801年，初称特里格堡，后来改称威廉堡。荷属圣马丁于2009年将其列为B-005号古迹。历史步道资料记载有墙体遗存。地图代表点对应整体山丘。",
+        "details": "圣马丁当地遗产博物馆记载，这处山顶堡垒建于1801年，初称特里格堡，后来改称威廉堡。荷属圣马丁于2009年将其列为B-005号古迹。历史步道资料记载有墙体遗存。地图代表点对应整体山丘。",
+        "geography": {
+          "authority_id": "supplement:auth:sx-public:b005-fort-willem-historic-hill-setting",
+          "countries": [
+            "SX"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historic site on Fort Hill as Fort Trigge, established in 1801 and later called Fort Willem.",
+            "id": "auth:sx-public:b005-fort-willem-historic-hill-setting:w24-sx-fort-willem-heritage-museum.html",
+            "license": null,
+            "publisher": "Sint Maarten National Heritage Foundation & Museum",
+            "revision": "Public museum chronology for Fort Willem Original SHA-256 de40b6385635ebea02685fb9aa566b2d5c62e5f36d14f28f520f0a9ac09cfc14.",
+            "title": "National Symbols: Fort Willem 1",
+            "uri": "https://www.sintmaartenmuseum.org/national-symbols"
+          }
+        },
+        "id": "auth:sx-public:b005-fort-willem-historic-hill-setting",
+        "location_precision": null,
+        "names": [
+          "Fort Willem Historic Hill Setting, Sint Maarten",
+          "荷属圣马丁威廉堡历史山丘",
+          "威廉堡遗址",
+          "Fort Willem",
+          "Fort Willem I, Sint Maarten",
+          "Fort Trigge",
+          "Fort Willem Hill",
+          "Fort Hill, Sint Maarten"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -63.06,
+          18.025
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the historic site on Fort Hill as Fort Trigge, established in 1801 and later called Fort Willem.",
+            "id": "auth:sx-public:b005-fort-willem-historic-hill-setting:w24-sx-fort-willem-heritage-museum.html",
+            "license": null,
+            "publisher": "Sint Maarten National Heritage Foundation & Museum",
+            "revision": "Public museum chronology for Fort Willem Original SHA-256 de40b6385635ebea02685fb9aa566b2d5c62e5f36d14f28f520f0a9ac09cfc14.",
+            "title": "National Symbols: Fort Willem 1",
+            "uri": "https://www.sintmaartenmuseum.org/national-symbols"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Lists B-005 Fort Willem (Fort Hill) as designated in 2009, separately from Fort Amsterdam.",
+            "id": "auth:sx-public:b005-fort-willem-historic-hill-setting:w24-sx-minister-2009-registry-transcript.html",
+            "license": null,
+            "publisher": "Minister of Education, Culture, Youth and Sports, Sint Maarten, parliamentary reply reproduced by Soualiga Newsday",
+            "revision": "Parliamentary heritage response, 2019, designated monuments from 2009 Original SHA-256 4e8410cddd7b8f67b01b7b052fbf99fec888dd136396835c6e463ef9bde1efe3.",
+            "title": "Minister Smith Responds to MP Brison on Monuments",
+            "uri": "https://www.soualiganewsday.com/index.php?Itemid=451&id=26767%3Aminister-smith-responds-to-mp-brison-on-monuments&option=com_k2&view=item"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Maps the hill as the walking destination and describes the remains of the old Fort Trigge.",
+            "id": "auth:sx-public:b005-fort-willem-historic-hill-setting:w24-sx-fort-willem-epic-hiking-archive.pdf",
+            "license": null,
+            "publisher": "Environmental Protection in the Caribbean / St. Maarten Hospitality and Trade Association",
+            "revision": "Original public heritage trail map and interpretive guide, physical p. 1 Original SHA-256 bc6cbfea716991e47f23fadc4a94f06f0dd86efd630dc2438675da47cda106f7.",
+            "title": "Fort Willem Hill Trail: Cay Hill to Fort Willem Hill",
+            "uri": "https://www.visitstmaarten.com/wp-content/uploads/2021/07/Fort-Willem-Hil-Back-Cover.pdf#page=1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Terminates the historic hill identification in a reproducible licensed map record.",
+            "id": "auth:sx-public:b005-fort-willem-historic-hill-setting:w24-sx-fort-hill-node-6460982650-v7.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 6460982650 v7 Original SHA-256 45deb0dc3d0c4f1e084809bf1912409c8fff220c1d48bf7397209263ea4b3540.",
+            "title": "Fixed Fort Hill named landmark",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/6460982650/7"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Checks the broad hillside marker against mapped buildings and nearby roads.",
+            "id": "auth:sx-public:b005-fort-willem-historic-hill-setting:w24-sx-fort-willem-osm-forthill-area.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap context matching the fixed Fort Hill node and natural scrub way 522669613 v9 Original SHA-256 93ea6f3750a1a9fe8ccd7597f2bc42887e65668cf3b8869ff0d7b303de048769.",
+            "title": "Fort Hill hillside land context",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.0645,18.022,-63.0563,18.0293"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies attribution and licence obligations for the map data.",
+            "id": "auth:sx-public:b005-fort-willem-historic-hill-setting:commons-osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Open Database Licence Original SHA-256 bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a.",
+            "title": "OpenStreetMap attribution and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.sintmaartenmuseum.org/national-symbols",
+        "title": "Fort Willem Historic Hill Setting, Sint Maarten",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "w24-sx-fort-willem-heritage-museum.html",
+          "sha256": "de40b6385635ebea02685fb9aa566b2d5c62e5f36d14f28f520f0a9ac09cfc14",
+          "uri": "https://www.sintmaartenmuseum.org/national-symbols"
+        },
+        {
+          "filename": "w24-sx-minister-2009-registry-transcript.html",
+          "sha256": "4e8410cddd7b8f67b01b7b052fbf99fec888dd136396835c6e463ef9bde1efe3",
+          "uri": "https://www.soualiganewsday.com/index.php?Itemid=451&id=26767%3Aminister-smith-responds-to-mp-brison-on-monuments&option=com_k2&view=item"
+        },
+        {
+          "filename": "w24-sx-fort-willem-epic-hiking-archive.pdf",
+          "sha256": "bc6cbfea716991e47f23fadc4a94f06f0dd86efd630dc2438675da47cda106f7",
+          "uri": "https://www.visitstmaarten.com/wp-content/uploads/2021/07/Fort-Willem-Hil-Back-Cover.pdf#page=1"
+        },
+        {
+          "filename": "w24-sx-fort-hill-node-6460982650-v7.xml",
+          "sha256": "45deb0dc3d0c4f1e084809bf1912409c8fff220c1d48bf7397209263ea4b3540",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/6460982650/7"
+        },
+        {
+          "filename": "w24-sx-fort-willem-osm-forthill-area.xml",
+          "sha256": "93ea6f3750a1a9fe8ccd7597f2bc42887e65668cf3b8869ff0d7b303de048769",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.0645,18.022,-63.0563,18.0293"
+        },
+        {
+          "filename": "commons-osm-license.html",
+          "sha256": "bc10a26688fd5004f58be889507b97f7097b38a9c3701c9e1bb94ca79280d41a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded the fixed public Wikidata landscape coordinate to 0.001 degrees. This point refers to the urban river landscape as a whole.",
+        "point": [
+          36.753,
+          35.135
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q15262467.json?revision=2564424182",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the original 1999 Syrian Tentative List submission 1291 and inspected Al Dbiyat’s whole-river map figure 3 on physical page 8 in the 2009 Monaco proceedings. The mapped wheels form a landscape along the Orontes; the submission and ASME engineering designation 241 specifically attribute 1361 to al-Muhammadiyya. Recomputed the 0.001-degree point from the group entity Q15262467 at fixed revision 2564424182 and its normal WGS84 P625 claim under CC0. Independent open mapping places the marker near the river without selecting an individual waterwheel or covered building. Checked active names and primary/secondary points to exclude duplicate waterwheel groups or other Hama sites.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded the fixed public Wikidata landscape coordinate to 0.001 degrees. This point refers to the urban river landscape as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Syria Directorate-General of Antiquities and Museums",
+          "Mohamed Al Dbiyat, Rencontres Internationales Monaco et la Méditerranée",
+          "American Society of Mechanical Engineers",
+          "Wikidata contributors"
+        ],
+        "description": "Syria’s Tentative List submission documents Hama’s historic river-powered waterwheels and identifies the Muhammadiyya example with a date of 1361. The geographic study maps the waterwheels along the Orontes as a related urban water system.",
+        "description_zh": "叙利亚提交的世界遗产预备名录记载了哈马借河水驱动的历史水车，并将其中的穆罕迈迪耶水车断于1361年。地理研究绘出了沿奥龙特斯河分布的水车及其在城市供水系统中的联系。",
+        "details": "叙利亚提交的世界遗产预备名录记载了哈马借河水驱动的历史水车，并将其中的穆罕迈迪耶水车断于1361年。地理研究绘出了沿奥龙特斯河分布的水车及其在城市供水系统中的联系。",
+        "geography": {
+          "authority_id": "supplement:auth:sy-public:hama-norias-historic-waterwheel-landscape",
+          "countries": [
+            "SY"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Describes the related Hama waterwheels and the dated 1361 Muhammadiyya example.",
+            "id": "auth:sy-public:hama-norias-historic-waterwheel-landscape:sy-hama-norias-state-tentative-original.html",
+            "license": null,
+            "publisher": "Syria Directorate-General of Antiquities and Museums",
+            "revision": "State Party Tentative List submission 1291, 8 June 1999 Original SHA-256 292e63731d457995a5394b4d03a850e15e304acbe06d2aad76a6576645249b23.",
+            "title": "Noréas de Hama",
+            "uri": "https://whc.unesco.org/en/tentativelists/1291/"
+          }
+        },
+        "id": "auth:sy-public:hama-norias-historic-waterwheel-landscape",
+        "location_precision": null,
+        "names": [
+          "Historic Norias of Hama, Orontes River Landscape",
+          "叙利亚哈马古水车景观",
+          "奥龙特斯河哈马历史水车群",
+          "Noréas de Hama",
+          "Norias of Hama",
+          "Hama waterwheels",
+          "نواعير حماة"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          36.753,
+          35.135
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Describes the related Hama waterwheels and the dated 1361 Muhammadiyya example.",
+            "id": "auth:sy-public:hama-norias-historic-waterwheel-landscape:sy-hama-norias-state-tentative-original.html",
+            "license": null,
+            "publisher": "Syria Directorate-General of Antiquities and Museums",
+            "revision": "State Party Tentative List submission 1291, 8 June 1999 Original SHA-256 292e63731d457995a5394b4d03a850e15e304acbe06d2aad76a6576645249b23.",
+            "title": "Noréas de Hama",
+            "uri": "https://whc.unesco.org/en/tentativelists/1291/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Maps multiple distinct historically recorded wheels as part of the Orontes hydraulic landscape.",
+            "id": "auth:sy-public:hama-norias-historic-waterwheel-landscape:sy-hama-hydraulic-location-field-map.pdf",
+            "license": null,
+            "publisher": "Mohamed Al Dbiyat, Rencontres Internationales Monaco et la Méditerranée",
+            "revision": "Monaco proceedings, 2009, map figure 3, physical PDF page 8 Original SHA-256 7cffdeb6bc75eec0422b332af5cf1dfe4beb1e3ff41f9414d5eebc5abbdaf95c.",
+            "title": "Les norias de Hama sur l’Oronte",
+            "uri": "https://rimm-mc.org/wp-content/uploads/13-M.-AL-DBIYAT.pdf#page=8"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Independently records the dated Muhammadiyya example in Hama.",
+            "id": "auth:sy-public:hama-norias-historic-waterwheel-landscape:sy-hama-engineering-landmark-asme.html",
+            "license": null,
+            "publisher": "American Society of Mechanical Engineers",
+            "revision": "Engineering landmark no. 241, public designation Original SHA-256 0de048af1430e2430188dce587ad56df7286429de73d54bfdddbab4863657e68.",
+            "title": "Noria al-Muhammadiyya",
+            "uri": "https://www.asme.org/about-asme/engineering-history/landmarks/241-noria-al-muhammadiyya"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Publishes the coordinate for the waterwheel ensemble at landscape scale.",
+            "id": "auth:sy-public:hama-norias-historic-waterwheel-landscape:sy-hama-norias-wikidata-v2564424182.json",
+            "license": "CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)",
+            "publisher": "Wikidata contributors",
+            "revision": "Entity revision 2564424182, WGS84 P625 statement Original SHA-256 75faea5e7ecbd8450fe890313b9fabf547acfeba2ac30222b58c06540e853fa3.",
+            "title": "Norias of Hama, Q15262467",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q15262467.json?revision=2564424182"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/1291/",
+        "title": "Historic Norias of Hama, Orontes River Landscape",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sy-hama-norias-state-tentative-original.html",
+          "sha256": "292e63731d457995a5394b4d03a850e15e304acbe06d2aad76a6576645249b23",
+          "uri": "https://whc.unesco.org/en/tentativelists/1291/"
+        },
+        {
+          "filename": "sy-hama-hydraulic-location-field-map.pdf",
+          "sha256": "7cffdeb6bc75eec0422b332af5cf1dfe4beb1e3ff41f9414d5eebc5abbdaf95c",
+          "uri": "https://rimm-mc.org/wp-content/uploads/13-M.-AL-DBIYAT.pdf#page=8"
+        },
+        {
+          "filename": "sy-hama-engineering-landmark-asme.html",
+          "sha256": "0de048af1430e2430188dce587ad56df7286429de73d54bfdddbab4863657e68",
+          "uri": "https://www.asme.org/about-asme/engineering-history/landmarks/241-noria-al-muhammadiyya"
+        },
+        {
+          "filename": "sy-hama-norias-wikidata-v2564424182.json",
+          "sha256": "75faea5e7ecbd8450fe890313b9fabf547acfeba2ac30222b58c06540e853fa3",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q15262467.json?revision=2564424182"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Select the closest 0.0001-degree grid point to the fixed museum label with a clearance of 8 metres inside its standing building outline. The nearby memorial park and other buildings are independent of this representative point.",
+        "point": [
+          31.2076,
+          -26.4467
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/425623927/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the Eswatini Tourism Authority’s original statement about the 1972 museum building and the separate museum and memorial park listings in the environmental report. The representative point is inside the building independently matched to the fixed named museum marker.",
+        "reviewed_at": "2026-11-30",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Select the closest 0.0001-degree grid point to the fixed museum label with a clearance of 8 metres inside its standing building outline. The nearby memorial park and other buildings are independent of this representative point.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geographic source and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-11-30",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Eswatini Tourism Authority",
+          "Eswatini National Trust Commission",
+          "Eswatini Environment Authority",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Eswatini’s tourism authority dates the National Museum building at Lobamba, known in siSwati as Umsamo Wesive, to 1972. The Eswatini National Trust Commission manages the museum. It is a separate site from the nearby King Sobhuza II Memorial Park.",
+        "description_zh": "埃斯瓦蒂尼旅游局记载，洛班巴的国家博物馆建筑于1972年建成，斯瓦蒂语名为 Umsamo Wesive。博物馆由埃斯瓦蒂尼国家信托委员会管理，与附近的索布扎二世国王纪念公园是两个地点。",
+        "details": "埃斯瓦蒂尼旅游局记载，洛班巴的国家博物馆建筑于1972年建成，斯瓦蒂语名为 Umsamo Wesive。博物馆由埃斯瓦蒂尼国家信托委员会管理，与附近的索布扎二世国王纪念公园是两个地点。",
+        "geography": {
+          "authority_id": "supplement:auth:sz-public:lobamba-umsamo-wesive-historic-museum",
+          "countries": [
+            "SZ"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the 1972 museum building, names it in siSwati and distinguishes the nearby memorial park.",
+            "id": "auth:sz-public:lobamba-umsamo-wesive-historic-museum:sz-lobamba-national-museum-tourism-original.html",
+            "license": null,
+            "publisher": "Eswatini Tourism Authority",
+            "revision": "Official tourism profile of Lobamba and museum buildings Original SHA-256 5f6e6a6e56c1a29b0227484e39c6846594344ab52491932d77b5230eb9c5181a.",
+            "title": "Museums & History: Eswatini National Museum",
+            "uri": "https://www.thekingdomofeswatini.com/eswatini-experiences/culture/museums-history/"
+          }
+        },
+        "id": "auth:sz-public:lobamba-umsamo-wesive-historic-museum",
+        "location_precision": null,
+        "names": [
+          "Umsamo Wesive Historic National Museum Building, Lobamba",
+          "埃斯瓦蒂尼洛班巴国家博物馆历史建筑",
+          "洛班巴国家博物馆",
+          "Eswatini National Museum, Lobamba",
+          "Swaziland National Museum",
+          "Umsamo Wesive"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          31.2076,
+          -26.4467
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the 1972 museum building, names it in siSwati and distinguishes the nearby memorial park.",
+            "id": "auth:sz-public:lobamba-umsamo-wesive-historic-museum:sz-lobamba-national-museum-tourism-original.html",
+            "license": null,
+            "publisher": "Eswatini Tourism Authority",
+            "revision": "Official tourism profile of Lobamba and museum buildings Original SHA-256 5f6e6a6e56c1a29b0227484e39c6846594344ab52491932d77b5230eb9c5181a.",
+            "title": "Museums & History: Eswatini National Museum",
+            "uri": "https://www.thekingdomofeswatini.com/eswatini-experiences/culture/museums-history/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the museum as a unit of the Trust Commission's Department of Cultural Heritage.",
+            "id": "auth:sz-public:lobamba-umsamo-wesive-historic-museum:sz-lobamba-national-museum-trust-original.html",
+            "license": null,
+            "publisher": "Eswatini National Trust Commission",
+            "revision": "Current operator's public museum profile Original SHA-256 870d359975512d807e5a891446489c03cf3a6b1f79c8d80914dede28e5b44124.",
+            "title": "Eswatini National Museum",
+            "uri": "https://entc.org.sz/eswatini-national-museum/"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Separately identifies the national museum and the King Sobhuza II Memorial Park in Lobamba.",
+            "id": "auth:sz-public:lobamba-umsamo-wesive-historic-museum:sz-lobamba-national-museum-government-environment-history.pdf",
+            "license": null,
+            "publisher": "Eswatini Environment Authority",
+            "revision": "2011 assessment, physical PDF p. 58 Original SHA-256 34947c67c31676da52c291a74731da7c89fb0a7e6320464e797a9da059a714a0.",
+            "title": "Swaziland's First State of Environment Report",
+            "uri": "https://eea.org.sz/wp-content/uploads/2020/09/SOER-2014.pdf#page=58"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Identifies the museum under the former national name inside the selected building.",
+            "id": "auth:sz-public:lobamba-umsamo-wesive-historic-museum:sz-lobamba-national-museum-open-label-fixed-node-v2.osm",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 2117051950 v2 Original SHA-256 e9342736a67249b85c05a89f302656eb140e2938b6499bef8cad91933caa6f76.",
+            "title": "Named national museum on open mapping",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2117051950/2"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Preserves the ordered vertex identifiers for the associated building.",
+            "id": "auth:sz-public:lobamba-umsamo-wesive-historic-museum:sz-lobamba-national-museum-fixed-building-v1.osm",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 425623927 v1 Original SHA-256 95ead53833276c29e3209e9bfc6887c927f503d0e994913ccc3c2690c1fde798.",
+            "title": "Fixed outline of the building containing the museum label",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/425623927/1"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Enables reproduction of the representative point inside the museum building.",
+            "id": "auth:sz-public:lobamba-umsamo-wesive-historic-museum:sz-lobamba-national-museum-building-full.osm",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 425623927 v1 with full geometry Original SHA-256 b3d52fb89591a9fea7d8520f949aa659777ae1d0f115bad405c69977012b03c5.",
+            "title": "Building outline and ordered vertices at the fixed museum label",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/425623927/full"
+          },
+          {
+            "accessed": "2026-11-30",
+            "excerpt": "Documents ODbL licensing and mapping contributor attribution.",
+            "id": "auth:sz-public:lobamba-umsamo-wesive-historic-museum:osm-license.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "OpenStreetMap dataset licence Original SHA-256 5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a.",
+            "title": "OpenStreetMap copyright and attribution",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.thekingdomofeswatini.com/eswatini-experiences/culture/museums-history/",
+        "title": "Umsamo Wesive Historic National Museum Building, Lobamba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sz-lobamba-national-museum-tourism-original.html",
+          "sha256": "5f6e6a6e56c1a29b0227484e39c6846594344ab52491932d77b5230eb9c5181a",
+          "uri": "https://www.thekingdomofeswatini.com/eswatini-experiences/culture/museums-history/"
+        },
+        {
+          "filename": "sz-lobamba-national-museum-trust-original.html",
+          "sha256": "870d359975512d807e5a891446489c03cf3a6b1f79c8d80914dede28e5b44124",
+          "uri": "https://entc.org.sz/eswatini-national-museum/"
+        },
+        {
+          "filename": "sz-lobamba-national-museum-government-environment-history.pdf",
+          "sha256": "34947c67c31676da52c291a74731da7c89fb0a7e6320464e797a9da059a714a0",
+          "uri": "https://eea.org.sz/wp-content/uploads/2020/09/SOER-2014.pdf#page=58"
+        },
+        {
+          "filename": "sz-lobamba-national-museum-open-label-fixed-node-v2.osm",
+          "sha256": "e9342736a67249b85c05a89f302656eb140e2938b6499bef8cad91933caa6f76",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2117051950/2"
+        },
+        {
+          "filename": "sz-lobamba-national-museum-fixed-building-v1.osm",
+          "sha256": "95ead53833276c29e3209e9bfc6887c927f503d0e994913ccc3c2690c1fde798",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/425623927/1"
+        },
+        {
+          "filename": "sz-lobamba-national-museum-building-full.osm",
+          "sha256": "b3d52fb89591a9fea7d8520f949aa659777ae1d0f115bad405c69977012b03c5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/425623927/full"
+        },
+        {
+          "filename": "osm-license.html",
+          "sha256": "5ac68e01ea17c8ba46cd4fecfccb612893183e09dc37389af3ae80962917368a",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Five independently reviewed public heritage records. Four add a ninth site to an underrepresented area. The Kribi candidate had completed sourcing in the same eight-point selection window."
+}

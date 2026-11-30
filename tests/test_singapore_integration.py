@@ -11,6 +11,7 @@ from fastapi.testclient import TestClient
 from archsearch import singapore_data as cohort
 from archsearch.api import create_app
 from archsearch.corpus import build_document, load_pre_minas_corpus, load_pre_singapore_corpus
+from archsearch.domain import Site
 from archsearch.evaluation import evaluate_corpus, load_queries
 from archsearch.supplement_data import base_contract
 
@@ -67,8 +68,11 @@ def test_shipped_facts_rebuild_twice_without_source_cache(tmp_path: Path) -> Non
 
 
 @pytest.fixture(scope="module")
-def singapore_client(tmp_path_factory: pytest.TempPathFactory) -> Iterator[TestClient]:
-    with TestClient(create_app(home=tmp_path_factory.mktemp("sg-offline-api"))) as client:
+def singapore_client(
+    tmp_path_factory: pytest.TempPathFactory, shipped_corpus: list[Site],
+) -> Iterator[TestClient]:
+    app = create_app(home=tmp_path_factory.mktemp("sg-offline-api"), sites=shipped_corpus)
+    with TestClient(app) as client:
         yield client
 
 
@@ -77,7 +81,7 @@ def test_country_catalogue_preserves_original_points_without_inventing_districts
 ) -> None:
     client = singapore_client
     page = client.get("/api/sites?country=SG&limit=100").json()
-    assert page["corpus_version"] == "global-v23" and page["total"] == len(page["sites"]) == 78
+    assert page["corpus_version"] == "global-v24" and page["total"] == len(page["sites"]) == 78
     assert client.get("/api/sites", params={
         "country": "SG", "bbox": "-180,-90,180,90",
     }).json()["total"] == 78
@@ -90,10 +94,10 @@ def test_country_catalogue_preserves_original_points_without_inventing_districts
     assert client.get("/api/subdivisions?country=CA").json()["assigned"] == 992
     assert client.get("/api/subdivisions?country=HK").json()["assigned"] == 138
     coverage = client.get("/api/coverage").json()
-    assert coverage["total"] == 6054 and len(coverage["countries"]) == 248
-    assert coverage["locations"] == {"mapped": 5658, "polar": 3, "unknown": 393}
+    assert coverage["total"] == 6395 and len(coverage["countries"]) == 248
+    assert coverage["locations"] == {"mapped": 5999, "polar": 3, "unknown": 393}
     assert coverage["chronology"] == {
-        "reviewed": 156, "insufficient": 2601, "not_reviewed": 3297,
+        "reviewed": 156, "insufficient": 2942, "not_reviewed": 3297,
     }
 
 
@@ -144,11 +148,12 @@ def test_original_names_remain_searchable_without_model_or_external_network(
     assert missing.status_code == 503
 
 
+@pytest.mark.usefixtures("use_shipped_evaluation_corpus")
 def test_twenty_paired_diagnostics_do_not_create_relevance_judgments(tmp_path: Path) -> None:
     queries = cohort.DATA_DIR / "queries-singapore.json"
     assert [pair.id for pair in load_queries(queries)] == [
         f"sg{number:02d}" for number in range(1, 21)
     ]
     report = evaluate_corpus(tmp_path / "no-model", tmp_path / "sg-rankings.json", queries=queries)
-    assert report["corpus_count"] == 6054 and report["metrics"] is None
+    assert report["corpus_count"] == 6395 and report["metrics"] is None
     assert not report["qrels"]["confirmed"] and not report["runs_complete"]
