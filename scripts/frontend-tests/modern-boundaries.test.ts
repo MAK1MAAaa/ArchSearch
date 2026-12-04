@@ -13,7 +13,7 @@ import ts from 'typescript';
 interface State { state: 'loading' | 'ready' | 'error' | 'unavailable'; message: string; visible: boolean; sourceVersion: string | null }
 interface Controller { retry(): Promise<void>; getState(): State }
 interface Feature { type: 'Feature'; properties: { record_id: number; source_id: number; classification: string }; geometry: { type: string; coordinates: number[][] | number[][][] } }
-interface Collection { type: string; features: Feature[]; metadata: { schema_version: number; feature_count: number; source: { name: string; version: string; uri: string; license: string } } }
+interface Collection { type: string; features: Feature[]; metadata: { schema_version: number; display_version: string; feature_count: number; source: { name: string; version: string; uri: string; license: string } } }
 interface Options { pane: string; renderer: object; interactive: boolean; attribution: string; style(feature: Feature): { weight: number; fill: boolean; interactive: boolean; dashArray?: string; color: string } }
 interface Helpers { create(options: { map: FakeMap | null; onStatus?(state: State): void }): Controller; parse(value: unknown): Collection; worldCopies(value: Collection): Collection; style(value: string, halo?: boolean): { color: string; weight: number; fill: boolean; interactive: boolean; dashArray?: string } }
 interface Reply { ok: boolean; json(): Promise<unknown> }
@@ -38,7 +38,7 @@ const fixture: Collection = {
     { type: 'Feature', properties: { record_id: 1, source_id: 42, classification: 'International boundary (verify)' }, geometry: { type: 'LineString', coordinates: [[179, 20], [180, 21]] } },
     { type: 'Feature', properties: { record_id: 2, source_id: 42, classification: 'Disputed (please verify)' }, geometry: { type: 'MultiLineString', coordinates: [[[20, 30], [21, 31]], [[22, 32], [23, 33]]] } },
   ],
-  metadata: { schema_version: 1, feature_count: 2, source: { name: 'Natural Earth 1:50m Admin 0 land boundary lines', version: '5.1.0', uri: 'https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-boundary-lines-2/', license: 'Public domain' } },
+  metadata: { schema_version: 2, display_version: '5.1.0-cn-regions-v2', feature_count: 2, source: { name: 'Natural Earth 1:50m Admin 0 land boundary lines', version: '5.1.0', uri: 'https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-boundary-lines-2/', license: 'Public domain' } },
 };
 const clone = <T>(value: T): T => structuredClone(value);
 const plain = <T>(value: T): T => JSON.parse(JSON.stringify(value)) as T;
@@ -59,23 +59,29 @@ function harness(withMap = true) {
   return { helpers, map, controller, pending, layers, statuses, reply, failLayer(index: number) { failIndex = index; } };
 }
 
-test('local modern line data is pinned, traceable and preserves every source line and uncertain classification', () => {
+test('local modern line data excludes the two verified internal boundaries and retains other source classifications', () => {
   const bytes = readFileSync(new URL('../../src/archsearch/static/data/modern-boundaries.geojson', import.meta.url));
-  const manifest = JSON.parse(readFileSync(new URL('../../src/archsearch/static/data/modern-boundaries-source.json', import.meta.url), 'utf8')) as { sha256: string; feature_count: number; distinct_source_ids: number; point_count: number; line_count: number; classification_counts: Record<string, number>; source: { version: string; commit: string; geojson_uri: string; archive_sha256: string; license: string } };
+  const manifest = JSON.parse(readFileSync(new URL('../../src/archsearch/static/data/modern-boundaries-source.json', import.meta.url), 'utf8')) as { sha256: string; feature_count: number; distinct_source_ids: number; point_count: number; line_count: number; classification_counts: Record<string, number>; excluded_source_records: { source_id: number; source_breakaway_code: string; region: string; source_classification: string }[]; source: { version: string; commit: string; geojson_uri: string; archive_sha256: string; license: string } };
   assert.equal(createHash('sha256').update(bytes).digest('hex'), manifest.sha256);
   assert.equal(manifest.source.version, '5.1.0'); assert.equal(manifest.source.license, 'Public domain');
   assert.match(manifest.source.geojson_uri, new RegExp(manifest.source.commit));
   assert.equal(manifest.source.archive_sha256, '02f369ae10578c4ce33fc4a08f8cdd69ea11eb39b44d7923e88eb7199aaff8ea');
   const h = harness(false); const value = h.helpers.parse(JSON.parse(bytes.toString('utf8')));
-  assert.equal(value.features.length, 390); assert.equal(new Set(value.features.map(f => f.properties.record_id)).size, 390);
-  assert.equal(new Set(value.features.map(f => f.properties.source_id)).size, 382);
+  assert.equal(value.features.length, 388); assert.equal(new Set(value.features.map(f => f.properties.record_id)).size, 388);
+  const sourceIds = new Set(value.features.map(f => f.properties.source_id));
+  assert.equal(sourceIds.size, 380);
+  assert.deepEqual(manifest.excluded_source_records, [
+    { source_id: 1746705295, source_breakaway_code: 'B95', region: 'Macao', source_classification: 'Map unit boundary' },
+    { source_id: 1746708389, source_breakaway_code: 'B96', region: 'Hong Kong', source_classification: 'Map unit boundary' },
+  ]);
+  for (const boundary of manifest.excluded_source_records) assert.equal(sourceIds.has(boundary.source_id), false);
   let points = 0, lines = 0;
   for (const feature of value.features) {
     const values = feature.geometry.type === 'LineString' ? [feature.geometry.coordinates as number[][]] : feature.geometry.coordinates as number[][][];
     lines += values.length; points += values.reduce((count, line) => count + line.length, 0);
   }
-  assert.equal(lines, 393); assert.equal(points, 19859); assert.equal(manifest.point_count, points); assert.equal(manifest.line_count, lines);
-  assert.deepEqual(manifest.classification_counts, { 'Disputed (please verify)': 21, 'International boundary (verify)': 355, 'Line of control (please verify)': 7, 'Indefinite (please verify)': 5, 'Indeterminant frontier': 2 });
+  assert.equal(lines, 391); assert.equal(points, 19846); assert.equal(manifest.point_count, points); assert.equal(manifest.line_count, lines);
+  assert.deepEqual(manifest.classification_counts, { 'Disputed (please verify)': 21, 'International boundary (verify)': 353, 'Line of control (please verify)': 7, 'Indefinite (please verify)': 5, 'Indeterminant frontier': 2 });
 });
 
 test('world copies preserve source coordinates and both LineString and MultiLineString segments', () => {
@@ -96,20 +102,25 @@ test('wrong versions, polygon fills, zero-length lines and cross-world jumps nev
   const h = harness(false);
   const cases: Collection[] = [];
   const version = clone(fixture); version.metadata.source.version = 'new'; cases.push(version);
+  const stale = clone(fixture); stale.metadata.schema_version = 1; cases.push(stale);
   const count = clone(fixture); count.metadata.feature_count = 9; cases.push(count);
   const polygon = clone(fixture); polygon.features[0].geometry.type = 'Polygon'; cases.push(polygon);
   const short = clone(fixture); short.features[0].geometry.coordinates = [[1, 1]]; cases.push(short);
   const jump = clone(fixture); jump.features[0].geometry.coordinates = [[179, 10], [-179, 11]]; cases.push(jump);
   const nan = clone(fixture); nan.features[0].geometry.coordinates = [[Number.NaN, 0], [1, 1]]; cases.push(nan);
   const unknown = clone(fixture); unknown.features[0].properties.classification = 'assumed sovereign border'; cases.push(unknown);
+  for (const sourceId of [1746705295, 1746708389]) {
+    const internal = clone(fixture); internal.features[0].properties.source_id = sourceId; cases.push(internal);
+  }
   for (const value of cases) assert.throws(() => h.helpers.parse(value));
 });
 
 test('halo and source-classified ink load above all basemaps, below source points and without intercepting events', async () => {
-  const h = harness(); assert.equal(h.pending[0].url, '/static/data/modern-boundaries.geojson');
+  const h = harness(); assert.equal(h.pending[0].url, '/static/data/modern-boundaries.geojson?v=2');
   const first = h.controller.retry(); assert.equal(first, h.controller.retry()); assert.equal(h.pending.length, 1);
   await h.reply(); await first;
   assert.equal(h.controller.getState().state, 'ready'); assert.equal(h.controller.getState().visible, true);
+  assert.match(h.controller.getState().message, /港澳台按中国表示/u);
   assert.equal(h.map.layers.size, 2); assert.equal(h.map.panes.get('modern-country-boundaries')?.style.zIndex, '320');
   assert.equal(h.map.panes.get('modern-country-boundaries')?.style.pointerEvents, 'none');
   assert.equal(h.layers[0].data.features.length, 6); assert.equal(h.layers[0].options.renderer, h.layers[1].options.renderer);

@@ -25,12 +25,18 @@ interface CountryProperties {
 interface CountryFeature {
   type: 'Feature';
   properties: CountryProperties;
-  geometry: { type: 'Polygon' | 'MultiPolygon'; coordinates: number[][][] | number[][][][] };
+  geometry: PolygonGeometry | { type: 'GeometryCollection'; geometries: PolygonGeometry[] };
 }
+type PolygonGeometry = { type: 'Polygon'; coordinates: number[][][] } | { type: 'MultiPolygon'; coordinates: number[][][][] };
 interface Collection {
   type: 'FeatureCollection';
   features: CountryFeature[];
-  metadata: { schema_version: number; feature_count: number; source: { name: string; version: string; uri: string; license: string; license_uri?: string } };
+  metadata: {
+    schema_version: number;
+    feature_count: number;
+    source: { name: string; version: string; uri: string; license: string; license_uri?: string };
+    china_pov: { uri: string; version: string; sovereign_code: string; source_ids: number[] };
+  };
 }
 interface Helpers {
   create(options: { map: FakeMap | null; hoverDelayMs?: number }): { refreshStyles(): void; clearHoverPreview(): void };
@@ -137,10 +143,21 @@ const fixture: Collection = {
       },
       geometry: { type: 'Polygon', coordinates: [[[0, 44], [5, 44], [5, 49], [0, 44]]] },
     },
+    {
+      type: 'Feature',
+      properties: {
+        record_id: 2, source_id: 1159320471, name: 'China', name_zh: '中华人民共和国',
+        formal_en: "People's Republic of China", iso_a2: 'CN', continent: 'Asia', subregion: 'Eastern Asia',
+        type: 'Country', wikidata_id: 'Q148',
+      },
+      geometry: { type: 'GeometryCollection', geometries: Array.from({ length: 4 }, () => ({
+        type: 'Polygon', coordinates: [[[114, 22], [123, 22], [123, 30], [114, 22]]],
+      })) },
+    },
   ],
   metadata: {
-    schema_version: 1,
-    feature_count: 1,
+    schema_version: 2,
+    feature_count: 2,
     source: {
       name: 'Natural Earth 1:110m Admin 0 countries',
       version: '5.1.1',
@@ -148,6 +165,8 @@ const fixture: Collection = {
       license: 'Public domain',
       license_uri: 'https://www.naturalearthdata.com/about/terms-of-use/',
     },
+    china_pov: { uri: 'https://www.naturalearthdata.com/downloads/10m-cultural-vectors/', version: '5.1.1',
+      sovereign_code: 'CH1', source_ids: [1159320471, 1159320473, 1159320475] },
   },
 };
 
@@ -203,26 +222,65 @@ function harness(basemap: 'osm' | 'natural' = 'natural') {
   return { helpers, map, controller, pending, layers, popups, tooltips, timers, complete, stoppedEvents: () => stoppedEvents };
 }
 
-test('bundled modern countries dataset matches pinned SHA256 and Natural Earth metadata', () => {
+test('bundled modern countries dataset matches its pins and has one China display entity', () => {
   const bytes = readFileSync(new URL('../../src/archsearch/static/data/modern-countries.geojson', import.meta.url));
   const manifest = JSON.parse(readFileSync(new URL('../../src/archsearch/static/data/modern-countries-source.json', import.meta.url), 'utf8')) as {
     sha256: string; feature_count: number; distinct_source_ids: number; source: { version: string; license: string; geojson_sha256: string };
+    china_pov: { source_ids: number[]; geojson_sha256: string };
   };
   assert.equal(createHash('sha256').update(bytes).digest('hex'), manifest.sha256);
-  assert.equal(manifest.feature_count, 177);
+  assert.equal(manifest.feature_count, 176);
   assert.equal(manifest.source.version, '5.1.1');
   assert.equal(manifest.source.license, 'Public domain');
   const h = harness();
   const parsed = h.helpers.parse(JSON.parse(bytes.toString('utf8')));
-  assert.equal(parsed.features.length, 177);
+  assert.equal(parsed.features.length, 176);
   const france = parsed.features.find(f => f.properties.iso_a2 === 'FR');
   assert.equal(france?.properties.name_zh, '法国');
+  assert.deepEqual(manifest.china_pov.source_ids, [1159320471, 1159320473, 1159320475]);
+  assert.equal(manifest.china_pov.geojson_sha256, 'a13bf5f310fde87bc0a5f994f8ce9bd706cc198d8ee37d221e61c2546b945372');
+  assert.equal(parsed.features.some(f => ['TW', 'HK', 'MO'].includes(f.properties.iso_a2)), false);
+  const china = parsed.features.find(f => f.properties.iso_a2 === 'CN');
+  assert.ok(china?.geometry.type === 'GeometryCollection');
+  assert.equal(china.geometry.geometries.length, 4);
+  const polygons = china.geometry.geometries.flatMap(shape => shape.type === 'Polygon' ? [shape.coordinates] : shape.coordinates);
+  const contains = ([longitude, latitude]: number[]) => polygons.some(rings => {
+    return rings.reduce((inside, ring) => {
+      let within = false;
+      for (let i = 1; i < ring.length; i++) {
+        const [ax, ay] = ring[i - 1], [bx, by] = ring[i];
+        if ((ay > latitude) !== (by > latitude) && longitude < ax + (bx - ax) * (latitude - ay) / (by - ay)) within = !within;
+      }
+      return inside !== within;
+    }, false);
+  });
+  for (const point of [[116.4, 39.9], [121.55, 25.03], [114.10, 22.42], [113.55, 22.19]]) {
+    assert.equal(contains(point), true, point.join(','));
+  }
+  assert.equal(contains([120, 24]), false, 'Taiwan Strait is water');
+  assert.equal(contains([93.607, 27.102]), false, 'existing neighbor hit areas are preserved');
+  assert.equal(contains([91.8667, 27.586]), false, 'existing neighbor hit areas are preserved');
+  assert.equal(h.helpers.style(true).stroke, false);
+  assert.equal(h.helpers.style(true, true).stroke, false);
+});
+
+test('rejects cached modern countries data that assigns a separate country feature to these regions', () => {
+  const { helpers } = harness();
+  const stale = clone(fixture);
+  stale.metadata.schema_version = 1;
+  assert.throws(() => helpers.parse(stale), /版本/u);
+  for (const code of ['TW', 'HK', 'MO']) {
+    const invalid = clone(fixture);
+    invalid.features[0].properties.iso_a2 = code;
+    assert.throws(() => helpers.parse(invalid), /属性/u);
+  }
 });
 
 test('clicking a country opens detailed popup only in natural basemap mode and closes when leaving natural', async () => {
   const h = harness('osm');
+  assert.equal(h.pending[0].url, '/static/data/modern-countries.geojson?v=2');
   await h.complete();
-  const featureLayer = h.layers[0].members[1];
+  const featureLayer = h.layers[0].members[fixture.features.length];
   featureLayer.fire('click', { latlng: { lat: 46.5, lng: 2.2 } });
   assert.equal(h.map.hasLayer(h.popups[0]), false);
   assert.equal(h.stoppedEvents(), 0);
@@ -234,6 +292,9 @@ test('clicking a country opens detailed popup only in natural basemap mode and c
   assert.equal(h.stoppedEvents(), 1);
   assert.equal(h.popups[0].content?.children[0].textContent, '法国');
   assert.match(h.popups[0].content?.children.map(c => c.textContent).join(' | ') ?? '', /French Republic/);
+  h.layers[0].members[fixture.features.length + 1].fire('click', { latlng: { lat: 25, lng: 121 } });
+  assert.equal(h.popups[0].content?.children[0].textContent, '中华人民共和国');
+  assert.match(h.popups[0].content?.children.map(c => c.textContent).join(' | ') ?? '', /台湾、香港和澳门/);
 
   h.map.container.dataset.basemap = 'osm';
   h.map.fire('archsearch:basemapchange');
@@ -243,7 +304,7 @@ test('clicking a country opens detailed popup only in natural basemap mode and c
 test('hovering over a country shows concise name preview after 5000ms and clears on mousemove/mouseout/click/pan', async () => {
   const h = harness('osm');
   await h.complete();
-  const featureLayer = h.layers[0].members[1];
+  const featureLayer = h.layers[0].members[fixture.features.length];
   featureLayer.fire('mouseover', { latlng: { lat: 46, lng: 2 } });
   assert.equal(h.timers.size, 1);
   const firstEntry = [...h.timers.entries()][0];

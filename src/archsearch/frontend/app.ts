@@ -141,7 +141,6 @@
     statusError: string | null;
     facetError: string | null;
     map: L.Map | null;
-    tiles: L.TileLayer | null;
     markerLayer: L.LayerGroup | null;
     markers: Map<string, L.Marker>;
   }
@@ -192,7 +191,7 @@
     completedSearch: null, restoringLink: false, detailOpener: null,
     searchController: null, detailController: null, searchSequence: 0,
     activeSearch: null, failedSearch: null, searchFeedback: null, statusError: null, facetError: null,
-    map: null, tiles: null, markerLayer: null, markers: new Map(),
+    map: null, markerLayer: null, markers: new Map(),
   };
 
   const initialUrl = new URL(window.location.href);
@@ -731,12 +730,6 @@
     attachZoomSlider(state.map, modernZoom);
     state.map.attributionControl?.setPrefix(false);
     enhanceAttribution(state.map);
-    state.tiles = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      maxZoom: 19,
-      keepBuffer: 4,
-      updateInterval: 250,
-      attribution: '© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a> contributors',
-    }).addTo(state.map);
     state.markerLayer = L.layerGroup().addTo(state.map);
     state.map.on("moveend", () => {
       const marker = state.selectionMarker;
@@ -1919,9 +1912,6 @@
   });
   byId("refresh-status", HTMLButtonElement).addEventListener("click", refreshRuntime);
   byId("fit-map", HTMLButtonElement).addEventListener("click", () => { mapComparison?.noteInteraction(); closeDetail(false); ArchSearchWorkspace.revealMaps(); fitMap(); });
-  byId("retry-tiles", HTMLButtonElement).addEventListener("click", () => {
-    mapComparison?.setModernBasemap("osm");
-  });
   ui.copyLink.addEventListener("click", copySearchLink);
   ui.exportResults.addEventListener("click", exportSearchResults);
   ui.exportSiteEvidence.addEventListener("click", exportSiteEvidence);
@@ -1966,13 +1956,15 @@
   } });
   byId("modern-boundaries-retry", HTMLButtonElement).addEventListener("click", () => { void modernBoundaries?.retry(); });
   mapComparison = ArchSearchComparison.create({
-    modern: state.map, historical: historicalMap, tiles: state.tiles, initial: initialComparison.state,
+    modern: state.map, historical: historicalMap, initial: initialComparison.state,
+    getModernBoundaryVersion: () => modernBoundaries?.getState().sourceVersion ?? null,
     onSelect: (id, opener, options) => { void selectSite(id, { fromMap: true, opener, moveMap: options?.moveMap ?? true, showDetail: options?.moveMap !== false }); },
     onChanged: saveViewLink,
     onEvidence: openCurrentDetail,
   });
-  modernCountries = ArchSearchModernCountries.create({ map: state.map });
-  if (modernCountries) { /* Country hover preview and natural-mode click handler attached to modern map. */ }
+  const countryWarning = byId("modern-countries-warning", HTMLElement);
+  modernCountries = ArchSearchModernCountries.create({ map: state.map, onError: failed => { countryWarning.hidden = !failed; } });
+  byId("modern-countries-retry", HTMLButtonElement).addEventListener("click", () => { void modernCountries?.reload(); });
   historyView = ArchSearchHistory.create({
     map: historicalMap, tiles: null, fixedHistorical: true, automaticOnly: true, sharedRenderer: mapComparison.getHistoricalRenderer(),
     onCommittedView: saveViewLink,
