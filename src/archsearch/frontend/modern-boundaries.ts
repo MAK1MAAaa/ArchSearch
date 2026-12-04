@@ -11,7 +11,7 @@ const ArchSearchModernBoundaries = (() => {
   interface Collection {
     type: "FeatureCollection";
     features: LineFeature[];
-    metadata: { schema_version: number; feature_count: number; source: { name: string; version: string; uri: string; license: string } };
+    metadata: { schema_version: number; display_version: string; feature_count: number; source: { name: string; version: string; uri: string; license: string } };
   }
   interface State {
     state: "loading" | "ready" | "error" | "unavailable";
@@ -21,7 +21,8 @@ const ArchSearchModernBoundaries = (() => {
   }
   interface Options { map: L.Map | null; onStatus?(state: State): void }
   const classes: readonly string[] = ["International boundary (verify)", "Disputed (please verify)", "Line of control (please verify)", "Indefinite (please verify)", "Indeterminant frontier"];
-  const uri = "/static/data/modern-boundaries.geojson";
+  const internalBoundaryIds = new Set([1746705295, 1746708389]);
+  const uri = "/static/data/modern-boundaries.geojson?v=2";
 
   function record(value: unknown): value is Record<string, unknown> {
     return value !== null && typeof value === "object" && !Array.isArray(value);
@@ -33,7 +34,8 @@ const ArchSearchModernBoundaries = (() => {
         && typeof point[1] === "number" && Number.isFinite(point[1]) && Math.abs(point[1]) <= 90)
       && input.every((point, index) => index === 0 || Math.abs(point[0] - input[index - 1][0]) <= 180);
     if (!record(value) || value.type !== "FeatureCollection" || !Array.isArray(value.features) || value.features.length === 0
-      || !record(value.metadata) || value.metadata.schema_version !== 1 || value.metadata.feature_count !== value.features.length
+      || !record(value.metadata) || value.metadata.schema_version !== 2 || value.metadata.display_version !== "5.1.0-cn-regions-v2"
+      || value.metadata.feature_count !== value.features.length
       || !record(value.metadata.source) || value.metadata.source.version !== "5.1.0" || value.metadata.source.license !== "Public domain"
       || value.metadata.source.name !== "Natural Earth 1:50m Admin 0 land boundary lines"
       || value.metadata.source.uri !== "https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-boundary-lines-2/") {
@@ -42,7 +44,7 @@ const ArchSearchModernBoundaries = (() => {
     const ids = new Set<number>();
     for (const feature of value.features) {
       if (!record(feature) || feature.type !== "Feature" || !record(feature.properties) || !record(feature.geometry)
-        || typeof feature.properties.source_id !== "number" || !Number.isSafeInteger(feature.properties.source_id)
+        || typeof feature.properties.source_id !== "number" || !Number.isSafeInteger(feature.properties.source_id) || internalBoundaryIds.has(feature.properties.source_id)
         || typeof feature.properties.record_id !== "number" || !Number.isSafeInteger(feature.properties.record_id) || ids.has(feature.properties.record_id)
         || typeof feature.properties.classification !== "string" || !classes.includes(feature.properties.classification)
         || !(feature.geometry.type === "LineString" ? line(feature.geometry.coordinates)
@@ -96,7 +98,7 @@ const ArchSearchModernBoundaries = (() => {
           nextInk = L.geoJSON(copies, { ...options, style: feature => style(feature?.properties.classification as Classification) });
           nextHalo.addTo(map); nextInk.addTo(map);
           halo?.remove(); ink?.remove(); halo = nextHalo; ink = nextInk;
-          publish({ state: "ready", message: "现代边界线参照 · Natural Earth 5.1.0；虚线为来源标注的争议、控制或不确定线。", visible: true, sourceVersion: collection.metadata.source.version });
+          publish({ state: "ready", message: "现代陆地国界参照 · Natural Earth 5.1.0 · 港澳台按中国表示。虚线为来源标注的争议、控制或不确定线。", visible: true, sourceVersion: collection.metadata.display_version });
         } catch {
           nextHalo?.remove(); nextInk?.remove();
           publish({ ...current, state: "error", message: current.visible ? "现代边界线更新失败，保留已加载线层；可重试。" : "现代边界线未能加载；底图、遗址点与历史图仍可使用，可重试。" });

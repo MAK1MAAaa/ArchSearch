@@ -60,10 +60,10 @@ interface ExportResult<T> {
   comparison?: ComparisonSnapshot;
 }
 interface Camera { center: [number, number]; zoom: number }
-interface ComparisonState { modern_basemap: 'osm' | 'natural'; sync_centers: boolean; modern_view: Camera | null; history_view: Camera | null }
+interface ComparisonState { modern_basemap: 'natural'; sync_centers: boolean; modern_view: Camera | null; history_view: Camera | null }
 interface ComparisonSnapshot {
   layout: 'side-by-side' | 'stacked'; sync_centers: boolean;
-  modern: { role: 'modern-location'; basemap: 'osm' | 'natural' | 'loading' | 'unavailable'; view: Camera | null };
+  modern: { role: 'modern-location'; basemap: 'natural' | 'loading' | 'unavailable'; view: Camera | null; boundary_version?: string | null };
   historical: { role: 'historical-polities'; basemap: 'natural' | null; view: Camera | null; year: number | null; boundaries: boolean; frame_id: string | null; source_version: string | null };
 }
 
@@ -510,7 +510,7 @@ test('site evidence export preserves selected source, committed views and shown 
   assert.deepEqual(plain(report.registered_areas), areas);
   assert.deepEqual(plain(report.spatial), spatial);
   assert.equal(report.sources.find(source => source.name === 'Cliopatria')?.version, 'history-v1');
-  assert.equal(report.sources.find(source => source.name === 'OpenStreetMap contributors')?.displayed, false);
+  assert.equal(report.sources.find(source => source.name === 'OpenStreetMap contributors'), undefined);
   for (const field of ['request', 'response', 'results', 'rank', 'score', 'source']) assert.ok(!(field in report), field);
   assert.ok(!('scores' in report.provenance) && !('enhancement' in report.provenance));
   site.source_refs[0].excerpt = 'Mutated source';
@@ -1311,18 +1311,22 @@ test('a selected protection location exports its own source alongside the combin
 });
 
 
-test('comparison links keep independent modern street and historical region views without credentials', () => {
-  const comparison: ComparisonState = { modern_basemap: 'osm', sync_centers: false, modern_view: { center: [-1.71, 52.18], zoom: 15 }, history_view: { center: [-1.71, 52.18], zoom: 4 } };
+test('comparison links keep independent modern and historical views without credentials', () => {
+  const comparison: ComparisonState = { modern_basemap: 'natural', sync_centers: false, modern_view: { center: [-1.71, 52.18], zoom: 15 }, history_view: { center: [-1.71, 52.18], zoom: 4 } };
   const link = helpers.buildLink(new URL('https://arch.example/?api_key=secret'), request, { year: 1616, basemap: 'historical', boundaries: true, frame_id: 'actual', source_version: 'v0.2.1' }, { site: null, phase: null }, null, comparison);
   assert.equal(new URL(link).searchParams.get('year'), '1616'); assert.equal(link.includes('secret'), false);
   assert.deepEqual(plain(helpers.parseComparison(new URL(link))), { state: comparison, error: null });
   assert.equal(helpers.parseView(new URL(link)).view?.year, 1616);
 });
 
-test('old historical links remain valid alongside default comparison roles', () => {
-  const url = new URL('http://localhost/?year=117&basemap=modern');
-  assert.equal(helpers.parseView(url).error, null);
-  assert.deepEqual(plain(helpers.parseComparison(url)), { state: { modern_basemap: 'osm', sync_centers: true, modern_view: null, history_view: null }, error: null });
+test('old OSM links restore local land without losing historical year or camera settings', () => {
+  const url = new URL('http://localhost/?year=117&basemap=modern&modern_base=osm&modern_view=121,24,6&history_view=116,39,6&sync_centers=0');
+  assert.equal(helpers.parseView(url).view?.year, 117);
+  const parsed = helpers.parseComparison(url);
+  assert.deepEqual(plain(parsed), { state: { modern_basemap: 'natural', sync_centers: false,
+    modern_view: { center: [121,24], zoom: 6 }, history_view: { center: [116,39], zoom: 6 } }, error: null });
+  const saved = helpers.buildLink(url, null, helpers.parseView(url).view, {site:null,phase:null}, null, parsed.state);
+  assert.equal(new URL(saved).searchParams.get('modern_base'), 'natural');
 });
 
 test('browse visible and comparison sync defaults parse and round-trip explicitly', () => {
@@ -1336,7 +1340,7 @@ test('browse visible and comparison sync defaults parse and round-trip explicitl
     null,
     { site: null, phase: null },
     { country: null, region: null, offset: 0, visible: true, bbox: null },
-    { modern_basemap: 'osm', sync_centers: false, modern_view: null, history_view: null },
+    { modern_basemap: 'natural', sync_centers: false, modern_view: null, history_view: null },
   );
   const parsedVisible = new URL(visibleLink);
   assert.equal(parsedVisible.searchParams.get('points'), '1');
@@ -1350,7 +1354,7 @@ test('browse visible and comparison sync defaults parse and round-trip explicitl
     null,
     { site: null, phase: null },
     { country: null, region: null, offset: 0, visible: false, bbox: null },
-    { modern_basemap: 'osm', sync_centers: true, modern_view: null, history_view: null },
+    { modern_basemap: 'natural', sync_centers: true, modern_view: null, history_view: null },
   );
   assert.equal(new URL(hiddenLink).searchParams.get('points'), null);
 });
@@ -1359,18 +1363,21 @@ test('invalid comparison camera, sync and duplicate fields never silently broade
   for (const raw of ['maps=single', 'modern_base=invalid', 'sync_centers=yes', 'sync_centers=0&sync_centers=0', 'modern_view=0,91,4', 'history_view=0,40,14', 'modern_view=0,0,NaN', 'modern_view=', 'history_view=0,40,4&history_view=0,40,4']) assert.ok(helpers.parseComparison(new URL('http://localhost/?'+raw)).error, raw);
 });
 
-test('comparison exports preserve actual historical frame and modern fallback roles independently', () => {
+test('comparison exports preserve actual historical frame and modern boundary version independently', () => {
   const searched = { query: 'grave', mode: 'bm25' as const, type: null, limit: 10 };
   const response = { query: 'grave', mode: 'bm25' as const, corpus_version: 'fixture', elapsed_ms: 1, total_candidates: 1, results: [] };
   const map: HistoryView = { year: 1616, basemap: 'historical', boundaries: true, frame_id: '1616-frame', source_version: 'v0.2.1' };
-  const comparison: ComparisonSnapshot = { layout: 'side-by-side', sync_centers: false, modern: { role: 'modern-location', basemap: 'osm', view: { center: [-1.71, 52.18], zoom: 15 } }, historical: { role: 'historical-polities', basemap: 'natural', view: { center: [-1.71, 52.18], zoom: 4 }, year: 1616, boundaries: true, frame_id: '1616-frame', source_version: 'v0.2.1' } };
+  const comparison: ComparisonSnapshot = { layout: 'side-by-side', sync_centers: false, modern: { role: 'modern-location', basemap: 'natural', view: { center: [-1.71, 52.18], zoom: 15 }, boundary_version: '5.1.0' }, historical: { role: 'historical-polities', basemap: 'natural', view: { center: [-1.71, 52.18], zoom: 4 }, year: 1616, boundaries: true, frame_id: '1616-frame', source_version: 'v0.2.1' } };
   const make = (value: ComparisonSnapshot) => helpers.createExport(searched, response, '2026-11-05T00:00:00Z', map, { site: null, phase: null }, null, null, null, null, 'fixture', null, value);
   const exported = make(comparison);
-  assert.equal(exported.sources.find(source => source.name === 'OpenStreetMap contributors')?.displayed, true);
+  const boundary = exported.sources.find(source => source.name === 'Natural Earth · 现代陆地国界');
+  assert.equal(boundary?.displayed, true);
+  assert.equal(boundary?.version, '5.1.0');
+  assert.equal(exported.sources.find(source => source.name === 'OpenStreetMap contributors'), undefined);
   assert.deepEqual(plain(exported.comparison), comparison);
   comparison.historical.view!.center[0] = 15; assert.equal(exported.comparison?.historical.view?.center[0], -1.71);
-  const fallback = make({ ...comparison, modern: { ...comparison.modern, basemap: 'natural' } });
-  assert.equal(fallback.sources.find(source => source.name === 'OpenStreetMap contributors')?.displayed, false);
+  const fallback = make({ ...comparison, modern: { ...comparison.modern, basemap: 'unavailable', boundary_version: null } });
+  assert.equal(fallback.sources.find(source => source.name === 'Natural Earth · 现代陆地国界')?.displayed, false);
   assert.equal(fallback.sources.find(source => source.name === 'Source-verified named cultural places')?.version, 'named-places-v1');
   assert.throws(() => make({ ...comparison, historical: { ...comparison.historical, year: 1700 } }), /实际成功/u);
   assert.match(exported.provenance.comparison, /bbox.*现代图.*历史拖图/u);

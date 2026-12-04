@@ -4,6 +4,9 @@ const ArchSearchModernCountries = (() => {
   type Coordinate = [number, number];
   type Ring = Coordinate[];
   type PolygonCoordinates = Ring[];
+  type PolygonGeometry = { type: "Polygon"; coordinates: PolygonCoordinates }
+    | { type: "MultiPolygon"; coordinates: PolygonCoordinates[] };
+  type CountryGeometry = PolygonGeometry | { type: "GeometryCollection"; geometries: PolygonGeometry[] };
   interface CountryProperties {
     record_id: number;
     source_id: number;
@@ -19,7 +22,7 @@ const ArchSearchModernCountries = (() => {
   interface CountryFeature {
     type: "Feature";
     properties: CountryProperties;
-    geometry: { type: "Polygon"; coordinates: PolygonCoordinates } | { type: "MultiPolygon"; coordinates: PolygonCoordinates[] };
+    geometry: CountryGeometry;
   }
   interface Collection {
     type: "FeatureCollection";
@@ -28,14 +31,18 @@ const ArchSearchModernCountries = (() => {
       schema_version: number;
       feature_count: number;
       source: { name: string; version: string; uri: string; license: string; license_uri?: string };
+      china_pov: { uri: string; version: string; sovereign_code: string; source_ids: number[] };
     };
   }
   interface Options {
     map: L.Map | null;
     hoverDelayMs?: number;
+    onError?(failed: boolean): void;
   }
 
-  const uri = "/static/data/modern-countries.geojson";
+  const uri = "/static/data/modern-countries.geojson?v=2";
+  const chinaSourceUri = "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/";
+  const regionalCodes = new Set(["TW", "HK", "MO"]);
   const paneName = "comparison-modern-countries";
   const defaultHoverDelayMs = 5000;
   const typeLabels: Record<string, string> = {
@@ -78,14 +85,21 @@ const ArchSearchModernCountries = (() => {
         && typeof p[1] === "number" && Number.isFinite(p[1]) && Math.abs(p[1]) <= 90)
       && points[0][0] === points[points.length - 1][0] && points[0][1] === points[points.length - 1][1];
     const polygon = (rings: unknown): rings is PolygonCoordinates => Array.isArray(rings) && rings.length > 0 && rings.every(ring);
+    const polygonGeometry = (shape: unknown): boolean => record(shape) && (shape.type === "Polygon" ? polygon(shape.coordinates)
+      : shape.type === "MultiPolygon" && Array.isArray(shape.coordinates) && shape.coordinates.length > 0 && shape.coordinates.every(polygon));
     if (!record(value) || value.type !== "FeatureCollection" || !Array.isArray(value.features) || value.features.length === 0
-      || !record(value.metadata) || value.metadata.schema_version !== 1 || value.metadata.feature_count !== value.features.length
+      || !record(value.metadata) || value.metadata.schema_version !== 2 || value.metadata.feature_count !== value.features.length
       || !record(value.metadata.source) || value.metadata.source.version !== "5.1.1" || value.metadata.source.license !== "Public domain"
       || value.metadata.source.name !== "Natural Earth 1:110m Admin 0 countries"
-      || value.metadata.source.uri !== "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/") {
+      || value.metadata.source.uri !== "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/"
+      || !record(value.metadata.china_pov) || value.metadata.china_pov.uri !== chinaSourceUri
+      || value.metadata.china_pov.version !== "5.1.1" || value.metadata.china_pov.sovereign_code !== "CH1"
+      || !Array.isArray(value.metadata.china_pov.source_ids)
+      || value.metadata.china_pov.source_ids.join(",") !== "1159320471,1159320473,1159320475") {
       throw new Error("现代国家与地区资料版本或元数据不匹配。");
     }
     const ids = new Set<number>();
+    let chinaCount = 0;
     for (const feature of value.features) {
       if (!record(feature) || feature.type !== "Feature" || !record(feature.properties) || !record(feature.geometry)
         || typeof feature.properties.record_id !== "number" || !Number.isSafeInteger(feature.properties.record_id) || ids.has(feature.properties.record_id)
@@ -93,30 +107,43 @@ const ArchSearchModernCountries = (() => {
         || typeof feature.properties.name !== "string" || !feature.properties.name.trim()
         || typeof feature.properties.name_zh !== "string" || !feature.properties.name_zh.trim()
         || typeof feature.properties.formal_en !== "string"
-        || typeof feature.properties.iso_a2 !== "string"
+        || typeof feature.properties.iso_a2 !== "string" || regionalCodes.has(feature.properties.iso_a2)
         || typeof feature.properties.continent !== "string"
         || typeof feature.properties.subregion !== "string"
         || typeof feature.properties.type !== "string" || !feature.properties.type.trim()
-        || typeof feature.properties.wikidata_id !== "string" || !feature.properties.wikidata_id.trim()
-        || !(feature.geometry.type === "Polygon" ? polygon(feature.geometry.coordinates)
-          : feature.geometry.type === "MultiPolygon" && Array.isArray(feature.geometry.coordinates) && feature.geometry.coordinates.length > 0 && feature.geometry.coordinates.every(polygon))) {
+        || typeof feature.properties.wikidata_id !== "string" || !feature.properties.wikidata_id.trim()) {
         throw new Error("现代国家与地区几何或属性无效。");
+      }
+      if (feature.properties.iso_a2 === "CN") {
+        if (feature.properties.source_id !== 1159320471 || feature.properties.wikidata_id !== "Q148"
+          || feature.properties.name_zh !== "中华人民共和国" || feature.geometry.type !== "GeometryCollection"
+          || !Array.isArray(feature.geometry.geometries) || feature.geometry.geometries.length !== 4
+          || !feature.geometry.geometries.every(polygonGeometry)) {
+          throw new Error("现代中国展示范围或身份无效。");
+        }
+        chinaCount++;
+      } else if (!polygonGeometry(feature.geometry)) {
+        throw new Error("现代国家与地区几何无效。");
       }
       ids.add(feature.properties.record_id);
     }
+    if (chinaCount !== 1) throw new Error("现代中国展示范围缺失或重复。");
     return value as unknown as Collection;
   }
 
   function worldCopies(value: Collection): Collection {
     const shiftRing = (points: Ring, offset: number): Ring => points.map(point => [point[0] + offset, point[1]]);
     const shiftPolygon = (rings: PolygonCoordinates, offset: number): PolygonCoordinates => rings.map(points => shiftRing(points, offset));
+    const shiftGeometry = (shape: PolygonGeometry, offset: number): PolygonGeometry => shape.type === "Polygon"
+      ? { type: "Polygon", coordinates: shiftPolygon(shape.coordinates, offset) }
+      : { type: "MultiPolygon", coordinates: shape.coordinates.map(rings => shiftPolygon(rings, offset)) };
     return {
       ...value,
       features: [-360, 0, 360].flatMap(offset => value.features.map(feature => ({
         ...feature,
-        geometry: feature.geometry.type === "Polygon"
-          ? { type: "Polygon" as const, coordinates: shiftPolygon(feature.geometry.coordinates, offset) }
-          : { type: "MultiPolygon" as const, coordinates: feature.geometry.coordinates.map(rings => shiftPolygon(rings, offset)) },
+        geometry: feature.geometry.type === "GeometryCollection"
+          ? { type: "GeometryCollection" as const, geometries: feature.geometry.geometries.map(shape => shiftGeometry(shape, offset)) }
+          : shiftGeometry(feature.geometry, offset),
       }))),
     };
   }
@@ -129,15 +156,14 @@ const ArchSearchModernCountries = (() => {
       fill: true,
       fillColor: hovered ? "#6d7d66" : "#7e8e76",
       fillOpacity: hovered ? 0.16 : 0.04,
-      stroke: true,
-      color: hovered ? "#5e6e58" : "#8c9a86",
-      weight: hovered ? 1.15 : 0.6,
-      opacity: hovered ? 0.72 : 0.35,
+      stroke: false,
       interactive: true,
     };
   }
 
-  function popup(properties: CountryProperties, source: Collection["metadata"]["source"]): HTMLElement {
+  function popup(properties: CountryProperties, metadata: Collection["metadata"]): HTMLElement {
+    const { source, china_pov: chinaPov } = metadata;
+    const china = properties.iso_a2 === "CN";
     const content = element("div", "history-popup modern-country-popup");
     content.append(element("strong", null, properties.name_zh));
     const secondary = properties.formal_en && properties.formal_en !== properties.name
@@ -146,6 +172,7 @@ const ArchSearchModernCountries = (() => {
     if (secondary && secondary !== properties.name_zh) {
       content.append(element("p", "modern-country-en", secondary));
     }
+    if (china) content.append(element("p", null, "地图按同一中国范围显示台湾、香港和澳门。"));
     const kindLabel = typeLabels[properties.type] ? `${typeLabels[properties.type]}（${properties.type}）` : properties.type;
     content.append(element("p", null, `来源分类：${kindLabel}`));
     const region = [properties.continent, properties.subregion].filter(Boolean).join(" · ");
@@ -156,20 +183,18 @@ const ArchSearchModernCountries = (() => {
     else ids.append(document.createTextNode("条目："));
     ids.append(safeSource(`https://www.wikidata.org/wiki/${encodeURIComponent(properties.wikidata_id)}`, `Wikidata ${properties.wikidata_id}`));
     content.append(ids);
-    content.append(element("p", null, "现代国家与地区范围来自 Natural Earth 1:110m Admin 0 公开资料，仅作现代地理参照，不代表历史政治归属或法定边界主张。"));
+    content.append(element("p", null, "现代范围用于地理参照，历史疆域由相应年份的资料提供。"));
     const license = element("p");
-    license.append(
-      safeSource(source.uri, `${source.name} v${source.version}`),
-      document.createTextNode(" · "),
-      safeSource(source.license_uri ?? "https://www.naturalearthdata.com/about/terms-of-use/", "Public Domain"),
-    );
+    license.append(safeSource(source.uri, `${source.name} v${source.version}`), document.createTextNode(" · "));
+    if (china) license.append(safeSource(chinaPov.uri, `Natural Earth 1:10m 中国视角 v${chinaPov.version}`), document.createTextNode(" · "));
+    license.append(safeSource(source.license_uri ?? "https://www.naturalearthdata.com/about/terms-of-use/", "Public Domain"));
     content.append(license);
     return content;
   }
 
-  function create({ map, hoverDelayMs = defaultHoverDelayMs }: Options) {
+  function create({ map, hoverDelayMs = defaultHoverDelayMs, onError = () => undefined }: Options) {
     let layer: L.GeoJSON | null = null;
-    let sourceInfo: Collection["metadata"]["source"] | null = null;
+    let sourceInfo: Collection["metadata"] | null = null;
     let loading = false;
     let hoverTimer: ReturnType<typeof setTimeout> | null = null;
     let hoveredRecordId: number | null = null;
@@ -221,9 +246,9 @@ const ArchSearchModernCountries = (() => {
       loading = true;
       try {
         const response = await fetch(uri, { headers: { Accept: "application/geo+json, application/json" } });
-        if (!response.ok) return;
+        if (!response.ok) throw new Error("现代国家范围未能读取。");
         const collection = parse(await response.json());
-        sourceInfo = collection.metadata.source;
+        sourceInfo = collection.metadata;
         const copies = worldCopies(collection) as Parameters<typeof L.geoJSON>[0];
         const countryOptions: L.GeoJSONOptions & L.PathOptions = {
           pane: paneName,
@@ -275,11 +300,11 @@ const ArchSearchModernCountries = (() => {
         };
         const nextLayer = L.geoJSON(copies, countryOptions);
         nextLayer.addTo(map);
-        nextLayer.bringToBack();
         layer = nextLayer;
         refreshStyles();
+        onError(false);
       } catch {
-        /* Local country overlay failure never blocks basemaps or site markers. */
+        onError(true);
       } finally {
         loading = false;
       }

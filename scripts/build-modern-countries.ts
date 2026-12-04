@@ -19,12 +19,23 @@ const source = {
   license: 'Public domain',
   license_uri: 'https://www.naturalearthdata.com/about/terms-of-use/',
 };
+const chinaPov = {
+  uri: 'https://www.naturalearthdata.com/downloads/10m-cultural-vectors/',
+  geojson_uri: `${base}geojson/ne_10m_admin_0_countries_chn.geojson`,
+  geojson_sha256: 'a13bf5f310fde87bc0a5f994f8ce9bd706cc198d8ee37d221e61c2546b945372',
+  version_uri: `${base}10m_cultural/ne_10m_admin_0_countries_chn.VERSION.txt`,
+  version_sha256: source.version_sha256,
+  version: '5.1.1',
+  sovereign_code: 'CH1',
+  source_ids: [1159320471, 1159320473, 1159320475],
+};
 const digest = (value: Uint8Array): string => createHash('sha256').update(value).digest('hex');
 const record = (value: unknown): value is Record<string, unknown> => value !== null && typeof value === 'object' && !Array.isArray(value);
 type Point = [number, number];
 type Ring = Point[];
 type PolygonCoordinates = Ring[];
-interface Geometry { type: 'Polygon' | 'MultiPolygon'; coordinates: PolygonCoordinates | PolygonCoordinates[] }
+type Geometry = { type: 'Polygon'; coordinates: PolygonCoordinates }
+  | { type: 'MultiPolygon'; coordinates: PolygonCoordinates[] };
 
 function cleanString(value: unknown, fallback = ''): string {
   return typeof value === 'string' ? value.trim() : fallback;
@@ -70,12 +81,14 @@ async function main(args: string[]): Promise<void> {
   await mkdir(cache, { recursive: true });
   const raw = await frozenFile(cache, 'source.geojson', source.geojson_uri, source.geojson_sha256, download);
   const version = await frozenFile(cache, 'version.txt', source.version_uri, source.version_sha256, download);
+  const perspective = await frozenFile(cache, 'cn-10m.geojson', chinaPov.geojson_uri, chinaPov.geojson_sha256, download);
+  const perspectiveVersion = await frozenFile(cache, 'cn-10m-version.txt', chinaPov.version_uri, chinaPov.version_sha256, download);
   if (new TextDecoder().decode(version).trim() !== source.version) throw new Error('Source dataset version mismatch.');
+  if (new TextDecoder().decode(perspectiveVersion).trim() !== chinaPov.version) throw new Error('China POV dataset version mismatch.');
   const value: unknown = JSON.parse(new TextDecoder().decode(raw));
   if (!record(value) || value.type !== 'FeatureCollection' || !Array.isArray(value.features) || value.features.length !== 177) {
     throw new Error('Source feature count mismatch.');
   }
-  const ids = new Set<number>();
   const features = value.features.map((feature: unknown, index: number) => {
     if (!record(feature) || feature.type !== 'Feature' || !record(feature.properties)
       || typeof feature.properties.NE_ID !== 'number' || !Number.isSafeInteger(feature.properties.NE_ID)) {
@@ -88,7 +101,6 @@ async function main(args: string[]): Promise<void> {
     if (!name || !nameZh || !countryType || !wikidataId) {
       throw new Error('Source country attributes missing.');
     }
-    ids.add(feature.properties.NE_ID);
     const shape = geometry(feature.geometry);
     return {
       type: 'Feature',
@@ -107,15 +119,53 @@ async function main(args: string[]): Promise<void> {
       geometry: shape,
     };
   });
-  const processing = 'Preserve all 177 source country/territory polygons and minimal reference attributes (NE_ID, NAME, NAME_ZH, FORMAL_EN, ISO_A2_EH, CONTINENT, SUBREGION, TYPE, WIKIDATAID) from Natural Earth 1:110m Admin 0 Countries v5.1.1 without geometry simplification or sovereignty inference.';
+  const view: unknown = JSON.parse(new TextDecoder().decode(perspective));
+  if (!record(view) || view.type !== 'FeatureCollection' || !Array.isArray(view.features) || view.features.length !== 246) {
+    throw new Error('China POV source feature count mismatch.');
+  }
+  const parts = new Map<string, Geometry>();
+  for (const item of view.features as unknown[]) {
+    if (!record(item) || !record(item.properties)) throw new Error('China POV source properties missing.');
+    const data = item.properties;
+    if (data.ADM0_A3 === 'TWN') throw new Error('China POV separates Taiwan from China.');
+    if (data.SOV_A3 !== chinaPov.sovereign_code) continue;
+    const index = ['CHN', 'HKG', 'MAC'].indexOf(String(data.ADM0_A3));
+    if (index < 0 || data.NE_ID !== chinaPov.source_ids[index] || parts.has(String(data.ADM0_A3))
+      || (index > 0 && data.FCLASS_CN !== 'Admin-1 region')) {
+      throw new Error('Unexpected China POV sovereign or administrative feature.');
+    }
+    parts.set(String(data.ADM0_A3), geometry(item.geometry));
+  }
+  if (parts.size !== 3) throw new Error('China POV source is missing required components.');
+  const china = features.find(({ properties }) => properties.iso_a2 === 'CN');
+  const taiwan = features.find(({ properties }) => properties.iso_a2 === 'TW');
+  if (!china || china.properties.source_id !== chinaPov.source_ids[0]
+    || !taiwan || features.filter(({ properties }) => properties.iso_a2 === 'TW').length !== 1) {
+    throw new Error('Base country identity mismatch.');
+  }
+  const hongKong = parts.get('HKG');
+  const macao = parts.get('MAC');
+  if (!hongKong || !macao) throw new Error('China POV source is missing Hong Kong or Macao.');
+  // The regional inserts can overlap the coarse coast. A collection preserves each fill and click surface.
+  const merged = { type: 'GeometryCollection' as const, geometries: [china.geometry, taiwan.geometry, hongKong, macao] };
+  type DisplayCountry = Omit<(typeof features)[number], 'geometry'> & { geometry: Geometry | typeof merged };
+  const displayed = features.flatMap<DisplayCountry>(feature => {
+    if (feature === china) return [{ ...china, properties: { ...china.properties, name_zh: '中华人民共和国' }, geometry: merged }];
+    if (['TW', 'HK', 'MO'].includes(feature.properties.iso_a2)) return [];
+    return [feature];
+  });
+  if (displayed.length !== 176) throw new Error('Modern display geography count mismatch.');
+  const ids = new Set(displayed.map(({ properties }) => properties.source_id));
+  const processing = 'Keep 1:110m land geometries, including those of China and its neighbors, at their original coordinates. Informed by China POV, group the base China and Taiwan geometries as one China feature and supplement Hong Kong and Macao with their 1:10m China POV source geometries. The fill-only components keep their original rings and add no connecting segments. International line rendering uses a separate layer.';
   const result = {
     type: 'FeatureCollection',
-    features,
+    features: displayed,
     metadata: {
-      schema_version: 1,
-      feature_count: features.length,
+      schema_version: 2,
+      feature_count: displayed.length,
       distinct_source_ids: ids.size,
       source,
+      china_pov: chinaPov,
       processing,
     },
   };
@@ -128,7 +178,7 @@ async function main(args: string[]): Promise<void> {
     artifact: 'modern-countries.geojson',
     rebuild: 'node --experimental-strip-types scripts/build-modern-countries.ts --download',
   }, null, 2) + '\n');
-  console.log(JSON.stringify({ features: features.length, bytes: output.byteLength, sha256: digest(output) }));
+  console.log(JSON.stringify({ features: displayed.length, bytes: output.byteLength, sha256: digest(output) }));
 }
 
 if (process.argv[1] && pathToFileURL(resolve(process.argv[1])).href === import.meta.url) {

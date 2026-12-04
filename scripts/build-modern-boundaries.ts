@@ -24,6 +24,10 @@ const source = {
 const digest = (value: Uint8Array): string => createHash('sha256').update(value).digest('hex');
 const record = (value: unknown): value is Record<string, unknown> => value !== null && typeof value === 'object' && !Array.isArray(value);
 const classes = ['International boundary (verify)', 'Disputed (please verify)', 'Line of control (please verify)', 'Indefinite (please verify)', 'Indeterminant frontier'];
+const internalBoundaries = [
+  { source_id: 1746705295, source_breakaway_code: 'B95', region: 'Macao', source_classification: 'Map unit boundary' },
+  { source_id: 1746708389, source_breakaway_code: 'B96', region: 'Hong Kong', source_classification: 'Map unit boundary' },
+];
 type Point = [number, number];
 interface Geometry { type: 'LineString' | 'MultiLineString'; coordinates: Point[] | Point[][] }
 
@@ -67,20 +71,28 @@ async function main(args: string[]): Promise<void> {
   const value: unknown = JSON.parse(new TextDecoder().decode(raw));
   if (!record(value) || value.type !== 'FeatureCollection' || !Array.isArray(value.features) || value.features.length !== 390) throw new Error('Source feature count mismatch.');
   const ids = new Set<number>();
+  const omitted = new Set<number>();
   let pointCount = 0, lineCount = 0;
   const counts: Record<string, number> = {};
-  const features = value.features.map((feature: unknown, index: number) => {
+  const features = value.features.flatMap((feature: unknown, index: number) => {
     if (!record(feature) || feature.type !== 'Feature' || !record(feature.properties) || typeof feature.properties.NE_ID !== 'number' || !Number.isSafeInteger(feature.properties.NE_ID) || typeof feature.properties.FEATURECLA !== 'string' || !classes.includes(feature.properties.FEATURECLA)) throw new Error('Source boundary identity or classification mismatch.');
-    ids.add(feature.properties.NE_ID);
+    const properties = feature.properties;
+    const internal = internalBoundaries.find(boundary => boundary.source_id === properties.NE_ID);
+    if (internal) {
+      if (feature.properties.FCLASS_CN !== internal.source_classification || feature.properties.BRK_A3 !== internal.source_breakaway_code || omitted.has(internal.source_id)) throw new Error('Source Hong Kong or Macao boundary evidence mismatch.');
+      omitted.add(internal.source_id);
+      return [];
+    }
     const shape = geometry(feature.geometry);
+    ids.add(feature.properties.NE_ID);
     const lines = shape.type === 'LineString' ? [shape.coordinates as Point[]] : shape.coordinates as Point[][];
     lineCount += lines.length; pointCount += lines.reduce((count, line) => count + line.length, 0);
     counts[feature.properties.FEATURECLA] = (counts[feature.properties.FEATURECLA] ?? 0) + 1;
-    return { type: 'Feature', properties: { record_id: index + 1, source_id: feature.properties.NE_ID, classification: feature.properties.FEATURECLA }, geometry: shape };
+    return [{ type: 'Feature', properties: { record_id: index + 1, source_id: feature.properties.NE_ID, classification: feature.properties.FEATURECLA }, geometry: shape }];
   });
-  if (lineCount !== 393 || pointCount !== 19859 || ids.size !== 382) throw new Error('Source coordinate or identity counts mismatch.');
-  const processing = 'Preserve all source coordinates, order, NE_ID and FEATURECLA; remove unused attributes and bounding boxes. Assign record_id from one-based source feature order because eight NE_ID values each occur twice; do not merge those lines. Render all 390 source records, retaining disputed/control/indefinite classifications as dashed lines. No simplification, maritime boundaries, country assignment, alternate POV filtering, or sovereignty inference.';
-  const result = { type: 'FeatureCollection', features, metadata: { schema_version: 1, feature_count: features.length, distinct_source_ids: ids.size, line_count: lineCount, point_count: pointCount, classification_counts: counts, source, processing } };
+  if (lineCount !== 391 || pointCount !== 19846 || ids.size !== 380 || omitted.size !== internalBoundaries.length) throw new Error('Source coordinate or identity counts mismatch.');
+  const processing = 'Exclude two Hong Kong and Macao records classified as Map unit boundary in source FCLASS_CN. Preserve coordinates, order, NE_ID and FEATURECLA of all other source records. Assign record_id from one-based source feature order because eight NE_ID values each occur twice. The layer contains land borders only.';
+  const result = { type: 'FeatureCollection', features, metadata: { schema_version: 2, display_version: '5.1.0-cn-regions-v2', feature_count: features.length, distinct_source_ids: ids.size, line_count: lineCount, point_count: pointCount, classification_counts: counts, excluded_source_records: internalBoundaries, source, processing } };
   const output = new TextEncoder().encode(JSON.stringify(result) + '\n');
   const folder = join(root, 'src/archsearch/static/data');
   await writeFile(join(folder, 'modern-boundaries.geojson'), output);

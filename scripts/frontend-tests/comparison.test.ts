@@ -79,43 +79,44 @@ class MapView extends Events {
   hasLayer(layer: Layer) { return this.layers.has(layer); }
   removeLayer(layer: Layer): this { this.layers.delete(layer); layer.fire('remove'); return this; }
 }
-interface State { modern_basemap: 'osm' | 'natural'; sync_centers: boolean; modern_view: { center: [number, number]; zoom: number } | null; history_view: { center: [number, number]; zoom: number } | null }
+interface State { modern_basemap: 'natural'; sync_centers: boolean; modern_view: { center: [number, number]; zoom: number } | null; history_view: { center: [number, number]; zoom: number } | null }
 interface Selected { id: string; title: string; repr_point: [number, number] | null; status: string; phase: { label: string; precision: string; start_year: number | null; end_year: number | null; sources: { title: string; uri: string; excerpt: string }[] } | null }
 interface Frame { year: number; boundaries: boolean; frame_id: string | null; source_version: string | null }
 interface Controller {
   setCandidates(values: { id: string; title: string; repr_point: [number, number] | null; rank: number }[], fit?: boolean): void;
   setCatalogue(values: { id: string; title: string; coordinate: [number, number]; representative: boolean }[], visible: boolean): void;
-  setSelection(value: Selected | null, focus?: boolean): void; setModernBasemap(value: 'osm' | 'natural'): void;
+  setSelection(value: Selected | null, focus?: boolean): void;
   focusSelected(options?: { preserveCamera?: boolean }): boolean;
   getMarker(id: string): Layer | null; restoreInitialViews(): void; noteInteraction(): void; actionVersion(): number;
   getHistoricalRenderer(): object | null; invalidateSizes(): void;
   state(): State; snapshot(value: Frame | null): { layout: string; modern: { role: string; basemap: string }; historical: { role: string; year: number | null; source_version: string | null } };
 }
-interface Helpers { create(options: { modern: MapView; historical: MapView; tiles: Layer; initial: State; onSelect(id: string, opener: Element | null, options?: { moveMap?: boolean }): void; onChanged(): void; onEvidence(): void }): Controller }
+interface Helpers { create(options: { modern: MapView; historical: MapView; initial: State; onSelect(id: string, opener: Element | null, options?: { moveMap?: boolean }): void; onChanged(): void; onEvidence(): void }): Controller }
 const scripts = ['map-view', 'density', 'history', 'comparison'].map(name => ts.transpileModule(readFileSync(`src/archsearch/frontend/${name}.ts`, 'utf8'), { compilerOptions: { module: ts.ModuleKind.None, target: ts.ScriptTarget.ES2022 } }).outputText).join('\n');
 const land = { type: 'FeatureCollection', features: [{ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 10], [0, 0]]] } }] };
 function harness(initial: Partial<State> = {}, small = false) {
-  const ids = ['modern-basemap-osm', 'modern-basemap-natural', 'comparison-sync', 'comparison-modern-status', 'tile-warning', 'tile-warning-text', 'comparison-evidence', 'comparison-evidence-title', 'comparison-evidence-date', 'comparison-evidence-quote', 'comparison-evidence-sources', 'comparison-evidence-open'];
+  const ids = ['retry-modern-land', 'comparison-sync', 'comparison-modern-status', 'tile-warning', 'tile-warning-text', 'comparison-evidence', 'comparison-evidence-title', 'comparison-evidence-date', 'comparison-evidence-quote', 'comparison-evidence-sources', 'comparison-evidence-open'];
   const nodes = new Map(ids.map(id => [id, new Element()]));
   nodes.get('tile-warning')!.hidden = true; const pending: ((value: { ok: boolean; json(): Promise<unknown> }) => void)[] = [];
   const circles: Layer[] = []; const selected: string[] = []; const selectionOptions: ({ moveMap?: boolean } | undefined)[] = []; let changes = 0;
+  const urls: string[] = [];
   const resizeCallbacks: (() => void)[] = [];
   const context = createContext({ URL, Error, window: { matchMedia: () => ({ matches: small }) },requestAnimationFrame:(fn:()=>void)=>fn(), setTimeout, clearTimeout,
     ResizeObserver: class { constructor(callback: () => void) { resizeCallbacks.push(callback); } observe(_element: Element): void {} },
     document: { getElementById: (id: string) => nodes.get(id), createElement: () => new Element() },
-    fetch: () => new Promise(resolve => pending.push(resolve)),
+    fetch: (uri: string) => { urls.push(uri); return new Promise(resolve => pending.push(resolve)); },
     L: { canvas: (options: object) => ({ ...options }), geoJSON: (_value: unknown, options: Record<string, unknown>) => new Layer(options), layerGroup: () => new Layer(),
       marker: (coordinate: [number, number]|{lat:number;lng:number}, options: Record<string, unknown>) => new Layer(options).setLatLng(coordinate), divIcon: (value: unknown) => value,
       circleMarker: (coordinate: [number, number], options: Record<string, unknown>) => { const layer = new Layer(options).setLatLng(coordinate); circles.push(layer); return layer; },
       latLngBounds: (points: [number, number][]) => ({points}), point: (x: number, y: number) => ({x,y}) },
   });
   const helper = runInContext(scripts+'\nArchSearchComparison;', context) as Helpers;
-  const modern = new MapView(), historical = new MapView(), tiles = new Layer(); tiles.addTo(modern);
-  const controller = helper.create({ modern, historical, tiles, initial: { modern_basemap: 'osm', sync_centers: false, modern_view: null, history_view: null, ...initial }, onSelect: (id, _opener, options) => { selected.push(id); selectionOptions.push(options); }, onChanged: () => { changes++; }, onEvidence: () => undefined });
-  return { controller, modern, historical, tiles, circles, pending, selected, selectionOptions, node: (id: string) => nodes.get(id)!, changes: () => changes, resize: () => resizeCallbacks.forEach(callback => callback()) };
+  const modern = new MapView(), historical = new MapView();
+  const controller = helper.create({ modern, historical, initial: { modern_basemap: 'natural', sync_centers: false, modern_view: null, history_view: null, ...initial }, onSelect: (id, _opener, options) => { selected.push(id); selectionOptions.push(options); }, onChanged: () => { changes++; }, onEvidence: () => undefined });
+  return { controller, modern, historical, circles, urls, pending, selected, selectionOptions, node: (id: string) => nodes.get(id)!, changes: () => changes, resize: () => resizeCallbacks.forEach(callback => callback()) };
 }
 async function tick() { for (let i=0;i<20;i++) await Promise.resolve(); }
-async function completeLand(h: ReturnType<typeof harness>, value: unknown = land) { h.pending[0]({ ok: true, json: async () => value }); await tick(); }
+async function completeLand(h: ReturnType<typeof harness>, value: unknown = land) { h.pending.shift()!({ ok: true, json: async () => value }); await tick(); }
 const selectedSite: Selected = { id: 'auth:fixture:church', title: '<b>Church reference</b>', repr_point: [-1.71, 52.18], status: 'reviewed', phase: { label: 'Source burial event', precision: 'exact_year', start_year: 1616, end_year: 1616, sources: [{ title: 'Official source', uri: 'https://source.example/evidence', excerpt: 'Recorded burial event, not construction.' }] } };
 
 test('candidate selection locates both map roles at the same regional scale', () => {
@@ -137,18 +138,16 @@ test('zoom always stays paired while center synchronization remains optional and
   h.node('comparison-sync').checked=false; h.node('comparison-sync').fire('change');
   h.historical.setView([61,9],6); assert.equal(h.modern.getCenter().lng,-2); assert.equal(h.modern.getZoom(),6);
 });
-test('tile failure falls back to local land without changing history year or either camera', async () => {
-  const h=harness(); h.tiles.fire('tileerror'); await completeLand(h);
-  assert.equal(h.controller.state().modern_basemap,'natural'); assert.equal(h.modern.hasLayer(h.tiles),false);
+test('local land loads without changing history year or either camera', async () => {
+  const h=harness();
+  assert.equal(h.controller.snapshot(null).modern.basemap,'loading');
+  await completeLand(h);
+  assert.deepEqual(h.urls,['/static/data/land.geojson']);
+  assert.equal(h.controller.state().modern_basemap,'natural');
+  assert.ok([...h.modern.layers].some(layer => layer.options.pane === 'comparison-modern-land'));
   const snapshot=h.controller.snapshot({year:1616,boundaries:true,frame_id:'real-frame',source_version:'v0.2.1'});
   assert.equal(snapshot.modern.basemap,'natural'); assert.equal(snapshot.historical.year,1616); assert.equal(snapshot.historical.source_version,'v0.2.1');
   assert.equal(h.modern.getCenter().lng,0); assert.equal(h.historical.getCenter().lng,0);
-});
-test('an explicit natural base ignores errors from old OSM tiles and can retry OSM later', async () => {
-  const h=harness({modern_basemap:'natural'}); await completeLand(h); h.tiles.fire('tileerror');
-  assert.equal(h.node('tile-warning').hidden,true);
-  h.controller.setModernBasemap('osm'); assert.equal(h.modern.hasLayer(h.tiles),true); h.tiles.fire('tileload');
-  assert.equal(h.controller.snapshot(null).modern.basemap,'osm');
 });
 test('source placements preserve coordinates and world copies in a pane above historical polygons', () => {
   const h=harness(); const values=[{id:'auth:fixture:coast',title:'Source reference',coordinate:[179,-18] as [number,number],representative:false}];
@@ -179,8 +178,8 @@ test('export layout reports the actual stacked mobile arrangement and distinct m
   const h=harness({},true); const snapshot=h.controller.snapshot(null);
   assert.equal(snapshot.layout,'stacked'); assert.equal(snapshot.modern.role,'modern-location'); assert.equal(snapshot.historical.role,'historical-polities'); assert.equal(snapshot.historical.year,null);
 });
-test('failed local natural data does not claim a successful fallback', async () => {
-  const h=harness(); h.tiles.fire('tileerror'); await completeLand(h,{type:'FeatureCollection',features:[{}]});
+test('failed local natural data does not claim a successful basemap', async () => {
+  const h=harness(); await completeLand(h,{type:'FeatureCollection',features:[{}]});
   assert.equal(h.controller.snapshot(null).modern.basemap,'unavailable'); assert.match(h.node('tile-warning-text').textContent,/未能读取/u);
 });
 
@@ -437,7 +436,7 @@ test('invalidateSizes preserves separate saved centers during layout resize and 
 
 test('comparison initializes cleanly even when ArchSearchDensity is not loaded', () => {
   const noDensityScripts = ['map-view', 'history', 'comparison'].map(name => ts.transpileModule(readFileSync(`src/archsearch/frontend/${name}.ts`, 'utf8'), { compilerOptions: { module: ts.ModuleKind.None, target: ts.ScriptTarget.ES2022 } }).outputText).join('\n');
-  const ids = ['modern-basemap-osm', 'modern-basemap-natural', 'comparison-sync', 'comparison-modern-status', 'tile-warning', 'tile-warning-text', 'comparison-evidence', 'comparison-evidence-title', 'comparison-evidence-date', 'comparison-evidence-quote', 'comparison-evidence-sources', 'comparison-evidence-open'];
+  const ids = ['retry-modern-land', 'comparison-sync', 'comparison-modern-status', 'tile-warning', 'tile-warning-text', 'comparison-evidence', 'comparison-evidence-title', 'comparison-evidence-date', 'comparison-evidence-quote', 'comparison-evidence-sources', 'comparison-evidence-open'];
   const nodes = new Map(ids.map(id => [id, new Element()]));
   nodes.get('tile-warning')!.hidden = true;
   const context = createContext({ URL, Error, window: { matchMedia: () => ({ matches: false }) }, requestAnimationFrame: (fn: () => void) => fn(),
@@ -450,72 +449,32 @@ test('comparison initializes cleanly even when ArchSearchDensity is not loaded',
       latLngBounds: (points: [number, number][]) => ({points}), point: (x: number, y: number) => ({x,y}) },
   });
   const helper = runInContext(noDensityScripts+'\nArchSearchComparison;', context) as Helpers;
-  const modern = new MapView(), historical = new MapView(), tiles = new Layer();
-  const controller = helper.create({ modern, historical, tiles, initial: { modern_basemap: 'osm', sync_centers: true, modern_view: null, history_view: null }, onSelect: () => undefined, onChanged: () => undefined, onEvidence: () => undefined });
+  const modern = new MapView(), historical = new MapView();
+  const controller = helper.create({ modern, historical, initial: { modern_basemap: 'natural', sync_centers: true, modern_view: null, history_view: null }, onSelect: () => undefined, onChanged: () => undefined, onEvidence: () => undefined });
   controller.setCandidates([selectedSite].map((site, index) => ({ id: site.id, title: site.title, repr_point: site.repr_point, rank: index + 1 })));
   assert.equal(controller.state().sync_centers, true);
 });
 
-test('transient OSM tile errors do not drop OSM basemap once tiles have loaded', async () => {
-  const h = harness();
-  h.tiles.fire('tileload');
-  assert.equal(h.controller.state().modern_basemap, 'osm');
-  const changesAfterFirstLoad = h.changes();
-  h.tiles.fire('tileload');
-  assert.equal(h.changes(), changesAfterFirstLoad);
-
-  for (let i = 0; i < 3; i++) h.tiles.fire('tileerror');
-  assert.equal(h.controller.snapshot(null).modern.basemap, 'osm');
-  assert.equal(h.node('tile-warning').hidden, true);
-  assert.equal(h.modern.hasLayer(h.tiles), true);
-
-  h.tiles.fire('tileload');
-  for (let i = 0; i < 3; i++) h.tiles.fire('tileerror');
-  assert.equal(h.controller.snapshot(null).modern.basemap, 'osm');
-  assert.equal(h.node('tile-warning').hidden, true);
-
-  h.tiles.fire('tileerror');
+test('modern land retry stays local, coalesces overlapping requests and retains both views', async () => {
+  const h=harness({modern_view:{center:[116,39],zoom:4},history_view:{center:[121,24],zoom:4}});
+  h.pending.shift()!({ ok: false, json: async () => null }); await tick();
+  assert.equal(h.controller.snapshot(null).modern.basemap,'unavailable');
+  assert.equal(h.node('tile-warning').hidden,false);
+  h.node('retry-modern-land').fire('click');
+  h.node('retry-modern-land').fire('click');
+  assert.equal(h.pending.length,1);
+  assert.equal(h.node('retry-modern-land').disabled,true);
   await completeLand(h);
-  assert.equal(h.controller.state().modern_basemap, 'natural');
-  assert.equal(h.node('tile-warning').hidden, false);
-});
-
-test('tileerror retries live OSM tiles across subdomains and ignores detached aborted tiles', async () => {
-  const timers: (() => void)[] = [];
-  const scriptsLocal = ['map-view', 'density', 'history', 'comparison'].map(name => ts.transpileModule(readFileSync(`src/archsearch/frontend/${name}.ts`, 'utf8'), { compilerOptions: { module: ts.ModuleKind.None, target: ts.ScriptTarget.ES2022 } }).outputText).join('\n');
-  const ids = ['modern-basemap-osm', 'modern-basemap-natural', 'comparison-sync', 'comparison-modern-status', 'tile-warning', 'tile-warning-text', 'comparison-evidence', 'comparison-evidence-title', 'comparison-evidence-date', 'comparison-evidence-quote', 'comparison-evidence-sources', 'comparison-evidence-open'];
-  const nodes = new Map(ids.map(id => [id, new Element()]));
-  nodes.get('tile-warning')!.hidden = true;
-  const context = createContext({ URL, Error, window: { matchMedia: () => ({ matches: false }) }, requestAnimationFrame: (fn: () => void) => fn(),
-    setTimeout: (fn: () => void) => { timers.push(fn); return timers.length; },
-    ResizeObserver: class { observe(): void {} },
-    document: { getElementById: (id: string) => nodes.get(id), createElement: () => new Element() },
-    fetch: () => new Promise(() => undefined),
-    L: { canvas: (options: object) => ({ ...options }), geoJSON: (_value: unknown, options: Record<string, unknown>) => new Layer(options), layerGroup: () => new Layer(),
-      marker: (coordinate: [number, number]|{lat:number;lng:number}, options: Record<string, unknown>) => new Layer(options).setLatLng(coordinate), divIcon: (value: unknown) => value,
-      circleMarker: (coordinate: [number, number], options: Record<string, unknown>) => new Layer(options).setLatLng(coordinate),
-      latLngBounds: (points: [number, number][]) => ({points}), point: (x: number, y: number) => ({x,y}) },
-  });
-  const helper = runInContext(scriptsLocal + '\nArchSearchComparison;', context) as Helpers;
-  const modern = new MapView(), historical = new MapView(), tiles = new Layer(); tiles.addTo(modern);
-  const controller = helper.create({ modern, historical, tiles, initial: { modern_basemap: 'osm', sync_centers: true, modern_view: null, history_view: null }, onSelect: () => undefined, onChanged: () => undefined, onEvidence: () => undefined });
-
-  const abortedTile = { isConnected: false, src: 'https://a.tile.openstreetmap.org/2/1/0.png', dataset: {} as Record<string, string> };
-  tiles.fire('tileerror', { tile: abortedTile });
-  assert.equal(timers.length, 0);
-  assert.equal(controller.snapshot(null).modern.basemap, 'loading');
-
-  const liveTile = { isConnected: true, src: 'https://a.tile.openstreetmap.org/3/4/2.png', dataset: {} as Record<string, string> };
-  tiles.fire('tileerror', { tile: liveTile });
-  assert.equal(timers.length, 1);
-  assert.equal(nodes.get('tile-warning')!.hidden, true);
-  timers[0]();
-  assert.equal(liveTile.src, 'https://b.tile.openstreetmap.org/3/4/2.png');
-  assert.equal(liveTile.dataset.archsearchRetry, '1');
+  assert.deepEqual(h.urls,['/static/data/land.geojson','/static/data/land.geojson']);
+  assert.equal(h.node('tile-warning').hidden,true);
+  assert.equal(h.node('retry-modern-land').disabled,false);
+  assert.equal(h.controller.snapshot(null).modern.basemap,'natural');
+  assert.deepEqual(h.modern.getCenter(),{lat:39,lng:116});
+  assert.deepEqual(h.historical.getCenter(),{lat:24,lng:121});
 });
 
 test('comparison runs without error when #comparison-evidence elements are omitted from the DOM', () => {
-  const requiredIds = ['modern-basemap-osm', 'modern-basemap-natural', 'comparison-sync', 'comparison-modern-status', 'tile-warning', 'tile-warning-text'];
+  const requiredIds = ['retry-modern-land', 'comparison-sync', 'comparison-modern-status', 'tile-warning', 'tile-warning-text'];
   const nodes = new Map(requiredIds.map(id => [id, new Element()]));
   nodes.get('tile-warning')!.hidden = true;
   const context = createContext({ URL, Error, window: { matchMedia: () => ({ matches: false }) }, requestAnimationFrame: (fn: () => void) => fn(), setTimeout, clearTimeout,
@@ -528,8 +487,8 @@ test('comparison runs without error when #comparison-evidence elements are omitt
       latLngBounds: (points: [number, number][]) => ({points}), point: (x: number, y: number) => ({x,y}) },
   });
   const helper = runInContext(scripts + '\nArchSearchComparison;', context) as Helpers;
-  const modern = new MapView(), historical = new MapView(), tiles = new Layer(); tiles.addTo(modern);
-  const controller = helper.create({ modern, historical, tiles, initial: { modern_basemap: 'osm', sync_centers: true, modern_view: null, history_view: null }, onSelect: () => undefined, onChanged: () => undefined, onEvidence: () => undefined });
+  const modern = new MapView(), historical = new MapView();
+  const controller = helper.create({ modern, historical, initial: { modern_basemap: 'natural', sync_centers: true, modern_view: null, history_view: null }, onSelect: () => undefined, onChanged: () => undefined, onEvidence: () => undefined });
   controller.setCandidates([{ id: selectedSite.id, title: selectedSite.title, repr_point: selectedSite.repr_point, rank: 1 }]);
   controller.setSelection(selectedSite, true);
   assert.equal(controller.getMarker(selectedSite.id)?.getLatLng().lat, 52.18);
@@ -538,7 +497,7 @@ test('comparison runs without error when #comparison-evidence elements are omitt
 });
 
 test('comparison updates modern reference badge text and state across basemap transitions', async () => {
-  const requiredIds = ['modern-basemap-osm', 'modern-basemap-natural', 'comparison-sync', 'comparison-modern-status', 'comparison-modern-badge', 'tile-warning', 'tile-warning-text'];
+  const requiredIds = ['retry-modern-land', 'comparison-sync', 'comparison-modern-status', 'comparison-modern-badge', 'tile-warning', 'tile-warning-text'];
   const nodes = new Map(requiredIds.map(id => [id, new Element()]));
   nodes.get('tile-warning')!.hidden = true;
   const pending: ((value: { ok: boolean; json(): Promise<unknown> }) => void)[] = [];
@@ -552,17 +511,14 @@ test('comparison updates modern reference badge text and state across basemap tr
       latLngBounds: (points: [number, number][]) => ({points}), point: (x: number, y: number) => ({x,y}) },
   });
   const helper = runInContext(scripts + '\nArchSearchComparison;', context) as Helpers;
-  const modern = new MapView(), historical = new MapView(), tiles = new Layer(); tiles.addTo(modern);
-  const controller = helper.create({ modern, historical, tiles, initial: { modern_basemap: 'osm', sync_centers: true, modern_view: null, history_view: null }, onSelect: () => undefined, onChanged: () => undefined, onEvidence: () => undefined });
+  const modern = new MapView(), historical = new MapView();
+  const controller = helper.create({ modern, historical, initial: { modern_basemap: 'natural', sync_centers: true, modern_view: null, history_view: null }, onSelect: () => undefined, onChanged: () => undefined, onEvidence: () => undefined });
   assert.equal(nodes.get('comparison-modern-badge')!.textContent, '底图加载中');
   assert.equal(nodes.get('comparison-modern-badge')!.dataset.basemap, 'loading');
-  tiles.fire('tileload');
-  assert.equal(nodes.get('comparison-modern-badge')!.textContent, '现代 OSM');
-  assert.equal(nodes.get('comparison-modern-badge')!.dataset.basemap, 'osm');
-  controller.setModernBasemap('natural');
   pending[0]({ ok: true, json: async () => land }); await tick();
   assert.equal(nodes.get('comparison-modern-badge')!.textContent, '本地自然轮廓');
   assert.equal(nodes.get('comparison-modern-badge')!.dataset.basemap, 'natural');
+  assert.equal(controller.snapshot(null).modern.basemap, 'natural');
 });
 
 test('zoomanim synchronizes partner zoom transition smoothly without bounce-back feedback loops', () => {

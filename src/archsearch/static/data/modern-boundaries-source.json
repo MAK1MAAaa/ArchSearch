@@ -1,16 +1,31 @@
 {
-  "schema_version": 1,
-  "feature_count": 390,
-  "distinct_source_ids": 382,
-  "line_count": 393,
-  "point_count": 19859,
+  "schema_version": 2,
+  "display_version": "5.1.0-cn-regions-v2",
+  "feature_count": 388,
+  "distinct_source_ids": 380,
+  "line_count": 391,
+  "point_count": 19846,
   "classification_counts": {
     "Disputed (please verify)": 21,
     "Indefinite (please verify)": 5,
     "Line of control (please verify)": 7,
-    "International boundary (verify)": 355,
+    "International boundary (verify)": 353,
     "Indeterminant frontier": 2
   },
+  "excluded_source_records": [
+    {
+      "source_id": 1746705295,
+      "source_breakaway_code": "B95",
+      "region": "Macao",
+      "source_classification": "Map unit boundary"
+    },
+    {
+      "source_id": 1746708389,
+      "source_breakaway_code": "B96",
+      "region": "Hong Kong",
+      "source_classification": "Map unit boundary"
+    }
+  ],
   "source": {
     "name": "Natural Earth 1:50m Admin 0 land boundary lines",
     "version": "5.1.0",
@@ -26,8 +41,8 @@
     "license": "Public domain",
     "license_uri": "https://www.naturalearthdata.com/about/terms-of-use/"
   },
-  "processing": "Preserve all source coordinates, order, NE_ID and FEATURECLA; remove unused attributes and bounding boxes. Assign record_id from one-based source feature order because eight NE_ID values each occur twice; do not merge those lines. Render all 390 source records, retaining disputed/control/indefinite classifications as dashed lines. No simplification, maritime boundaries, country assignment, alternate POV filtering, or sovereignty inference.",
-  "sha256": "f029701b3cfb5bd51bdcfd4cb5ed220da5d6f52460f691196f515c292c0a24ec",
+  "processing": "Exclude two Hong Kong and Macao records classified as Map unit boundary in source FCLASS_CN. Preserve coordinates, order, NE_ID and FEATURECLA of all other source records. Assign record_id from one-based source feature order because eight NE_ID values each occur twice. The layer contains land borders only.",
+  "sha256": "4c6575c5f5e37c40cb92c7609e54b18f1ad1fee8e4881330b5d0122a84588338",
   "artifact": "modern-boundaries.geojson",
   "rebuild": "node --experimental-strip-types scripts/build-modern-boundaries.ts --download"
 }

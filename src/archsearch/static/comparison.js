@@ -14,7 +14,7 @@ const ArchSearchComparison = (() => {
         return { center: [longitude, latitude], zoom: map.getZoom() };
     }
     function sharedZoom(zoom) { return Math.min(9, Math.max(1, zoom)); }
-    function create({ modern, historical, tiles, initial, onSelect, onChanged, onEvidence }) {
+    function create({ modern, historical, initial, getModernBoundaryVersion = () => null, onSelect, onChanged, onEvidence }) {
         const byId = (id) => {
             const node = document.getElementById(id);
             if (!node)
@@ -23,15 +23,14 @@ const ArchSearchComparison = (() => {
         };
         const optionalById = (id) => document.getElementById(id);
         const ui = {
-            osm: byId("modern-basemap-osm"), natural: byId("modern-basemap-natural"),
             sync: byId("comparison-sync"), modernStatus: byId("comparison-modern-status"),
             modernBadge: optionalById("comparison-modern-badge"),
             warning: byId("tile-warning"), warningText: byId("tile-warning-text"),
+            retryLand: byId("retry-modern-land"),
             evidence: optionalById("comparison-evidence"), evidenceTitle: optionalById("comparison-evidence-title"),
             evidenceDate: optionalById("comparison-evidence-date"), evidenceQuote: optionalById("comparison-evidence-quote"),
             evidenceSources: optionalById("comparison-evidence-sources"), evidenceOpen: optionalById("comparison-evidence-open"),
         };
-        let requested = initial.modern_basemap;
         let displayed = modern ? "loading" : "unavailable";
         let sync = initial.sync_centers;
         let syncing = false;
@@ -40,11 +39,6 @@ const ArchSearchComparison = (() => {
         let activeDrag = null;
         const restoredZoom = sharedZoom(initial.history_view?.zoom ?? initial.modern_view?.zoom ?? historical?.getZoom() ?? modern?.getZoom() ?? 1);
         let alignedLegacyZoom = [initial.modern_view, initial.history_view].some(view => view !== null && view.zoom !== restoredZoom);
-        let failedTiles = false;
-        let loadedTiles = 0;
-        let consecutiveTileErrors = 0;
-        let tileGeneration = 0;
-        let land = null;
         let landPromise = null;
         let selected = null;
         let selectedMarker = null;
@@ -81,21 +75,15 @@ const ArchSearchComparison = (() => {
         }
         function changed() { render(); onChanged(); }
         function render() {
-            ui.osm.disabled = modern === null;
-            ui.natural.disabled = modern === null;
-            ui.osm.setAttribute("aria-pressed", String(requested === "osm"));
-            ui.natural.setAttribute("aria-pressed", String(requested === "natural"));
             ui.sync.checked = sync;
             ui.sync.disabled = modern === null || historical === null;
-            ui.modernStatus.textContent = displayed === "osm" ? "OpenStreetMap · 当前现代位置参照"
-                : displayed === "natural" ? failedTiles && requested === "osm" ? "OSM 不可用 · 已显示本地自然轮廓" : "本地自然轮廓 · 现代地理参照"
-                    : displayed === "loading" ? "正在加载现代底图；定位点可独立使用" : "现代底图暂不可用，定位点与资料仍保留";
+            ui.modernStatus.textContent = displayed === "natural" ? "本地自然轮廓 · 现代地理参照"
+                : displayed === "loading" ? "正在加载现代底图；定位点可独立使用" : "现代底图暂不可用，定位点与资料仍保留";
             if (alignedLegacyZoom)
                 ui.modernStatus.textContent += ` · 旧链接缩放已统一为 ${restoredZoom} 级，分别保留两图中心`;
             if (ui.modernBadge) {
-                ui.modernBadge.textContent = displayed === "osm" ? "现代 OSM"
-                    : displayed === "natural" ? "本地自然轮廓"
-                        : displayed === "loading" ? "底图加载中" : "底图暂不可用";
+                ui.modernBadge.textContent = displayed === "natural" ? "本地自然轮廓"
+                    : displayed === "loading" ? "底图加载中" : "底图暂不可用";
                 ui.modernBadge.dataset.basemap = displayed;
             }
             if (modern) {
@@ -106,72 +94,38 @@ const ArchSearchComparison = (() => {
                     modern.fire("archsearch:basemapchange", { basemap: displayed });
             }
         }
-        async function ensureLand() {
-            if (land)
-                return;
+        function loadModernLand() {
+            if (!modern || displayed === "natural")
+                return Promise.resolve();
             if (landPromise)
                 return landPromise;
+            displayed = "loading";
+            ui.retryLand.disabled = true;
+            render();
             landPromise = (async () => {
-                const response = await fetch("/static/data/land.geojson", { headers: { Accept: "application/json" } });
-                if (!response.ok)
-                    throw new Error("本地自然地理轮廓读取失败。");
-                const value = await response.json();
-                const validate = ArchSearchHistory.validateCollection;
-                validate(value);
-                if (!modern || typeof L === "undefined")
-                    return;
-                const next = L.geoJSON(ArchSearchHistory.worldCopies(value), { pane: "comparison-modern-land", interactive: false,
-                    attribution: "Natural Earth · Public Domain", style: { fillColor: "#eee9dc", fillOpacity: 1, color: "#9ca998", weight: 0.8 } });
-                next.addTo(modern);
-                land = next;
-            })().finally(() => { landPromise = null; });
-            return landPromise;
-        }
-        async function naturalFallback() {
-            try {
-                await ensureLand();
-                if (!modern || !land || (requested === "osm" && !failedTiles))
-                    return;
-                if (tiles && modern.hasLayer(tiles))
-                    modern.removeLayer(tiles);
-                displayed = "natural";
-                if (requested === "natural")
+                try {
+                    const response = await fetch("/static/data/land.geojson", { headers: { Accept: "application/json" } });
+                    if (!response.ok)
+                        throw new Error("本地自然地理轮廓读取失败。");
+                    const value = await response.json();
+                    const validate = ArchSearchHistory.validateCollection;
+                    validate(value);
+                    L.geoJSON(ArchSearchHistory.worldCopies(value), { pane: "comparison-modern-land", interactive: false,
+                        attribution: "Natural Earth · Public Domain", style: { fillColor: "#eee9dc", fillOpacity: 1, color: "#9ca998", weight: 0.8 } }).addTo(modern);
+                    displayed = "natural";
                     ui.warning.hidden = true;
-                changed();
-            }
-            catch {
-                if (displayed !== "osm")
+                }
+                catch {
                     displayed = "unavailable";
-                ui.warning.hidden = false;
-                ui.warningText.textContent = "本地自然轮廓未能读取；保留可用底图与资料标记。";
+                    ui.warning.hidden = false;
+                    ui.warningText.textContent = "本地自然轮廓未能读取；遗址标记与资料仍可使用。";
+                }
+            })().finally(() => {
+                ui.retryLand.disabled = false;
+                landPromise = null;
                 changed();
-            }
-        }
-        function rotateOsmSubdomain(src) {
-            const order = ["a", "b", "c"];
-            return src.replace(/^(https:\/\/)([abc])(\.tile\.openstreetmap\.org\/)/u, (_match, prefix, host, suffix) => {
-                const next = order[(order.indexOf(host) + 1) % order.length];
-                return `${prefix}${next}${suffix}`;
             });
-        }
-        function setModernBasemap(value) {
-            requested = value;
-            tileGeneration++;
-            loadedTiles = 0;
-            consecutiveTileErrors = 0;
-            if (value === "natural") {
-                ui.warning.hidden = true;
-                void naturalFallback();
-            }
-            else if (modern && tiles) {
-                failedTiles = false;
-                displayed = "loading";
-                ui.warning.hidden = true;
-                if (!modern.hasLayer(tiles))
-                    tiles.addTo(modern);
-                tiles.redraw();
-            }
-            changed();
+            return landPromise;
         }
         function applyCamera(map, center, zoom) {
             const actual = map.getCenter();
@@ -534,48 +488,7 @@ const ArchSearchComparison = (() => {
             for (const event of ["pointerdown", "wheel", "keydown"])
                 map.getContainer().addEventListener(event, touch, { passive: true });
         }
-        tiles?.on("tileerror", (event) => {
-            if (requested !== "osm" || (modern && !modern.hasLayer(tiles)))
-                return;
-            const tile = event?.tile;
-            if (tile && tile.isConnected === false)
-                return;
-            if (tile && tile.dataset && tile.dataset.archsearchRetry !== "1" && typeof tile.src === "string" && /^https:\/\/[abc]\.tile\.openstreetmap\.org\//u.test(tile.src)) {
-                tile.dataset.archsearchRetry = "1";
-                const generation = tileGeneration;
-                const nextSrc = rotateOsmSubdomain(tile.src);
-                if (typeof setTimeout === "function") {
-                    setTimeout(() => {
-                        if (generation === tileGeneration && requested === "osm" && (!modern || modern.hasLayer(tiles)) && tile.isConnected !== false) {
-                            tile.src = nextSrc;
-                        }
-                    }, 500);
-                }
-                return;
-            }
-            consecutiveTileErrors++;
-            const threshold = loadedTiles > 0 ? 4 : tile ? 2 : 1;
-            if (consecutiveTileErrors < threshold)
-                return;
-            failedTiles = true;
-            ui.warning.hidden = false;
-            ui.warningText.textContent = "现代 OSM 瓦片未能加载，正在切换本地自然轮廓；历史疆域独立保留。";
-            void naturalFallback();
-        });
-        tiles?.on("tileload", () => {
-            loadedTiles++;
-            consecutiveTileErrors = 0;
-            if (requested !== "osm")
-                return;
-            const alreadyDisplayed = displayed === "osm" && !failedTiles && ui.warning.hidden;
-            failedTiles = false;
-            displayed = "osm";
-            ui.warning.hidden = true;
-            if (!alreadyDisplayed)
-                changed();
-        });
-        ui.osm.addEventListener("click", () => setModernBasemap("osm"));
-        ui.natural.addEventListener("click", () => setModernBasemap("natural"));
+        ui.retryLand.addEventListener("click", () => { void loadModernLand(); });
         ui.sync.addEventListener("change", () => {
             modernTouched = true;
             historicalTouched = true;
@@ -596,21 +509,19 @@ const ArchSearchComparison = (() => {
                 observer.observe(historical.getContainer());
         }
         render();
-        if (requested === "natural")
-            void naturalFallback();
-        else
-            void ensureLand().catch(() => undefined);
+        if (modern)
+            void loadModernLand();
         return {
-            setCandidates, fitCandidates, setCatalogue, setSelection, focusSelected, setModernBasemap, invalidateSizes,
+            setCandidates, fitCandidates, setCatalogue, setSelection, focusSelected, invalidateSizes,
             getHistoricalRenderer: () => sourceRenderer,
             noteInteraction() { modernTouched = true; historicalTouched = true; cameraActions++; alignedLegacyZoom = false; render(); },
             actionVersion: () => cameraActions,
             restoreInitialViews: restoreViews,
             getMarker: (id) => markers.get(id) ?? null,
-            state: () => ({ modern_basemap: displayed === "natural" ? "natural" : "osm", sync_centers: sync, modern_view: camera(modern), history_view: camera(historical) }),
+            state: () => ({ modern_basemap: "natural", sync_centers: sync, modern_view: camera(modern), history_view: camera(historical) }),
             snapshot: (view) => ({
                 layout: (typeof window !== "undefined" && window.matchMedia("(max-width: 620px)").matches ? "stacked" : "side-by-side"), sync_centers: sync,
-                modern: { role: "modern-location", basemap: displayed, view: camera(modern) },
+                modern: { role: "modern-location", basemap: displayed, view: camera(modern), boundary_version: getModernBoundaryVersion() },
                 historical: { role: "historical-polities", basemap: view ? "natural" : null, view: camera(historical),
                     year: view?.year ?? null, boundaries: view?.boundaries ?? false, frame_id: view?.frame_id ?? null, source_version: view?.source_version ?? null },
             }),

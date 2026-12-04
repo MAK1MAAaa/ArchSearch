@@ -349,9 +349,9 @@ uv run --no-sync python -X utf8 -m archsearch.target_data --cohort sparse_midway
 
 窄屏首次默认收起面板，两图上下排列。检索完成后，收起的面板入口会显示结果数，点击即可阅读列表。主动定位有主图代表点的候选会收起面板显示两图。详情使用独立弹窗，关闭后回到仍可见的入口。极区定位会展开全库中的独立示意。详见[悬浮面板与双图操作](map-comparison.md)。
 
-现代与历史两图同时展示。现代图使用OSM与本地轮廓回退，并叠加本地Natural Earth现代陆地国界参考；历史图使用本地Natural Earth参照和真实Clio历史疆域，初始全球视图、公元117年。已移除自选时间点、时间轴和阶段选年控件。两图共享结果、选择和缩放（共同1—9级），主动选址统一为4级区域视图；中心位置可独立控制或显式同步。复合政体保留无填色虚线，点击查看来源原名、适用时段和许可。详见[双图操作与年代状态](map-comparison.md)及[现代国界数据来源](modern-boundaries.md)。
+现代与历史两图同时展示。现代图采用本地 Natural Earth 轮廓和陆地国界，台湾、香港与澳门按一个中国地图范围展示。历史图使用本地 Natural Earth 参照和 Clio 历史疆域，初始为全球视图、公元 117 年。两图共享结果、选择和缩放（共同 1—9 级），主动选址统一为 4 级区域视图，中心位置可独立控制或同步。历史复合政体以无填色虚线绘制，点击可查看来源原名、适用时段和许可。[双图操作与年代状态](map-comparison.md) · [现代国界数据来源](modern-boundaries.md)
 
-地图上方“图层与说明”默认收起，集中保留底图切换、平移同步以及现代／历史图例和来源。标题与实际成功背景年保持可见，年份关联和加载错误不折叠；展开说明通过页面滚动阅读，不覆盖地图。无候选且未选地点时收起禁用操作，出现候选或选中全库资料后恢复；手机端缩放和操作入口增大为44px。
+地图上方“图层与说明”默认收起，包含平移同步、现代／历史图例和来源。标题与实际成功背景年保持可见。无候选且未选地点时收起操作，出现候选或选中全库资料后恢复。手机端缩放和操作入口至少 44 px。
 
 主动点击或键盘确认遗址时，默认历史阶段的明确单年自动切图；约略年份、区间、时期及断代未知只展示来源证据，并保留最后成功的历史背景，不挑选任意年份。详情列出全部来源阶段供阅读；旧分享链接的已保存年份与阶段仍可恢复。悬停或聚焦预览不切年。来源早于公元前3400年等超出覆盖的阶段保持真实日期并提示“该年份无可用疆域数据”，保留成功地图，不夹到最近年份。
 
@@ -487,7 +487,7 @@ API允许公元前3400年至公元2024年，负数表示公元前，不提供0�
 
 本地 [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) 1:110m陆地轮廓随应用分发，`static/data/land-source.json`记录固定提交、SHA256和公有领域许可。它是现代自然地理参照，未重建古海岸，也不提供现代国界。Cliopatria遵循CC BY 4.0，保留 James S. Bennett、Cliopatria贡献者和Seshat署名、来源及加工说明。疆域是来源中的历史重建，空间和时间精度不一，不等于逐年精确实测国界。
 
-界面、字体回退、Leaflet、Natural Earth轮廓和已准备疆域均在本地；准备完成后断网仍可检索、切年和联动。现代OpenStreetMap参照底图需要联网，瓦片失败时会显示提示，资料、地图标记与点选仍可用；可重试或切回自然地理。语义模型未准备时提供明确指引，可手动选择BM25；不会将关键词结果冒充语义结果。
+界面、字体回退、Leaflet、Natural Earth 轮廓、现代陆地国界和已准备的历史疆域均在本地。准备完成后，断网仍可使用检索、双图和点位联动。语义模型未准备时，页面提供准备指引和 BM25 选项。
 
 <a id="sources"></a>
 
@@ -503,7 +503,7 @@ API允许公元前3400年至公元2024年，负数表示公元前，不提供0�
 
 本项目进行了地理范围筛选、HTML转纯文本、字段规范化和索引加工；引用原始资料应遵循 [Pleiades引用规范](https://pleiades.stoa.org/help/how-to-cite-pleiades)。源模型遵循官方模型卡所载许可。首版定位为资料发现入口，未加入训练、聊天问答、账号或路线规划。
 
-Leaflet 1.9.4按其BSD-2-Clause许可本地分发，许可位于`src/archsearch/static/vendor/leaflet/LICENSE`；底图署名为©OpenStreetMap贡献者，遵守 [OSM瓦片使用政策](https://operations.osmfoundation.org/policies/tiles/)，不提供批量预取或离线瓦片包。
+Leaflet 1.9.4 按 BSD-2-Clause 许可本地分发，许可位于 `src/archsearch/static/vendor/leaflet/LICENSE`。自然地理底图和现代国界均采用 Natural Earth 公有领域资料。[现代国界来源与版本](modern-boundaries.md)
 
 ### 法属圭亚那、马约特与圣皮埃尔和密克隆资料
 
@@ -1057,7 +1057,7 @@ tailscale serve status
 
 按首次HTTPS配置提示完成设置，将输出的`https://<设备名>.<tailnet>.ts.net`地址复制到Mac浏览器。该地址通过 [Tailscale Serve](https://tailscale.com/docs/features/tailscale-serve)代理本机`127.0.0.1:8000`，只在获准的tailnet内访问。Serve需要后端服务持续运行。
 
-演示前在Mac验证中文查询、关键词切换、双图年代联动、地图点选和详情弹窗；历史疆域及自然地理轮廓由Windows本地服务提供，现代OSM瓦片仍由Mac浏览器联网加载。无法访问时先确认Windows服务、两端在线状态与tailnet访问策略，再检查`tailscale serve status`。Mac端跨设备访问需在你的两台设备上完成验收。
+演示前在 Mac 验证中文查询、关键词切换、双图年代联动、地图点选和详情弹窗。历史疆域、自然地理轮廓和现代国界均由 Windows 本地服务提供。无法访问时先确认 Windows 服务、两端在线状态与 tailnet 访问策略，再检查 `tailscale serve status`。
 
 <a id="appendix"></a>
 

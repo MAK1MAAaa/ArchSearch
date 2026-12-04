@@ -28,7 +28,9 @@ def test_offline_status_and_bm25_without_model(
     assert status.json()["corpus"]["count"] == 3
     assert "prepare" in status.json()["semantic"]["reason"]
     assert status.headers["cache-control"] == "no-store"
-    assert "script-src 'self'" in status.headers["content-security-policy"]
+    policy_header = status.headers["content-security-policy"]
+    policy = {directive.strip() for directive in policy_header.split(";")}
+    assert {"script-src 'self'", "img-src 'self' data:", "connect-src 'self'"} <= policy
     assert status.json()["history"]["ready"] is False
     assert "prepare-history" in status.json()["history"]["reason"]
     site = sample_sites[0]
