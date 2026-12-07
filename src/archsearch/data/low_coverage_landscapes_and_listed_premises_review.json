@@ -1,0 +1,1843 @@
+{
+  "base_count": 7172,
+  "base_ids_sha256": "868ce3c03dab39409612934952d2306ad226772fc7925c71172b4becb57ec994",
+  "base_sites_sha256": "a3178afcddbf9cc878f48ef4fd16aea96d97b53310a584e8fd8192d9bf31112b",
+  "cohort_version": "low-coverage-landscapes-and-listed-premises-v1",
+  "corpus_version": "global-v25",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The public park symbol on the Anguilla Tourist Board map was georeferenced against nine publicly mapped coastline and road controls. The rounded point represents the general park locality at about 0.002-degree scale.",
+        "point": [
+          -63.006,
+          18.258
+        ],
+        "precision": 0.002,
+        "rank": null,
+        "source_uri": "https://ivisitanguilla.com/brochures/2025/Anguilla_Destination_Brochure.pdf#page=17",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Visually verified the named Big Spring mark on official tourism PDF p. 17 as a park site reference, and compared coastline and road features in the nine-control reference images. Independently obtained the same rounded point using a matrix pseudoinverse, with worst fitted control residual about 7.53 pixels. The archaeology report physical p. 3 confirms Island Harbour and evidence associated with the Late Ceramic Age. The disclosed point has coarse park-level precision and records no engravings or individual features. Checked source hashes, attribution and aliases.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "The public park symbol on the Anguilla Tourist Board map was georeferenced against nine publicly mapped coastline and road controls. The rounded point represents the general park locality at about 0.002-degree scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Anguilla National Trust",
+          "Petersen, Cox, Crock and Coldwell / Anguilla Archaeological and Historical Society",
+          "Farah Mukhida and James C. Gumbs / International Coral Reef Initiative archive",
+          "Anguilla Tourist Board",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Anguilla National Trust documents Indigenous petroglyphs at the public Big Spring heritage area in Island Harbour. Archaeological research associates the carvings and use of the spring with the Late Ceramic Age. The map point is an approximate reference for the heritage park.",
+        "description_zh": "安圭拉国家信托记录，岛港的大泉遗产地保存当地原住民留下的岩刻。考古研究将岩刻和泉水的使用联系到陶器时代晚期。地图代表点标示公园所在的区域。",
+        "details": "安圭拉国家信托记录，岛港的大泉遗产地保存当地原住民留下的岩刻。考古研究将岩刻和泉水的使用联系到陶器时代晚期。地图代表点标示公园所在的区域。",
+        "geography": {
+          "authority_id": "supplement:auth:ai-public:island-harbour-big-spring-heritage-site",
+          "countries": [
+            "AI"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the Island Harbour heritage park and Indigenous rock carvings preserved there.",
+            "id": "auth:ai-public:island-harbour-big-spring-heritage-site:ai-big-spring-trust.html",
+            "license": null,
+            "publisher": "Anguilla National Trust",
+            "revision": "Named heritage site and protected areas overview Original SHA-256 80edbc2ae995811e74ec3d802e6a6e6a1eda93a273b58c2715872f024920a14c.",
+            "title": "Big Spring Heritage Site",
+            "uri": "https://axanationaltrust.com/protected-areas/"
+          }
+        },
+        "id": "auth:ai-public:island-harbour-big-spring-heritage-site",
+        "location_precision": null,
+        "names": [
+          "Big Spring Heritage Site, Island Harbour",
+          "安圭拉岛港大泉遗产地",
+          "Big Spring",
+          "Big Spring National Park",
+          "Big Spring Petroglyph Heritage Site",
+          "Big Spring, Anguilla"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -63.006,
+          18.258
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the Island Harbour heritage park and Indigenous rock carvings preserved there.",
+            "id": "auth:ai-public:island-harbour-big-spring-heritage-site:ai-big-spring-trust.html",
+            "license": null,
+            "publisher": "Anguilla National Trust",
+            "revision": "Named heritage site and protected areas overview Original SHA-256 80edbc2ae995811e74ec3d802e6a6e6a1eda93a273b58c2715872f024920a14c.",
+            "title": "Big Spring Heritage Site",
+            "uri": "https://axanationaltrust.com/protected-areas/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Associates the public heritage area with Indigenous activity in the Late Ceramic Age.",
+            "id": "auth:ai-public:island-harbour-big-spring-heritage-site:ai-big-spring-aahs-study.pdf",
+            "license": null,
+            "publisher": "Petersen, Cox, Crock and Coldwell / Anguilla Archaeological and Historical Society",
+            "revision": "Archaeological conference article, Big Spring site section Original SHA-256 6bb55f70e2cb0b298765570fe81c581e161fa9dcfb34c8a15d33d79d926087e8.",
+            "title": "Big Spring: A Ceremonial Petroglyph Site in Anguilla, Lesser Antilles",
+            "uri": "https://www.aahsanguilla.com/uploads/7/3/7/1/7371196/big_spring_crock.pdf#page=3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Distinguishes Big Spring in Island Harbour from Fountain Cavern in Shoal Bay and records the 2001 protected-area designation.",
+            "id": "auth:ai-public:island-harbour-big-spring-heritage-site:ai-big-spring-public-designation.pdf",
+            "license": null,
+            "publisher": "Farah Mukhida and James C. Gumbs / International Coral Reef Initiative archive",
+            "revision": "March 2007 site review, physical page 25 Original SHA-256 9ff17dc60b09dbfd554e5ef5009bc0565e8bcd42f790aa10bddf31af05000f47.",
+            "title": "Linking the Social with the Natural: Shoal Bay and Island Harbour",
+            "uri": "https://www.icriforum.org/wp-content/uploads/2021/04/Anguilla_SocmonReportMar2007.pdf#page=25"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Pins the public heritage park separately from The Fountain and nearby settlement labels.",
+            "id": "auth:ai-public:island-harbour-big-spring-heritage-site:ai-big-spring-official-tourism-map.pdf",
+            "license": null,
+            "publisher": "Anguilla Tourist Board",
+            "revision": "2025 destination brochure, physical page 17 Original SHA-256 4a07695dfa904b7c1edfa005d625ea2bc45f1df2662f6f3b0a9abad69e8937fa.",
+            "title": "Getting Around: Anguilla Official Destination Brochure",
+            "uri": "https://ivisitanguilla.com/brochures/2025/Anguilla_Destination_Brochure.pdf#page=17"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the open coastline and road controls for estimating a locality point from the printed map.",
+            "id": "auth:ai-public:island-harbour-big-spring-heritage-site:ai-islandharbour-regional-map.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Snapshot of public coastline and roads, 7 December 2026 Original SHA-256 56353a4c0a26d73a6c4e4a0c2ebc0804a80a137b81b24e6960b7eaa0eecab0c8.",
+            "title": "Island Harbour coastline and road reference",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.029,18.242,-62.991,18.266"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines attribution and the Open Database Licence for the open reference geography.",
+            "id": "auth:ai-public:island-harbour-big-spring-heritage-site:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://axanationaltrust.com/protected-areas/",
+        "title": "Big Spring Heritage Site, Island Harbour",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ai-big-spring-trust.html",
+          "sha256": "80edbc2ae995811e74ec3d802e6a6e6a1eda93a273b58c2715872f024920a14c",
+          "uri": "https://axanationaltrust.com/protected-areas/"
+        },
+        {
+          "filename": "ai-big-spring-aahs-study.pdf",
+          "sha256": "6bb55f70e2cb0b298765570fe81c581e161fa9dcfb34c8a15d33d79d926087e8",
+          "uri": "https://www.aahsanguilla.com/uploads/7/3/7/1/7371196/big_spring_crock.pdf#page=3"
+        },
+        {
+          "filename": "ai-big-spring-public-designation.pdf",
+          "sha256": "9ff17dc60b09dbfd554e5ef5009bc0565e8bcd42f790aa10bddf31af05000f47",
+          "uri": "https://www.icriforum.org/wp-content/uploads/2021/04/Anguilla_SocmonReportMar2007.pdf#page=25"
+        },
+        {
+          "filename": "ai-big-spring-official-tourism-map.pdf",
+          "sha256": "4a07695dfa904b7c1edfa005d625ea2bc45f1df2662f6f3b0a9abad69e8937fa",
+          "uri": "https://ivisitanguilla.com/brochures/2025/Anguilla_Destination_Brochure.pdf#page=17"
+        },
+        {
+          "filename": "ai-islandharbour-regional-map.xml",
+          "sha256": "56353a4c0a26d73a6c4e4a0c2ebc0804a80a137b81b24e6960b7eaa0eecab0c8",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-63.029,18.242,-62.991,18.266"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Midpoint of the versioned named bridge span over the gully in Saint Joseph. The historical accounts and the named geometry describe the same crossing.",
+        "point": [
+          -59.540735,
+          13.18771
+        ],
+        "precision": 1e-06,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1085439083/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The two Barbadian accounts identify the same Blackman's named crossing in Saint Joseph, its limestone construction and Molasses Bridge alias. Rebuilt the midpoint of the exactly named two-node span way 1085439083 v1, matching the rounded representative point. No unsupported precise construction date was assigned. Checked public source hashes and duplicate aliases.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "Midpoint of the versioned named bridge span over the gully in Saint Joseph. The historical accounts and the named geometry describe the same crossing.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Barbados.org",
+          "Loop Barbados",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Barbadian heritage accounts document Blackman’s Bridge as an early stone crossing of a gully in Saint Joseph. The bridge’s limestone masonry illustrates an older construction tradition. The point represents the standing bridge.",
+        "description_zh": "巴巴多斯的地方遗产资料记载，布莱克曼桥是横跨圣约瑟夫一处沟谷的早期石桥，保留了传统石灰石砌筑结构。代表点标示现存桥体。",
+        "details": "巴巴多斯的地方遗产资料记载，布莱克曼桥是横跨圣约瑟夫一处沟谷的早期石桥，保留了传统石灰石砌筑结构。代表点标示现存桥体。",
+        "geography": {
+          "authority_id": "supplement:auth:bb-public:saint-joseph-blackmans-historic-masonry-bridge",
+          "countries": [
+            "BB"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Saint Joseph’s historic bridge across the gully and describes the traditional limestone masonry.",
+            "id": "auth:bb-public:saint-joseph-blackmans-historic-masonry-bridge:bb-blackmans-tourism.html",
+            "license": null,
+            "publisher": "Barbados.org",
+            "revision": "Local historical and geographic site record Original SHA-256 ebda77e1df120197776104a73f343185c0d3ca7d362c6a0ab45040b380b37bcd.",
+            "title": "Blackmans Gully & Bridge",
+            "uri": "https://barbados.org/blackmans-gully-bridge.htm"
+          }
+        },
+        "id": "auth:bb-public:saint-joseph-blackmans-historic-masonry-bridge",
+        "location_precision": null,
+        "names": [
+          "Blackman’s Historic Masonry Bridge, Saint Joseph",
+          "圣约瑟夫布莱克曼历史石桥",
+          "Blackman's Bridge",
+          "Blackmans Bridge",
+          "Blackman’s Gully Bridge",
+          "Molasses Bridge"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -59.540735,
+          13.18771
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Saint Joseph’s historic bridge across the gully and describes the traditional limestone masonry.",
+            "id": "auth:bb-public:saint-joseph-blackmans-historic-masonry-bridge:bb-blackmans-tourism.html",
+            "license": null,
+            "publisher": "Barbados.org",
+            "revision": "Local historical and geographic site record Original SHA-256 ebda77e1df120197776104a73f343185c0d3ca7d362c6a0ab45040b380b37bcd.",
+            "title": "Blackmans Gully & Bridge",
+            "uri": "https://barbados.org/blackmans-gully-bridge.htm"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Independently identifies the historic masonry crossing and its established local name Molasses Bridge.",
+            "id": "auth:bb-public:saint-joseph-blackmans-historic-masonry-bridge:bb-blackmans-local-feature.html",
+            "license": null,
+            "publisher": "Loop Barbados",
+            "revision": "Local feature, 2015 Original SHA-256 9ac9e6172eea562b6eb38289ef28346141332e21dadcb355241e39a53d0c9a79.",
+            "title": "Explore: Molasses Bridge",
+            "uri": "https://www.loopbarbados.com/node/20930"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the named Blackman’s Bridge crossing.",
+            "id": "auth:bb-public:saint-joseph-blackmans-historic-masonry-bridge:bb-blackmans-osm-v1.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1085439083 v1 Original SHA-256 8228f4b19acb8c4697a5432005d698ee8b2492ec46a05fa3617f19147c424dd6.",
+            "title": "Blackman’s Bridge, versioned named way",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1085439083/1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides two public nodes bounding the mapped bridge span.",
+            "id": "auth:bb-public:saint-joseph-blackmans-historic-masonry-bridge:bb-blackmans-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full coordinates for way 1085439083 v1 Original SHA-256 c1a7172cd9b06e9b8c3acfe90f30eb90387f47d8b13416acd5347766e53182e3.",
+            "title": "Blackman’s Bridge, complete open geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1085439083/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines attribution and the Open Database Licence for the reference geometry.",
+            "id": "auth:bb-public:saint-joseph-blackmans-historic-masonry-bridge:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://barbados.org/blackmans-gully-bridge.htm",
+        "title": "Blackman’s Historic Masonry Bridge, Saint Joseph",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bb-blackmans-tourism.html",
+          "sha256": "ebda77e1df120197776104a73f343185c0d3ca7d362c6a0ab45040b380b37bcd",
+          "uri": "https://barbados.org/blackmans-gully-bridge.htm"
+        },
+        {
+          "filename": "bb-blackmans-local-feature.html",
+          "sha256": "9ac9e6172eea562b6eb38289ef28346141332e21dadcb355241e39a53d0c9a79",
+          "uri": "https://www.loopbarbados.com/node/20930"
+        },
+        {
+          "filename": "bb-blackmans-osm-v1.xml",
+          "sha256": "8228f4b19acb8c4697a5432005d698ee8b2492ec46a05fa3617f19147c424dd6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1085439083/1"
+        },
+        {
+          "filename": "bb-blackmans-osm-full.xml",
+          "sha256": "c1a7172cd9b06e9b8c3acfe90f30eb90387f47d8b13416acd5347766e53182e3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1085439083/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior representative point of the museum building in Ouagadougou, distinct from Bobo-Dioulasso's separately registered museum.",
+        "point": [
+          -1.5168118,
+          12.3734914
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/312542890/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "INSD 2022 national statistical yearbook physical p. 117 table 2.5.01 records the Ouagadougou museum separately from the Bobo-Dioulasso one. Studio Yafa on 5 June 2024 records the former ADAUA headquarters, September 1998 conversion and 1999 formal creation, with museum staff interview. Compared fixed way 312542890 v2 and complete polygon and independently checked the representative point is inside the named museum. Other Ouagadougou heritage points are a substantial distance away. Checked all local source hashes.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Independent Codex agent sparse_islands",
+        "status": "approved"
+      },
+      "scope_note": "Interior representative point of the museum building in Ouagadougou, distinct from Bobo-Dioulasso's separately registered museum.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Institut National de la Statistique et de la Démographie, Burkina Faso",
+          "Studio Yafa",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Georges Ouédraogo Music Museum occupies the former headquarters of the Association for the Development of Architecture and Urbanism in Africa. Local reporting documents the building’s conversion in the late 1990s. The representative point identifies the museum building.",
+        "description_zh": "乔治·韦德拉奥戈音乐博物馆设在非洲建筑与城市规划发展协会的原址。布基纳法索地方报道记载，该建筑原为协会总部，20世纪90年代后期改作博物馆。代表点标示馆舍。",
+        "details": "乔治·韦德拉奥戈音乐博物馆设在非洲建筑与城市规划发展协会的原址。布基纳法索地方报道记载，该建筑原为协会总部，20世纪90年代后期改作博物馆。代表点标示馆舍。",
+        "geography": {
+          "authority_id": "supplement:auth:bf-public:ouagadougou-georges-ouedraogo-music-museum",
+          "countries": [
+            "BF"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Lists the specialised Musée de la musique in Ouagadougou separately from the museum based in Bobo-Dioulasso.",
+            "id": "auth:bf-public:ouagadougou-georges-ouedraogo-music-museum:bf-music-insd-national.pdf",
+            "license": null,
+            "publisher": "Institut National de la Statistique et de la Démographie, Burkina Faso",
+            "revision": "Physical PDF page 117, table 2.5.01. Original SHA-256 7107ae0dd0e50ff1c075d4688d2af00cb75278a9576fce5e44c1e93ed2115fc0.",
+            "title": "Annuaire statistique national 2022",
+            "uri": "https://www.insd.bf/sites/default/files/2023-12/Annuaire_statistique_national_2022.pdf"
+          }
+        },
+        "id": "auth:bf-public:ouagadougou-georges-ouedraogo-music-museum",
+        "location_precision": null,
+        "names": [
+          "Georges Ouédraogo Music Museum Historic Building, Ouagadougou",
+          "瓦加杜古乔治·韦德拉奥戈音乐博物馆历史建筑",
+          "Musée de la musique Georges Ouédraogo",
+          "Musée de la Musique de Ouagadougou",
+          "Former ADAUA Headquarters"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -1.5168118,
+          12.3734914
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Lists the specialised Musée de la musique in Ouagadougou separately from the museum based in Bobo-Dioulasso.",
+            "id": "auth:bf-public:ouagadougou-georges-ouedraogo-music-museum:bf-music-insd-national.pdf",
+            "license": null,
+            "publisher": "Institut National de la Statistique et de la Démographie, Burkina Faso",
+            "revision": "Physical PDF page 117, table 2.5.01. Original SHA-256 7107ae0dd0e50ff1c075d4688d2af00cb75278a9576fce5e44c1e93ed2115fc0.",
+            "title": "Annuaire statistique national 2022",
+            "uri": "https://www.insd.bf/sites/default/files/2023-12/Annuaire_statistique_national_2022.pdf"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the current museum building as the former ADAUA headquarters and describes its conversion.",
+            "id": "auth:bf-public:ouagadougou-georges-ouedraogo-music-museum:bf-music-ouedraogo-studio-report.html",
+            "license": null,
+            "publisher": "Studio Yafa",
+            "revision": "Burkina Faso cultural reporting with museum testimony. Original SHA-256 17cc2a4fc0e0837b59c3943e907f567950a4f095e79cd2c72c225b236ce3416b.",
+            "title": "Musée de la musique Georges Ouédraogo: Témoin des symphonies culturelles Burkinabè",
+            "uri": "https://www.studioyafa.bf/22328-musee-de-la-musique-georges-ouedraogo-temoin-des-symphonies-culturelles-burkinabe"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Preserves the fixed identifier, public place name and outline membership.",
+            "id": "auth:bf-public:ouagadougou-georges-ouedraogo-music-museum:bf-music-ouedraogo-osm-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 312542890 version 2. Original SHA-256 1f52ab29d33245ef88db81441f69c838abc03ea6b376e5ba3c27c57ac975eff4.",
+            "title": "Musée de la Musique de Ouagadougou",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/312542890/2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The interior point represents the matching named place mapped in the open geometry database.",
+            "id": "auth:bf-public:ouagadougou-georges-ouedraogo-music-museum:bf-music-ouedraogo-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 312542890 version 2 with full ordered geometry. Original SHA-256 57a957d6565d3b7977e1bca27ea80d314ea736f8af1962f4177f3d8e4282ae4a.",
+            "title": "Musée de la Musique de Ouagadougou",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/312542890/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "ODbL 1.0 and OpenStreetMap contributor attribution.",
+            "id": "auth:bf-public:ouagadougou-georges-ouedraogo-music-museum:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence notice. Original SHA-256 e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.insd.bf/sites/default/files/2023-12/Annuaire_statistique_national_2022.pdf",
+        "title": "Georges Ouédraogo Music Museum Historic Building, Ouagadougou",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bf-music-insd-national.pdf",
+          "sha256": "7107ae0dd0e50ff1c075d4688d2af00cb75278a9576fce5e44c1e93ed2115fc0",
+          "uri": "https://www.insd.bf/sites/default/files/2023-12/Annuaire_statistique_national_2022.pdf"
+        },
+        {
+          "filename": "bf-music-ouedraogo-studio-report.html",
+          "sha256": "17cc2a4fc0e0837b59c3943e907f567950a4f095e79cd2c72c225b236ce3416b",
+          "uri": "https://www.studioyafa.bf/22328-musee-de-la-musique-georges-ouedraogo-temoin-des-symphonies-culturelles-burkinabe"
+        },
+        {
+          "filename": "bf-music-ouedraogo-osm-v2.xml",
+          "sha256": "1f52ab29d33245ef88db81441f69c838abc03ea6b376e5ba3c27c57ac975eff4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/312542890/2"
+        },
+        {
+          "filename": "bf-music-ouedraogo-osm-full.xml",
+          "sha256": "57a957d6565d3b7977e1bca27ea80d314ea736f8af1962f4177f3d8e4282ae4a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/312542890/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named way 269568984 v4; Point within the specifically mapped main house on Kaya Wilfred Pieters, distinct from the modern Brievengat neighbourhood and the broad estate.",
+        "point": [
+          -68.8853,
+          12.15758
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/269568984/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The official register’s Dutch main text dates the main house to the second half of the eighteenth century and kitchen annex to the nineteenth century, while its English summary uses the eighteenth century. The revised candidate uses the broad century supported under both formulations. The government's p. 10 documents the 1955 restoration. Independently reproduced containment in the fixed specifically named v4 house and checked that aliases and source files remained valid.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "Point within the specifically mapped main house on Kaya Wilfred Pieters, distinct from the modern Brievengat neighbourhood and the broad estate.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Curaçao Department of Urban Planning, Register of Protected Cultural Heritage",
+          "Government of Curaçao",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Curaçao’s protected heritage register dates the main house at Brievengat to the eighteenth century and the kitchen addition to the nineteenth century. The government’s public history records its 1955 restoration. The point represents the main house.",
+        "description_zh": "库拉索的受保护遗产名录将布里文加特庄园主屋断代为18世纪，附建的厨房为19世纪。库拉索政府的历史资料记载了1955年的修复。代表点标示庄园主屋。",
+        "details": "库拉索的受保护遗产名录将布里文加特庄园主屋断代为18世纪，附建的厨房为19世纪。库拉索政府的历史资料记载了1955年的修复。代表点标示庄园主屋。",
+        "geography": {
+          "authority_id": "supplement:auth:cw-public:landhuis-brievengat-historic-main-house",
+          "countries": [
+            "CW"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Names the protected main house, ancillary structures, the 19th-century kitchen addition and the 1955 restoration.",
+            "id": "auth:cw-public:landhuis-brievengat-historic-main-house:cw-brievengat-registry.html",
+            "license": null,
+            "publisher": "Curaçao Department of Urban Planning, Register of Protected Cultural Heritage",
+            "revision": "Designation decision 25 September 1998; registration 5 February 1999; cadastral survey certificate 45/55 Original SHA-256 b0d6ddda1b1edc974a169721d8c06be09612957161f6a35e2edecddfc606e448.",
+            "title": "Landhuis Brievengat, Kaya Wilfred Pieters",
+            "uri": "https://curacaomonuments.org/sites/landhuisbrievengat-kaya-wilfred-pieters-z-n-willemstad/"
+          }
+        },
+        "id": "auth:cw-public:landhuis-brievengat-historic-main-house",
+        "location_precision": null,
+        "names": [
+          "Landhuis Brievengat Historic Main House, Curaçao",
+          "库拉索布里文加特历史庄园主屋",
+          "Landhuis Brievengat",
+          "Lanthùis Brievengat",
+          "Brihá",
+          "Landhuis De Hoop",
+          "Kaya Wilfred Pieters",
+          "210200"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -68.8853,
+          12.15758
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Names the protected main house, ancillary structures, the 19th-century kitchen addition and the 1955 restoration.",
+            "id": "auth:cw-public:landhuis-brievengat-historic-main-house:cw-brievengat-registry.html",
+            "license": null,
+            "publisher": "Curaçao Department of Urban Planning, Register of Protected Cultural Heritage",
+            "revision": "Designation decision 25 September 1998; registration 5 February 1999; cadastral survey certificate 45/55 Original SHA-256 b0d6ddda1b1edc974a169721d8c06be09612957161f6a35e2edecddfc606e448.",
+            "title": "Landhuis Brievengat, Kaya Wilfred Pieters",
+            "uri": "https://curacaomonuments.org/sites/landhuisbrievengat-kaya-wilfred-pieters-z-n-willemstad/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the major historic landhouse and the restoration in 1955.",
+            "id": "auth:cw-public:landhuis-brievengat-historic-main-house:cw-brievengat-government-history.pdf",
+            "license": null,
+            "publisher": "Government of Curaçao",
+            "revision": "Government publication on Brievengat neighbourhood history, physical page 10 Original SHA-256 f4b79917842dc168de845d9460123fad4b639df2b08e4eca596f73699e732c17.",
+            "title": "Brievengat: history of place and estate",
+            "uri": "https://gobiernu.cw/wp-content/uploads/2019/06/Brievengat.pdf#page=10"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:cw-public:landhuis-brievengat-historic-main-house:cw-brievengat-osm-v4.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 269568984 v4 Original SHA-256 58d1b59b110fd91d471f51f87c7b7f1f743cd9e9307e2fa68204f2f029cd1540.",
+            "title": "Fixed named OSM record: Landhuis Brievengat",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/269568984/4"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Complete named structure outline yields an interior representative point.",
+            "id": "auth:cw-public:landhuis-brievengat-historic-main-house:cw-brievengat-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 269568984 v4 Original SHA-256 ac7684a7f096a77a42af07f6c49e3dffa14b29fbd8ceb8e59424aab30e0ba445.",
+            "title": "Complete OSM geometry: Landhuis Brievengat",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/269568984/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:cw-public:landhuis-brievengat-historic-main-house:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://curacaomonuments.org/sites/landhuisbrievengat-kaya-wilfred-pieters-z-n-willemstad/",
+        "title": "Landhuis Brievengat Historic Main House, Curaçao",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cw-brievengat-registry.html",
+          "sha256": "b0d6ddda1b1edc974a169721d8c06be09612957161f6a35e2edecddfc606e448",
+          "uri": "https://curacaomonuments.org/sites/landhuisbrievengat-kaya-wilfred-pieters-z-n-willemstad/"
+        },
+        {
+          "filename": "cw-brievengat-government-history.pdf",
+          "sha256": "f4b79917842dc168de845d9460123fad4b639df2b08e4eca596f73699e732c17",
+          "uri": "https://gobiernu.cw/wp-content/uploads/2019/06/Brievengat.pdf#page=10"
+        },
+        {
+          "filename": "cw-brievengat-osm-v4.xml",
+          "sha256": "58d1b59b110fd91d471f51f87c7b7f1f743cd9e9307e2fa68204f2f029cd1540",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/269568984/4"
+        },
+        {
+          "filename": "cw-brievengat-osm-full.xml",
+          "sha256": "ac7684a7f096a77a42af07f6c49e3dffa14b29fbd8ceb8e59424aab30e0ba445",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/269568984/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The Cyprus Department of Antiquities' WGS84 UTM position for the named rural settlement was converted in zone 36N. The resulting point represents the village-scale cultural site.",
+        "point": [
+          33.171528,
+          34.958912
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/1673/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Confirmed national Department of Antiquities tentative submission 1673, named mountain settlement with eighteenth- and nineteenth-century surviving architecture and coordinates WGS84 515660 E / 3868500 N. Independently applied the forward WGS84 UTM zone 36N equations to the candidate point and recovered the source with 0.043-m numerical error. The point is about 80 m from the named OSM village node, consistent with settlement scope. No duplicate national submission, names or nearby point in the active corpus. Checked source hashes.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Independent Codex agent sparse_islands",
+        "status": "approved"
+      },
+      "scope_note": "The Cyprus Department of Antiquities' WGS84 UTM position for the named rural settlement was converted in zone 36N. The resulting point represents the village-scale cultural site.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Cyprus, Cyprus Deputy Ministry of Tourism",
+          "Cyprus University of Technology, APSIDA",
+          "Cyprus Department of Antiquities via UNESCO World Heritage Centre"
+        ],
+        "description": "Cyprus’s Department of Antiquities documents Fikardou as a traditional mountain settlement preserving the character and architecture of the eighteenth and nineteenth centuries. The country’s heritage guide describes restoration of the houses and their woodwork. The point represents the village.",
+        "description_zh": "塞浦路斯文物部门记载，菲卡尔杜是保留18至19世纪风貌和建筑的传统山村。政府遗产旅游资料记录了村内房屋和传统木构的修复。代表点标示村落。",
+        "details": "塞浦路斯文物部门记载，菲卡尔杜是保留18至19世纪风貌和建筑的传统山村。政府遗产旅游资料记录了村内房屋和传统木构的修复。代表点标示村落。",
+        "geography": {
+          "authority_id": "supplement:auth:cy-public:fikardou-traditional-mountain-settlement",
+          "countries": [
+            "CY"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the traditional village in the Pitsilia region and the restoration of its historic houses and woodwork.",
+            "id": "auth:cy-public:fikardou-traditional-mountain-settlement:cy-fikardou-visit-cyprus.html",
+            "license": null,
+            "publisher": "Visit Cyprus, Cyprus Deputy Ministry of Tourism",
+            "revision": "Department of Antiquities site interpretation. Original SHA-256 7b24f54ef8e37a5e19f23eb7da49a1e4e15182565cebcb4ad1af84620382c9e7.",
+            "title": "Fikardou village",
+            "uri": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/fikardou-village-2/"
+          }
+        },
+        "id": "auth:cy-public:fikardou-traditional-mountain-settlement",
+        "location_precision": null,
+        "names": [
+          "Fikardou Historic Mountain Settlement",
+          "菲卡尔杜历史山村",
+          "Fikardou",
+          "Φυκάρδου",
+          "Phikardou",
+          "Fikardou village"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          33.171528,
+          34.958912
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the traditional village in the Pitsilia region and the restoration of its historic houses and woodwork.",
+            "id": "auth:cy-public:fikardou-traditional-mountain-settlement:cy-fikardou-visit-cyprus.html",
+            "license": null,
+            "publisher": "Visit Cyprus, Cyprus Deputy Ministry of Tourism",
+            "revision": "Department of Antiquities site interpretation. Original SHA-256 7b24f54ef8e37a5e19f23eb7da49a1e4e15182565cebcb4ad1af84620382c9e7.",
+            "title": "Fikardou village",
+            "uri": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/fikardou-village-2/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies and documents the named settlement independently of individual houses.",
+            "id": "auth:cy-public:fikardou-traditional-mountain-settlement:cy-fikardou-university-archive.html",
+            "license": null,
+            "publisher": "Cyprus University of Technology, APSIDA",
+            "revision": "Digitised cultural record item 49272. Original SHA-256 3a30df7c30dac89545b380912e05cb02c0e2244b81713304f663da34518b0ca1.",
+            "title": "The Fikardou Village",
+            "uri": "https://apsida.cut.ac.cy/items/show/49272"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Names the rural heritage settlement and publishes UTM 515660 E and 3868500 N for the site.",
+            "id": "auth:cy-public:fikardou-traditional-mountain-settlement:cy-fikardou-unesco.html",
+            "license": null,
+            "publisher": "Cyprus Department of Antiquities via UNESCO World Heritage Centre",
+            "revision": "National tentative submission 1673, WGS84 UTM location. Original SHA-256 729495146d7524de0ac02f77e663f6faf235199833e89aff8cc1109b4a512d4a.",
+            "title": "The rural settlement of Fikardou",
+            "uri": "https://whc.unesco.org/en/tentativelists/1673/"
+          }
+        ],
+        "source_uri": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/fikardou-village-2/",
+        "title": "Fikardou Historic Mountain Settlement",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cy-fikardou-visit-cyprus.html",
+          "sha256": "7b24f54ef8e37a5e19f23eb7da49a1e4e15182565cebcb4ad1af84620382c9e7",
+          "uri": "https://www.visitcyprus.com/discover-cyprus/rural/villages-rural/fikardou-village-2/"
+        },
+        {
+          "filename": "cy-fikardou-university-archive.html",
+          "sha256": "3a30df7c30dac89545b380912e05cb02c0e2244b81713304f663da34518b0ca1",
+          "uri": "https://apsida.cut.ac.cy/items/show/49272"
+        },
+        {
+          "filename": "cy-fikardou-unesco.html",
+          "sha256": "729495146d7524de0ac02f77e663f6faf235199833e89aff8cc1109b4a512d4a",
+          "uri": "https://whc.unesco.org/en/tentativelists/1673/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named way 497807556 v2; Point inside the named museum building. The official museum site’s published map location falls at this same building in Bikenibeu.",
+        "point": [
+          173.12073,
+          1.36573
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/497807556/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The Kiribati Ministry and museum and the senior museum officer’s account p. 22 identify the dedicated Bikenibeu building and opening in 1991. Independently resolved the museum’s published geographic link and reproduced the named v2 building outline centroid at the same site, with approximately 9 metres to the published pin. Candidate unchanged in this revision, checked all hashes and public attribution.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "Point inside the named museum building. The official museum site’s published map location falls at this same building in Bikenibeu.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kiribati Ministry of Culture and Internal Affairs",
+          "Kiribati Culture and Museum Division",
+          "Teretia Tokinteiti, Kiribati museum officer / National Museum of Ethnology, Japan",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Kiribati’s Ministry of Culture and Internal Affairs records the 1991 opening of a dedicated museum building for Te Umwanibong, the centre for I-Kiribati cultural documentation and collections. The point represents the original museum building in Bikenibeu.",
+        "description_zh": "基里巴斯文化和内务部记载，特乌姆瓦尼邦于1991年在比克尼贝乌启用专门的博物馆建筑，用于记录和保存基里巴斯文化。代表点标示这座历史馆舍。",
+        "details": "基里巴斯文化和内务部记载，特乌姆瓦尼邦于1991年在比克尼贝乌启用专门的博物馆建筑，用于记录和保存基里巴斯文化。代表点标示这座历史馆舍。",
+        "geography": {
+          "authority_id": "supplement:auth:ki-public:bikenibeu-te-umwanibong-historic-cultural-centre",
+          "countries": [
+            "KI"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Records New Zealand funding for the Bikenibeu museum building and opening in 1991.",
+            "id": "auth:ki-public:bikenibeu-te-umwanibong-historic-cultural-centre:ki-umanibong-government.html",
+            "license": null,
+            "publisher": "Kiribati Ministry of Culture and Internal Affairs",
+            "revision": "Official cultural institution history; dedicated building opened in 1991 Original SHA-256 cecf2fcfa7e0ff1fe7a0e1269984e8033cd64788bd425bb84e93678e56bd50af.",
+            "title": "Culture and Museum Division: Te Umwanibong",
+            "uri": "https://www.mcia.gov.ki/cmd"
+          }
+        },
+        "id": "auth:ki-public:bikenibeu-te-umwanibong-historic-cultural-centre",
+        "location_precision": null,
+        "names": [
+          "Te Umwanibong Historic Museum Building, Bikenibeu",
+          "比克尼贝乌特乌姆瓦尼邦历史博物馆",
+          "Te Umwanibong",
+          "Te Umanibong",
+          "Kiribati National Museum and Cultural Centre",
+          "Kiribati Cultural Museum",
+          "Kiribati Museum",
+          "Q2398223"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          173.12073,
+          1.36573
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Records New Zealand funding for the Bikenibeu museum building and opening in 1991.",
+            "id": "auth:ki-public:bikenibeu-te-umwanibong-historic-cultural-centre:ki-umanibong-government.html",
+            "license": null,
+            "publisher": "Kiribati Ministry of Culture and Internal Affairs",
+            "revision": "Official cultural institution history; dedicated building opened in 1991 Original SHA-256 cecf2fcfa7e0ff1fe7a0e1269984e8033cd64788bd425bb84e93678e56bd50af.",
+            "title": "Culture and Museum Division: Te Umwanibong",
+            "uri": "https://www.mcia.gov.ki/cmd"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies its dedicated museum building and locates the named site near the public utility facilities in Bikenibeu.",
+            "id": "auth:ki-public:bikenibeu-te-umwanibong-historic-cultural-centre:ki-umanibong-official-museum.html",
+            "license": null,
+            "publisher": "Kiribati Culture and Museum Division",
+            "revision": "Official museum introduction and Bikenibeu location Original SHA-256 63280213bd54ebe532dbb1d7ca088abfee943d401e037bb7b01e8b30bde99e02.",
+            "title": "Welcome to Kiribati Museum",
+            "uri": "https://internalaffairs.gov.ki/cmd/index.php"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Confirms the opening of the dedicated museum in 1991, its siting in Bikenibeu and role documenting local history.",
+            "id": "auth:ki-public:bikenibeu-te-umwanibong-historic-cultural-centre:ki-umanibong-officer-system.pdf",
+            "license": null,
+            "publisher": "Teretia Tokinteiti, Kiribati museum officer / National Museum of Ethnology, Japan",
+            "revision": "Museum network newsletter 2021–2022, physical page 22 Original SHA-256 5ecfca919c5c92a8db34c3e071bba74dc5ac908b9b0b0298d05c9b4a5e984ff6.",
+            "title": "The Kiribati Museum: Te Umwanibong",
+            "uri": "https://www.minpaku.ac.jp/assets/pages/research/exchange/training/museology/nl2021-2022.pdf#page=22"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:ki-public:bikenibeu-te-umwanibong-historic-cultural-centre:ki-umanibong-osm-v2.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 497807556 v2 Original SHA-256 1e12507be5e30a8cebd6e9d36ffad7e885bb5a5c0f76b8d5462a27ba629ea853.",
+            "title": "Fixed named OSM record: Te Umwanibong",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/497807556/2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Complete named structure outline yields an interior representative point.",
+            "id": "auth:ki-public:bikenibeu-te-umwanibong-historic-cultural-centre:ki-umanibong-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 497807556 v2 Original SHA-256 5999c653225902dcea42efde860679d9df7e95b0c59883da4d4c100947b91abf.",
+            "title": "Complete OSM geometry: Te Umwanibong",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/497807556/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:ki-public:bikenibeu-te-umwanibong-historic-cultural-centre:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.mcia.gov.ki/cmd",
+        "title": "Te Umwanibong Historic Museum Building, Bikenibeu",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ki-umanibong-government.html",
+          "sha256": "cecf2fcfa7e0ff1fe7a0e1269984e8033cd64788bd425bb84e93678e56bd50af",
+          "uri": "https://www.mcia.gov.ki/cmd"
+        },
+        {
+          "filename": "ki-umanibong-official-museum.html",
+          "sha256": "63280213bd54ebe532dbb1d7ca088abfee943d401e037bb7b01e8b30bde99e02",
+          "uri": "https://internalaffairs.gov.ki/cmd/index.php"
+        },
+        {
+          "filename": "ki-umanibong-officer-system.pdf",
+          "sha256": "5ecfca919c5c92a8db34c3e071bba74dc5ac908b9b0b0298d05c9b4a5e984ff6",
+          "uri": "https://www.minpaku.ac.jp/assets/pages/research/exchange/training/museology/nl2021-2022.pdf#page=22"
+        },
+        {
+          "filename": "ki-umanibong-osm-v2.xml",
+          "sha256": "1e12507be5e30a8cebd6e9d36ffad7e885bb5a5c0f76b8d5462a27ba629ea853",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/497807556/2"
+        },
+        {
+          "filename": "ki-umanibong-osm-full.xml",
+          "sha256": "5999c653225902dcea42efde860679d9df7e95b0c59883da4d4c100947b91abf",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/497807556/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named way 399550618 v4; Point inside the historic named church structure at Church Ground. The surrounding parish buildings and burial ground are separate features.",
+        "point": [
+          -62.60094,
+          17.13067
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/399550618/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Nevis Historical and Conservation Society identifies the church and explicitly dates the conserved register to 1729–1825. The institutional partner concerns this register rather than a building date. Independent containment of the point in named church outline way 399550618 v4 separates the standing church from burial and nearby facilities. Checked exact sources, known historic aliases and ODbL attribution.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "Point inside the historic named church structure at Church Ground. The surrounding parish buildings and burial ground are separate features.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Nevis Historical and Conservation Society",
+          "Borthwick Institute for Archives, University of York",
+          "NevisPages, interview with Canon Dr B. H. Alson Percival",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Nevis Historical and Conservation Society identifies St John’s Figtree as a historic Anglican church in Church Ground. The parish register covering 1729–1825 records local family events and has been conserved with the University of York. The point marks the church.",
+        "description_zh": "尼维斯历史与保护协会将菲格特里圣约翰教堂列为教堂村的历史圣公会教堂。堂区登记簿记录了1729至1825年间的当地家庭事务，后经约克大学参与修复。代表点标示教堂建筑。",
+        "details": "尼维斯历史与保护协会将菲格特里圣约翰教堂列为教堂村的历史圣公会教堂。堂区登记簿记录了1729至1825年间的当地家庭事务，后经约克大学参与修复。代表点标示教堂建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:kn-public:nevis-st-john-figtree-historic-church",
+          "countries": [
+            "KN"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the historic Anglican building separately in the society’s public heritage trail.",
+            "id": "auth:kn-public:nevis-st-john-figtree-historic-church:kn-figtree-historical-society.html",
+            "license": null,
+            "publisher": "Nevis Historical and Conservation Society",
+            "revision": "St John Figtree parish church entry Original SHA-256 da372cdb9a4b8454ca7ab907a8c62a4b18a4b604e0072dc3a6368d3afd6e3d0d.",
+            "title": "Nevis Heritage Trail, Churches",
+            "uri": "https://www.nevisheritage.org/churches"
+          }
+        },
+        "id": "auth:kn-public:nevis-st-john-figtree-historic-church",
+        "location_precision": null,
+        "names": [
+          "St John’s Figtree Historic Anglican Church, Nevis",
+          "尼维斯菲格特里圣约翰历史圣公会教堂",
+          "St. John's Figtree",
+          "Fig Tree Church",
+          "St. Johns Anglican",
+          "St John Figtree Parish Church"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -62.60094,
+          17.13067
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the historic Anglican building separately in the society’s public heritage trail.",
+            "id": "auth:kn-public:nevis-st-john-figtree-historic-church:kn-figtree-historical-society.html",
+            "license": null,
+            "publisher": "Nevis Historical and Conservation Society",
+            "revision": "St John Figtree parish church entry Original SHA-256 da372cdb9a4b8454ca7ab907a8c62a4b18a4b604e0072dc3a6368d3afd6e3d0d.",
+            "title": "Nevis Heritage Trail, Churches",
+            "uri": "https://www.nevisheritage.org/churches"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Records the parish register from 1729 to 1825 and its conservation and return to Nevis.",
+            "id": "auth:kn-public:nevis-st-john-figtree-historic-church:kn-figtree-society-conservation.html",
+            "license": null,
+            "publisher": "Nevis Historical and Conservation Society",
+            "revision": "March 2025 account of the conserved register Original SHA-256 60ccd3140eafc779cc08cdba8be280c2b15da6a0919d456abf4a01533008c197.",
+            "title": "Conservation and return of the St John’s Figtree parish register",
+            "uri": "https://www.nevisheritage.org/activities-events"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the university’s conservation work and the public return of the historic register.",
+            "id": "auth:kn-public:nevis-st-john-figtree-historic-church:kn-figtree-university-archive.html",
+            "license": null,
+            "publisher": "Borthwick Institute for Archives, University of York",
+            "revision": "April 2025 newsletter on the Nevis conservation partnership Original SHA-256 9db041b5ed8d536d99a46fc8845ee4675843f70f58a5e0819caad2b0f1d233b9.",
+            "title": "Borthwick Newsletter, April 2025",
+            "uri": "https://www.york.ac.uk/borthwick/news/2025/borthwicknewsletter-april2025/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the standing stone Anglican church as Fig Tree Church and connects it with the historic parish record.",
+            "id": "auth:kn-public:nevis-st-john-figtree-historic-church:kn-figtree-community-history.html",
+            "license": null,
+            "publisher": "NevisPages, interview with Canon Dr B. H. Alson Percival",
+            "revision": "20 May 2016 community history interview Original SHA-256 b86d4e6048f6d88e9c7122fb8010eed342a41fade37f042dba28d8b08e4dc787.",
+            "title": "St. John’s Anglican Church in the Spotlight",
+            "uri": "https://www.nevispages.com/st-johns-anglican-church-in-the-spotlight/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:kn-public:nevis-st-john-figtree-historic-church:kn-figtree-osm-v4.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 399550618 v4 Original SHA-256 899690b6d4ecb944618cd4bf9c4e9a90a2771452bb05cf366fe933a58bb631da.",
+            "title": "Fixed named OSM record: St. Johns Anglican",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/399550618/4"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Complete named structure outline yields an interior representative point.",
+            "id": "auth:kn-public:nevis-st-john-figtree-historic-church:kn-figtree-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 399550618 v4 Original SHA-256 19565154e90cfce3fc99137c88ff8dac9bb9b290f1124c06e31e6da3f4ba4f08.",
+            "title": "Complete OSM geometry: St. Johns Anglican",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/399550618/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:kn-public:nevis-st-john-figtree-historic-church:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.nevisheritage.org/churches",
+        "title": "St John’s Figtree Historic Anglican Church, Nevis",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kn-figtree-historical-society.html",
+          "sha256": "da372cdb9a4b8454ca7ab907a8c62a4b18a4b604e0072dc3a6368d3afd6e3d0d",
+          "uri": "https://www.nevisheritage.org/churches"
+        },
+        {
+          "filename": "kn-figtree-society-conservation.html",
+          "sha256": "60ccd3140eafc779cc08cdba8be280c2b15da6a0919d456abf4a01533008c197",
+          "uri": "https://www.nevisheritage.org/activities-events"
+        },
+        {
+          "filename": "kn-figtree-university-archive.html",
+          "sha256": "9db041b5ed8d536d99a46fc8845ee4675843f70f58a5e0819caad2b0f1d233b9",
+          "uri": "https://www.york.ac.uk/borthwick/news/2025/borthwicknewsletter-april2025/"
+        },
+        {
+          "filename": "kn-figtree-community-history.html",
+          "sha256": "b86d4e6048f6d88e9c7122fb8010eed342a41fade37f042dba28d8b08e4dc787",
+          "uri": "https://www.nevispages.com/st-johns-anglican-church-in-the-spotlight/"
+        },
+        {
+          "filename": "kn-figtree-osm-v4.xml",
+          "sha256": "899690b6d4ecb944618cd4bf9c4e9a90a2771452bb05cf366fe933a58bb631da",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/399550618/4"
+        },
+        {
+          "filename": "kn-figtree-osm-full.xml",
+          "sha256": "19565154e90cfce3fc99137c88ff8dac9bb9b290f1124c06e31e6da3f4ba4f08",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/399550618/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named way 257664651 v5; Point inside the specifically mapped historic courthouse at the two inventory-listed streets, distinct from the former library and the new justice campus.",
+        "point": [
+          -63.08552,
+          18.06694
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/257664651/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The French architectural inventory IA97102074 names Ali Tur, the two street addresses, and the 1932 building campaign. The public building agency independently distinguishes the original courthouse and former municipal library. Reproduced the interior position of fixed historic courthouse way 257664651 v5, verified hashes, and checked existing records. Candidate unchanged in this revision.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "Point inside the specifically mapped historic courthouse at the two inventory-listed streets, distinct from the former library and the new justice campus.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Région Guadeloupe, Inventaire général / French Ministry of Culture",
+          "Agence publique pour l’immobilier de la justice",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The French architectural inventory attributes the Marigot courthouse to Ali Tur and dates its construction campaign to 1932. The public judicial building agency distinguishes the historic main building from the later extension in the former municipal library. The map point represents the historic courthouse.",
+        "description_zh": "法国建筑遗产名录将马里戈法院列为建筑师阿里·蒂尔于1932年设计建设的项目。法国司法工程机构的资料区分了历史主楼和由原市立图书馆改造的扩建部分。代表点标示历史法院。",
+        "details": "法国建筑遗产名录将马里戈法院列为建筑师阿里·蒂尔于1932年设计建设的项目。法国司法工程机构的资料区分了历史主楼和由原市立图书馆改造的扩建部分。代表点标示历史法院。",
+        "geography": {
+          "authority_id": "supplement:auth:mf-public:marigot-ali-tur-historic-courthouse",
+          "countries": [
+            "MF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Ali Tur, the 1932 building campaign, and the Marigot site at Rue de la Liberté and Rue du Palais de Justice.",
+            "id": "auth:mf-public:marigot-ali-tur-historic-courthouse:mf-court-merimee.html",
+            "license": null,
+            "publisher": "Région Guadeloupe, Inventaire général / French Ministry of Culture",
+            "revision": "Mérimée IA97102074, 2008 survey, published 7 September 2010 Original SHA-256 51d85ae405273ecb89a850f4c8cc59d97315480d3bd09f02dcec693ea2b2d9fc.",
+            "title": "Tribunal, IA97102074",
+            "uri": "https://pop.culture.gouv.fr/notice/merimee/IA97102074"
+          }
+        },
+        "id": "auth:mf-public:marigot-ali-tur-historic-courthouse",
+        "location_precision": null,
+        "names": [
+          "Ali Tur Historic Courthouse, Marigot",
+          "马里戈阿里·蒂尔历史法院",
+          "Palais de justice de Marigot",
+          "Tribunal de Marigot",
+          "Marigot Historic Court",
+          "Mérimée IA97102074"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -63.08552,
+          18.06694
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Ali Tur, the 1932 building campaign, and the Marigot site at Rue de la Liberté and Rue du Palais de Justice.",
+            "id": "auth:mf-public:marigot-ali-tur-historic-courthouse:mf-court-merimee.html",
+            "license": null,
+            "publisher": "Région Guadeloupe, Inventaire général / French Ministry of Culture",
+            "revision": "Mérimée IA97102074, 2008 survey, published 7 September 2010 Original SHA-256 51d85ae405273ecb89a850f4c8cc59d97315480d3bd09f02dcec693ea2b2d9fc.",
+            "title": "Tribunal, IA97102074",
+            "uri": "https://pop.culture.gouv.fr/notice/merimee/IA97102074"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Distinguishes the former municipal library extension from the historic main courthouse built in 1932.",
+            "id": "auth:mf-public:marigot-ali-tur-historic-courthouse:mf-court-renovation-system.pdf",
+            "license": null,
+            "publisher": "Agence publique pour l’immobilier de la justice",
+            "revision": "Saint-Martin project publication, physical page 8 Original SHA-256 942f0fe71b3f33e8cf891975f47ce1d21379c43daedec93406a21d94b3075ab9.",
+            "title": "Palais de justice de Saint-Martin, project history",
+            "uri": "https://www.apij.justice.fr/fichier/i_download/2840/apij_saint.martin.exe_web.pdf#page=8"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:mf-public:marigot-ali-tur-historic-courthouse:mf-marigot-court-osm-v5.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 257664651 v5 Original SHA-256 ccfb58595f120ec1c914ccbefa85364a94a766a67e2ec6f8fa42ae864a42a277.",
+            "title": "Fixed named OSM record: Palais de Justice",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/257664651/5"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Complete named structure outline yields an interior representative point.",
+            "id": "auth:mf-public:marigot-ali-tur-historic-courthouse:mf-marigot-court-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 257664651 v5 Original SHA-256 f121fafb5830708bd75bc7ca94c80e99175df82ab7e979f061efb7af54863c10.",
+            "title": "Complete OSM geometry: Palais de Justice",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/257664651/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:mf-public:marigot-ali-tur-historic-courthouse:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://pop.culture.gouv.fr/notice/merimee/IA97102074",
+        "title": "Ali Tur Historic Courthouse, Marigot",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mf-court-merimee.html",
+          "sha256": "51d85ae405273ecb89a850f4c8cc59d97315480d3bd09f02dcec693ea2b2d9fc",
+          "uri": "https://pop.culture.gouv.fr/notice/merimee/IA97102074"
+        },
+        {
+          "filename": "mf-court-renovation-system.pdf",
+          "sha256": "942f0fe71b3f33e8cf891975f47ce1d21379c43daedec93406a21d94b3075ab9",
+          "uri": "https://www.apij.justice.fr/fichier/i_download/2840/apij_saint.martin.exe_web.pdf#page=8"
+        },
+        {
+          "filename": "mf-marigot-court-osm-v5.xml",
+          "sha256": "ccfb58595f120ec1c914ccbefa85364a94a766a67e2ec6f8fa42ae864a42a277",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/257664651/5"
+        },
+        {
+          "filename": "mf-marigot-court-osm-full.xml",
+          "sha256": "f121fafb5830708bd75bc7ca94c80e99175df82ab7e979f061efb7af54863c10",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/257664651/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named node 4259178614 v1; The named museum node falls within the mapped house adjacent to the northwest corner of the park. The birthplace is a separate property and the Managua museum is a replica.",
+        "point": [
+          -86.095157,
+          11.904509
+        ],
+        "precision": 1e-06,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4259178614/1",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Physical gazette p. 3 art. 3(b) identifies the Gregorio Sandino house associated with the General’s youth and its position by the northwest corner of the park. The current national cultural institute’s museum record names the same property and official tourism separately describes a replica birthplace. The revised institution attribution reflects the precise current name. Reproduced coordinates from fixed node 4259178614 v1 and checked the separate house footprint and existing aliases.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "The named museum node falls within the mapped house adjacent to the northwest corner of the park. The birthplace is a separate property and the Managua museum is a replica.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Junta de Gobierno de Reconstrucción Nacional, La Gaceta / Biblioteca Enrique Bolaños",
+          "Instituto de las Culturas de Pueblos y Juventudes, Nicaragua",
+          "Instituto Nicaragüense de Turismo",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Nicaragua’s 1980 national heritage decree records Gregorio Sandino’s house as the place where Augusto César Sandino spent part of his youth. Nicaragua’s national cultural institute identifies the local museum in this former house in Niquinohomo. The point represents the historic paternal house.",
+        "description_zh": "尼加拉瓜1980年的国家遗产法令记载，奥古斯托·塞萨尔·桑地诺曾在父亲格雷戈里奥的这所宅邸度过部分青年时光。尼加拉瓜国家文化机构将其列为尼基诺奥莫的故居博物馆。代表点标示这所历史宅邸。",
+        "details": "尼加拉瓜1980年的国家遗产法令记载，奥古斯托·塞萨尔·桑地诺曾在父亲格雷戈里奥的这所宅邸度过部分青年时光。尼加拉瓜国家文化机构将其列为尼基诺奥莫的故居博物馆。代表点标示这所历史宅邸。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:niquinohomo-gregorio-sandino-historic-house",
+          "countries": [
+            "NI"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines Gregorio Sandino’s house as a separate national-historic property from the birthplace, and describes its location opposite the northwest corner of the park.",
+            "id": "auth:ni-public:niquinohomo-gregorio-sandino-historic-house:ni-niquinohomo-legislative-decree.pdf",
+            "license": null,
+            "publisher": "Junta de Gobierno de Reconstrucción Nacional, La Gaceta / Biblioteca Enrique Bolaños",
+            "revision": "Decreto 221, 1980, Article 3(b), physical page 3 Original SHA-256 379b45414804f82aa521e727af164e060df1faffba830c53cd2a56ce14c3e255.",
+            "title": "Decreto 221, Casa Natal y Casa de la Juventud del General Sandino",
+            "uri": "https://sajurin.enriquebolanos.org/docs/JGRN_0221.pdf#page=3"
+          }
+        },
+        "id": "auth:ni-public:niquinohomo-gregorio-sandino-historic-house",
+        "location_precision": null,
+        "names": [
+          "Gregorio Sandino Historic House, Niquinohomo",
+          "尼基诺奥莫格雷戈里奥·桑地诺历史故居",
+          "Casa de don Gregorio Sandino",
+          "Casa de la Juventud del General Sandino",
+          "Casa Paterna del General Sandino",
+          "Casa Museo Augusto C. Sandino",
+          "Museo Augusto C. Sandino"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.095157,
+          11.904509
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines Gregorio Sandino’s house as a separate national-historic property from the birthplace, and describes its location opposite the northwest corner of the park.",
+            "id": "auth:ni-public:niquinohomo-gregorio-sandino-historic-house:ni-niquinohomo-legislative-decree.pdf",
+            "license": null,
+            "publisher": "Junta de Gobierno de Reconstrucción Nacional, La Gaceta / Biblioteca Enrique Bolaños",
+            "revision": "Decreto 221, 1980, Article 3(b), physical page 3 Original SHA-256 379b45414804f82aa521e727af164e060df1faffba830c53cd2a56ce14c3e255.",
+            "title": "Decreto 221, Casa Natal y Casa de la Juventud del General Sandino",
+            "uri": "https://sajurin.enriquebolanos.org/docs/JGRN_0221.pdf#page=3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the house occupied in his youth and the museum opposite the central park.",
+            "id": "auth:ni-public:niquinohomo-gregorio-sandino-historic-house:ni-niquinohomo-government-museums.html",
+            "license": null,
+            "publisher": "Instituto de las Culturas de Pueblos y Juventudes, Nicaragua",
+            "revision": "National public museum catalogue, Niquinohomo entry Original SHA-256 35876e24a181468c57b2d18c7a5778f4666e4373c811b4b474148f503feb5832.",
+            "title": "Casa Museo Augusto C. Sandino",
+            "uri": "https://www.inc.gob.ni/museos/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Names Gregorio Sandino as the former proprietor of the house containing the museum.",
+            "id": "auth:ni-public:niquinohomo-gregorio-sandino-historic-house:ni-niquinohomo-national-tourism.html",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Turismo",
+            "revision": "Mapa Nacional de Turismo, Niquinohomo architecture entry Original SHA-256 4aa9f2081b8e772b93db3a1f71598ed28ddb90b0ce59e668dcc06ae815092db7.",
+            "title": "Municipio de Niquinohomo, Arquitectura",
+            "uri": "https://www.mapanicaragua.com/municipio-de-niquinohomo/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:ni-public:niquinohomo-gregorio-sandino-historic-house:ni-niquinohomo-museum-osm-v1.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 4259178614 v1 Original SHA-256 8e4e22d43681eea36f70b1bac9274e1d7d67648bd76725892cf5a4e2d6437c47.",
+            "title": "Fixed named OSM record: Museo Augusto C. Sandino",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4259178614/1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:ni-public:niquinohomo-gregorio-sandino-historic-house:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://sajurin.enriquebolanos.org/docs/JGRN_0221.pdf#page=3",
+        "title": "Gregorio Sandino Historic House, Niquinohomo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-niquinohomo-legislative-decree.pdf",
+          "sha256": "379b45414804f82aa521e727af164e060df1faffba830c53cd2a56ce14c3e255",
+          "uri": "https://sajurin.enriquebolanos.org/docs/JGRN_0221.pdf#page=3"
+        },
+        {
+          "filename": "ni-niquinohomo-government-museums.html",
+          "sha256": "35876e24a181468c57b2d18c7a5778f4666e4373c811b4b474148f503feb5832",
+          "uri": "https://www.inc.gob.ni/museos/"
+        },
+        {
+          "filename": "ni-niquinohomo-national-tourism.html",
+          "sha256": "4aa9f2081b8e772b93db3a1f71598ed28ddb90b0ce59e668dcc06ae815092db7",
+          "uri": "https://www.mapanicaragua.com/municipio-de-niquinohomo/"
+        },
+        {
+          "filename": "ni-niquinohomo-museum-osm-v1.xml",
+          "sha256": "8e4e22d43681eea36f70b1bac9274e1d7d67648bd76725892cf5a4e2d6437c47",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4259178614/1"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named node 4445845189 v2; The specifically named Kenwyn House feature represents the historic building appearing as item 12 on the public Victoria map.",
+        "point": [
+          55.453752,
+          -4.626253
+        ],
+        "precision": 1e-06,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4445845189/2",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Seychelles subsidiary monument schedule physical p. 3 names Kenwyn House in Victoria and describes its Cable and Wireless residential association, corroborated by the national tourism plan p. 190. The operator describes the 1855 house and later restoration. Visually inspected the official visitors' map with Kenwyn marked as item 12 and verified named node 4445845189 v2 is the matching house. Checked source hashes and aliases.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "The specifically named Kenwyn House feature represents the historic building appearing as item 12 on the public Victoria map.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Seychelles Tourism Department and Seychelles Heritage Foundation",
+          "Government of Seychelles, via UNESCO Cultural Heritage Laws Database",
+          "Gran Kaz, site restoration and gallery operator",
+          "Tourism Seychelles",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Seychelles’ national monument schedule lists Kenwyn House in Victoria as a former residence associated with the cable company. The site operator documents the 1855 house and describes its restoration. The point represents the historic house.",
+        "description_zh": "塞舌尔国家文物名录将维多利亚的肯温宅邸登记为曾供电缆公司人员居住的历史建筑。管理方资料记载宅邸建于1855年，并介绍了修复情况。代表点标示这座宅邸。",
+        "details": "塞舌尔国家文物名录将维多利亚的肯温宅邸登记为曾供电缆公司人员居住的历史建筑。管理方资料记载宅邸建于1855年，并介绍了修复情况。代表点标示这座宅邸。",
+        "geography": {
+          "authority_id": "supplement:auth:sc-public:victoria-kenwyn-historic-house",
+          "countries": [
+            "SC"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Lists Kenwyn House in Victoria as a national monument.",
+            "id": "auth:sc-public:victoria-kenwyn-historic-house:sc-kenwyn-government.pdf",
+            "license": null,
+            "publisher": "Seychelles Tourism Department and Seychelles Heritage Foundation",
+            "revision": "2018 update, Annex 3, physical page 190, Mahé entry 9 Original SHA-256 77bb13a78a4aeae75927d6aa612201559cabb31d423071cee03c705582d9e938.",
+            "title": "Seychelles Tourism Master Plan, list of national monuments",
+            "uri": "https://tourism.gov.sc/wp-content/uploads/2023/11/Tourism-Master-Plan-Part-1-Situational-Analysis-For-A-Sustainable-and-Responsible-Tourismupdated-2018_.pdf#page=190"
+          }
+        },
+        "id": "auth:sc-public:victoria-kenwyn-historic-house",
+        "location_precision": null,
+        "names": [
+          "Kenwyn Historic House, Victoria",
+          "维多利亚肯温历史宅邸",
+          "Kenwyn House",
+          "La Maison Kenwyn",
+          "Kenwyn, Mahé",
+          "Q131919714"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          55.453752,
+          -4.626253
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Lists Kenwyn House in Victoria as a national monument.",
+            "id": "auth:sc-public:victoria-kenwyn-historic-house:sc-kenwyn-government.pdf",
+            "license": null,
+            "publisher": "Seychelles Tourism Department and Seychelles Heritage Foundation",
+            "revision": "2018 update, Annex 3, physical page 190, Mahé entry 9 Original SHA-256 77bb13a78a4aeae75927d6aa612201559cabb31d423071cee03c705582d9e938.",
+            "title": "Seychelles Tourism Master Plan, list of national monuments",
+            "uri": "https://tourism.gov.sc/wp-content/uploads/2023/11/Tourism-Master-Plan-Part-1-Situational-Analysis-For-A-Sustainable-and-Responsible-Tourismupdated-2018_.pdf#page=190"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Kenwyn House by name and its historical association with the cable company in Victoria.",
+            "id": "auth:sc-public:victoria-kenwyn-historic-house:sc-kenwyn-declaration-law.pdf",
+            "license": null,
+            "publisher": "Government of Seychelles, via UNESCO Cultural Heritage Laws Database",
+            "revision": "8 October 1984 order in Laws of Seychelles Chapter 140, 1991 revised edition, physical page 3 Original SHA-256 11825055d7568d0eb540dc5abdb3f5c02b62047ddafd7a56ed0bba11b12553de.",
+            "title": "National Monuments Declaration (No. 2) Order",
+            "uri": "https://media.unesco.org/sites/default/files/webform/mhm001/sc_subsidiarynatmonumts1991_engorof.pdf#page=3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Dates the building to 1855 and documents the later cable-company use and restoration.",
+            "id": "auth:sc-public:victoria-kenwyn-historic-house:sc-kenwyn-operator.html",
+            "license": null,
+            "publisher": "Gran Kaz, site restoration and gallery operator",
+            "revision": "Published restoration and building history Original SHA-256 9ec67561e7fb21b84ec6690aef87a286978979bd023405a37a327d0ceab460eb.",
+            "title": "Kenwyn House",
+            "uri": "https://www.grankaz.sc/kenwyn-house"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Maps Kenwyn House separately from nearby institutions and landmarks in Victoria.",
+            "id": "auth:sc-public:victoria-kenwyn-historic-house:sc-kenwyn-official-visitor-map.pdf",
+            "license": null,
+            "publisher": "Tourism Seychelles",
+            "revision": "Victoria street inset, item 12 Original SHA-256 ff72557ef1125b59f98e8b3e15192c3d28320636cbf639a64b7be4bae719a676.",
+            "title": "Mahé and Victoria visitor map",
+            "uri": "https://admin.seychelles.com/sites/default/files/2024-02/Map%20of%20Mahe.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:sc-public:victoria-kenwyn-historic-house:sc-kenwyn-node-v2.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 4445845189 v2 Original SHA-256 5e86c7f32a8c71e8bc86549490ded106ae6b66592129ed30ea95d4f3bea0997b.",
+            "title": "Fixed named OSM record: Kenwyn House",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4445845189/2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:sc-public:victoria-kenwyn-historic-house:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://tourism.gov.sc/wp-content/uploads/2023/11/Tourism-Master-Plan-Part-1-Situational-Analysis-For-A-Sustainable-and-Responsible-Tourismupdated-2018_.pdf#page=190",
+        "title": "Kenwyn Historic House, Victoria",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sc-kenwyn-government.pdf",
+          "sha256": "77bb13a78a4aeae75927d6aa612201559cabb31d423071cee03c705582d9e938",
+          "uri": "https://tourism.gov.sc/wp-content/uploads/2023/11/Tourism-Master-Plan-Part-1-Situational-Analysis-For-A-Sustainable-and-Responsible-Tourismupdated-2018_.pdf#page=190"
+        },
+        {
+          "filename": "sc-kenwyn-declaration-law.pdf",
+          "sha256": "11825055d7568d0eb540dc5abdb3f5c02b62047ddafd7a56ed0bba11b12553de",
+          "uri": "https://media.unesco.org/sites/default/files/webform/mhm001/sc_subsidiarynatmonumts1991_engorof.pdf#page=3"
+        },
+        {
+          "filename": "sc-kenwyn-operator.html",
+          "sha256": "9ec67561e7fb21b84ec6690aef87a286978979bd023405a37a327d0ceab460eb",
+          "uri": "https://www.grankaz.sc/kenwyn-house"
+        },
+        {
+          "filename": "sc-kenwyn-official-visitor-map.pdf",
+          "sha256": "ff72557ef1125b59f98e8b3e15192c3d28320636cbf639a64b7be4bae719a676",
+          "uri": "https://admin.seychelles.com/sites/default/files/2024-02/Map%20of%20Mahe.pdf#page=1"
+        },
+        {
+          "filename": "sc-kenwyn-node-v2.xml",
+          "sha256": "5e86c7f32a8c71e8bc86549490ded106ae6b66592129ed30ea95d4f3bea0997b",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4445845189/2"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "IRCICA's published location of the mausoleum converted from degrees, minutes and seconds. It lies within the specifically named historic mausoleum footprint, separate from the mosque, madrasa and bazaar.",
+        "point": [
+          69.630811,
+          40.279386
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.islamicarchitecturalheritage.com/listings/mausoleum-of-sheik-muslihiddin",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The national heritage page explicitly documents fourteenth- and fifteenth-century rebuilding in historic Khujand. The UNESCO tentative submission component TJ-02 corroborates the separate building and contains inconsistent printed coordinates, which remain historical context only. Verified IRCICA catalogue 992-34-1 coordinates 69°37′50.92″E / 40°16′45.79″N round to the recorded point. The independently reconstructed OSM named tomb way 591294642 v2 contains this location. No identity duplicate; fortress precinct is 1.4 km away. Checked all declared source hashes.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Independent Codex agent sparse_islands",
+        "status": "approved"
+      },
+      "scope_note": "IRCICA's published location of the mausoleum converted from degrees, minutes and seconds. It lies within the specifically named historic mausoleum footprint, separate from the mosque, madrasa and bazaar.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Tajikistan’s cultural heritage institution",
+          "Tajikistan and other submitting States Parties via UNESCO World Heritage Centre",
+          "© OpenStreetMap contributors",
+          "Research Centre for Islamic History, Art and Culture (IRCICA)"
+        ],
+        "description": "Tajikistan’s cultural heritage institution documents the mausoleum of Sheikh Muslihiddin in historic Khujand, with rebuilding in the fourteenth and fifteenth centuries. The site is an individual mausoleum within the larger memorial complex. The point represents the standing mausoleum.",
+        "description_zh": "塔吉克斯坦文化遗产机构记载，苦盏历史城区的穆斯利希丁陵墓于14至15世纪经历重建。陵墓是纪念建筑群内的一座独立建筑。代表点标示现存陵墓。",
+        "details": "塔吉克斯坦文化遗产机构记载，苦盏历史城区的穆斯利希丁陵墓于14至15世纪经历重建。陵墓是纪念建筑群内的一座独立建筑。代表点标示现存陵墓。",
+        "geography": {
+          "authority_id": "supplement:auth:tj-public:khujand-sheikh-muslihiddin-historic-mausoleum",
+          "countries": [
+            "TJ"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Locates the named mausoleum in historic Khujand and documents medieval building changes.",
+            "id": "auth:tj-public:khujand-sheikh-muslihiddin-historic-mausoleum:tj-muslihiddin-national-heritage.html",
+            "license": null,
+            "publisher": "Tajikistan’s cultural heritage institution",
+            "revision": "National heritage inventory, 2025-12-29. Original SHA-256 34359f43e03549e2b79c05caec141d50ddbc60d902cabc1d6ef07f80f2e79b66.",
+            "title": "Mausoleum of Sheikh Muslihiddin",
+            "uri": "https://meros.tj/en/2025/12/29/mausoleum-of-sheikh-muslihatdin/"
+          }
+        },
+        "id": "auth:tj-public:khujand-sheikh-muslihiddin-historic-mausoleum",
+        "location_precision": null,
+        "names": [
+          "Sheikh Muslihiddin Historic Mausoleum, Khujand",
+          "苦盏穆斯利希丁历史陵墓",
+          "Mausoleum of Shaikh Muslihiddin",
+          "Мавзолей Маслихиддина",
+          "Mausoleum of Sheikh Muslihatdin"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          69.630811,
+          40.279386
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Locates the named mausoleum in historic Khujand and documents medieval building changes.",
+            "id": "auth:tj-public:khujand-sheikh-muslihiddin-historic-mausoleum:tj-muslihiddin-national-heritage.html",
+            "license": null,
+            "publisher": "Tajikistan’s cultural heritage institution",
+            "revision": "National heritage inventory, 2025-12-29. Original SHA-256 34359f43e03549e2b79c05caec141d50ddbc60d902cabc1d6ef07f80f2e79b66.",
+            "title": "Mausoleum of Sheikh Muslihiddin",
+            "uri": "https://meros.tj/en/2025/12/29/mausoleum-of-sheikh-muslihatdin/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Distinguishes the named mausoleum and its historical complex from Khujand fortress. The inconsistent coordinate in the list is excluded.",
+            "id": "auth:tj-public:khujand-sheikh-muslihiddin-historic-mausoleum:tj-muslihiddin-unesco.html",
+            "license": null,
+            "publisher": "Tajikistan and other submitting States Parties via UNESCO World Heritage Centre",
+            "revision": "Tentative submission 6666, component TJ-02. Original SHA-256 5c0173eaa8bd4650ea498ffc94f9864b784d91d64d877a6aa5d58e021ce51c74.",
+            "title": "Silk Roads: Fergana–Syrdarya Corridor",
+            "uri": "https://whc.unesco.org/en/tentativelists/6666"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Preserves the fixed identifier, public place name and outline membership.",
+            "id": "auth:tj-public:khujand-sheikh-muslihiddin-historic-mausoleum:tj-muslihiddin-osm-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 591294642 version 2. Original SHA-256 687f53ce0f8e9c476c6cfe18a7d4121ad0a1bfa3426f434990c5a8de7cac5722.",
+            "title": "Мавзолей Маслихиддина",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/591294642/2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the mausoleum, its documented construction history, and its published geographic coordinates.",
+            "id": "auth:tj-public:khujand-sheikh-muslihiddin-historic-mausoleum:tj-muslihiddin-ircica.html",
+            "license": null,
+            "publisher": "Research Centre for Islamic History, Art and Culture (IRCICA)",
+            "revision": "Architectural heritage database site entry. Original SHA-256 0989e6f5825b9c9d2fbb7186b716562a3ac6942c096982573a0ac6e479ae183c.",
+            "title": "Mausoleum of Sheik Muslihiddin",
+            "uri": "https://www.islamicarchitecturalheritage.com/listings/mausoleum-of-sheik-muslihiddin"
+          }
+        ],
+        "source_uri": "https://meros.tj/en/2025/12/29/mausoleum-of-sheikh-muslihatdin/",
+        "title": "Sheikh Muslihiddin Historic Mausoleum, Khujand",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tj-muslihiddin-national-heritage.html",
+          "sha256": "34359f43e03549e2b79c05caec141d50ddbc60d902cabc1d6ef07f80f2e79b66",
+          "uri": "https://meros.tj/en/2025/12/29/mausoleum-of-sheikh-muslihatdin/"
+        },
+        {
+          "filename": "tj-muslihiddin-unesco.html",
+          "sha256": "5c0173eaa8bd4650ea498ffc94f9864b784d91d64d877a6aa5d58e021ce51c74",
+          "uri": "https://whc.unesco.org/en/tentativelists/6666"
+        },
+        {
+          "filename": "tj-muslihiddin-osm-v2.xml",
+          "sha256": "687f53ce0f8e9c476c6cfe18a7d4121ad0a1bfa3426f434990c5a8de7cac5722",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/591294642/2"
+        },
+        {
+          "filename": "tj-muslihiddin-ircica.html",
+          "sha256": "0989e6f5825b9c9d2fbb7186b716562a3ac6942c096982573a0ac6e479ae183c",
+          "uri": "https://www.islamicarchitecturalheritage.com/listings/mausoleum-of-sheik-muslihiddin"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Eleven verified historic places in current low-coverage source jurisdictions, prioritizing locations with ten main-map records. Sources preserve separate premises, recognized localities and published approximation where applicable."
+}

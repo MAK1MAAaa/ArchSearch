@@ -1627,15 +1627,15 @@ CHINA_PUBLIC_ARCHAEOLOGY_AND_HISTORIC_PROPERTIES = NamedPlaceCohort(
     "china-public-archaeology-and-historic-properties-v1",
     "global-v25",
     "china_public_archaeology_and_historic_properties",
-    "b26e6b5171f105c3ec28c2b57cb6ac2fc82ec37940f6802750eb6ed5dfa7b06c",
-    "996853f761c0c242177a936bd4ae8d5f558895eed2d4af84df419a3f140ebbed",
+    "d7e5bfa2e02176fca6abc28ac35cc7fb2756c2769e22ed074d451a3160e9a56f",
+    "a65586126db71d70d880d28734ba048383e2a2ae72e751b4acfcccf49eac0ee2",
 )
 
 TAIWAN_LOCAL_MONUMENTS_THIRD_INTAKE = NamedPlaceCohort(
     "taiwan-local-monuments-third-intake-v1",
     "global-v25",
     "taiwan_local_monuments_third_intake",
-    "2e2083e6fbd8320764ee05ed1e00970944291bb73aa605cfac54668e794850e5",
+    "7765c2ddab1bceb61d60c7b46f94cf018f22239106f2d8dac981d10e6ef5c44c",
     "56db9a0a7e18f45a5203c60d4c7b5af6966285349585cc295240ccc0f5c6e55d",
 )
 
@@ -1643,7 +1643,7 @@ LOW_COVERAGE_SITE_ARCHAEOLOGY_AND_LANDMARKS = NamedPlaceCohort(
     "low-coverage-site-archaeology-and-landmarks-v1",
     "global-v25",
     "low_coverage_site_archaeology_and_landmarks",
-    "35d83bd145045963b551d8822a446ef8b773013880f39197bf6683b4bb866cd3",
+    "b502a9d970e0c24adc5a2c8864e446b27e5d95f4ac8ef4698806e261e4e2411b",
     "e22207ee40e28b69261f0db213af956b08c3a9b8cc5701d8808598b1617f95fa",
 )
 
@@ -1652,7 +1652,7 @@ TAIWAN_PUBLIC_ARCHAEOLOGICAL_PRECINCTS = NamedPlaceCohort(
     "taiwan-public-archaeological-precincts-v1",
     "global-v25",
     "taiwan_public_archaeological_precincts",
-    "02fae3ffef82f866dce12ff2141a4cfeb8e95031c22e2fa60773b49156d78be7",
+    "d3e4f746f73fbe317366929989573ee4c15ebc040ffa306e6ce826146f9a59e2",
     "86bfe83764bc63ae332db09ad7c801aa0ef70544b3d5b4cdb15274bc9ead484b",
 )
 
@@ -1660,8 +1660,33 @@ LOW_COVERAGE_COASTAL_AND_BUILT_HERITAGE = NamedPlaceCohort(
     "low-coverage-coastal-and-built-heritage-v1",
     "global-v25",
     "low_coverage_coastal_and_built_heritage",
-    "27cc59cfe8e40630bc6dc6bb0317bd8dd4946782485f57ba41f7bab2d95abcb2",
+    "630ab628b766f9af1cb2f8e0ad016919052840bd44a1b9177e1a80237e6cde87",
     "888e23790807f0d7b933becc6898081bb7467fb4a4f61fa8b3a2dc5aec42d27b",
+)
+
+
+CHINA_LOWER_YANGTZE_BOHAI_AND_CHONGQING_HERITAGE = NamedPlaceCohort(
+    "china-lower-yangtze-bohai-and-chongqing-heritage-v1",
+    "global-v25",
+    "china_lower_yangtze_bohai_and_chongqing_heritage",
+    "a146d7a17c0e9309e011384a98fb472ddf424bcae98fa03c4ee15b6581dc3cd2",
+    "68f0f0944d4ece705c35e0021c40630e54a5b92e3cbb7f6545301b5ca5faa802",
+)
+
+TAITUNG_REGISTERED_HISTORIC_BUILDINGS = NamedPlaceCohort(
+    "taitung-registered-historic-buildings-v1",
+    "global-v25",
+    "taitung_registered_historic_buildings",
+    "0a23cb26996970dd63681d140a326d910818fcf4ce7da29aa1f9f3de39584f12",
+    "dcec751e3a8b958729ef007943668fe91d6b11580c24d2493bd4041a8e9d7a01",
+)
+
+LOW_COVERAGE_LANDSCAPES_AND_LISTED_PREMISES = NamedPlaceCohort(
+    "low-coverage-landscapes-and-listed-premises-v1",
+    "global-v25",
+    "low_coverage_landscapes_and_listed_premises",
+    "3ce3141b78efa1a0582c1e6a0d67d74a1f26d161020335d9bd6366a9f8b90045",
+    "a412a3f0b185d8b2bfaa108a4c846acff88dc277a49c5202791a71abc747b4d1",
 )
 
 
@@ -1834,6 +1859,9 @@ POINT_COHORTS = (
     LOW_COVERAGE_SITE_ARCHAEOLOGY_AND_LANDMARKS,
     TAIWAN_PUBLIC_ARCHAEOLOGICAL_PRECINCTS,
     LOW_COVERAGE_COASTAL_AND_BUILT_HERITAGE,
+    CHINA_LOWER_YANGTZE_BOHAI_AND_CHONGQING_HERITAGE,
+    TAITUNG_REGISTERED_HISTORIC_BUILDINGS,
+    LOW_COVERAGE_LANDSCAPES_AND_LISTED_PREMISES,
 )
 
 

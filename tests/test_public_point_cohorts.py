@@ -69,14 +69,14 @@ def test_public_point_search_catalogue_and_provenance(
         assert spain["total"] == 69
         assert sum(point["id"].startswith("auth:es-dera:") for point in spain["points"]) == 23
         taiwan = client.get("/api/catalogue?country=TW").json()
-        assert taiwan["total"] == len(taiwan["points"]) == 189
+        assert taiwan["total"] == len(taiwan["points"]) == 196
         assert sum(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"]) == 183
         assert all(
             point["id"].startswith(("auth:tw-moc:", "auth:tw-public:"))
             for point in taiwan["points"]
         )
         countries = client.get("/api/coverage").json()["countries"]
-        assert {"id": "TW", "label": "Taiwan", "count": 189} in countries
+        assert {"id": "TW", "label": "Taiwan", "count": 196} in countries
         detail = client.get("/api/sites/auth:tw-moc:19831228000008").json()
         assert detail["title"] == "赤嵌樓"
         assert detail["chronology"]["phases"] == []
@@ -118,7 +118,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("VN", "auth:vn-public:", 19),
             ("KH", "auth:kh-public:", 9),
             ("TT", "auth:tt-public:", 9),
-            ("KN", "auth:kn-public:", 9),
+            ("KN", "auth:kn-public:", 10),
             ("TN", "auth:tn-public:", 8),
             ("MA", "auth:ma-public:", 8),
             ("BZ", "auth:bz-public:", 10),
@@ -151,7 +151,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("ZM", "auth:zm-public:", 10),
             ("ID", "auth:id-public:", 19),
             ("KG", "auth:kg-public:", 9),
-            ("TJ", "auth:tj-public:", 7),
+            ("TJ", "auth:tj-public:", 8),
             ("GB", "auth:gb-dfc-hed:", 60),
             ("SN", "auth:sn-public:", 8),
             ("BJ", "auth:bj-public:", 9),
@@ -192,7 +192,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("CM", "auth:cm-public:", 8),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 8),
-            ("CN", "auth:cn-public:", 313),
+            ("CN", "auth:cn-public:", 331),
             ("TR", "auth:tr-public:", 13),
             ("MZ", "auth:mz-public:", 10),
             ("AO", "auth:ao-public:", 8),
@@ -203,7 +203,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("MR", "auth:mr-public:", 9),
             ("ML", "auth:ml-public:", 7),
             ("MU", "auth:mu-public:", 11),
-            ("SC", "auth:sc-public:", 9),
+            ("SC", "auth:sc-public:", 10),
             ("MG", "auth:mg-public:", 9),
             ("MV", "auth:mv-public:", 11),
             ("AU", "auth:au-ga2012:", 16),
@@ -213,7 +213,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("US", "auth:us-southwest:", 14),
             ("AZ", "auth:az-public:", 7),
             ("AW", "auth:aw-public:", 11),
-            ("CW", "auth:cw-public:", 10),
+            ("CW", "auth:cw-public:", 11),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
             ("FO", "auth:fo-public:", 11),
@@ -248,7 +248,7 @@ def test_public_point_search_catalogue_and_provenance(
             for source in elizabeth_farm["source_refs"]
         )
         assert {"id": "AW", "label": "Aruba", "count": 11} in countries
-        assert {"id": "CW", "label": "Curaçao", "count": 10} in countries
+        assert {"id": "CW", "label": "Curaçao", "count": 11} in countries
         bushiribana = client.get("/api/sites/auth:aw-public:geonames-10280574").json()
         assert bushiribana["repr_point"] == [-69.97677, 12.55355]
         assert any(
