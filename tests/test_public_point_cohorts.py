@@ -69,14 +69,14 @@ def test_public_point_search_catalogue_and_provenance(
         assert spain["total"] == 69
         assert sum(point["id"].startswith("auth:es-dera:") for point in spain["points"]) == 23
         taiwan = client.get("/api/catalogue?country=TW").json()
-        assert taiwan["total"] == len(taiwan["points"]) == 228
-        assert sum(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"]) == 215
+        assert taiwan["total"] == len(taiwan["points"]) == 265
+        assert sum(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"]) == 252
         assert all(
             point["id"].startswith(("auth:tw-moc:", "auth:tw-public:"))
             for point in taiwan["points"]
         )
         countries = client.get("/api/coverage").json()["countries"]
-        assert {"id": "TW", "label": "Taiwan", "count": 228} in countries
+        assert {"id": "TW", "label": "Taiwan", "count": 265} in countries
         detail = client.get("/api/sites/auth:tw-moc:19831228000008").json()
         assert detail["title"] == "赤嵌樓"
         assert detail["chronology"]["phases"] == []
@@ -183,7 +183,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("RS", "auth:rs-public:", 10),
             ("RW", "auth:rw-public:", 10),
             ("LA", "auth:la-public:", 9),
-            ("BT", "auth:bt-public:", 10),
+            ("BT", "auth:bt-public:", 11),
             ("DZ", "auth:dz-public:", 5),
             ("SE", "auth:se-public:", 26),
             ("SE", "auth:se-raa:", 2),
@@ -192,10 +192,10 @@ def test_public_point_search_catalogue_and_provenance(
             ("CM", "auth:cm-public:", 9),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 10),
-            ("CN", "auth:cn-public:", 456),
+            ("CN", "auth:cn-public:", 467),
             ("TR", "auth:tr-public:", 13),
             ("MZ", "auth:mz-public:", 10),
-            ("AO", "auth:ao-public:", 9),
+            ("AO", "auth:ao-public:", 10),
             ("CZ", "auth:cz-npu:", 28),
             ("SL", "auth:sl-public:", 10),
             ("LR", "auth:lr-public:", 10),
