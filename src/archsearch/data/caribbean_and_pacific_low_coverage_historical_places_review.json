@@ -1,0 +1,661 @@
+{
+  "base_count": 7512,
+  "base_ids_sha256": "3d5e1c4dd1ca2b4bb03f25844780873e069c3eb1a4f18023cf8adf41176c349e",
+  "base_sites_sha256": "d9ad15098fbdd8c537298006e880caf347bafb0e594f1a23d2f96c81f35c9607",
+  "cohort_version": "caribbean-and-pacific-low-coverage-historical-places-v1",
+  "corpus_version": "global-v25",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named node 822135666 v2; Rounded representative of the named storage-building point rather than the offshore marina boundary or the later copra mill at Balaga.",
+        "point": [
+          179.33303,
+          -16.7785
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/822135666/2",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Fiji Times public history identifies the historic Copra Shed, its early-twentieth-century dried-coconut storage and later conversion to a marina. Fiji Shores and Marinas independently identifies the named waterfront shed and yacht club within the reused building. The versioned ODbL node 822135666 v2 exactly matches the named shed location after rounding and is distinct from the later industrial mill or offshore marina area. The active corpus has no equivalent Savusavu entry.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "sparse_land",
+        "status": "approved"
+      },
+      "scope_note": "Rounded representative of the named storage-building point rather than the offshore marina boundary or the later copra mill at Balaga.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "The Fiji Times",
+          "Fiji Shores and Marinas",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Local historical reporting records the waterfront Savusavu Copra Shed as a store for dried coconut before shipment in the early twentieth century. The shed was adapted as a marina after it had fallen out of use. The representative point marks the named building site.",
+        "description_zh": "斐济地方史料记载，20世纪初，萨武萨武的海滨仓库曾用于储存待装船的椰干。仓库停止原用途后改作游艇港设施。代表点标示具名仓库建筑所在地。",
+        "details": "斐济地方史料记载，20世纪初，萨武萨武的海滨仓库曾用于储存待装船的椰干。仓库停止原用途后改作游艇港设施。代表点标示具名仓库建筑所在地。",
+        "geography": {
+          "authority_id": "supplement:auth:fj-public:savusavu-historic-copra-shed",
+          "countries": [
+            "FJ"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the warehouse on the waterfront and rehabilitation as a marina late in the twentieth century.",
+            "id": "auth:fj-public:savusavu-historic-copra-shed:fj-copra-shed-newspaper.html",
+            "license": null,
+            "publisher": "The Fiji Times",
+            "revision": "Local historical feature, 2021 Original SHA-256 39b430568609e27e39d6424102aee610d3865f46fe17c8367f7cfc589de14e0d.",
+            "title": "From copra shed wharf to marina",
+            "uri": "https://www.fijitimes.com.fj/from-copra-shed-wharf-to-marina/"
+          }
+        },
+        "id": "auth:fj-public:savusavu-historic-copra-shed",
+        "location_precision": null,
+        "names": [
+          "Historic Copra Shed, Savusavu",
+          "萨武萨武历史椰干仓库",
+          "Copra Shed",
+          "Former Copra Shed Wharf, Savusavu",
+          "Copra Shed Marina historic building"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          179.33303,
+          -16.7785
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the warehouse on the waterfront and rehabilitation as a marina late in the twentieth century.",
+            "id": "auth:fj-public:savusavu-historic-copra-shed:fj-copra-shed-newspaper.html",
+            "license": null,
+            "publisher": "The Fiji Times",
+            "revision": "Local historical feature, 2021 Original SHA-256 39b430568609e27e39d6424102aee610d3865f46fe17c8367f7cfc589de14e0d.",
+            "title": "From copra shed wharf to marina",
+            "uri": "https://www.fijitimes.com.fj/from-copra-shed-wharf-to-marina/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the historic named building on the waterfront and records its later use by the Savusavu Yacht Club.",
+            "id": "auth:fj-public:savusavu-historic-copra-shed:fj-copra-shed-current-operator.html",
+            "license": null,
+            "publisher": "Fiji Shores and Marinas",
+            "revision": "Public marine heritage and locality guide, Copra Shed listing Original SHA-256 1134d2ff0a0ba52de849047ca403f584bb7c84e8a284787274f89c4bb0007e2f.",
+            "title": "The Copra Shed Marina",
+            "uri": "https://www.fijimarinas.com/copra-shed-marina/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:fj-public:savusavu-historic-copra-shed:fj-copra-shed-osm-v2.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 822135666 v2 Original SHA-256 ab56701ad31f8e29e1d8c2f49609cc3c166cb65132bae13fe69a4bc99f10eccb.",
+            "title": "Fixed named OSM record: Copra Shed",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/822135666/2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:fj-public:savusavu-historic-copra-shed:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.fijitimes.com.fj/from-copra-shed-wharf-to-marina/",
+        "title": "Historic Copra Shed, Savusavu",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fj-copra-shed-newspaper.html",
+          "sha256": "39b430568609e27e39d6424102aee610d3865f46fe17c8367f7cfc589de14e0d",
+          "uri": "https://www.fijitimes.com.fj/from-copra-shed-wharf-to-marina/"
+        },
+        {
+          "filename": "fj-copra-shed-current-operator.html",
+          "sha256": "1134d2ff0a0ba52de849047ca403f584bb7c84e8a284787274f89c4bb0007e2f",
+          "uri": "https://www.fijimarinas.com/copra-shed-marina/"
+        },
+        {
+          "filename": "fj-copra-shed-osm-v2.xml",
+          "sha256": "ab56701ad31f8e29e1d8c2f49609cc3c166cb65132bae13fe69a4bc99f10eccb",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/822135666/2"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative of the documented end of Farrington Lane by the historic school property. The road endpoint locates the approximate historical setting without identifying a surviving building footprint or a private residence.",
+        "point": [
+          -81.4032,
+          19.3723
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/22330687/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Cayman Islands National Trust identifies the building as Mary Isabel Powery’s former school and documents the Hurricane Ivan damage in 2004; official asset register physical p. 23 lists the schoolhouse site. Independently retrieved the two publicly indexed 1994 and 1999 newspaper texts, which explicitly locate it at the end of Farrington Lane; 2002 reporting corroborates the lane. Frozen ODbL way 22330687 v7 end opposite its two-way road connection agrees with the rounded point at 4.3 m. Its scope is the public road-end vicinity only. No matching active identity or aliases.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "sparse_land",
+        "status": "approved"
+      },
+      "scope_note": "Representative of the documented end of Farrington Lane by the historic school property. The road endpoint locates the approximate historical setting without identifying a surviving building footprint or a private residence.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Trust for the Cayman Islands",
+          "Cayman Islands Parliament / National Trust",
+          "Cayman Compass",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The National Trust for the Cayman Islands documents Mary Isabel Powery’s private neighbourhood school at West Bay and records the former schoolhouse as a historic property. It was badly damaged in Hurricane Ivan in 2004. The representative point identifies the documented locality around the end of Farrington Lane.",
+        "description_zh": "开曼群岛国民信托记录了玛丽·伊莎贝尔·鲍厄里在西湾创办的社区私塾，并将旧校舍列为历史房产。旧校舍在2004年的飓风伊万中严重受损。代表点标示文献指出的法林顿巷尽头附近。",
+        "details": "开曼群岛国民信托记录了玛丽·伊莎贝尔·鲍厄里在西湾创办的社区私塾，并将旧校舍列为历史房产。旧校舍在2004年的飓风伊万中严重受损。代表点标示文献指出的法林顿巷尽头附近。",
+        "geography": {
+          "authority_id": "supplement:auth:ky-public:west-bay-miss-izzy-schoolhouse-site",
+          "countries": [
+            "KY"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Mary Isabel Powery’s school and records damage to the historic property in 2004.",
+            "id": "auth:ky-public:west-bay-miss-izzy-schoolhouse-site:ky-izzy-national-trust.html",
+            "license": null,
+            "publisher": "National Trust for the Cayman Islands",
+            "revision": "Public historic places entry Original SHA-256 34344d23d4495c2e2e43cf0680fb3ba5451e2d6883f46aa9a810b13acb08cc72.",
+            "title": "Miss Izzy’s Schoolhouse",
+            "uri": "https://nationaltrust.org.ky/our-work/historic/miss-izzys-schoolhouse/"
+          }
+        },
+        "id": "auth:ky-public:west-bay-miss-izzy-schoolhouse-site",
+        "location_precision": null,
+        "names": [
+          "Miss Izzy’s Historic Schoolhouse Site, West Bay",
+          "西湾伊兹老师历史校舍旧址",
+          "Miss Izzy’s Schoolhouse",
+          "Miss Izzy’s School House Site",
+          "Mary Isabel Powery’s Schoolhouse"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -81.4032,
+          19.3723
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Mary Isabel Powery’s school and records damage to the historic property in 2004.",
+            "id": "auth:ky-public:west-bay-miss-izzy-schoolhouse-site:ky-izzy-national-trust.html",
+            "license": null,
+            "publisher": "National Trust for the Cayman Islands",
+            "revision": "Public historic places entry Original SHA-256 34344d23d4495c2e2e43cf0680fb3ba5451e2d6883f46aa9a810b13acb08cc72.",
+            "title": "Miss Izzy’s Schoolhouse",
+            "uri": "https://nationaltrust.org.ky/our-work/historic/miss-izzys-schoolhouse/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Miss Izzy’s School House Site as a distinct Grand Cayman property.",
+            "id": "auth:ky-public:west-bay-miss-izzy-schoolhouse-site:ky-izzy-parliament.pdf",
+            "license": null,
+            "publisher": "Cayman Islands Parliament / National Trust",
+            "revision": "Physical page 23, Grand Cayman historic sites list Original SHA-256 da671f93f642a14fcd6b1fb2531d2cf0e875e63d15055d3c73662d7ded5dc27f.",
+            "title": "National Trust for the Cayman Islands Annual Report",
+            "uri": "https://parliament.ky/wp-content/uploads/2022/05/9782291.pdf#page=23"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Locates the schoolhouse at the end of Farrington Lane in West Bay.",
+            "id": "auth:ky-public:west-bay-miss-izzy-schoolhouse-site:ky-izzy-newspaper-visible.txt",
+            "license": null,
+            "publisher": "Cayman Compass",
+            "revision": "9 February 1999, historic press archive, publicly visible text Snapshot SHA-256 dc5be06cf95623df38ce91224370db7b4cc11c6f45b6dfd7edf918536b234d69.",
+            "title": "Miss Izzy’s Schoolhouse acquired by Nat. Trust",
+            "uri": "https://www.caymancompass.com/1999/02/09/miss-izzys-schoolhouse-acquired-by-nat-trust/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Independently describes the same schoolhouse at the end of Farrington Lane.",
+            "id": "auth:ky-public:west-bay-miss-izzy-schoolhouse-site:ky-izzy-anniversary-visible.txt",
+            "license": null,
+            "publisher": "Cayman Compass",
+            "revision": "4 March 1994, historic press archive, publicly visible text Snapshot SHA-256 88774dfc61279e6de8e8f985c1923d5396450e3d8430a4fbdc2a82b03d233057.",
+            "title": "An old-fashioned garden party",
+            "uri": "https://www.caymancompass.com/1994/03/04/an-old-fashioned-garden-party"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the named road referenced by the historical records.",
+            "id": "auth:ky-public:west-bay-miss-izzy-schoolhouse-site:ky-izzy-road-osm-v7.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 22330687 v7 Original SHA-256 90bb2585d43456db36acbc064593d5f1a80baa6d4e5a5ecdee790b4540191e2a.",
+            "title": "Farrington Lane, fixed named street",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/22330687/7"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the road’s single dead-end locality as a broad public representative.",
+            "id": "auth:ky-public:west-bay-miss-izzy-schoolhouse-site:ky-izzy-road-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry for way 22330687 v7 Original SHA-256 7213570722b9de5866d925eb7e4d61a5955e49a970e6b467ea2fa0665d149f5a.",
+            "title": "Farrington Lane ordered route geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/22330687/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines the open map geographic attribution.",
+            "id": "auth:ky-public:west-bay-miss-izzy-schoolhouse-site:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public attribution and licence Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://nationaltrust.org.ky/our-work/historic/miss-izzys-schoolhouse/",
+        "title": "Miss Izzy’s Historic Schoolhouse Site, West Bay",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ky-izzy-national-trust.html",
+          "sha256": "34344d23d4495c2e2e43cf0680fb3ba5451e2d6883f46aa9a810b13acb08cc72",
+          "uri": "https://nationaltrust.org.ky/our-work/historic/miss-izzys-schoolhouse/"
+        },
+        {
+          "filename": "ky-izzy-parliament.pdf",
+          "sha256": "da671f93f642a14fcd6b1fb2531d2cf0e875e63d15055d3c73662d7ded5dc27f",
+          "uri": "https://parliament.ky/wp-content/uploads/2022/05/9782291.pdf#page=23"
+        },
+        {
+          "filename": "ky-izzy-newspaper-visible.txt",
+          "sha256": "dc5be06cf95623df38ce91224370db7b4cc11c6f45b6dfd7edf918536b234d69",
+          "uri": "https://www.caymancompass.com/1999/02/09/miss-izzys-schoolhouse-acquired-by-nat-trust/"
+        },
+        {
+          "filename": "ky-izzy-anniversary-visible.txt",
+          "sha256": "88774dfc61279e6de8e8f985c1923d5396450e3d8430a4fbdc2a82b03d233057",
+          "uri": "https://www.caymancompass.com/1994/03/04/an-old-fashioned-garden-party"
+        },
+        {
+          "filename": "ky-izzy-road-osm-v7.xml",
+          "sha256": "90bb2585d43456db36acbc064593d5f1a80baa6d4e5a5ecdee790b4540191e2a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/22330687/7"
+        },
+        {
+          "filename": "ky-izzy-road-osm-full.xml",
+          "sha256": "7213570722b9de5866d925eb7e4d61a5955e49a970e6b467ea2fa0665d149f5a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/22330687/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded estate-area representative from the ministry’s public plan grid and the labelled historical residence. The representative describes the estate locality without identifying any excavation unit, individual find spot or nearby modern commercial site.",
+        "point": [
+          -63.034,
+          18.095
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://www.culture.gouv.fr/content/download/169023/file/BILAN%202009.pdf#page=34",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The French Ministry archaeological reviews 2009 physical p. 34 and 2010 physical p. 64 distinguish the plantation residence, kitchen and former sugar installations, with work in the eighteenth and nineteenth centuries. The 2024 Saint-Martin executive decision independently reports Irma damage and rehabilitation plans. Re-measured the historic residence symbol on the public p. 34 plan (right-hand grid intersection and north arrow, EPSG 4559); the rounded public estate-area point agrees within 32 m. The representative does not locate archaeology trenches, burial or find spots. The active 7,486-record corpus had no matching names, and the separate Quartier d’Orléans Old House was 1.85 km away.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "sparse_land",
+        "status": "approved"
+      },
+      "scope_note": "Rounded estate-area representative from the ministry’s public plan grid and the labelled historical residence. The representative describes the estate locality without identifying any excavation unit, individual find spot or nearby modern commercial site.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ministère de la Culture / DRAC Guadeloupe",
+          "Collectivité de Saint-Martin",
+          "Dominique Bonnissent and colleagues / IACA proceedings, University of Florida archive"
+        ],
+        "description": "French cultural heritage surveys document the Mont Vernon sugar estate, which operated in the eighteenth and nineteenth centuries. The principal residence, kitchen and sugar works were documented separately. Saint-Martin’s executive council records damage sustained during Hurricane Irma and plans for rehabilitation. The representative point refers to the estate area near the former principal house.",
+        "description_zh": "法国文化遗产调查记载，蒙弗农制糖庄园曾于18至19世纪运营。调查分别记录了庄园主屋、厨房和制糖设施。圣马丁行政委员会记载了飓风伊尔玛造成的损毁及后续修复计划。代表点标示历史主屋附近的庄园范围。",
+        "details": "法国文化遗产调查记载，蒙弗农制糖庄园曾于18至19世纪运营。调查分别记录了庄园主屋、厨房和制糖设施。圣马丁行政委员会记载了飓风伊尔玛造成的损毁及后续修复计划。代表点标示历史主屋附近的庄园范围。",
+        "geography": {
+          "authority_id": "supplement:auth:mf-public:mont-vernon-sugar-estate-historic-house",
+          "countries": [
+            "MF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the estate at Rue de Griselle and shows the principal house separately from investigation areas.",
+            "id": "auth:mf-public:mont-vernon-sugar-estate-historic-house:mf-mont-vernon-dirac2009.pdf",
+            "license": null,
+            "publisher": "Ministère de la Culture / DRAC Guadeloupe",
+            "revision": "2009 regional archaeology report, physical page 34, public north-aligned site plan grid Original SHA-256 7c56a6e45816cc4d4ea8ab4b7755bf5cebcc4752dcc514dd5313776a8290c1aa.",
+            "title": "Bilan scientifique 2009 – Plantation Mont Vernon",
+            "uri": "https://www.culture.gouv.fr/content/download/169023/file/BILAN%202009.pdf#page=34"
+          }
+        },
+        "id": "auth:mf-public:mont-vernon-sugar-estate-historic-house",
+        "location_precision": null,
+        "names": [
+          "Mont Vernon Historic Sugar Estate, Saint-Martin",
+          "法属圣马丁蒙弗农历史制糖庄园",
+          "Plantation Mont Vernon",
+          "Habitation-sucrerie Mont Vernon",
+          "Mount Vernon plantation",
+          "Maison de maître de Mont Vernon"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -63.034,
+          18.095
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the estate at Rue de Griselle and shows the principal house separately from investigation areas.",
+            "id": "auth:mf-public:mont-vernon-sugar-estate-historic-house:mf-mont-vernon-dirac2009.pdf",
+            "license": null,
+            "publisher": "Ministère de la Culture / DRAC Guadeloupe",
+            "revision": "2009 regional archaeology report, physical page 34, public north-aligned site plan grid Original SHA-256 7c56a6e45816cc4d4ea8ab4b7755bf5cebcc4752dcc514dd5313776a8290c1aa.",
+            "title": "Bilan scientifique 2009 – Plantation Mont Vernon",
+            "uri": "https://www.culture.gouv.fr/content/download/169023/file/BILAN%202009.pdf#page=34"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Dates and documents the eighteenth- and nineteenth-century sugar estate and its partially reconstructed principal house.",
+            "id": "auth:mf-public:mont-vernon-sugar-estate-historic-house:mf-mont-vernon-drac2010.pdf",
+            "license": null,
+            "publisher": "Ministère de la Culture / DRAC Guadeloupe",
+            "revision": "2010 regional archaeology report, physical page 64 Original SHA-256 1bee15b91f5b716e5a06fc812ef9551abde31f18eda76d5680d2885b1c3939bd.",
+            "title": "Bilan scientifique 2010 – Mont Vernon",
+            "uri": "https://www.culture.gouv.fr/content/download/159913/file/BILAN%202010.pdf#page=64"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Records storm damage to the old property and the authority’s rehabilitation plans.",
+            "id": "auth:mf-public:mont-vernon-sugar-estate-historic-house:mf-mont-vernon-council.html",
+            "license": null,
+            "publisher": "Collectivité de Saint-Martin",
+            "revision": "Executive Council decision, Mont VERNON rehabilitation section Original SHA-256 643635a8cac7b3c455d7b65b34c6e70e5e7e6ca3478876b482e26bb68dc931aa.",
+            "title": "Décision du Conseil Exécutif du 18 avril 2024",
+            "uri": "https://www.com-saint-martin.fr/deliberations_actes/conseils_e/decision-du-conseil-executif-du-18-avril-2024"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The house, sugar works and kitchen are labelled as separately identifiable components of one estate.",
+            "id": "auth:mf-public:mont-vernon-sugar-estate-historic-house:mf-mont-vernon-zonal-survey.pdf",
+            "license": null,
+            "publisher": "Dominique Bonnissent and colleagues / IACA proceedings, University of Florida archive",
+            "revision": "Published archaeological survey, physical page 15, Figure 1 Original SHA-256 7d1a7b186dd1db57f0e59e7e65da025eac1bed1b7c075b19aa4d8670082598f6.",
+            "title": "La plantation Mont Vernon à Saint-Martin",
+            "uri": "https://ufdcimages.uflib.ufl.edu/AA/00/06/19/61/01103/27_Bonnissent%20et%20al.pdf#page=15"
+          }
+        ],
+        "source_uri": "https://www.culture.gouv.fr/content/download/169023/file/BILAN%202009.pdf#page=34",
+        "title": "Mont Vernon Historic Sugar Estate, Saint-Martin",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mf-mont-vernon-dirac2009.pdf",
+          "sha256": "7c56a6e45816cc4d4ea8ab4b7755bf5cebcc4752dcc514dd5313776a8290c1aa",
+          "uri": "https://www.culture.gouv.fr/content/download/169023/file/BILAN%202009.pdf#page=34"
+        },
+        {
+          "filename": "mf-mont-vernon-drac2010.pdf",
+          "sha256": "1bee15b91f5b716e5a06fc812ef9551abde31f18eda76d5680d2885b1c3939bd",
+          "uri": "https://www.culture.gouv.fr/content/download/159913/file/BILAN%202010.pdf#page=64"
+        },
+        {
+          "filename": "mf-mont-vernon-council.html",
+          "sha256": "643635a8cac7b3c455d7b65b34c6e70e5e7e6ca3478876b482e26bb68dc931aa",
+          "uri": "https://www.com-saint-martin.fr/deliberations_actes/conseils_e/decision-du-conseil-executif-du-18-avril-2024"
+        },
+        {
+          "filename": "mf-mont-vernon-zonal-survey.pdf",
+          "sha256": "7d1a7b186dd1db57f0e59e7e65da025eac1bed1b7c075b19aa4d8670082598f6",
+          "uri": "https://ufdcimages.uflib.ufl.edu/AA/00/06/19/61/01103/27_Bonnissent%20et%20al.pdf#page=15"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named way 308824539 v5; The fixed geometry predates the 2018 storm and identifies the mapped former Fale Alea footprint. The point represents the historic coastal site, independent of the relocation or any surviving building fabric.",
+        "point": [
+          -175.1983,
+          -21.1333
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/308824539/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "New Zealand Ministry of Foreign Affairs and Trade publicly released document physical p. 6 explicitly identifies the Fale Alea provided to Tonga in 1892 and destroyed in February 2018, along with the nearby legislative office. It separately describes temporary relocation and later selection of a new site. Frozen ODbL way 308824539 v5 and full polygon match, and the point is covered by the pre-storm building footprint. It is physically separate from the active royal palace to the west (320 m) and the relocation facility; no surviving fabric claimed.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "sparse_land",
+        "status": "approved"
+      },
+      "scope_note": "The fixed geometry predates the 2018 storm and identifies the mapped former Fale Alea footprint. The point represents the historic coastal site, independent of the relocation or any surviving building fabric.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "New Zealand Ministry of Foreign Affairs and Trade",
+          "Tonga Pocket Guide",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "New Zealand’s foreign affairs ministry records that Tonga’s historic Fale Alea had been provided in 1892 and was destroyed during Cyclone Gita in 2018. Parliament temporarily relocated and a new site was selected. The representative point marks the former waterfront building site.",
+        "description_zh": "新西兰外交部门记载，汤加原法莱阿莱阿议会大楼于1892年获赠，2018年在热带气旋吉塔中毁坏。议会随后迁入临时场地，另选新址。代表点标示原海滨议会大楼旧址。",
+        "details": "新西兰外交部门记载，汤加原法莱阿莱阿议会大楼于1892年获赠，2018年在热带气旋吉塔中毁坏。议会随后迁入临时场地，另选新址。代表点标示原海滨议会大楼旧址。",
+        "geography": {
+          "authority_id": "supplement:auth:to-public:nukualofa-fale-alea-old-parliament-site",
+          "countries": [
+            "TO"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Dates the original Fale Alea, documents its destruction and distinguishes the replacement site.",
+            "id": "auth:to-public:nukualofa-fale-alea-old-parliament-site:to-fale-alea-nz-mfat.pdf",
+            "license": null,
+            "publisher": "New Zealand Ministry of Foreign Affairs and Trade",
+            "revision": "Public release PR 25-0149, physical pages 6 and 8 Original SHA-256 48dca947e13f1209ee5a1dc19da5f6bd0c60db6d4d8a07ea4f467d4ecc92f308.",
+            "title": "Tonga Parliament Building Reconstruction",
+            "uri": "https://www.mfat.govt.nz/assets/OIA/OIA-2025/PR-25-0149-Tonga-Parliament-Building-Reconstruction.pdf#page=6"
+          }
+        },
+        "id": "auth:to-public:nukualofa-fale-alea-old-parliament-site",
+        "location_precision": null,
+        "names": [
+          "Former Fale Alea Parliament House Site, Nukuʻalofa",
+          "努库阿洛法法莱阿莱阿旧议会大楼遗址",
+          "Old Tonga Parliament House",
+          "Fale Alea ʻo Tonga",
+          "Former Legislative Assembly building, Nukuʻalofa",
+          "Fale Alea o Tonga original site"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -175.1983,
+          -21.1333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Dates the original Fale Alea, documents its destruction and distinguishes the replacement site.",
+            "id": "auth:to-public:nukualofa-fale-alea-old-parliament-site:to-fale-alea-nz-mfat.pdf",
+            "license": null,
+            "publisher": "New Zealand Ministry of Foreign Affairs and Trade",
+            "revision": "Public release PR 25-0149, physical pages 6 and 8 Original SHA-256 48dca947e13f1209ee5a1dc19da5f6bd0c60db6d4d8a07ea4f467d4ecc92f308.",
+            "title": "Tonga Parliament Building Reconstruction",
+            "uri": "https://www.mfat.govt.nz/assets/OIA/OIA-2025/PR-25-0149-Tonga-Parliament-Building-Reconstruction.pdf#page=6"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Locates the destroyed original parliament separately from the Royal Palace and temporary parliament site.",
+            "id": "auth:to-public:nukualofa-fale-alea-old-parliament-site:to-fale-alea-walking-tour.html",
+            "license": null,
+            "publisher": "Tonga Pocket Guide",
+            "revision": "Local public heritage guide, original Parliament stop Original SHA-256 71f09fa356443f3621d237bcc823f0b8a04bb3d79fc6d9895159b9a0dda28cfc.",
+            "title": "A Self-Guided Walking Tour of Nukuʻalofa",
+            "uri": "https://tongapocketguide.com/a-self-guided-walking-tour-of-nukualofa-one-day-itinerary"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:to-public:nukualofa-fale-alea-old-parliament-site:to-fale-alea-osm-v5.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 308824539 v5 Original SHA-256 9f456d071afdfacb84ff1f7d4b21acf484a17c5d8e3e7843384757454e243c97.",
+            "title": "Fixed named OSM record: Fale Alea 'o Tonga",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/308824539/5"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the geometry for the original building mapped in 2015 before the 2018 cyclone.",
+            "id": "auth:to-public:nukualofa-fale-alea-old-parliament-site:to-fale-alea-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 308824539 v5 Original SHA-256 3d2b6791af1b277200e7c465900d1872468ee908f1ffe330e604f6b869a13b85.",
+            "title": "Complete OSM geometry: Fale Alea 'o Tonga",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/308824539/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:to-public:nukualofa-fale-alea-old-parliament-site:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.mfat.govt.nz/assets/OIA/OIA-2025/PR-25-0149-Tonga-Parliament-Building-Reconstruction.pdf#page=6",
+        "title": "Former Fale Alea Parliament House Site, Nukuʻalofa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "to-fale-alea-nz-mfat.pdf",
+          "sha256": "48dca947e13f1209ee5a1dc19da5f6bd0c60db6d4d8a07ea4f467d4ecc92f308",
+          "uri": "https://www.mfat.govt.nz/assets/OIA/OIA-2025/PR-25-0149-Tonga-Parliament-Building-Reconstruction.pdf#page=6"
+        },
+        {
+          "filename": "to-fale-alea-walking-tour.html",
+          "sha256": "71f09fa356443f3621d237bcc823f0b8a04bb3d79fc6d9895159b9a0dda28cfc",
+          "uri": "https://tongapocketguide.com/a-self-guided-walking-tour-of-nukualofa-one-day-itinerary"
+        },
+        {
+          "filename": "to-fale-alea-osm-v5.xml",
+          "sha256": "9f456d071afdfacb84ff1f7d4b21acf484a17c5d8e3e7843384757454e243c97",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/308824539/5"
+        },
+        {
+          "filename": "to-fale-alea-osm-full.xml",
+          "sha256": "3d2b6791af1b277200e7c465900d1872468ee908f1ffe330e604f6b869a13b85",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/308824539/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Four independently checked historic sites in Fiji, Tonga, Saint Martin and the Cayman Islands. Positions represent the named historic structures or locality at the scale supported by the original documents, including a government building lost since the source map was published."
+}

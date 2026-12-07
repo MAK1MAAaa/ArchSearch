@@ -1,0 +1,1675 @@
+{
+  "base_count": 7564,
+  "base_ids_sha256": "12e2c41ea9a5b89c1d71561cc242d2ac89f42584d4c0a100894a647b38a54e0d",
+  "base_sites_sha256": "36b449940a2ad1ba1bfd35fae41425063c9ac67569b645a578e079df16f1240d",
+  "cohort_version": "central-asia-and-other-low-coverage-heritage-v1",
+  "corpus_version": "global-v25",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior of the large main building in the mapped National Museum compound, cross-checked against the individually identified public museum building reference. The landscaped Museum Park and the separate Darul Aman Palace are not the represented building.",
+        "point": [
+          69.12013,
+          34.46715
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/43699301/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The Smithsonian interview with museum staff at physical page 1 explicitly identifies the municipal-office building used since the 1931 move, corroborated by the University of Vienna heritage poster, physical page 1 and Encyclopaedia Iranica. Rebuilt main OSM way 43699301 v3 and the encompassing museum precinct; the representative falls inside both. Independently checked the Vici public museum location and building attribution. Neither the earlier collection premises nor Darul Aman Palace is the represented site.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source review",
+        "status": "approved"
+      },
+      "scope_note": "Interior of the large main building in the mapped National Museum compound, cross-checked against the individually identified public museum building reference. The landscaped Museum Park and the separate Darul Aman Palace are not the represented building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Smithsonian National Museum of Asian Art archive",
+          "Mansoor Alemy (Kabul Museum), University of Vienna archive",
+          "Encyclopaedia Iranica",
+          "Vici digital atlas",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The National Museum of Afghanistan moved to a former municipal building in Kabul’s Darul Aman quarter in 1931. Accounts by museum staff document the building’s later damage and restoration. The point identifies the historic museum’s main building, near the separately situated Darul Aman Palace.",
+        "description_zh": "阿富汗国家博物馆于1931年迁入喀布尔达鲁拉曼区原市政办公楼。馆方资料记录了馆舍此后的受损与修复。代表点标示历史馆舍主楼，附近的达鲁拉曼宫另有其址。",
+        "details": "阿富汗国家博物馆于1931年迁入喀布尔达鲁拉曼区原市政办公楼。馆方资料记录了馆舍此后的受损与修复。代表点标示历史馆舍主楼，附近的达鲁拉曼宫另有其址。",
+        "geography": {
+          "authority_id": "supplement:auth:af-public:kabul-national-museum-historic-building",
+          "countries": [
+            "AF"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the 1931 relocation into the former municipal building near, and distinct from, Darul Aman Palace.",
+            "id": "auth:af-public:kabul-national-museum-historic-building:af-kabul-museum-smithsonian.pdf",
+            "license": null,
+            "publisher": "Smithsonian National Museum of Asian Art archive",
+            "revision": "2023-11-02 recording, physical PDF p. 1. Original SHA-256 cc84d39c6410813e7eba565373104f9d2cb3cc6ad9e32d861d39393fa4f88624.",
+            "title": "National Museum of Afghanistan, recorded account by its professional staff",
+            "uri": "https://mads.si.edu/mads/id/FS-FSA.A2024.03_NMAOH_2023.11.02_English#page=1"
+          }
+        },
+        "id": "auth:af-public:kabul-national-museum-historic-building",
+        "location_precision": null,
+        "names": [
+          "National Museum of Afghanistan Historic Building",
+          "阿富汗国家博物馆历史馆舍",
+          "Kabul Museum",
+          "National Museum of Afghanistan",
+          "موزیم ملی افغانستان",
+          "د افغانستان ملي موزیم"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          69.12013,
+          34.46715
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the 1931 relocation into the former municipal building near, and distinct from, Darul Aman Palace.",
+            "id": "auth:af-public:kabul-national-museum-historic-building:af-kabul-museum-smithsonian.pdf",
+            "license": null,
+            "publisher": "Smithsonian National Museum of Asian Art archive",
+            "revision": "2023-11-02 recording, physical PDF p. 1. Original SHA-256 cc84d39c6410813e7eba565373104f9d2cb3cc6ad9e32d861d39393fa4f88624.",
+            "title": "National Museum of Afghanistan, recorded account by its professional staff",
+            "uri": "https://mads.si.edu/mads/id/FS-FSA.A2024.03_NMAOH_2023.11.02_English#page=1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the relocation to Darul Aman and later damage and the subsequent recovery of the museum.",
+            "id": "auth:af-public:kabul-national-museum-historic-building:af-kabul-museum-univie.pdf",
+            "license": null,
+            "publisher": "Mansoor Alemy (Kabul Museum), University of Vienna archive",
+            "revision": "EASAA proceedings poster, physical PDF p. 1. Original SHA-256 a9a1860669eb1b7180de8f8a3465b4d784a4ccd0f61b77375d928fb75708df13.",
+            "title": "Historical overview of the National Museum of Afghanistan 1992–2002",
+            "uri": "https://cirdis-archive.univie.ac.at/easaa2010/images/post_proc/easaa_pp_alemy_1.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides an independent history and differentiates the two nearby buildings.",
+            "id": "auth:af-public:kabul-national-museum-historic-building:af-kabul-museum-iranica.html",
+            "license": null,
+            "publisher": "Encyclopaedia Iranica",
+            "revision": "History of the National Museum, previous municipality premises and adjacent palace. Original SHA-256 06358eb99467162bf37b917154522c336f72484ee98e51b40ea5cf05488dc709.",
+            "title": "Kabul Museum",
+            "uri": "https://www.iranicaonline.org/articles/kabul-museum/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The separately published museum building reference falls in the mapped main building.",
+            "id": "auth:af-public:kabul-national-museum-historic-building:af-kabul-museum-vici.html",
+            "license": null,
+            "publisher": "Vici digital atlas",
+            "revision": "Vici 19318 named item, public independent geographic metadata. Original SHA-256 3b7118277241159f6125d4701058987fc4701e828cc9a72d32415cb7a4ac560f.",
+            "title": "Kabul, National Museum of Afghanistan",
+            "uri": "https://vici.org/vici/19318/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Freezes the building outline membership used for the representative point.",
+            "id": "auth:af-public:kabul-national-museum-historic-building:af-kabul-museum-main-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed OpenStreetMap way 43699301 v3. Original SHA-256 dc6c86626aa1fcf0ee3c82bc8bcd80ac2e82828650e68a22b3e288cbd80c1e0d.",
+            "title": "Mapped museum main building outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/43699301/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named public compound contains the mapped main building and its grounds.",
+            "id": "auth:af-public:kabul-national-museum-historic-building:af-kabul-museum-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 199569676 v5. Original SHA-256 dcf34e410b2fb619bda3d29011d2a27adf9fbd2dbbcd09e0b00d951fafd2d6a5.",
+            "title": "Named National Museum of Afghanistan compound",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/199569676/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the interior point of the large mapped building within the named National Museum compound.",
+            "id": "auth:af-public:kabul-national-museum-historic-building:af-kabul-museum-main-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 43699301 v3 with complete ordered node geometry. Original SHA-256 322c2afca612221e1093fc751d476f2f633ccd98ef0ee6d23c1e08547f4a204f.",
+            "title": "Mapped main building within the National Museum compound",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/43699301/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "ODbL 1.0 and OpenStreetMap contributor attribution.",
+            "id": "auth:af-public:kabul-national-museum-historic-building:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence notice. Original SHA-256 e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://mads.si.edu/mads/id/FS-FSA.A2024.03_NMAOH_2023.11.02_English#page=1",
+        "title": "National Museum of Afghanistan Historic Building",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "af-kabul-museum-smithsonian.pdf",
+          "sha256": "cc84d39c6410813e7eba565373104f9d2cb3cc6ad9e32d861d39393fa4f88624",
+          "uri": "https://mads.si.edu/mads/id/FS-FSA.A2024.03_NMAOH_2023.11.02_English#page=1"
+        },
+        {
+          "filename": "af-kabul-museum-univie.pdf",
+          "sha256": "a9a1860669eb1b7180de8f8a3465b4d784a4ccd0f61b77375d928fb75708df13",
+          "uri": "https://cirdis-archive.univie.ac.at/easaa2010/images/post_proc/easaa_pp_alemy_1.pdf#page=1"
+        },
+        {
+          "filename": "af-kabul-museum-iranica.html",
+          "sha256": "06358eb99467162bf37b917154522c336f72484ee98e51b40ea5cf05488dc709",
+          "uri": "https://www.iranicaonline.org/articles/kabul-museum/"
+        },
+        {
+          "filename": "af-kabul-museum-vici.html",
+          "sha256": "3b7118277241159f6125d4701058987fc4701e828cc9a72d32415cb7a4ac560f",
+          "uri": "https://vici.org/vici/19318/"
+        },
+        {
+          "filename": "af-kabul-museum-main-osm-v3.xml",
+          "sha256": "dc6c86626aa1fcf0ee3c82bc8bcd80ac2e82828650e68a22b3e288cbd80c1e0d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/43699301/3"
+        },
+        {
+          "filename": "af-kabul-museum-osm-full.xml",
+          "sha256": "dcf34e410b2fb619bda3d29011d2a27adf9fbd2dbbcd09e0b00d951fafd2d6a5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/199569676/full"
+        },
+        {
+          "filename": "af-kabul-museum-main-osm-full.xml",
+          "sha256": "322c2afca612221e1093fc751d476f2f633ccd98ef0ee6d23c1e08547f4a204f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/43699301/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The versioned named station marker is rounded to the station-area scale and remains within the named Central Station boundary. It does not locate a track, building, platform or an access route. The date concerns the railway reaching the city, not all surviving structures.",
+        "point": [
+          38.949,
+          15.339
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1092407340/9",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the Eritrean World Heritage submission physical page 117, which dates railway arrival in 1911 and identifies the station and ancillary buildings. The fixed station area covers its rounded versioned named point; the candidate represents a site-level reference without assigning dates to surviving structures. The distinct citywide UNESCO 1550 coordinate lies 1.47 km away, and Nefasit station is a separate recorded stop more than 12 km from Asmara. No individual Asmara station record matched.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source review",
+        "status": "approved"
+      },
+      "scope_note": "The versioned named station marker is rounded to the station-area scale and remains within the named Central Station boundary. It does not locate a track, building, platform or an access route. The date concerns the railway reaching the city, not all surviving structures.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "State of Eritrea via UNESCO World Heritage Centre",
+          "Great Western Railway Archive",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Eritrea’s Asmara heritage dossier records the arrival of the railway in 1911 and describes the station, workshops and related facilities south of the road to Massawa. The representative point marks the historic station area at public map scale.",
+        "description_zh": "厄立特里亚提交的阿斯马拉遗产资料记载，铁路于1911年抵达阿斯马拉，车站、工场和配套设施分布在通往马萨瓦公路的南侧。代表点用于概略定位历史站区。",
+        "details": "厄立特里亚提交的阿斯马拉遗产资料记载，铁路于1911年抵达阿斯马拉，车站、工场和配套设施分布在通往马萨瓦公路的南侧。代表点用于概略定位历史站区。",
+        "geography": {
+          "authority_id": "supplement:auth:er-public:asmara-historic-railway-station",
+          "countries": [
+            "ER"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Records the historic station area, its corresponding workshops and the arrival of the railway in 1911.",
+            "id": "auth:er-public:asmara-historic-railway-station:er-asmara-railway-whc-nomination.pdf",
+            "license": null,
+            "publisher": "State of Eritrea via UNESCO World Heritage Centre",
+            "revision": "Nomination 1550, physical PDF p. 117, Area 12, East and the Railway. Original SHA-256 54936cf038c3f9da44491f4a3fdcf82f7ccfe00811b36887beec6b749735a5bd.",
+            "title": "Asmara: A Modernist African City, nomination dossier",
+            "uri": "https://whc.unesco.org/document/155767#page=117"
+          }
+        },
+        "id": "auth:er-public:asmara-historic-railway-station",
+        "location_precision": null,
+        "names": [
+          "Asmara Historic Central Railway Station",
+          "阿斯马拉中央火车站历史站区",
+          "Asmara Central Station",
+          "Asmara Railway Station",
+          "Stazione ferroviaria di Asmara",
+          "محطة أسمرة الوسطى"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          38.949,
+          15.339
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Records the historic station area, its corresponding workshops and the arrival of the railway in 1911.",
+            "id": "auth:er-public:asmara-historic-railway-station:er-asmara-railway-whc-nomination.pdf",
+            "license": null,
+            "publisher": "State of Eritrea via UNESCO World Heritage Centre",
+            "revision": "Nomination 1550, physical PDF p. 117, Area 12, East and the Railway. Original SHA-256 54936cf038c3f9da44491f4a3fdcf82f7ccfe00811b36887beec6b749735a5bd.",
+            "title": "Asmara: A Modernist African City, nomination dossier",
+            "uri": "https://whc.unesco.org/document/155767#page=117"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Independently records the railway reaching Asmara from Massawa in 1911 and the later restoration.",
+            "id": "auth:er-public:asmara-historic-railway-station:er-asmara-railway-restoration-archives.html",
+            "license": null,
+            "publisher": "Great Western Railway Archive",
+            "revision": "Railway restoration and archival photographs, Eritrean Railway opening history. Original SHA-256 571b2faee03571c677d0f976060a19e03242372629d682b7a3750a09721565aa.",
+            "title": "Eritrean State Railways",
+            "uri": "https://www.gwrarchive.org/site/sitel2pg/Eritrea/eritrea.php"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Freezes the separate named station area and land-use identity.",
+            "id": "auth:er-public:asmara-historic-railway-station:er-asmara-railway-area-osm-v11.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed OpenStreetMap way 447895197 v11. Original SHA-256 fa61992efcd282442c3c2d4027aca7842355e68d7fd8054db398eb793b634929.",
+            "title": "Named Asmara Central Station area",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/447895197/11"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The rounded historically representative point remains inside the overall named station geometry.",
+            "id": "auth:er-public:asmara-historic-railway-station:er-asmara-railway-area-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 447895197 v11 with complete ordered node geometry. Original SHA-256 140885f931fe8bf214882fb5f97b7be3376710493f85d47b8b4056405ffaefd5.",
+            "title": "Mapped Asmara Central Station area",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/447895197/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the named station within the larger mapped Asmara Central Station land-use area.",
+            "id": "auth:er-public:asmara-historic-railway-station:er-asmara-railway-osm-v9.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed OpenStreetMap node 1092407340 v9. Original SHA-256 6b9babf992f650a98ed2acfd4cb7bbe36c2730065e566057a770742df369ae5e.",
+            "title": "Asmara railway station marker",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1092407340/9"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "ODbL 1.0 and OpenStreetMap contributor attribution.",
+            "id": "auth:er-public:asmara-historic-railway-station:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence notice. Original SHA-256 e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/document/155767#page=117",
+        "title": "Asmara Historic Central Railway Station",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "er-asmara-railway-whc-nomination.pdf",
+          "sha256": "54936cf038c3f9da44491f4a3fdcf82f7ccfe00811b36887beec6b749735a5bd",
+          "uri": "https://whc.unesco.org/document/155767#page=117"
+        },
+        {
+          "filename": "er-asmara-railway-restoration-archives.html",
+          "sha256": "571b2faee03571c677d0f976060a19e03242372629d682b7a3750a09721565aa",
+          "uri": "https://www.gwrarchive.org/site/sitel2pg/Eritrea/eritrea.php"
+        },
+        {
+          "filename": "er-asmara-railway-area-osm-v11.xml",
+          "sha256": "fa61992efcd282442c3c2d4027aca7842355e68d7fd8054db398eb793b634929",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/447895197/11"
+        },
+        {
+          "filename": "er-asmara-railway-area-osm-full.xml",
+          "sha256": "140885f931fe8bf214882fb5f97b7be3376710493f85d47b8b4056405ffaefd5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/447895197/full"
+        },
+        {
+          "filename": "er-asmara-railway-osm-v9.xml",
+          "sha256": "6b9babf992f650a98ed2acfd4cb7bbe36c2730065e566057a770742df369ae5e",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1092407340/9"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Named museum venue point near the riverside site, not an official building footprint. The university inventory separates the venue from the Iraq Museum on the other side of the Tigris and from the nearby Mustansiriya school.",
+        "point": [
+          44.38959,
+          33.34013
+        ],
+        "precision": 0.0003,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/11073340125/2",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The University of Bologna survey physical page 25 separately lists 1970 Baghdadi Museum in Rusafa and the National Iraq Museum in Karkh. The publisher’s full news story documents the Ottoman-era building, and the local visitor entry and AP coverage independently confirm the museum identity and Tigris setting. Matched the versioned named urban museum node and verified it is 177 m from the independently recorded Mustansiriya Madrasa.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source review",
+        "status": "approved"
+      },
+      "scope_note": "Named museum venue point near the riverside site, not an official building footprint. The university inventory separates the venue from the Iraq Museum on the other side of the Tigris and from the nearby Mustansiriya school.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "University of Bologna and BANUU cultural partnership",
+          "Visit Iraq",
+          "Shafaq News",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Baghdadi Museum opened in 1970 in an older Ottoman-era building near the Tigris in Baghdad’s Rusafa district. Its displays document the everyday life of the city. The point marks the public museum location near al-Ma’mun Street, distinct from the Iraq Museum in Karkh.",
+        "description_zh": "巴格达民俗博物馆于1970年在底格里斯河畔鲁萨法区的一座奥斯曼时期建筑内开放，展陈记录巴格达市民的日常生活。代表点标示马蒙街附近的馆址，卡尔赫区的伊拉克国家博物馆另有其址。",
+        "details": "巴格达民俗博物馆于1970年在底格里斯河畔鲁萨法区的一座奥斯曼时期建筑内开放，展陈记录巴格达市民的日常生活。代表点标示马蒙街附近的馆址，卡尔赫区的伊拉克国家博物馆另有其址。",
+        "geography": {
+          "authority_id": "supplement:auth:iq-public:baghdadi-museum-ottoman-building",
+          "countries": [
+            "IQ"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the 1970 institution in Rusafa on Mamoum Street, separately from the National Iraq Museum in Karkh.",
+            "id": "auth:iq-public:baghdadi-museum-ottoman-building:iq-baghdadi-banuu.pdf",
+            "license": null,
+            "publisher": "University of Bologna and BANUU cultural partnership",
+            "revision": "2020, physical PDF p. 25, Baghdadi Museum entry. Original SHA-256 fda207bcb47074816346945537462b406e830744de6ec4e08ee712c34dae9781.",
+            "title": "A Preliminary List of Cultural Institutions and Associations in Iraq",
+            "uri": "https://site.unibo.it/banuu/en/results/wp-1-analysis-of-issues-and-needs/banuu_list2020_1709_web.pdf/%40%40download/file/BANUU_List2020_1709_web.pdf#page=25"
+          }
+        },
+        "id": "auth:iq-public:baghdadi-museum-ottoman-building",
+        "location_precision": null,
+        "names": [
+          "Baghdadi Museum Historic Building",
+          "巴格达民俗博物馆历史馆舍",
+          "Baghdadi Museum",
+          "Baghdad Folklore Museum",
+          "المتحف البغدادي"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          44.38959,
+          33.34013
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the 1970 institution in Rusafa on Mamoum Street, separately from the National Iraq Museum in Karkh.",
+            "id": "auth:iq-public:baghdadi-museum-ottoman-building:iq-baghdadi-banuu.pdf",
+            "license": null,
+            "publisher": "University of Bologna and BANUU cultural partnership",
+            "revision": "2020, physical PDF p. 25, Baghdadi Museum entry. Original SHA-256 fda207bcb47074816346945537462b406e830744de6ec4e08ee712c34dae9781.",
+            "title": "A Preliminary List of Cultural Institutions and Associations in Iraq",
+            "uri": "https://site.unibo.it/banuu/en/results/wp-1-analysis-of-issues-and-needs/banuu_list2020_1709_web.pdf/%40%40download/file/BANUU_List2020_1709_web.pdf#page=25"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the venue near Mutanabbi Street, its historic building and museum use from 1970.",
+            "id": "auth:iq-public:baghdadi-museum-ottoman-building:iq-baghdadi-visit-iraq.html",
+            "license": null,
+            "publisher": "Visit Iraq",
+            "revision": "Public heritage venue profile, historic building and museum opening. Original SHA-256 a82c108a152f0b6dba8de07428d7c92f6a1b05743323a83395a03596293ba4e3.",
+            "title": "Baghdadi Museum",
+            "uri": "https://www.visitiraq.iq/copy-of-basrah-cultural-museum-1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the reused Ottoman-era building and records the 1970 opening.",
+            "id": "auth:iq-public:baghdadi-museum-ottoman-building:iq-baghdadi-shafaq.html",
+            "license": null,
+            "publisher": "Shafaq News",
+            "revision": "Public 2023 museum article. Original SHA-256 080839493da3a5a7fadb8623abd01d11641237d7d41292af3420dfe8bce8505b.",
+            "title": "Baghdad Museum Showcases City’s History through a New Wax Exhibit",
+            "uri": "https://shafaq.com/en/Iraq/Baghdad-Museum-Showcases-City-s-History-through-a-New-Wax-Exhibit"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named mapped venue associated with Wikidata Q10424690 is near al-Ma’mun Street and the Shuhada Bridge.",
+            "id": "auth:iq-public:baghdadi-museum-ottoman-building:iq-baghdadi-museum-osm-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed named OpenStreetMap node 11073340125 v2. Original SHA-256 fb0c47e8c71433af737bd1a0a8a1b5fa7350192c48403b694b7ba60976a655d2.",
+            "title": "Baghdadi Museum public venue point",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/11073340125/2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "ODbL 1.0 and OpenStreetMap contributor attribution.",
+            "id": "auth:iq-public:baghdadi-museum-ottoman-building:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence notice. Original SHA-256 e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://site.unibo.it/banuu/en/results/wp-1-analysis-of-issues-and-needs/banuu_list2020_1709_web.pdf/%40%40download/file/BANUU_List2020_1709_web.pdf#page=25",
+        "title": "Baghdadi Museum Historic Building",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "iq-baghdadi-banuu.pdf",
+          "sha256": "fda207bcb47074816346945537462b406e830744de6ec4e08ee712c34dae9781",
+          "uri": "https://site.unibo.it/banuu/en/results/wp-1-analysis-of-issues-and-needs/banuu_list2020_1709_web.pdf/%40%40download/file/BANUU_List2020_1709_web.pdf#page=25"
+        },
+        {
+          "filename": "iq-baghdadi-visit-iraq.html",
+          "sha256": "a82c108a152f0b6dba8de07428d7c92f6a1b05743323a83395a03596293ba4e3",
+          "uri": "https://www.visitiraq.iq/copy-of-basrah-cultural-museum-1"
+        },
+        {
+          "filename": "iq-baghdadi-shafaq.html",
+          "sha256": "080839493da3a5a7fadb8623abd01d11641237d7d41292af3420dfe8bce8505b",
+          "uri": "https://shafaq.com/en/Iraq/Baghdad-Museum-Showcases-City-s-History-through-a-New-Wax-Exhibit"
+        },
+        {
+          "filename": "iq-baghdadi-museum-osm-v2.xml",
+          "sha256": "fb0c47e8c71433af737bd1a0a8a1b5fa7350192c48403b694b7ba60976a655d2",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/11073340125/2"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "OpenStreetMap named way representing the publicly interpreted early Islamic town. Point rounded to the archaeological precinct scale and not assigned to a trench, excavated building, earlier Aila or Aqaba Castle.",
+        "point": [
+          35.0,
+          29.531
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/107234118/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Viewed the actual first page of the Jordanian excavation publication (printed 501, Figure 1), which locates Islamic Ayla about 250 m southeast of the Roman–Byzantine wall and 850 m north of the Mamluk castle. Creighton University and the public Petra Authority report identify the same independent walled town. Rebuilt OSM way 107234118 v11 from frozen member coordinates: rounded point is well inside the public archaeological precinct. No matching title, alias or source appears in the 7516-record active corpus.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source review",
+        "status": "approved"
+      },
+      "scope_note": "OpenStreetMap named way representing the publicly interpreted early Islamic town. Point rounded to the archaeological precinct scale and not assigned to a trench, excavated building, earlier Aila or Aqaba Castle.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Jordan Department of Antiquities",
+          "Petra, Jordan News Agency",
+          "Creighton University, Virtual World Project",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Jordanian Department of Antiquities records the remains of a walled early Islamic town at Ayla, Aqaba. Excavation reports distinguish this site from the nearby Roman–Byzantine settlement and the later Mamluk castle. The representative point refers to the public archaeological precinct.",
+        "description_zh": "约旦文物部门记录了亚喀巴艾拉早期伊斯兰城镇的城垣和相关遗迹。考古报告将这里与附近的罗马—拜占庭聚落及较晚的马穆鲁克城堡分别辨认。代表点标示公开展示的古城遗址范围。",
+        "details": "约旦文物部门记录了亚喀巴艾拉早期伊斯兰城镇的城垣和相关遗迹。考古报告将这里与附近的罗马—拜占庭聚落及较晚的马穆鲁克城堡分别辨认。代表点标示公开展示的古城遗址范围。",
+        "geography": {
+          "authority_id": "supplement:auth:jo-public:aqaba-early-islamic-ayla",
+          "countries": [
+            "JO"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes three distinct locations in Aqaba, including the early Islamic walled settlement.",
+            "id": "auth:jo-public:aqaba-early-islamic-ayla:jo-ayla-antiquities-excavations.pdf",
+            "license": null,
+            "publisher": "Jordan Department of Antiquities",
+            "revision": "2005, physical PDF p. 1 and Fig. 1. Original SHA-256 7b5e792e32c4e76a2346356d5c3ae910c23d9780d33387b6905dff98a3bca888.",
+            "title": "New Excavations of the City Wall at Islamic Ayla in Aqaba, Jordan",
+            "uri": "https://publication.doa.gov.jo/uploads/publications/70/ADAJ_2005_49-501-508.pdf"
+          }
+        },
+        "id": "auth:jo-public:aqaba-early-islamic-ayla",
+        "location_precision": null,
+        "names": [
+          "Early Islamic City of Ayla, Aqaba",
+          "亚喀巴早期伊斯兰艾拉古城遗址",
+          "Ayla",
+          "Islamic Ayla",
+          "مدينة أيلة الإسلامية",
+          "آيلة"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          35.0,
+          29.531
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes three distinct locations in Aqaba, including the early Islamic walled settlement.",
+            "id": "auth:jo-public:aqaba-early-islamic-ayla:jo-ayla-antiquities-excavations.pdf",
+            "license": null,
+            "publisher": "Jordan Department of Antiquities",
+            "revision": "2005, physical PDF p. 1 and Fig. 1. Original SHA-256 7b5e792e32c4e76a2346356d5c3ae910c23d9780d33387b6905dff98a3bca888.",
+            "title": "New Excavations of the City Wall at Islamic Ayla in Aqaba, Jordan",
+            "uri": "https://publication.doa.gov.jo/uploads/publications/70/ADAJ_2005_49-501-508.pdf"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the publicly managed Islamic Ayla archaeological precinct in Aqaba.",
+            "id": "auth:jo-public:aqaba-early-islamic-ayla:jo-ayla-gov.html",
+            "license": null,
+            "publisher": "Petra, Jordan News Agency",
+            "revision": "Official public archaeological site project announcement. Original SHA-256 6cbfe56115d642e6f98bb781da60e356ac5d53e900c55ed3a290d9a794da04a2.",
+            "title": "ASEZA and Department of Antiquities partner to modernize Islamic Ayla site",
+            "uri": "https://petra.gov.jo/bin/index.php/en/news/aseza-and-department-of-antiquities-partner-to-modernize-islamic-ayla-site"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the walled town and the geographical separation of the earlier settlement and Aqaba Castle.",
+            "id": "auth:jo-public:aqaba-early-islamic-ayla:jo-ayla-creighton.html",
+            "license": null,
+            "publisher": "Creighton University, Virtual World Project",
+            "revision": "Public archaeological educational site, Ayla town section. Original SHA-256 878dbb19c83b458554ebb86c0007c807269710e90ff809b09ddd5187dc1accda.",
+            "title": "Ayla, introduction",
+            "uri": "https://moses.creighton.edu/vr/Ayla/txt/intro.html"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Freezes the publicly mapped name and ordered way membership.",
+            "id": "auth:jo-public:aqaba-early-islamic-ayla:jo-ayla-osm-v11.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed OpenStreetMap way 107234118 v11. Original SHA-256 e5b64b92c058b834ded2191dbb1d55cc6af24d713f2cdcafebca24b41aa1eaa0.",
+            "title": "Ayla named way",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/107234118/11"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named archaeological shape contains the representative point.",
+            "id": "auth:jo-public:aqaba-early-islamic-ayla:jo-ayla-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 107234118 v11, ordered node geometry. Original SHA-256 21d3cc7ae2de9625d312f504545d1ca3e238fef1269da9f8e1d8bcc10cbfce9d.",
+            "title": "Ayla mapped heritage range",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/107234118/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "ODbL 1.0 and OpenStreetMap contributor attribution.",
+            "id": "auth:jo-public:aqaba-early-islamic-ayla:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence notice. Original SHA-256 e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://publication.doa.gov.jo/uploads/publications/70/ADAJ_2005_49-501-508.pdf",
+        "title": "Early Islamic City of Ayla, Aqaba",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "jo-ayla-antiquities-excavations.pdf",
+          "sha256": "7b5e792e32c4e76a2346356d5c3ae910c23d9780d33387b6905dff98a3bca888",
+          "uri": "https://publication.doa.gov.jo/uploads/publications/70/ADAJ_2005_49-501-508.pdf"
+        },
+        {
+          "filename": "jo-ayla-gov.html",
+          "sha256": "6cbfe56115d642e6f98bb781da60e356ac5d53e900c55ed3a290d9a794da04a2",
+          "uri": "https://petra.gov.jo/bin/index.php/en/news/aseza-and-department-of-antiquities-partner-to-modernize-islamic-ayla-site"
+        },
+        {
+          "filename": "jo-ayla-creighton.html",
+          "sha256": "878dbb19c83b458554ebb86c0007c807269710e90ff809b09ddd5187dc1accda",
+          "uri": "https://moses.creighton.edu/vr/Ayla/txt/intro.html"
+        },
+        {
+          "filename": "jo-ayla-osm-v11.xml",
+          "sha256": "e5b64b92c058b834ded2191dbb1d55cc6af24d713f2cdcafebca24b41aa1eaa0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/107234118/11"
+        },
+        {
+          "filename": "jo-ayla-osm-full.xml",
+          "sha256": "21d3cc7ae2de9625d312f504545d1ca3e238fef1269da9f8e1d8bcc10cbfce9d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/107234118/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Inside the mapped main fort and palace outline. The nearby mosque, dispersed estate and Hammam as-Sarah bath have their own locations.",
+        "point": [
+          36.32794,
+          32.09284
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/105359770/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Viewed the original survey plan on printed page 938 and read the 2002–2013 project report at physical page 4. Both separate the qasr, mosque and Hammam as-Sarah. The amended wording accurately describes palatial conversion followed by further Umayyad alterations. Rebuilt OSM way 105359770 v3 and verified the point lies inside the main fort. The bathhouse is approximately 3.4 km away. No duplicate source identity appears in active records.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source review",
+        "status": "approved"
+      },
+      "scope_note": "Inside the mapped main fort and palace outline. The nearby mosque, dispersed estate and Hammam as-Sarah bath have their own locations.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Jordan Department of Antiquities and Spanish Archaeological Mission",
+          "Jordan Department of Antiquities and Spanish Agency for International Cooperation",
+          "Ancient Jordan",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Jordanian–Spanish archaeological project documents reuse of a Roman fort and later changes to the main building at Qasr al-Hallabat. The former fort was adapted into a palatial complex, and the Umayyads carried out further changes. Its point identifies the main building, separate from the mosque and the bathhouse at Hammam as-Sarah.",
+        "description_zh": "约旦与西班牙联合考古项目记录了哈拉巴特罗马堡垒被重新使用及其主建筑后续改建的过程，原罗马堡后来改为宫殿建筑群，倭马亚时期继续整修。代表点标示主堡，附近的清真寺和哈马姆萨拉浴室另有其址。",
+        "details": "约旦与西班牙联合考古项目记录了哈拉巴特罗马堡垒被重新使用及其主建筑后续改建的过程，原罗马堡后来改为宫殿建筑群，倭马亚时期继续整修。代表点标示主堡，附近的清真寺和哈马姆萨拉浴室另有其址。",
+        "geography": {
+          "authority_id": "supplement:auth:jo-public:qasr-al-hallabat-main-palace",
+          "countries": [
+            "JO"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Gives a surveyed plan of the main structure and analyses the Roman structure, its later reuse and further Umayyad renovations.",
+            "id": "auth:jo-public:qasr-al-hallabat-main-palace:jo-hallabat-excavation-mission.pdf",
+            "license": null,
+            "publisher": "Jordan Department of Antiquities and Spanish Archaeological Mission",
+            "revision": "Studies in the History and Archaeology of Jordan 10, physical PDF pp. 1–2 and phase plans on p. 6. Original SHA-256 b0c2025e46432ca49373b4d5d454d9f42d741d051dd3805e2960d5f17694b2ae.",
+            "title": "Coenobium, Palatium and Hira: The Ghassanid Complex at al-Hallabat",
+            "uri": "https://publication.doa.gov.jo/uploads/publications/25/SHAJ_10-937-966.pdf#page=2"
+          }
+        },
+        "id": "auth:jo-public:qasr-al-hallabat-main-palace",
+        "location_precision": null,
+        "names": [
+          "Qasr al-Hallabat Main Fort and Palace",
+          "哈拉巴特宫堡遗址",
+          "Qasr al-Ḥallābāt",
+          "Qasr el-Hallabat",
+          "Qasr Hallabat",
+          "قصر الحلابات"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          36.32794,
+          32.09284
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Gives a surveyed plan of the main structure and analyses the Roman structure, its later reuse and further Umayyad renovations.",
+            "id": "auth:jo-public:qasr-al-hallabat-main-palace:jo-hallabat-excavation-mission.pdf",
+            "license": null,
+            "publisher": "Jordan Department of Antiquities and Spanish Archaeological Mission",
+            "revision": "Studies in the History and Archaeology of Jordan 10, physical PDF pp. 1–2 and phase plans on p. 6. Original SHA-256 b0c2025e46432ca49373b4d5d454d9f42d741d051dd3805e2960d5f17694b2ae.",
+            "title": "Coenobium, Palatium and Hira: The Ghassanid Complex at al-Hallabat",
+            "uri": "https://publication.doa.gov.jo/uploads/publications/25/SHAJ_10-937-966.pdf#page=2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the palace, mosque and Hammam as-Sarah as three components, each presented separately.",
+            "id": "auth:jo-public:qasr-al-hallabat-main-palace:jo-hallabat-mission-final.pdf",
+            "license": null,
+            "publisher": "Jordan Department of Antiquities and Spanish Agency for International Cooperation",
+            "revision": "Studies in the History and Archaeology of Jordan 12, physical PDF p. 4 and Figs. 3–5. Original SHA-256 95ec10efa13a3b0c9881f294e8466149d52eaa44f1f0b1f0cfb5ade689282738.",
+            "title": "Qasr al-Hallabat: The Excavation, Restoration and Museum Project (2002–2013)",
+            "uri": "https://publication.doa.gov.jo/uploads/publications/15/SHAJ%20XII-35-61.pdf#page=4"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Independently locates the main castle and places the associated bathhouse several kilometres east.",
+            "id": "auth:jo-public:qasr-al-hallabat-main-palace:jo-hallabat-ancient-jordan-public.html",
+            "license": null,
+            "publisher": "Ancient Jordan",
+            "revision": "Named heritage profile, location and bathhouse sections. Original SHA-256 8bd4d2087a68cf129925d7b60a057d6cb367ee5f6085f0d11035bf20c065040f.",
+            "title": "Qasr Al-Hallabat: History, Mosaics & Architecture",
+            "uri": "https://ancientjordan.com/profile/qasr-al-hallabat/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Freezes the publicly mapped name and ordered way membership.",
+            "id": "auth:jo-public:qasr-al-hallabat-main-palace:jo-hallabat-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed OpenStreetMap way 105359770 v3. Original SHA-256 35fdc79aba5bbe0fcd6a640ffc19c75fc41d14c5ac59b1c86769628ac3b0726c.",
+            "title": "Qasr el-Hallabat named way",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/105359770/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named archaeological shape contains the representative point.",
+            "id": "auth:jo-public:qasr-al-hallabat-main-palace:jo-hallabat-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 105359770 v3, ordered node geometry. Original SHA-256 1e1366fe4b3d33c0e71500044002701d48a043ea324b17ae60c95b6467204a42.",
+            "title": "Qasr el-Hallabat mapped heritage range",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/105359770/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "ODbL 1.0 and OpenStreetMap contributor attribution.",
+            "id": "auth:jo-public:qasr-al-hallabat-main-palace:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence notice. Original SHA-256 e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://publication.doa.gov.jo/uploads/publications/25/SHAJ_10-937-966.pdf#page=2",
+        "title": "Qasr al-Hallabat Main Fort and Palace",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "jo-hallabat-excavation-mission.pdf",
+          "sha256": "b0c2025e46432ca49373b4d5d454d9f42d741d051dd3805e2960d5f17694b2ae",
+          "uri": "https://publication.doa.gov.jo/uploads/publications/25/SHAJ_10-937-966.pdf#page=2"
+        },
+        {
+          "filename": "jo-hallabat-mission-final.pdf",
+          "sha256": "95ec10efa13a3b0c9881f294e8466149d52eaa44f1f0b1f0cfb5ade689282738",
+          "uri": "https://publication.doa.gov.jo/uploads/publications/15/SHAJ%20XII-35-61.pdf#page=4"
+        },
+        {
+          "filename": "jo-hallabat-ancient-jordan-public.html",
+          "sha256": "8bd4d2087a68cf129925d7b60a057d6cb367ee5f6085f0d11035bf20c065040f",
+          "uri": "https://ancientjordan.com/profile/qasr-al-hallabat/"
+        },
+        {
+          "filename": "jo-hallabat-osm-v3.xml",
+          "sha256": "35fdc79aba5bbe0fcd6a640ffc19c75fc41d14c5ac59b1c86769628ac3b0726c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/105359770/3"
+        },
+        {
+          "filename": "jo-hallabat-osm-full.xml",
+          "sha256": "1e1366fe4b3d33c0e71500044002701d48a043ea324b17ae60c95b6467204a42",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/105359770/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Published Shyrdakbek locality reduced to a 0.005-degree grid. An independent community inventory locates the site approximately one kilometre north of Cholok-Kayyn, compatible with this reference. The grouped tentative submission puts Shyrdakbek and Mynakeldi on one coordinate line, so its coordinate was not used. No ruin or entrance footprint is inferred.",
+        "point": [
+          74.545,
+          41.245
+        ],
+        "precision": 0.005,
+        "rank": null,
+        "source_uri": "https://bikepackingkyrgyzstan.cc/uncover_forgotten_caravanserai",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The Kyrgyz national inventory physical p86 separately lists Shyrdakbek (#266 at Cholok-Kayyn) and Mynakeldi (#267 at Kosh-Dobo). The Aigine community inventory p31 locates the public fortified locality north of Cholok-Kayyn; its broad reference agrees with the comparison source. The 0.005-degree point is about 189 m from the published general point. The revised note properly rejects the single geographic row of tentative grouping 5518 for the pair and avoids an unsupported precise ruin footprint.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source review",
+        "status": "approved"
+      },
+      "scope_note": "Published Shyrdakbek locality reduced to a 0.005-degree grid. An independent community inventory locates the site approximately one kilometre north of Cholok-Kayyn, compatible with this reference. The grouped tentative submission puts Shyrdakbek and Mynakeldi on one coordinate line, so its coordinate was not used. No ruin or entrance footprint is inferred.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Kyrgyz Republic, FAOLEX archive",
+          "Aigine Cultural Research Center",
+          "Architecture and Design, Republic of Kazakhstan academic library",
+          "Bikepacking Kyrgyzstan public field catalogue"
+        ],
+        "description": "Kyrgyzstan lists Shyrdakbek as an archaeological site near Cholok-Kayyn in Ak-Talaa District. The local heritage survey and regional architecture research describe the surviving earthen fortifications. The point identifies the publicly documented settlement locality at an approximate scale.",
+        "description_zh": "吉尔吉斯斯坦将希尔达克别克列为阿克塔拉区乔洛克卡因村附近的考古遗址。地方遗产调查和建筑史研究记录了留存的夯土防御设施。代表点用于概略定位这处中世纪城堡聚落。",
+        "details": "吉尔吉斯斯坦将希尔达克别克列为阿克塔拉区乔洛克卡因村附近的考古遗址。地方遗产调查和建筑史研究记录了留存的夯土防御设施。代表点用于概略定位这处中世纪城堡聚落。",
+        "geography": {
+          "authority_id": "supplement:auth:kg-public:shyrdakbek-medieval-fortified-settlement",
+          "countries": [
+            "KG"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Lists the named medieval archaeological site at Cholok-Kayyn, separately from Mynakeldi and Cholok-Korgon.",
+            "id": "auth:kg-public:shyrdakbek-medieval-fortified-settlement:kg-shyrdakbek-gov-register.pdf",
+            "license": null,
+            "publisher": "Government of the Kyrgyz Republic, FAOLEX archive",
+            "revision": "Physical PDF p. 86, Ak-Talaa District entry 266. Original SHA-256 3d40adf17483373fe189e84ad03157d2d520bd31dcb5d037310d9ad0fca500a8.",
+            "title": "State list of historical and cultural monuments of republican importance",
+            "uri": "https://faolex.fao.org/docs/pdf/kyr161150.pdf#page=86"
+          }
+        },
+        "id": "auth:kg-public:shyrdakbek-medieval-fortified-settlement",
+        "location_precision": null,
+        "names": [
+          "Shyrdakbek Medieval Fortified Settlement",
+          "希尔达克别克中世纪城堡遗址",
+          "Shyrdakbek Fortress",
+          "Shyrdakbek Fortress Remains",
+          "Городище Шырдакбек",
+          "Шырдакбек баатырдын коргону"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          74.545,
+          41.245
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Lists the named medieval archaeological site at Cholok-Kayyn, separately from Mynakeldi and Cholok-Korgon.",
+            "id": "auth:kg-public:shyrdakbek-medieval-fortified-settlement:kg-shyrdakbek-gov-register.pdf",
+            "license": null,
+            "publisher": "Government of the Kyrgyz Republic, FAOLEX archive",
+            "revision": "Physical PDF p. 86, Ak-Talaa District entry 266. Original SHA-256 3d40adf17483373fe189e84ad03157d2d520bd31dcb5d037310d9ad0fca500a8.",
+            "title": "State list of historical and cultural monuments of republican importance",
+            "uri": "https://faolex.fao.org/docs/pdf/kyr161150.pdf#page=86"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Independently records the earthen fort locality roughly one kilometre north of Cholok-Kayyn.",
+            "id": "auth:kg-public:shyrdakbek-medieval-fortified-settlement:kg-shyrdakbek-community-aigine.pdf",
+            "license": null,
+            "publisher": "Aigine Cultural Research Center",
+            "revision": "Public community heritage survey, physical PDF p. 31. Original SHA-256 b30d5fe7c398f3e796ee3c8c03b4cfd1ef643e5e53bfee0977f58d871526740b.",
+            "title": "Sacred Sites of the Naryn Region",
+            "uri": "https://aigine.kg/images/naryn_last%20version.pdf#page=31"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes Shyrdakbek’s walls and its relation to the Ala-Buka valley near Cholok-Kayyn.",
+            "id": "auth:kg-public:shyrdakbek-medieval-fortified-settlement:kg-shyrdakbek-university-architecture.pdf",
+            "license": null,
+            "publisher": "Architecture and Design, Republic of Kazakhstan academic library",
+            "revision": "2015 issue 4 (58), physical PDF p. 18. Original SHA-256 d8a4cfe48fe16df7d5ac43f87857751d51ff97b450d7fd8ea109ae2b4f187a73.",
+            "title": "Study of the architecture of the medieval fortified settlements",
+            "uri": "https://rmebrk.kz/journals/1548/76437.pdf#page=18"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the publicly documented Shyrdakbek locality separately from the Mynakeldi settlement near Kosh-Döbö.",
+            "id": "auth:kg-public:shyrdakbek-medieval-fortified-settlement:kg-shyrdakbek-bikepark-research.html",
+            "license": null,
+            "publisher": "Bikepacking Kyrgyzstan public field catalogue",
+            "revision": "Field catalogue’s comparative map of known medieval fortified settlements. Original SHA-256 390135ccac7136b6726b98302c0a6310129dd07d2ed853fde264c4028dae9788.",
+            "title": "Shyrdakbek Settlement, Cholok-Kayyn",
+            "uri": "https://bikepackingkyrgyzstan.cc/uncover_forgotten_caravanserai"
+          }
+        ],
+        "source_uri": "https://faolex.fao.org/docs/pdf/kyr161150.pdf#page=86",
+        "title": "Shyrdakbek Medieval Fortified Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kg-shyrdakbek-gov-register.pdf",
+          "sha256": "3d40adf17483373fe189e84ad03157d2d520bd31dcb5d037310d9ad0fca500a8",
+          "uri": "https://faolex.fao.org/docs/pdf/kyr161150.pdf#page=86"
+        },
+        {
+          "filename": "kg-shyrdakbek-community-aigine.pdf",
+          "sha256": "b30d5fe7c398f3e796ee3c8c03b4cfd1ef643e5e53bfee0977f58d871526740b",
+          "uri": "https://aigine.kg/images/naryn_last%20version.pdf#page=31"
+        },
+        {
+          "filename": "kg-shyrdakbek-university-architecture.pdf",
+          "sha256": "d8a4cfe48fe16df7d5ac43f87857751d51ff97b450d7fd8ea109ae2b4f187a73",
+          "uri": "https://rmebrk.kz/journals/1548/76437.pdf#page=18"
+        },
+        {
+          "filename": "kg-shyrdakbek-bikepark-research.html",
+          "sha256": "390135ccac7136b6726b98302c0a6310129dd07d2ed853fde264c4028dae9788",
+          "uri": "https://bikepackingkyrgyzstan.cc/uncover_forgotten_caravanserai"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The museum-reserve locality coordinate in degrees and decimal minutes was converted and reduced to public area scale. This is the earlier Karatobe site, not a trench, an individual burial place, or the later Sauran archaeological site.",
+        "point": [
+          67.78,
+          43.487
+        ],
+        "precision": 0.004,
+        "rank": null,
+        "source_uri": "https://azretsultan.kz/rus/gorodishhe-karatobe-sauran-iv-v-xiii-xiv-vv/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Converted the museum-reserve coordinates from published degree and decimal minute format to 67.7804833 E, 43.4867167 N. The published coarse point is about 50 m from the source. Kazakhstan's Turkestan regional protection decree V24U0653013, item 8, gives Sauran, Mirtobe and Karatobe individual entries under the overarching archaeological complex with distinct mapped locations and periods. State and museum text distinguish early Karatobe and the late Sauran city. Verified current Q4409147 is at the late city 3275.7 m away; the land candidate represents the earlier settlement only.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source review",
+        "status": "approved"
+      },
+      "scope_note": "The museum-reserve locality coordinate in degrees and decimal minutes was converted and reduced to public area scale. This is the earlier Karatobe site, not a trench, an individual burial place, or the later Sauran archaeological site.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "A. Kh. Margulan Institute of Archaeology",
+          "Institute of Archaeology, Tatarstan Academy of Sciences",
+          "Qazaqstan academic-cultural portal, Government of Kazakhstan",
+          "Aziret Sultan National Historical and Cultural Museum-Reserve"
+        ],
+        "description": "The Aziret Sultan museum-reserve identifies Karatobe as the earlier settlement of historical Sauran. Archaeological research records several concentric lines of fortification. The approximate point represents Karatobe, about three kilometres from the separately mapped later walled city.",
+        "description_zh": "阿兹列特苏丹博物馆保护区将卡拉托别认定为历史上萨乌兰的早期聚落。考古研究记录了数道逐层环绕的防御墙。代表点概略定位卡拉托别，距较晚的萨乌兰城址约三公里。",
+        "details": "阿兹列特苏丹博物馆保护区将卡拉托别认定为历史上萨乌兰的早期聚落。考古研究记录了数道逐层环绕的防御墙。代表点概略定位卡拉托别，距较晚的萨乌兰城址约三公里。",
+        "geography": {
+          "authority_id": "supplement:auth:kz-public:karatobe-early-sauran-archaeology",
+          "countries": [
+            "KZ"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the historical early town and records the three enclosing walls.",
+            "id": "auth:kz-public:karatobe-early-sauran-archaeology:kz-karatobe-archaeology-kz.html",
+            "license": null,
+            "publisher": "A. Kh. Margulan Institute of Archaeology",
+            "revision": "Kazakh archaeology heritage inventory record 236. Original SHA-256 3fb15232dbe717d4f5f12cd4b76145617b206ec294e981873baf4b7d30db552f.",
+            "title": "Karatobe, the hillfort",
+            "uri": "https://archaeology.kz/en/heritages/236-qaratobe-qalasy"
+          }
+        },
+        "id": "auth:kz-public:karatobe-early-sauran-archaeology",
+        "location_precision": null,
+        "names": [
+          "Karatobe Early Sauran Archaeological Settlement",
+          "卡拉托别早期萨乌兰聚落遗址",
+          "Karatobe-Sauran ancient settlement",
+          "Qaratöbe historical settlement",
+          "Каратобе-Сауран",
+          "Қаратөбе-Сауран"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          67.78,
+          43.487
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the historical early town and records the three enclosing walls.",
+            "id": "auth:kz-public:karatobe-early-sauran-archaeology:kz-karatobe-archaeology-kz.html",
+            "license": null,
+            "publisher": "A. Kh. Margulan Institute of Archaeology",
+            "revision": "Kazakh archaeology heritage inventory record 236. Original SHA-256 3fb15232dbe717d4f5f12cd4b76145617b206ec294e981873baf4b7d30db552f.",
+            "title": "Karatobe, the hillfort",
+            "uri": "https://archaeology.kz/en/heritages/236-qaratobe-qalasy"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents archaeological investigations and the topographically distinct settlement identified with early Sauran.",
+            "id": "auth:kz-public:karatobe-early-sauran-archaeology:kz-karatobe-archaeological-regions.pdf",
+            "license": null,
+            "publisher": "Institute of Archaeology, Tatarstan Academy of Sciences",
+            "revision": "Golden Horde Legacy 6, physical PDF p. 345, research summary. Original SHA-256 2c189a38c3083bc4b0a38302b40cfc7948a858be580671ecfe07c7cc6f060899.",
+            "title": "Excavations in the vicinity of the Karatobe settlement in 2019",
+            "uri": "https://www.tataroved.ru/publicat/books/GH_Legacy6.pdf#page=345"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Distinguishes the earlier archaeological site about three kilometres from the later town.",
+            "id": "auth:kz-public:karatobe-early-sauran-archaeology:kz-sauran-gov-late-html.html",
+            "license": null,
+            "publisher": "Qazaqstan academic-cultural portal, Government of Kazakhstan",
+            "revision": "Named later settlement entry. Original SHA-256 a8d7a78ac7be4ec5ad4dc8b1c410ae4dc4d1785b846401a16a3784a32eb445d4.",
+            "title": "Sauran",
+            "uri": "https://oq.gov.kz/en/abai/sauran"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Publishes the named ancient settlement location and identifies a separate later walled Sauran.",
+            "id": "auth:kz-public:karatobe-early-sauran-archaeology:kz-karatobe-museum-azret.html",
+            "license": null,
+            "publisher": "Aziret Sultan National Historical and Cultural Museum-Reserve",
+            "revision": "National museum-reserve archaeological inventory, entry published 25 September 2025. Original SHA-256 b35aea8c07bd8d55bcb1f79c3bdc7353c727db8fd02a512e6ba02b7562f106a0.",
+            "title": "Karatobe-Sauran settlement",
+            "uri": "https://azretsultan.kz/rus/gorodishhe-karatobe-sauran-iv-v-xiii-xiv-vv/"
+          }
+        ],
+        "source_uri": "https://archaeology.kz/en/heritages/236-qaratobe-qalasy",
+        "title": "Karatobe Early Sauran Archaeological Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kz-karatobe-archaeology-kz.html",
+          "sha256": "3fb15232dbe717d4f5f12cd4b76145617b206ec294e981873baf4b7d30db552f",
+          "uri": "https://archaeology.kz/en/heritages/236-qaratobe-qalasy"
+        },
+        {
+          "filename": "kz-karatobe-archaeological-regions.pdf",
+          "sha256": "2c189a38c3083bc4b0a38302b40cfc7948a858be580671ecfe07c7cc6f060899",
+          "uri": "https://www.tataroved.ru/publicat/books/GH_Legacy6.pdf#page=345"
+        },
+        {
+          "filename": "kz-sauran-gov-late-html.html",
+          "sha256": "a8d7a78ac7be4ec5ad4dc8b1c410ae4dc4d1785b846401a16a3784a32eb445d4",
+          "uri": "https://oq.gov.kz/en/abai/sauran"
+        },
+        {
+          "filename": "kz-karatobe-museum-azret.html",
+          "sha256": "b35aea8c07bd8d55bcb1f79c3bdc7353c727db8fd02a512e6ba02b7562f106a0",
+          "uri": "https://azretsultan.kz/rus/gorodishhe-karatobe-sauran-iv-v-xiii-xiv-vv/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "One interior representative point in the named mapped part of the ancient city beside the river. The mapped ring is much smaller than the archaeologically documented whole site. This point is a broad public reference without a particular excavation or structure assignment.",
+        "point": [
+          51.7326,
+          47.5023
+        ],
+        "precision": 0.003,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/681413882/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Kazakhstan's archaeology institute and public state-reserve sources independently identify the Golden Horde-era settlement on the right bank. Tentative list 6569 likewise distinguishes medieval Saraychik from the modern village and describes a roughly 100-ha old city. No active row represents that tentative group or the named old settlement. Recomputed the point within versioned archaeological way 681413882 v9, whose small extent is correctly described as only part of the old locality, separate from the visitor centre and modern memorial.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source review",
+        "status": "approved"
+      },
+      "scope_note": "One interior representative point in the named mapped part of the ancient city beside the river. The mapped ring is much smaller than the archaeologically documented whole site. This point is a broad public reference without a particular excavation or structure assignment.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "A. Kh. Margulan Institute of Archaeology",
+          "Saraishyq State Historical and Cultural Museum-Reserve",
+          "Kazakhstan national tourism portal",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Kazakh archaeology institute identifies the medieval city of Saraishyq on the right bank of the Zhaiyk River and records connections with Golden Horde trade routes. The state museum-reserve lists the medieval site separately from the modern visitor centre and memorial. The point represents a mapped part of the historic city locality.",
+        "description_zh": "哈萨克斯坦考古机构将萨赖希克中世纪古城定位于扎伊克河右岸，并记录它与金帐汗国商路的联系。国立博物馆保护区将古城遗址与现代游客中心和纪念设施分别列出。代表点标示古城遗址的公开地理范围。",
+        "details": "哈萨克斯坦考古机构将萨赖希克中世纪古城定位于扎伊克河右岸，并记录它与金帐汗国商路的联系。国立博物馆保护区将古城遗址与现代游客中心和纪念设施分别列出。代表点标示古城遗址的公开地理范围。",
+        "geography": {
+          "authority_id": "supplement:auth:kz-public:saraishyq-medieval-city-archaeology",
+          "countries": [
+            "KZ"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the riverbank city and its regional trade connections.",
+            "id": "auth:kz-public:saraishyq-medieval-city-archaeology:kz-saraishyq-archaeology-kz.html",
+            "license": null,
+            "publisher": "A. Kh. Margulan Institute of Archaeology",
+            "revision": "Kazakh archaeology heritage inventory record 75. Original SHA-256 fd264939503a4705cf3d5206459be13e5b4777e6e67864e1e1e24de2372016c7.",
+            "title": "Saraichik (Saraishyk, Saraijuk), ancient settlement",
+            "uri": "https://archaeology.kz/en/heritages/75-saraishyq-saraizhuq-qalasy"
+          }
+        },
+        "id": "auth:kz-public:saraishyq-medieval-city-archaeology",
+        "location_precision": null,
+        "names": [
+          "Medieval City of Saraishyq Archaeological Site",
+          "萨赖希克中世纪古城遗址",
+          "Saray-Jük",
+          "Saraichik archaeological site",
+          "Сарайшық қалашығы",
+          "Сарайчик"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          51.7326,
+          47.5023
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the riverbank city and its regional trade connections.",
+            "id": "auth:kz-public:saraishyq-medieval-city-archaeology:kz-saraishyq-archaeology-kz.html",
+            "license": null,
+            "publisher": "A. Kh. Margulan Institute of Archaeology",
+            "revision": "Kazakh archaeology heritage inventory record 75. Original SHA-256 fd264939503a4705cf3d5206459be13e5b4777e6e67864e1e1e24de2372016c7.",
+            "title": "Saraichik (Saraishyk, Saraijuk), ancient settlement",
+            "uri": "https://archaeology.kz/en/heritages/75-saraishyq-saraizhuq-qalasy"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Lists the old city site, modern visitor centre, ethnographic museum and memorial as separate components.",
+            "id": "auth:kz-public:saraishyq-medieval-city-archaeology:kz-saraishyq-museum-about.html",
+            "license": null,
+            "publisher": "Saraishyq State Historical and Cultural Museum-Reserve",
+            "revision": "Public official museum listing of protected assets. Original SHA-256 23fc8619eb5eb0af48d7ac346f94448cbbc0c497e7e3ab69a0bf313ffa28aa70.",
+            "title": "About the Saraishyq Museum-Reserve",
+            "uri": "https://saraishyq.kz/en/about-us/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Anchors the present museum venue to its separately identified modern address.",
+            "id": "auth:kz-public:saraishyq-medieval-city-archaeology:kz-saraishyq-visit-centre-national-tourism.html",
+            "license": null,
+            "publisher": "Kazakhstan national tourism portal",
+            "revision": "Public museum and visitor address entry. Original SHA-256 6453142c8633fdc86f69810367db5ba955aa7b00c50a35a044bb784c4ed30336.",
+            "title": "State Historical and Cultural Museum-Reserve Saraishyq",
+            "uri": "https://kazakhstan.travel/en/attractions/140"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Freezes the specifically named mapped portion used for the public representative point.",
+            "id": "auth:kz-public:saraishyq-medieval-city-archaeology:kz-saraishyq-osm-v9.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed OpenStreetMap way 681413882 version 9. Original SHA-256 e035c3e5100eba8b8a621ca383d3eb533601af005ef37be2e7be64186d743df0.",
+            "title": "Named Saray-Jük archaeological way",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/681413882/9"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Names a mapped portion of the riverbank archaeological locality and yields an interior locality point.",
+            "id": "auth:kz-public:saraishyq-medieval-city-archaeology:kz-saraishyq-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 681413882 version 9, complete ordered node geometry. Original SHA-256 4d585bdf4066bbc038e1a0121f4fb59ff46efd6ba341f3ee660cb8bdcb0ac844.",
+            "title": "Mapped public area of the medieval Saray-Jük ruins",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/681413882/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "ODbL 1.0 and OpenStreetMap contributor attribution.",
+            "id": "auth:kz-public:saraishyq-medieval-city-archaeology:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence notice. Original SHA-256 e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://archaeology.kz/en/heritages/75-saraishyq-saraizhuq-qalasy",
+        "title": "Medieval City of Saraishyq Archaeological Site",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kz-saraishyq-archaeology-kz.html",
+          "sha256": "fd264939503a4705cf3d5206459be13e5b4777e6e67864e1e1e24de2372016c7",
+          "uri": "https://archaeology.kz/en/heritages/75-saraishyq-saraizhuq-qalasy"
+        },
+        {
+          "filename": "kz-saraishyq-museum-about.html",
+          "sha256": "23fc8619eb5eb0af48d7ac346f94448cbbc0c497e7e3ab69a0bf313ffa28aa70",
+          "uri": "https://saraishyq.kz/en/about-us/"
+        },
+        {
+          "filename": "kz-saraishyq-visit-centre-national-tourism.html",
+          "sha256": "6453142c8633fdc86f69810367db5ba955aa7b00c50a35a044bb784c4ed30336",
+          "uri": "https://kazakhstan.travel/en/attractions/140"
+        },
+        {
+          "filename": "kz-saraishyq-osm-v9.xml",
+          "sha256": "e035c3e5100eba8b8a621ca383d3eb533601af005ef37be2e7be64186d743df0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/681413882/9"
+        },
+        {
+          "filename": "kz-saraishyq-osm-full.xml",
+          "sha256": "4d585bdf4066bbc038e1a0121f4fb59ff46efd6ba341f3ee660cb8bdcb0ac844",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/681413882/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Project location converted from DMS and rounded to a public historical village reference at a 0.002-degree scale. It does not identify a private dwelling, an irrigation shaft or a UNESCO irrigation component.",
+        "point": [
+          57.308,
+          23.136
+        ],
+        "precision": 0.002,
+        "rank": null,
+        "source_uri": "https://www.archiam.co.uk/documentation-heritage-management-and-tourism-development-plan-al-hamra-misfat-al-abriyin/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The Ministry of Tourism project publicly gives 57°18′29.0″ E, 23°08′09.6″ N, independently converted to about 57.308056, 23.136000. The rounded point is inside the named historic village area. The peer-reviewed study describes the vernacular settlement and its irrigated terraced orchards; its inconsistent coordinates are not used. The World Heritage Aflaj property has separate named components and its active representative is about 29 km away.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source review",
+        "status": "approved"
+      },
+      "scope_note": "Project location converted from DMS and rounded to a public historical village reference at a 0.002-degree scale. It does not identify a private dwelling, an irrigation shaft or a UNESCO irrigation component.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Naima Benkari, Built Heritage",
+          "UN Tourism",
+          "ArCHIAM, University of Liverpool"
+        ],
+        "description": "An Omani Ministry of Tourism heritage project and architectural research document the historic village of Misfat Al Abriyeen, with traditional stone and earthen houses above terraced orchards fed by a falaj irrigation channel. The public representative point is at village scale.",
+        "description_zh": "阿曼旅游部门委托的遗产项目与建筑研究记录了米斯法特阿卜里因历史村落。传统石土民居与梯田果园依山而建，果园由法拉吉水渠灌溉。代表点用于定位公开的历史村落范围。",
+        "details": "阿曼旅游部门委托的遗产项目与建筑研究记录了米斯法特阿卜里因历史村落。传统石土民居与梯田果园依山而建，果园由法拉吉水渠灌溉。代表点用于定位公开的历史村落范围。",
+        "geography": {
+          "authority_id": "supplement:auth:om-public:misfat-al-abriyeen-vernacular-village",
+          "countries": [
+            "OM"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the traditional buildings, farm terraces and irrigation, and maps the old village at detail scale.",
+            "id": "auth:om-public:misfat-al-abriyeen-vernacular-village:om-misfat-built-heritage.pdf",
+            "license": null,
+            "publisher": "Naima Benkari, Built Heritage",
+            "revision": "2021, article 5:21, physical PDF pp. 9–10, Figures 4–5. Original SHA-256 edc9d84af54d205c69fc3d8b1849be3a6fa9b3ddca76566db2f8bdd81cc8019a.",
+            "title": "Community-led initiatives for the rehabilitation and management of vernacular settlements in Oman",
+            "uri": "https://built-heritage.springeropen.com/track/pdf/10.1186/s43238-021-00039-5"
+          }
+        },
+        "id": "auth:om-public:misfat-al-abriyeen-vernacular-village",
+        "location_precision": null,
+        "names": [
+          "Misfat Al Abriyeen Historic Village",
+          "米斯法特阿卜里因历史村落",
+          "Misfāt al-ʿAbriyyīn",
+          "Misfat al-Abriyin",
+          "Misfah al Abriyyin",
+          "مسفاة العبريين"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          57.308,
+          23.136
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the traditional buildings, farm terraces and irrigation, and maps the old village at detail scale.",
+            "id": "auth:om-public:misfat-al-abriyeen-vernacular-village:om-misfat-built-heritage.pdf",
+            "license": null,
+            "publisher": "Naima Benkari, Built Heritage",
+            "revision": "2021, article 5:21, physical PDF pp. 9–10, Figures 4–5. Original SHA-256 edc9d84af54d205c69fc3d8b1849be3a6fa9b3ddca76566db2f8bdd81cc8019a.",
+            "title": "Community-led initiatives for the rehabilitation and management of vernacular settlements in Oman",
+            "uri": "https://built-heritage.springeropen.com/track/pdf/10.1186/s43238-021-00039-5"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the traditional architecture and agricultural oasis of Misfat Al Abriyeen.",
+            "id": "auth:om-public:misfat-al-abriyeen-vernacular-village:om-misfat-un-tourism.html",
+            "license": null,
+            "publisher": "UN Tourism",
+            "revision": "UN Tourism named village profile. Original SHA-256 9a741893a54e21321d456c6e1babcbd4cb2089e9faf751ebe0476ec51393ccc7.",
+            "title": "Misfat Al Abriyeen, Best Tourism Villages",
+            "uri": "https://tourism-villages.unwto.org/en/villages/misfat-al-abriyeen/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Publishes the named historical village’s public heritage planning coordinate and the documented village scale.",
+            "id": "auth:om-public:misfat-al-abriyeen-vernacular-village:om-misfat-archiam.html",
+            "license": null,
+            "publisher": "ArCHIAM, University of Liverpool",
+            "revision": "Completed in 2014 for the Sultanate of Oman Ministry of Tourism, Location section. Original SHA-256 ce8838d98dd3e8607976be9dc4fcecabeb85f55c7660e1055ca95b138f467756.",
+            "title": "Misfat Al-Abriyin heritage management project",
+            "uri": "https://www.archiam.co.uk/documentation-heritage-management-and-tourism-development-plan-al-hamra-misfat-al-abriyin/"
+          }
+        ],
+        "source_uri": "https://built-heritage.springeropen.com/track/pdf/10.1186/s43238-021-00039-5",
+        "title": "Misfat Al Abriyeen Historic Village",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "om-misfat-built-heritage.pdf",
+          "sha256": "edc9d84af54d205c69fc3d8b1849be3a6fa9b3ddca76566db2f8bdd81cc8019a",
+          "uri": "https://built-heritage.springeropen.com/track/pdf/10.1186/s43238-021-00039-5"
+        },
+        {
+          "filename": "om-misfat-un-tourism.html",
+          "sha256": "9a741893a54e21321d456c6e1babcbd4cb2089e9faf751ebe0476ec51393ccc7",
+          "uri": "https://tourism-villages.unwto.org/en/villages/misfat-al-abriyeen/"
+        },
+        {
+          "filename": "om-misfat-archiam.html",
+          "sha256": "ce8838d98dd3e8607976be9dc4fcecabeb85f55c7660e1055ca95b138f467756",
+          "uri": "https://www.archiam.co.uk/documentation-heritage-management-and-tourism-development-plan-al-hamra-misfat-al-abriyin/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "EFT’s own published marker is rounded to a broad locality reference. It agrees with the separately listed surveyed mound location and does not identify an excavated context or the separately registered Kot Diji Fort.",
+        "point": [
+          68.704,
+          27.348
+        ],
+        "precision": 0.005,
+        "rank": null,
+        "source_uri": "https://heritage.eftsindh.com/site/770/khairpur/ruins-of-kot-diji",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified Sindh's public archaeological entry and protected-site list page 209, which separately enumerate Diji ki Takri mound (22) and later Kot Diji Fort (23). The EFT point and national DOAM published mound coordinate bracket the same broad locality, and the 2024 peer-reviewed Figure 3 caption independently distinguishes the mound from the hilltop fort. Used the already rounded locality-scale point without individual archaeological details.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source review",
+        "status": "approved"
+      },
+      "scope_note": "EFT’s own published marker is rounded to a broad locality reference. It agrees with the separately listed surveyed mound location and does not identify an excavated context or the separately registered Kot Diji Fort.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Directorate General of Antiquities, Government of Sindh",
+          "Government of Sindh, public safeguards report archived by World Bank",
+          "Paolo Biagi, Heritage, Ca’ Foscari University research archive",
+          "Endowment Fund Trust for Preservation of the Heritage of Sindh"
+        ],
+        "description": "The Sindh antiquities directorate identifies Diji-Ji-Takri as a prehistoric settlement mound whose excavations documented a pre-Harappan cultural sequence. The protected-site inventory separately lists the later Kot Diji Fort. The representative point refers broadly to the prehistoric locality.",
+        "description_zh": "信德省文物部门将科特迪吉的迪吉丘登记为史前聚落遗址，考古发掘发现了早于成熟哈拉帕文化的地层。受保护遗址名录将其与较晚的科特迪吉堡分别列出。代表点用于概略定位史前遗址。",
+        "details": "信德省文物部门将科特迪吉的迪吉丘登记为史前聚落遗址，考古发掘发现了早于成熟哈拉帕文化的地层。受保护遗址名录将其与较晚的科特迪吉堡分别列出。代表点用于概略定位史前遗址。",
+        "geography": {
+          "authority_id": "supplement:auth:pk-public:diji-ji-takri-archaeological-mound",
+          "countries": [
+            "PK"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the prehistoric mound, excavated settlements and pre-Harappan cultural evidence.",
+            "id": "auth:pk-public:diji-ji-takri-archaeological-mound:pk-diji-sindh-antiquities.html",
+            "license": null,
+            "publisher": "Directorate General of Antiquities, Government of Sindh",
+            "revision": "Official provincial archaeological-site entry. Original SHA-256 4f83d854a43c3c4f00dffd27f807fec3fa4d1f2714ad608ff7a276d7b776efd0.",
+            "title": "Diji ji Takri (Mound) Kotdiji, Khairpur",
+            "uri": "https://antiquities.sindhculture.gov.pk/tour/diji-ji-takri-mound-kotdiji-khairpur/"
+          }
+        },
+        "id": "auth:pk-public:diji-ji-takri-archaeological-mound",
+        "location_precision": null,
+        "names": [
+          "Diji-Ji-Takri Archaeological Mound, Kot Diji",
+          "科特迪吉史前聚落遗址",
+          "Diji-Ji-Takri Remains",
+          "Diji ki Takri",
+          "Diji-Ji-Takari",
+          "Kot Diji prehistoric settlement"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          68.704,
+          27.348
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the prehistoric mound, excavated settlements and pre-Harappan cultural evidence.",
+            "id": "auth:pk-public:diji-ji-takri-archaeological-mound:pk-diji-sindh-antiquities.html",
+            "license": null,
+            "publisher": "Directorate General of Antiquities, Government of Sindh",
+            "revision": "Official provincial archaeological-site entry. Original SHA-256 4f83d854a43c3c4f00dffd27f807fec3fa4d1f2714ad608ff7a276d7b776efd0.",
+            "title": "Diji ji Takri (Mound) Kotdiji, Khairpur",
+            "uri": "https://antiquities.sindhculture.gov.pk/tour/diji-ji-takri-mound-kotdiji-khairpur/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Lists Diji ki Takri mound and Kot Diji Fort as separate federally protected sites.",
+            "id": "auth:pk-public:diji-ji-takri-archaeological-mound:pk-diji-world-bank.pdf",
+            "license": null,
+            "publisher": "Government of Sindh, public safeguards report archived by World Bank",
+            "revision": "Physical PDF p. 209, Khairpur items 22–23. Original SHA-256 8822e1f5890882e64655cb8858d27e2d6796b3d6631cb5115f3981a2399e64f7.",
+            "title": "Sindh Enhancing Response to Reduce Stunting Project, Environmental and Social Management Framework",
+            "uri": "https://documents1.worldbank.org/curated/en/376071484725445516/pdf/SFG2871-EA-Box4028773B-PUBLIC-disclosewd-1-16-17.pdf#page=209"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Examines the prehistoric material culture and shows the mound separately, viewed from Kot Diji Fort.",
+            "id": "auth:pk-public:diji-ji-takri-archaeological-mound:pk-diji-unive.pdf",
+            "license": "CC BY 4.0",
+            "publisher": "Paolo Biagi, Heritage, Ca’ Foscari University research archive",
+            "revision": "2024, physical PDF pp. 5–7 and Fig. 4. Original SHA-256 e8061772ad6c23954b700923347b004820f7db03e4ce6b50fb457f155cf76fc0.",
+            "title": "Exploitation, Transport, and Circulation of the Rohri Hills Chert (Sindh, Pakistan) during the Indus Period",
+            "uri": "https://iris.unive.it/retrieve/999adae2-39cb-44d2-8319-54561bc05328/heritage%20PB%202024.pdf"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides a separately named archaeological mound reference point and reports its evidence for the Kot Diji cultural sequence.",
+            "id": "auth:pk-public:diji-ji-takri-archaeological-mound:pk-diji-eft.html",
+            "license": null,
+            "publisher": "Endowment Fund Trust for Preservation of the Heritage of Sindh",
+            "revision": "EFT Sindh place record 770; publisher’s point in map metadata. Original SHA-256 d31380d2626eaeaa7f61a757f9c1bffb6d3f2a91b150ca787f84ae8ac8db5f44.",
+            "title": "Ruins of Kot Diji",
+            "uri": "https://heritage.eftsindh.com/site/770/khairpur/ruins-of-kot-diji"
+          }
+        ],
+        "source_uri": "https://antiquities.sindhculture.gov.pk/tour/diji-ji-takri-mound-kotdiji-khairpur/",
+        "title": "Diji-Ji-Takri Archaeological Mound, Kot Diji",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pk-diji-sindh-antiquities.html",
+          "sha256": "4f83d854a43c3c4f00dffd27f807fec3fa4d1f2714ad608ff7a276d7b776efd0",
+          "uri": "https://antiquities.sindhculture.gov.pk/tour/diji-ji-takri-mound-kotdiji-khairpur/"
+        },
+        {
+          "filename": "pk-diji-world-bank.pdf",
+          "sha256": "8822e1f5890882e64655cb8858d27e2d6796b3d6631cb5115f3981a2399e64f7",
+          "uri": "https://documents1.worldbank.org/curated/en/376071484725445516/pdf/SFG2871-EA-Box4028773B-PUBLIC-disclosewd-1-16-17.pdf#page=209"
+        },
+        {
+          "filename": "pk-diji-unive.pdf",
+          "sha256": "e8061772ad6c23954b700923347b004820f7db03e4ce6b50fb457f155cf76fc0",
+          "uri": "https://iris.unive.it/retrieve/999adae2-39cb-44d2-8319-54561bc05328/heritage%20PB%202024.pdf"
+        },
+        {
+          "filename": "pk-diji-eft.html",
+          "sha256": "d31380d2626eaeaa7f61a757f9c1bffb6d3f2a91b150ca787f84ae8ac8db5f44",
+          "uri": "https://heritage.eftsindh.com/site/770/khairpur/ruins-of-kot-diji"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Ten independently checked places from eight source labels with low baseline coverage. Spatial references distinguish successive cities, fort and bath locations, a historic railway station precinct, and the original public museum locations."
+}

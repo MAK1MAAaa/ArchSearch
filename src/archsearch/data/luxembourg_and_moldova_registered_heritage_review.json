@@ -1,0 +1,1403 @@
+{
+  "base_count": 7554,
+  "base_ids_sha256": "13aa5ed35371d7a5187492abe6f3329a8e0e881fe4f828d3505baaa6d44c559f",
+  "base_sites_sha256": "a2ac49874fac402bf106e8e9fc0f1db03098021ef3754b8f8fc24f7b7a2c8630",
+  "cohort_version": "luxembourg-and-moldova-registered-heritage-v1",
+  "corpus_version": "global-v25",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+        "point": [
+          6.137599,
+          49.912906
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://data.geoportail.lu/mymaps?category=200&format=shape",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently matched FID 2010 and the national register p. 161 entry for the entire castle ruins, parcel 85/10. INPA locates the fortress above Blees and reports evidence suggesting earlier timber fortifications. The rounded WGS84 representative reprojects strictly within the matching national polygon.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent heritage and geography audit",
+        "status": "approved"
+      },
+      "scope_note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Verified public documentation and representative coordinates.",
+          "note": "Point-only supplement; no historical phase assigned.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Institut national pour le patrimoine architectural (Luxembourg)",
+          "Portail Open Data du Luxembourg"
+        ],
+        "description": "Medieval castle remains on the rocky ridge above the Blees. The archaeological study suggests that timber defenses preceded the stone castle.",
+        "description_zh": "布兰登堡城堡遗址位于布莱斯河谷的岩脊上。考古调查提示，这里在石堡之前可能有木构防御设施。",
+        "details": "布兰登堡城堡遗址位于布莱斯河谷的岩脊上。考古调查提示，这里在石堡之前可能有木构防御设施。",
+        "geography": {
+          "authority_id": "supplement:auth:lu-public:brandenbourg-historic-castle",
+          "countries": [
+            "LU"
+          ],
+          "note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "官方调查与维护资料描述主堡和下院，考古调查推测早期曾有木构防御设施。",
+            "id": "auth:lu-public:brandenbourg-historic-castle:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 558324454726c507bcc046b0bdcefe9a01c255f50316033eb2583d4aba3d4df8.",
+            "title": "Château de Brandenbourg · Patrimoine féodal et fortifié",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/brandenbourg.html"
+          }
+        },
+        "id": "auth:lu-public:brandenbourg-historic-castle",
+        "location_precision": null,
+        "names": [
+          "布兰登堡城堡",
+          "Château de Brandenbourg",
+          "Buerg Branebuerg"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          6.137599,
+          49.912906
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "官方调查与维护资料描述主堡和下院，考古调查推测早期曾有木构防御设施。",
+            "id": "auth:lu-public:brandenbourg-historic-castle:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 558324454726c507bcc046b0bdcefe9a01c255f50316033eb2583d4aba3d4df8.",
+            "title": "Château de Brandenbourg · Patrimoine féodal et fortifié",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/brandenbourg.html"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "官方保护名录列有Château de Brandenbourg对应的城堡及其保护范围。",
+            "id": "auth:lu-public:brandenbourg-historic-castle:source-2",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 d1b410a6cc5a17537d518dc06cb57d1d8a61a1030209ebc5714c7e2580e50b8d.",
+            "title": "Liste des immeubles et objets protégés, p. 161",
+            "uri": "https://inpa.public.lu/dam-assets/fr/publications/liste-immeubles-objets-proteges.pdf#page=161"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "说明当前数据的适用范围、CC0 与保护几何的参照用途。",
+            "id": "auth:lu-public:brandenbourg-historic-castle:source-3",
+            "license": "CC0 1.0",
+            "publisher": "Portail Open Data du Luxembourg",
+            "revision": "Frozen public record. SHA-256 ca57278f2bc892f7454fd9cb8264f91dafe98fb79bac80166c75242a4293d73e.",
+            "title": "Géométries des immeubles protégés · méthode et licence",
+            "uri": "https://data.public.lu/en/datasets/geometries-des-immeubles-proteges-par-letat-luxembourgeois/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "对应具名城堡地块的官方空间要素 ee2b3ebe056d4af295e74b4545b45b1d，取其中的代表点。",
+            "id": "auth:lu-public:brandenbourg-historic-castle:source-4",
+            "license": "CC0 1.0",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 576d7d9a80da7fdba0b4ddec3b7ba68960e8b14ba5ec03d15b3f150e45f61eaf.",
+            "title": "Protected Site Geometry: TAND-BRAN_MN-CHAT_1936",
+            "uri": "https://data.geoportail.lu/mymaps?category=200&format=shape"
+          }
+        ],
+        "source_uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/brandenbourg.html",
+        "title": "Brandenbourg Historic Castle",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lu-brandenbourg.html",
+          "sha256": "558324454726c507bcc046b0bdcefe9a01c255f50316033eb2583d4aba3d4df8",
+          "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/brandenbourg.html"
+        },
+        {
+          "filename": "lu-register.pdf",
+          "sha256": "d1b410a6cc5a17537d518dc06cb57d1d8a61a1030209ebc5714c7e2580e50b8d",
+          "uri": "https://inpa.public.lu/dam-assets/fr/publications/liste-immeubles-objets-proteges.pdf#page=161"
+        },
+        {
+          "filename": "lu-open-data.html",
+          "sha256": "ca57278f2bc892f7454fd9cb8264f91dafe98fb79bac80166c75242a4293d73e",
+          "uri": "https://data.public.lu/en/datasets/geometries-des-immeubles-proteges-par-letat-luxembourgeois/"
+        },
+        {
+          "filename": "lu-monuments.shp.zip",
+          "sha256": "576d7d9a80da7fdba0b4ddec3b7ba68960e8b14ba5ec03d15b3f150e45f61eaf",
+          "uri": "https://data.geoportail.lu/mymaps?category=200&format=shape"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+        "point": [
+          6.030298,
+          50.0543
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://data.geoportail.lu/mymaps?category=200&format=shape",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently matched FID 1794 and the older castle entry p. 17 with cadastre parcel 1/1897; the neighboring later palace, parish and chapel have separate entries. INPA explains 1944 damage and subsequent reconstruction in place. Verified CC0 polygon point after EPSG:2169 conversion.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent heritage and geography audit",
+        "status": "approved"
+      },
+      "scope_note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Verified public documentation and representative coordinates.",
+          "note": "Point-only supplement; no historical phase assigned.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Institut national pour le patrimoine architectural (Luxembourg)",
+          "Portail Open Data du Luxembourg"
+        ],
+        "description": "The castle occupies a rise above Clervaux. It was severely damaged in 1944 and subsequently rebuilt on the historic site.",
+        "description_zh": "克莱沃城堡位于镇内高地，1944 年战事中受到严重损毁，战后在历史原址重建。",
+        "details": "克莱沃城堡位于镇内高地，1944 年战事中受到严重损毁，战后在历史原址重建。",
+        "geography": {
+          "authority_id": "supplement:auth:lu-public:clervaux-historic-castle",
+          "countries": [
+            "LU"
+          ],
+          "note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "官方建筑史说明二战期间损毁的城堡在战后重建，早期形制细节仍有不确定。",
+            "id": "auth:lu-public:clervaux-historic-castle:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 2241b923e90a67ba2a9d5db87c5a3e92db650ad6ba5a2509c2ee4d3a23eef956.",
+            "title": "Château de Clervaux · Patrimoine féodal et fortifié",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/clervaux.html"
+          }
+        },
+        "id": "auth:lu-public:clervaux-historic-castle",
+        "location_precision": null,
+        "names": [
+          "克莱沃城堡",
+          "Château de Clervaux",
+          "Schlass Klierf"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          6.030298,
+          50.0543
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "官方建筑史说明二战期间损毁的城堡在战后重建，早期形制细节仍有不确定。",
+            "id": "auth:lu-public:clervaux-historic-castle:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 2241b923e90a67ba2a9d5db87c5a3e92db650ad6ba5a2509c2ee4d3a23eef956.",
+            "title": "Château de Clervaux · Patrimoine féodal et fortifié",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/clervaux.html"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "官方保护名录列有Château de Clervaux对应的城堡及其保护范围。",
+            "id": "auth:lu-public:clervaux-historic-castle:source-2",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 d1b410a6cc5a17537d518dc06cb57d1d8a61a1030209ebc5714c7e2580e50b8d.",
+            "title": "Liste des immeubles et objets protégés, p. 17",
+            "uri": "https://inpa.public.lu/dam-assets/fr/publications/liste-immeubles-objets-proteges.pdf#page=17"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "说明当前数据的适用范围、CC0 与保护几何的参照用途。",
+            "id": "auth:lu-public:clervaux-historic-castle:source-3",
+            "license": "CC0 1.0",
+            "publisher": "Portail Open Data du Luxembourg",
+            "revision": "Frozen public record. SHA-256 ca57278f2bc892f7454fd9cb8264f91dafe98fb79bac80166c75242a4293d73e.",
+            "title": "Géométries des immeubles protégés · méthode et licence",
+            "uri": "https://data.public.lu/en/datasets/geometries-des-immeubles-proteges-par-letat-luxembourgeois/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "对应具名城堡地块的官方空间要素 762226ecf2224be79939115cc88f4d80，取其中的代表点。",
+            "id": "auth:lu-public:clervaux-historic-castle:source-4",
+            "license": "CC0 1.0",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 576d7d9a80da7fdba0b4ddec3b7ba68960e8b14ba5ec03d15b3f150e45f61eaf.",
+            "title": "Protected Site Geometry: CLER-CLER_MN-CHAT_1935",
+            "uri": "https://data.geoportail.lu/mymaps?category=200&format=shape"
+          }
+        ],
+        "source_uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/clervaux.html",
+        "title": "Clervaux Historic Castle",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lu-clervaux.html",
+          "sha256": "2241b923e90a67ba2a9d5db87c5a3e92db650ad6ba5a2509c2ee4d3a23eef956",
+          "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/clervaux.html"
+        },
+        {
+          "filename": "lu-register.pdf",
+          "sha256": "d1b410a6cc5a17537d518dc06cb57d1d8a61a1030209ebc5714c7e2580e50b8d",
+          "uri": "https://inpa.public.lu/dam-assets/fr/publications/liste-immeubles-objets-proteges.pdf#page=17"
+        },
+        {
+          "filename": "lu-open-data.html",
+          "sha256": "ca57278f2bc892f7454fd9cb8264f91dafe98fb79bac80166c75242a4293d73e",
+          "uri": "https://data.public.lu/en/datasets/geometries-des-immeubles-proteges-par-letat-luxembourgeois/"
+        },
+        {
+          "filename": "lu-monuments.shp.zip",
+          "sha256": "576d7d9a80da7fdba0b4ddec3b7ba68960e8b14ba5ec03d15b3f150e45f61eaf",
+          "uri": "https://data.geoportail.lu/mymaps?category=200&format=shape"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+        "point": [
+          5.950198,
+          49.669545
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://data.geoportail.lu/mymaps?category=200&format=shape",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently checked p. 85 names the medieval castle ruins at parcel 395/3260. FID 2015 matches the national polygon and the archival coordinates. The previously indexed Goeblange-Miecher Roman villa lies 2.28 km away and has a distinct identity.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent heritage and geography audit",
+        "status": "approved"
+      },
+      "scope_note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Verified public documentation and representative coordinates.",
+          "note": "Point-only supplement; no historical phase assigned.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Institut national pour le patrimoine architectural (Luxembourg)",
+          "Portail Open Data du Luxembourg"
+        ],
+        "description": "Lowland castle at Koerich with surviving medieval masonry and documented phases of alteration and conservation.",
+        "description_zh": "克里希低地城堡保存中世纪砌筑遗存，公开保护资料记录城堡后期改造和遗迹加固。",
+        "details": "克里希低地城堡保存中世纪砌筑遗存，公开保护资料记录城堡后期改造和遗迹加固。",
+        "geography": {
+          "authority_id": "supplement:auth:lu-public:koerich-historic-castle",
+          "countries": [
+            "LU"
+          ],
+          "note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "国家遗产机构记录低地历史城堡及建筑、考古调查。附近古罗马庄园为另一地点。",
+            "id": "auth:lu-public:koerich-historic-castle:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 8b19d035e5d4e352962400003bd1f47cd7d60fdde1281470bf2b1fbb8415e2bf.",
+            "title": "Château de Koerich · Patrimoine féodal et fortifié",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/koerich.html"
+          }
+        },
+        "id": "auth:lu-public:koerich-historic-castle",
+        "location_precision": null,
+        "names": [
+          "克里希城堡",
+          "Château de Koerich",
+          "Gréiweschlass",
+          "科里希城堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          5.950198,
+          49.669545
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "国家遗产机构记录低地历史城堡及建筑、考古调查。附近古罗马庄园为另一地点。",
+            "id": "auth:lu-public:koerich-historic-castle:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 8b19d035e5d4e352962400003bd1f47cd7d60fdde1281470bf2b1fbb8415e2bf.",
+            "title": "Château de Koerich · Patrimoine féodal et fortifié",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/koerich.html"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "官方保护名录列有Château de Koerich对应的城堡及其保护范围。",
+            "id": "auth:lu-public:koerich-historic-castle:source-2",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 d1b410a6cc5a17537d518dc06cb57d1d8a61a1030209ebc5714c7e2580e50b8d.",
+            "title": "Liste des immeubles et objets protégés, p. 85",
+            "uri": "https://inpa.public.lu/dam-assets/fr/publications/liste-immeubles-objets-proteges.pdf#page=85"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "说明当前数据的适用范围、CC0 与保护几何的参照用途。",
+            "id": "auth:lu-public:koerich-historic-castle:source-3",
+            "license": "CC0 1.0",
+            "publisher": "Portail Open Data du Luxembourg",
+            "revision": "Frozen public record. SHA-256 ca57278f2bc892f7454fd9cb8264f91dafe98fb79bac80166c75242a4293d73e.",
+            "title": "Géométries des immeubles protégés · méthode et licence",
+            "uri": "https://data.public.lu/en/datasets/geometries-des-immeubles-proteges-par-letat-luxembourgeois/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "对应具名城堡地块的官方空间要素 106afd093c904acb9b10f38a2009b368，取其中的代表点。",
+            "id": "auth:lu-public:koerich-historic-castle:source-4",
+            "license": "CC0 1.0",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 576d7d9a80da7fdba0b4ddec3b7ba68960e8b14ba5ec03d15b3f150e45f61eaf.",
+            "title": "Protected Site Geometry: KOE_KOE_château_MN",
+            "uri": "https://data.geoportail.lu/mymaps?category=200&format=shape"
+          }
+        ],
+        "source_uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/koerich.html",
+        "title": "Koerich Gréiweschlass Historic Castle",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lu-koerich.html",
+          "sha256": "8b19d035e5d4e352962400003bd1f47cd7d60fdde1281470bf2b1fbb8415e2bf",
+          "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/koerich.html"
+        },
+        {
+          "filename": "lu-register.pdf",
+          "sha256": "d1b410a6cc5a17537d518dc06cb57d1d8a61a1030209ebc5714c7e2580e50b8d",
+          "uri": "https://inpa.public.lu/dam-assets/fr/publications/liste-immeubles-objets-proteges.pdf#page=85"
+        },
+        {
+          "filename": "lu-open-data.html",
+          "sha256": "ca57278f2bc892f7454fd9cb8264f91dafe98fb79bac80166c75242a4293d73e",
+          "uri": "https://data.public.lu/en/datasets/geometries-des-immeubles-proteges-par-letat-luxembourgeois/"
+        },
+        {
+          "filename": "lu-monuments.shp.zip",
+          "sha256": "576d7d9a80da7fdba0b4ddec3b7ba68960e8b14ba5ec03d15b3f150e45f61eaf",
+          "uri": "https://data.geoportail.lu/mymaps?category=200&format=shape"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+        "point": [
+          6.217002,
+          49.785658
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://data.geoportail.lu/mymaps?category=200&format=shape",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independent ZIP member, FID 1282 and sheet identity check. INPA register PDF p. 90 lists the matching castle and the 2022 protection parcels. INPA history identifies reconstructed parts of the Créhange house and other stabilized ruins. The rounded WGS84 representative reprojects inside its EPSG:2169 protection area.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent heritage and geography audit",
+        "status": "approved"
+      },
+      "scope_note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Verified public documentation and representative coordinates.",
+          "note": "Point-only supplement; no historical phase assigned.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Institut national pour le patrimoine architectural (Luxembourg)",
+          "Portail Open Data du Luxembourg"
+        ],
+        "description": "The castle ruins overlook the White Ernz. Conservation stabilized the surviving buildings, with some parts of the Créhange house reconstructed.",
+        "description_zh": "拉罗谢特城堡位于白恩茨河谷上方。现存城堡遗址经过保护加固，其中克雷昂日宅邸部分重建。",
+        "details": "拉罗谢特城堡位于白恩茨河谷上方。现存城堡遗址经过保护加固，其中克雷昂日宅邸部分重建。",
+        "geography": {
+          "authority_id": "supplement:auth:lu-public:larochette-historic-castle",
+          "countries": [
+            "LU"
+          ],
+          "note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "国家遗产机构区分克雷昂日宅邸的重建部位及其他建筑遗迹的加固保护。",
+            "id": "auth:lu-public:larochette-historic-castle:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 e823e2fee993cf02102237707fa08d9545863cd165491cba24b070a7e1fddcdc.",
+            "title": "Château de Larochette · Patrimoine féodal et fortifié",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/larochette.html"
+          }
+        },
+        "id": "auth:lu-public:larochette-historic-castle",
+        "location_precision": null,
+        "names": [
+          "拉罗谢特城堡",
+          "Château de Larochette",
+          "Burg Fels"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          6.217002,
+          49.785658
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "国家遗产机构区分克雷昂日宅邸的重建部位及其他建筑遗迹的加固保护。",
+            "id": "auth:lu-public:larochette-historic-castle:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 e823e2fee993cf02102237707fa08d9545863cd165491cba24b070a7e1fddcdc.",
+            "title": "Château de Larochette · Patrimoine féodal et fortifié",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/larochette.html"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "官方保护名录列有Château de Larochette对应的城堡及其保护范围。",
+            "id": "auth:lu-public:larochette-historic-castle:source-2",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 d1b410a6cc5a17537d518dc06cb57d1d8a61a1030209ebc5714c7e2580e50b8d.",
+            "title": "Liste des immeubles et objets protégés, p. 90",
+            "uri": "https://inpa.public.lu/dam-assets/fr/publications/liste-immeubles-objets-proteges.pdf#page=90"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "说明当前数据的适用范围、CC0 与保护几何的参照用途。",
+            "id": "auth:lu-public:larochette-historic-castle:source-3",
+            "license": "CC0 1.0",
+            "publisher": "Portail Open Data du Luxembourg",
+            "revision": "Frozen public record. SHA-256 ca57278f2bc892f7454fd9cb8264f91dafe98fb79bac80166c75242a4293d73e.",
+            "title": "Géométries des immeubles protégés · méthode et licence",
+            "uri": "https://data.public.lu/en/datasets/geometries-des-immeubles-proteges-par-letat-luxembourgeois/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "对应具名城堡地块的官方空间要素 797cd05fb3f44994a4b991bf4c2e840b，取其中的代表点。",
+            "id": "auth:lu-public:larochette-historic-castle:source-4",
+            "license": "CC0 1.0",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 576d7d9a80da7fdba0b4ddec3b7ba68960e8b14ba5ec03d15b3f150e45f61eaf.",
+            "title": "Protected Site Geometry: LARO-LARO_MN_CHAT_2022",
+            "uri": "https://data.geoportail.lu/mymaps?category=200&format=shape"
+          }
+        ],
+        "source_uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/larochette.html",
+        "title": "Larochette Historic Castle",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lu-larochette.html",
+          "sha256": "e823e2fee993cf02102237707fa08d9545863cd165491cba24b070a7e1fddcdc",
+          "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/larochette.html"
+        },
+        {
+          "filename": "lu-register.pdf",
+          "sha256": "d1b410a6cc5a17537d518dc06cb57d1d8a61a1030209ebc5714c7e2580e50b8d",
+          "uri": "https://inpa.public.lu/dam-assets/fr/publications/liste-immeubles-objets-proteges.pdf#page=90"
+        },
+        {
+          "filename": "lu-open-data.html",
+          "sha256": "ca57278f2bc892f7454fd9cb8264f91dafe98fb79bac80166c75242a4293d73e",
+          "uri": "https://data.public.lu/en/datasets/geometries-des-immeubles-proteges-par-letat-luxembourgeois/"
+        },
+        {
+          "filename": "lu-monuments.shp.zip",
+          "sha256": "576d7d9a80da7fdba0b4ddec3b7ba68960e8b14ba5ec03d15b3f150e45f61eaf",
+          "uri": "https://data.geoportail.lu/mymaps?category=200&format=shape"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+        "point": [
+          6.107816,
+          49.77046
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://data.geoportail.lu/mymaps?category=200&format=shape",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently checked the Mersch section's Pettingen Castle entry on p. 124, 26 rue du Chateau with cadastral identifiers 21/0, 20/0 and 22/453. FID 625 corresponds to the named extent and contains its reproduced WGS84 representative. INPA historical notes confirm surviving enclosure walls and northeast towers.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent heritage and geography audit",
+        "status": "approved"
+      },
+      "scope_note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Verified public documentation and representative coordinates.",
+          "note": "Point-only supplement; no historical phase assigned.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Institut national pour le patrimoine architectural (Luxembourg)",
+          "Portail Open Data du Luxembourg"
+        ],
+        "description": "The Pettingen site preserves a fortified enclosure and surviving towers. Conservation sources distinguish the extant ruins from earlier building phases.",
+        "description_zh": "佩廷根水城堡保留围合防御城垣与塔楼，遗产资料区分留存遗迹及此前多次营建。",
+        "details": "佩廷根水城堡保留围合防御城垣与塔楼，遗产资料区分留存遗迹及此前多次营建。",
+        "geography": {
+          "authority_id": "supplement:auth:lu-public:pettingen-historic-castle",
+          "countries": [
+            "LU"
+          ],
+          "note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "国家遗产机构介绍城堡遗址和保存现状，保护表定位在佩廷根城堡街。",
+            "id": "auth:lu-public:pettingen-historic-castle:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 ce79203d2081ac79bdebba24fa875f5b2843786531aeb230d762092cec3ab239.",
+            "title": "Château de Pettingen · Patrimoine féodal et fortifié",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/pettingen.html"
+          }
+        },
+        "id": "auth:lu-public:pettingen-historic-castle",
+        "location_precision": null,
+        "names": [
+          "佩廷根城堡",
+          "Château de Pettingen",
+          "Waasserbuerg Pëtten"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          6.107816,
+          49.77046
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "国家遗产机构介绍城堡遗址和保存现状，保护表定位在佩廷根城堡街。",
+            "id": "auth:lu-public:pettingen-historic-castle:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 ce79203d2081ac79bdebba24fa875f5b2843786531aeb230d762092cec3ab239.",
+            "title": "Château de Pettingen · Patrimoine féodal et fortifié",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/pettingen.html"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "官方保护名录列有Château de Pettingen对应的城堡及其保护范围。",
+            "id": "auth:lu-public:pettingen-historic-castle:source-2",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 d1b410a6cc5a17537d518dc06cb57d1d8a61a1030209ebc5714c7e2580e50b8d.",
+            "title": "Liste des immeubles et objets protégés, p. 124",
+            "uri": "https://inpa.public.lu/dam-assets/fr/publications/liste-immeubles-objets-proteges.pdf#page=124"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "说明当前数据的适用范围、CC0 与保护几何的参照用途。",
+            "id": "auth:lu-public:pettingen-historic-castle:source-3",
+            "license": "CC0 1.0",
+            "publisher": "Portail Open Data du Luxembourg",
+            "revision": "Frozen public record. SHA-256 ca57278f2bc892f7454fd9cb8264f91dafe98fb79bac80166c75242a4293d73e.",
+            "title": "Géométries des immeubles protégés · méthode et licence",
+            "uri": "https://data.public.lu/en/datasets/geometries-des-immeubles-proteges-par-letat-luxembourgeois/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "对应具名城堡地块的官方空间要素 e964e5b6c61d43a6aba1d1d6edb51c01，取其中的代表点。",
+            "id": "auth:lu-public:pettingen-historic-castle:source-4",
+            "license": "CC0 1.0",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 576d7d9a80da7fdba0b4ddec3b7ba68960e8b14ba5ec03d15b3f150e45f61eaf.",
+            "title": "Protected Site Geometry: MERS-PETT-26_CHAT_PACUNA_2023",
+            "uri": "https://data.geoportail.lu/mymaps?category=200&format=shape"
+          }
+        ],
+        "source_uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/pettingen.html",
+        "title": "Pettingen Historic Moated Castle",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lu-pettingen.html",
+          "sha256": "ce79203d2081ac79bdebba24fa875f5b2843786531aeb230d762092cec3ab239",
+          "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/pettingen.html"
+        },
+        {
+          "filename": "lu-register.pdf",
+          "sha256": "d1b410a6cc5a17537d518dc06cb57d1d8a61a1030209ebc5714c7e2580e50b8d",
+          "uri": "https://inpa.public.lu/dam-assets/fr/publications/liste-immeubles-objets-proteges.pdf#page=124"
+        },
+        {
+          "filename": "lu-open-data.html",
+          "sha256": "ca57278f2bc892f7454fd9cb8264f91dafe98fb79bac80166c75242a4293d73e",
+          "uri": "https://data.public.lu/en/datasets/geometries-des-immeubles-proteges-par-letat-luxembourgeois/"
+        },
+        {
+          "filename": "lu-monuments.shp.zip",
+          "sha256": "576d7d9a80da7fdba0b4ddec3b7ba68960e8b14ba5ec03d15b3f150e45f61eaf",
+          "uri": "https://data.geoportail.lu/mymaps?category=200&format=shape"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+        "point": [
+          5.980045,
+          49.768315
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://data.geoportail.lu/mymaps?category=200&format=shape",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently read register PDF p. 164 for Useldange Castle and its dependencies, separate from the Everlange castle-farm. The national FID 2046 point lies within the matching named enclosure, and INPA describes physical walls, keep and well. The OSM snapshot corroborates the position under its separate licence.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent heritage and geography audit",
+        "status": "approved"
+      },
+      "scope_note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Verified public documentation and representative coordinates.",
+          "note": "Point-only supplement; no historical phase assigned.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Institut national pour le patrimoine architectural (Luxembourg)",
+          "Portail Open Data du Luxembourg",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The fortified site on a low rise beside the Attert preserves medieval walls, a keep and a well. Later works adapted portions of the same site.",
+        "description_zh": "于瑟尔当日城堡位于阿特尔特河畔的低丘，保留中世纪城墙、主塔和井，后期在同址修缮及改造。",
+        "details": "于瑟尔当日城堡位于阿特尔特河畔的低丘，保留中世纪城墙、主塔和井，后期在同址修缮及改造。",
+        "geography": {
+          "authority_id": "supplement:auth:lu-public:useldange-historic-castle",
+          "countries": [
+            "LU"
+          ],
+          "note": "A representative inside the matching indicative national protection geometry (LUREF / Luxembourg TM, EPSG:2169), transformed to WGS 84. The point represents the historic castle as a whole.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "国家遗产机构记录旧城址的城墙、护城沟、方形主塔和现场调查。",
+            "id": "auth:lu-public:useldange-historic-castle:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 e762e0c22bf2ad940c179925eb053bafc5eb704c1866eb630ca8cc2e4408acf6.",
+            "title": "Château d’Useldange · Patrimoine féodal et fortifié",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/useldange.html"
+          }
+        },
+        "id": "auth:lu-public:useldange-historic-castle",
+        "location_precision": null,
+        "names": [
+          "于瑟尔当日城堡",
+          "Château d’Useldange",
+          "Buerg Useldeng",
+          "乌瑟尔当日城堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          5.980045,
+          49.768315
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "国家遗产机构记录旧城址的城墙、护城沟、方形主塔和现场调查。",
+            "id": "auth:lu-public:useldange-historic-castle:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 e762e0c22bf2ad940c179925eb053bafc5eb704c1866eb630ca8cc2e4408acf6.",
+            "title": "Château d’Useldange · Patrimoine féodal et fortifié",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/useldange.html"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "官方保护名录列有Château d’Useldange对应的城堡及其保护范围。",
+            "id": "auth:lu-public:useldange-historic-castle:source-2",
+            "license": "Public citation to published facts.",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 d1b410a6cc5a17537d518dc06cb57d1d8a61a1030209ebc5714c7e2580e50b8d.",
+            "title": "Liste des immeubles et objets protégés, p. 164",
+            "uri": "https://inpa.public.lu/dam-assets/fr/publications/liste-immeubles-objets-proteges.pdf#page=164"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "说明当前数据的适用范围、CC0 与保护几何的参照用途。",
+            "id": "auth:lu-public:useldange-historic-castle:source-3",
+            "license": "CC0 1.0",
+            "publisher": "Portail Open Data du Luxembourg",
+            "revision": "Frozen public record. SHA-256 ca57278f2bc892f7454fd9cb8264f91dafe98fb79bac80166c75242a4293d73e.",
+            "title": "Géométries des immeubles protégés · méthode et licence",
+            "uri": "https://data.public.lu/en/datasets/geometries-des-immeubles-proteges-par-letat-luxembourgeois/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "对应具名城堡地块的官方空间要素 9359bbe167db4fb2b2e24ee69cfac053，取其中的代表点。",
+            "id": "auth:lu-public:useldange-historic-castle:source-4",
+            "license": "CC0 1.0",
+            "publisher": "Institut national pour le patrimoine architectural (Luxembourg)",
+            "revision": "Frozen public record. SHA-256 576d7d9a80da7fdba0b4ddec3b7ba68960e8b14ba5ec03d15b3f150e45f61eaf.",
+            "title": "Protected Site Geometry: USE_USE_chateau_MN",
+            "uri": "https://data.geoportail.lu/mymaps?category=200&format=shape"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "馆署地块代表位置落在同时公开绘有的具名城堡范围内。",
+            "id": "auth:lu-public:useldange-historic-castle:source-5",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Frozen public record. SHA-256 6a4fcd99b280c88af710fbdc3076c4603505f9e39daa01f0ea2867bf3288a79a.",
+            "title": "Useldange named castle precinct, way 306126606 v7",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=5.9785,49.7673,5.9821,49.7693"
+          }
+        ],
+        "source_uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/useldange.html",
+        "title": "Useldange Historic Castle",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lu-useldange.html",
+          "sha256": "e762e0c22bf2ad940c179925eb053bafc5eb704c1866eb630ca8cc2e4408acf6",
+          "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/useldange.html"
+        },
+        {
+          "filename": "lu-register.pdf",
+          "sha256": "d1b410a6cc5a17537d518dc06cb57d1d8a61a1030209ebc5714c7e2580e50b8d",
+          "uri": "https://inpa.public.lu/dam-assets/fr/publications/liste-immeubles-objets-proteges.pdf#page=164"
+        },
+        {
+          "filename": "lu-open-data.html",
+          "sha256": "ca57278f2bc892f7454fd9cb8264f91dafe98fb79bac80166c75242a4293d73e",
+          "uri": "https://data.public.lu/en/datasets/geometries-des-immeubles-proteges-par-letat-luxembourgeois/"
+        },
+        {
+          "filename": "lu-monuments.shp.zip",
+          "sha256": "576d7d9a80da7fdba0b4ddec3b7ba68960e8b14ba5ec03d15b3f150e45f61eaf",
+          "uri": "https://data.geoportail.lu/mymaps?category=200&format=shape"
+        },
+        {
+          "filename": "lu-useldange-open-map.osm",
+          "sha256": "6a4fcd99b280c88af710fbdc3076c4603505f9e39daa01f0ea2867bf3288a79a",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=5.9785,49.7673,5.9821,49.7693"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative inside the specifically named archaeological footprint in the archived open map. The object is one component within the wider Old Orhei Archaeological Landscape.",
+        "point": [
+          28.971758,
+          47.301098
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/map?bbox=28.970,47.298,28.990,47.312",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the reserve's sanctuary and two citadel accounts against Fig.2 early earthwork labels 9–14 on Butuceni, separate from the medieval citadel across the Raut. OSM way 72300025 v4 is the named fortress and sanctuary area. The point is 333 m from the existing Pestera cave monastery and inside the fixed footprint.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent heritage and geography audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative inside the specifically named archaeological footprint in the archived open map. The object is one component within the wider Old Orhei Archaeological Landscape.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Verified public documentation and representative coordinates.",
+          "note": "Point-only supplement; no historical phase assigned.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Rezervația Cultural-Naturală Orheiul Vechi",
+          "Gheorghe Postică and Larisa Bakumenko-Pîrnău",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The reserve identifies a prehistoric fortification and sanctuary on the Butuceni promontory, distinct from the cave monastery and the later Old Orhei citadel.",
+        "description_zh": "布图切尼半岛的史前防御遗存和圣所由保护区分别介绍，具名古堡与圣所点位位于同一考古区域。",
+        "details": "布图切尼半岛的史前防御遗存和圣所由保护区分别介绍，具名古堡与圣所点位位于同一考古区域。",
+        "geography": {
+          "authority_id": "supplement:auth:md-public:butuceni-geto-dacian-fortress-sanctuary",
+          "countries": [
+            "MD"
+          ],
+          "note": "Representative inside the specifically named archaeological footprint in the archived open map. The object is one component within the wider Old Orhei Archaeological Landscape.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "保护区管理机构区分早期考古遗存与附近的宗教、居住和防御建筑。",
+            "id": "auth:md-public:butuceni-geto-dacian-fortress-sanctuary:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Rezervația Cultural-Naturală Orheiul Vechi",
+            "revision": "Frozen public record. SHA-256 25f2bb6d664fdc0c7352bbd04396279718b1cce9168a7e26dfd2ddfd62bf2afc.",
+            "title": "Cultural heritage · original feature in Old Orhei",
+            "uri": "https://orheiulvechi.com/en/cultural-heritage/"
+          }
+        },
+        "id": "auth:md-public:butuceni-geto-dacian-fortress-sanctuary",
+        "location_precision": null,
+        "names": [
+          "布图切尼盖托达契亚堡垒与圣所",
+          "Cetatea și sanctuarul geto-dacic de la Butuceni",
+          "布图切尼古堡与圣所"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.971758,
+          47.301098
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "保护区管理机构区分早期考古遗存与附近的宗教、居住和防御建筑。",
+            "id": "auth:md-public:butuceni-geto-dacian-fortress-sanctuary:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Rezervația Cultural-Naturală Orheiul Vechi",
+            "revision": "Frozen public record. SHA-256 25f2bb6d664fdc0c7352bbd04396279718b1cce9168a7e26dfd2ddfd62bf2afc.",
+            "title": "Cultural heritage · original feature in Old Orhei",
+            "uri": "https://orheiulvechi.com/en/cultural-heritage/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "图二将布图切尼半岛上的早期防御遗存与对岸中世纪老奥尔海古城分别编号。",
+            "id": "auth:md-public:butuceni-geto-dacian-fortress-sanctuary:source-2",
+            "license": "Public citation to published facts.",
+            "publisher": "Gheorghe Postică and Larisa Bakumenko-Pîrnău",
+            "revision": "Frozen public record. SHA-256 eef0c87297485d3893b34f768a7018db08220a95c40a5d2ce4f1b2e1cc2c6ce4.",
+            "title": "Published location plan of the Old Orhei archaeological complex, Fig. 2 (p. 183)",
+            "uri": "https://ibn.idsi.md/sites/default/files/imag_file/Povolzhskaya%20Arkheologiya.pdf#page=10"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "具名遗址结构的地图要素及完整节点纳入同一可核对快照。",
+            "id": "auth:md-public:butuceni-geto-dacian-fortress-sanctuary:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Frozen public record. SHA-256 3627aea9bb87a6ab2d5ed164265be611934ab9cc9dddf3f166344e187558fb81.",
+            "title": "Old Orhei locality snapshot, named way 72300025 v4",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=28.970,47.298,28.990,47.312"
+          }
+        ],
+        "source_uri": "https://orheiulvechi.com/en/cultural-heritage/",
+        "title": "Butuceni Geto-Dacian Fortress and Sanctuary",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "md-old-orhei-assets.html",
+          "sha256": "25f2bb6d664fdc0c7352bbd04396279718b1cce9168a7e26dfd2ddfd62bf2afc",
+          "uri": "https://orheiulvechi.com/en/cultural-heritage/"
+        },
+        {
+          "filename": "md-old-orhei-map-paper.pdf",
+          "sha256": "eef0c87297485d3893b34f768a7018db08220a95c40a5d2ce4f1b2e1cc2c6ce4",
+          "uri": "https://ibn.idsi.md/sites/default/files/imag_file/Povolzhskaya%20Arkheologiya.pdf#page=10"
+        },
+        {
+          "filename": "md-orhei-open-map.osm",
+          "sha256": "3627aea9bb87a6ab2d5ed164265be611934ab9cc9dddf3f166344e187558fb81",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=28.970,47.298,28.990,47.312"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative inside the specifically named archaeological footprint in the archived open map. The object is one component within the wider Old Orhei Archaeological Landscape.",
+        "point": [
+          28.973329,
+          47.309354
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/map?bbox=28.970,47.298,28.990,47.312",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Fig.2 location 4 is the medieval citadel. The reserve defines the medieval citadel as a separate feature. Its interpretation and the independently matched named palace footprint support the subsite role and distinguish the cave monastery and the nearby civic remains. Independently verified interior point on named palace remains OSM way 72300029 v4; the wider locality is represented by the subsite and other selected footprints are disjoint.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent heritage and geography audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative inside the specifically named archaeological footprint in the archived open map. The object is one component within the wider Old Orhei Archaeological Landscape.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Verified public documentation and representative coordinates.",
+          "note": "Point-only supplement; no historical phase assigned.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Rezervația Cultural-Naturală Orheiul Vechi",
+          "Gheorghe Postică and Larisa Bakumenko-Pîrnău",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The excavated governor’s palace lies within the medieval citadel documented at Old Orhei. Its surviving footprint represents the citadel and palace complex.",
+        "description_zh": "老奥尔海中世纪城堡内保存已发掘的总督宫遗迹。本条采用具名宫殿遗存面上的点代表城堡及宫殿考古区。",
+        "details": "老奥尔海中世纪城堡内保存已发掘的总督宫遗迹。本条采用具名宫殿遗存面上的点代表城堡及宫殿考古区。",
+        "geography": {
+          "authority_id": "supplement:auth:md-public:old-orhei-medieval-citadel",
+          "countries": [
+            "MD"
+          ],
+          "note": "Representative inside the specifically named archaeological footprint in the archived open map. The object is one component within the wider Old Orhei Archaeological Landscape.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "保护区管理机构区分早期考古遗存与附近的宗教、居住和防御建筑。",
+            "id": "auth:md-public:old-orhei-medieval-citadel:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Rezervația Cultural-Naturală Orheiul Vechi",
+            "revision": "Frozen public record. SHA-256 25f2bb6d664fdc0c7352bbd04396279718b1cce9168a7e26dfd2ddfd62bf2afc.",
+            "title": "Cultural heritage · original feature in Old Orhei",
+            "uri": "https://orheiulvechi.com/en/cultural-heritage/"
+          }
+        },
+        "id": "auth:md-public:old-orhei-medieval-citadel",
+        "location_precision": null,
+        "names": [
+          "老奥尔海中世纪城堡和总督宫遗址",
+          "Citadela medievală de la Orheiul Vechi",
+          "Palatul Pârcălabului"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.973329,
+          47.309354
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "保护区管理机构区分早期考古遗存与附近的宗教、居住和防御建筑。",
+            "id": "auth:md-public:old-orhei-medieval-citadel:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Rezervația Cultural-Naturală Orheiul Vechi",
+            "revision": "Frozen public record. SHA-256 25f2bb6d664fdc0c7352bbd04396279718b1cce9168a7e26dfd2ddfd62bf2afc.",
+            "title": "Cultural heritage · original feature in Old Orhei",
+            "uri": "https://orheiulvechi.com/en/cultural-heritage/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "图二第 4 处为中世纪城堡，区别于河湾内其他公共建筑与南岸史前防御遗存。",
+            "id": "auth:md-public:old-orhei-medieval-citadel:source-2",
+            "license": "Public citation to published facts.",
+            "publisher": "Gheorghe Postică and Larisa Bakumenko-Pîrnău",
+            "revision": "Frozen public record. SHA-256 eef0c87297485d3893b34f768a7018db08220a95c40a5d2ce4f1b2e1cc2c6ce4.",
+            "title": "Published location plan of the Old Orhei archaeological complex, Fig. 2 (p. 183)",
+            "uri": "https://ibn.idsi.md/sites/default/files/imag_file/Povolzhskaya%20Arkheologiya.pdf#page=10"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "具名遗址结构的地图要素及完整节点纳入同一可核对快照。",
+            "id": "auth:md-public:old-orhei-medieval-citadel:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Frozen public record. SHA-256 3627aea9bb87a6ab2d5ed164265be611934ab9cc9dddf3f166344e187558fb81.",
+            "title": "Old Orhei locality snapshot, named way 72300029 v4",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=28.970,47.298,28.990,47.312"
+          }
+        ],
+        "source_uri": "https://orheiulvechi.com/en/cultural-heritage/",
+        "title": "Old Orhei Medieval Citadel and Governor’s Palace",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "md-old-orhei-assets.html",
+          "sha256": "25f2bb6d664fdc0c7352bbd04396279718b1cce9168a7e26dfd2ddfd62bf2afc",
+          "uri": "https://orheiulvechi.com/en/cultural-heritage/"
+        },
+        {
+          "filename": "md-old-orhei-map-paper.pdf",
+          "sha256": "eef0c87297485d3893b34f768a7018db08220a95c40a5d2ce4f1b2e1cc2c6ce4",
+          "uri": "https://ibn.idsi.md/sites/default/files/imag_file/Povolzhskaya%20Arkheologiya.pdf#page=10"
+        },
+        {
+          "filename": "md-orhei-open-map.osm",
+          "sha256": "3627aea9bb87a6ab2d5ed164265be611934ab9cc9dddf3f166344e187558fb81",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=28.970,47.298,28.990,47.312"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative inside the specifically named archaeological footprint in the archived open map. The object is one component within the wider Old Orhei Archaeological Landscape.",
+        "point": [
+          28.987647,
+          47.308254
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/map?bbox=28.970,47.298,28.990,47.312",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independent check of the reserve's Tatar Baths account and field article PDF p. 10/printed p.183 Fig.2 location no.8 alongside the Raut. Verified the selected centre inside named OSM way 58410977 v14 and distinguished other archaeological features and the existing Pestera cave monastery 1.587 km away.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent heritage and geography audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative inside the specifically named archaeological footprint in the archived open map. The object is one component within the wider Old Orhei Archaeological Landscape.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Verified public documentation and representative coordinates.",
+          "note": "Point-only supplement; no historical phase assigned.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Rezervația Cultural-Naturală Orheiul Vechi",
+          "Gheorghe Postică and Larisa Bakumenko-Pîrnău",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Bathhouse No. 2 is the largest of the excavated medieval bathhouses described by the Old Orhei reserve, beside the Răut at Trebujeni.",
+        "description_zh": "老奥尔海保护区记载的鞑靼浴场二号遗址位于特雷布杰尼村入口附近，靠近勒乌特河。",
+        "details": "老奥尔海保护区记载的鞑靼浴场二号遗址位于特雷布杰尼村入口附近，靠近勒乌特河。",
+        "geography": {
+          "authority_id": "supplement:auth:md-public:old-orhei-tatar-bath-no-2",
+          "countries": [
+            "MD"
+          ],
+          "note": "Representative inside the specifically named archaeological footprint in the archived open map. The object is one component within the wider Old Orhei Archaeological Landscape.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "保护区管理机构区分早期考古遗存与附近的宗教、居住和防御建筑。",
+            "id": "auth:md-public:old-orhei-tatar-bath-no-2:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Rezervația Cultural-Naturală Orheiul Vechi",
+            "revision": "Frozen public record. SHA-256 25f2bb6d664fdc0c7352bbd04396279718b1cce9168a7e26dfd2ddfd62bf2afc.",
+            "title": "Cultural heritage · original feature in Old Orhei",
+            "uri": "https://orheiulvechi.com/en/cultural-heritage/"
+          }
+        },
+        "id": "auth:md-public:old-orhei-tatar-bath-no-2",
+        "location_precision": null,
+        "names": [
+          "老奥尔海鞑靼浴场二号遗址",
+          "Băile Tătărești",
+          "Baia tătărească nr. 2"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.987647,
+          47.308254
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "保护区管理机构区分早期考古遗存与附近的宗教、居住和防御建筑。",
+            "id": "auth:md-public:old-orhei-tatar-bath-no-2:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Rezervația Cultural-Naturală Orheiul Vechi",
+            "revision": "Frozen public record. SHA-256 25f2bb6d664fdc0c7352bbd04396279718b1cce9168a7e26dfd2ddfd62bf2afc.",
+            "title": "Cultural heritage · original feature in Old Orhei",
+            "uri": "https://orheiulvechi.com/en/cultural-heritage/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "图二在河岸将浴场二号单列为第 8 处，区别于同一古城的清真寺和城堡。",
+            "id": "auth:md-public:old-orhei-tatar-bath-no-2:source-2",
+            "license": "Public citation to published facts.",
+            "publisher": "Gheorghe Postică and Larisa Bakumenko-Pîrnău",
+            "revision": "Frozen public record. SHA-256 eef0c87297485d3893b34f768a7018db08220a95c40a5d2ce4f1b2e1cc2c6ce4.",
+            "title": "Published location plan of the Old Orhei archaeological complex, Fig. 2 (p. 183)",
+            "uri": "https://ibn.idsi.md/sites/default/files/imag_file/Povolzhskaya%20Arkheologiya.pdf#page=10"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "具名遗址结构的地图要素及完整节点纳入同一可核对快照。",
+            "id": "auth:md-public:old-orhei-tatar-bath-no-2:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Frozen public record. SHA-256 3627aea9bb87a6ab2d5ed164265be611934ab9cc9dddf3f166344e187558fb81.",
+            "title": "Old Orhei locality snapshot, named way 58410977 v14",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=28.970,47.298,28.990,47.312"
+          }
+        ],
+        "source_uri": "https://orheiulvechi.com/en/cultural-heritage/",
+        "title": "Old Orhei Tatar Bathhouse No. 2",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "md-old-orhei-assets.html",
+          "sha256": "25f2bb6d664fdc0c7352bbd04396279718b1cce9168a7e26dfd2ddfd62bf2afc",
+          "uri": "https://orheiulvechi.com/en/cultural-heritage/"
+        },
+        {
+          "filename": "md-old-orhei-map-paper.pdf",
+          "sha256": "eef0c87297485d3893b34f768a7018db08220a95c40a5d2ce4f1b2e1cc2c6ce4",
+          "uri": "https://ibn.idsi.md/sites/default/files/imag_file/Povolzhskaya%20Arkheologiya.pdf#page=10"
+        },
+        {
+          "filename": "md-orhei-open-map.osm",
+          "sha256": "3627aea9bb87a6ab2d5ed164265be611934ab9cc9dddf3f166344e187558fb81",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=28.970,47.298,28.990,47.312"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative inside the specifically named archaeological footprint in the archived open map. The object is one component within the wider Old Orhei Archaeological Landscape.",
+        "point": [
+          28.978805,
+          47.306705
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/map?bbox=28.970,47.298,28.990,47.312",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the Old Orhei reserve presents the two locations together, but field diagram Fig.2 identifies consecutive distinct footprints 5 and 6. The OSM way 58483673 v6 interior point represents the caravanserai for the spatially adjacent pair. Existing cave monastery is roughly 908 m away and no separate overlapping mosque record is added.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent heritage and geography audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative inside the specifically named archaeological footprint in the archived open map. The object is one component within the wider Old Orhei Archaeological Landscape.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Verified public documentation and representative coordinates.",
+          "note": "Point-only supplement; no historical phase assigned.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Rezervația Cultural-Naturală Orheiul Vechi",
+          "Gheorghe Postică and Larisa Bakumenko-Pîrnău",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The adjacent mosque and caravanserai were separately mapped by archaeological research and are presented together by the public reserve. The mapped caravanserai represents the pair.",
+        "description_zh": "保护区联合介绍老奥尔海古城相邻的清真寺和商旅驿站。本条以单独绘制的商旅驿站遗存为两处关联遗存的代表点。",
+        "details": "保护区联合介绍老奥尔海古城相邻的清真寺和商旅驿站。本条以单独绘制的商旅驿站遗存为两处关联遗存的代表点。",
+        "geography": {
+          "authority_id": "supplement:auth:md-public:old-orhei-tatar-mosque-caravanserai",
+          "countries": [
+            "MD"
+          ],
+          "note": "Representative inside the specifically named archaeological footprint in the archived open map. The object is one component within the wider Old Orhei Archaeological Landscape.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "保护区管理机构区分早期考古遗存与附近的宗教、居住和防御建筑。",
+            "id": "auth:md-public:old-orhei-tatar-mosque-caravanserai:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Rezervația Cultural-Naturală Orheiul Vechi",
+            "revision": "Frozen public record. SHA-256 25f2bb6d664fdc0c7352bbd04396279718b1cce9168a7e26dfd2ddfd62bf2afc.",
+            "title": "Cultural heritage · original feature in Old Orhei",
+            "uri": "https://orheiulvechi.com/en/cultural-heritage/"
+          }
+        },
+        "id": "auth:md-public:old-orhei-tatar-mosque-caravanserai",
+        "location_precision": null,
+        "names": [
+          "老奥尔海中世纪清真寺和商旅驿站遗址",
+          "Moscheea și Caravanseraiul",
+          "老奥尔海商队驿站"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.978805,
+          47.306705
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "保护区管理机构区分早期考古遗存与附近的宗教、居住和防御建筑。",
+            "id": "auth:md-public:old-orhei-tatar-mosque-caravanserai:source-1",
+            "license": "Public citation to published facts.",
+            "publisher": "Rezervația Cultural-Naturală Orheiul Vechi",
+            "revision": "Frozen public record. SHA-256 25f2bb6d664fdc0c7352bbd04396279718b1cce9168a7e26dfd2ddfd62bf2afc.",
+            "title": "Cultural heritage · original feature in Old Orhei",
+            "uri": "https://orheiulvechi.com/en/cultural-heritage/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "图二单列清真寺第 5 处与相邻驿站第 6 处，两处同属一个考古调查区。",
+            "id": "auth:md-public:old-orhei-tatar-mosque-caravanserai:source-2",
+            "license": "Public citation to published facts.",
+            "publisher": "Gheorghe Postică and Larisa Bakumenko-Pîrnău",
+            "revision": "Frozen public record. SHA-256 eef0c87297485d3893b34f768a7018db08220a95c40a5d2ce4f1b2e1cc2c6ce4.",
+            "title": "Published location plan of the Old Orhei archaeological complex, Fig. 2 (p. 183)",
+            "uri": "https://ibn.idsi.md/sites/default/files/imag_file/Povolzhskaya%20Arkheologiya.pdf#page=10"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "具名遗址结构的地图要素及完整节点纳入同一可核对快照。",
+            "id": "auth:md-public:old-orhei-tatar-mosque-caravanserai:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Frozen public record. SHA-256 3627aea9bb87a6ab2d5ed164265be611934ab9cc9dddf3f166344e187558fb81.",
+            "title": "Old Orhei locality snapshot, named way 58483673 v6",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=28.970,47.298,28.990,47.312"
+          }
+        ],
+        "source_uri": "https://orheiulvechi.com/en/cultural-heritage/",
+        "title": "Old Orhei Medieval Mosque and Caravanserai",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "md-old-orhei-assets.html",
+          "sha256": "25f2bb6d664fdc0c7352bbd04396279718b1cce9168a7e26dfd2ddfd62bf2afc",
+          "uri": "https://orheiulvechi.com/en/cultural-heritage/"
+        },
+        {
+          "filename": "md-old-orhei-map-paper.pdf",
+          "sha256": "eef0c87297485d3893b34f768a7018db08220a95c40a5d2ce4f1b2e1cc2c6ce4",
+          "uri": "https://ibn.idsi.md/sites/default/files/imag_file/Povolzhskaya%20Arkheologiya.pdf#page=10"
+        },
+        {
+          "filename": "md-orhei-open-map.osm",
+          "sha256": "3627aea9bb87a6ab2d5ed164265be611934ab9cc9dddf3f166344e187558fb81",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=28.970,47.298,28.990,47.312"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Ten separately verified historic places. Six Luxembourg castles derive from the public CC0 protective-site shapefile cross-checked against the national historic register. Four original Old Orhei archaeological components have separately identifiable shapes and agree with the public reserve and research map."
+}

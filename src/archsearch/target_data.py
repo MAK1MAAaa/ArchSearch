@@ -1413,6 +1413,590 @@ SPARSE_MIDWAY_PUBLIC_HISTORY = NamedPlaceCohort(
 )
 
 
+LOW_COVERAGE_ARCHAEOLOGY_AND_CIVIC_SITES = NamedPlaceCohort(
+    "low-coverage-archaeology-and-civic-sites-v1",
+    "global-v25",
+    "low_coverage_archaeology_and_civic_sites",
+    "caaac75c4020a72a2bea4a18dbaa81ee691e1c854dceea3f8e233b0590c3f921",
+    "0ead5ac160ce49f04e0a78fe3372bb93940eededeeb0ab15e3240d8207a4dccb",
+)
+
+TAIWAN_ICULTURE_LOCAL_MONUMENTS = NamedPlaceCohort(
+    "taiwan-iculture-local-monuments-v1",
+    "global-v25",
+    "taiwan_iculture_local_monuments",
+    "c2ac5b7ec9810606bde5555211de44258b3d1c739ee576ace8b3db6c8af0a9cf",
+    "9b3e1b2dd6021ab7ebde230ce09358e0317e90a2922f578265c82753cfd25f90",
+)
+
+
+CHINA_ARCHAEOLOGICAL_AND_HISTORIC_PLACES = NamedPlaceCohort(
+    "china-archaeological-and-historic-places-v1",
+    "global-v25",
+    "china_archaeological_and_historic_places",
+    "767fd8bf2b27a4ee6f8034db80900e424dc52b39e5ff2fa94f3398db53961dfb",
+    "a10504f11bf5b961796e9c5a9e672924326f132bcf70af0c3450db8da53e25e5",
+)
+
+MACAO_IMMOVABLE_HERITAGE_PUBLIC = NamedPlaceCohort(
+    "macao-immovable-heritage-public-v1",
+    "global-v25",
+    "macao_immovable_heritage_public",
+    "167d5564483728ce6f0e51fb6bd89f15629e189299f7b4af79015b8e2c60aa59",
+    "3ee9a97a6e0e2404c549ae391ba3b3713372bf8222ae746b814a5c9cd9364e09",
+)
+
+LOW_COVERAGE_HISTORIC_INVENTORIES = NamedPlaceCohort(
+    "low-coverage-historic-inventories-v1",
+    "global-v25",
+    "low_coverage_historic_inventories",
+    "f47ecb1157e4873eea36f15f7f8e77486a2b2e3562ee19f0ae080dd95e1764d1",
+    "971b0de53517487f9b062f1a6403260c7c398a974619ffd76955684d0b703f04",
+)
+
+
+CHINA_INLAND_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "china-inland-public-heritage-v1",
+    "global-v25",
+    "china_inland_public_heritage",
+    "5913d741a8b7403f3e2a5f291ae59106f97c559f85813bfd6869489da64dcdcf",
+    "c07195710e5668e8c7ec0ddfdb1886afe8a69391e2a46ede6fcab5057edef188",
+)
+
+LOW_COVERAGE_HERITAGE_ARCHAEOLOGY = NamedPlaceCohort(
+    "low-coverage-heritage-archaeology-v1",
+    "global-v25",
+    "low_coverage_heritage_archaeology",
+    "2509e92056298800143455a85b35acb628a2b2f244078d2221d31e14b3902ba0",
+    "c43e664900cb55f4803f3fd864cd4f929f33f8263665341db0a2061e072a6432",
+)
+
+
+CHINA_REGIONAL_ARCHAEOLOGICAL_AND_HISTORIC_SITES = NamedPlaceCohort(
+    "china-regional-archaeological-and-historic-sites-v1",
+    "global-v25",
+    "china_regional_archaeological_and_historic_sites",
+    "95afeb972c5b88ba845f07905b4c3f03e4da0ae7a3d62890088379b7f039295e",
+    "227c7e3732dcfeddfcc7d88028df7e8b04a27b9dd3ce707a686e079d6a7f0c3c",
+)
+
+LOW_COVERAGE_NAMED_CULTURAL_SITES = NamedPlaceCohort(
+    "low-coverage-named-cultural-sites-v1",
+    "global-v25",
+    "low_coverage_named_cultural_sites",
+    "18f41c0f3b2876221539f9501323a176b3eb5ab0e191ab2026957fb7177f70b8",
+    "9a809e2807438d5b637574fa4e89a7078471ad0352480641cc9a6676acad242a",
+)
+
+
+CHINA_ARCHAEOLOGY_PARKS_AND_HERITAGE = NamedPlaceCohort(
+    "china-archaeology-parks-and-heritage-v1",
+    "global-v25",
+    "china_archaeology_parks_and_heritage",
+    "13491ec8adaab1cd8c6b356d7d72bab0c89e9ed8e334350ea22f0bed8f5336f0",
+    "106a03c2a11cf2a7b0c60bdf15ea6047eddb4400c7ad0ee978637503d8c7c34d",
+)
+
+LOW_COVERAGE_EXCAVATED_AND_HISTORIC_PLACES = NamedPlaceCohort(
+    "low-coverage-excavated-and-historic-places-v1",
+    "global-v25",
+    "low_coverage_excavated_and_historic_places",
+    "a6b667ce74b2814f0c6c933b31692a84b755492dba1af1fbcfab0338744c5841",
+    "f838d71cdcb4f04129cb0032c79fa27aaf7fa38686abaf0eba638dc18df1eb40",
+)
+
+
+CHINA_NORTHERN_AND_REGIONAL_HERITAGE = NamedPlaceCohort(
+    "china-northern-and-regional-heritage-v1",
+    "global-v25",
+    "china_northern_and_regional_heritage",
+    "de7cef449121c0136fe9891328139614f591b66c5412f09bbda7cbad8fc765bc",
+    "e5edf7b4587796633e6d5ea14d717425cbe0dd533a0b391fd073fecd276a8583",
+)
+
+HONG_KONG_GRADED_HERITAGE_EXTENSION = NamedPlaceCohort(
+    "hong-kong-graded-heritage-extension-v1",
+    "global-v25",
+    "hong_kong_graded_heritage_extension",
+    "6ba310c8c3cc86f997550d0f7a2db66e2b63d803057127a8a2ca7a2710731fd6",
+    "7da6598aeedb3ff9edc1c5f890adc15f253ead5a6fe08af1f28f81bd737a2df9",
+)
+
+LOW_COVERAGE_PACIFIC_AND_ATLANTIC_HERITAGE = NamedPlaceCohort(
+    "low-coverage-pacific-and-atlantic-heritage-v1",
+    "global-v25",
+    "low_coverage_pacific_and_atlantic_heritage",
+    "d6548c7d73e895e4e4643ffd65cffb4cb1c8fcf2a92eefbabb419c1efa924a50",
+    "bee4ab4b0ef3ff4b03aabe51e75ca34a7c28c0309bd7b9028c37383fa0eccad3",
+)
+
+
+CHINA_PUBLIC_ARCHAEOLOGY_NORTHWEST_AND_OTHER_REGIONS = NamedPlaceCohort(
+    "china-public-archaeology-northwest-and-other-regions-v1",
+    "global-v25",
+    "china_public_archaeology_northwest_and_other_regions",
+    "d17021eb93a1c1a5c056d1eac05a6fd0bcf7fdb470a3f6ea5ad53e2fcd7f901e",
+    "4228b78738d1b8ca45963d21b727729baf06267033d4b07b8cfb2be6c341dfc6",
+)
+
+TAIWAN_LOCAL_MONUMENTS_SECOND_INTAKE = NamedPlaceCohort(
+    "taiwan-local-monuments-second-intake-v1",
+    "global-v25",
+    "taiwan_local_monuments_second_intake",
+    "e957b455fa6abfa830bc349acce04241d3dd62bff83b17a72d8ef02e457a391f",
+    "9c6940b56c5e63687da794e48dcff60870e0715c27f75d72a7810cf3cc96272a",
+)
+
+SPARSE_CULTURAL_SITES_ARCTIC_AND_REGIONAL = NamedPlaceCohort(
+    "sparse-cultural-sites-arctic-and-regional-v1",
+    "global-v25",
+    "sparse_cultural_sites_arctic_and_regional",
+    "000c5c2863ee279574122eb93ae2ce138217b02b7bb44f19f78936c7ef24bb1e",
+    "bee3ae2696aa1472216068f36a1a704012acec84e04f8a48f74e4001d632ec3c",
+)
+
+
+MACAO_IMMOVABLE_HERITAGE_SECOND_INTAKE = NamedPlaceCohort(
+    "macao-immovable-heritage-second-intake-v1",
+    "global-v25",
+    "macao_immovable_heritage_second_intake",
+    "f384366f57f052792e504158cb7986f0fb8ac1ea87c035f1b81388504c04e9a8",
+    "72c7fb565037604c004a89ee5fdc439b0c54dc92e3d5251e3446c8f0c4e41a4c",
+)
+
+PRIORITY_ISLAND_HISTORIC_SITES = NamedPlaceCohort(
+    "priority-island-historic-sites-v1",
+    "global-v25",
+    "priority_island_historic_sites",
+    "53749507ed6c6a193a415e4bea9e322fcd0225ca5a3d5a2b7c57d601de858a6e",
+    "ee861770855dace9e3471c37ceb87676830743207a848fa1a18443f402f9bf48",
+)
+
+SPARSE_HISTORIC_MONUMENTS_AND_CULTURAL_SITES = NamedPlaceCohort(
+    "sparse-historic-monuments-and-cultural-sites-v1",
+    "global-v25",
+    "sparse_historic_monuments_and_cultural_sites",
+    "291faaa76198b68b54ee807465787440a4bc32f8ec18ccd470674d592d104386",
+    "9d1acd3b91525ec11591afb8ea1b7477992c6289d9eedbff5e11fd9f644c4cad",
+)
+
+
+CHINA_REGIONAL_PROTECTED_ARCHAEOLOGY = NamedPlaceCohort(
+    "china-regional-protected-archaeology-v1",
+    "global-v25",
+    "china_regional_protected_archaeology",
+    "80b0465f45152254b10a1e82a110d3c2102c11bba0a11d8e56c919ff1c3195fb",
+    "324a39cca6c7290d904ca00679c0d0e6982545e4a58e3fd35c8b1805ed8bad8d",
+)
+
+LOW_COVERAGE_TRANSBORDER_AND_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "low-coverage-transborder-and-public-heritage-v1",
+    "global-v25",
+    "low_coverage_transborder_and_public_heritage",
+    "ae36d70fa7cc0857619c8e2afd7793049fd66adafa8f77a370273d1bcc9d89ce",
+    "9fac26ed819035a1635481eaea008bfc205e4553f17f4c6eb0102e0401b69962",
+)
+
+
+CHINA_SOUTHWEST_ANHUI_AND_HENAN_HERITAGE = NamedPlaceCohort(
+    "china-southwest-anhui-and-henan-heritage-v1",
+    "global-v25",
+    "china_southwest_anhui_and_henan_heritage",
+    "0ec2a9e9664ee7776a20aa70d18f5168ee5f676ce717c435b9b4ad29f864f050",
+    "d9ab34b5aa4c13cbdc3005fdbadf6f2fa42de6fe65550c26a259be306dcf18aa",
+)
+
+HONG_KONG_HISTORIC_TEMPLES_AND_CIVIC_BUILDINGS = NamedPlaceCohort(
+    "hong-kong-historic-temples-and-civic-buildings-v1",
+    "global-v25",
+    "hong_kong_historic_temples_and_civic_buildings",
+    "e010e10abfd399597324c44b57bc9942a45b9a8f828f80fcc067cdf7b84fdf19",
+    "dae18a3c3e496b19c0e58f8b1b3a5796c4f6b0c792569355502205545458703d",
+)
+
+LOW_COVERAGE_SOUTH_ASIAN_AND_ISLAND_ARCHAEOLOGY = NamedPlaceCohort(
+    "low-coverage-south-asian-and-island-archaeology-v1",
+    "global-v25",
+    "low_coverage_south_asian_and_island_archaeology",
+    "2cdc3ef2f1cbbe87bc75a08f653a635d0a910d7a7ec8881e63c40d6def5871ac",
+    "26d621c49c7ce4533993ba86578cc716eedb1697578a91888d2f30f4bb159273",
+)
+
+
+CHINA_PUBLIC_ARCHAEOLOGY_AND_HISTORIC_PROPERTIES = NamedPlaceCohort(
+    "china-public-archaeology-and-historic-properties-v1",
+    "global-v25",
+    "china_public_archaeology_and_historic_properties",
+    "c300c95916ee5c0d3f31a193580d676acc5f4e42ea6735d7bb6470de32322b58",
+    "a65586126db71d70d880d28734ba048383e2a2ae72e751b4acfcccf49eac0ee2",
+)
+
+TAIWAN_LOCAL_MONUMENTS_THIRD_INTAKE = NamedPlaceCohort(
+    "taiwan-local-monuments-third-intake-v1",
+    "global-v25",
+    "taiwan_local_monuments_third_intake",
+    "cec12e09c38ece351508db62cbaed0b81f5c57eeebd9374a198893cf4f55739d",
+    "56db9a0a7e18f45a5203c60d4c7b5af6966285349585cc295240ccc0f5c6e55d",
+)
+
+LOW_COVERAGE_SITE_ARCHAEOLOGY_AND_LANDMARKS = NamedPlaceCohort(
+    "low-coverage-site-archaeology-and-landmarks-v1",
+    "global-v25",
+    "low_coverage_site_archaeology_and_landmarks",
+    "9acdd08311e61f8780b323a579bda42230bbf8314d4537857ef48063c11afb97",
+    "e22207ee40e28b69261f0db213af956b08c3a9b8cc5701d8808598b1617f95fa",
+)
+
+
+TAIWAN_PUBLIC_ARCHAEOLOGICAL_PRECINCTS = NamedPlaceCohort(
+    "taiwan-public-archaeological-precincts-v1",
+    "global-v25",
+    "taiwan_public_archaeological_precincts",
+    "badc96e034e042ce0753aab9c6837eb5952652736eee14e7e9d374137aa2a72b",
+    "86bfe83764bc63ae332db09ad7c801aa0ef70544b3d5b4cdb15274bc9ead484b",
+)
+
+LOW_COVERAGE_COASTAL_AND_BUILT_HERITAGE = NamedPlaceCohort(
+    "low-coverage-coastal-and-built-heritage-v1",
+    "global-v25",
+    "low_coverage_coastal_and_built_heritage",
+    "f8735797a55260822e9567d178375f74a190be9c939157080da72ca6ffad864c",
+    "888e23790807f0d7b933becc6898081bb7467fb4a4f61fa8b3a2dc5aec42d27b",
+)
+
+
+CHINA_LOWER_YANGTZE_BOHAI_AND_CHONGQING_HERITAGE = NamedPlaceCohort(
+    "china-lower-yangtze-bohai-and-chongqing-heritage-v1",
+    "global-v25",
+    "china_lower_yangtze_bohai_and_chongqing_heritage",
+    "5d28fb764b2d1b1501180f4b4e84afccc643792ea307fb06a5d3dfb339177a8e",
+    "68f0f0944d4ece705c35e0021c40630e54a5b92e3cbb7f6545301b5ca5faa802",
+)
+
+TAITUNG_REGISTERED_HISTORIC_BUILDINGS = NamedPlaceCohort(
+    "taitung-registered-historic-buildings-v1",
+    "global-v25",
+    "taitung_registered_historic_buildings",
+    "05b0eaac7d7ee1e93fbffedc84c065ab591f995af64766c7f4f18e3645275e0c",
+    "dcec751e3a8b958729ef007943668fe91d6b11580c24d2493bd4041a8e9d7a01",
+)
+
+LOW_COVERAGE_LANDSCAPES_AND_LISTED_PREMISES = NamedPlaceCohort(
+    "low-coverage-landscapes-and-listed-premises-v1",
+    "global-v25",
+    "low_coverage_landscapes_and_listed_premises",
+    "27d7edf6302382b5976f975ab1a7afb77552a3493d85487eb91832f867d201ca",
+    "a412a3f0b185d8b2bfaa108a4c846acff88dc277a49c5202791a71abc747b4d1",
+)
+
+
+CHINA_EASTERN_AND_MIDDLE_YANGTZE_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "china-eastern-and-middle-yangtze-public-heritage-v1",
+    "global-v25",
+    "china_eastern_and_middle_yangtze_public_heritage",
+    "b5346effb63a914e8722714c45385c8d78be0cea1e98d50e7c7aa9c866c07eac",
+    "7c0689257d5147c8becf614fb43d7060d94240117af17ab1cdfccc27be915b9a",
+)
+
+LOW_COVERAGE_ISLAND_PUBLIC_HISTORY_AND_ARCHAEOLOGY = NamedPlaceCohort(
+    "low-coverage-island-public-history-and-archaeology-v1",
+    "global-v25",
+    "low_coverage_island_public_history_and_archaeology",
+    "8ef935a32aa62427470a256dcb3f350709d6a9a1c3e5e6c19c5942826cc94e5b",
+    "021d37341fcffc760124d7b833cc04bac5317238f162e9587b1fccc86c1027fa",
+)
+
+LOW_COVERAGE_AFRICAN_LEVANTINE_AND_URBAN_HERITAGE = NamedPlaceCohort(
+    "low-coverage-african-levantine-and-urban-heritage-v1",
+    "global-v25",
+    "low_coverage_african_levantine_and_urban_heritage",
+    "4b585e7e567433d7b88bfe42ac83e0f8e3fb788bf40f04bf58d0d21c4af101d8",
+    "6c0781494f6fb24222a7e93f25762955f703f2ad075e9ba514acb8321508c83a",
+)
+
+LOW_COVERAGE_AMERICAS_ARCHAEOLOGICAL_AND_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "low-coverage-americas-archaeological-and-public-heritage-v1",
+    "global-v25",
+    "low_coverage_americas_archaeological_and_public_heritage",
+    "b667708a18f9790bf5f31ef4b89429cf128d78904edf528b3496b57034837371",
+    "85c70f57d0baf8a9bccfa45af30b84c74e04ccf0b4fefaab8409820511c17676",
+)
+
+
+CHINA_REGISTERED_MAUSOLEUMS_AND_REGIONAL_SITES = NamedPlaceCohort(
+    "china-registered-mausoleums-and-regional-sites-v1",
+    "global-v25",
+    "china_registered_mausoleums_and_regional_sites",
+    "7d444bb44be28d5980759c46c3087752f6c403517b42dde2dbeccfea41e0c8f3",
+    "deadbeebd9be6ba7989ed221f3a604da87d15bc83dfb4db5d7f5bc5929f63213",
+)
+
+LOW_COVERAGE_ISLAND_AND_TOWN_HERITAGE = NamedPlaceCohort(
+    "low-coverage-island-and-town-heritage-v1",
+    "global-v25",
+    "low_coverage_island_and_town_heritage",
+    "1ccc25fe6b3e5bac58b51be49abd697ee6428c0b32048c6830ddc34a3759e10b",
+    "81309fc94f737ce034192f197de941f9c61e47f9a8c15785f4e4d4b29306bd7b",
+)
+
+LOW_COVERAGE_AFRICAN_SETTLEMENTS_AND_MONUMENTS = NamedPlaceCohort(
+    "low-coverage-african-settlements-and-monuments-v1",
+    "global-v25",
+    "low_coverage_african_settlements_and_monuments",
+    "217d319b7f0a909247e7fd17b8946b8e2e38dcc99ce5f34559a5b7528702e32f",
+    "6346c6129efaef4ba053df681c79323486c2eada03b0f03ed5cb591267c905bc",
+)
+
+LOW_COVERAGE_AFRICAN_AND_CARIBBEAN_LANDSCAPES = NamedPlaceCohort(
+    "low-coverage-african-and-caribbean-landscapes-v1",
+    "global-v25",
+    "low_coverage_african_and_caribbean_landscapes",
+    "5715f3c7956f896b1ff0082c05d34fd5dd125abbd4981a67174363a9faa1b1f7",
+    "82ef8b314edb2699911e9508a85e63548b9dec209f5d7a7f45b4a9c65cc57a7e",
+)
+
+
+CHINA_NORTHWEST_AND_HAINAN_ARCHAEOLOGICAL_HERITAGE = NamedPlaceCohort(
+    "china-northwest-and-hainan-archaeological-heritage-v1",
+    "global-v25",
+    "china_northwest_and_hainan_archaeological_heritage",
+    "9fdc06c50637685b3ed94f3ca7bcf7c825138c8f524df558dada7b2b10abbdc3",
+    "795ecc4ceb9fb484102d35db93eb40d8ccb611afde0a18f8e3c1d38bbdb3cdd9",
+)
+
+TAIWAN_ISLAND_AND_YILAN_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "taiwan-island-and-yilan-registered-heritage-v1",
+    "global-v25",
+    "taiwan_island_and_yilan_registered_heritage",
+    "ed3a1f7aa1858d1fd5c4ef1b6149e60e5cf4315e7c1998cf305204757df586d7",
+    "ac89baaf3206ba7055e6902f3a69ae0991f10048e32d429956982da1f5f1f5d7",
+)
+
+LOW_COVERAGE_AFRICAN_ASIAN_AND_AMERICAN_HERITAGE = NamedPlaceCohort(
+    "low-coverage-african-asian-and-american-heritage-v1",
+    "global-v25",
+    "low_coverage_african_asian_and_american_heritage",
+    "7fac2ca82828495ec2471481613bb21b7929cc30dd0876f6b1da2152a18f5eb4",
+    "84f459b2f59e36770ed0e1a7efe016c02b2a4555f072d7dca05f2ae85ba2a46f",
+)
+
+
+CHINA_GUANGXI_AND_FUJIAN_REGISTERED_SITES = NamedPlaceCohort(
+    "china-guangxi-and-fujian-registered-sites-v1",
+    "global-v25",
+    "china_guangxi_and_fujian_registered_sites",
+    "82d3730fa8a28f3ed3dd9c1896aeaf52185c3342cb47342fad3fcdbb9c687833",
+    "7d4a6e745f173cf46a4156a161fb3584bb588cbe14b22c2080c22be2cf08015a",
+)
+
+LOW_COVERAGE_WEST_AND_CENTRAL_AFRICAN_HERITAGE = NamedPlaceCohort(
+    "low-coverage-west-and-central-african-heritage-v1",
+    "global-v25",
+    "low_coverage_west_and_central_african_heritage",
+    "583836843d982eb70f82d97ed8970c7c27656d5c2a3b4f2592610d5cae630e77",
+    "09dbb0280f2e5cf071bc2cf9a868f7b37aaa8e59c3f647269f4bf89a583ff9ab",
+)
+
+LOW_COVERAGE_SAHEL_NILE_AND_PACIFIC_HERITAGE = NamedPlaceCohort(
+    "low-coverage-sahel-nile-and-pacific-heritage-v1",
+    "global-v25",
+    "low_coverage_sahel_nile_and_pacific_heritage",
+    "156d1481a3c38a1887d119cf6ab7f0b4682d6f0e58cf8e1180913028c582728b",
+    "4de5e84e7dd5ecefb0c12bc95aa6968f0304db8abd7ec31a93dd802eb4fa4fb4",
+)
+
+
+CHINA_NINGXIA_HAINAN_FUJIAN_JIANGXI_HERITAGE = NamedPlaceCohort(
+    "china-ningxia-hainan-fujian-jiangxi-heritage-v1",
+    "global-v25",
+    "china_ningxia_hainan_fujian_jiangxi_heritage",
+    "86a88d9c1cd85ad3bf6fa2eb393b473875c7d35518fbf520841c597d175fe788",
+    "2511c96398c89fd6ba13f1a5494264f7ea52b9a50570fed62c4cae92e3ada93c",
+)
+
+LOW_COVERAGE_AFRICAN_AND_ISLAND_HERITAGE = NamedPlaceCohort(
+    "low-coverage-african-and-island-heritage-v1",
+    "global-v25",
+    "low_coverage_african_and_island_heritage",
+    "7be5f76838a02f0f7a6979a648faa080b41f65722b2d4490591bf19fe7b54ccc",
+    "77340744a4bfea186cf44a5214ecf583fa22e3d3591e9c459bcdea893dbd4845",
+)
+
+
+CHINA_YUNNAN_REGIONAL_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "china-yunnan-regional-registered-heritage-v1",
+    "global-v25",
+    "china_yunnan_regional_registered_heritage",
+    "b9680f2ac52320aa95e74365e8f51e23df2e3fc74c78af6a68aa2dcc4c2be5f6",
+    "4400d87f4f26d946ece8d42e8ac3e2a5770feade45d34684cd09caaa7ba30aec",
+)
+
+LOW_COVERAGE_PARISHES_AND_HERITAGE_SITES = NamedPlaceCohort(
+    "low-coverage-parishes-and-heritage-sites-v1",
+    "global-v25",
+    "low_coverage_parishes_and_heritage_sites",
+    "c945cfaf5b9112834cc14bf8afcc75df983cd1c2b5698d7e9368c31927c69773",
+    "4c6ea87b81599983b2270c7a170c1f8cd9ad988fda654669ade543d39f4e888b",
+)
+
+LOW_COVERAGE_ISLAND_HISTORICAL_LOCALITIES = NamedPlaceCohort(
+    "low-coverage-island-historical-localities-v1",
+    "global-v25",
+    "low_coverage_island_historical_localities",
+    "692f1357fb06f9d6f17fc7bf1163689438188028cd04a584b9921bace5efee94",
+    "b337552e61027ebc175babc8533b017fbac98bfab3e58ffa7804404a9443a1c0",
+)
+
+
+CHINA_JILIN_QINGHAI_SHAANXI_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "china-jilin-qinghai-shaanxi-registered-heritage-v1",
+    "global-v25",
+    "china_jilin_qinghai_shaanxi_registered_heritage",
+    "50a41779b1e6e834cffd53aa8674824c7a7edc236e9788c9503100e440dad73d",
+    "2c6109137c7a50fc475f912ca1f28eb2ac83a511c4e6cc8c9c1de6dceaad57b2",
+)
+
+TAIWAN_CENTRAL_AND_SOUTHERN_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "taiwan-central-and-southern-registered-heritage-v1",
+    "global-v25",
+    "taiwan_central_and_southern_registered_heritage",
+    "39398ac2c5abf9420d59b29a8574786e827076ec035ad36f792c316818a2e21b",
+    "ff6c178eab569eecf67d02a4b9def47417bbb002089a13841723e6d002003d68",
+)
+
+COMOROS_ANGOLA_AND_BHUTAN_HISTORICAL_SITES = NamedPlaceCohort(
+    "comoros-angola-and-bhutan-historical-sites-v1",
+    "global-v25",
+    "comoros_angola_and_bhutan_historical_sites",
+    "ea9322deb3a9bd63f392fcb8edf039dbe5885d1e50489acf7c4466503ad3adde",
+    "73583ecb5e9e8c20117b4a01f88268a51bb802e9c8b3f21d080a31d72cc84f34",
+)
+
+
+CHINA_NORTHWEST_TIBETAN_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "china-northwest-tibetan-registered-heritage-v1",
+    "global-v25",
+    "china_northwest_tibetan_registered_heritage",
+    "9fbeebecf006fc07e608d0d7aa1dd5cd195cebdcf23087705b4d2e9d74a02ea8",
+    "8faf496f2851c8af1950755994f94a9b49cafcf80679695362fe35730c4669a4",
+)
+
+AFRICA_ATLANTIC_LOW_COVERAGE_HISTORICAL_SITES = NamedPlaceCohort(
+    "africa-atlantic-low-coverage-historical-sites-v1",
+    "global-v25",
+    "africa_atlantic_low_coverage_historical_sites",
+    "3f7e0d52b4e78a26e6e6a6f0654521c653fbf48e132df365b816c7d8783fb2a6",
+    "3ad9958e8e493b420454884cc8736be0e23cc281f4d8362db510d6efb6067a1e",
+)
+
+CARIBBEAN_AND_PACIFIC_LOW_COVERAGE_HISTORICAL_PLACES = NamedPlaceCohort(
+    "caribbean-and-pacific-low-coverage-historical-places-v1",
+    "global-v25",
+    "caribbean_and_pacific_low_coverage_historical_places",
+    "1b0ad02f8a71700e0b795b62bbd722883c75951490c689f25ad01ff092c009a9",
+    "a3c93bcee4fd36055decb003eca7b361af17c6f5e27e34aa0d5c3dbd565f220e",
+)
+
+
+CHINA_SOUTHWEST_ARCHAEOLOGICAL_RESEARCH_SITES = NamedPlaceCohort(
+    "china-southwest-archaeological-research-sites-v1",
+    "global-v25",
+    "china_southwest_archaeological_research_sites",
+    "93665b50a74b95d6d4211b7ae2cf535e55400dc07e7bbe961eaaec8e583dd762",
+    "121b2fd2c23993fcfdaa3f44d0675d083593dc05dc8ddd059e50be0824de620b",
+)
+
+CHINA_XINJIANG_INNER_MONGOLIA_GUIZHOU_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "china-xinjiang-inner-mongolia-guizhou-registered-heritage-v1",
+    "global-v25",
+    "china_xinjiang_inner_mongolia_guizhou_registered_heritage",
+    "4508aad3a81244dd583560b3f10e5f55e9f59e043b780a10886da34eb25f652e",
+    "6a30c054a2482fdd75912c61c8130288567f360d73d0cf1095b18b54305dc299",
+)
+
+HAINAN_PUBLIC_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "hainan-public-registered-heritage-v1",
+    "global-v25",
+    "hainan_public_registered_heritage",
+    "8c4da03d69609786f84a69068a4ef3a993357e8ccb7959543c14badf5d9b4eaf",
+    "ad2074a2e7f2b37b0e44d53716a9b65f28d4e741fef898b69764f325f44097f2",
+)
+
+HUBEI_PRE_AND_EARLY_HISTORIC_ARCHAEOLOGICAL_PLACES = NamedPlaceCohort(
+    "hubei-pre-and-early-historic-archaeological-places-v1",
+    "global-v25",
+    "hubei_pre_and_early_historic_archaeological_places",
+    "2daa071d943fbdf11ffa9c7c1caa801d6b657e7403ff29f347201ad348e5b5a2",
+    "7a00a394d3a77ba5b6872134ae638c6a48647efd126a577af12aa848ea34cf63",
+)
+
+BURUNDI_AZERBAIJAN_AND_ERITREA_HISTORICAL_HERITAGE = NamedPlaceCohort(
+    "burundi-azerbaijan-and-eritrea-historical-heritage-v1",
+    "global-v25",
+    "burundi_azerbaijan_and_eritrea_historical_heritage",
+    "fe5511b91b249b0d3d5b48a2cbf8425e18ff6d21d3d6c6564cd2bfc40dc8a419",
+    "b69de556c8177e0901ef34e1c7d7a6dd74a20f2612c4281ce35b258b3b5b5788",
+)
+
+ATLANTIC_AND_CARIBBEAN_ISLAND_REGISTERED_PLACES = NamedPlaceCohort(
+    "atlantic-and-caribbean-island-registered-places-v1",
+    "global-v25",
+    "atlantic_and_caribbean_island_registered_places",
+    "61bacdad1d0861036ef881c0599bff57fdfe004d9ec990a884ff49b392603bc2",
+    "2007556b5b6a2b1f917803bc4309b8250b0392cb575e2f3877a1174b060d228c",
+)
+
+
+LUXEMBOURG_AND_MOLDOVA_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "luxembourg-and-moldova-registered-heritage-v1",
+    "global-v25",
+    "luxembourg_and_moldova_registered_heritage",
+    "6497f14403e0bc740107005a2e5e93e206c4ff75f24cd8149eca5d205da556e1",
+    "430c97f01fccffae4e4b452cb24251a1dec2e116af7b5506c807e76aa5009257",
+)
+
+CENTRAL_ASIA_AND_OTHER_LOW_COVERAGE_HERITAGE = NamedPlaceCohort(
+    "central-asia-and-other-low-coverage-heritage-v1",
+    "global-v25",
+    "central_asia_and_other_low_coverage_heritage",
+    "4660b4462de432c52f639e064ce4860536d0d4600f10abb00946264865772c3a",
+    "2e70bdad89d034e85d70a7b4a4cbf631b8a2490a603e841b8f0313d0a289ee80",
+)
+
+PACIFIC_AND_ATLANTIC_LOW_COVERAGE_HISTORICAL_SITES = NamedPlaceCohort(
+    "pacific-and-atlantic-low-coverage-historical-sites-v1",
+    "global-v25",
+    "pacific_and_atlantic_low_coverage_historical_sites",
+    "3dbe7070e68a2d350189649118d282f086a8a5ee026cd3a1237744db00873703",
+    "81325af4a7b35d22c3522909f2fd1b610b6afccf8b59bc9c127ac97c1bde4f0f",
+)
+
+
+GIBRALTAR_PUBLIC_REGISTERED_BUILDINGS = NamedPlaceCohort(
+    "gibraltar-public-registered-buildings-v1",
+    "global-v25",
+    "gibraltar_public_registered_buildings",
+    "00d75ca7641f2b857e4275cdd93551958f96c975fd3b84a25e6674185f8001f6",
+    "9514111c8623ee12f90d64908f1e33d1f43649ca90259faea13a78cabc6a0846",
+)
+
+LOW_COVERAGE_AFRICAN_AND_SYRIAN_HISTORICAL_PLACES = NamedPlaceCohort(
+    "low-coverage-african-and-syrian-historical-places-v1",
+    "global-v25",
+    "low_coverage_african_and_syrian_historical_places",
+    "de57b38861559c95459178d2618fe5f2d70bad48e775e55b15c94a1276d86ae3",
+    "059de54c3c41605e19c34cce675f5752f8026d51f571d6891d29ac16da8bd140",
+)
+
+ATLANTIC_REGIONAL_HERITAGE_LOW_COVERAGE = NamedPlaceCohort(
+    "atlantic-regional-heritage-low-coverage-v1",
+    "global-v25",
+    "atlantic_regional_heritage_low_coverage",
+    "8686ec7db0693737689376375bb568d07fb4aea87c8218b9bb8602322da3f52c",
+    "2dfdf55ec0ea1b210f08546c8497d501b059c6ce7cf6700d465331a0311146c3",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -1552,6 +2136,76 @@ POINT_COHORTS = (
     SPARSE_MARKET_TOWNS_AND_MUSEUMS,
     SPARSE_ISLAND_CHAPEL_AND_HISTORIC_SHORE,
     SPARSE_MIDWAY_PUBLIC_HISTORY,
+    LOW_COVERAGE_ARCHAEOLOGY_AND_CIVIC_SITES,
+    TAIWAN_ICULTURE_LOCAL_MONUMENTS,
+    CHINA_ARCHAEOLOGICAL_AND_HISTORIC_PLACES,
+    MACAO_IMMOVABLE_HERITAGE_PUBLIC,
+    LOW_COVERAGE_HISTORIC_INVENTORIES,
+    CHINA_INLAND_PUBLIC_HERITAGE,
+    LOW_COVERAGE_HERITAGE_ARCHAEOLOGY,
+    CHINA_REGIONAL_ARCHAEOLOGICAL_AND_HISTORIC_SITES,
+    LOW_COVERAGE_NAMED_CULTURAL_SITES,
+    CHINA_ARCHAEOLOGY_PARKS_AND_HERITAGE,
+    LOW_COVERAGE_EXCAVATED_AND_HISTORIC_PLACES,
+    CHINA_NORTHERN_AND_REGIONAL_HERITAGE,
+    HONG_KONG_GRADED_HERITAGE_EXTENSION,
+    LOW_COVERAGE_PACIFIC_AND_ATLANTIC_HERITAGE,
+    CHINA_PUBLIC_ARCHAEOLOGY_NORTHWEST_AND_OTHER_REGIONS,
+    TAIWAN_LOCAL_MONUMENTS_SECOND_INTAKE,
+    SPARSE_CULTURAL_SITES_ARCTIC_AND_REGIONAL,
+    MACAO_IMMOVABLE_HERITAGE_SECOND_INTAKE,
+    PRIORITY_ISLAND_HISTORIC_SITES,
+    SPARSE_HISTORIC_MONUMENTS_AND_CULTURAL_SITES,
+    CHINA_REGIONAL_PROTECTED_ARCHAEOLOGY,
+    LOW_COVERAGE_TRANSBORDER_AND_PUBLIC_HERITAGE,
+    CHINA_SOUTHWEST_ANHUI_AND_HENAN_HERITAGE,
+    HONG_KONG_HISTORIC_TEMPLES_AND_CIVIC_BUILDINGS,
+    LOW_COVERAGE_SOUTH_ASIAN_AND_ISLAND_ARCHAEOLOGY,
+    CHINA_PUBLIC_ARCHAEOLOGY_AND_HISTORIC_PROPERTIES,
+    TAIWAN_LOCAL_MONUMENTS_THIRD_INTAKE,
+    LOW_COVERAGE_SITE_ARCHAEOLOGY_AND_LANDMARKS,
+    TAIWAN_PUBLIC_ARCHAEOLOGICAL_PRECINCTS,
+    LOW_COVERAGE_COASTAL_AND_BUILT_HERITAGE,
+    CHINA_LOWER_YANGTZE_BOHAI_AND_CHONGQING_HERITAGE,
+    TAITUNG_REGISTERED_HISTORIC_BUILDINGS,
+    LOW_COVERAGE_LANDSCAPES_AND_LISTED_PREMISES,
+    CHINA_EASTERN_AND_MIDDLE_YANGTZE_PUBLIC_HERITAGE,
+    LOW_COVERAGE_ISLAND_PUBLIC_HISTORY_AND_ARCHAEOLOGY,
+    LOW_COVERAGE_AFRICAN_LEVANTINE_AND_URBAN_HERITAGE,
+    LOW_COVERAGE_AMERICAS_ARCHAEOLOGICAL_AND_PUBLIC_HERITAGE,
+    CHINA_REGISTERED_MAUSOLEUMS_AND_REGIONAL_SITES,
+    LOW_COVERAGE_ISLAND_AND_TOWN_HERITAGE,
+    LOW_COVERAGE_AFRICAN_SETTLEMENTS_AND_MONUMENTS,
+    LOW_COVERAGE_AFRICAN_AND_CARIBBEAN_LANDSCAPES,
+    CHINA_NORTHWEST_AND_HAINAN_ARCHAEOLOGICAL_HERITAGE,
+    TAIWAN_ISLAND_AND_YILAN_REGISTERED_HERITAGE,
+    LOW_COVERAGE_AFRICAN_ASIAN_AND_AMERICAN_HERITAGE,
+    CHINA_GUANGXI_AND_FUJIAN_REGISTERED_SITES,
+    LOW_COVERAGE_WEST_AND_CENTRAL_AFRICAN_HERITAGE,
+    LOW_COVERAGE_SAHEL_NILE_AND_PACIFIC_HERITAGE,
+    CHINA_NINGXIA_HAINAN_FUJIAN_JIANGXI_HERITAGE,
+    LOW_COVERAGE_AFRICAN_AND_ISLAND_HERITAGE,
+    CHINA_YUNNAN_REGIONAL_REGISTERED_HERITAGE,
+    LOW_COVERAGE_PARISHES_AND_HERITAGE_SITES,
+    LOW_COVERAGE_ISLAND_HISTORICAL_LOCALITIES,
+    CHINA_JILIN_QINGHAI_SHAANXI_REGISTERED_HERITAGE,
+    TAIWAN_CENTRAL_AND_SOUTHERN_REGISTERED_HERITAGE,
+    COMOROS_ANGOLA_AND_BHUTAN_HISTORICAL_SITES,
+    CHINA_NORTHWEST_TIBETAN_REGISTERED_HERITAGE,
+    AFRICA_ATLANTIC_LOW_COVERAGE_HISTORICAL_SITES,
+    CARIBBEAN_AND_PACIFIC_LOW_COVERAGE_HISTORICAL_PLACES,
+    CHINA_SOUTHWEST_ARCHAEOLOGICAL_RESEARCH_SITES,
+    CHINA_XINJIANG_INNER_MONGOLIA_GUIZHOU_REGISTERED_HERITAGE,
+    HAINAN_PUBLIC_REGISTERED_HERITAGE,
+    HUBEI_PRE_AND_EARLY_HISTORIC_ARCHAEOLOGICAL_PLACES,
+    BURUNDI_AZERBAIJAN_AND_ERITREA_HISTORICAL_HERITAGE,
+    ATLANTIC_AND_CARIBBEAN_ISLAND_REGISTERED_PLACES,
+    LUXEMBOURG_AND_MOLDOVA_REGISTERED_HERITAGE,
+    CENTRAL_ASIA_AND_OTHER_LOW_COVERAGE_HERITAGE,
+    PACIFIC_AND_ATLANTIC_LOW_COVERAGE_HISTORICAL_SITES,
+    GIBRALTAR_PUBLIC_REGISTERED_BUILDINGS,
+    LOW_COVERAGE_AFRICAN_AND_SYRIAN_HISTORICAL_PLACES,
+    ATLANTIC_REGIONAL_HERITAGE_LOW_COVERAGE,
 )
 
 

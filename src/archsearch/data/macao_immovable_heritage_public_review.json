@@ -1,0 +1,1421 @@
+{
+  "base_count": 6494,
+  "base_ids_sha256": "7d0135733adbd65c6b43f4d60f6fbe297e414c655fdb568d5bcd76e9251934fe",
+  "base_sites_sha256": "72d79d112db0e6228ad20538080f80b84de9ff490adee7bfbd3ed0857256dcff",
+  "cohort_version": "macao-immovable-heritage-public-v1",
+  "corpus_version": "global-v25",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the geometry of the individually registered building.",
+        "point": [
+          113.5509485,
+          22.1187814
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/782437207/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read each regulatory property record and bilingual summary, recomputed each frozen file checksum, verified fixed OSM way and matching full-response vertex sequence, recalculated an interior intersection test, and checked aliases, public scopes and distance to existing corpus and registered UNESCO location references. 路环船人街三圣宫 MC005 是供奉金花、观音及华光的小庙。九澳圣母马路三圣庙 MC008 的官方编号、地址和洪圣/谭公/关帝信仰均不同，不混用。点位在名为三圣宫的开放地图庙宇几何内。",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the geometry of the individually registered building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geography and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "澳门特别行政区政府文化局",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The small temple on Rua dos Navegantes in Coloane honours Kam Fa, Kun Iam and Va Kuong.",
+        "description_zh": "路环船人街的三圣宫供奉金花、观音和华光三位神祇。",
+        "details": "澳门文化局被评定不动产登记编号 MC005。代表位置依据公开地图的同名要素核对。",
+        "geography": {
+          "authority_id": "supplement:auth:mo-public:immovable-mc005",
+          "countries": [
+            "MO"
+          ],
+          "note": "Modern source locality recorded in Macao SAR immovable property record MC005.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MC005，名称为三聖宮，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MC005",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MC005, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MC005",
+            "uri": "https://www.culturalheritage.mo/detail/100017"
+          }
+        },
+        "id": "auth:mo-public:immovable-mc005",
+        "location_precision": null,
+        "names": [
+          "路环船人街三圣宫",
+          "三聖宮"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.5509485,
+          22.1187814
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MC005，名称为三聖宮，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MC005",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MC005, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MC005",
+            "uri": "https://www.culturalheritage.mo/detail/100017"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named geometry corresponds to the individual registered place.",
+            "id": "macao-open-geometry:MC005",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed way and version 782437207/3",
+            "title": "OpenStreetMap fixed named feature for MC005",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/782437207/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Source node coordinates locate the reviewed representative point within the recorded feature.",
+            "id": "macao-open-geometry-vertices:MC005",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-12-07 vertex snapshot, checked against the fixed way",
+            "title": "OpenStreetMap vertex response for MC005",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/782437207/full"
+          }
+        ],
+        "source_uri": "https://www.culturalheritage.mo/detail/100017",
+        "title": "Sam Seng Temple on Rua dos Navegantes, Coloane",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "macao-register-mc005.html",
+          "sha256": "2bb049277795a028597b2a7373c9bcf6f0c4c6d3d7c73dfcdb2e5e098dc46c66",
+          "uri": "https://www.culturalheritage.mo/detail/100017"
+        },
+        {
+          "filename": "mo-way-782437207-v3.osm",
+          "sha256": "9b8776543f0892f60c381452af99c11ad3d56f147a232106af88fe6d97d0f813",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/782437207/3"
+        },
+        {
+          "filename": "mo-way-782437207-nodes.osm",
+          "sha256": "7896fd5c8789bcd1b4ccbe15f098f39c517ba4262702644a1231f59167e4cc3b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/782437207/full"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the named former fort footprint.",
+        "point": [
+          113.5556129,
+          22.203411
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/936393649/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read each regulatory property record and bilingual summary, recomputed each frozen file checksum, verified fixed OSM way and matching full-response vertex sequence, recalculated an interior intersection test, and checked aliases, public scopes and distance to existing corpus and registered UNESCO location references. 文化局原件明确为马交石山顶的独立炮台，火药库及小水池由原文直接支持；望厦只作历史关联。原点在开源同名炮台轮廓内部。",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the named former fort footprint.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geography and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "澳门特别行政区政府文化局",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The hilltop fort was built to support the nearby Mong-Há defensive position. The register documents its ammunition store and small cistern.",
+        "description_zh": "马交石山顶的炮台原为支援邻近望厦炮台的防御而建。登记资料记载了火药库和小水池等设施。",
+        "details": "澳门文化局被评定不动产登记编号 MM014。代表位置依据公开地图的同名要素核对。",
+        "geography": {
+          "authority_id": "supplement:auth:mo-public:immovable-mm014",
+          "countries": [
+            "MO"
+          ],
+          "note": "Modern source locality recorded in Macao SAR immovable property record MM014.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM014，名称为馬交石炮台，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM014",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM014, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM014",
+            "uri": "https://www.culturalheritage.mo/detail/99979"
+          }
+        },
+        "id": "auth:mo-public:immovable-mm014",
+        "location_precision": null,
+        "names": [
+          "马交石炮台",
+          "馬交石炮台",
+          "Fortaleza de D. Maria II"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.5556129,
+          22.203411
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM014，名称为馬交石炮台，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM014",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM014, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM014",
+            "uri": "https://www.culturalheritage.mo/detail/99979"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named geometry corresponds to the individual registered place.",
+            "id": "macao-open-geometry:MM014",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed way and version 936393649/3",
+            "title": "OpenStreetMap fixed named feature for MM014",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/936393649/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Source node coordinates locate the reviewed representative point within the recorded feature.",
+            "id": "macao-open-geometry-vertices:MM014",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-12-07 vertex snapshot, checked against the fixed way",
+            "title": "OpenStreetMap vertex response for MM014",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/936393649/full"
+          }
+        ],
+        "source_uri": "https://www.culturalheritage.mo/detail/99979",
+        "title": "Fortaleza de D. Maria II, Macao",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "macao-register-mm014.html",
+          "sha256": "e12d061034b41702d64b4c0b86cf585dbba8687dc51db1a6f00b3dc42f84fdb0",
+          "uri": "https://www.culturalheritage.mo/detail/99979"
+        },
+        {
+          "filename": "mo-way-936393649-v3.osm",
+          "sha256": "debb3343f862647ea1492594cd395a6570e2286b3d55654e4c92a32af9d3a0a0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/936393649/3"
+        },
+        {
+          "filename": "mo-way-936393649-nodes.osm",
+          "sha256": "eaf9d15207551d1c007e5605c33224ce0d8b82538dd50835fdf07ac8219179e1",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/936393649/full"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the geometry of the individually registered building.",
+        "point": [
+          113.5379617,
+          22.1967269
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/395117862/10",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read each regulatory property record and bilingual summary, recomputed each frozen file checksum, verified fixed OSM way and matching full-response vertex sequence, recalculated an interior intersection test, and checked aliases, public scopes and distance to existing corpus and registered UNESCO location references. 使用康真君庙/康公庙同一登记身份。官方图文中庭院及陶饰与双语摘要一致，点位在十月初五日街的同名庙宇。",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the geometry of the individually registered building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geography and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "澳门特别行政区政府文化局",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The temple at Largo do Pagode do Bazar has halls linked by a courtyard and eaves decorated with coloured terracotta reliefs.",
+        "description_zh": "康真君庙位于康公庙前地，通过庭院连接各殿，檐壁有彩色陶饰。",
+        "details": "澳门文化局被评定不动产登记编号 MM021。代表位置依据公开地图的同名要素核对。",
+        "geography": {
+          "authority_id": "supplement:auth:mo-public:immovable-mm021",
+          "countries": [
+            "MO"
+          ],
+          "note": "Modern source locality recorded in Macao SAR immovable property record MM021.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM021，名称为康真君廟（康公廟），并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM021",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM021, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM021",
+            "uri": "https://www.culturalheritage.mo/detail/99938"
+          }
+        },
+        "id": "auth:mo-public:immovable-mm021",
+        "location_precision": null,
+        "names": [
+          "康真君庙（康公庙）",
+          "康真君廟（康公廟）",
+          "Templo de Hong Chan Kuan"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.5379617,
+          22.1967269
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM021，名称为康真君廟（康公廟），并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM021",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM021, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM021",
+            "uri": "https://www.culturalheritage.mo/detail/99938"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named geometry corresponds to the individual registered place.",
+            "id": "macao-open-geometry:MM021",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed way and version 395117862/10",
+            "title": "OpenStreetMap fixed named feature for MM021",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/395117862/10"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Source node coordinates locate the reviewed representative point within the recorded feature.",
+            "id": "macao-open-geometry-vertices:MM021",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-12-07 vertex snapshot, checked against the fixed way",
+            "title": "OpenStreetMap vertex response for MM021",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/395117862/full"
+          }
+        ],
+        "source_uri": "https://www.culturalheritage.mo/detail/99938",
+        "title": "Hong Chan Kuan Temple, Macao",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "macao-register-mm021.html",
+          "sha256": "e1d3e2109f7c122967dfc18a86230aa4821912e6f92b68329889dcb885e23a36",
+          "uri": "https://www.culturalheritage.mo/detail/99938"
+        },
+        {
+          "filename": "mo-way-395117862-v10.osm",
+          "sha256": "c282b6528554cf25d9bed6bf33db560b02c6f3e9fad745b33729a3eed2c58b67",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/395117862/10"
+        },
+        {
+          "filename": "mo-way-395117862-nodes.osm",
+          "sha256": "0f2df562c5039b5392220c3c40cb6f03c31b6dc219dd4605584dcf5ba9cac669",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/395117862/full"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the geometry of the individually registered building.",
+        "point": [
+          113.5423474,
+          22.1954991
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/693561337/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read each regulatory property record and bilingual summary, recomputed each frozen file checksum, verified fixed OSM way and matching full-response vertex sequence, recalculated an interior intersection test, and checked aliases, public scopes and distance to existing corpus and registered UNESCO location references. 官方 MM025 是柿山哪咤古庙，老饕巷15号的开放地物与之吻合。大三巴哪咤庙是另一项 MM026，紧邻牌坊；这不是大三巴旧构件的重名重复。原文四方亭、麻石神龛和香炉均符合。",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the geometry of the individually registered building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geography and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "澳门特别行政区政府文化局",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The old Na Tcha shrine at Persimmon Hill is a pavilion sheltering granite ritual furnishings.",
+        "description_zh": "柿山哪吒古庙是一座亭式小庙，亭内保存麻石神龛、神台和香炉。",
+        "details": "澳门文化局被评定不动产登记编号 MM025。代表位置依据公开地图的同名要素核对。",
+        "geography": {
+          "authority_id": "supplement:auth:mo-public:immovable-mm025",
+          "countries": [
+            "MO"
+          ],
+          "note": "Modern source locality recorded in Macao SAR immovable property record MM025.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM025，名称为哪咤古廟（柿山），并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM025",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM025, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM025",
+            "uri": "https://www.culturalheritage.mo/detail/99970"
+          }
+        },
+        "id": "auth:mo-public:immovable-mm025",
+        "location_precision": null,
+        "names": [
+          "柿山哪吒古庙",
+          "哪咤古廟（柿山）"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.5423474,
+          22.1954991
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM025，名称为哪咤古廟（柿山），并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM025",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM025, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM025",
+            "uri": "https://www.culturalheritage.mo/detail/99970"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named geometry corresponds to the individual registered place.",
+            "id": "macao-open-geometry:MM025",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed way and version 693561337/3",
+            "title": "OpenStreetMap fixed named feature for MM025",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/693561337/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Source node coordinates locate the reviewed representative point within the recorded feature.",
+            "id": "macao-open-geometry-vertices:MM025",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-12-07 vertex snapshot, checked against the fixed way",
+            "title": "OpenStreetMap vertex response for MM025",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/693561337/full"
+          }
+        ],
+        "source_uri": "https://www.culturalheritage.mo/detail/99970",
+        "title": "Na Tcha Old Shrine at Persimmon Hill, Macao",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "macao-register-mm025.html",
+          "sha256": "1209f4a1b1a2594f1aafc83c358005fae9f96547504d90d2504434ab272403e0",
+          "uri": "https://www.culturalheritage.mo/detail/99970"
+        },
+        {
+          "filename": "mo-way-693561337-v3.osm",
+          "sha256": "f1d97cf8c73a344b0fce6c0bdbc13f5091c53e50835deebe2411f4d8de3c55bf",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/693561337/3"
+        },
+        {
+          "filename": "mo-way-693561337-nodes.osm",
+          "sha256": "3d1c443aee1e15be6cac0145aa0a976888f9b630d97b232d932b5b7d09ca929b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/693561337/full"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the geometry of the individually registered building.",
+        "point": [
+          113.5426136,
+          22.2017126
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/391342663/8",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read each regulatory property record and bilingual summary, recomputed each frozen file checksum, verified fixed OSM way and matching full-response vertex sequence, recalculated an interior intersection test, and checked aliases, public scopes and distance to existing corpus and registered UNESCO location references. 大缆巷的莲溪庙、莲溪新庙是同一实体。原文支持多殿室、晚清重修扩建；点位在同名场址内。",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the geometry of the individually registered building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geography and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "澳门特别行政区政府文化局",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Lin Kai Temple on Travessa da Corda has several halls and a late Qing rebuilding history.",
+        "description_zh": "大缆巷的莲溪庙由多个殿室组成，清代晚期曾重修扩建。",
+        "details": "澳门文化局被评定不动产登记编号 MM028。代表位置依据公开地图的同名要素核对。",
+        "geography": {
+          "authority_id": "supplement:auth:mo-public:immovable-mm028",
+          "countries": [
+            "MO"
+          ],
+          "note": "Modern source locality recorded in Macao SAR immovable property record MM028.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM028，名称为蓮溪新廟，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM028",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM028, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM028",
+            "uri": "https://www.culturalheritage.mo/detail/99959"
+          }
+        },
+        "id": "auth:mo-public:immovable-mm028",
+        "location_precision": null,
+        "names": [
+          "莲溪新庙",
+          "蓮溪新廟",
+          "Templo de Lin Kai"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.5426136,
+          22.2017126
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM028，名称为蓮溪新廟，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM028",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM028, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM028",
+            "uri": "https://www.culturalheritage.mo/detail/99959"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named geometry corresponds to the individual registered place.",
+            "id": "macao-open-geometry:MM028",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed way and version 391342663/8",
+            "title": "OpenStreetMap fixed named feature for MM028",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/391342663/8"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Source node coordinates locate the reviewed representative point within the recorded feature.",
+            "id": "macao-open-geometry-vertices:MM028",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-12-07 vertex snapshot, checked against the fixed way",
+            "title": "OpenStreetMap vertex response for MM028",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/391342663/full"
+          }
+        ],
+        "source_uri": "https://www.culturalheritage.mo/detail/99959",
+        "title": "Lin Kai Temple, Macao",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "macao-register-mm028.html",
+          "sha256": "fdddea1ad252d5d46c9abda32f92d3115d2c3daff82cabefadae28b573a9b558",
+          "uri": "https://www.culturalheritage.mo/detail/99959"
+        },
+        {
+          "filename": "mo-way-391342663-v8.osm",
+          "sha256": "d0da682a1008adad4881a6cac830ba335ab0ba05dc6d2a447693bffedde6bffa",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/391342663/8"
+        },
+        {
+          "filename": "mo-way-391342663-nodes.osm",
+          "sha256": "083155073e6440b2ab42b0ed46a7a5cf1231f8120f97c8437b4bba176948fd52",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/391342663/full"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the geometry of the individually registered building.",
+        "point": [
+          113.5448158,
+          22.1947856
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/740768095/4",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read each regulatory property record and bilingual summary, recomputed each frozen file checksum, verified fixed OSM way and matching full-response vertex sequence, recalculated an interior intersection test, and checked aliases, public scopes and distance to existing corpus and registered UNESCO location references. 雀仔园福德祠单独登记，中葡文对照碑与坊众捐赠陈设见原件。点位保留同名祠内参考位置。",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the geometry of the individually registered building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geography and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "澳门特别行政区政府文化局",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The neighbourhood temple in Horta da Mitra preserves a bilingual Chinese and Portuguese inscription and fittings donated by its community.",
+        "description_zh": "雀仔园福德祠保存中葡文对照碑记及坊众捐赠的匾额和祭器。",
+        "details": "澳门文化局被评定不动产登记编号 MM037。代表位置依据公开地图的同名要素核对。",
+        "geography": {
+          "authority_id": "supplement:auth:mo-public:immovable-mm037",
+          "countries": [
+            "MO"
+          ],
+          "note": "Modern source locality recorded in Macao SAR immovable property record MM037.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM037，名称为雀仔園福德祠，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM037",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM037, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM037",
+            "uri": "https://www.culturalheritage.mo/detail/101880"
+          }
+        },
+        "id": "auth:mo-public:immovable-mm037",
+        "location_precision": null,
+        "names": [
+          "雀仔园福德祠",
+          "雀仔園福德祠",
+          "Templo Foc Tac Chi do Bairro da Horta da Mitra"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.5448158,
+          22.1947856
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM037，名称为雀仔園福德祠，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM037",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM037, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM037",
+            "uri": "https://www.culturalheritage.mo/detail/101880"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named geometry corresponds to the individual registered place.",
+            "id": "macao-open-geometry:MM037",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed way and version 740768095/4",
+            "title": "OpenStreetMap fixed named feature for MM037",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/740768095/4"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Source node coordinates locate the reviewed representative point within the recorded feature.",
+            "id": "macao-open-geometry-vertices:MM037",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-12-07 vertex snapshot, checked against the fixed way",
+            "title": "OpenStreetMap vertex response for MM037",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/740768095/full"
+          }
+        ],
+        "source_uri": "https://www.culturalheritage.mo/detail/101880",
+        "title": "Foc Tac Chi of Horta da Mitra, Macao",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "macao-register-mm037.html",
+          "sha256": "66f6732e401da83d7ed2024c73a1e4734bf87b13047310b0bbd1c88ff9206568",
+          "uri": "https://www.culturalheritage.mo/detail/101880"
+        },
+        {
+          "filename": "mo-way-740768095-v4.osm",
+          "sha256": "42ef0a7a1066e87436b5fa9397ddcce083b32ef9b5c8926a69a6a7c42e88c2f1",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/740768095/4"
+        },
+        {
+          "filename": "mo-way-740768095-nodes.osm",
+          "sha256": "1fde4c02ff7f251594312c52bb5d6c28a639406aaf69d4cc17a00e24ded1b59b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/740768095/full"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the geometry of the individually registered building.",
+        "point": [
+          113.5395523,
+          22.2020061
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/792219060/4",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read each regulatory property record and bilingual summary, recomputed each frozen file checksum, verified fixed OSM way and matching full-response vertex sequence, recalculated an interior intersection test, and checked aliases, public scopes and distance to existing corpus and registered UNESCO location references. 麻子街52-54号原更馆与官方号码一致。夜间报时和治安用途、后续以展馆方式再利用均由原件支持。",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the geometry of the individually registered building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geography and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "澳门特别行政区政府文化局",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The surviving night watch house at Patane documents the community's former night watch and alarm service. The register describes its later restoration as an exhibition space.",
+        "description_zh": "沙梨头更馆见证当地打更报时及警示的传统，修复后曾作为展示馆对外开放。",
+        "details": "澳门文化局被评定不动产登记编号 MM044。代表位置依据公开地图的同名要素核对。",
+        "geography": {
+          "authority_id": "supplement:auth:mo-public:immovable-mm044",
+          "countries": [
+            "MO"
+          ],
+          "note": "Modern source locality recorded in Macao SAR immovable property record MM044.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM044，名称为更館（沙梨頭），并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM044",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM044, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM044",
+            "uri": "https://www.culturalheritage.mo/detail/102194"
+          }
+        },
+        "id": "auth:mo-public:immovable-mm044",
+        "location_precision": null,
+        "names": [
+          "沙梨头更馆",
+          "更館（沙梨頭）",
+          "Posto do Guarda-Nocturno no Patane",
+          "The Patane Night Watch House"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.5395523,
+          22.2020061
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM044，名称为更館（沙梨頭），并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM044",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM044, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM044",
+            "uri": "https://www.culturalheritage.mo/detail/102194"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named geometry corresponds to the individual registered place.",
+            "id": "macao-open-geometry:MM044",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed way and version 792219060/4",
+            "title": "OpenStreetMap fixed named feature for MM044",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/792219060/4"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Source node coordinates locate the reviewed representative point within the recorded feature.",
+            "id": "macao-open-geometry-vertices:MM044",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-12-07 vertex snapshot, checked against the fixed way",
+            "title": "OpenStreetMap vertex response for MM044",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/792219060/full"
+          }
+        ],
+        "source_uri": "https://www.culturalheritage.mo/detail/102194",
+        "title": "Patane Night Watch House, Macao",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "macao-register-mm044.html",
+          "sha256": "f8a47bdc8b44acdd41e8011ffba15013378e02e344924d5708004bdea3d5a729",
+          "uri": "https://www.culturalheritage.mo/detail/102194"
+        },
+        {
+          "filename": "mo-way-792219060-v4.osm",
+          "sha256": "60b41f1a77b3ab5200d05454bf624fc2a5f1feda29cd6a19e6d9c7910a202eac",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/792219060/4"
+        },
+        {
+          "filename": "mo-way-792219060-nodes.osm",
+          "sha256": "c97083c97508ff46f22f3dc5f360b35fd5fee4066deafbb6fed9231b4bf9c7e2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/792219060/full"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the geometry of the individually registered building.",
+        "point": [
+          113.5459889,
+          22.2064167
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/664699722/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read each regulatory property record and bilingual summary, recomputed each frozen file checksum, verified fixed OSM way and matching full-response vertex sequence, recalculated an interior intersection test, and checked aliases, public scopes and distance to existing corpus and registered UNESCO location references. 历史文本明确连胜巷、填海前临海及不同殿室用法。现存定名的 OSM 先鋒廟几何与之匹配。",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the geometry of the individually registered building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geography and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "澳门特别行政区政府文化局",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Sin Fong Temple near Travessa da Vitória was documented before the city's modern shoreline works. Its main and side halls serve different historic devotions.",
+        "description_zh": "连胜巷附近的先锋庙见证历史岸线和街道变迁，主殿和偏殿分别供奉不同神祇。",
+        "details": "澳门文化局被评定不动产登记编号 MM045。代表位置依据公开地图的同名要素核对。",
+        "geography": {
+          "authority_id": "supplement:auth:mo-public:immovable-mm045",
+          "countries": [
+            "MO"
+          ],
+          "note": "Modern source locality recorded in Macao SAR immovable property record MM045.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM045，名称为先鋒廟，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM045",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM045, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM045",
+            "uri": "https://www.culturalheritage.mo/detail/102195"
+          }
+        },
+        "id": "auth:mo-public:immovable-mm045",
+        "location_precision": null,
+        "names": [
+          "先锋庙",
+          "先鋒廟",
+          "Pagode Sin Fong",
+          "Pioneer Temple"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.5459889,
+          22.2064167
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM045，名称为先鋒廟，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM045",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM045, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM045",
+            "uri": "https://www.culturalheritage.mo/detail/102195"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named geometry corresponds to the individual registered place.",
+            "id": "macao-open-geometry:MM045",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed way and version 664699722/3",
+            "title": "OpenStreetMap fixed named feature for MM045",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/664699722/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Source node coordinates locate the reviewed representative point within the recorded feature.",
+            "id": "macao-open-geometry-vertices:MM045",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-12-07 vertex snapshot, checked against the fixed way",
+            "title": "OpenStreetMap vertex response for MM045",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/664699722/full"
+          }
+        ],
+        "source_uri": "https://www.culturalheritage.mo/detail/102195",
+        "title": "Sin Fong Temple, Macao",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "macao-register-mm045.html",
+          "sha256": "30104c10cd3204f9bb2c96f54f66e056a62170de827e7daef79985904b2f9bab",
+          "uri": "https://www.culturalheritage.mo/detail/102195"
+        },
+        {
+          "filename": "mo-way-664699722-v3.osm",
+          "sha256": "5b897f35a674066043a26d53a6f01bd952ca6cce3354ee19dd077d7216bbc019",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/664699722/3"
+        },
+        {
+          "filename": "mo-way-664699722-nodes.osm",
+          "sha256": "dc93d0b4b91a50355ad09304db9d1e77dc2fc1b6aafd4f86e51ec820590e99cc",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/664699722/full"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the named public conservation and display area at the archaeological pit.",
+        "point": [
+          113.5414813,
+          22.197896
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1001793444/2",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read each regulatory property record and bilingual summary, recomputed each frozen file checksum, verified fixed OSM way and matching full-response vertex sequence, recalculated an interior intersection test, and checked aliases, public scopes and distance to existing corpus and registered UNESCO location references. 修订通过。明确记录坑位于原圣保禄学院用地范围内；同一片区的原学院/牌坊不是此独立编号的高园街20号保护展示区。OSM 使用具名公众展示区范围，未识别为单幢建筑。点、原始件与身份均不变。",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the named public conservation and display area at the archaeological pit.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geography and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "澳门特别行政区政府文化局",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Archaeological work on Rua de D. Belchior Carneiro identified a rock-cut pit within the former St Paul's College grounds and pottery fragments within it.",
+        "description_zh": "高园街考古发现原圣保禄学院用地范围内的一处人工开凿大坑，坑中出土多种陶瓷残片。",
+        "details": "澳门文化局被评定不动产登记编号 MM047。代表位置依据公开地图的同名要素核对。",
+        "geography": {
+          "authority_id": "supplement:auth:mo-public:immovable-mm047",
+          "countries": [
+            "MO"
+          ],
+          "note": "Modern source locality recorded in Macao SAR immovable property record MM047.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM047，名称为高園街大坑遺跡，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM047",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM047, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM047",
+            "uri": "https://www.culturalheritage.mo/detail/102472"
+          }
+        },
+        "id": "auth:mo-public:immovable-mm047",
+        "location_precision": null,
+        "names": [
+          "高园街大坑遗迹",
+          "高園街大坑遺跡",
+          "Área de Conservação e Exposição dos Vestígios Arqueológicos do Fosso na Rua de D. Belchior Carneiro",
+          "Preservation and Display Area of the Archaeological Remains of the Pit on Rua de D. Belchior Carneiro"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.5414813,
+          22.197896
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MM047，名称为高園街大坑遺跡，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MM047",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MM047, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MM047",
+            "uri": "https://www.culturalheritage.mo/detail/102472"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named geometry corresponds to the individual registered place.",
+            "id": "macao-open-geometry:MM047",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed way and version 1001793444/2",
+            "title": "OpenStreetMap fixed named feature for MM047",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1001793444/2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Source node coordinates locate the reviewed representative point within the recorded feature.",
+            "id": "macao-open-geometry-vertices:MM047",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-12-07 vertex snapshot, checked against the fixed way",
+            "title": "OpenStreetMap vertex response for MM047",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1001793444/full"
+          }
+        ],
+        "source_uri": "https://www.culturalheritage.mo/detail/102472",
+        "title": "Archaeological Pit at Rua de D. Belchior Carneiro, Macao",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "macao-register-mm047.html",
+          "sha256": "10521ce10796359bf3d8494f873996289e903ff227a866c0e21343e559174d76",
+          "uri": "https://www.culturalheritage.mo/detail/102472"
+        },
+        {
+          "filename": "mo-way-1001793444-v2.osm",
+          "sha256": "833569beb447b4b53988979ccb1c2741b82ce6839460bd906a7b21741726b157",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1001793444/2"
+        },
+        {
+          "filename": "mo-way-1001793444-nodes.osm",
+          "sha256": "36c586aca98d110a525a2282ec3d8ccdbfc334eea4005b4f056b58a582b3d1b0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1001793444/full"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the mapped Kun Iam Rock Shrine precinct.",
+        "point": [
+          113.556,
+          22.1643648
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/681663121/2",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read each regulatory property record and bilingual summary, recomputed each frozen file checksum, verified fixed OSM way and matching full-response vertex sequence, recalculated an interior intersection test, and checked aliases, public scopes and distance to existing corpus and registered UNESCO location references. 修订通过。用词收窄为 OSM 具名观音岩庙宇片区的内部参考点，没有把宗教场所多边形断定为独栋建筑外缘。点、原始件与身份不变。",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the mapped Kun Iam Rock Shrine precinct.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geography and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "澳门特别行政区政府文化局",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Taipa shrine on Estrada Nordeste da Taipa is set against a hillside, with the statue in a rock recess.",
+        "description_zh": "氹仔东北马路的观音岩庙宇倚山而建，观音像安置于石洞内。",
+        "details": "澳门文化局被评定不动产登记编号 MT003。代表位置依据公开地图的同名要素核对。",
+        "geography": {
+          "authority_id": "supplement:auth:mo-public:immovable-mt003",
+          "countries": [
+            "MO"
+          ],
+          "note": "Modern source locality recorded in Macao SAR immovable property record MT003.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MT003，名称为觀音岩（氹仔東北馬路），并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MT003",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MT003, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MT003",
+            "uri": "https://www.culturalheritage.mo/detail/100001"
+          }
+        },
+        "id": "auth:mo-public:immovable-mt003",
+        "location_precision": null,
+        "names": [
+          "氹仔东北马路观音岩",
+          "觀音岩（氹仔東北馬路）",
+          "Pequeno Templo de Kun Iam",
+          "Kun Iam Small Temple"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.556,
+          22.1643648
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MT003，名称为觀音岩（氹仔東北馬路），并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MT003",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MT003, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MT003",
+            "uri": "https://www.culturalheritage.mo/detail/100001"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named geometry corresponds to the individual registered place.",
+            "id": "macao-open-geometry:MT003",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed way and version 681663121/2",
+            "title": "OpenStreetMap fixed named feature for MT003",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/681663121/2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Source node coordinates locate the reviewed representative point within the recorded feature.",
+            "id": "macao-open-geometry-vertices:MT003",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-12-07 vertex snapshot, checked against the fixed way",
+            "title": "OpenStreetMap vertex response for MT003",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/681663121/full"
+          }
+        ],
+        "source_uri": "https://www.culturalheritage.mo/detail/100001",
+        "title": "Kun Iam Rock Shrine, Taipa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "macao-register-mt003.html",
+          "sha256": "2bb7ff3384fcefac31ac04ddd1e12c1ea9170c119e1528a7f2a4d2faed306359",
+          "uri": "https://www.culturalheritage.mo/detail/100001"
+        },
+        {
+          "filename": "mo-way-681663121-v2.osm",
+          "sha256": "5cdd05381e19c001b789e9c008f1d30735aab9d6c95fc3d72fdef165a964f9c5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/681663121/2"
+        },
+        {
+          "filename": "mo-way-681663121-nodes.osm",
+          "sha256": "1273c373bd7e426f32aa312d200baca9f21922b317990373cf98689dce0e0e22",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/681663121/full"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the geometry of the individually registered building.",
+        "point": [
+          113.5585965,
+          22.1538979
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/322228685/5",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read each regulatory property record and bilingual summary, recomputed each frozen file checksum, verified fixed OSM way and matching full-response vertex sequence, recalculated an interior intersection test, and checked aliases, public scopes and distance to existing corpus and registered UNESCO location references. 官方登记地和 OSM 元素均为氹仔医灵庙，嘉善堂为同一物件别名。施督宪正街与前后殿天井有来源支持。",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the geometry of the individually registered building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Historic identity, public geography and site scope checked.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "澳门特别行政区政府文化局",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "I Leng Temple, also called Ka Sin Tong, has front and rear halls around a skywell on Rua Governador Tamagnini Barbosa.",
+        "description_zh": "氹仔医灵庙又称嘉善堂，位于施督宪正街，前后两殿之间设天井。",
+        "details": "澳门文化局被评定不动产登记编号 MT004。代表位置依据公开地图的同名要素核对。",
+        "geography": {
+          "authority_id": "supplement:auth:mo-public:immovable-mt004",
+          "countries": [
+            "MO"
+          ],
+          "note": "Modern source locality recorded in Macao SAR immovable property record MT004.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MT004，名称为醫靈廟，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MT004",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MT004, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MT004",
+            "uri": "https://www.culturalheritage.mo/detail/100008"
+          }
+        },
+        "id": "auth:mo-public:immovable-mt004",
+        "location_precision": null,
+        "names": [
+          "氹仔医灵庙",
+          "醫靈廟",
+          "Templo de I Leng"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.5585965,
+          22.1538979
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "登记编号 MT004，名称为醫靈廟，并记录该点位的用途、所在地或历史。",
+            "id": "macao-immovable-property:MT004",
+            "license": null,
+            "publisher": "澳门特别行政区政府文化局",
+            "revision": "Public registry record MT004, 2026-12-07 snapshot",
+            "title": "澳门文化遗产网被评定的不动产 MT004",
+            "uri": "https://www.culturalheritage.mo/detail/100008"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The named geometry corresponds to the individual registered place.",
+            "id": "macao-open-geometry:MT004",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Fixed way and version 322228685/5",
+            "title": "OpenStreetMap fixed named feature for MT004",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/322228685/5"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Source node coordinates locate the reviewed representative point within the recorded feature.",
+            "id": "macao-open-geometry-vertices:MT004",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-12-07 vertex snapshot, checked against the fixed way",
+            "title": "OpenStreetMap vertex response for MT004",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/322228685/full"
+          }
+        ],
+        "source_uri": "https://www.culturalheritage.mo/detail/100008",
+        "title": "I Leng Temple, Taipa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "macao-register-mt004.html",
+          "sha256": "f2fb81bb642f959e29dc89b6813986dd03d1d636ffb5dd1392b26e5d98af99cb",
+          "uri": "https://www.culturalheritage.mo/detail/100008"
+        },
+        {
+          "filename": "mo-way-322228685-v5.osm",
+          "sha256": "7b5cf80511eeef5e1a53962c5b4d6825801c1fb54a778dcd81d2d8c41aba70ce",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/322228685/5"
+        },
+        {
+          "filename": "mo-way-322228685-nodes.osm",
+          "sha256": "6b9f42dd27cdffe3c5c86345946d7fd73b1e58c6221815884ff7c358e60a1195",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/322228685/full"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Registered immovable heritage in the Macao Peninsula, Taipa and Coloane checked against named OpenStreetMap features. The archaeological pit is represented at its public protection and display area."
+}

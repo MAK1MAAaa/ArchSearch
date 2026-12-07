@@ -163,7 +163,7 @@ def test_guyana_batch_rebuilds_with_original_corpus_unchanged(
 def test_guyana_catalogue_keeps_source_scopes_and_distinct_event_precision(
     current: list[Site], tmp_path: Path,
 ) -> None:
-    expected_total = 12
+    expected_total = 15
     with TestClient(create_app(home=tmp_path, sites=current)) as client:
         page = client.get("/api/sites", params={
             "country": "GY", "region": "latin-america-caribbean", "limit": 50,
@@ -202,6 +202,6 @@ def test_guyana_catalogue_keeps_source_scopes_and_distinct_event_precision(
         }).json()
         assert results["results"][0]["site"]["id"] == prefixes + "stabroek-market"
         facets = client.get("/api/subdivisions?country=GY").json()
-        assert facets["ready"] and facets["subdivision_version"] == "source-subdivisions-v12"
+        assert facets["ready"] and facets["subdivision_version"] == "source-subdivisions-v13"
         assert not facets["supported"] and facets["assigned"] == 0
         assert facets["unassigned"] == expected_total
