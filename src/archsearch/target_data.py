@@ -1506,6 +1506,31 @@ LOW_COVERAGE_EXCAVATED_AND_HISTORIC_PLACES = NamedPlaceCohort(
 )
 
 
+CHINA_NORTHERN_AND_REGIONAL_HERITAGE = NamedPlaceCohort(
+    "china-northern-and-regional-heritage-v1",
+    "global-v25",
+    "china_northern_and_regional_heritage",
+    "bdeae47b68eb2ddf0bcabb4981836d2f8f569aed787bbec4abf8b6d5ab24e2be",
+    "e5edf7b4587796633e6d5ea14d717425cbe0dd533a0b391fd073fecd276a8583",
+)
+
+HONG_KONG_GRADED_HERITAGE_EXTENSION = NamedPlaceCohort(
+    "hong-kong-graded-heritage-extension-v1",
+    "global-v25",
+    "hong_kong_graded_heritage_extension",
+    "d8ae87c3ceefc50d2445c67d9e7969ca82c3f008548ddec01423f235ddd8b0c3",
+    "7da6598aeedb3ff9edc1c5f890adc15f253ead5a6fe08af1f28f81bd737a2df9",
+)
+
+LOW_COVERAGE_PACIFIC_AND_ATLANTIC_HERITAGE = NamedPlaceCohort(
+    "low-coverage-pacific-and-atlantic-heritage-v1",
+    "global-v25",
+    "low_coverage_pacific_and_atlantic_heritage",
+    "5816862f5da49d5a5a07a1af64d838600e1d7c76b89b17e44f2e20af17f5ab34",
+    "bee4ab4b0ef3ff4b03aabe51e75ca34a7c28c0309bd7b9028c37383fa0eccad3",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -1656,6 +1681,9 @@ POINT_COHORTS = (
     LOW_COVERAGE_NAMED_CULTURAL_SITES,
     CHINA_ARCHAEOLOGY_PARKS_AND_HERITAGE,
     LOW_COVERAGE_EXCAVATED_AND_HISTORIC_PLACES,
+    CHINA_NORTHERN_AND_REGIONAL_HERITAGE,
+    HONG_KONG_GRADED_HERITAGE_EXTENSION,
+    LOW_COVERAGE_PACIFIC_AND_ATLANTIC_HERITAGE,
 )
 
 

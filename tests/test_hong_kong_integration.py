@@ -77,13 +77,13 @@ def test_country_and_district_catalogues_preserve_unknowns_without_geocoding(
 ) -> None:
     client = hong_kong_client
     page = client.get("/api/sites", params={"country": "HK", "limit": 100}).json()
-    assert page["total"] == 152 and len(page["sites"]) == 100
+    assert page["total"] == 166 and len(page["sites"]) == 100
     declared = [site for site in page["sites"] if site["id"].startswith("auth:hk-amo:")]
     assert declared and all(site["repr_point"] is None for site in declared)
     mapped = client.get("/api/sites", params={
         "country": "HK", "bbox": "-180,-90,180,90",
     }).json()
-    assert mapped["total"] == len(mapped["sites"]) == 12
+    assert mapped["total"] == len(mapped["sites"]) == 26
     assert all(site["id"].startswith("auth:hk-public:") for site in mapped["sites"])
     blue_house_id = "auth:hk-public:am99-0958-02"
     blue_house = next(site for site in mapped["sites"] if site["id"] == blue_house_id)
@@ -94,7 +94,7 @@ def test_country_and_district_catalogues_preserve_unknowns_without_geocoding(
     )
     facets = client.get("/api/subdivisions?country=HK").json()
     assert facets["ready"] and facets["supported"]
-    assert (facets["total"], facets["assigned"], facets["unassigned"]) == (152, 138, 14)
+    assert (facets["total"], facets["assigned"], facets["unassigned"]) == (166, 138, 28)
     assert len(facets["subdivisions"]) == 17
     assert sum(row["count"] for row in facets["subdivisions"]) == 139
     assert "来源要素地区" in facets["note"] and "不表示整体或全部几何" in facets["note"]
@@ -114,7 +114,7 @@ def test_source_polygons_are_separate_from_points_and_registration_extents(
 ) -> None:
     client = hong_kong_client
     status = client.get("/api/status").json()
-    assert status["corpus"]["count"] == 6702 and not status["semantic"]["ready"]
+    assert status["corpus"]["count"] == 6766 and not status["semantic"]["ready"]
     assert status["registered_areas"]["ready"]
     assert status["registered_areas"]["version"] == "registered-areas-v1+hong-kong-polygons-v1"
     assert (status["registered_areas"]["sites"], status["registered_areas"]["features"],
@@ -162,5 +162,5 @@ def test_twenty_paired_diagnostics_leave_relevance_metrics_unconfirmed(tmp_path:
         f"hk{number:02d}" for number in range(1, 21)
     ]
     report = evaluate_corpus(tmp_path / "no-model", tmp_path / "hk-rankings.json", queries=queries)
-    assert report["corpus_count"] == 6702 and report["metrics"] is None
+    assert report["corpus_count"] == 6766 and report["metrics"] is None
     assert not report["qrels"]["confirmed"] and not report["runs_complete"]
