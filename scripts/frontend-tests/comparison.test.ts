@@ -13,6 +13,7 @@ class Element extends EventTarget {
   append(...nodes: Element[]): void { this.children.push(...nodes); }
   replaceChildren(...nodes: Element[]): void { this.children = nodes; }
   setAttribute(key: string, value: string): void { this.attributes.set(key, value); }
+  removeAttribute(key: string): void { this.attributes.delete(key); if (key === 'href') this.href = ''; }
   fire(name: string): void { this.dispatchEvent(new Event(name)); }
   set innerHTML(_value: string) { throw new Error('Unsafe innerHTML'); }
 }
@@ -36,6 +37,7 @@ class Layer extends Events {
   setLatLng(value: [number, number]|{lat:number;lng:number}): this { this.location = Array.isArray(value)?{lat:value[0],lng:value[1]}:{...value}; return this; }
   setZIndexOffset(value: number): this { this.zIndex = value; return this; }
   setStyle(value: Record<string, unknown>): this { Object.assign(this.options, value); return this; }
+  setOpacity(value: number): this { this.options.opacity = value; return this; }
   setRadius(value:number):this {this.options.radius=value;return this;}bringToFront():this{return this;}
   redraw(): this { return this; }
 }
@@ -79,7 +81,7 @@ class MapView extends Events {
   hasLayer(layer: Layer) { return this.layers.has(layer); }
   removeLayer(layer: Layer): this { this.layers.delete(layer); layer.fire('remove'); return this; }
 }
-interface State { modern_basemap: 'natural'; sync_centers: boolean; modern_view: { center: [number, number]; zoom: number } | null; history_view: { center: [number, number]; zoom: number } | null }
+interface State { modern_basemap: 'tianditu'; sync_centers: boolean; modern_view: { center: [number, number]; zoom: number } | null; history_view: { center: [number, number]; zoom: number } | null }
 interface Selected { id: string; title: string; repr_point: [number, number] | null; status: string; phase: { label: string; precision: string; start_year: number | null; end_year: number | null; sources: { title: string; uri: string; excerpt: string }[] } | null }
 interface Frame { year: number; boundaries: boolean; frame_id: string | null; source_version: string | null }
 interface Controller {
@@ -89,34 +91,51 @@ interface Controller {
   focusSelected(options?: { preserveCamera?: boolean }): boolean;
   getMarker(id: string): Layer | null; restoreInitialViews(): void; noteInteraction(): void; actionVersion(): number;
   getHistoricalRenderer(): object | null; invalidateSizes(): void;
-  state(): State; snapshot(value: Frame | null): { layout: string; modern: { role: string; basemap: string }; historical: { role: string; year: number | null; source_version: string | null } };
+  state(): State; snapshot(value: Frame | null): { layout: string; modern: { role: string; basemap: string; approval: { number: string; source_url: string } | null }; historical: { role: string; year: number | null; source_version: string | null } };
 }
 interface Helpers { create(options: { modern: MapView; historical: MapView; initial: State; onSelect(id: string, opener: Element | null, options?: { moveMap?: boolean }): void; onChanged(): void; onEvidence(): void }): Controller }
 const scripts = ['map-view', 'density', 'history', 'comparison'].map(name => ts.transpileModule(readFileSync(`src/archsearch/frontend/${name}.ts`, 'utf8'), { compilerOptions: { module: ts.ModuleKind.None, target: ts.ScriptTarget.ES2022 } }).outputText).join('\n');
 const land = { type: 'FeatureCollection', features: [{ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 10], [0, 0]]] } }] };
 function harness(initial: Partial<State> = {}, small = false) {
-  const ids = ['retry-modern-land', 'comparison-sync', 'comparison-modern-status', 'tile-warning', 'tile-warning-text', 'comparison-evidence', 'comparison-evidence-title', 'comparison-evidence-date', 'comparison-evidence-quote', 'comparison-evidence-sources', 'comparison-evidence-open'];
+  const ids = ['retry-modern-land', 'comparison-sync', 'comparison-modern-status', 'comparison-modern-badge', 'modern-map-attribution', 'modern-map-approval', 'tile-warning', 'tile-warning-text', 'comparison-evidence', 'comparison-evidence-title', 'comparison-evidence-date', 'comparison-evidence-quote', 'comparison-evidence-sources', 'comparison-evidence-open'];
   const nodes = new Map(ids.map(id => [id, new Element()]));
   nodes.get('tile-warning')!.hidden = true; const pending: ((value: { ok: boolean; json(): Promise<unknown> }) => void)[] = [];
   const circles: Layer[] = []; const selected: string[] = []; const selectionOptions: ({ moveMap?: boolean } | undefined)[] = []; let changes = 0;
   const urls: string[] = [];
+  const tiles: Layer[] = [];
+  const providerTimers = new Map<symbol, () => void>();
   const resizeCallbacks: (() => void)[] = [];
-  const context = createContext({ URL, Error, window: { matchMedia: () => ({ matches: small }) },requestAnimationFrame:(fn:()=>void)=>fn(), setTimeout, clearTimeout,
+  const context = createContext({ URL, Error, AbortSignal, window: { matchMedia: () => ({ matches: small }) },requestAnimationFrame:(fn:()=>void)=>fn(),
+    setTimeout: (callback: () => void, delay: number) => {
+      if (delay !== 12_000) return setTimeout(callback, delay);
+      const timer = Symbol('provider-timeout'); providerTimers.set(timer, callback); return timer;
+    },
+    clearTimeout: (timer: ReturnType<typeof setTimeout> | symbol) => {
+      if (typeof timer === 'symbol') providerTimers.delete(timer);
+      else clearTimeout(timer);
+    },
     ResizeObserver: class { constructor(callback: () => void) { resizeCallbacks.push(callback); } observe(_element: Element): void {} },
     document: { getElementById: (id: string) => nodes.get(id), createElement: () => new Element() },
     fetch: (uri: string) => { urls.push(uri); return new Promise(resolve => pending.push(resolve)); },
     L: { canvas: (options: object) => ({ ...options }), geoJSON: (_value: unknown, options: Record<string, unknown>) => new Layer(options), layerGroup: () => new Layer(),
+      tileLayer: (uri: string, options: Record<string, unknown>) => { const layer = new Layer({ ...options, uri }); tiles.push(layer); return layer; },
       marker: (coordinate: [number, number]|{lat:number;lng:number}, options: Record<string, unknown>) => new Layer(options).setLatLng(coordinate), divIcon: (value: unknown) => value,
       circleMarker: (coordinate: [number, number], options: Record<string, unknown>) => { const layer = new Layer(options).setLatLng(coordinate); circles.push(layer); return layer; },
       latLngBounds: (points: [number, number][]) => ({points}), point: (x: number, y: number) => ({x,y}) },
   });
   const helper = runInContext(scripts+'\nArchSearchComparison;', context) as Helpers;
   const modern = new MapView(), historical = new MapView();
-  const controller = helper.create({ modern, historical, initial: { modern_basemap: 'natural', sync_centers: false, modern_view: null, history_view: null, ...initial }, onSelect: (id, _opener, options) => { selected.push(id); selectionOptions.push(options); }, onChanged: () => { changes++; }, onEvidence: () => undefined });
-  return { controller, modern, historical, circles, urls, pending, selected, selectionOptions, node: (id: string) => nodes.get(id)!, changes: () => changes, resize: () => resizeCallbacks.forEach(callback => callback()) };
+  const controller = helper.create({ modern, historical, initial: { modern_basemap: 'tianditu', sync_centers: false, modern_view: null, history_view: null, ...initial }, onSelect: (id, _opener, options) => { selected.push(id); selectionOptions.push(options); }, onChanged: () => { changes++; }, onEvidence: () => undefined });
+  return { controller, modern, historical, circles, urls, tiles, pending, selected, selectionOptions,
+    expireProvider: () => Array.from(providerTimers.values()).forEach(callback => callback()),
+    node: (id: string) => nodes.get(id)!, changes: () => changes, resize: () => resizeCallbacks.forEach(callback => callback()) };
 }
 async function tick() { for (let i=0;i<20;i++) await Promise.resolve(); }
-async function completeLand(h: ReturnType<typeof harness>, value: unknown = land) { h.pending.shift()!({ ok: true, json: async () => value }); await tick(); }
+const noKey = { provider: 'tianditu', browser_key: null, approval: null };
+const verifiedConfig = { provider: 'tianditu', browser_key: 'synthetic_browser_fixture_only', approval: { number: 'GS（2099）0000号', source_url: 'https://www.tianditu.gov.cn/' } };
+async function respond(h: ReturnType<typeof harness>, value: unknown, ok = true) { h.pending.shift()!({ ok, json: async () => value }); await tick(); }
+async function fallback(h: ReturnType<typeof harness>, value: unknown = land) { await respond(h, noKey); await respond(h, value); }
+function tileLoaded(layer: Layer): void { layer.fire('tileload').fire('load'); }
 const selectedSite: Selected = { id: 'auth:fixture:church', title: '<b>Church reference</b>', repr_point: [-1.71, 52.18], status: 'reviewed', phase: { label: 'Source burial event', precision: 'exact_year', start_year: 1616, end_year: 1616, sources: [{ title: 'Official source', uri: 'https://source.example/evidence', excerpt: 'Recorded burial event, not construction.' }] } };
 
 test('candidate selection locates both map roles at the same regional scale', () => {
@@ -138,15 +157,18 @@ test('zoom always stays paired while center synchronization remains optional and
   h.node('comparison-sync').checked=false; h.node('comparison-sync').fire('change');
   h.historical.setView([61,9],6); assert.equal(h.modern.getCenter().lng,-2); assert.equal(h.modern.getZoom(),6);
 });
-test('local land loads without changing history year or either camera', async () => {
+test('missing official configuration loads physical land without changing history year or either camera', async () => {
   const h=harness();
   assert.equal(h.controller.snapshot(null).modern.basemap,'loading');
-  await completeLand(h);
-  assert.deepEqual(h.urls,['/static/data/land.geojson']);
-  assert.equal(h.controller.state().modern_basemap,'natural');
+  await fallback(h);
+  assert.deepEqual(h.urls,['/api/maps/modern','/static/data/land.geojson']);
+  assert.equal(h.controller.state().modern_basemap,'tianditu');
   assert.ok([...h.modern.layers].some(layer => layer.options.pane === 'comparison-modern-land'));
   const snapshot=h.controller.snapshot({year:1616,boundaries:true,frame_id:'real-frame',source_version:'v0.2.1'});
-  assert.equal(snapshot.modern.basemap,'natural'); assert.equal(snapshot.historical.year,1616); assert.equal(snapshot.historical.source_version,'v0.2.1');
+  assert.equal(snapshot.modern.basemap,'natural'); assert.equal(snapshot.modern.approval,null);
+  assert.equal(snapshot.historical.year,1616); assert.equal(snapshot.historical.source_version,'v0.2.1');
+  assert.equal(h.node('modern-map-attribution').hidden,true);
+  assert.match(h.node('tile-warning-text').textContent,/未配置可用/u);
   assert.equal(h.modern.getCenter().lng,0); assert.equal(h.historical.getCenter().lng,0);
 });
 test('source placements preserve coordinates and world copies in a pane above historical polygons', () => {
@@ -179,7 +201,7 @@ test('export layout reports the actual stacked mobile arrangement and distinct m
   assert.equal(snapshot.layout,'stacked'); assert.equal(snapshot.modern.role,'modern-location'); assert.equal(snapshot.historical.role,'historical-polities'); assert.equal(snapshot.historical.year,null);
 });
 test('failed local natural data does not claim a successful basemap', async () => {
-  const h=harness(); await completeLand(h,{type:'FeatureCollection',features:[{}]});
+  const h=harness(); await fallback(h,{type:'FeatureCollection',features:[{}]});
   assert.equal(h.controller.snapshot(null).modern.basemap,'unavailable'); assert.match(h.node('tile-warning-text').textContent,/未能读取/u);
 });
 
@@ -439,7 +461,7 @@ test('comparison initializes cleanly even when ArchSearchDensity is not loaded',
   const ids = ['retry-modern-land', 'comparison-sync', 'comparison-modern-status', 'tile-warning', 'tile-warning-text', 'comparison-evidence', 'comparison-evidence-title', 'comparison-evidence-date', 'comparison-evidence-quote', 'comparison-evidence-sources', 'comparison-evidence-open'];
   const nodes = new Map(ids.map(id => [id, new Element()]));
   nodes.get('tile-warning')!.hidden = true;
-  const context = createContext({ URL, Error, window: { matchMedia: () => ({ matches: false }) }, requestAnimationFrame: (fn: () => void) => fn(),
+  const context = createContext({ URL, Error, AbortSignal, window: { matchMedia: () => ({ matches: false }) }, requestAnimationFrame: (fn: () => void) => fn(),
     ResizeObserver: class { observe(): void {} },
     document: { getElementById: (id: string) => nodes.get(id), createElement: () => new Element() },
     fetch: () => new Promise(() => undefined),
@@ -450,23 +472,23 @@ test('comparison initializes cleanly even when ArchSearchDensity is not loaded',
   });
   const helper = runInContext(noDensityScripts+'\nArchSearchComparison;', context) as Helpers;
   const modern = new MapView(), historical = new MapView();
-  const controller = helper.create({ modern, historical, initial: { modern_basemap: 'natural', sync_centers: true, modern_view: null, history_view: null }, onSelect: () => undefined, onChanged: () => undefined, onEvidence: () => undefined });
+  const controller = helper.create({ modern, historical, initial: { modern_basemap: 'tianditu', sync_centers: true, modern_view: null, history_view: null }, onSelect: () => undefined, onChanged: () => undefined, onEvidence: () => undefined });
   controller.setCandidates([selectedSite].map((site, index) => ({ id: site.id, title: site.title, repr_point: site.repr_point, rank: index + 1 })));
   assert.equal(controller.state().sync_centers, true);
 });
 
-test('modern land retry stays local, coalesces overlapping requests and retains both views', async () => {
+test('modern basemap retry coalesces overlapping requests and retains both views', async () => {
   const h=harness({modern_view:{center:[116,39],zoom:4},history_view:{center:[121,24],zoom:4}});
-  h.pending.shift()!({ ok: false, json: async () => null }); await tick();
+  await respond(h, noKey); await respond(h, null, false);
   assert.equal(h.controller.snapshot(null).modern.basemap,'unavailable');
   assert.equal(h.node('tile-warning').hidden,false);
   h.node('retry-modern-land').fire('click');
   h.node('retry-modern-land').fire('click');
   assert.equal(h.pending.length,1);
   assert.equal(h.node('retry-modern-land').disabled,true);
-  await completeLand(h);
-  assert.deepEqual(h.urls,['/static/data/land.geojson','/static/data/land.geojson']);
-  assert.equal(h.node('tile-warning').hidden,true);
+  await fallback(h);
+  assert.deepEqual(h.urls,['/api/maps/modern','/static/data/land.geojson','/api/maps/modern','/static/data/land.geojson']);
+  assert.equal(h.node('tile-warning').hidden,false);
   assert.equal(h.node('retry-modern-land').disabled,false);
   assert.equal(h.controller.snapshot(null).modern.basemap,'natural');
   assert.deepEqual(h.modern.getCenter(),{lat:39,lng:116});
@@ -477,7 +499,7 @@ test('comparison runs without error when #comparison-evidence elements are omitt
   const requiredIds = ['retry-modern-land', 'comparison-sync', 'comparison-modern-status', 'tile-warning', 'tile-warning-text'];
   const nodes = new Map(requiredIds.map(id => [id, new Element()]));
   nodes.get('tile-warning')!.hidden = true;
-  const context = createContext({ URL, Error, window: { matchMedia: () => ({ matches: false }) }, requestAnimationFrame: (fn: () => void) => fn(), setTimeout, clearTimeout,
+  const context = createContext({ URL, Error, AbortSignal, window: { matchMedia: () => ({ matches: false }) }, requestAnimationFrame: (fn: () => void) => fn(), setTimeout, clearTimeout,
     ResizeObserver: class { observe(): void {} },
     document: { getElementById: (id: string) => nodes.get(id), createElement: () => new Element() },
     fetch: () => new Promise(() => undefined),
@@ -488,7 +510,7 @@ test('comparison runs without error when #comparison-evidence elements are omitt
   });
   const helper = runInContext(scripts + '\nArchSearchComparison;', context) as Helpers;
   const modern = new MapView(), historical = new MapView();
-  const controller = helper.create({ modern, historical, initial: { modern_basemap: 'natural', sync_centers: true, modern_view: null, history_view: null }, onSelect: () => undefined, onChanged: () => undefined, onEvidence: () => undefined });
+  const controller = helper.create({ modern, historical, initial: { modern_basemap: 'tianditu', sync_centers: true, modern_view: null, history_view: null }, onSelect: () => undefined, onChanged: () => undefined, onEvidence: () => undefined });
   controller.setCandidates([{ id: selectedSite.id, title: selectedSite.title, repr_point: selectedSite.repr_point, rank: 1 }]);
   controller.setSelection(selectedSite, true);
   assert.equal(controller.getMarker(selectedSite.id)?.getLatLng().lat, 52.18);
@@ -496,29 +518,93 @@ test('comparison runs without error when #comparison-evidence elements are omitt
   assert.equal(historical.getZoom(), 4);
 });
 
-test('comparison updates modern reference badge text and state across basemap transitions', async () => {
-  const requiredIds = ['retry-modern-land', 'comparison-sync', 'comparison-modern-status', 'comparison-modern-badge', 'tile-warning', 'tile-warning-text'];
-  const nodes = new Map(requiredIds.map(id => [id, new Element()]));
-  nodes.get('tile-warning')!.hidden = true;
-  const pending: ((value: { ok: boolean; json(): Promise<unknown> }) => void)[] = [];
-  const context = createContext({ URL, Error, window: { matchMedia: () => ({ matches: false }) }, requestAnimationFrame: (fn: () => void) => fn(), setTimeout, clearTimeout,
-    ResizeObserver: class { observe(): void {} },
-    document: { getElementById: (id: string) => nodes.get(id), createElement: () => new Element() },
-    fetch: () => new Promise(resolve => pending.push(resolve)),
-    L: { canvas: (options: object) => ({ ...options }), geoJSON: (_value: unknown, options: Record<string, unknown>) => new Layer(options), layerGroup: () => new Layer(),
-      marker: (coordinate: [number, number]|{lat:number;lng:number}, options: Record<string, unknown>) => new Layer(options).setLatLng(coordinate), divIcon: (value: unknown) => value,
-      circleMarker: (coordinate: [number, number], options: Record<string, unknown>) => new Layer(options).setLatLng(coordinate),
-      latLngBounds: (points: [number, number][]) => ({points}), point: (x: number, y: number) => ({x,y}) },
-  });
-  const helper = runInContext(scripts + '\nArchSearchComparison;', context) as Helpers;
-  const modern = new MapView(), historical = new MapView();
-  const controller = helper.create({ modern, historical, initial: { modern_basemap: 'natural', sync_centers: true, modern_view: null, history_view: null }, onSelect: () => undefined, onChanged: () => undefined, onEvidence: () => undefined });
-  assert.equal(nodes.get('comparison-modern-badge')!.textContent, '底图加载中');
-  assert.equal(nodes.get('comparison-modern-badge')!.dataset.basemap, 'loading');
-  pending[0]({ ok: true, json: async () => land }); await tick();
-  assert.equal(nodes.get('comparison-modern-badge')!.textContent, '本地自然轮廓');
-  assert.equal(nodes.get('comparison-modern-badge')!.dataset.basemap, 'natural');
-  assert.equal(controller.snapshot(null).modern.basemap, 'natural');
+test('modern reference stays pending until both official WMTS layers load', async () => {
+  const h = harness();
+  assert.equal(h.node('comparison-modern-badge').textContent, '底图加载中');
+  await respond(h, verifiedConfig);
+  assert.equal(h.tiles.length, 2);
+  for (const [layer, code, maxNativeZoom] of [[h.tiles[0], 'vec', 18], [h.tiles[1], 'cva', 19]] as const) {
+    assert.equal(layer.options.opacity, 0);
+    assert.equal(layer.options.maxNativeZoom, maxNativeZoom);
+    assert.equal(layer.options.subdomains, '01234567');
+    assert.equal(h.modern.hasLayer(layer), true);
+    assert.equal(h.historical.hasLayer(layer), false);
+    const url = new URL(String(layer.options.uri).replace('{s}', '0'));
+    assert.equal(url.origin, 'https://t0.tianditu.gov.cn');
+    assert.equal(url.pathname, `/${code}_w/wmts`);
+    assert.equal(url.searchParams.get('TILEMATRIXSET'), 'w');
+    assert.equal(url.searchParams.get('TILEMATRIX'), '{z}');
+    assert.equal(url.searchParams.get('TILEROW'), '{y}');
+    assert.equal(url.searchParams.get('TILECOL'), '{x}');
+    assert.equal(url.searchParams.get('LAYER'), code);
+    assert.equal(url.searchParams.get('tk'), verifiedConfig.browser_key);
+  }
+  tileLoaded(h.tiles[0]);
+  h.tiles[1].fire('load'); await tick();
+  assert.equal(h.controller.snapshot(null).modern.basemap, 'loading');
+  assert.equal(h.node('modern-map-attribution').hidden, true);
+  assert.equal(h.controller.snapshot(null).modern.approval, null);
+  tileLoaded(h.tiles[1]); await tick();
+  assert.equal(h.controller.snapshot(null).modern.basemap, 'tianditu');
+  assert.equal(h.controller.snapshot(null).modern.approval?.number, verifiedConfig.approval.number);
+  assert.equal(h.controller.snapshot(null).modern.approval?.source_url, verifiedConfig.approval.source_url);
+  assert.equal(h.node('comparison-modern-badge').dataset.basemap, 'tianditu');
+  assert.equal(h.node('modern-map-approval').textContent, `底图审图号 ${verifiedConfig.approval.number}`);
+  assert.equal(h.node('modern-map-approval').href, verifiedConfig.approval.source_url);
+  assert.equal(h.node('modern-map-attribution').hidden, false);
+  assert.equal(h.tiles.every(layer => layer.options.opacity === 1), true);
+  assert.equal(JSON.stringify(h.controller.snapshot(null)).includes(verifiedConfig.browser_key), false);
+});
+
+test('an official tile error removes both layers and clears review evidence until a complete retry', async () => {
+  const h = harness(); await respond(h, verifiedConfig);
+  tileLoaded(h.tiles[0]); tileLoaded(h.tiles[1]); await tick();
+  assert.equal(h.controller.snapshot(null).modern.basemap, 'tianditu');
+  h.tiles[1].fire('tileerror'); await tick();
+  assert.equal(h.controller.snapshot(null).modern.approval, null);
+  assert.equal(h.node('modern-map-approval').href, '');
+  assert.equal(h.node('modern-map-attribution').hidden, true);
+  assert.equal(h.tiles.slice(0, 2).some(layer => h.modern.hasLayer(layer)), false);
+  await respond(h, land);
+  assert.equal(h.controller.snapshot(null).modern.basemap, 'natural');
+  h.node('retry-modern-land').fire('click'); await respond(h, { ...verifiedConfig, approval: null });
+  tileLoaded(h.tiles[0]); tileLoaded(h.tiles[1]); await tick();
+  assert.equal(h.controller.snapshot(null).modern.basemap, 'natural');
+  tileLoaded(h.tiles[2]); tileLoaded(h.tiles[3]); await tick();
+  assert.equal(h.controller.snapshot(null).modern.basemap, 'tianditu');
+  assert.equal(h.node('modern-map-approval').textContent, '审图号待核验');
+  assert.equal(h.controller.snapshot(null).modern.approval, null);
+  assert.equal(h.node('tile-warning').hidden, true);
+});
+
+test('a stalled official layer times out and late tile events cannot replace the fallback', async () => {
+  const h = harness(); await respond(h, verifiedConfig);
+  tileLoaded(h.tiles[0]);
+  h.expireProvider(); await tick();
+  await respond(h, land);
+  tileLoaded(h.tiles[1]); await tick();
+  assert.equal(h.controller.snapshot(null).modern.basemap, 'natural');
+  assert.equal(h.controller.snapshot(null).modern.approval, null);
+  assert.equal(h.tiles.some(layer => h.modern.hasLayer(layer)), false);
+});
+
+test('approval evidence rejects nonofficial domains and links containing the browser key', async () => {
+  for (const source_url of ['https://tianditu.gov.cn.example.invalid/', `https://www.tianditu.gov.cn/?tk=${verifiedConfig.browser_key}`]) {
+    const h = harness();
+    await respond(h, { ...verifiedConfig, approval: { ...verifiedConfig.approval, source_url } });
+    tileLoaded(h.tiles[0]); tileLoaded(h.tiles[1]); await tick();
+    assert.equal(h.controller.snapshot(null).modern.basemap, 'tianditu');
+    assert.equal(h.controller.snapshot(null).modern.approval, null);
+    assert.equal(h.node('modern-map-approval').href, '');
+  }
+});
+
+test('approval display accepts the same registration number range as server configuration', async () => {
+  const h = harness();
+  const approval = { ...verifiedConfig.approval, number: 'GS(2026)73号' };
+  await respond(h, { ...verifiedConfig, approval });
+  tileLoaded(h.tiles[0]); tileLoaded(h.tiles[1]); await tick();
+  assert.equal(h.node('modern-map-approval').textContent, `底图审图号 ${approval.number}`);
 });
 
 test('zoomanim synchronizes partner zoom transition smoothly without bounce-back feedback loops', () => {

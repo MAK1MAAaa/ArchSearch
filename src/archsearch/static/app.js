@@ -74,8 +74,6 @@
     let llmView = null;
     let historicalMap = null;
     let mapComparison = null;
-    let modernBoundaries = null;
-    let modernCountries = null;
     const fieldLabels = {
         title: "地点名称", names: "别名", description: "原始描述", description_zh: "中文描述／译文", source_refs: "来源资格片段", types: "地点类型",
         periods: "原始时期", details: "原始补充记录", search_text: "检索文本",
@@ -1826,34 +1824,12 @@
     llmView = ArchSearchLlm.create({ onChange: () => { updateSearchAvailability(); } });
     llmView.setRequested(pendingLink?.enhance === true);
     initializeMap();
-    modernBoundaries = ArchSearchModernBoundaries.create({ map: state.map, onStatus: (status) => {
-            const label = byId("modern-boundaries-status", HTMLElement);
-            label.textContent = status.message;
-            label.dataset.state = status.state;
-            const alert = byId("modern-boundaries-alert", HTMLElement);
-            alert.hidden = status.state !== "error" && status.state !== "unavailable";
-            alert.textContent = alert.hidden ? "" : status.message;
-            const retry = byId("modern-boundaries-retry", HTMLButtonElement);
-            const retryOwnedFocus = document.activeElement === retry;
-            retry.hidden = status.state !== "error";
-            retry.disabled = status.state === "loading";
-            if (retryOwnedFocus && retry.hidden) {
-                const target = alert.hidden ? byId("modern-map-title", HTMLElement) : alert;
-                target.tabIndex = -1;
-                target.focus({ preventScroll: true });
-            }
-        } });
-    byId("modern-boundaries-retry", HTMLButtonElement).addEventListener("click", () => { void modernBoundaries?.retry(); });
     mapComparison = ArchSearchComparison.create({
         modern: state.map, historical: historicalMap, initial: initialComparison.state,
-        getModernBoundaryVersion: () => modernBoundaries?.getState().sourceVersion ?? null,
         onSelect: (id, opener, options) => { void selectSite(id, { fromMap: true, opener, moveMap: options?.moveMap ?? true, showDetail: options?.moveMap !== false }); },
         onChanged: saveViewLink,
         onEvidence: openCurrentDetail,
     });
-    const countryWarning = byId("modern-countries-warning", HTMLElement);
-    modernCountries = ArchSearchModernCountries.create({ map: state.map, onError: failed => { countryWarning.hidden = !failed; } });
-    byId("modern-countries-retry", HTMLButtonElement).addEventListener("click", () => { void modernCountries?.reload(); });
     historyView = ArchSearchHistory.create({
         map: historicalMap, tiles: null, fixedHistorical: true, automaticOnly: true, sharedRenderer: mapComparison.getHistoricalRenderer(),
         onCommittedView: saveViewLink,

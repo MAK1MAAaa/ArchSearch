@@ -21,7 +21,7 @@ def main() -> None:
     commands.add_parser("prepare", help="联网下载固定版本模型并构建本地索引")
     commands.add_parser("prepare-history", help="准备固定版本 Cliopatria 历史疆域本地缓存")
     commands.add_parser("coverage", help="离线报告资料来源、国家／地区覆盖及未知状态")
-    serve = commands.add_parser("serve", help="只加载本地资源，启动网页及 API")
+    serve = commands.add_parser("serve", help="启动网页及 API，支持可选的天地图浏览器配置")
     serve.add_argument("--host", default="127.0.0.1")
     serve.add_argument("--port", type=int, default=8000)
     evaluate = commands.add_parser("evaluate", help="输出中英查询的排名、耗时及已标注指标")
@@ -48,17 +48,23 @@ def main() -> None:
             import uvicorn
 
             from archsearch.api import create_app
-            from archsearch.env_config import EnvConfigError, load_env_config
+            from archsearch.env_config import (
+                EnvConfigError,
+                load_env_config,
+                load_modern_map_env_config,
+            )
             from archsearch.llm import LlmManager
 
+            env_path = Path.cwd() / ".env"
             try:
-                config = load_env_config(Path.cwd() / ".env")
+                config = load_env_config(env_path)
             except EnvConfigError as error:
                 print(f"ArchSearch: {error} 基础检索和地图继续启动。", file=sys.stderr)
                 llm = LlmManager(environment_config_invalid=True)
             else:
                 llm = LlmManager.from_environment(config)
-            uvicorn.run(create_app(args.home, llm=llm), host=args.host, port=args.port)
+            app = create_app(args.home, llm=llm, modern_map=load_modern_map_env_config(env_path))
+            uvicorn.run(app, host=args.host, port=args.port)
         else:
             from archsearch.evaluation import evaluate_corpus
 

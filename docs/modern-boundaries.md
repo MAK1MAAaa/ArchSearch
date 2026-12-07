@@ -1,24 +1,32 @@
-# 现代边界线与国家范围
+# 天地图现代底图
 
-现代图使用本地陆地轮廓、陆地国界线和可点击的国家面。中国国家面统一包含台湾、香港、澳门，点击这三个地区会打开同一中国详情。台湾海峡保留为水域。历史图继续使用对应年份的疆域资料。
+现代图使用天地图的 Web Mercator 矢量底图 `vec_w` 和中文注记 `cva_w`。两层负责现代境界和地名。遗址点仍按其来源坐标叠加。历史图继续使用 Cliopatria 年度疆域和本地自然轮廓，两图共享缩放并支持同步平移。[天地图地图服务文档](https://lbs.tianditu.gov.cn/server/MapService.html)
 
-陆地国界线使用 Natural Earth 1:50m Admin 0 land boundary lines 5.1.0。香港 `1746708389` 和澳门 `1746705295` 在来源的中国视角 `FCLASS_CN` 字段中标为地区界线，构建时将两条线排除。其余 388 条保留原分类和坐标，其中 353 条国际边界使用实线，其余争议线、控制线和未定等线使用虚线。线层覆盖陆地国界，浅色外描边帮助辨认，点位仍可独立点击。[边界资料说明](https://www.naturalearthdata.com/downloads/50m-cultural-vectors/50m-admin-0-boundary-lines-2/)
+2026 年 12 月 7 日核对天地图国家门户。首页地图把矢量底图与中文注记合用，标注 `GS（2026）4921号`。页面在两种瓦片均成功加载后，在现代图左下角常显天地图署名和对应底图审图号。该号码的依据是天地图底图。工程应用中的遗址专题叠加、历史地图及对外发布另按适用的地图审核规定处理。[天地图国家门户](https://www.tianditu.gov.cn/) · [天地图版权声明](https://www.tianditu.gov.cn/about/copyright) · [地图审核管理规定](https://www.fmprc.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhflfg/dtdmxgfl/202303/P020230313586143347764.pdf)
 
-中国国家面采用 Natural Earth 1:10m China POV 5.1.1 核验地区归属。台北位于上游 `CHN` 要素内，香港 `HKG`、澳门 `MAC` 与 `CHN` 共用主权代码 `CH1`。现有 1:110m 陆地几何用于中国及周边地区，港澳以 1:10m 资料补足可点击范围。源几何按同一中国要素展示，点击或悬停使用同一名称与来源。交互面只填色，国界描线由独立线层提供。[中国视角数据](https://www.naturalearthdata.com/downloads/10m-cultural-vectors/)
+## 本地配置
 
-两组资料固定在 Natural Earth [`v5.1.2`](https://github.com/nvkelso/natural-earth-vector/tree/f1890d9f152c896d250a77557a5751a93d494776) 的同一提交，采用 Natural Earth 公有领域条款。当前图层用于本地研究，以陆地国界参照为范围。公开发布中国国界图所用的标准样图和审图要求见自然资源部规定。[Natural Earth 许可](https://www.naturalearthdata.com/about/terms-of-use/) · [公开地图内容表示规范](https://www.fmprc.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhflfg/dtdmxgfl/202303/P020230313585504979937.pdf)
+用开发者控制台获取供浏览器使用的应用 Key，并按实际打开的本机或远程域名配置授权。打开项目本地 `.env`，设置 `ARCHSEARCH_TIANDITU_BROWSER_KEY` 后重启 `archsearch serve`。该 Key 会交给浏览器直接请求官方瓦片，适用于浏览器应用的受限凭据。请将密钥保留在忽略的 `.env` 或进程环境中。[天地图应用授权](https://lbs.tianditu.gov.cn/authorization/authorization.html)
 
-## 可复现来源
+可通过 `ARCHSEARCH_TIANDITU_APPROVAL_NUMBER` 和 `ARCHSEARCH_TIANDITU_APPROVAL_URL` 同时指定有官方出处的底图审图号和证据链接。两项均未设置时使用上述国家门户对应的底图审图号。提供不完整或无效的审图依据时，页面显示“审图号待核验”。
 
-源 URL、版本文件、处理记录和 SHA-256 分别见[陆地国界来源清单](../src/archsearch/static/data/modern-boundaries-source.json)和[交互面来源清单](../src/archsearch/static/data/modern-countries-source.json)。图层坐标和相邻世界副本的经度处理沿用原始几何。
+未配置获授权的 Key、离线或任一瓦片层失败时，现代图使用只含自然地理的本地轮廓，并提供重试。地图导出按当前可见来源记录底图与审图信息。分享链接保存相机、年份和选择，接收方使用其运行环境的天地图配置。
 
-在仓库根目录使用已有Node.js和pnpm环境执行：
+## 对照标准样图
 
-```powershell
-node --experimental-strip-types scripts/build-modern-boundaries.ts --download
-pnpm build:modern-countries --download
-```
+用自然资源部《公开地图内容表示规范》和中国全图界线版 `GS(2023)2762` 对照在线瓦片。两者分别是表示规范和标准样图。动态底图的审图号取自天地图的电子地图服务。[公开地图内容表示规范](https://www.fmprc.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhflfg/dtdmxgfl/202303/P020230313585504979937.pdf) · [自然资源部中国全图界线版](https://bzdt.ch.mnr.gov.cn/browse.html?picId=4o28b0625501ad13015501ad2bfc2192)
 
-首次下载保存在 `.archsearch/downloads/`。已有固定缓存时可省略 `--download`，也可用 `--source-cache <目录>` 指定缓存。构建校验源文件 SHA-256。运行网页直接使用仓库中的派生文件，CI 校验已提交的资产。
+已查看公开发布的《中国国界线标准样图》及南海诸岛附图，确认主国界、台湾岛、海南岛、海岸线和南海诸岛的对照范围。港澳的细部表示按适用比例尺查阅规范。[政府公开附件中的国界标准样图及南海诸岛附图](https://fdi.swt.fujian.gov.cn/uploadfiles/file/20240904/1725417261979732.pdf#page=26)
 
-国界线和国家范围均有各自的加载状态与重试入口。研究导出记录实际显示的国界版本 `5.1.0-cn-regions-v2`。
+在天地图国家门户的电子地图，6 级视野确认了香港特别行政区、澳门特别行政区、台湾省及南海四大群岛的注记。7 级视野确认了台湾海峡、钓鱼岛、赤尾屿及曾母暗沙，南海视野可见海上断续线。[天地图国家门户](https://www.tianditu.gov.cn/)
+
+| 核对视图 | 核对项 |
+| --- | --- |
+| 中国全图 | 平移检查各陆地国界，分别定位西部、北部、东北和西南，比较线位和表示方式。 |
+| 台湾及邻近海域 | 检查台湾岛与大陆的国家级表示，放大核对钓鱼岛、赤尾屿等注记。 |
+| 珠江口 | 放大检查香港、澳门采用特别行政区表示，核对适用比例尺与注记。 |
+| 南海诸岛 | 从海南以南向南核对东沙、西沙、中沙、南沙及曾母暗沙等，并检查黄岩岛和海上相关表示。 |
+
+本机预览已使用应用授权的浏览器端 Key 核对真实瓦片。4 至 8 级视野抽查了中国全景、西部及东北陆界、港澳台、钓鱼岛和赤尾屿、南海四大群岛、黄岩岛与曾母暗沙。桌面及 390 px 视口均能看到天地图署名和底图审图号。服务端与前端自动测试另使用隔离样例验证失败回退。
+
+上一版本的 Natural Earth 线和交互面作为可复现资料留在仓库。当前离线现代图使用 Natural Earth 自然陆地轮廓，旧政治矢量未接入现行页面。[前版线来源清单](../src/archsearch/static/data/modern-boundaries-source.json) · [前版交互面来源清单](../src/archsearch/static/data/modern-countries-source.json) · [Natural Earth 许可](https://www.naturalearthdata.com/about/terms-of-use/)

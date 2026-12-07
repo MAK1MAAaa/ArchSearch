@@ -10,11 +10,23 @@ from typing import Any
 import httpx
 import pytest
 
-from archsearch.env_config import MAX_ENV_BYTES, EnvConfigError, load_env_config, parse_env_config
+from archsearch.env_config import (
+    MAX_ENV_BYTES,
+    EnvConfigError,
+    EnvModernMapConfig,
+    ModernMapApproval,
+    load_env_config,
+    load_modern_map_env_config,
+    parse_env_config,
+)
 from archsearch.llm import LlmManager
 
 KEYS = ("fixture-env-key-one-not-real", "fixture-env-key-two-not-real")
 BASE = "https://api.example.test/v1"
+MAP_KEY = "fixture_map_browser_key_32_chars"
+MAP_KEY_NAME = "ARCHSEARCH_TIANDITU_BROWSER_KEY"
+MAP_NUMBER_NAME = "ARCHSEARCH_TIANDITU_APPROVAL_NUMBER"
+MAP_URL_NAME = "ARCHSEARCH_TIANDITU_APPROVAL_URL"
 
 
 def env_text(*, keys: tuple[str, ...] = KEYS, model: str = "qwen-fixture") -> str:
@@ -129,6 +141,55 @@ def test_explicit_file_read_is_bounded_utf8_and_missing_files_stay_optional(tmp_
         load_env_config(source, {})
 
 
+def test_map_key_only_uses_the_verified_portal_attribution(tmp_path: Path) -> None:
+    file = tmp_path / ".env"
+    assert load_modern_map_env_config(file, {}) == EnvModernMapConfig()
+    config = load_modern_map_env_config(file, {MAP_KEY_NAME: MAP_KEY})
+    assert config.browser_key is not None and config.browser_key.get_secret_value() == MAP_KEY
+    assert config.approval == ModernMapApproval("GS(2026)4921号", "https://www.tianditu.gov.cn/")
+    assert MAP_KEY not in repr(config)
+
+
+def test_map_normalizes_independent_settings_and_prefers_process_values(tmp_path: Path) -> None:
+    file = tmp_path / ".env"
+    file.write_text(
+        f"{MAP_KEY_NAME}='{MAP_KEY}'\n{MAP_NUMBER_NAME}='gs（２０２５）００１号'\n"
+        f"{MAP_URL_NAME}='https://www.TIANDITU.gov.cn:443/approval' # source\n",
+        encoding="utf8",
+    )
+    config = load_modern_map_env_config(file, {MAP_URL_NAME: "https://bzdt.ch.mnr.gov.cn/approval"})
+    assert config.browser_key is not None and config.browser_key.get_secret_value() == MAP_KEY
+    assert config.approval == ModernMapApproval("GS(2025)001号", "https://bzdt.ch.mnr.gov.cn/approval")
+    assert load_modern_map_env_config(file, {MAP_KEY_NAME: "invalid"}) == EnvModernMapConfig()
+
+
+@pytest.mark.parametrize("override", [
+    {MAP_NUMBER_NAME: ""},
+    {MAP_NUMBER_NAME: "invalid", MAP_URL_NAME: "https://www.tianditu.gov.cn/"},
+    {MAP_NUMBER_NAME: "GS(2025)001号", MAP_URL_NAME: "http://tianditu.gov.cn/"},
+    {MAP_NUMBER_NAME: "GS(2025)001号", MAP_URL_NAME: "https://fake.tianditu.gov.cn.example/"},
+    {MAP_NUMBER_NAME: "GS(2025)001号", MAP_URL_NAME: "https://tianditu.gov.cn@other.example/"},
+    {MAP_NUMBER_NAME: "GS(2025)001号", MAP_URL_NAME: "https://tianditu.gov.cn:444/"},
+    {MAP_NUMBER_NAME: "GS(2025)001号", MAP_URL_NAME: f"https://tianditu.gov.cn/?tk={MAP_KEY}"},
+])
+def test_missing_or_invalid_approval_only_disables_its_display(
+    override: dict[str, str], tmp_path: Path,
+) -> None:
+    config = load_modern_map_env_config(tmp_path / ".env", {MAP_KEY_NAME: MAP_KEY, **override})
+    assert config.browser_key is not None and config.approval is None
+
+
+def test_bad_map_file_entries_do_not_change_model_configuration(tmp_path: Path) -> None:
+    file = tmp_path / ".env"
+    file.write_text(f"{env_text()}{MAP_KEY_NAME} missing-equals\n", encoding="utf8")
+    assert load_modern_map_env_config(file, {}) == EnvModernMapConfig()
+    assert tokens(load_env_config(file, {})) == list(KEYS)
+    file.write_text(
+        f"{MAP_KEY_NAME}={MAP_KEY}\n{MAP_KEY_NAME}={MAP_KEY}\n", encoding="utf8",
+    )
+    assert load_modern_map_env_config(file, {}) == EnvModernMapConfig()
+
+
 def test_seeded_manager_is_offline_and_only_exposes_safe_pool_metadata() -> None:
     def forbidden(request: httpx.Request) -> httpx.Response:
         raise AssertionError("environment seeding must not contact an upstream")
@@ -168,7 +229,7 @@ def test_only_serve_loads_the_explicit_cwd_file_and_does_not_print_keys(
     from archsearch import api, cli, env_config
 
     monkeypatch.chdir(tmp_path)
-    (tmp_path / ".env").write_text(env_text(), encoding="utf8")
+    (tmp_path / ".env").write_text(f"{env_text()}{MAP_KEY_NAME}={MAP_KEY}\n", encoding="utf8")
     loader = env_config.load_env_config
     reads: list[Path] = []
 
@@ -178,14 +239,17 @@ def test_only_serve_loads_the_explicit_cwd_file_and_does_not_print_keys(
 
     captured: dict[str, Any] = {}
 
-    def app(home: Path, *, llm: LlmManager) -> str:
+    def app(home: Path, *, llm: LlmManager, modern_map: EnvModernMapConfig) -> str:
         captured["llm"] = llm
+        captured["modern_map"] = modern_map
         return "fixture-app"
 
     def run(application: Any, **kwargs: Any) -> None:
         captured["application"] = application
 
     monkeypatch.setattr(env_config, "load_env_config", isolated)
+    load_map = env_config.load_modern_map_env_config
+    monkeypatch.setattr(env_config, "load_modern_map_env_config", lambda path: load_map(path, {}))
     monkeypatch.setattr(api, "create_app", app)
     monkeypatch.setattr(uvicorn, "run", run)
     monkeypatch.setattr(sys, "argv", ["archsearch", "serve"])
@@ -193,8 +257,9 @@ def test_only_serve_loads_the_explicit_cwd_file_and_does_not_print_keys(
     assert reads == [tmp_path / ".env"]
     assert captured["application"] == "fixture-app"
     assert captured["llm"].public_config().key_count == 2
+    assert captured["modern_map"].browser_key.get_secret_value() == MAP_KEY
     output = capsys.readouterr()
-    assert all(key not in output.out + output.err for key in KEYS)
+    assert all(key not in output.out + output.err for key in (*KEYS, MAP_KEY))
 
 
 def test_help_and_prepare_never_load_dotenv(
@@ -206,6 +271,7 @@ def test_help_and_prepare_never_load_dotenv(
         raise AssertionError("non-serve commands must not read dotenv")
 
     monkeypatch.setattr(env_config, "load_env_config", forbidden)
+    monkeypatch.setattr(env_config, "load_modern_map_env_config", forbidden)
     monkeypatch.setattr(sys, "argv", ["archsearch", "--help"])
     with pytest.raises(SystemExit) as exited:
         cli.main()
@@ -235,7 +301,7 @@ def test_serve_ignores_invalid_optional_model_settings_without_echoing_secrets(
     managers: list[LlmManager] = []
     served: list[str] = []
 
-    def app(home: Path, *, llm: LlmManager) -> str:
+    def app(home: Path, *, llm: LlmManager, modern_map: EnvModernMapConfig) -> str:
         managers.append(llm)
         return "fixture-app"
 
