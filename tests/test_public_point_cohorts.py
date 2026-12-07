@@ -69,10 +69,10 @@ def test_public_point_search_catalogue_and_provenance(
         assert spain["total"] == 69
         assert sum(point["id"].startswith("auth:es-dera:") for point in spain["points"]) == 23
         taiwan = client.get("/api/catalogue?country=TW").json()
-        assert taiwan["total"] == len(taiwan["points"]) == 54
+        assert taiwan["total"] == len(taiwan["points"]) == 94
         assert all(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"])
         countries = client.get("/api/coverage").json()["countries"]
-        assert {"id": "TW", "label": "Taiwan", "count": 54} in countries
+        assert {"id": "TW", "label": "Taiwan", "count": 94} in countries
         detail = client.get("/api/sites/auth:tw-moc:19831228000008").json()
         assert detail["title"] == "赤嵌樓"
         assert detail["chronology"]["phases"] == []
@@ -96,8 +96,8 @@ def test_public_point_search_catalogue_and_provenance(
             ("GB", "auth:gb-cadw:", 111),
             ("TH", "auth:th-fad:", 17),
             ("GB", "auth:gb-hes-pic:", 31),
-            ("PR", "auth:nps-caribbean:", 5),
-            ("VI", "auth:nps-caribbean:", 2),
+            ("PR", "auth:nps-caribbean:", 7),
+            ("VI", "auth:nps-caribbean:", 4),
             ("PE", "auth:pe-mincul:", 9),
             ("IN", "auth:in-public:", 51),
             ("LK", "auth:lk-public:", 6),
@@ -130,7 +130,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("KE", "auth:ke-public:", 6),
             ("UY", "auth:uy-public:", 11),
             ("PY", "auth:py-public:", 8),
-            ("KZ", "auth:kz-public:", 5),
+            ("KZ", "auth:kz-public:", 6),
             ("UZ", "auth:uz-public:", 8),
             ("GB", "auth:gb-nhle:", 29),
             ("EC", "auth:ec-public:", 6),
@@ -147,7 +147,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("ZM", "auth:zm-public:", 8),
             ("ID", "auth:id-public:", 19),
             ("KG", "auth:kg-public:", 8),
-            ("TJ", "auth:tj-public:", 6),
+            ("TJ", "auth:tj-public:", 7),
             ("GB", "auth:gb-dfc-hed:", 60),
             ("SN", "auth:sn-public:", 8),
             ("BJ", "auth:bj-public:", 7),
@@ -282,8 +282,8 @@ def test_public_point_search_catalogue_and_provenance(
         assert malindi["repr_point"] == [40.12965, -3.22395]
         assert malindi["geography"]["countries"] == ["KE"]
         assert malindi["chronology"]["status"] == "insufficient"
-        assert {"id": "PR", "label": "Puerto Rico", "count": 9} in countries
-        assert {"id": "VI", "label": "United States Virgin Islands", "count": 9} in countries
+        assert {"id": "PR", "label": "Puerto Rico", "count": 11} in countries
+        assert {"id": "VI", "label": "United States Virgin Islands", "count": 11} in countries
         lighthouse = client.get("/api/sites/auth:nps-caribbean:81000560").json()
         assert lighthouse["repr_point"] == [-67.270805, 18.361977777777778]
         assert client.get("/api/sites/auth:nps-caribbean:97001269").status_code == 404

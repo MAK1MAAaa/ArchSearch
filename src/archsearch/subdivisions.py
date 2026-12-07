@@ -19,17 +19,17 @@ from archsearch.domain import Site, SourceReference
 from archsearch.supplement_data import SourceArtifact
 
 DATA_DIR = Path(__file__).with_name("data")
-VERSION: Literal["source-subdivisions-v12"] = "source-subdivisions-v12"
+VERSION: Literal["source-subdivisions-v13"] = "source-subdivisions-v13"
 REVIEW_FILE = "subdivision_review.json"
 PAYLOAD_FILE = "subdivisions.json"
 MANIFEST_FILE = "subdivisions_manifest.json"
 MAX_PAYLOAD_BYTES = 8 * 1024 * 1024
 MAX_REVIEW_BYTES = 8 * 1024 * 1024
 MAX_MANIFEST_BYTES = 64 * 1024
-REVIEW_SHA256 = "86cc1a6df01d5b3ad240c83e531c41881518f29c0192240665bf411bf5a662ab"
-PAYLOAD_SHA256 = "aeba870af4bae0fb21070c678c9942045ffa2818b619fec069119a83a2e224a2"
+REVIEW_SHA256 = "4076ba8fa7db64d84a668b0cef7ae45c50e2a7e2db9dcfc8b684b299a3150e99"
+PAYLOAD_SHA256 = "079319d91da63f3ad33d077b4313e9ffba69714fd2db3dfd1cff1bf67e3673b6"
 SOURCE_REVIEW_SHA256 = "f96f4ef463ef7001912ee1293e08f9b99bae62c73608f40270ea0122096e18f8"
-SOURCE_FACTS_SHA256 = "8bfa1a92057ac099375f71514a2c61ac83bee619f2fef27e83b15967766a8906"
+SOURCE_FACTS_SHA256 = "79f49b634bdae35b239ea2352dca7aaba9d6a15a28d6590441179c1ad5472cda"
 SUBDIVISION_PATTERN = r"^[A-Z]{2}:[a-z0-9][a-z0-9-]{0,63}$"
 PREPARATION_HINT = (
     "请运行 python -m archsearch.subdivisions --rebuild 修复来源省区索引并重启服务。"
@@ -124,7 +124,7 @@ class ExtraMembership(BaseModel):
 class SubdivisionReview(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
     schema_version: Literal[1]
-    version: Literal["source-subdivisions-v12"]
+    version: Literal["source-subdivisions-v13"]
     corpus_version: StrictStr = Field(min_length=1)
     corpus_ids_sha256: StrictStr = Field(pattern=r"^[0-9a-f]{64}$")
     corpus_countries_sha256: StrictStr = Field(pattern=r"^[0-9a-f]{64}$")
@@ -158,7 +158,7 @@ class SubdivisionMembership(BaseModel):
 class SubdivisionPayload(BaseModel):
     model_config = ConfigDict(extra="forbid", frozen=True)
     schema_version: Literal[1]
-    version: Literal["source-subdivisions-v12"]
+    version: Literal["source-subdivisions-v13"]
     corpus_version: StrictStr = Field(min_length=1)
     corpus_ids_sha256: StrictStr = Field(pattern=r"^[0-9a-f]{64}$")
     corpus_countries_sha256: StrictStr = Field(pattern=r"^[0-9a-f]{64}$")

@@ -1413,6 +1413,23 @@ SPARSE_MIDWAY_PUBLIC_HISTORY = NamedPlaceCohort(
 )
 
 
+LOW_COVERAGE_ARCHAEOLOGY_AND_CIVIC_SITES = NamedPlaceCohort(
+    "low-coverage-archaeology-and-civic-sites-v1",
+    "global-v25",
+    "low_coverage_archaeology_and_civic_sites",
+    "caaac75c4020a72a2bea4a18dbaa81ee691e1c854dceea3f8e233b0590c3f921",
+    "0ead5ac160ce49f04e0a78fe3372bb93940eededeeb0ab15e3240d8207a4dccb",
+)
+
+TAIWAN_ICULTURE_LOCAL_MONUMENTS = NamedPlaceCohort(
+    "taiwan-iculture-local-monuments-v1",
+    "global-v25",
+    "taiwan_iculture_local_monuments",
+    "c2ac5b7ec9810606bde5555211de44258b3d1c739ee576ace8b3db6c8af0a9cf",
+    "9b3e1b2dd6021ab7ebde230ce09358e0317e90a2922f578265c82753cfd25f90",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -1552,6 +1569,8 @@ POINT_COHORTS = (
     SPARSE_MARKET_TOWNS_AND_MUSEUMS,
     SPARSE_ISLAND_CHAPEL_AND_HISTORIC_SHORE,
     SPARSE_MIDWAY_PUBLIC_HISTORY,
+    LOW_COVERAGE_ARCHAEOLOGY_AND_CIVIC_SITES,
+    TAIWAN_ICULTURE_LOCAL_MONUMENTS,
 )
 
 
