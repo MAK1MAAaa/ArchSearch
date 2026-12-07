@@ -175,7 +175,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("PT", "auth:pt-public:", 17),
             ("MD", "auth:md-public:", 10),
             ("RO", "auth:ro-public:", 10),
-            ("BM", "auth:bm-public:", 11),
+            ("BM", "auth:bm-public:", 12),
             ("KY", "auth:ky-public:", 12),
             ("NU", "auth:nu-public:", 11),
             ("KR", "auth:kr-khs:", 21),
@@ -192,7 +192,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("CM", "auth:cm-public:", 12),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 10),
-            ("CN", "auth:cn-public:", 483),
+            ("CN", "auth:cn-public:", 513),
             ("TR", "auth:tr-public:", 13),
             ("MZ", "auth:mz-public:", 10),
             ("AO", "auth:ao-public:", 10),
@@ -211,9 +211,9 @@ def test_public_point_search_catalogue_and_provenance(
             ("AU", "auth:au-sa-shr:", 8),
             ("AU", "auth:au-nsw-shr:", 5),
             ("US", "auth:us-southwest:", 14),
-            ("AZ", "auth:az-public:", 7),
+            ("AZ", "auth:az-public:", 8),
             ("AW", "auth:aw-public:", 11),
-            ("CW", "auth:cw-public:", 11),
+            ("CW", "auth:cw-public:", 12),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
             ("FO", "auth:fo-public:", 11),
@@ -248,7 +248,7 @@ def test_public_point_search_catalogue_and_provenance(
             for source in elizabeth_farm["source_refs"]
         )
         assert {"id": "AW", "label": "Aruba", "count": 11} in countries
-        assert {"id": "CW", "label": "Curaçao", "count": 11} in countries
+        assert {"id": "CW", "label": "Curaçao", "count": 12} in countries
         bushiribana = client.get("/api/sites/auth:aw-public:geonames-10280574").json()
         assert bushiribana["repr_point"] == [-69.97677, 12.55355]
         assert any(
@@ -489,7 +489,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert pelisor["repr_point"] == [25.53915, 45.36057]
         assert "its own ticketed route" in pelisor["details"]
 
-        assert {"id": "BM", "label": "Bermuda", "count": 11} in countries
+        assert {"id": "BM", "label": "Bermuda", "count": 12} in countries
         assert {"id": "KY", "label": "Cayman Islands", "count": 12} in countries
         talava = client.get("/api/sites/auth:nu-public:talava-arches").json()
         assert talava["repr_point"] == [-169.87741666666668, -18.95925]

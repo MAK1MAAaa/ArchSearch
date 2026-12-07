@@ -1898,6 +1898,55 @@ CARIBBEAN_AND_PACIFIC_LOW_COVERAGE_HISTORICAL_PLACES = NamedPlaceCohort(
 )
 
 
+CHINA_SOUTHWEST_ARCHAEOLOGICAL_RESEARCH_SITES = NamedPlaceCohort(
+    "china-southwest-archaeological-research-sites-v1",
+    "global-v25",
+    "china_southwest_archaeological_research_sites",
+    "93665b50a74b95d6d4211b7ae2cf535e55400dc07e7bbe961eaaec8e583dd762",
+    "121b2fd2c23993fcfdaa3f44d0675d083593dc05dc8ddd059e50be0824de620b",
+)
+
+CHINA_XINJIANG_INNER_MONGOLIA_GUIZHOU_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "china-xinjiang-inner-mongolia-guizhou-registered-heritage-v1",
+    "global-v25",
+    "china_xinjiang_inner_mongolia_guizhou_registered_heritage",
+    "4508aad3a81244dd583560b3f10e5f55e9f59e043b780a10886da34eb25f652e",
+    "6a30c054a2482fdd75912c61c8130288567f360d73d0cf1095b18b54305dc299",
+)
+
+HAINAN_PUBLIC_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "hainan-public-registered-heritage-v1",
+    "global-v25",
+    "hainan_public_registered_heritage",
+    "8c4da03d69609786f84a69068a4ef3a993357e8ccb7959543c14badf5d9b4eaf",
+    "ad2074a2e7f2b37b0e44d53716a9b65f28d4e741fef898b69764f325f44097f2",
+)
+
+HUBEI_PRE_AND_EARLY_HISTORIC_ARCHAEOLOGICAL_PLACES = NamedPlaceCohort(
+    "hubei-pre-and-early-historic-archaeological-places-v1",
+    "global-v25",
+    "hubei_pre_and_early_historic_archaeological_places",
+    "2daa071d943fbdf11ffa9c7c1caa801d6b657e7403ff29f347201ad348e5b5a2",
+    "7a00a394d3a77ba5b6872134ae638c6a48647efd126a577af12aa848ea34cf63",
+)
+
+BURUNDI_AZERBAIJAN_AND_ERITREA_HISTORICAL_HERITAGE = NamedPlaceCohort(
+    "burundi-azerbaijan-and-eritrea-historical-heritage-v1",
+    "global-v25",
+    "burundi_azerbaijan_and_eritrea_historical_heritage",
+    "fe5511b91b249b0d3d5b48a2cbf8425e18ff6d21d3d6c6564cd2bfc40dc8a419",
+    "b69de556c8177e0901ef34e1c7d7a6dd74a20f2612c4281ce35b258b3b5b5788",
+)
+
+ATLANTIC_AND_CARIBBEAN_ISLAND_REGISTERED_PLACES = NamedPlaceCohort(
+    "atlantic-and-caribbean-island-registered-places-v1",
+    "global-v25",
+    "atlantic_and_caribbean_island_registered_places",
+    "61bacdad1d0861036ef881c0599bff57fdfe004d9ec990a884ff49b392603bc2",
+    "2007556b5b6a2b1f917803bc4309b8250b0392cb575e2f3877a1174b060d228c",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2095,6 +2144,12 @@ POINT_COHORTS = (
     CHINA_NORTHWEST_TIBETAN_REGISTERED_HERITAGE,
     AFRICA_ATLANTIC_LOW_COVERAGE_HISTORICAL_SITES,
     CARIBBEAN_AND_PACIFIC_LOW_COVERAGE_HISTORICAL_PLACES,
+    CHINA_SOUTHWEST_ARCHAEOLOGICAL_RESEARCH_SITES,
+    CHINA_XINJIANG_INNER_MONGOLIA_GUIZHOU_REGISTERED_HERITAGE,
+    HAINAN_PUBLIC_REGISTERED_HERITAGE,
+    HUBEI_PRE_AND_EARLY_HISTORIC_ARCHAEOLOGICAL_PLACES,
+    BURUNDI_AZERBAIJAN_AND_ERITREA_HISTORICAL_HERITAGE,
+    ATLANTIC_AND_CARIBBEAN_ISLAND_REGISTERED_PLACES,
 )
 
 
