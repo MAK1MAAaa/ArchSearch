@@ -1,0 +1,2556 @@
+{
+  "base_count": 7383,
+  "base_ids_sha256": "8b322b0f6323e834b5fb260049fae3c27fb7b0676940befba05c8acaa9ef4e6b",
+  "base_sites_sha256": "b496cd98128c3da3cb87b1742dd4b557fb5496f04e26da225c5d00ffe55627c5",
+  "cohort_version": "low-coverage-african-and-island-heritage-v1",
+  "corpus_version": "global-v25",
+  "records": [
+    {
+      "coordinate": {
+        "globe": "http://www.wikidata.org/entity/Q2",
+        "method": "wikidata",
+        "note": "The named Cathedral coordinate, cross-checked against the ecclesiastical directory and the modern mapped building. It does not imply that the standing fabric dates to the 1929 mission.",
+        "point": [
+          22.8097,
+          4.7464
+        ],
+        "precision": 1e-08,
+        "rank": "normal",
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q24008277.json?revision=2567214219",
+        "statement_id": "Q24008277$3a199bd3-4810-01d0-2625-805f417aec4f"
+      },
+      "independent_review": {
+        "method": "Municipal history in the archived environmental study locates a Catholic mission specifically named Saint Pierre Claver in 1929, distinct from the earlier 1922 general mission; the Pontifical Mission Societies report independently identifies the present city cathedral under that dedication. The public directory supports identity, and the ordered OSM way 265410026 v1 building covers the frozen named Wikidata point. No age of the standing cathedral is inferred from the founding date.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Independent automated source and location cross-check by the sparse-islands contributor",
+        "status": "approved"
+      },
+      "scope_note": "The named Cathedral coordinate, cross-checked against the ecclesiastical directory and the modern mapped building. It does not imply that the standing fabric dates to the 1929 mission.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Central African Republic, World Bank project document",
+          "Pontifical Mission Societies",
+          "GCatholic",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation",
+          "Wikidata contributors",
+          "Wikimedia Deutschland and Wikidata contributors"
+        ],
+        "description": "Bangassou’s local historical account records the founding of the Catholic Saint-Pierre-Claver mission in 1929. Pontifical Mission Societies independently identifies the present cathedral under the same dedication. The point marks the mapped cathedral building.",
+        "description_zh": "班加苏的地方历史资料记载，圣伯多禄·克拉弗传教站于1929年设立。宗座传教善会另有资料确认当地同一主保的现今主教座堂。代表点标示现今主教座堂所在建筑。",
+        "details": "班加苏的地方历史资料记载，圣伯多禄·克拉弗传教站于1929年设立。宗座传教善会另有资料确认当地同一主保的现今主教座堂。代表点标示现今主教座堂所在建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:cf-public:bangassou-saint-pierre-claver-cathedral",
+          "countries": [
+            "CF"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Dates the founding of the Saint-Pierre-Claver mission in Bangassou to 1929.",
+            "id": "auth:cf-public:bangassou-saint-pierre-claver-cathedral:cf-bangassou-claver-national-history.pdf",
+            "license": null,
+            "publisher": "Central African Republic, World Bank project document",
+            "revision": "Municipal historical account, physical PDF page 60. Original SHA-256 2ff2f414e65e6776e6c5b7f10910bcca105f4ba8a6649943d175c5cc2112fd22.",
+            "title": "Environmental and Social Impact Study for a Modern College in Bangassou",
+            "uri": "https://documents1.worldbank.org/curated/en/739311586166861036/pdf/Etude-dImpact-Environnemental-et-Social-pour-Construction-dun-College-Moderne-dans-la-Ville-de-Bangassou.pdf"
+          }
+        },
+        "id": "auth:cf-public:bangassou-saint-pierre-claver-cathedral",
+        "location_precision": null,
+        "names": [
+          "Saint-Pierre-Claver Cathedral, Bangassou",
+          "班加苏圣伯多禄·克拉弗主教座堂",
+          "Cathédrale Saint-Pierre-Claver de Bangassou",
+          "St. Peter Claver Cathedral, Bangassou"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          22.8097,
+          4.7464
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Dates the founding of the Saint-Pierre-Claver mission in Bangassou to 1929.",
+            "id": "auth:cf-public:bangassou-saint-pierre-claver-cathedral:cf-bangassou-claver-national-history.pdf",
+            "license": null,
+            "publisher": "Central African Republic, World Bank project document",
+            "revision": "Municipal historical account, physical PDF page 60. Original SHA-256 2ff2f414e65e6776e6c5b7f10910bcca105f4ba8a6649943d175c5cc2112fd22.",
+            "title": "Environmental and Social Impact Study for a Modern College in Bangassou",
+            "uri": "https://documents1.worldbank.org/curated/en/739311586166861036/pdf/Etude-dImpact-Environnemental-et-Social-pour-Construction-dun-College-Moderne-dans-la-Ville-de-Bangassou.pdf"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Names the cathedral within the city and distinguishes it from the associated chapels.",
+            "id": "auth:cf-public:bangassou-saint-pierre-claver-cathedral:cf-bangassou-claver-vatican.pdf",
+            "license": null,
+            "publisher": "Pontifical Mission Societies",
+            "revision": "Bollettino n. 17, 2024, physical PDF page 28. Original SHA-256 514178725c0d1fe0577c81b08eff91437fddcfdbed7d8097c54e8a732204b43c.",
+            "title": "The Voice of the Children: Saint Peter Claver Cathedral, Bangassou",
+            "uri": "https://www.ppoomm.va/content/dam/ppoomm/documentazioni/bollettini/annata-2024/pdf/n-17/Bollettino-n17-ENG.pdf"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Independently identifies the episcopal building and publishes a matching geographic reference.",
+            "id": "auth:cf-public:bangassou-saint-pierre-claver-cathedral:cf-bangassou-claver-gcatholic.html",
+            "license": null,
+            "publisher": "GCatholic",
+            "revision": "Church directory ID 4807. Original SHA-256 5c8bf430ceb765890cda9afff59974ff4fd11fca37e2944ccf0f7d32ea75987f.",
+            "title": "Cathedral of St. Peter Claver, Bangassou",
+            "uri": "https://gcatholic.org/churches/africa/4807"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Cross-checks the mapped structure containing the independently named cathedral reference.",
+            "id": "auth:cf-public:bangassou-saint-pierre-claver-cathedral:cf-bangassou-claver-building-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 265410026 v1 with vertices. Original SHA-256 5bdf573aa6293b18743feb30a51cb874c35aa4f05e59b19c3f8f9606488e30f0.",
+            "title": "Building outline at the Saint-Pierre-Claver point",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/265410026/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "ODbL 1.0 and OpenStreetMap contributor attribution.",
+            "id": "auth:cf-public:bangassou-saint-pierre-claver-cathedral:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence notice. Original SHA-256 e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Selected active Earth coordinate for the specifically named object.",
+            "id": "auth:cf-public:bangassou-saint-pierre-claver-cathedral:cf-bangassou-claver-wikidata-wd-fixed.json",
+            "license": "CC0",
+            "publisher": "Wikidata contributors",
+            "revision": "Entity revision 2567214219, statement Q24008277$3a199bd3-4810-01d0-2625-805f417aec4f. Original SHA-256 3926103880316b11608b6af41146c9b51c2957c23708d214cc6fb8ed44f8657d.",
+            "title": "Q24008277 coordinate location",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q24008277.json?revision=2567214219"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Wikidata structured main-namespace data is available under CC0.",
+            "id": "auth:cf-public:bangassou-saint-pierre-claver-cathedral:wikidata-licence.html",
+            "license": null,
+            "publisher": "Wikimedia Deutschland and Wikidata contributors",
+            "revision": "Wikidata namespace licensing notice. Original SHA-256 51fcd2c20ce853d5a1aee2d64e8f8ec24a0d89d4f6be66775855e14637e5dc72.",
+            "title": "Wikidata data licensing",
+            "uri": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+          }
+        ],
+        "source_uri": "https://documents1.worldbank.org/curated/en/739311586166861036/pdf/Etude-dImpact-Environnemental-et-Social-pour-Construction-dun-College-Moderne-dans-la-Ville-de-Bangassou.pdf",
+        "title": "Saint-Pierre-Claver Cathedral, Bangassou",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cf-bangassou-claver-national-history.pdf",
+          "sha256": "2ff2f414e65e6776e6c5b7f10910bcca105f4ba8a6649943d175c5cc2112fd22",
+          "uri": "https://documents1.worldbank.org/curated/en/739311586166861036/pdf/Etude-dImpact-Environnemental-et-Social-pour-Construction-dun-College-Moderne-dans-la-Ville-de-Bangassou.pdf"
+        },
+        {
+          "filename": "cf-bangassou-claver-vatican.pdf",
+          "sha256": "514178725c0d1fe0577c81b08eff91437fddcfdbed7d8097c54e8a732204b43c",
+          "uri": "https://www.ppoomm.va/content/dam/ppoomm/documentazioni/bollettini/annata-2024/pdf/n-17/Bollettino-n17-ENG.pdf"
+        },
+        {
+          "filename": "cf-bangassou-claver-gcatholic.html",
+          "sha256": "5c8bf430ceb765890cda9afff59974ff4fd11fca37e2944ccf0f7d32ea75987f",
+          "uri": "https://gcatholic.org/churches/africa/4807"
+        },
+        {
+          "filename": "cf-bangassou-claver-building-osm-full.xml",
+          "sha256": "5bdf573aa6293b18743feb30a51cb874c35aa4f05e59b19c3f8f9606488e30f0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/265410026/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e",
+          "uri": "https://www.openstreetmap.org/copyright"
+        },
+        {
+          "filename": "cf-bangassou-claver-wikidata-wd-fixed.json",
+          "sha256": "3926103880316b11608b6af41146c9b51c2957c23708d214cc6fb8ed44f8657d",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q24008277.json?revision=2567214219"
+        },
+        {
+          "filename": "wikidata-licence.html",
+          "sha256": "51fcd2c20ce853d5a1aee2d64e8f8ec24a0d89d4f6be66775855e14637e5dc72",
+          "uri": "https://www.wikidata.org/wiki/Wikidata:Licensing"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point within the named museum structure by the municipal lake.",
+        "point": [
+          10.0654164,
+          5.4501124
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/225556456/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the municipality's lakeside description and 2011 establishment wording, the project operator's 2010 inauguration wording, and the ICESCO directory's museum identity on physical page 40. The representative is inside the complete named lakeside outline of way 225556456 v2. The record preserves both sourced dates and uses the specific named museum structure.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Independent automated source and location cross-check by the sparse-islands contributor",
+        "status": "approved"
+      },
+      "scope_note": "Representative point within the named museum structure by the municipal lake.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Municipality of Dschang",
+          "Route des Chefferies",
+          "Islamic World Educational, Scientific and Cultural Organization",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Opened in 2010 through the Route des Chefferies project, Dschang’s lakeside Museum of Civilizations presents the histories and cultural traditions of Cameroon. The municipal record lists its establishment in 2011.",
+        "description_zh": "姜镇文明博物馆坐落于市政湖畔，由喀麦隆传统酋邦文化之路项目推动，于2010年开放。博物馆呈现喀麦隆各地的历史与文化传统，市政府资料记载其于2011年正式设立。",
+        "details": "姜镇文明博物馆坐落于市政湖畔，由喀麦隆传统酋邦文化之路项目推动，于2010年开放。博物馆呈现喀麦隆各地的历史与文化传统，市政府资料记载其于2011年正式设立。",
+        "geography": {
+          "authority_id": "supplement:auth:cm-public:dschang-museum-of-civilizations",
+          "countries": [
+            "CM"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Locates the museum on the municipal lake and records its establishment in 2011.",
+            "id": "auth:cm-public:dschang-museum-of-civilizations:cm-dschang-civilizations-municipal.html",
+            "license": null,
+            "publisher": "Municipality of Dschang",
+            "revision": "Municipal heritage profile. Original SHA-256 eb57bd73c55bada9da3d5c58c1c50947685df494f946c9c49a5d5afb1f25c453.",
+            "title": "Tourist attractions: Musée des Civilisations du Cameroun",
+            "uri": "https://mairie.dschang.cm/fr/attraits-touristiques"
+          }
+        },
+        "id": "auth:cm-public:dschang-museum-of-civilizations",
+        "location_precision": null,
+        "names": [
+          "Dschang Museum of Civilizations",
+          "姜镇文明博物馆",
+          "Musée des Civilisations de Dschang",
+          "Musée des Civilisations du Cameroun"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          10.0654164,
+          5.4501124
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Locates the museum on the municipal lake and records its establishment in 2011.",
+            "id": "auth:cm-public:dschang-museum-of-civilizations:cm-dschang-civilizations-municipal.html",
+            "license": null,
+            "publisher": "Municipality of Dschang",
+            "revision": "Municipal heritage profile. Original SHA-256 eb57bd73c55bada9da3d5c58c1c50947685df494f946c9c49a5d5afb1f25c453.",
+            "title": "Tourist attractions: Musée des Civilisations du Cameroun",
+            "uri": "https://mairie.dschang.cm/fr/attraits-touristiques"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Records the museum inauguration in 2010 and the partnership between Dschang and Nantes.",
+            "id": "auth:cm-public:dschang-museum-of-civilizations:cm-dschang-civilizations-project.html",
+            "license": null,
+            "publisher": "Route des Chefferies",
+            "revision": "Project operator’s published institution profile. Original SHA-256 62e59f306f7e4eecdd278032bc200a4ad792c5c1b613575d8a89f588de14766f.",
+            "title": "The Museum of Civilization – City of Dschang",
+            "uri": "https://routedeschefferies.com/en/destinations/the-museum-of-civilization-city-of-dschang/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Lists the museum and identifies its focus on Cameroonian civilizations.",
+            "id": "auth:cm-public:dschang-museum-of-civilizations:cm-dschang-civilizations-icesco.pdf",
+            "license": null,
+            "publisher": "Islamic World Educational, Scientific and Cultural Organization",
+            "revision": "2024 public directory, physical PDF page 40. Original SHA-256 cf74b55274e28ae154afa3c1bba8c7d9125270f8a33cd4c84e3afe942ca35559.",
+            "title": "Directory of Museums: Museum of Civilizations of Dschang",
+            "uri": "https://iwh.icesco.org/wp-content/uploads/2024/11/DIRECTORY-OF-MUSEUMS.pdf"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Preserves the fixed identifier, public place name and outline membership.",
+            "id": "auth:cm-public:dschang-museum-of-civilizations:cm-dschang-civilizations-osm-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 225556456 version 2. Original SHA-256 ade55d44fd901e0e1174b83bf40ae3fbe416f1fef5a7977e35789f861e42a9e5.",
+            "title": "Musée des Civilisations",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/225556456/2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The interior point represents the matching named place mapped in the open geometry database.",
+            "id": "auth:cm-public:dschang-museum-of-civilizations:cm-dschang-civilizations-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 225556456 version 2 with full ordered geometry. Original SHA-256 1316946ff26cecc759506c24e43956068060d7e4cc4a3dbaa40becc6aab5898d.",
+            "title": "Musée des Civilisations",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/225556456/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "ODbL 1.0 and OpenStreetMap contributor attribution.",
+            "id": "auth:cm-public:dschang-museum-of-civilizations:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence notice. Original SHA-256 e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://mairie.dschang.cm/fr/attraits-touristiques",
+        "title": "Dschang Museum of Civilizations",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cm-dschang-civilizations-municipal.html",
+          "sha256": "eb57bd73c55bada9da3d5c58c1c50947685df494f946c9c49a5d5afb1f25c453",
+          "uri": "https://mairie.dschang.cm/fr/attraits-touristiques"
+        },
+        {
+          "filename": "cm-dschang-civilizations-project.html",
+          "sha256": "62e59f306f7e4eecdd278032bc200a4ad792c5c1b613575d8a89f588de14766f",
+          "uri": "https://routedeschefferies.com/en/destinations/the-museum-of-civilization-city-of-dschang/"
+        },
+        {
+          "filename": "cm-dschang-civilizations-icesco.pdf",
+          "sha256": "cf74b55274e28ae154afa3c1bba8c7d9125270f8a33cd4c84e3afe942ca35559",
+          "uri": "https://iwh.icesco.org/wp-content/uploads/2024/11/DIRECTORY-OF-MUSEUMS.pdf"
+        },
+        {
+          "filename": "cm-dschang-civilizations-osm-v2.xml",
+          "sha256": "ade55d44fd901e0e1174b83bf40ae3fbe416f1fef5a7977e35789f861e42a9e5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/225556456/2"
+        },
+        {
+          "filename": "cm-dschang-civilizations-osm-full.xml",
+          "sha256": "1316946ff26cecc759506c24e43956068060d7e4cc4a3dbaa40becc6aab5898d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/225556456/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The study’s regional Figure 1 marker was geographically fitted using six gazetteer towns and rounded to 0.02-degree precision. This is a regional representative point, independent of similarly named streams or any individual archaeological structure.",
+        "point": [
+          42.28,
+          11.08
+        ],
+        "precision": 0.02,
+        "rank": null,
+        "source_uri": "https://publications.dainst.org/journals/joga/article/download/2613/7992",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Visually checked the highlighted Handoga marker west of Dikhil on the documented regional map, verified all six GeoNames control entries directly against the country extracts, and independently fitted the remeasured marker with a direct degree-plane affine model. Its result falls about 1524 m from the published 0.02-degree area reference. The DAI report identifies multiple building phases and medieval regional exchange, and the Djibouti regional heritage publisher independently verifies the site name. The record depicts the broad location only.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Independent automated source and location cross-check by the sparse-islands contributor",
+        "status": "approved"
+      },
+      "scope_note": "The study’s regional Figure 1 marker was geographically fitted using six gazetteer towns and rounded to 0.02-degree precision. This is a regional representative point, independent of similarly named streams or any individual archaeological structure.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Journal of Global Archaeology / German Archaeological Institute",
+          "Djibouti National Tourism Agency",
+          "GeoNames contributors",
+          "GeoNames"
+        ],
+        "description": "Fieldwork by Djiboutian and Spanish researchers documents Handoga as a medieval town west of Dikhil. The study identifies multiple phases of building and situates the town within caravan routes between the coast and inland areas.",
+        "description_zh": "吉布提和西班牙研究团队的田野工作记录了迪基勒以西的汉多加中世纪古城。研究确认遗址有多个建筑阶段，并将其置于连接海岸与内陆的商队交通网络中。",
+        "details": "吉布提和西班牙研究团队的田野工作记录了迪基勒以西的汉多加中世纪古城。研究确认遗址有多个建筑阶段，并将其置于连接海岸与内陆的商队交通网络中。",
+        "geography": {
+          "authority_id": "supplement:auth:dj-public:handoga-medieval-archaeological-town",
+          "countries": [
+            "DJ"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the medieval settlement, building phases and its regional trade setting.",
+            "id": "auth:dj-public:handoga-medieval-archaeological-town:dj-handoga-archaeology-dainst-article.html",
+            "license": null,
+            "publisher": "Journal of Global Archaeology / German Archaeological Institute",
+            "revision": "2023-12-04, DOI 10.34780/6i7g-e2fi; field report discussion on physical PDF pages 4–5. Original SHA-256 af0cb39d2e9e349b742a4d0ea028bd940216a1948763c61efb3403febde8bab0.",
+            "title": "The medieval town of Handoga (Djibouti): A report of the 2021 field season",
+            "uri": "https://publications.dainst.org/journals/joga/article/view/2613"
+          }
+        },
+        "id": "auth:dj-public:handoga-medieval-archaeological-town",
+        "location_precision": null,
+        "names": [
+          "Medieval Town of Handoga",
+          "汉多加中世纪古城遗址",
+          "Handoga",
+          "Handôga",
+          "Handogaa"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          42.28,
+          11.08
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the medieval settlement, building phases and its regional trade setting.",
+            "id": "auth:dj-public:handoga-medieval-archaeological-town:dj-handoga-archaeology-dainst-article.html",
+            "license": null,
+            "publisher": "Journal of Global Archaeology / German Archaeological Institute",
+            "revision": "2023-12-04, DOI 10.34780/6i7g-e2fi; field report discussion on physical PDF pages 4–5. Original SHA-256 af0cb39d2e9e349b742a4d0ea028bd940216a1948763c61efb3403febde8bab0.",
+            "title": "The medieval town of Handoga (Djibouti): A report of the 2021 field season",
+            "uri": "https://publications.dainst.org/journals/joga/article/view/2613"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Handôga among the archaeological attractions of the Dikhil region.",
+            "id": "auth:dj-public:handoga-medieval-archaeological-town:dj-handoga-national-tourism.html",
+            "license": null,
+            "publisher": "Djibouti National Tourism Agency",
+            "revision": "Public regional heritage description. Original SHA-256 00e97f0608e295a91d90bf6d8b5e2ba7c72bb5ee5a284705bf95863365406b6e.",
+            "title": "Dikhil",
+            "uri": "https://guide.visitdjibouti.dj/les-regions/dikhil/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Coordinates for Djibouti and Dikhil used for the map fitting.",
+            "id": "auth:dj-public:handoga-medieval-archaeological-town:dj-handoga-geonames-dj.zip",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames contributors",
+            "revision": "Country extract records 223817 and 223890. Original SHA-256 07723dfc7b5cc0631f1b289fad04e069e849eab612be1a8db4e0586170e2798d.",
+            "title": "Djibouti gazetteer control points",
+            "uri": "https://download.geonames.org/export/dump/DJ.zip"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Coordinates for Saylac, Hargeysa and Berbera used for the map fitting.",
+            "id": "auth:dj-public:handoga-medieval-archaeological-town:dj-handoga-geonames-so.zip",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames contributors",
+            "revision": "Country extract records 52078, 57289 and 64435. Original SHA-256 d72bef801c6d4e92cdf5a8db1eec52d0654d1794c80b70ddb12790bc79e2e6d9.",
+            "title": "Coastal and inland city control points",
+            "uri": "https://download.geonames.org/export/dump/SO.zip"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Coordinates for Harar used for the map fitting.",
+            "id": "auth:dj-public:handoga-medieval-archaeological-town:dj-handoga-geonames-et.zip",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames contributors",
+            "revision": "Country extract record 335035. Original SHA-256 610763c12ced9f0b15b45a4756defe42bf972d1d56e1c640342bd4cd7900ff26.",
+            "title": "Harar gazetteer control point",
+            "uri": "https://download.geonames.org/export/dump/ET.zip"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "States attribution terms for GeoNames place data.",
+            "id": "auth:dj-public:handoga-medieval-archaeological-town:geonames-export-licence.html",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "Public data attribution notice. Original SHA-256 a1bc164d55cdfacfe580ac576a4d0ca5129fd73e16c248124ff1928b0e1e6957.",
+            "title": "GeoNames data download and licence",
+            "uri": "https://www.geonames.org/export/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Labels Handoga west of Dikhil. The georeferenced regional marker is published at reduced precision.",
+            "id": "auth:dj-public:handoga-medieval-archaeological-town:dj-handoga-archaeological-dainst.pdf",
+            "license": null,
+            "publisher": "Journal of Global Archaeology / German Archaeological Institute",
+            "revision": "Physical PDF page 5, Figure 1. Original SHA-256 c5603ab915dc96103174833974cd537e92c81d0c861e670b45b0edea6e9b8b76.",
+            "title": "Regional location of medieval Handoga",
+            "uri": "https://publications.dainst.org/journals/joga/article/download/2613/7992"
+          }
+        ],
+        "source_uri": "https://publications.dainst.org/journals/joga/article/view/2613",
+        "title": "Medieval Town of Handoga",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "dj-handoga-archaeology-dainst-article.html",
+          "sha256": "af0cb39d2e9e349b742a4d0ea028bd940216a1948763c61efb3403febde8bab0",
+          "uri": "https://publications.dainst.org/journals/joga/article/view/2613"
+        },
+        {
+          "filename": "dj-handoga-national-tourism.html",
+          "sha256": "00e97f0608e295a91d90bf6d8b5e2ba7c72bb5ee5a284705bf95863365406b6e",
+          "uri": "https://guide.visitdjibouti.dj/les-regions/dikhil/"
+        },
+        {
+          "filename": "dj-handoga-geonames-dj.zip",
+          "sha256": "07723dfc7b5cc0631f1b289fad04e069e849eab612be1a8db4e0586170e2798d",
+          "uri": "https://download.geonames.org/export/dump/DJ.zip"
+        },
+        {
+          "filename": "dj-handoga-geonames-so.zip",
+          "sha256": "d72bef801c6d4e92cdf5a8db1eec52d0654d1794c80b70ddb12790bc79e2e6d9",
+          "uri": "https://download.geonames.org/export/dump/SO.zip"
+        },
+        {
+          "filename": "dj-handoga-geonames-et.zip",
+          "sha256": "610763c12ced9f0b15b45a4756defe42bf972d1d56e1c640342bd4cd7900ff26",
+          "uri": "https://download.geonames.org/export/dump/ET.zip"
+        },
+        {
+          "filename": "geonames-export-licence.html",
+          "sha256": "a1bc164d55cdfacfe580ac576a4d0ca5129fd73e16c248124ff1928b0e1e6957",
+          "uri": "https://www.geonames.org/export/"
+        },
+        {
+          "filename": "dj-handoga-archaeological-dainst.pdf",
+          "sha256": "c5603ab915dc96103174833974cd537e92c81d0c861e670b45b0edea6e9b8b76",
+          "uri": "https://publications.dainst.org/journals/joga/article/download/2613/7992"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named way 392195638 v3; Interior representative point of the named church footprint preserved by the open map. Documentation does not establish the condition of current structural fabric.",
+        "point": [
+          -61.31283,
+          15.24048
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/392195638/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the Diocese of Roseau history describing the 1921 laying of foundations, the separate earlier smaller church on the same plateau, and the timeline of Hurricane Maria damage and 2021 rebuilding efforts. Independently checked the named fixed building way v3 against complete vertices and verified the point is within the historic mapped larger footprint. No surviving material or completion of rebuilding is asserted. No corpus duplicate appears.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex sparse land independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Interior representative point of the named church footprint preserved by the open map. Documentation does not establish the condition of current structural fabric.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Bernard Lauwyck / historical account drawing on the Diocese of Roseau archives",
+          "Bernard Lauwyck / history of churches and chapels of Dominica",
+          "Division of Culture, Commonwealth of Dominica",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "A Diocese of Roseau historical account records building work for the larger St Patrick’s Church at Grand Bay from 1921. The church was badly damaged in 2017, and rebuilding efforts were announced in 2021. The point shows the documented historic church footprint.",
+        "description_zh": "罗索教区历史资料记载，大湾较大的圣帕特里克教堂于1921年开始兴建。教堂在2017年遭到严重破坏，2021年启动重建筹备。代表点标示教堂旧有建筑轮廓所在位置。",
+        "details": "罗索教区历史资料记载，大湾较大的圣帕特里克教堂于1921年开始兴建。教堂在2017年遭到严重破坏，2021年启动重建筹备。代表点标示教堂旧有建筑轮廓所在位置。",
+        "geography": {
+          "authority_id": "supplement:auth:dm-public:grand-bay-st-patrick-church-historic-site",
+          "countries": [
+            "DM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Relates the 1921 church to the present church plateau and distinguishes it from the adjacent smaller 1905 predecessor.",
+            "id": "auth:dm-public:grand-bay-st-patrick-church-historic-site:dm-grandbay-catholic-history.html",
+            "license": null,
+            "publisher": "Bernard Lauwyck / historical account drawing on the Diocese of Roseau archives",
+            "revision": "Public series on the church, including 1921 works and its post-2017 rebuilding initiative Original SHA-256 5eceb2ad7047ecceca078cc7060cb9b4361ef038ddb52656f644ccf34c714ba7.",
+            "title": "History and reconstruction of St Patrick’s Church at Grand Bay",
+            "uri": "https://dioceser.wordpress.com/category/launch-of-the-reconstruction-of-the-st-patrick-church-in-grandbay/"
+          }
+        },
+        "id": "auth:dm-public:grand-bay-st-patrick-church-historic-site",
+        "location_precision": null,
+        "names": [
+          "St Patrick’s Historic Church Site, Grand Bay",
+          "大湾圣帕特里克教堂旧址",
+          "St Patrick’s Church, Grandbay",
+          "Grand Bay Catholic Church",
+          "Historic Saint Patrick’s Church, Berekua"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.31283,
+          15.24048
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Relates the 1921 church to the present church plateau and distinguishes it from the adjacent smaller 1905 predecessor.",
+            "id": "auth:dm-public:grand-bay-st-patrick-church-historic-site:dm-grandbay-catholic-history.html",
+            "license": null,
+            "publisher": "Bernard Lauwyck / historical account drawing on the Diocese of Roseau archives",
+            "revision": "Public series on the church, including 1921 works and its post-2017 rebuilding initiative Original SHA-256 5eceb2ad7047ecceca078cc7060cb9b4361ef038ddb52656f644ccf34c714ba7.",
+            "title": "History and reconstruction of St Patrick’s Church at Grand Bay",
+            "uri": "https://dioceser.wordpress.com/category/launch-of-the-reconstruction-of-the-st-patrick-church-in-grandbay/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the 1921 foundation ceremony and differentiates the dedication year from later construction milestones.",
+            "id": "auth:dm-public:grand-bay-st-patrick-church-historic-site:dm-grandbay-catholic-1921.html",
+            "license": null,
+            "publisher": "Bernard Lauwyck / history of churches and chapels of Dominica",
+            "revision": "2022 series based on diocesan documents, part 4 Original SHA-256 0eafa53d038ea9e2634123524d97039a7cb71b20a75d776552d72831aed23745.",
+            "title": "The History of Saint Patrick’s Church at Grand Bay",
+            "uri": "https://dioceser.wordpress.com/tag/grandbay-church/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the history of the locality and distinguishes the community from its older plantation and mission sites.",
+            "id": "auth:dm-public:grand-bay-st-patrick-church-historic-site:dm-grandbay-official.html",
+            "license": null,
+            "publisher": "Division of Culture, Commonwealth of Dominica",
+            "revision": "Government cultural history of Grand Bay Original SHA-256 1e4dc8088c858ceafa335673c3ae1b6e4b038ec0e93d7b5ad64ab57058a14b6e.",
+            "title": "A Brief History of Grand Bay",
+            "uri": "https://www.divculture.ictu.gov.dm/resource-information2/historical-information/a-brief-history-of-grand-bay"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:dm-public:grand-bay-st-patrick-church-historic-site:dm-grandbay-catholic-osm-v3.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 392195638 v3 Original SHA-256 96744d57d935a9e594631094f66bba3610ff2f0617909a780ea35b54560c2a7c.",
+            "title": "Fixed named OSM record: Grand Bay Catholic Church",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/392195638/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Complete named structure outline yields an interior representative point.",
+            "id": "auth:dm-public:grand-bay-st-patrick-church-historic-site:dm-grandbay-catholic-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 392195638 v3 Original SHA-256 74fd94cbbafa492bb67a7ea0a609c7aebc8b782b16a5b940dddf856c99d3e49d.",
+            "title": "Complete OSM geometry: Grand Bay Catholic Church",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/392195638/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:dm-public:grand-bay-st-patrick-church-historic-site:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://dioceser.wordpress.com/category/launch-of-the-reconstruction-of-the-st-patrick-church-in-grandbay/",
+        "title": "St Patrick’s Historic Church Site, Grand Bay",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "dm-grandbay-catholic-history.html",
+          "sha256": "5eceb2ad7047ecceca078cc7060cb9b4361ef038ddb52656f644ccf34c714ba7",
+          "uri": "https://dioceser.wordpress.com/category/launch-of-the-reconstruction-of-the-st-patrick-church-in-grandbay/"
+        },
+        {
+          "filename": "dm-grandbay-catholic-1921.html",
+          "sha256": "0eafa53d038ea9e2634123524d97039a7cb71b20a75d776552d72831aed23745",
+          "uri": "https://dioceser.wordpress.com/tag/grandbay-church/"
+        },
+        {
+          "filename": "dm-grandbay-official.html",
+          "sha256": "1e4dc8088c858ceafa335673c3ae1b6e4b038ec0e93d7b5ad64ab57058a14b6e",
+          "uri": "https://www.divculture.ictu.gov.dm/resource-information2/historical-information/a-brief-history-of-grand-bay"
+        },
+        {
+          "filename": "dm-grandbay-catholic-osm-v3.xml",
+          "sha256": "96744d57d935a9e594631094f66bba3610ff2f0617909a780ea35b54560c2a7c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/392195638/3"
+        },
+        {
+          "filename": "dm-grandbay-catholic-osm-full.xml",
+          "sha256": "74fd94cbbafa492bb67a7ea0a609c7aebc8b782b16a5b940dddf856c99d3e49d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/392195638/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "An interior point of the named temple's concave plan. The wider ancient settlement, nearby church and royal building occupy different areas.",
+        "point": [
+          39.0192023,
+          14.2857086
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/263669786/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The Ministry's tentative entry 6477 and the German Archaeological Institute description on physical page 61 separately distinguish Almaqah's monumental seventh-century-BCE sanctuary. The candidate lies within the frozen named concave way 263669786 v3, while its geometric centroid is outside the footprint. The official listing has a broad complex scope and an inconsistent longitude, neither used for the building point. No same named or unlocated reference was present in the active corpus or bundled world-location components.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Independent automated source and location cross-check by the sparse-islands contributor",
+        "status": "approved"
+      },
+      "scope_note": "An interior point of the named temple's concave plan. The wider ancient settlement, nearby church and royal building occupy different areas.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ethiopian Authority for Research and Conservation of Cultural Heritage via UNESCO World Heritage Centre",
+          "German Archaeological Institute, Orient Department",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Ethiopia’s heritage submission identifies Yeha’s monumental dry-stone temple as a sanctuary to Almaqah, dating to about the seventh century BCE. The separately mapped building stands within the wider archaeological complex.",
+        "description_zh": "埃塞俄比亚提交的遗产资料记载，耶哈大神庙以干砌石块建造，约建于公元前7世纪，用于祭祀阿尔马卡神。代表点标示考古遗址群中这座单独可辨的神庙建筑。",
+        "details": "埃塞俄比亚提交的遗产资料记载，耶哈大神庙以干砌石块建造，约建于公元前7世纪，用于祭祀阿尔马卡神。代表点标示考古遗址群中这座单独可辨的神庙建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:et-public:yeha-ancient-great-temple",
+          "countries": [
+            "ET"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the temple, its approximate date, dedication and dry masonry. The same submission names several separate elements.",
+            "id": "auth:et-public:yeha-ancient-great-temple:et-yeha-temple-tentative.html",
+            "license": null,
+            "publisher": "Ethiopian Authority for Research and Conservation of Cultural Heritage via UNESCO World Heritage Centre",
+            "revision": "State Party tentative submission 6477. Original SHA-256 24a05d509f07c20022085828063df0fc8c6755b07d0741c4a512d32beee7d2f8.",
+            "title": "The Cultural Heritage of Yeha",
+            "uri": "https://whc.unesco.org/en/tentativelists/6477/"
+          }
+        },
+        "id": "auth:et-public:yeha-ancient-great-temple",
+        "location_precision": null,
+        "names": [
+          "Great Temple of Yeha",
+          "耶哈大神庙遗址",
+          "Yeha Temple",
+          "Great Temple of Almaqah at Yeha",
+          "Tempio di Yeha",
+          "Großer Tempel von Yeha"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          39.0192023,
+          14.2857086
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the temple, its approximate date, dedication and dry masonry. The same submission names several separate elements.",
+            "id": "auth:et-public:yeha-ancient-great-temple:et-yeha-temple-tentative.html",
+            "license": null,
+            "publisher": "Ethiopian Authority for Research and Conservation of Cultural Heritage via UNESCO World Heritage Centre",
+            "revision": "State Party tentative submission 6477. Original SHA-256 24a05d509f07c20022085828063df0fc8c6755b07d0741c4a512d32beee7d2f8.",
+            "title": "The Cultural Heritage of Yeha",
+            "uri": "https://whc.unesco.org/en/tentativelists/6477/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Separately identifies the Great Temple, its approximate seventh-century BCE date and association with Almaqah.",
+            "id": "auth:et-public:yeha-ancient-great-temple:et-yeha-temple-dai.pdf",
+            "license": null,
+            "publisher": "German Archaeological Institute, Orient Department",
+            "revision": "2012 publication, physical PDF page 61. Original SHA-256 3fc6cda4fcf11b3c9943da1f98aadb7e9c1d21056e9c38a1bf8cf1b0f6e5c038.",
+            "title": "Research Projects of the Orient Department",
+            "uri": "https://www.dainst.org/fileadmin/Media/Publikationen__PDFs_/DAI_Orient_Forschungsprojekte_der_Orient-Abteilung_2012_englisch.pdf"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Preserves the fixed identifier, public place name and outline membership.",
+            "id": "auth:et-public:yeha-ancient-great-temple:et-yeha-temple-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 263669786 version 3. Original SHA-256 6f7b0154bc7c094483582428fb6f2f9a7215cb6c076297a7122776569a6f1a65.",
+            "title": "Yeha Temple",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/263669786/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Locates the individually named ruin and provides a mapped interior representative point.",
+            "id": "auth:et-public:yeha-ancient-great-temple:et-yeha-temple-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 263669786 v3 with ordered vertices. Original SHA-256 69d22f1d45153da3f8d40a7a62b5acdd4b85288aef42db05e2373c87c51ff8e1.",
+            "title": "Yeha Temple footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/263669786/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "ODbL 1.0 and OpenStreetMap contributor attribution.",
+            "id": "auth:et-public:yeha-ancient-great-temple:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence notice. Original SHA-256 e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6477/",
+        "title": "Great Temple of Yeha",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "et-yeha-temple-tentative.html",
+          "sha256": "24a05d509f07c20022085828063df0fc8c6755b07d0741c4a512d32beee7d2f8",
+          "uri": "https://whc.unesco.org/en/tentativelists/6477/"
+        },
+        {
+          "filename": "et-yeha-temple-dai.pdf",
+          "sha256": "3fc6cda4fcf11b3c9943da1f98aadb7e9c1d21056e9c38a1bf8cf1b0f6e5c038",
+          "uri": "https://www.dainst.org/fileadmin/Media/Publikationen__PDFs_/DAI_Orient_Forschungsprojekte_der_Orient-Abteilung_2012_englisch.pdf"
+        },
+        {
+          "filename": "et-yeha-temple-osm-v3.xml",
+          "sha256": "6f7b0154bc7c094483582428fb6f2f9a7215cb6c076297a7122776569a6f1a65",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/263669786/3"
+        },
+        {
+          "filename": "et-yeha-temple-osm-full.xml",
+          "sha256": "69d22f1d45153da3f8d40a7a62b5acdd4b85288aef42db05e2373c87c51ff8e1",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/263669786/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The named mapped church is the representative point for the modern cathedral, separate from the earlier rural mission site.",
+        "point": [
+          10.5946164,
+          1.4480197
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/6660432286/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The official September 2010 government article records the new urban parish complex and church. The Holy See bulletin names the existing urban San José church as the diocesan cathedral in 2017. The independent historical source locates the earlier San José mission five kilometres from Evinayong and supports keeping the entities separate. Independently read the point and place name from frozen OSM node 6660432286 v3 and checked for nearby and unlocated equivalents in the active corpus.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Independent automated source and location cross-check by the sparse-islands contributor",
+        "status": "approved"
+      },
+      "scope_note": "The named mapped church is the representative point for the modern cathedral, separate from the earlier rural mission site.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Holy See Press Office",
+          "Equatorial Guinea Government Press and Information Office",
+          "Universitat Politècnica de Catalunya institutional repository",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Equatorial Guinea’s government documented the inauguration of the city’s new parish complex in 2010. In 2017 the Holy See named Evinayong’s San José parish church as the seat of the new diocese.",
+        "description_zh": "赤道几内亚政府记载，埃维纳永新堂区建筑群于2010年启用。2017年，圣座指定当地圣若瑟堂为新设教区的主教座堂。",
+        "details": "赤道几内亚政府记载，埃维纳永新堂区建筑群于2010年启用。2017年，圣座指定当地圣若瑟堂为新设教区的主教座堂。",
+        "geography": {
+          "authority_id": "supplement:auth:gq-public:evinayong-san-jose-cathedral",
+          "countries": [
+            "GQ"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the existing city parish church of San José and its designation as cathedral.",
+            "id": "auth:gq-public:evinayong-san-jose-cathedral:gq-evinayong-san-jose-vatican.html",
+            "license": null,
+            "publisher": "Holy See Press Office",
+            "revision": "2017-04-01 public diocesan bulletin. Original SHA-256 92d8edf2ea13cd8ca9b43b03daa4722e867d0af847b3159f495293ac35dfbedd.",
+            "title": "Establishment of the Diocese of Evinayong",
+            "uri": "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2017/04/01/ren.html"
+          }
+        },
+        "id": "auth:gq-public:evinayong-san-jose-cathedral",
+        "location_precision": null,
+        "names": [
+          "San José Cathedral, Evinayong",
+          "埃维纳永圣若瑟主教座堂",
+          "Catedral de San José de Evinayong",
+          "Iglesia de San José, Evinayong"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          10.5946164,
+          1.4480197
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the existing city parish church of San José and its designation as cathedral.",
+            "id": "auth:gq-public:evinayong-san-jose-cathedral:gq-evinayong-san-jose-vatican.html",
+            "license": null,
+            "publisher": "Holy See Press Office",
+            "revision": "2017-04-01 public diocesan bulletin. Original SHA-256 92d8edf2ea13cd8ca9b43b03daa4722e867d0af847b3159f495293ac35dfbedd.",
+            "title": "Establishment of the Diocese of Evinayong",
+            "uri": "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2017/04/01/ren.html"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the opening of the city’s new parish complex, including its church.",
+            "id": "auth:gq-public:evinayong-san-jose-cathedral:gq-evinayong-san-jose-inauguration.html",
+            "license": null,
+            "publisher": "Equatorial Guinea Government Press and Information Office",
+            "revision": "Government report of 2010-09-08. Original SHA-256 f387706412e5be9473106daaa64018f453e0326d9a927ad4fdad9c2379346e0d.",
+            "title": "Se inaugura la nueva iglesia de Evinayong",
+            "uri": "https://www.guineaecuatorialpress.com/index.php/noticias/se_inaugura_la_nueva_iglesia_de_evinayong"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the earlier San José mission’s original siting outside the town and supports separate treatment.",
+            "id": "auth:gq-public:evinayong-san-jose-cathedral:gq-evinayong-san-jose-history.pdf",
+            "license": null,
+            "publisher": "Universitat Politècnica de Catalunya institutional repository",
+            "revision": "José Metodio Obama, physical PDF pages 72–73. Original SHA-256 74b87a766824915337bedac8a047bb695217b479e78a8558501ecbb5869d71db.",
+            "title": "Evolución de la construcción en Guinea Ecuatorial",
+            "uri": "https://upcommons.upc.edu/bitstreams/6a0c90ac-b23e-4e2d-b78e-8a8c08ca4b85/download"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The fixed open map record explicitly names the mapped historic place.",
+            "id": "auth:gq-public:evinayong-san-jose-cathedral:gq-evinayong-san-jose-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 6660432286 version 3. Original SHA-256 af224db2e595a20a65498130675e69a02441a77265cb9f5757fa4aebdda34c67.",
+            "title": "Iglesia de San José",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/6660432286/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "ODbL 1.0 and OpenStreetMap contributor attribution.",
+            "id": "auth:gq-public:evinayong-san-jose-cathedral:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence notice. Original SHA-256 e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2017/04/01/ren.html",
+        "title": "San José Cathedral, Evinayong",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gq-evinayong-san-jose-vatican.html",
+          "sha256": "92d8edf2ea13cd8ca9b43b03daa4722e867d0af847b3159f495293ac35dfbedd",
+          "uri": "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2017/04/01/ren.html"
+        },
+        {
+          "filename": "gq-evinayong-san-jose-inauguration.html",
+          "sha256": "f387706412e5be9473106daaa64018f453e0326d9a927ad4fdad9c2379346e0d",
+          "uri": "https://www.guineaecuatorialpress.com/index.php/noticias/se_inaugura_la_nueva_iglesia_de_evinayong"
+        },
+        {
+          "filename": "gq-evinayong-san-jose-history.pdf",
+          "sha256": "74b87a766824915337bedac8a047bb695217b479e78a8558501ecbb5869d71db",
+          "uri": "https://upcommons.upc.edu/bitstreams/6a0c90ac-b23e-4e2d-b78e-8a8c08ca4b85/download"
+        },
+        {
+          "filename": "gq-evinayong-san-jose-osm-v3.xml",
+          "sha256": "af224db2e595a20a65498130675e69a02441a77265cb9f5757fa4aebdda34c67",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/6660432286/3"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point in the named museum building, separate from archaeological findspots represented in the collection.",
+        "point": [
+          33.9225715,
+          -9.9418093
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/340427352/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified official museum directory and the Malawi embassy guide, including November 2004 opening on physical page 11. The Uraha Foundation independently describes the completed facility. The point is inside the complete ordered way 340427352 v3, a separately named museum building. The point does not identify historical collection findspots.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Independent automated source and location cross-check by the sparse-islands contributor",
+        "status": "approved"
+      },
+      "scope_note": "Representative point in the named museum building, separate from archaeological findspots represented in the collection.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Malawi Department of Tourism",
+          "Embassy of the Republic of Malawi",
+          "Uraha Foundation Germany",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Opened in 2004, Karonga’s cultural and museum centre presents the region’s archaeological and natural heritage. The Malawi government records its public heritage partnership with the Uraha Foundation.",
+        "description_zh": "卡龙加文化与博物馆中心于2004年启用，展示当地的考古和自然遗产。马拉维政府资料记录了博物馆与乌拉哈基金会的遗产保护合作。",
+        "details": "卡龙加文化与博物馆中心于2004年启用，展示当地的考古和自然遗产。马拉维政府资料记录了博物馆与乌拉哈基金会的遗产保护合作。",
+        "geography": {
+          "authority_id": "supplement:auth:mw-public:karonga-cultural-and-museum-centre",
+          "countries": [
+            "MW"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the museum and its role in preserving Karonga’s natural and cultural heritage.",
+            "id": "auth:mw-public:karonga-cultural-and-museum-centre:mw-karonga-museum-government.html",
+            "license": null,
+            "publisher": "Malawi Department of Tourism",
+            "revision": "Government tourism and museum directory. Original SHA-256 e6f45b4d8ef96c8257cbaeca3ee16cb1c00802ece36174711e9eb29e64b98589.",
+            "title": "Museums and Monuments: Karonga Museum",
+            "uri": "https://visitmalawi.mw/museums-and-monuments/"
+          }
+        },
+        "id": "auth:mw-public:karonga-cultural-and-museum-centre",
+        "location_precision": null,
+        "names": [
+          "Karonga Cultural and Museum Centre",
+          "卡龙加文化与博物馆中心",
+          "Cultural and Museum Centre Karonga",
+          "Karonga Museum",
+          "CMCK Karonga"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          33.9225715,
+          -9.9418093
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the museum and its role in preserving Karonga’s natural and cultural heritage.",
+            "id": "auth:mw-public:karonga-cultural-and-museum-centre:mw-karonga-museum-government.html",
+            "license": null,
+            "publisher": "Malawi Department of Tourism",
+            "revision": "Government tourism and museum directory. Original SHA-256 e6f45b4d8ef96c8257cbaeca3ee16cb1c00802ece36174711e9eb29e64b98589.",
+            "title": "Museums and Monuments: Karonga Museum",
+            "uri": "https://visitmalawi.mw/museums-and-monuments/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Names the museum and dates its official public opening to November 2004.",
+            "id": "auth:mw-public:karonga-cultural-and-museum-centre:mw-karonga-museum-embassy.pdf",
+            "license": null,
+            "publisher": "Embassy of the Republic of Malawi",
+            "revision": "Published guide, physical PDF page 11. Original SHA-256 2871f4e8b79cac4c8c7f0443a9834e954fb84ac2c8813b53d1ce8775bbc9fb57.",
+            "title": "Experience the Cultural Heritage",
+            "uri": "https://www.malawiembassy.de/.cm4all/uproc.php/0/Experience%20the%20Cultural%20Heritage.pdf?_=18a9842bbec&cdp=a"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Independently records completion and opening of the museum project in 2004.",
+            "id": "auth:mw-public:karonga-cultural-and-museum-centre:mw-karonga-museum-uraha.html",
+            "license": null,
+            "publisher": "Uraha Foundation Germany",
+            "revision": "Public institutional history. Original SHA-256 ae55356c5c03244a2a271e21961c77fa608b0b3a76b4d080b851ca42ee8f2988.",
+            "title": "Cultural and Museum Centre Karonga",
+            "uri": "https://www.uraha.de/cmck/cmck/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Preserves the fixed identifier, public place name and outline membership.",
+            "id": "auth:mw-public:karonga-cultural-and-museum-centre:mw-karonga-museum-osm-v3.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 340427352 version 3. Original SHA-256 9e5aab7e19a579c444a728efc7dc962c07dae297686c5c7460cb9a0de89eca1f.",
+            "title": "Cultural and Museum Centre Karonga",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/340427352/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The interior point represents the matching named place mapped in the open geometry database.",
+            "id": "auth:mw-public:karonga-cultural-and-museum-centre:mw-karonga-museum-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 340427352 version 3 with full ordered geometry. Original SHA-256 71bca9cfed8c6418bf3724ecbcd5ed99352637b64e51334b4eb5f70d9b57e295.",
+            "title": "Cultural and Museum Centre Karonga",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/340427352/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "ODbL 1.0 and OpenStreetMap contributor attribution.",
+            "id": "auth:mw-public:karonga-cultural-and-museum-centre:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence notice. Original SHA-256 e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://visitmalawi.mw/museums-and-monuments/",
+        "title": "Karonga Cultural and Museum Centre",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mw-karonga-museum-government.html",
+          "sha256": "e6f45b4d8ef96c8257cbaeca3ee16cb1c00802ece36174711e9eb29e64b98589",
+          "uri": "https://visitmalawi.mw/museums-and-monuments/"
+        },
+        {
+          "filename": "mw-karonga-museum-embassy.pdf",
+          "sha256": "2871f4e8b79cac4c8c7f0443a9834e954fb84ac2c8813b53d1ce8775bbc9fb57",
+          "uri": "https://www.malawiembassy.de/.cm4all/uproc.php/0/Experience%20the%20Cultural%20Heritage.pdf?_=18a9842bbec&cdp=a"
+        },
+        {
+          "filename": "mw-karonga-museum-uraha.html",
+          "sha256": "ae55356c5c03244a2a271e21961c77fa608b0b3a76b4d080b851ca42ee8f2988",
+          "uri": "https://www.uraha.de/cmck/cmck/"
+        },
+        {
+          "filename": "mw-karonga-museum-osm-v3.xml",
+          "sha256": "9e5aab7e19a579c444a728efc7dc962c07dae297686c5c7460cb9a0de89eca1f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/340427352/3"
+        },
+        {
+          "filename": "mw-karonga-museum-osm-full.xml",
+          "sha256": "71bca9cfed8c6418bf3724ecbcd5ed99352637b64e51334b4eb5f70d9b57e295",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/340427352/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior point of the mapped museum building on the historic property.",
+        "point": [
+          15.1528534,
+          -26.6503595
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/839211997/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The National Heritage Council's Karas record describes the Goerke residence and the mining connection. NAMLEX p.2 exactly identifies Government Notice 1823/1975 and Gazette 3494. Confirmed the point is inside the named fixed Haus Goerke building outline. The 94.6 m neighbour Felsenkirche is a separately named church with a different use and legal heritage identity.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Independent automated source and location cross-check by the sparse-islands contributor",
+        "status": "approved"
+      },
+      "scope_note": "Interior point of the mapped museum building on the historic property.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked historic identity, coordinates and publicly documented site scope.",
+          "note": "This point-only addition has no assigned historical phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Heritage Council of Namibia",
+          "Legal Assistance Centre of Namibia",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Namibia’s National Heritage Council identifies the Lüderitz villa as a surviving house from the early twentieth-century diamond boom. It was occupied by mining inspector Hans Goerke and subsequently by the diamond company. It is registered as the former Magistrate’s Residence.",
+        "description_zh": "纳米比亚国家遗产委员会记载，这座别墅建于20世纪初吕德里茨的钻石产业兴盛时期，曾由矿业督察汉斯·戈尔克居住，后归钻石公司使用。遗产登记名为旧裁判官官邸。",
+        "details": "纳米比亚国家遗产委员会记载，这座别墅建于20世纪初吕德里茨的钻石产业兴盛时期，曾由矿业督察汉斯·戈尔克居住，后归钻石公司使用。遗产登记名为旧裁判官官邸。",
+        "geography": {
+          "authority_id": "supplement:auth:na-public:luderitz-historic-haus-goerke",
+          "countries": [
+            "NA"
+          ],
+          "note": "Modern geographic grouping taken from the cited public authority.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Records the early twentieth-century villa and its association with Hans Goerke and the diamond company.",
+            "id": "auth:na-public:luderitz-historic-haus-goerke:na-luderitz-goerke-nhc.html",
+            "license": null,
+            "publisher": "National Heritage Council of Namibia",
+            "revision": "National Heritage Council register, Karas. Original SHA-256 72fae012870c71e368d433315ba71f2ccc903085aa1514afe31be96d5c14797f.",
+            "title": "Heritage Places: Magistrate’s Residence",
+            "uri": "https://nhc-nam.org/heritage-places/"
+          }
+        },
+        "id": "auth:na-public:luderitz-historic-haus-goerke",
+        "location_precision": null,
+        "names": [
+          "Historic Haus Goerke, Lüderitz",
+          "吕德里茨戈尔克旧宅",
+          "Haus Goerke",
+          "Goerke-Haus",
+          "Magistrate’s Residence, Lüderitz"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          15.1528534,
+          -26.6503595
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Records the early twentieth-century villa and its association with Hans Goerke and the diamond company.",
+            "id": "auth:na-public:luderitz-historic-haus-goerke:na-luderitz-goerke-nhc.html",
+            "license": null,
+            "publisher": "National Heritage Council of Namibia",
+            "revision": "National Heritage Council register, Karas. Original SHA-256 72fae012870c71e368d433315ba71f2ccc903085aa1514afe31be96d5c14797f.",
+            "title": "Heritage Places: Magistrate’s Residence",
+            "uri": "https://nhc-nam.org/heritage-places/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Lists Lüderitz’s registered Magistrate’s Residence, Government Notice 1823/1975 (Gazette 3494).",
+            "id": "auth:na-public:luderitz-historic-haus-goerke:na-luderitz-goerke-legal.pdf",
+            "license": null,
+            "publisher": "Legal Assistance Centre of Namibia",
+            "revision": "2025-05-23 update, physical PDF page 2. Original SHA-256 c99cdfe0b7095523288590941ce0d1f85eb99f54a907428415335030c54871fc.",
+            "title": "NAMLEX: National Heritage",
+            "uri": "https://www.lac.org.na/namlex/National.pdf"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Preserves the fixed identifier, public place name and outline membership.",
+            "id": "auth:na-public:luderitz-historic-haus-goerke:na-luderitz-goerke-osm-v2.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 839211997 version 2. Original SHA-256 b218c99bd5bb0b72b7e0682baaa3652c7c12475dc46960289ffe72c2abb579c9.",
+            "title": "Haus Goerke",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/839211997/2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The interior point represents the matching named place mapped in the open geometry database.",
+            "id": "auth:na-public:luderitz-historic-haus-goerke:na-luderitz-goerke-osm-full.xml",
+            "license": "ODbL 1.0 (https://www.openstreetmap.org/copyright)",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 839211997 version 2 with full ordered geometry. Original SHA-256 c51ac4c70edaa950813cf09117fbcc6593257c2117bd693a435c23ce2c355da3.",
+            "title": "Haus Goerke",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/839211997/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "ODbL 1.0 and OpenStreetMap contributor attribution.",
+            "id": "auth:na-public:luderitz-historic-haus-goerke:osm-licence.html",
+            "license": null,
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence notice. Original SHA-256 e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://nhc-nam.org/heritage-places/",
+        "title": "Historic Haus Goerke, Lüderitz",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "na-luderitz-goerke-nhc.html",
+          "sha256": "72fae012870c71e368d433315ba71f2ccc903085aa1514afe31be96d5c14797f",
+          "uri": "https://nhc-nam.org/heritage-places/"
+        },
+        {
+          "filename": "na-luderitz-goerke-legal.pdf",
+          "sha256": "c99cdfe0b7095523288590941ce0d1f85eb99f54a907428415335030c54871fc",
+          "uri": "https://www.lac.org.na/namlex/National.pdf"
+        },
+        {
+          "filename": "na-luderitz-goerke-osm-v2.xml",
+          "sha256": "b218c99bd5bb0b72b7e0682baaa3652c7c12475dc46960289ffe72c2abb579c9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/839211997/2"
+        },
+        {
+          "filename": "na-luderitz-goerke-osm-full.xml",
+          "sha256": "c51ac4c70edaa950813cf09117fbcc6593257c2117bd693a435c23ce2c355da3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/839211997/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "e12bdd23698f9cd0e84c5b907ae8a2a1be882a3a88bb5e0edaf8a51d684dd36e",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Area-level point rounded from the published named site locator for the relocated monument. The 2017 OpenStreetMap memorial marker corresponds to the earlier site.",
+        "point": [
+          166.91,
+          -0.531
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://www.dark-tourism.com/index.php/nauru",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read Nauru Government Information Office May 2021 bulletin p. 8 and July special issue pp. 1–4, independently confirming the former memorial’s demolition/relocation and the opening of the new memorial at Aiue Boulevard. Government Gazette No. 151 identifies the public boulevard separately from the port-access road. Verified the field account explicitly labels [166.9101,-0.53058] for the WWII monument and reproduced the representative-area point, 173 m from the stale 2017 OSM node. The active phosphate waterfront entry about 110 m away refers to a separate historical feature. The rounded point is roughly 21 m from the mapped coastline on the built-up side.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex sparse land independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Area-level point rounded from the published named site locator for the relocated monument. The 2017 OpenStreetMap memorial marker corresponds to the earlier site.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government Information Office, Republic of Nauru",
+          "Government of Nauru",
+          "Dark Tourism, Peter Hohenhaus",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Nauru’s Government Information Office records the unveiling of the relocated World War II memorial at Aiue Boulevard in July 2021. It commemorates people exiled to Chuuk and people who died during the occupation. The point represents the location of the current memorial grounds.",
+        "description_zh": "瑙鲁政府新闻办公室记载，迁建后的第二次世界大战纪念地于2021年7月在艾尤大道揭幕。纪念地缅怀被强制迁往楚克的民众及占领期间的遇难者。代表点概略标示现纪念地所在区域。",
+        "details": "瑙鲁政府新闻办公室记载，迁建后的第二次世界大战纪念地于2021年7月在艾尤大道揭幕。纪念地缅怀被强制迁往楚克的民众及占领期间的遇难者。代表点概略标示现纪念地所在区域。",
+        "geography": {
+          "authority_id": "supplement:auth:nr-public:aiwo-world-war-ii-memorial-boulevard",
+          "countries": [
+            "NR"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the memorial inauguration at Aiue Boulevard and the people whom it commemorates.",
+            "id": "auth:nr-public:aiwo-world-war-ii-memorial-boulevard:nr-aiwo-exiles-memorial-gazette.pdf",
+            "license": null,
+            "publisher": "Government Information Office, Republic of Nauru",
+            "revision": "Nauru Bulletin 4-2021/229, 21 July 2021, physical pages 1–4 Original SHA-256 631731ebbc0d4c6f8fb2f7947cbc96d7c4fc0b10965429b32c895c21ae267add.",
+            "title": "World War II Memorial unveiled",
+            "uri": "https://www.nauru.gov.nr/media/146696/nauru_bulletin__04__21jul2021__229__special_edn_wwii_memorial.pdf#page=1"
+          }
+        },
+        "id": "auth:nr-public:aiwo-world-war-ii-memorial-boulevard",
+        "location_precision": null,
+        "names": [
+          "World War II Memorial, Aiue Boulevard, Aiwo",
+          "艾沃艾尤大道第二次世界大战纪念地",
+          "Naoero World War II Monument",
+          "Truk Memorial at Aiue Boulevard",
+          "Nauru WWII Memorial in Aiwo",
+          "Aiwo Memorial to Nauruans Exiled in WWII"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          166.91,
+          -0.531
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the memorial inauguration at Aiue Boulevard and the people whom it commemorates.",
+            "id": "auth:nr-public:aiwo-world-war-ii-memorial-boulevard:nr-aiwo-exiles-memorial-gazette.pdf",
+            "license": null,
+            "publisher": "Government Information Office, Republic of Nauru",
+            "revision": "Nauru Bulletin 4-2021/229, 21 July 2021, physical pages 1–4 Original SHA-256 631731ebbc0d4c6f8fb2f7947cbc96d7c4fc0b10965429b32c895c21ae267add.",
+            "title": "World War II Memorial unveiled",
+            "uri": "https://www.nauru.gov.nr/media/146696/nauru_bulletin__04__21jul2021__229__special_edn_wwii_memorial.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents relocation from the port work area and construction of the memorial at nearby Aiue Boulevard.",
+            "id": "auth:nr-public:aiwo-world-war-ii-memorial-boulevard:nr-aiwo-relocation-government.pdf",
+            "license": null,
+            "publisher": "Government Information Office, Republic of Nauru",
+            "revision": "Nauru Bulletin 2-2021/227, 25 May 2021, physical page 8 Original SHA-256 0c0a4e8393c29ee47d478d2b96361077c2b1415e7714b9b8b4a49c304af251ed.",
+            "title": "Truk memorial relocated",
+            "uri": "https://www.nauru.gov.nr/media/145713/nauru_bulletin__02_25may2021__227_.pdf#page=8"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Independently identifies Aiue Boulevard in Aiwo District and distinguishes the port access road.",
+            "id": "auth:nr-public:aiwo-world-war-ii-memorial-boulevard:nr-aiwo-boulevard-government.pdf",
+            "license": null,
+            "publisher": "Government of Nauru",
+            "revision": "Government Gazette No. 151/2021, physical page 1 Original SHA-256 a0bfb98799e2e5f6833ca55b090e9aa698a11dae01382f9b3c3f6c60ce1899d2.",
+            "title": "Naoero Roads Act declaration, Aiue Boulevard",
+            "uri": "https://www.nauru.gov.nr/media/150894/gazette_151-21.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Records a site visit to the current monument and supplies the named location used for the approximate point.",
+            "id": "auth:nr-public:aiwo-world-war-ii-memorial-boulevard:nr-aiwo-2021-memorial-field-account.html",
+            "license": null,
+            "publisher": "Dark Tourism, Peter Hohenhaus",
+            "revision": "Public contemporary field account and named visitor locator Original SHA-256 b6467d2abbaf8eadc9c34edcd927a2992062f6b8281bd089d944d2c1c8dc6964.",
+            "title": "Nauru field account: World War II Memorial Monument",
+            "uri": "https://www.dark-tourism.com/index.php/nauru"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Preserves a previous marker established before reconstruction. The candidate uses the present Aiue Boulevard locality.",
+            "id": "auth:nr-public:aiwo-world-war-ii-memorial-boulevard:nr-aiwo-memorial-old-osm-v1.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 4896230323 v1, pre-relocation map reference Original SHA-256 111277f6182e91abf96c9a2ec60c9f6c7dfb1adb8f7c97479b6fb1db31ead74f.",
+            "title": "Historic map record of the predecessor Truk memorial",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4896230323/1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Explains attribution for the preserved former reference.",
+            "id": "auth:nr-public:aiwo-world-war-ii-memorial-boulevard:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.nauru.gov.nr/media/146696/nauru_bulletin__04__21jul2021__229__special_edn_wwii_memorial.pdf#page=1",
+        "title": "World War II Memorial, Aiue Boulevard, Aiwo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nr-aiwo-exiles-memorial-gazette.pdf",
+          "sha256": "631731ebbc0d4c6f8fb2f7947cbc96d7c4fc0b10965429b32c895c21ae267add",
+          "uri": "https://www.nauru.gov.nr/media/146696/nauru_bulletin__04__21jul2021__229__special_edn_wwii_memorial.pdf#page=1"
+        },
+        {
+          "filename": "nr-aiwo-relocation-government.pdf",
+          "sha256": "0c0a4e8393c29ee47d478d2b96361077c2b1415e7714b9b8b4a49c304af251ed",
+          "uri": "https://www.nauru.gov.nr/media/145713/nauru_bulletin__02_25may2021__227_.pdf#page=8"
+        },
+        {
+          "filename": "nr-aiwo-boulevard-government.pdf",
+          "sha256": "a0bfb98799e2e5f6833ca55b090e9aa698a11dae01382f9b3c3f6c60ce1899d2",
+          "uri": "https://www.nauru.gov.nr/media/150894/gazette_151-21.pdf#page=1"
+        },
+        {
+          "filename": "nr-aiwo-2021-memorial-field-account.html",
+          "sha256": "b6467d2abbaf8eadc9c34edcd927a2992062f6b8281bd089d944d2c1c8dc6964",
+          "uri": "https://www.dark-tourism.com/index.php/nauru"
+        },
+        {
+          "filename": "nr-aiwo-memorial-old-osm-v1.xml",
+          "sha256": "111277f6182e91abf96c9a2ec60c9f6c7dfb1adb8f7c97479b6fb1db31ead74f",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4896230323/1"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The village-scale coordinate references the public interpretive area beside the church and village green. It does not locate any physical remains or the sign precisely.",
+        "point": [
+          -169.828,
+          -18.961
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/322396802/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Visually verified the Taue i Fupiu public interpretation panel (Fig. 32, Niue’s sixth national report, physical p. 57) and the public heritage map p. 1, which labels the fort by Mutalau and distinguishes Uluvehi on the coast. The local published visit account places the interpretation and trail at the village green next to Ekalesia Niue Mutalau Church. From the fixed church outline, the generalized point is approximately 32 m outside the structure, appropriately a village-side reference. Existing Uluvehi landing record is 531 m away. No architectural or protected feature coordinates are inferred.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex sparse land independent agent",
+        "status": "approved"
+      },
+      "scope_note": "The village-scale coordinate references the public interpretive area beside the church and village green. It does not locate any physical remains or the sign precisely.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Niue / Convention on Biological Diversity",
+          "Niue Tourism",
+          "Niue Pocket Guide",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Niue’s sixth national biodiversity report reproduces an interpretation panel identifying Taue i Fupiu with the protection given to the Niuean teacher Peniamina after his return in 1846. The point represents the village-side public interpretation area in Mutalau.",
+        "description_zh": "纽埃第六次国家生物多样性报告所附解说牌资料记载，纽埃籍传教者佩尼阿米纳于1846年归来后，在富皮乌获得当地人的保护。代表点标示穆塔劳村内公开解说区所在的大致位置。",
+        "details": "纽埃第六次国家生物多样性报告所附解说牌资料记载，纽埃籍传教者佩尼阿米纳于1846年归来后，在富皮乌获得当地人的保护。代表点标示穆塔劳村内公开解说区所在的大致位置。",
+        "geography": {
+          "authority_id": "supplement:auth:nu-public:mutalau-taue-i-fupiu-historic-landmark",
+          "countries": [
+            "NU"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Reproduces the public heritage panel and relates the named fort to the Niuean teacher Peniamina after his return in 1846.",
+            "id": "auth:nu-public:mutalau-taue-i-fupiu-historic-landmark:nu-fupiu-cbd-national-report.pdf",
+            "license": null,
+            "publisher": "Government of Niue / Convention on Biological Diversity",
+            "revision": "2020 national report, physical page 57, Figure 32 Original SHA-256 8c9b9c715a4f897bbdc2c4f5fd4747c4449bde698a8fd473ea2e2fd3915bc2fb.",
+            "title": "Niue Sixth National Report to the Convention on Biological Diversity",
+            "uri": "https://www.cbd.int/doc/nr/nr-06/nu-nr-06-en.pdf#page=57"
+          }
+        },
+        "id": "auth:nu-public:mutalau-taue-i-fupiu-historic-landmark",
+        "location_precision": null,
+        "names": [
+          "Taue i Fupiu Historic Landmark, Mutalau",
+          "穆塔劳富皮乌历史地标",
+          "Taue i Fupiu",
+          "Tauei Fupiu",
+          "Tauēi Fupiu",
+          "Fupiu Fortress"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -169.828,
+          -18.961
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Reproduces the public heritage panel and relates the named fort to the Niuean teacher Peniamina after his return in 1846.",
+            "id": "auth:nu-public:mutalau-taue-i-fupiu-historic-landmark:nu-fupiu-cbd-national-report.pdf",
+            "license": null,
+            "publisher": "Government of Niue / Convention on Biological Diversity",
+            "revision": "2020 national report, physical page 57, Figure 32 Original SHA-256 8c9b9c715a4f897bbdc2c4f5fd4747c4449bde698a8fd473ea2e2fd3915bc2fb.",
+            "title": "Niue Sixth National Report to the Convention on Biological Diversity",
+            "uri": "https://www.cbd.int/doc/nr/nr-06/nu-nr-06-en.pdf#page=57"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Maps the named fort near the village and depicts the separate Uluvehi coastal locality.",
+            "id": "auth:nu-public:mutalau-taue-i-fupiu-historic-landmark:nu-fupiu-official-tourist-map.pdf",
+            "license": null,
+            "publisher": "Niue Tourism",
+            "revision": "Public visitor map, physical page 1, northeast Mutalau Original SHA-256 7db4f1116646044222e9743810268e5b346e64ae7f5eca0012d416ca274dc90b.",
+            "title": "Niue official visitor map",
+            "uri": "https://www.niueisland.com/library/files/niuea3mapnov22.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Places the public interpretation panel beside the village green, independently of the coastal Uluvehi access.",
+            "id": "auth:nu-public:mutalau-taue-i-fupiu-historic-landmark:nu-fupiu-public-interpretation.html",
+            "license": null,
+            "publisher": "Niue Pocket Guide",
+            "revision": "Public field account, Mutalau places with local signage Original SHA-256 f7f4e852065406432c7c367ce8366f366386beb4098aeb27425e6792c203c5ba.",
+            "title": "Things to do in Mutalau: Historic Taue i Fupiu Fort",
+            "uri": "https://niuepocketguide.com/5-things-to-do-in-mutulau"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the nearby public church footprint used to reference the interpreted village-green locality at reduced precision.",
+            "id": "auth:nu-public:mutalau-taue-i-fupiu-historic-landmark:nu-fupiu-village-map-context-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OSM way 322396802 v2 and its ordered geometry Original SHA-256 0f905ba704a68f939efd5d78b7d1d98b98488eb77178c89dfc3be4779c747a1b.",
+            "title": "Mutalau village-green vicinity, fixed open map context",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/322396802/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Explains open geographic data attribution and reuse.",
+            "id": "auth:nu-public:mutalau-taue-i-fupiu-historic-landmark:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and licence Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.cbd.int/doc/nr/nr-06/nu-nr-06-en.pdf#page=57",
+        "title": "Taue i Fupiu Historic Landmark, Mutalau",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nu-fupiu-cbd-national-report.pdf",
+          "sha256": "8c9b9c715a4f897bbdc2c4f5fd4747c4449bde698a8fd473ea2e2fd3915bc2fb",
+          "uri": "https://www.cbd.int/doc/nr/nr-06/nu-nr-06-en.pdf#page=57"
+        },
+        {
+          "filename": "nu-fupiu-official-tourist-map.pdf",
+          "sha256": "7db4f1116646044222e9743810268e5b346e64ae7f5eca0012d416ca274dc90b",
+          "uri": "https://www.niueisland.com/library/files/niuea3mapnov22.pdf#page=1"
+        },
+        {
+          "filename": "nu-fupiu-public-interpretation.html",
+          "sha256": "f7f4e852065406432c7c367ce8366f366386beb4098aeb27425e6792c203c5ba",
+          "uri": "https://niuepocketguide.com/5-things-to-do-in-mutulau"
+        },
+        {
+          "filename": "nu-fupiu-village-map-context-osm-full.xml",
+          "sha256": "0f905ba704a68f939efd5d78b7d1d98b98488eb77178c89dfc3be4779c747a1b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/322396802/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded named populated-place reference within Loga island, rather than the generic island gazetteer marker. It represents the settlement area associated with the historical mission.",
+        "point": [
+          156.843,
+          -8.093
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://download.geonames.org/export/dump/SB.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the Solomon Islands historical encyclopaedia western district section and accompanying 1973 archival aerial photo, confirming the former Lever Brothers plantation and Catholic mission on Loga, apart from the foreground Gizo mainland settlement. The diocesan entry independently places Our Lady of the Rosary Priory on Loga. Verified the GeoNames populated-place record 2106815 and rounded coordinate against a reconstructed OSM shoreline, and observed adjacent small settlement structures in the map context without attributing any structure to the historical mission. No spatial or name duplicate was found.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex sparse land independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Rounded named populated-place reference within Loga island, rather than the generic island gazetteer marker. It represents the settlement area associated with the historical mission.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Solomon Islands Historical Encyclopaedia",
+          "Catholic Diocese of Gizo",
+          "Brian Taylor / Solomon Islands Historical Encyclopaedia",
+          "GeoNames",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Solomon Islands Historical Encyclopaedia records the mid-twentieth-century Catholic mission established at a former plantation on Loga Island, near Gizo. The Diocese of Gizo lists the island’s Our Lady of the Rosary Priory. The point indicates the named settlement area on Loga.",
+        "description_zh": "《所罗门群岛历史百科》记载，20世纪中叶，天主教传教站在吉佐附近洛加岛的一处旧种植园设立。吉佐教区名录将玫瑰圣母修院列在该岛。代表点标示洛加岛上具名聚落的大致区域。",
+        "details": "《所罗门群岛历史百科》记载，20世纪中叶，天主教传教站在吉佐附近洛加岛的一处旧种植园设立。吉佐教区名录将玫瑰圣母修院列在该岛。代表点标示洛加岛上具名聚落的大致区域。",
+        "geography": {
+          "authority_id": "supplement:auth:sb-public:loga-island-historic-catholic-mission-grounds",
+          "countries": [
+            "SB"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Records the 1950s Dominican purchase of the former plantation and establishment of the mission on Loga Island.",
+            "id": "auth:sb-public:loga-island-historic-catholic-mission-grounds:sb-loga-encyclopaedia.html",
+            "license": null,
+            "publisher": "Solomon Islands Historical Encyclopaedia",
+            "revision": "Academic historical article, Western District section Original SHA-256 745d07dc7ba9449158a5a63c9057da0e6420135bd2d8ad0f4d2432c324a81ce5.",
+            "title": "Catholic Church: Solomon Islands Historical Encyclopaedia",
+            "uri": "https://www.solomonencyclopaedia.net/biogs/E000055b.htm"
+          }
+        },
+        "id": "auth:sb-public:loga-island-historic-catholic-mission-grounds",
+        "location_precision": null,
+        "names": [
+          "Historic Catholic Mission Grounds, Loga Island",
+          "洛加岛天主教传教站旧址",
+          "Loga Catholic Mission",
+          "Catholic Logha Mission",
+          "Our Lady of the Rosary Priory, Loga Island",
+          "Loga Dominican Mission"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          156.843,
+          -8.093
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Records the 1950s Dominican purchase of the former plantation and establishment of the mission on Loga Island.",
+            "id": "auth:sb-public:loga-island-historic-catholic-mission-grounds:sb-loga-encyclopaedia.html",
+            "license": null,
+            "publisher": "Solomon Islands Historical Encyclopaedia",
+            "revision": "Academic historical article, Western District section Original SHA-256 745d07dc7ba9449158a5a63c9057da0e6420135bd2d8ad0f4d2432c324a81ce5.",
+            "title": "Catholic Church: Solomon Islands Historical Encyclopaedia",
+            "uri": "https://www.solomonencyclopaedia.net/biogs/E000055b.htm"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Names the Our Lady of the Rosary Priory on Loga Island.",
+            "id": "auth:sb-public:loga-island-historic-catholic-mission-grounds:sb-loga-diocese.html",
+            "license": null,
+            "publisher": "Catholic Diocese of Gizo",
+            "revision": "Public diocesan listing for the Loga Island priory Original SHA-256 f82613cbe15be97cfcf2ef8ce562a2019c713951db6065c74e2c2ea99fd52be3.",
+            "title": "Overall information: Diocese of Gizo",
+            "uri": "https://www.catholicgizo.org/10-permanent-articles/overall-information"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the Catholic mission on the island in relation to separate Gizo township.",
+            "id": "auth:sb-public:loga-island-historic-catholic-mission-grounds:sb-loga-photo-1973-record.html",
+            "license": "Photograph rights retained, catalogue link only",
+            "publisher": "Brian Taylor / Solomon Islands Historical Encyclopaedia",
+            "revision": "1973 public archival image catalogue record D00000170 Original SHA-256 e811f4ae36691d6663d44fe588bf26b508010b3a5b2145f3e3fe892f5dbd77fb.",
+            "title": "Aerial photo of Gizo township and the Catholic Logha Mission",
+            "uri": "https://www.solomonencyclopaedia.net/objects/D00000170.htm"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the mapped location of the named Logha settlement on the historical mission island.",
+            "id": "auth:sb-public:loga-island-historic-catholic-mission-grounds:sb-places-geonames.zip",
+            "license": "CC BY 4.0, © GeoNames",
+            "publisher": "GeoNames",
+            "revision": "Named locality entry 2106815, last modified 2025-10-02 Original SHA-256 1276d4d07b94d699899187cc1b011a569eff0f725243775a7fe40cf189f698d4.",
+            "title": "Solomon Islands gazetteer: Logha populated place",
+            "uri": "https://download.geonames.org/export/dump/SB.zip"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Independently confirms that the broad settlement point lies inside the matching named island outline.",
+            "id": "auth:sb-public:loga-island-historic-catholic-mission-grounds:sb-loga-island-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap relation 18339028 v2 full geography Original SHA-256 d141df2379564cc60dbc5a1f1f6151c01418e9192b5330e9f7187b887eb89cd9.",
+            "title": "Logha island shoreline, Western Province",
+            "uri": "https://api.openstreetmap.org/api/0.6/relation/18339028/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Explains attribution and reuse for the country extract.",
+            "id": "auth:sb-public:loga-island-historic-catholic-mission-grounds:tv-geonames-licence.html",
+            "license": "CC BY 4.0, © GeoNames",
+            "publisher": "GeoNames",
+            "revision": "Public reuse and contributor-attribution statements Original SHA-256 e7f263d82e805bc559080f37c5b10888150a79f5220dddff27c6626f52a4ec90.",
+            "title": "GeoNames attribution and licence",
+            "uri": "https://www.geonames.org/about.html"
+          }
+        ],
+        "source_uri": "https://www.solomonencyclopaedia.net/biogs/E000055b.htm",
+        "title": "Historic Catholic Mission Grounds, Loga Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sb-loga-encyclopaedia.html",
+          "sha256": "745d07dc7ba9449158a5a63c9057da0e6420135bd2d8ad0f4d2432c324a81ce5",
+          "uri": "https://www.solomonencyclopaedia.net/biogs/E000055b.htm"
+        },
+        {
+          "filename": "sb-loga-diocese.html",
+          "sha256": "f82613cbe15be97cfcf2ef8ce562a2019c713951db6065c74e2c2ea99fd52be3",
+          "uri": "https://www.catholicgizo.org/10-permanent-articles/overall-information"
+        },
+        {
+          "filename": "sb-loga-photo-1973-record.html",
+          "sha256": "e811f4ae36691d6663d44fe588bf26b508010b3a5b2145f3e3fe892f5dbd77fb",
+          "uri": "https://www.solomonencyclopaedia.net/objects/D00000170.htm"
+        },
+        {
+          "filename": "sb-places-geonames.zip",
+          "sha256": "1276d4d07b94d699899187cc1b011a569eff0f725243775a7fe40cf189f698d4",
+          "uri": "https://download.geonames.org/export/dump/SB.zip"
+        },
+        {
+          "filename": "sb-loga-island-osm-full.xml",
+          "sha256": "d141df2379564cc60dbc5a1f1f6151c01418e9192b5330e9f7187b887eb89cd9",
+          "uri": "https://api.openstreetmap.org/api/0.6/relation/18339028/full"
+        },
+        {
+          "filename": "tv-geonames-licence.html",
+          "sha256": "e7f263d82e805bc559080f37c5b10888150a79f5220dddff27c6626f52a4ec90",
+          "uri": "https://www.geonames.org/about.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded site marker from the matching historical article, used as an approximate reference for the ruin precinct on the central western shore.",
+        "point": [
+          -72.468,
+          21.662
+        ],
+        "precision": 0.002,
+        "rank": null,
+        "source_uri": "https://www.visittci.com/west-caicos/yankee-town",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the National Museum field narrative, the quoted reference to the Belle Isle salt company, and its later association with sisal. The field guide identifies the ruined West Caicos sisal settlement, the end of operations in 1903, and the dedicated geographic marker [−72.46752,21.66238]. Independently verified the rounded point is inland, approximately 73 m from the properly oriented west coastline way 23088417 v20. The old OSM town point is 2.05 km to the southeast and is not used. The similarly named offshore mooring is a different feature. No active corpus duplicate was found.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex sparse land independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Rounded site marker from the matching historical article, used as an approximate reference for the ruin precinct on the central western shore.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Turks and Caicos National Museum",
+          "Visit Turks and Caicos Islands"
+        ],
+        "description": "The Turks and Caicos National Museum records the stone ruins of a West Caicos settlement that served the nineteenth-century salt and sisal industries. The site-based historical guide describes the late nineteenth-century sisal operation, which ended in 1903. The point represents the named ruin area.",
+        "description_zh": "特克斯和凯科斯群岛国家博物馆记录了西凯科斯一处聚落留下的石砌遗迹，见证19世纪当地制盐和剑麻加工活动。遗址指南记载，剑麻加工于19世纪末发展，并在1903年停止。代表点标示这片遗址的大致区域。",
+        "details": "特克斯和凯科斯群岛国家博物馆记录了西凯科斯一处聚落留下的石砌遗迹，见证19世纪当地制盐和剑麻加工活动。遗址指南记载，剑麻加工于19世纪末发展，并在1903年停止。代表点标示这片遗址的大致区域。",
+        "geography": {
+          "authority_id": "supplement:auth:tc-public:west-caicos-yankee-town-industrial-ruins",
+          "countries": [
+            "TC"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the stone ruins, the 1863 documentary reference and later sisal use of the named settlement on the western shore.",
+            "id": "auth:tc-public:west-caicos-yankee-town-industrial-ruins:tc-yankee-town-museum.html",
+            "license": null,
+            "publisher": "Turks and Caicos National Museum",
+            "revision": "Project account, Yankee Town section Original SHA-256 ec11098e6b3118c6be8d2bd0ac3b06787109e648fc332f24cef211112902a374.",
+            "title": "Maravedi Cove field project: Yankee Town",
+            "uri": "https://www.tcmuseum.org/projects/maravedi-cove/"
+          }
+        },
+        "id": "auth:tc-public:west-caicos-yankee-town-industrial-ruins",
+        "location_precision": null,
+        "names": [
+          "Yankee Town Historic Industrial Ruins, West Caicos",
+          "西凯科斯扬基镇工业旧址",
+          "Yankee Town, West Caicos",
+          "Yankee Town Industrial Settlement",
+          "West Caicos Sisal Company Settlement"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -72.468,
+          21.662
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the stone ruins, the 1863 documentary reference and later sisal use of the named settlement on the western shore.",
+            "id": "auth:tc-public:west-caicos-yankee-town-industrial-ruins:tc-yankee-town-museum.html",
+            "license": null,
+            "publisher": "Turks and Caicos National Museum",
+            "revision": "Project account, Yankee Town section Original SHA-256 ec11098e6b3118c6be8d2bd0ac3b06787109e648fc332f24cef211112902a374.",
+            "title": "Maravedi Cove field project: Yankee Town",
+            "uri": "https://www.tcmuseum.org/projects/maravedi-cove/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Names the historical ruins and locates the former sisal settlement on the central western coast.",
+            "id": "auth:tc-public:west-caicos-yankee-town-industrial-ruins:tc-yankee-town-site-map.html",
+            "license": null,
+            "publisher": "Visit Turks and Caicos Islands",
+            "revision": "Public historical account and embedded named site locator Original SHA-256 ae59b466f3a1c8b425cc1b84718a8f1b7503b8010a342999c2951893603c4bec.",
+            "title": "Yankee Town, West Caicos",
+            "uri": "https://www.visittci.com/west-caicos/yankee-town"
+          }
+        ],
+        "source_uri": "https://www.tcmuseum.org/projects/maravedi-cove/",
+        "title": "Yankee Town Historic Industrial Ruins, West Caicos",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tc-yankee-town-museum.html",
+          "sha256": "ec11098e6b3118c6be8d2bd0ac3b06787109e648fc332f24cef211112902a374",
+          "uri": "https://www.tcmuseum.org/projects/maravedi-cove/"
+        },
+        {
+          "filename": "tc-yankee-town-site-map.html",
+          "sha256": "ae59b466f3a1c8b425cc1b84718a8f1b7503b8010a342999c2951893603c4bec",
+          "uri": "https://www.visittci.com/west-caicos/yankee-town"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded gazetteer location for the named early school locality on Amatuku. It represents an area and does not establish the position, survival or age of a specific building.",
+        "point": [
+          179.172,
+          -8.44
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://download.geonames.org/export/dump/TV.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The Waikato thesis p. 47 independently identifies the LMS boys’ school on Amatuku by 1900 and its move to Vaitupu in 1905. Reviewed government infrastructure plan p. 56 to distinguish the existing Vaitupu school from Amatuku’s present maritime institute. GeoNames historical-site 7602558 is identified as LMS School but labels a putative old house, so metadata is used for the historic locality and does not date existing material. Reproduced rounding to 0.001 degrees and verified point is inside fixed Amatuku geometry, approximately 11 m from its boundary. No duplicate was found.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex sparse land independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Rounded gazetteer location for the named early school locality on Amatuku. It represents an area and does not establish the position, survival or age of a specific building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Tapugao Falefou / University of Waikato",
+          "Tuvalu Ministry of Finance / Pacific Region Infrastructure Facility",
+          "GeoNames",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A University of Waikato study documents a London Missionary Society boys’ school established on Amatuku in 1900 and moved to Vaitupu five years later. The representative point marks the locality of the early school on Amatuku.",
+        "description_zh": "怀卡托大学的一项研究记载，伦敦传道会于1900年在阿马图库开办男子学校，五年后迁至瓦伊图普。代表点标示早期校址在阿马图库所在的大致区域。",
+        "details": "怀卡托大学的一项研究记载，伦敦传道会于1900年在阿马图库开办男子学校，五年后迁至瓦伊图普。代表点标示早期校址在阿马图库所在的大致区域。",
+        "geography": {
+          "authority_id": "supplement:auth:tv-public:amatuku-early-ellice-church-school-site",
+          "countries": [
+            "TV"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the early Amatuku school and documents its relocation to Vaitupu in 1905.",
+            "id": "auth:tv-public:amatuku-early-ellice-church-school-site:tv-amatuku-waikato-thesis.pdf",
+            "license": "Copyright retained by author, bibliographic link only",
+            "publisher": "Tapugao Falefou / University of Waikato",
+            "revision": "Doctoral thesis (2017), physical page 47, section 2.6 Original SHA-256 45f066bd368522fddf16429c7c2dc7da7fa52c5f91d6762789dadf22538ab416.",
+            "title": "Toku Tia: Tuvalu and the impacts of climate change",
+            "uri": "https://researchcommons.waikato.ac.nz/server/api/core/bitstreams/8368c3dd-1919-4c92-8a32-f693be6ac242/content#page=47"
+          }
+        },
+        "id": "auth:tv-public:amatuku-early-ellice-church-school-site",
+        "location_precision": null,
+        "names": [
+          "Historic Ellice Church School Locality, Amatuku",
+          "阿马图库旧埃利斯教会学校所在地",
+          "Former LMS school on Amatuku",
+          "Early Motufoua School on Amatuku",
+          "Historic Amatuku church school locality"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          179.172,
+          -8.44
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the early Amatuku school and documents its relocation to Vaitupu in 1905.",
+            "id": "auth:tv-public:amatuku-early-ellice-church-school-site:tv-amatuku-waikato-thesis.pdf",
+            "license": "Copyright retained by author, bibliographic link only",
+            "publisher": "Tapugao Falefou / University of Waikato",
+            "revision": "Doctoral thesis (2017), physical page 47, section 2.6 Original SHA-256 45f066bd368522fddf16429c7c2dc7da7fa52c5f91d6762789dadf22538ab416.",
+            "title": "Toku Tia: Tuvalu and the impacts of climate change",
+            "uri": "https://researchcommons.waikato.ac.nz/server/api/core/bitstreams/8368c3dd-1919-4c92-8a32-f693be6ac242/content#page=47"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Separately identifies the active schools on Vaitupu and the maritime training institute on Amatuku.",
+            "id": "auth:tv-public:amatuku-early-ellice-church-school-site:tv-amatuku-infrastructure-plan.pdf",
+            "license": null,
+            "publisher": "Tuvalu Ministry of Finance / Pacific Region Infrastructure Facility",
+            "revision": "Public infrastructure plan, physical page 56 Original SHA-256 e793657740ced1dd4141f8b90eeb536d39f3bec1c510c120cf9999bd5c794bcc.",
+            "title": "Tuvalu Infrastructure Strategy and Investment Plan",
+            "uri": "https://finance.gov.tv/wp-content/uploads/2022/05/PRIF-Tuvalu-Infrastructure-Plan-FINAL-pages.pdf#page=56"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geographic reference for the earlier school locality. Historical dating and labels are taken from the research source.",
+            "id": "auth:tv-public:amatuku-early-ellice-church-school-site:tv-islands-geonames.zip",
+            "license": "CC BY 4.0, © GeoNames",
+            "publisher": "GeoNames",
+            "revision": "Historical-site entry 7602558, last modified 2010-11-25 Original SHA-256 e2bc3ba6581a4e9ca32cd3164abfc5e19b29418a7f76bfa3c9b95ced9639e577.",
+            "title": "Tuvalu gazetteer, named LMS School locality on Amatuku",
+            "uri": "https://download.geonames.org/export/dump/TV.zip"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Confirms that the approximated named school point is within the Amatuku islet outline.",
+            "id": "auth:tv-public:amatuku-early-ellice-church-school-site:tv-amatuku-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap relation 1844092 v3 full geometry Original SHA-256 a159341c9e5b680ecf0e52d9464484d55941ce95648052c3fa4a1e043f05f37c.",
+            "title": "Amatuku islet coastal outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/relation/1844092/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Explains attribution and reuse for the country extract.",
+            "id": "auth:tv-public:amatuku-early-ellice-church-school-site:tv-geonames-licence.html",
+            "license": "CC BY 4.0, © GeoNames",
+            "publisher": "GeoNames",
+            "revision": "Public reuse and contributor-attribution statements Original SHA-256 e7f263d82e805bc559080f37c5b10888150a79f5220dddff27c6626f52a4ec90.",
+            "title": "GeoNames attribution and licence",
+            "uri": "https://www.geonames.org/about.html"
+          }
+        ],
+        "source_uri": "https://researchcommons.waikato.ac.nz/server/api/core/bitstreams/8368c3dd-1919-4c92-8a32-f693be6ac242/content#page=47",
+        "title": "Historic Ellice Church School Locality, Amatuku",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tv-amatuku-waikato-thesis.pdf",
+          "sha256": "45f066bd368522fddf16429c7c2dc7da7fa52c5f91d6762789dadf22538ab416",
+          "uri": "https://researchcommons.waikato.ac.nz/server/api/core/bitstreams/8368c3dd-1919-4c92-8a32-f693be6ac242/content#page=47"
+        },
+        {
+          "filename": "tv-amatuku-infrastructure-plan.pdf",
+          "sha256": "e793657740ced1dd4141f8b90eeb536d39f3bec1c510c120cf9999bd5c794bcc",
+          "uri": "https://finance.gov.tv/wp-content/uploads/2022/05/PRIF-Tuvalu-Infrastructure-Plan-FINAL-pages.pdf#page=56"
+        },
+        {
+          "filename": "tv-islands-geonames.zip",
+          "sha256": "e2bc3ba6581a4e9ca32cd3164abfc5e19b29418a7f76bfa3c9b95ced9639e577",
+          "uri": "https://download.geonames.org/export/dump/TV.zip"
+        },
+        {
+          "filename": "tv-amatuku-osm-full.xml",
+          "sha256": "a159341c9e5b680ecf0e52d9464484d55941ce95648052c3fa4a1e043f05f37c",
+          "uri": "https://api.openstreetmap.org/api/0.6/relation/1844092/full"
+        },
+        {
+          "filename": "tv-geonames-licence.html",
+          "sha256": "e7f263d82e805bc559080f37c5b10888150a79f5220dddff27c6626f52a4ec90",
+          "uri": "https://www.geonames.org/about.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Uses the named gazetteer monument location on the published coastal outline. The reported point represents the Olataga locality at approximately 0.001-degree scale.",
+        "point": [
+          179.8457,
+          -9.3744
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://download.geonames.org/export/dump/TV.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "ADB environmental examination paragraph 59 at physical p. 25 names the ceremonial memorial at the southern end of Tumiloto and the 1861 arrival tradition. The Tuvalu government field report at physical p. 88 independently records community recollection of the 2010 monument and seawall construction. Verified named GeoNames monument record 7602133 and reconstructed closed coastline way 162929352 v2; point lies on land approximately 9 m from the mapped coast. A scoped monument locality with approximate precision is appropriate. No existing alias or nearby entry was found.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex sparse land independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Uses the named gazetteer monument location on the published coastal outline. The reported point represents the Olataga locality at approximately 0.001-degree scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Asian Development Bank project documentation, public Early Warning System copy",
+          "Tuvalu Fisheries Department, Coastal Section",
+          "GeoNames",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A public environmental inventory identifies the shrine at Olataga, at the southern end of Tumiloto, as a memorial to Elekana’s arrival in 1861. A Tuvalu government field report records construction of a monument and seawall there in 2010. The map point represents the memorial locality.",
+        "description_zh": "公开环境调查将图米洛托岛南端奥拉塔加的纪念地与埃莱卡纳1861年抵达努库莱莱的历史联系起来。图瓦卢政府的实地报告记录，当地于2010年修建了纪念物和海堤。代表点标示纪念地所在区域。",
+        "details": "公开环境调查将图米洛托岛南端奥拉塔加的纪念地与埃莱卡纳1861年抵达努库莱莱的历史联系起来。图瓦卢政府的实地报告记录，当地于2010年修建了纪念物和海堤。代表点标示纪念地所在区域。",
+        "geography": {
+          "authority_id": "supplement:auth:tv-public:olataga-elekana-christianity-memorial",
+          "countries": [
+            "TV"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Olataga at the southern end of Tumiloto as the documented memorial locality and relates it to Elekana’s arrival in 1861.",
+            "id": "auth:tv-public:olataga-elekana-christianity-memorial:tv-elekana-adb-iee-mirror.pdf",
+            "license": null,
+            "publisher": "Asian Development Bank project documentation, public Early Warning System copy",
+            "revision": "July 2016, physical page 25, paragraph 59 Original SHA-256 32326cc6ee18aa162d0066cc5402ff9ecc4d0b4b6f1da9e4b267af9e0c326d1b.",
+            "title": "Outer Island Maritime Infrastructure Project: Initial Environmental Examination",
+            "uri": "https://ewsdata.rightsindevelopment.org/files/documents/03/ADB-48484-003_BAMYM9A.pdf#page=25"
+          }
+        },
+        "id": "auth:tv-public:olataga-elekana-christianity-memorial",
+        "location_precision": null,
+        "names": [
+          "Olataga Elekana Memorial, Nukulaelae",
+          "努库莱莱奥拉塔加埃莱卡纳纪念地",
+          "Elekana Memorial",
+          "Olataga",
+          "Elekana Memorial on Tumiloto",
+          "Elekana Tuvalu-Christianity Memorial 1861"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          179.8457,
+          -9.3744
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Olataga at the southern end of Tumiloto as the documented memorial locality and relates it to Elekana’s arrival in 1861.",
+            "id": "auth:tv-public:olataga-elekana-christianity-memorial:tv-elekana-adb-iee-mirror.pdf",
+            "license": null,
+            "publisher": "Asian Development Bank project documentation, public Early Warning System copy",
+            "revision": "July 2016, physical page 25, paragraph 59 Original SHA-256 32326cc6ee18aa162d0066cc5402ff9ecc4d0b4b6f1da9e4b267af9e0c326d1b.",
+            "title": "Outer Island Maritime Infrastructure Project: Initial Environmental Examination",
+            "uri": "https://ewsdata.rightsindevelopment.org/files/documents/03/ADB-48484-003_BAMYM9A.pdf#page=25"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Preserves the community workshop timeline recording construction of the monument and seawall at Olataga in 2010.",
+            "id": "auth:tv-public:olataga-elekana-christianity-memorial:tv-elekana-fisheries-inventory.pdf",
+            "license": null,
+            "publisher": "Tuvalu Fisheries Department, Coastal Section",
+            "revision": "Field report for 22 May–10 June 2018, physical page 88 Original SHA-256 17ea3104b0840cbe1ebaf585cf4ed257b473764bdf3f0fc712aac162567a6724.",
+            "title": "Metro 9 South: Niulakita and Nukulaelae",
+            "uri": "https://tuvalufisheries.tv/wp-content/uploads/2022/11/Metro-9.pdf#page=88"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named memorial locality reference. The year in the catalog title refers to the commemorated arrival.",
+            "id": "auth:tv-public:olataga-elekana-christianity-memorial:tv-islands-geonames.zip",
+            "license": "CC BY 4.0, © GeoNames",
+            "publisher": "GeoNames",
+            "revision": "Named monument entry 7602133, last modified 2010-11-26 Original SHA-256 e2bc3ba6581a4e9ca32cd3164abfc5e19b29418a7f76bfa3c9b95ced9639e577.",
+            "title": "Elekana Tuvalu-Christianity Memorial in the Tuvalu gazetteer",
+            "uri": "https://download.geonames.org/export/dump/TV.zip"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Independently confirms that the representative point is on the coastal islet rather than in the lagoon.",
+            "id": "auth:tv-public:olataga-elekana-christianity-memorial:tv-elekana-coast-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap coastline way 162929352 v2 with full ordered geometry Original SHA-256 baf959a24798039c30b6bc474c5bea4fb85988c0264a334340f0c7e13e379251.",
+            "title": "Coastline context for the Olataga memorial locality",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/162929352/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Explains attribution and reuse for the country extract.",
+            "id": "auth:tv-public:olataga-elekana-christianity-memorial:tv-geonames-licence.html",
+            "license": "CC BY 4.0, © GeoNames",
+            "publisher": "GeoNames",
+            "revision": "Public reuse and contributor-attribution statements Original SHA-256 e7f263d82e805bc559080f37c5b10888150a79f5220dddff27c6626f52a4ec90.",
+            "title": "GeoNames attribution and licence",
+            "uri": "https://www.geonames.org/about.html"
+          }
+        ],
+        "source_uri": "https://ewsdata.rightsindevelopment.org/files/documents/03/ADB-48484-003_BAMYM9A.pdf#page=25",
+        "title": "Olataga Elekana Memorial, Nukulaelae",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tv-elekana-adb-iee-mirror.pdf",
+          "sha256": "32326cc6ee18aa162d0066cc5402ff9ecc4d0b4b6f1da9e4b267af9e0c326d1b",
+          "uri": "https://ewsdata.rightsindevelopment.org/files/documents/03/ADB-48484-003_BAMYM9A.pdf#page=25"
+        },
+        {
+          "filename": "tv-elekana-fisheries-inventory.pdf",
+          "sha256": "17ea3104b0840cbe1ebaf585cf4ed257b473764bdf3f0fc712aac162567a6724",
+          "uri": "https://tuvalufisheries.tv/wp-content/uploads/2022/11/Metro-9.pdf#page=88"
+        },
+        {
+          "filename": "tv-islands-geonames.zip",
+          "sha256": "e2bc3ba6581a4e9ca32cd3164abfc5e19b29418a7f76bfa3c9b95ced9639e577",
+          "uri": "https://download.geonames.org/export/dump/TV.zip"
+        },
+        {
+          "filename": "tv-elekana-coast-osm-full.xml",
+          "sha256": "baf959a24798039c30b6bc474c5bea4fb85988c0264a334340f0c7e13e379251",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/162929352/full"
+        },
+        {
+          "filename": "tv-geonames-licence.html",
+          "sha256": "e7f263d82e805bc559080f37c5b10888150a79f5220dddff27c6626f52a4ec90",
+          "uri": "https://www.geonames.org/about.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named way 1497439746 v1; Representative interior point of the named open plaza. The Old Administration Building across the street is a different feature.",
+        "point": [
+          -64.61854,
+          18.41929
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1497439746/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the Tourist Board’s published historical section about the former public market and its 1973 name, the government consultation p. 163 differentiating the old administration building, and the indexed 2026 official public event location. Verified the named plaza geometry v1 and that [−64.61854,18.41929] is inside its closed polygon. The documented other courthouse/administrative feature is across the street and the existing Old Government House Museum is about 404 m away. No earlier record matches the plaza.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex sparse land independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Representative interior point of the named open plaza. The Old Administration Building across the street is a different feature.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Virgin Islands",
+          "British Virgin Islands Tourist Board",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The British Virgin Islands Tourist Board documents the former public marketplace and its naming in honour of Sir Olva Georges in 1973. The territorial government identifies the historic square in Road Town as a public site used for commemorations.",
+        "description_zh": "英属维尔京群岛旅游部门记录，罗德城这座广场曾是当地的公共市场，1973年以奥尔瓦·乔治斯爵士命名。当地政府资料将广场列为一处有历史价值、举办过公共纪念活动的场所。",
+        "details": "英属维尔京群岛旅游部门记录，罗德城这座广场曾是当地的公共市场，1973年以奥尔瓦·乔治斯爵士命名。当地政府资料将广场列为一处有历史价值、举办过公共纪念活动的场所。",
+        "geography": {
+          "authority_id": "supplement:auth:vg-public:road-town-sir-olva-georges-market-plaza",
+          "countries": [
+            "VG"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Names Sir Olva Georges Plaza as the public commemoration site in Road Town, Tortola.",
+            "id": "auth:vg-public:road-town-sir-olva-georges-market-plaza:vg-road-town-plaza-government-2026.html",
+            "license": null,
+            "publisher": "Government of the Virgin Islands",
+            "revision": "Government commemoration announcement, July 2026 Original SHA-256 f06b2ffc1e920838348cbcf672454669cc44ff92441d0c2addbd996621ce8e0d.",
+            "title": "Public invited to commemorate the centenary of the sinking of the Fancy Me",
+            "uri": "https://www.gov.vg/news/public-invited-commemorate-100th-anniversary-sinking-fancy-me"
+          }
+        },
+        "id": "auth:vg-public:road-town-sir-olva-georges-market-plaza",
+        "location_precision": null,
+        "names": [
+          "Sir Olva Georges Historic Market Plaza, Road Town",
+          "罗德城奥尔瓦·乔治斯旧市场广场",
+          "Sir Olva Georges Plaza",
+          "Road Town Old Public Market Plaza"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -64.61854,
+          18.41929
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Names Sir Olva Georges Plaza as the public commemoration site in Road Town, Tortola.",
+            "id": "auth:vg-public:road-town-sir-olva-georges-market-plaza:vg-road-town-plaza-government-2026.html",
+            "license": null,
+            "publisher": "Government of the Virgin Islands",
+            "revision": "Government commemoration announcement, July 2026 Original SHA-256 f06b2ffc1e920838348cbcf672454669cc44ff92441d0c2addbd996621ce8e0d.",
+            "title": "Public invited to commemorate the centenary of the sinking of the Fancy Me",
+            "uri": "https://www.gov.vg/news/public-invited-commemorate-100th-anniversary-sinking-fancy-me"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Recognizes the historical value of the plaza and treats it separately from the Old Administration Building.",
+            "id": "auth:vg-public:road-town-sir-olva-georges-market-plaza:vg-road-town-plaza-culture-policy.pdf",
+            "license": null,
+            "publisher": "Government of the Virgin Islands",
+            "revision": "Public cultural-policy consultations, physical page 163 Original SHA-256 0e151bf0f8e21467d7d38a553943c31f4fc7690ccf7248f0f4006a63127182fb.",
+            "title": "Tourism policy consultative meetings",
+            "uri": "https://gov.vg/sites/default/files/2026-02/tourism_policy_consultative_meetings_summaries_minutes_%26_recommendations.pdf#page=163"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Dates the 1973 naming and documents the earlier public market.",
+            "id": "auth:vg-public:road-town-sir-olva-georges-market-plaza:vg-road-town-plaza-visible.txt",
+            "license": null,
+            "publisher": "British Virgin Islands Tourist Board",
+            "revision": "Public historic-sites page, Sir Olva Georges Plaza section Snapshot SHA-256 8a83d1e22066ef762045e913afeab8d1c53d9b8abaf5ff83e4f0850b248f0208.",
+            "title": "Historic sites: Sir Olva Georges Plaza",
+            "uri": "https://www.bvitourism.com/about/historic-sites"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:vg-public:road-town-sir-olva-georges-market-plaza:vg-road-town-plaza-osm-v1.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1497439746 v1 Original SHA-256 ee1c9ab97b925ef3954d5f6e45076645d8dd6a2e2abd0b5f9f33d28eb2de5ae3.",
+            "title": "Fixed named OSM record: Sir Olva Georges Plaza",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1497439746/1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Complete named structure outline yields an interior representative point.",
+            "id": "auth:vg-public:road-town-sir-olva-georges-market-plaza:vg-road-town-plaza-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 1497439746 v1 Original SHA-256 9f6d431ae2b013e802981c8d43bf6166b607ea2593859e0aa13a42b40bfced98.",
+            "title": "Complete OSM geometry: Sir Olva Georges Plaza",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1497439746/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:vg-public:road-town-sir-olva-georges-market-plaza:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.gov.vg/news/public-invited-commemorate-100th-anniversary-sinking-fancy-me",
+        "title": "Sir Olva Georges Historic Market Plaza, Road Town",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "vg-road-town-plaza-government-2026.html",
+          "sha256": "f06b2ffc1e920838348cbcf672454669cc44ff92441d0c2addbd996621ce8e0d",
+          "uri": "https://www.gov.vg/news/public-invited-commemorate-100th-anniversary-sinking-fancy-me"
+        },
+        {
+          "filename": "vg-road-town-plaza-culture-policy.pdf",
+          "sha256": "0e151bf0f8e21467d7d38a553943c31f4fc7690ccf7248f0f4006a63127182fb",
+          "uri": "https://gov.vg/sites/default/files/2026-02/tourism_policy_consultative_meetings_summaries_minutes_%26_recommendations.pdf#page=163"
+        },
+        {
+          "filename": "vg-road-town-plaza-visible.txt",
+          "sha256": "8a83d1e22066ef762045e913afeab8d1c53d9b8abaf5ff83e4f0850b248f0208",
+          "uri": "https://www.bvitourism.com/about/historic-sites"
+        },
+        {
+          "filename": "vg-road-town-plaza-osm-v1.xml",
+          "sha256": "ee1c9ab97b925ef3954d5f6e45076645d8dd6a2e2abd0b5f9f33d28eb2de5ae3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1497439746/1"
+        },
+        {
+          "filename": "vg-road-town-plaza-osm-full.xml",
+          "sha256": "9f6d431ae2b013e802981c8d43bf6166b607ea2593859e0aa13a42b40bfced98",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1497439746/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Fifteen separately checked heritage places across low-coverage and nearby geographic source labels. Builds from official designation or institution archives and separately tested object or locality-scale coordinates."
+}
