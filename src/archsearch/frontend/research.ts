@@ -45,10 +45,11 @@ const ArchSearchResearch = (() => {
   }
 
   interface Camera { center: [number, number]; zoom: number }
-  interface ComparisonState { modern_basemap: "natural"; sync_centers: boolean; modern_view: Camera | null; history_view: Camera | null }
+  interface ComparisonState { modern_basemap: "tianditu"; sync_centers: boolean; modern_view: Camera | null; history_view: Camera | null }
+  interface BasemapApproval { number: string; source_url: string }
   interface ComparisonSnapshot {
     layout: "side-by-side" | "stacked"; sync_centers: boolean;
-    modern: { role: "modern-location"; basemap: "natural" | "loading" | "unavailable"; view: Camera | null; boundary_version?: string | null };
+    modern: { role: "modern-location"; basemap: "tianditu" | "natural" | "loading" | "unavailable"; view: Camera | null; approval?: BasemapApproval | null };
     historical: { role: "historical-polities"; basemap: "natural" | null; view: Camera | null; year: number | null; boundaries: boolean; frame_id: string | null; source_version: string | null };
   }
 
@@ -61,16 +62,16 @@ const ArchSearchResearch = (() => {
   }
 
   function parseComparison(url: URL): { state: ComparisonState; error: string | null } {
-    const empty: ComparisonState = { modern_basemap: "natural", sync_centers: true, modern_view: null, history_view: null };
+    const empty: ComparisonState = { modern_basemap: "tianditu", sync_centers: true, modern_view: null, history_view: null };
     try {
       for (const name of ["maps", "modern_base", "sync_centers", "modern_view", "history_view"]) {
         if (url.searchParams.getAll(name).length > 1) throw new Error(`链接中的 ${name} 参数不能重复。`);
       }
       const layout = url.searchParams.get("maps");
       if (layout !== null && layout !== "compare") throw new Error("对照地图链接中的 maps 仅支持 compare。");
-      const base = url.searchParams.get("modern_base") ?? "natural";
+      const base = url.searchParams.get("modern_base") ?? "tianditu";
       const sync = url.searchParams.get("sync_centers") ?? "1";
-      if (base !== "osm" && base !== "natural") throw new Error("现代地图底图参数无效。");
+      if (!["tianditu", "natural", "osm"].includes(base)) throw new Error("现代地图底图参数无效。");
       if (sync !== "0" && sync !== "1") throw new Error("地图同步参数须为 0 或 1。");
       const read = (name: string, maximum: number): Camera | null => {
         const raw = url.searchParams.get(name); if (raw === null) return null;
@@ -79,23 +80,24 @@ const ArchSearchResearch = (() => {
         if (parts.length !== 3 || parts.some((part) => !/^[+-]?(?:[0-9]+(?:\.[0-9]*)?|\.[0-9]+)(?:[eE][+-]?[0-9]+)?$/u.test(part))) throw new Error("地图视野须为经度、纬度、缩放三个数字。");
         return normalizeCamera({ center: [Number(parts[0]), Number(parts[1])], zoom: Number(parts[2]) }, maximum);
       };
-      return { state: { modern_basemap: "natural", sync_centers: sync === "1", modern_view: read("modern_view", 18), history_view: read("history_view", 9) }, error: null };
+      return { state: { modern_basemap: "tianditu", sync_centers: sync === "1", modern_view: read("modern_view", 18), history_view: read("history_view", 9) }, error: null };
     } catch (error) { return { state: empty, error: error instanceof Error ? error.message : "对照地图视图无法恢复。" }; }
   }
 
   function normalizeComparison(value: ComparisonSnapshot | null, map: HistoryView | null): ComparisonSnapshot | null {
     if (value === null) return null;
-    const boundaryVersion = value.modern.boundary_version;
+    const approval = value.modern.approval;
     if (!["side-by-side", "stacked"].includes(value.layout) || typeof value.sync_centers !== "boolean" || value.modern.role !== "modern-location"
-      || !["natural", "loading", "unavailable"].includes(value.modern.basemap)
-      || (boundaryVersion != null && (typeof boundaryVersion !== "string" || !boundaryVersion.trim()))
+      || !["tianditu", "natural", "loading", "unavailable"].includes(value.modern.basemap)
+      || (approval != null && (value.modern.basemap !== "tianditu" || typeof approval.number !== "string" || !approval.number.trim()
+        || typeof approval.source_url !== "string" || !approval.source_url.startsWith("https://")))
       || value.historical.role !== "historical-polities" || (value.historical.basemap !== null && value.historical.basemap !== "natural")
       || value.historical.year !== (map?.year ?? null) || value.historical.boundaries !== (map?.boundaries ?? false)
       || value.historical.frame_id !== (map?.frame_id ?? null) || value.historical.source_version !== (map?.source_version ?? null)
       || value.historical.basemap !== (map ? "natural" : null)) throw new Error("对照地图快照与实际成功历史视图不一致。");
     return { layout: value.layout, sync_centers: value.sync_centers,
       modern: { role: "modern-location", basemap: value.modern.basemap, view: normalizeCamera(value.modern.view, 18),
-        ...(boundaryVersion === undefined ? {} : { boundary_version: boundaryVersion }) },
+        ...(value.modern.basemap === "tianditu" ? { approval: approval ? { number: approval.number, source_url: approval.source_url } : null } : {}) },
       historical: { role: "historical-polities", basemap: value.historical.basemap, view: normalizeCamera(value.historical.view, 9),
         year: value.historical.year, boundaries: value.historical.boundaries, frame_id: value.historical.frame_id, source_version: value.historical.source_version } };
   }
@@ -537,7 +539,7 @@ const ArchSearchResearch = (() => {
       if (bbox !== null) url.searchParams.set("browse_bbox", bbox.join(","));
     }
     if (comparison) {
-      if (comparison.modern_basemap !== "natural" || typeof comparison.sync_centers !== "boolean") throw new Error("对照地图设置无效。");
+      if (comparison.modern_basemap !== "tianditu" || typeof comparison.sync_centers !== "boolean") throw new Error("对照地图设置无效。");
       url.searchParams.set("maps", "compare"); url.searchParams.set("modern_base", comparison.modern_basemap);
       url.searchParams.set("sync_centers", comparison.sync_centers ? "1" : "0");
       const modern = normalizeCamera(comparison.modern_view, 18), historical = normalizeCamera(comparison.history_view, 9);
@@ -628,7 +630,9 @@ const ArchSearchResearch = (() => {
         { name: "Natural Earth", license: "Public domain", uri: "https://www.naturalearthdata.com/about/terms-of-use/", note: "Modern natural-geography reference; no ancient coastline reconstruction." },
         { name: "Source-verified named cultural places", version: "named-places-v1", license: "Mixed rights — Holy Trinity Church and Folger source facts/short excerpts retain individual rights; Wikidata structured church point CC0", uri: "https://github.com/MAK1MAAaa/ai-arch-proj/blob/main/src/archsearch/data/NAMED-PLACES-LICENSE.md", note: "Source identity and original-language evidence retained. The1616 event is Shakespeare's burial, not a construction date. Published church position is a reference point, not an exact grave coordinate. No linked photographs or images redistributed; source records retain separate attribution." },
         { name: "Guyana historic places", version: "guyana-named-places-v1", license: "Mixed rights - National Trust and research facts and short excerpts; GLSC gazetteer location fact; Wikidata structured points CC0", uri: "https://github.com/MAK1MAAaa/ai-arch-proj/blob/main/src/archsearch/data/GUYANA-LICENSE.md", note: "Refers to the individual named places and events described by each source. Representative points retain their original scope. Unadopted points remain null; no historical dates are inferred. Listing, publication and commemoration subject dates do not establish construction." },
-        { name: "Natural Earth · 现代陆地国界", license: "Public domain", uri: "https://www.naturalearthdata.com/about/disputed-boundaries-policy/", note: "Hong Kong and Macao internal boundaries are excluded from international linework.", version: comparison?.modern.boundary_version ?? null, displayed: Boolean(comparison?.modern.boundary_version) },
+        { name: "天地图 · 现代底图", license: "天地图服务条款", uri: "https://www.tianditu.gov.cn/", displayed: comparison?.modern.basemap === "tianditu",
+          approval: comparison?.modern.basemap === "tianditu" && comparison.modern.approval
+            ? { number: comparison.modern.approval.number, source_url: comparison.modern.approval.source_url } : null },
       ],
     };
   }

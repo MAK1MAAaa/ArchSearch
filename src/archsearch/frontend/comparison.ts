@@ -2,7 +2,9 @@ const ArchSearchComparison = (() => {
   "use strict";
 
   interface Camera { center: [number, number]; zoom: number }
-  interface State { modern_basemap: "natural"; sync_centers: boolean; modern_view: Camera | null; history_view: Camera | null }
+  interface State { modern_basemap: "tianditu"; sync_centers: boolean; modern_view: Camera | null; history_view: Camera | null }
+  interface Approval { number: string; source_url: string }
+  type ModernBasemap = "tianditu" | "natural" | "loading" | "unavailable";
   interface Candidate { id: string; title: string; repr_point: [number, number] | null; rank: number }
   interface Placement { id: string; title: string; coordinate: [number, number]; representative: boolean }
   interface Phase { label: string; precision: string; start_year: number | null; end_year: number | null; sources: { title: string; uri: string; excerpt: string }[] }
@@ -11,7 +13,6 @@ const ArchSearchComparison = (() => {
     modern: L.Map | null;
     historical: L.Map | null;
     initial: State;
-    getModernBoundaryVersion?(): string | null;
     onSelect(id: string, opener: HTMLElement | null, options?: { moveMap?: boolean }): void;
     onChanged(): void;
     onEvidence(): void;
@@ -19,6 +20,30 @@ const ArchSearchComparison = (() => {
 
   const latitudeLimit = 85.0511287798;
   const cameraTolerance = 1e-7;
+  const providerTimeoutMs = 12000;
+
+  function record(value: unknown): value is Record<string, unknown> {
+    return typeof value === "object" && value !== null && !Array.isArray(value);
+  }
+
+  function checkedApproval(value: unknown, key: string): Approval | null {
+    if (!record(value) || typeof value.number !== "string" || typeof value.source_url !== "string") return null;
+    const number = value.number.normalize("NFKC");
+    if (!/^GS\((?:19|20)\d{2}\)\d{1,8}号$/u.test(number)) return null;
+    try {
+      const url = new URL(value.source_url);
+      const official = ["tianditu.gov.cn", "mnr.gov.cn"].some(domain => url.hostname === domain || url.hostname.endsWith(`.${domain}`));
+      return url.protocol === "https:" && official && !url.username && !url.password && !url.port
+        && !decodeURIComponent(url.href).includes(key)
+        ? { number: value.number, source_url: url.href } : null;
+    } catch { return null; }
+  }
+
+  async function fetchMapJson(path: string): Promise<unknown> {
+    const response = await fetch(path, { headers: { Accept: "application/json" }, signal: AbortSignal.timeout(providerTimeoutMs) });
+    if (!response.ok) throw new Error("地图资源未能读取。");
+    return response.json() as Promise<unknown>;
+  }
 
   function settledCenter(latitude: number, longitude: number): L.LatLngTuple {
     return [Math.max(-latitudeLimit, Math.min(latitudeLimit, latitude)), ArchSearchMapView.wrapLongitude(longitude, 0)];
@@ -33,7 +58,7 @@ const ArchSearchComparison = (() => {
 
   function sharedZoom(zoom: number): number { return Math.min(9, Math.max(1, zoom)); }
 
-  function create({ modern, historical, initial, getModernBoundaryVersion = () => null, onSelect, onChanged, onEvidence }: Options) {
+  function create({ modern, historical, initial, onSelect, onChanged, onEvidence }: Options) {
     const byId = <T extends HTMLElement>(id: string): T => {
       const node = document.getElementById(id);
       if (!node) throw new Error(`对照地图控件不存在：${id}`);
@@ -43,13 +68,15 @@ const ArchSearchComparison = (() => {
     const ui = {
       sync: byId<HTMLInputElement>("comparison-sync"), modernStatus: byId<HTMLElement>("comparison-modern-status"),
       modernBadge: optionalById<HTMLElement>("comparison-modern-badge"),
+      attribution: optionalById<HTMLElement>("modern-map-attribution"), approval: optionalById<HTMLAnchorElement>("modern-map-approval"),
       warning: byId<HTMLElement>("tile-warning"), warningText: byId<HTMLElement>("tile-warning-text"),
       retryLand: byId<HTMLButtonElement>("retry-modern-land"),
       evidence: optionalById<HTMLElement>("comparison-evidence"), evidenceTitle: optionalById<HTMLElement>("comparison-evidence-title"),
       evidenceDate: optionalById<HTMLElement>("comparison-evidence-date"), evidenceQuote: optionalById<HTMLElement>("comparison-evidence-quote"),
       evidenceSources: optionalById<HTMLElement>("comparison-evidence-sources"), evidenceOpen: optionalById<HTMLButtonElement>("comparison-evidence-open"),
     };
-    let displayed: "natural" | "loading" | "unavailable" = modern ? "loading" : "unavailable";
+    let displayed: ModernBasemap = modern ? "loading" : "unavailable";
+    let approval: Approval | null = null;
     let sync = initial.sync_centers;
     let syncing = false;
     let restoringCameras = false;
@@ -57,7 +84,9 @@ const ArchSearchComparison = (() => {
     let activeDrag: L.Map | null = null;
     const restoredZoom = sharedZoom(initial.history_view?.zoom ?? initial.modern_view?.zoom ?? historical?.getZoom() ?? modern?.getZoom() ?? 1);
     let alignedLegacyZoom = [initial.modern_view, initial.history_view].some(view => view !== null && view.zoom !== restoredZoom);
-    let landPromise: Promise<void> | null = null;
+    let basemapPromise: Promise<void> | null = null;
+    let localLand: L.GeoJSON | null = null;
+    let official: L.TileLayer[] | null = null;
     let selected: Selected | null = null;
     let selectedMarker: L.Marker | null = null;
     let cameraActions = 0;
@@ -86,19 +115,28 @@ const ArchSearchComparison = (() => {
       : null;
     const catalogueLayer = density?.layer.addTo(historical!) ?? null;
     if (modern) {
-      const pane = modern.getPane("comparison-modern-land") ?? modern.createPane("comparison-modern-land");
-      pane.style.zIndex = "190"; pane.style.pointerEvents = "none";
+      for (const [name, order] of [["comparison-modern-land", 190], ["comparison-modern-tiles", 191], ["comparison-modern-labels", 200]] as const) {
+        const pane = modern.getPane(name) ?? modern.createPane(name);
+        pane.style.zIndex = String(order); pane.style.pointerEvents = "none";
+      }
     }
     function changed(): void { render(); onChanged(); }
     function render(): void {
       ui.sync.checked = sync; ui.sync.disabled = modern === null || historical === null;
-      ui.modernStatus.textContent = displayed === "natural" ? "本地自然轮廓 · 现代地理参照"
-        : displayed === "loading" ? "正在加载现代底图；定位点可独立使用" : "现代底图暂不可用，定位点与资料仍保留";
+      ui.modernStatus.textContent = displayed === "tianditu" ? `天地图 · 矢量底图与中文注记${approval ? "" : " · 审图号待核验"}`
+        : displayed === "natural" ? "本地自然轮廓 · 现代地理参照"
+          : displayed === "loading" ? "正在加载天地图；定位点可独立使用" : "现代底图暂不可用，定位点与资料仍保留";
       if (alignedLegacyZoom) ui.modernStatus.textContent += ` · 旧链接缩放已统一为 ${restoredZoom} 级，分别保留两图中心`;
       if (ui.modernBadge) {
-        ui.modernBadge.textContent = displayed === "natural" ? "本地自然轮廓"
-          : displayed === "loading" ? "底图加载中" : "底图暂不可用";
+        ui.modernBadge.textContent = displayed === "tianditu" ? "天地图"
+          : displayed === "natural" ? "本地自然轮廓" : displayed === "loading" ? "底图加载中" : "底图暂不可用";
         ui.modernBadge.dataset.basemap = displayed;
+      }
+      if (ui.attribution) ui.attribution.hidden = displayed !== "tianditu";
+      if (ui.approval) {
+        ui.approval.textContent = displayed === "tianditu" ? approval ? `底图审图号 ${approval.number}` : "审图号待核验" : "";
+        if (displayed === "tianditu" && approval) ui.approval.href = approval.source_url;
+        else ui.approval.removeAttribute("href");
       }
       if (modern) {
         const container = modern.getContainer();
@@ -107,34 +145,111 @@ const ArchSearchComparison = (() => {
         if (changedBasemap) modern.fire("archsearch:basemapchange", { basemap: displayed });
       }
     }
-    function loadModernLand(): Promise<void> {
-      if (!modern || displayed === "natural") return Promise.resolve();
-      if (landPromise) return landPromise;
-      displayed = "loading";
-      ui.retryLand.disabled = true;
-      render();
-      landPromise = (async () => {
-        try {
-          const response = await fetch("/static/data/land.geojson", { headers: { Accept: "application/json" } });
-          if (!response.ok) throw new Error("本地自然地理轮廓读取失败。");
-          const value: unknown = await response.json();
+    async function fallbackLand(map: L.Map, reason: string): Promise<void> {
+      approval = null;
+      ui.warning.hidden = false;
+      ui.warningText.textContent = reason;
+      try {
+        if (!localLand) {
+          const value = await fetchMapJson("/static/data/land.geojson");
           const validate: (input: unknown) => void = ArchSearchHistory.validateCollection;
           validate(value);
-          L.geoJSON(ArchSearchHistory.worldCopies(value), { pane: "comparison-modern-land", interactive: false,
-            attribution: "Natural Earth · Public Domain", style: { fillColor: "#eee9dc", fillOpacity: 1, color: "#9ca998", weight: 0.8 } }).addTo(modern);
-          displayed = "natural";
-          ui.warning.hidden = true;
-        } catch {
-          displayed = "unavailable";
-          ui.warning.hidden = false;
-          ui.warningText.textContent = "本地自然轮廓未能读取；遗址标记与资料仍可使用。";
+          localLand = L.geoJSON(ArchSearchHistory.worldCopies(value), { pane: "comparison-modern-land", interactive: false,
+            attribution: "Natural Earth · Public Domain", style: { fillColor: "#eee9dc", fillOpacity: 1, color: "#9ca998", weight: 0.8 } }).addTo(map);
         }
-      })().finally(() => {
+        displayed = "natural";
+        ui.warningText.textContent = `${reason}当前显示本地自然轮廓。`;
+      } catch {
+        displayed = "unavailable";
+        ui.warningText.textContent = `${reason}本地自然轮廓也未能读取。`;
+      }
+    }
+
+    function trackBasemap(task: Promise<void>): Promise<void> {
+      const pending = task.finally(() => {
+        if (basemapPromise !== pending) return;
         ui.retryLand.disabled = false;
-        landPromise = null;
+        basemapPromise = null;
         changed();
       });
-      return landPromise;
+      basemapPromise = pending;
+      return pending;
+    }
+
+    function mountTianditu(map: L.Map, key: string, evidence: Approval | null): Promise<boolean> {
+      const layers = [
+        { name: "vec", pane: "comparison-modern-tiles", native: 18 },
+        { name: "cva", pane: "comparison-modern-labels", native: 19 },
+      ].map(({ name, pane, native }) => {
+        const uri = `https://t{s}.tianditu.gov.cn/${name}_w/wmts?SERVICE=WMTS&REQUEST=GetTile&VERSION=1.0.0` +
+          `&LAYER=${name}&STYLE=default&TILEMATRIXSET=w&FORMAT=tiles&TILEMATRIX={z}&TILEROW={y}&TILECOL={x}&tk=${encodeURIComponent(key)}`;
+        return L.tileLayer(uri, { pane, subdomains: "01234567", minZoom: 1, maxNativeZoom: native, opacity: 0 });
+      });
+      official = layers;
+      return new Promise(resolve => {
+        const loadedTiles = new Set<L.TileLayer>(), loadedLayers = new Set<L.TileLayer>();
+        let committed = false;
+        const fail = (): void => {
+          if (official !== layers) return;
+          official = null;
+          clearTimeout(timeout);
+          for (const layer of layers) layer.remove();
+          if (!committed) { resolve(false); return; }
+          displayed = "loading";
+          approval = null;
+          ui.retryLand.disabled = true;
+          render();
+          void trackBasemap(fallbackLand(map, "天地图瓦片未能加载。"));
+        };
+        const timeout = setTimeout(fail, providerTimeoutMs);
+        try {
+          for (const layer of layers) {
+            layer.on("loading", () => {
+              loadedTiles.delete(layer);
+              loadedLayers.delete(layer);
+            });
+            layer.on("tileload", () => loadedTiles.add(layer));
+            layer.on("tileerror", fail);
+            layer.on("load", () => {
+              if (official !== layers || committed || !loadedTiles.has(layer)) return;
+              loadedLayers.add(layer);
+              if (loadedLayers.size !== layers.length) return;
+              clearTimeout(timeout);
+              for (const current of layers) current.setOpacity(1);
+              localLand?.remove();
+              localLand = null;
+              approval = evidence;
+              displayed = "tianditu";
+              ui.warning.hidden = true;
+              committed = true;
+              resolve(true);
+            });
+            layer.addTo(map);
+            if (official !== layers) break;
+          }
+        } catch { fail(); }
+      });
+    }
+
+    function loadModernBasemap(): Promise<void> {
+      if (!modern || displayed === "tianditu") return Promise.resolve();
+      if (basemapPromise) return basemapPromise;
+      if (!localLand) displayed = "loading";
+      ui.warning.hidden = true;
+      ui.retryLand.disabled = true;
+      render();
+      return trackBasemap((async () => {
+        try {
+          const config = await fetchMapJson("/api/maps/modern");
+          if (!record(config) || config.provider !== "tianditu" || typeof config.browser_key !== "string"
+            || !/^[A-Za-z0-9_-]{16,128}$/u.test(config.browser_key)) {
+            await fallbackLand(modern, "未配置可用的天地图浏览器端 Key。");
+            return;
+          }
+          if (await mountTianditu(modern, config.browser_key, checkedApproval(config.approval, config.browser_key))) return;
+        } catch { /* Keep credentials and upstream response details out of user-facing errors. */ }
+        await fallbackLand(modern, "天地图暂未能加载。");
+      })());
     }
     function applyCamera(map: L.Map, center: L.LatLngTuple, zoom: number): void {
       const actual = map.getCenter();
@@ -411,7 +526,7 @@ const ArchSearchComparison = (() => {
       });
       for (const event of ["pointerdown", "wheel", "keydown"]) map.getContainer().addEventListener(event, touch, { passive: true });
     }
-    ui.retryLand.addEventListener("click", () => { void loadModernLand(); });
+    ui.retryLand.addEventListener("click", () => { void loadModernBasemap(); });
     ui.sync.addEventListener("change", () => {
       modernTouched = true; historicalTouched = true; cameraActions++; alignedLegacyZoom = false;
       sync = ui.sync.checked;
@@ -425,7 +540,7 @@ const ArchSearchComparison = (() => {
       if (modern) observer.observe(modern.getContainer()); if (historical) observer.observe(historical.getContainer());
     }
     render();
-    if (modern) void loadModernLand();
+    if (modern) void loadModernBasemap();
     return {
       setCandidates, fitCandidates, setCatalogue, setSelection, focusSelected, invalidateSizes,
       getHistoricalRenderer: (): L.Canvas | null => sourceRenderer,
@@ -433,10 +548,10 @@ const ArchSearchComparison = (() => {
       actionVersion: (): number => cameraActions,
       restoreInitialViews: restoreViews,
       getMarker: (id: string): L.Marker | null => markers.get(id) ?? null,
-      state: (): State => ({ modern_basemap: "natural", sync_centers: sync, modern_view: camera(modern), history_view: camera(historical) }),
+      state: (): State => ({ modern_basemap: "tianditu", sync_centers: sync, modern_view: camera(modern), history_view: camera(historical) }),
       snapshot: (view: { year: number; boundaries: boolean; frame_id: string | null; source_version: string | null } | null) => ({
         layout: (typeof window !== "undefined" && window.matchMedia("(max-width: 620px)").matches ? "stacked" : "side-by-side") as "side-by-side" | "stacked", sync_centers: sync,
-        modern: { role: "modern-location" as const, basemap: displayed, view: camera(modern), boundary_version: getModernBoundaryVersion() },
+        modern: { role: "modern-location" as const, basemap: displayed, view: camera(modern), approval: displayed === "tianditu" ? approval : null },
         historical: { role: "historical-polities" as const, basemap: view ? "natural" as const : null, view: camera(historical),
           year: view?.year ?? null, boundaries: view?.boundaries ?? false, frame_id: view?.frame_id ?? null, source_version: view?.source_version ?? null },
       }),

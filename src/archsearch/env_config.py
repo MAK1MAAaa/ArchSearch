@@ -5,9 +5,11 @@ from __future__ import annotations
 import json
 import os
 import re
+import unicodedata
 from collections.abc import Mapping
 from dataclasses import dataclass, field
 from pathlib import Path
+from urllib.parse import unquote, urlsplit, urlunsplit
 
 from pydantic import SecretStr
 
@@ -25,7 +27,12 @@ _KNOWN = {
     "ARCHSEARCH_LLM_PROVIDER", "ARCHSEARCH_LLM_BASE_URL", "ARCHSEARCH_LLM_API_KEYS",
     "ARCHSEARCH_LLM_API_KEY", "ARCHSEARCH_LLM_MODEL",
 }
+_MAP_KEY = "ARCHSEARCH_TIANDITU_BROWSER_KEY"
+_MAP_NUMBER = "ARCHSEARCH_TIANDITU_APPROVAL_NUMBER"
+_MAP_SOURCE = "ARCHSEARCH_TIANDITU_APPROVAL_URL"
+_MAP_KNOWN = {_MAP_KEY, _MAP_NUMBER, _MAP_SOURCE}
 _ASSIGNMENT = re.compile(r"^(?:export\s+)?([A-Za-z_][A-Za-z0-9_]*)\s*=\s*(.*)$")
+_ASSIGNMENT_KEY = re.compile(r"^(?:export\s+)?([A-Za-z_][A-Za-z0-9_]*)\b")
 
 
 class EnvConfigError(ValueError):
@@ -38,6 +45,22 @@ class EnvLlmConfig:
     base_url: str
     model: str
     api_keys: tuple[SecretStr, ...] = field(default=(), repr=False)
+
+
+@dataclass(frozen=True)
+class ModernMapApproval:
+    number: str
+    source_url: str
+
+
+@dataclass(frozen=True)
+class EnvModernMapConfig:
+    browser_key: SecretStr | None = field(default=None, repr=False)
+    approval: ModernMapApproval | None = None
+
+
+# The national portal pairs this number with its vec_w and cva_w electronic map.
+_PORTAL_APPROVAL = ModernMapApproval("GS(2026)4921号", "https://www.tianditu.gov.cn/")
 
 
 def _value(raw: str) -> str:
@@ -73,6 +96,9 @@ def _file_values(text: str) -> dict[str, str]:
             continue
         match = _ASSIGNMENT.fullmatch(line)
         if match is None:
+            prefix = _ASSIGNMENT_KEY.match(line)
+            if prefix and prefix[1] in _MAP_KNOWN:
+                continue
             raise EnvConfigError(f"LLM环境配置第{number}行格式无效。")
         key, raw_value = match.groups()
         if key not in _KNOWN:
@@ -147,21 +173,94 @@ def parse_env_config(
         raise EnvConfigError("LLM环境配置无效，请检查服务地址、模型和密钥列表。") from None
 
 
-def load_env_config(
-    path: Path, environ: Mapping[str, str] | None = None,
-) -> EnvLlmConfig | None:
-    """Only serve opts in; importing modules and create_app never read dotenv implicitly."""
+def _dotenv_text(path: Path) -> str:
     try:
         with Path(path).open("rb") as stream:
             raw = stream.read(MAX_ENV_BYTES + 1)
     except FileNotFoundError:
-        return parse_env_config("", environ)
+        return ""
     except OSError:
         raise EnvConfigError("无法读取LLM环境配置文件。") from None
     if len(raw) > MAX_ENV_BYTES:
         raise EnvConfigError("LLM环境配置文件超过大小限制。")
     try:
-        text = raw.decode("utf-8-sig")
+        return raw.decode("utf-8-sig")
     except UnicodeError:
         raise EnvConfigError("LLM环境配置文件须使用UTF-8编码。") from None
-    return parse_env_config(text, environ)
+
+
+def load_env_config(
+    path: Path, environ: Mapping[str, str] | None = None,
+) -> EnvLlmConfig | None:
+    """Only serve opts in; importing modules and create_app never read dotenv implicitly."""
+    return parse_env_config(_dotenv_text(path), environ)
+
+
+def _map_file_values(text: str) -> dict[str, str]:
+    values: dict[str, str] = {}
+    for raw in text.lstrip("\ufeff").splitlines():
+        line = raw.strip()
+        prefix = _ASSIGNMENT_KEY.match(line)
+        if not prefix or prefix[1] not in _MAP_KNOWN:
+            continue
+        key = prefix[1]
+        assignment = _ASSIGNMENT.fullmatch(line)
+        if key in values or not assignment:
+            values[key] = ""
+            continue
+        try:
+            values[key] = _value(assignment[2])
+        except EnvConfigError:
+            values[key] = ""
+    return values
+
+
+def _approval_url(value: str) -> str | None:
+    if (not value or len(value) > 1024 or "\\" in value
+            or any(char.isspace() or ord(char) < 32 or ord(char) == 127 for char in value)):
+        return None
+    try:
+        url = urlsplit(value)
+        host = url.hostname or ""
+        if (url.scheme != "https" or url.port not in (None, 443)
+                or url.username is not None or url.password is not None):
+            return None
+    except ValueError:
+        return None
+    if not any(host == root or host.endswith(f".{root}") for root in (
+        "tianditu.gov.cn", "mnr.gov.cn",
+    )):
+        return None
+    return urlunsplit(("https", host, url.path or "/", url.query, url.fragment))
+
+
+def load_modern_map_env_config(
+    path: Path, environ: Mapping[str, str] | None = None,
+) -> EnvModernMapConfig:
+    """Read the optional browser service configuration independently of the LLM."""
+    try:
+        text = _dotenv_text(path)
+    except EnvConfigError:
+        text = ""
+    file_values = _map_file_values(text)
+    process = os.environ if environ is None else environ
+
+    def choose(name: str) -> str:
+        return process.get(name, file_values.get(name, "")).strip()
+
+    key = choose(_MAP_KEY)
+    browser_key = SecretStr(key) if re.fullmatch(r"[A-Za-z0-9_-]{16,128}", key) else None
+    if browser_key is None:
+        return EnvModernMapConfig()
+    has_override = any(
+        name in process or name in file_values for name in (_MAP_NUMBER, _MAP_SOURCE)
+    )
+    if not has_override:
+        return EnvModernMapConfig(browser_key, _PORTAL_APPROVAL)
+    number = unicodedata.normalize("NFKC", choose(_MAP_NUMBER)).upper().replace(" ", "")
+    source_url = _approval_url(choose(_MAP_SOURCE))
+    approval = None
+    if (re.fullmatch(r"GS\((?:19|20)[0-9]{2}\)[0-9]{1,8}号", number)
+            and source_url is not None and key not in unquote(source_url)):
+        approval = ModernMapApproval(number, source_url)
+    return EnvModernMapConfig(browser_key, approval)

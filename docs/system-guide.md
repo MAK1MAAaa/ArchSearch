@@ -349,7 +349,7 @@ uv run --no-sync python -X utf8 -m archsearch.target_data --cohort sparse_midway
 
 窄屏首次默认收起面板，两图上下排列。检索完成后，收起的面板入口会显示结果数，点击即可阅读列表。主动定位有主图代表点的候选会收起面板显示两图。详情使用独立弹窗，关闭后回到仍可见的入口。极区定位会展开全库中的独立示意。详见[悬浮面板与双图操作](map-comparison.md)。
 
-现代与历史两图同时展示。现代图采用本地 Natural Earth 轮廓和陆地国界，台湾、香港与澳门按一个中国地图范围展示。历史图使用本地 Natural Earth 参照和 Clio 历史疆域，初始为全球视图、公元 117 年。两图共享结果、选择和缩放（共同 1—9 级），主动选址统一为 4 级区域视图，中心位置可独立控制或同步。历史复合政体以无填色虚线绘制，点击可查看来源原名、适用时段和许可。[双图操作与年代状态](map-comparison.md) · [现代国界数据来源](modern-boundaries.md)
+现代与历史两图同时展示。现代图优先使用天地图官方矢量底图和中文注记。历史图使用本地 Natural Earth 参照和 Clio 历史疆域，初始为全球视图、公元 117 年。两图共享结果、选择和缩放（共同 1—9 级），主动选址统一为 4 级区域视图，中心位置可独立控制或同步。历史复合政体以无填色虚线绘制，点击可查看来源原名、适用时段和许可。[双图操作与年代状态](map-comparison.md) · [天地图配置与标准样图核对](modern-boundaries.md)
 
 地图上方“图层与说明”默认收起，包含平移同步、现代／历史图例和来源。标题与实际成功背景年保持可见。无候选且未选地点时收起操作，出现候选或选中全库资料后恢复。手机端缩放和操作入口至少 44 px。
 
@@ -487,7 +487,7 @@ API允许公元前3400年至公元2024年，负数表示公元前，不提供0�
 
 本地 [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) 1:110m陆地轮廓随应用分发，`static/data/land-source.json`记录固定提交、SHA256和公有领域许可。它是现代自然地理参照，未重建古海岸，也不提供现代国界。Cliopatria遵循CC BY 4.0，保留 James S. Bennett、Cliopatria贡献者和Seshat署名、来源及加工说明。疆域是来源中的历史重建，空间和时间精度不一，不等于逐年精确实测国界。
 
-界面、字体回退、Leaflet、Natural Earth 轮廓、现代陆地国界和已准备的历史疆域均在本地。准备完成后，断网仍可使用检索、双图和点位联动。语义模型未准备时，页面提供准备指引和 BM25 选项。
+界面、Leaflet、Natural Earth 轮廓和已准备的历史疆域均在本地。断网时现代图显示陆地轮廓，历史图与点位联动继续工作。联网时现代图可通过授权的浏览器端 Key 使用天地图。语义模型未准备时，页面提供准备指引和 BM25 选项。
 
 <a id="sources"></a>
 
@@ -503,7 +503,7 @@ API允许公元前3400年至公元2024年，负数表示公元前，不提供0�
 
 本项目进行了地理范围筛选、HTML转纯文本、字段规范化和索引加工；引用原始资料应遵循 [Pleiades引用规范](https://pleiades.stoa.org/help/how-to-cite-pleiades)。源模型遵循官方模型卡所载许可。首版定位为资料发现入口，未加入训练、聊天问答、账号或路线规划。
 
-Leaflet 1.9.4 按 BSD-2-Clause 许可本地分发，许可位于 `src/archsearch/static/vendor/leaflet/LICENSE`。自然地理底图和现代国界均采用 Natural Earth 公有领域资料。[现代国界来源与版本](modern-boundaries.md)
+Leaflet 1.9.4 按 BSD-2-Clause 许可本地分发，许可位于 `src/archsearch/static/vendor/leaflet/LICENSE`。本地自然轮廓采用 Natural Earth 公有领域资料。在线现代底图按天地图应用授权使用。[天地图配置与来源](modern-boundaries.md)
 
 ### 法属圭亚那、马约特与圣皮埃尔和密克隆资料
 
@@ -1057,7 +1057,7 @@ tailscale serve status
 
 按首次HTTPS配置提示完成设置，将输出的`https://<设备名>.<tailnet>.ts.net`地址复制到Mac浏览器。该地址通过 [Tailscale Serve](https://tailscale.com/docs/features/tailscale-serve)代理本机`127.0.0.1:8000`，只在获准的tailnet内访问。Serve需要后端服务持续运行。
 
-演示前在 Mac 验证中文查询、关键词切换、双图年代联动、地图点选和详情弹窗。历史疆域、自然地理轮廓和现代国界均由 Windows 本地服务提供。无法访问时先确认 Windows 服务、两端在线状态与 tailnet 访问策略，再检查 `tailscale serve status`。
+演示前在 Mac 验证中文查询、关键词切换、双图年代联动、地图点选和详情弹窗。历史疆域和自然地理轮廓由 Windows 本地服务提供，天地图由 Mac 浏览器依应用授权直接请求。无法访问时先确认 Windows 服务、两端在线状态与 tailnet 访问策略，再检查 `tailscale serve status`。
 
 <a id="appendix"></a>
 

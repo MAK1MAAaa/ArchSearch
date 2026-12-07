@@ -9,6 +9,7 @@ from fastapi.testclient import TestClient
 from archsearch.api import create_app
 from archsearch.corpus import CORPUS_VERSION
 from archsearch.domain import Geography, Site, SourceReference
+from archsearch.env_config import load_modern_map_env_config
 from archsearch.history import HistoryStore, HistoryUnavailable
 from archsearch.index import IndexUnavailable, SemanticIndex
 
@@ -52,6 +53,60 @@ def test_semantic_missing_is_explicit_and_does_not_fall_back(client: TestClient)
         ]
         == []
     )
+
+
+def test_map_config_only_uses_explicit_injection(
+    tmp_path: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    key_name = "ARCHSEARCH_TIANDITU_BROWSER_KEY"
+    key = "browser-fixture-key-no-upstream"
+    monkeypatch.setenv(key_name, key)
+    monkeypatch.chdir(tmp_path)
+    (tmp_path / ".env").write_text(f"{key_name}={key}\n", encoding="utf8")
+    with TestClient(create_app(home=tmp_path, sites=sample_sites)) as client:
+        response = client.get("/api/maps/modern")
+    assert response.json() == {"provider": "tianditu", "browser_key": None, "approval": None}
+    assert response.headers["cache-control"] == "no-store"
+    assert "tianditu.gov.cn" not in response.headers["content-security-policy"]
+
+
+def test_map_csp_authorizes_only_official_tile_images_and_key_stays_off_status(
+    tmp_path: Path, sample_sites: list[Site],
+) -> None:
+    key = "browser-fixture-key-no-upstream"
+    config = load_modern_map_env_config(tmp_path / ".env", {"ARCHSEARCH_TIANDITU_BROWSER_KEY": key})
+    app = create_app(home=tmp_path, sites=sample_sites, modern_map=config)
+    with TestClient(app) as client:
+        response = client.get("/api/maps/modern", headers={
+            "origin": "http://testserver", "sec-fetch-site": "same-origin",
+        })
+        assert response.status_code == 200 and response.json() == {
+            "provider": "tianditu", "browser_key": key,
+            "approval": {"number": "GS(2026)4921号", "source_url": "https://www.tianditu.gov.cn/"},
+        }
+        assert response.headers["cache-control"] == "no-store"
+        assert response.headers["cross-origin-resource-policy"] == "same-origin"
+        assert "access-control-allow-origin" not in response.headers
+        status = client.get("/api/status")
+        assert key not in status.text and key not in client.get("/").text
+        policy = dict(
+            item.strip().split(" ", 1)
+            for item in status.headers["content-security-policy"].split(";")
+        )
+        origins = [f"https://t{server}.tianditu.gov.cn" for server in range(8)]
+        assert policy["img-src"].split() == ["'self'", "data:", *origins]
+        assert policy["connect-src"] == "'self'" and policy["script-src"] == "'self'"
+
+
+@pytest.mark.parametrize("headers", [
+    {"origin": "https://outside.example"}, {"origin": "null"},
+    {"sec-fetch-site": "cross-site"}, {"sec-fetch-site": "same-site"},
+])
+def test_map_config_rejects_cross_origin_requests(
+    client: TestClient, headers: dict[str, str],
+) -> None:
+    response = client.get("/api/maps/modern", headers=headers)
+    assert response.status_code == 403 and response.headers["cache-control"] == "no-store"
 
 
 @pytest.mark.parametrize(

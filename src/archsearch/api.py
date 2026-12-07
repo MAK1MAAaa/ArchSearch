@@ -40,6 +40,7 @@ from archsearch.coverage import (
     SpatialLocationCoverage,
 )
 from archsearch.domain import ChronologyStatus, Site
+from archsearch.env_config import EnvModernMapConfig, ModernMapApproval
 from archsearch.history import HistoryStore, HistoryUnavailable, validate_year
 from archsearch.hong_kong_areas import load_hong_kong_area_group
 from archsearch.index import IndexUnavailable, SemanticIndex
@@ -72,6 +73,18 @@ HISTORY_PATH = "/api/history/boundaries"
 HISTORY_PREPARE = "请运行 uv run --no-sync archsearch prepare-history 准备或修复历史疆域缓存。"
 HISTORY_CACHE_CONTROL = "private, no-cache"
 _ENTITY_TAG = r'(?:W/)?"[\x21\x23-\x7e\x80-\xff]*"'
+_TIANDITU_IMAGE_SOURCES = tuple(f"https://t{subdomain}.tianditu.gov.cn" for subdomain in range(8))
+
+
+def _matches_request_origin(request: Request, origin: str) -> bool:
+    try:
+        parsed = urlsplit(origin)
+        return (parsed.scheme in {"http", "https"}
+                and parsed.netloc.casefold() == request.headers.get("host", "").casefold()
+                and not parsed.username and not parsed.password
+                and parsed.path in {"", "/"} and not parsed.query and not parsed.fragment)
+    except ValueError:
+        return False
 
 
 def _require_same_origin(request: Request) -> None:
@@ -98,17 +111,7 @@ def _require_same_origin(request: Request) -> None:
     if not allowed:
         raise HTTPException(status_code=403, detail="请从本机、Tailscale或明确授权的域名配置LLM。")
     origin = request.headers.get("origin")
-    if origin is None:
-        return
-    try:
-        parsed = urlsplit(origin)
-        valid = (parsed.scheme in {"http", "https"}
-                 and parsed.netloc.casefold() == request.headers.get("host", "").casefold()
-                 and not parsed.username and not parsed.password
-                 and parsed.path in {"", "/"} and not parsed.query and not parsed.fragment)
-    except ValueError:
-        valid = False
-    if not valid:
+    if origin is not None and not _matches_request_origin(request, origin):
         raise HTTPException(status_code=403, detail="模型设置与增强请求须来自当前页面。")
 
 
@@ -160,6 +163,12 @@ class StatusResponse(BaseModel):
     llm: PublicConfig | None = None
 
 
+class ModernMapResponse(BaseModel):
+    provider: Literal["tianditu"] = "tianditu"
+    browser_key: str | None = None
+    approval: ModernMapApproval | None = None
+
+
 class Facet(BaseModel):
     id: str
     label: str
@@ -201,6 +210,7 @@ def create_app(
     areas: RegisteredAreasIndex | None = None,
     subdivisions: SubdivisionIndex | None = None,
     llm: LlmManager | None = None,
+    modern_map: EnvModernMapConfig | None = None,
 ) -> FastAPI:
     corpus = load_corpus() if sites is None else sites
     index = semantic if semantic is not None else SemanticIndex(corpus, home)
@@ -210,6 +220,9 @@ def create_app(
     engine = SearchEngine(corpus, index, subdivision_index)
     catalogue_index = CatalogueIndex(corpus, CORPUS_VERSION, subdivisions=subdivision_index)
     llm_manager = llm if llm is not None else LlmManager()
+    map_config = modern_map if modern_map is not None else EnvModernMapConfig()
+    map_image_sources = _TIANDITU_IMAGE_SOURCES if map_config.browser_key is not None else ()
+    image_policy = " ".join(("img-src 'self' data:", *map_image_sources))
     if areas is not None:
         area_index = areas
     else:
@@ -240,7 +253,7 @@ def create_app(
         response.headers["Referrer-Policy"] = "strict-origin-when-cross-origin"
         response.headers["Content-Security-Policy"] = (
             "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; "
-            "img-src 'self' data:; connect-src 'self'; "
+            f"{image_policy}; connect-src 'self'; "
             "object-src 'none'; base-uri 'self'; frame-ancestors 'none'"
         )
         if request.url.path == HISTORY_PATH and response.status_code in (200, 304):
@@ -278,6 +291,20 @@ def create_app(
     def llm_config(request: Request) -> PublicConfig:
         _require_same_origin(request)
         return llm_manager.public_config()
+
+    @app.get("/api/maps/modern", response_model=ModernMapResponse)
+    def modern_map_config(request: Request, response: Response) -> ModernMapResponse:
+        origins = request.headers.getlist("origin")
+        fetch_site = request.headers.get("sec-fetch-site")
+        if (fetch_site not in (None, "same-origin", "none") or len(origins) > 1
+                or (origins and not _matches_request_origin(request, origins[0]))):
+            raise HTTPException(status_code=403, detail="底图配置请求须来自当前页面。")
+        response.headers["Cross-Origin-Resource-Policy"] = "same-origin"
+        key = map_config.browser_key
+        return ModernMapResponse(
+            browser_key=key.get_secret_value() if key is not None else None,
+            approval=map_config.approval if key is not None else None,
+        )
 
     @app.post("/api/llm/models", response_model=ModelsResponse)
     def llm_models(request: Request, body: ConfigDraft) -> ModelsResponse:

@@ -41,7 +41,7 @@ interface ExportResult<T> {
   response: SearchResponse<T>;
   map: HistoryView | null;
   selection: { site: string | null; phase: string | null };
-  sources: { name: string; license: string; version?: string | null; note?: string; uri?: string; license_uri?: string; accessed?: string; processed?: string; source_updated?: string; displayed?: boolean }[];
+  sources: { name: string; license: string; version?: string | null; note?: string; uri?: string; license_uri?: string; accessed?: string; processed?: string; source_updated?: string; displayed?: boolean; approval?: BasemapApproval | null }[];
   registered_areas: RegisteredAreaSnapshot | null;
   selected_site: unknown;
   spatial: { metadata: unknown; selected: { site_id: string; representative_point: [number, number] | null; source_points: [number, number][]; records: { source_index: number; coordinate: [number, number]; name: string; ref: string }[]; source?: { name: string; uri: string; version: string; license: string; license_uri: string; sha256: string } | null } | null } | null;
@@ -60,10 +60,11 @@ interface ExportResult<T> {
   comparison?: ComparisonSnapshot;
 }
 interface Camera { center: [number, number]; zoom: number }
-interface ComparisonState { modern_basemap: 'natural'; sync_centers: boolean; modern_view: Camera | null; history_view: Camera | null }
+interface ComparisonState { modern_basemap: 'tianditu'; sync_centers: boolean; modern_view: Camera | null; history_view: Camera | null }
+interface BasemapApproval { number: string; source_url: string }
 interface ComparisonSnapshot {
   layout: 'side-by-side' | 'stacked'; sync_centers: boolean;
-  modern: { role: 'modern-location'; basemap: 'natural' | 'loading' | 'unavailable'; view: Camera | null; boundary_version?: string | null };
+  modern: { role: 'modern-location'; basemap: 'tianditu' | 'natural' | 'loading' | 'unavailable'; view: Camera | null; approval?: BasemapApproval | null };
   historical: { role: 'historical-polities'; basemap: 'natural' | null; view: Camera | null; year: number | null; boundaries: boolean; frame_id: string | null; source_version: string | null };
 }
 
@@ -1312,21 +1313,23 @@ test('a selected protection location exports its own source alongside the combin
 
 
 test('comparison links keep independent modern and historical views without credentials', () => {
-  const comparison: ComparisonState = { modern_basemap: 'natural', sync_centers: false, modern_view: { center: [-1.71, 52.18], zoom: 15 }, history_view: { center: [-1.71, 52.18], zoom: 4 } };
+  const comparison: ComparisonState = { modern_basemap: 'tianditu', sync_centers: false, modern_view: { center: [-1.71, 52.18], zoom: 15 }, history_view: { center: [-1.71, 52.18], zoom: 4 } };
   const link = helpers.buildLink(new URL('https://arch.example/?api_key=secret'), request, { year: 1616, basemap: 'historical', boundaries: true, frame_id: 'actual', source_version: 'v0.2.1' }, { site: null, phase: null }, null, comparison);
   assert.equal(new URL(link).searchParams.get('year'), '1616'); assert.equal(link.includes('secret'), false);
   assert.deepEqual(plain(helpers.parseComparison(new URL(link))), { state: comparison, error: null });
   assert.equal(helpers.parseView(new URL(link)).view?.year, 1616);
 });
 
-test('old OSM links restore local land without losing historical year or camera settings', () => {
-  const url = new URL('http://localhost/?year=117&basemap=modern&modern_base=osm&modern_view=121,24,6&history_view=116,39,6&sync_centers=0');
-  assert.equal(helpers.parseView(url).view?.year, 117);
-  const parsed = helpers.parseComparison(url);
-  assert.deepEqual(plain(parsed), { state: { modern_basemap: 'natural', sync_centers: false,
-    modern_view: { center: [121,24], zoom: 6 }, history_view: { center: [116,39], zoom: 6 } }, error: null });
-  const saved = helpers.buildLink(url, null, helpers.parseView(url).view, {site:null,phase:null}, null, parsed.state);
-  assert.equal(new URL(saved).searchParams.get('modern_base'), 'natural');
+test('old OSM and natural links request Tianditu without losing historical year or camera settings', () => {
+  for (const legacy of ['osm', 'natural']) {
+    const url = new URL(`http://localhost/?year=117&basemap=modern&modern_base=${legacy}&modern_view=121,24,6&history_view=116,39,6&sync_centers=0`);
+    assert.equal(helpers.parseView(url).view?.year, 117);
+    const parsed = helpers.parseComparison(url);
+    assert.deepEqual(plain(parsed), { state: { modern_basemap: 'tianditu', sync_centers: false,
+      modern_view: { center: [121,24], zoom: 6 }, history_view: { center: [116,39], zoom: 6 } }, error: null });
+    const saved = helpers.buildLink(url, null, helpers.parseView(url).view, {site:null,phase:null}, null, parsed.state);
+    assert.equal(new URL(saved).searchParams.get('modern_base'), 'tianditu');
+  }
 });
 
 test('browse visible and comparison sync defaults parse and round-trip explicitly', () => {
@@ -1340,7 +1343,7 @@ test('browse visible and comparison sync defaults parse and round-trip explicitl
     null,
     { site: null, phase: null },
     { country: null, region: null, offset: 0, visible: true, bbox: null },
-    { modern_basemap: 'natural', sync_centers: false, modern_view: null, history_view: null },
+    { modern_basemap: 'tianditu', sync_centers: false, modern_view: null, history_view: null },
   );
   const parsedVisible = new URL(visibleLink);
   assert.equal(parsedVisible.searchParams.get('points'), '1');
@@ -1354,7 +1357,7 @@ test('browse visible and comparison sync defaults parse and round-trip explicitl
     null,
     { site: null, phase: null },
     { country: null, region: null, offset: 0, visible: false, bbox: null },
-    { modern_basemap: 'natural', sync_centers: true, modern_view: null, history_view: null },
+    { modern_basemap: 'tianditu', sync_centers: true, modern_view: null, history_view: null },
   );
   assert.equal(new URL(hiddenLink).searchParams.get('points'), null);
 });
@@ -1363,21 +1366,25 @@ test('invalid comparison camera, sync and duplicate fields never silently broade
   for (const raw of ['maps=single', 'modern_base=invalid', 'sync_centers=yes', 'sync_centers=0&sync_centers=0', 'modern_view=0,91,4', 'history_view=0,40,14', 'modern_view=0,0,NaN', 'modern_view=', 'history_view=0,40,4&history_view=0,40,4']) assert.ok(helpers.parseComparison(new URL('http://localhost/?'+raw)).error, raw);
 });
 
-test('comparison exports preserve actual historical frame and modern boundary version independently', () => {
+test('exports record actual Tianditu approval separately from the historical frame and never attach it to a fallback', () => {
   const searched = { query: 'grave', mode: 'bm25' as const, type: null, limit: 10 };
   const response = { query: 'grave', mode: 'bm25' as const, corpus_version: 'fixture', elapsed_ms: 1, total_candidates: 1, results: [] };
   const map: HistoryView = { year: 1616, basemap: 'historical', boundaries: true, frame_id: '1616-frame', source_version: 'v0.2.1' };
-  const comparison: ComparisonSnapshot = { layout: 'side-by-side', sync_centers: false, modern: { role: 'modern-location', basemap: 'natural', view: { center: [-1.71, 52.18], zoom: 15 }, boundary_version: '5.1.0' }, historical: { role: 'historical-polities', basemap: 'natural', view: { center: [-1.71, 52.18], zoom: 4 }, year: 1616, boundaries: true, frame_id: '1616-frame', source_version: 'v0.2.1' } };
+  const approval = { number: 'GS（2099）0101号', source_url: 'https://www.tianditu.gov.cn/fixture' };
+  const comparison: ComparisonSnapshot = { layout: 'side-by-side', sync_centers: false, modern: { role: 'modern-location', basemap: 'tianditu', view: { center: [-1.71, 52.18], zoom: 15 }, approval }, historical: { role: 'historical-polities', basemap: 'natural', view: { center: [-1.71, 52.18], zoom: 4 }, year: 1616, boundaries: true, frame_id: '1616-frame', source_version: 'v0.2.1' } };
   const make = (value: ComparisonSnapshot) => helpers.createExport(searched, response, '2026-11-05T00:00:00Z', map, { site: null, phase: null }, null, null, null, null, 'fixture', null, value);
   const exported = make(comparison);
-  const boundary = exported.sources.find(source => source.name === 'Natural Earth · 现代陆地国界');
-  assert.equal(boundary?.displayed, true);
-  assert.equal(boundary?.version, '5.1.0');
+  const modernSource = (report: typeof exported) => report.sources.find(source => source.name === '天地图 · 现代底图');
+  assert.equal(modernSource(exported)?.displayed, true);
+  assert.deepEqual(plain(modernSource(exported)?.approval), approval);
   assert.equal(exported.sources.find(source => source.name === 'OpenStreetMap contributors'), undefined);
   assert.deepEqual(plain(exported.comparison), comparison);
   comparison.historical.view!.center[0] = 15; assert.equal(exported.comparison?.historical.view?.center[0], -1.71);
-  const fallback = make({ ...comparison, modern: { ...comparison.modern, basemap: 'unavailable', boundary_version: null } });
-  assert.equal(fallback.sources.find(source => source.name === 'Natural Earth · 现代陆地国界')?.displayed, false);
+  assert.equal(modernSource(make({ ...comparison, modern: { ...comparison.modern, approval: null } }))?.approval, null);
+  assert.throws(() => make({ ...comparison, modern: { ...comparison.modern, basemap: 'natural' } }), /实际成功/u);
+  const fallback = make({ ...comparison, modern: { ...comparison.modern, basemap: 'natural', approval: null } });
+  assert.equal(modernSource(fallback)?.displayed, false);
+  assert.equal(modernSource(fallback)?.approval, null);
   assert.equal(fallback.sources.find(source => source.name === 'Source-verified named cultural places')?.version, 'named-places-v1');
   assert.throws(() => make({ ...comparison, historical: { ...comparison.historical, year: 1700 } }), /实际成功/u);
   assert.match(exported.provenance.comparison, /bbox.*现代图.*历史拖图/u);
