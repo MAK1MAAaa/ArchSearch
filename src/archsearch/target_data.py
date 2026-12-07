@@ -1873,6 +1873,31 @@ COMOROS_ANGOLA_AND_BHUTAN_HISTORICAL_SITES = NamedPlaceCohort(
 )
 
 
+CHINA_NORTHWEST_TIBETAN_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "china-northwest-tibetan-registered-heritage-v1",
+    "global-v25",
+    "china_northwest_tibetan_registered_heritage",
+    "9fbeebecf006fc07e608d0d7aa1dd5cd195cebdcf23087705b4d2e9d74a02ea8",
+    "8faf496f2851c8af1950755994f94a9b49cafcf80679695362fe35730c4669a4",
+)
+
+AFRICA_ATLANTIC_LOW_COVERAGE_HISTORICAL_SITES = NamedPlaceCohort(
+    "africa-atlantic-low-coverage-historical-sites-v1",
+    "global-v25",
+    "africa_atlantic_low_coverage_historical_sites",
+    "3f7e0d52b4e78a26e6e6a6f0654521c653fbf48e132df365b816c7d8783fb2a6",
+    "3ad9958e8e493b420454884cc8736be0e23cc281f4d8362db510d6efb6067a1e",
+)
+
+CARIBBEAN_AND_PACIFIC_LOW_COVERAGE_HISTORICAL_PLACES = NamedPlaceCohort(
+    "caribbean-and-pacific-low-coverage-historical-places-v1",
+    "global-v25",
+    "caribbean_and_pacific_low_coverage_historical_places",
+    "1b0ad02f8a71700e0b795b62bbd722883c75951490c689f25ad01ff092c009a9",
+    "a3c93bcee4fd36055decb003eca7b361af17c6f5e27e34aa0d5c3dbd565f220e",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2067,6 +2092,9 @@ POINT_COHORTS = (
     CHINA_JILIN_QINGHAI_SHAANXI_REGISTERED_HERITAGE,
     TAIWAN_CENTRAL_AND_SOUTHERN_REGISTERED_HERITAGE,
     COMOROS_ANGOLA_AND_BHUTAN_HISTORICAL_SITES,
+    CHINA_NORTHWEST_TIBETAN_REGISTERED_HERITAGE,
+    AFRICA_ATLANTIC_LOW_COVERAGE_HISTORICAL_SITES,
+    CARIBBEAN_AND_PACIFIC_LOW_COVERAGE_HISTORICAL_PLACES,
 )
 
 
