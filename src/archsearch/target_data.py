@@ -1476,15 +1476,15 @@ CHINA_REGIONAL_ARCHAEOLOGICAL_AND_HISTORIC_SITES = NamedPlaceCohort(
     "china-regional-archaeological-and-historic-sites-v1",
     "global-v25",
     "china_regional_archaeological_and_historic_sites",
-    "937295dd03fabf91ac4e71c6e8b3b8762b9cbcde70e1d13f4e2ba5af807baa17",
-    "c8a79b815ab006471d50eac8f9e52d3840d4702795c64c284cb82482aa0df665",
+    "202f1f4e3f71a754b8955d2e5113f14942125346e17c15b3653fc4aea2a21d42",
+    "227c7e3732dcfeddfcc7d88028df7e8b04a27b9dd3ce707a686e079d6a7f0c3c",
 )
 
 LOW_COVERAGE_NAMED_CULTURAL_SITES = NamedPlaceCohort(
     "low-coverage-named-cultural-sites-v1",
     "global-v25",
     "low_coverage_named_cultural_sites",
-    "ae643fc0b67e643c015bb115cf3b956eac59cdc06905123681951f5ca4fbe2de",
+    "af41556b8069fbdd5e2bbc1ead9131ef9db5b9d798d3266dbf8506f6133efbb7",
     "9a809e2807438d5b637574fa4e89a7078471ad0352480641cc9a6676acad242a",
 )
 
@@ -1493,7 +1493,7 @@ CHINA_ARCHAEOLOGY_PARKS_AND_HERITAGE = NamedPlaceCohort(
     "china-archaeology-parks-and-heritage-v1",
     "global-v25",
     "china_archaeology_parks_and_heritage",
-    "4172ab1149daa943f1c0284060a807a248b09107d16e786af11c5573e40d1352",
+    "3aabcd964b3ce8db8b1cbfa3de6ebb27c1644c8fecac85ea22b9cda457ab436a",
     "106a03c2a11cf2a7b0c60bdf15ea6047eddb4400c7ad0ee978637503d8c7c34d",
 )
 
@@ -1501,7 +1501,7 @@ LOW_COVERAGE_EXCAVATED_AND_HISTORIC_PLACES = NamedPlaceCohort(
     "low-coverage-excavated-and-historic-places-v1",
     "global-v25",
     "low_coverage_excavated_and_historic_places",
-    "3e1382c98f95d6ab327a53b176e04590e2d4612a2c06294a216d0b5136a4771d",
+    "dc47fd70d27c3d0ad261cfe3c21fe4ef11607f5970d4db385be8521e887a0b24",
     "f838d71cdcb4f04129cb0032c79fa27aaf7fa38686abaf0eba638dc18df1eb40",
 )
 
@@ -1510,7 +1510,7 @@ CHINA_NORTHERN_AND_REGIONAL_HERITAGE = NamedPlaceCohort(
     "china-northern-and-regional-heritage-v1",
     "global-v25",
     "china_northern_and_regional_heritage",
-    "bdeae47b68eb2ddf0bcabb4981836d2f8f569aed787bbec4abf8b6d5ab24e2be",
+    "fec91eaad959a722432bc1676daec4ef31a72338763ebb52759b89b8da6f1c55",
     "e5edf7b4587796633e6d5ea14d717425cbe0dd533a0b391fd073fecd276a8583",
 )
 
@@ -1518,7 +1518,7 @@ HONG_KONG_GRADED_HERITAGE_EXTENSION = NamedPlaceCohort(
     "hong-kong-graded-heritage-extension-v1",
     "global-v25",
     "hong_kong_graded_heritage_extension",
-    "d8ae87c3ceefc50d2445c67d9e7969ca82c3f008548ddec01423f235ddd8b0c3",
+    "2b8cd60096217605c5226b8e9a21bf098726bff37040aef75152a55eb8d062fb",
     "7da6598aeedb3ff9edc1c5f890adc15f253ead5a6fe08af1f28f81bd737a2df9",
 )
 
@@ -1526,7 +1526,7 @@ LOW_COVERAGE_PACIFIC_AND_ATLANTIC_HERITAGE = NamedPlaceCohort(
     "low-coverage-pacific-and-atlantic-heritage-v1",
     "global-v25",
     "low_coverage_pacific_and_atlantic_heritage",
-    "5816862f5da49d5a5a07a1af64d838600e1d7c76b89b17e44f2e20af17f5ab34",
+    "3a112223f451b9629384ff0a8cb4e573ef3982dcc39578a0fda1626ffcff7fc8",
     "bee4ab4b0ef3ff4b03aabe51e75ca34a7c28c0309bd7b9028c37383fa0eccad3",
 )
 
@@ -1535,7 +1535,7 @@ CHINA_PUBLIC_ARCHAEOLOGY_NORTHWEST_AND_OTHER_REGIONS = NamedPlaceCohort(
     "china-public-archaeology-northwest-and-other-regions-v1",
     "global-v25",
     "china_public_archaeology_northwest_and_other_regions",
-    "35f23151ce5c8425201927e7abd2c9fee829c648cb2507bd1eb02c58ff3e4d6c",
+    "9938d14dbe79bfc202ad7a85691e5b78d89847725479fbecddf807d8c2f8bfff",
     "4228b78738d1b8ca45963d21b727729baf06267033d4b07b8cfb2be6c341dfc6",
 )
 
@@ -1543,7 +1543,7 @@ TAIWAN_LOCAL_MONUMENTS_SECOND_INTAKE = NamedPlaceCohort(
     "taiwan-local-monuments-second-intake-v1",
     "global-v25",
     "taiwan_local_monuments_second_intake",
-    "66f8d618ae556ed202646a01f04bf14ea602f3af78b218c19fa10bb5374434b8",
+    "4a95aa4fe6de7fd0117addd2f7705c23c95faae9fccc56d3a36009d145a6ab12",
     "9c6940b56c5e63687da794e48dcff60870e0715c27f75d72a7810cf3cc96272a",
 )
 
@@ -1551,7 +1551,7 @@ SPARSE_CULTURAL_SITES_ARCTIC_AND_REGIONAL = NamedPlaceCohort(
     "sparse-cultural-sites-arctic-and-regional-v1",
     "global-v25",
     "sparse_cultural_sites_arctic_and_regional",
-    "e2b7f3b12a76456712c4819fed9528659335928fbf9518ead7c746393d1a3852",
+    "643b25fc5f3a05d6f1538be536831799c383623eb4fa11509192289c30436447",
     "bee3ae2696aa1472216068f36a1a704012acec84e04f8a48f74e4001d632ec3c",
 )
 
@@ -1560,7 +1560,7 @@ MACAO_IMMOVABLE_HERITAGE_SECOND_INTAKE = NamedPlaceCohort(
     "macao-immovable-heritage-second-intake-v1",
     "global-v25",
     "macao_immovable_heritage_second_intake",
-    "20c23f6c9c5ac137b79367dbd74c4094c987112bdcfca0727224b9faa925d272",
+    "0912312e327531fa6f15e96fecaf03ba2fcbdfd1f262abb4c7f846ec780c1428",
     "72c7fb565037604c004a89ee5fdc439b0c54dc92e3d5251e3446c8f0c4e41a4c",
 )
 
@@ -1568,7 +1568,7 @@ PRIORITY_ISLAND_HISTORIC_SITES = NamedPlaceCohort(
     "priority-island-historic-sites-v1",
     "global-v25",
     "priority_island_historic_sites",
-    "19756bf206027793d40aa40c8ca21a4d89655649230e2dec1bd2b89c11213852",
+    "666eff8f0d2d5bbcb4bd2adbbd2f92973bdf609afd44de0da3a3113532930c7b",
     "ee861770855dace9e3471c37ceb87676830743207a848fa1a18443f402f9bf48",
 )
 
@@ -1576,8 +1576,25 @@ SPARSE_HISTORIC_MONUMENTS_AND_CULTURAL_SITES = NamedPlaceCohort(
     "sparse-historic-monuments-and-cultural-sites-v1",
     "global-v25",
     "sparse_historic_monuments_and_cultural_sites",
-    "e04ae74350aa2e226923fa9d777a1e9ff55bcecd40066efc0a281109c055dba3",
+    "e0d0601f2e64a77cb7faab01240c46704adc2585b7a4c15013e92a4fe1655c8b",
     "9d1acd3b91525ec11591afb8ea1b7477992c6289d9eedbff5e11fd9f644c4cad",
+)
+
+
+CHINA_REGIONAL_PROTECTED_ARCHAEOLOGY = NamedPlaceCohort(
+    "china-regional-protected-archaeology-v1",
+    "global-v25",
+    "china_regional_protected_archaeology",
+    "39bb8fbc1c808bb15cc68b1fde3931198472813bf432d27928c0726cf92eb4c8",
+    "324a39cca6c7290d904ca00679c0d0e6982545e4a58e3fd35c8b1805ed8bad8d",
+)
+
+LOW_COVERAGE_TRANSBORDER_AND_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "low-coverage-transborder-and-public-heritage-v1",
+    "global-v25",
+    "low_coverage_transborder_and_public_heritage",
+    "605a7139bd80925f6840e02665a9315acf56cbd35a0cd7860a1dcd9e5492ab61",
+    "9fac26ed819035a1635481eaea008bfc205e4553f17f4c6eb0102e0401b69962",
 )
 
 
@@ -1740,6 +1757,8 @@ POINT_COHORTS = (
     MACAO_IMMOVABLE_HERITAGE_SECOND_INTAKE,
     PRIORITY_ISLAND_HISTORIC_SITES,
     SPARSE_HISTORIC_MONUMENTS_AND_CULTURAL_SITES,
+    CHINA_REGIONAL_PROTECTED_ARCHAEOLOGY,
+    LOW_COVERAGE_TRANSBORDER_AND_PUBLIC_HERITAGE,
 )
 
 
