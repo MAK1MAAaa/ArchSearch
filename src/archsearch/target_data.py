@@ -1781,6 +1781,31 @@ LOW_COVERAGE_AFRICAN_ASIAN_AND_AMERICAN_HERITAGE = NamedPlaceCohort(
 )
 
 
+CHINA_GUANGXI_AND_FUJIAN_REGISTERED_SITES = NamedPlaceCohort(
+    "china-guangxi-and-fujian-registered-sites-v1",
+    "global-v25",
+    "china_guangxi_and_fujian_registered_sites",
+    "82d3730fa8a28f3ed3dd9c1896aeaf52185c3342cb47342fad3fcdbb9c687833",
+    "7d4a6e745f173cf46a4156a161fb3584bb588cbe14b22c2080c22be2cf08015a",
+)
+
+LOW_COVERAGE_WEST_AND_CENTRAL_AFRICAN_HERITAGE = NamedPlaceCohort(
+    "low-coverage-west-and-central-african-heritage-v1",
+    "global-v25",
+    "low_coverage_west_and_central_african_heritage",
+    "583836843d982eb70f82d97ed8970c7c27656d5c2a3b4f2592610d5cae630e77",
+    "09dbb0280f2e5cf071bc2cf9a868f7b37aaa8e59c3f647269f4bf89a583ff9ab",
+)
+
+LOW_COVERAGE_SAHEL_NILE_AND_PACIFIC_HERITAGE = NamedPlaceCohort(
+    "low-coverage-sahel-nile-and-pacific-heritage-v1",
+    "global-v25",
+    "low_coverage_sahel_nile_and_pacific_heritage",
+    "156d1481a3c38a1887d119cf6ab7f0b4682d6f0e58cf8e1180913028c582728b",
+    "4de5e84e7dd5ecefb0c12bc95aa6968f0304db8abd7ec31a93dd802eb4fa4fb4",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -1964,6 +1989,9 @@ POINT_COHORTS = (
     CHINA_NORTHWEST_AND_HAINAN_ARCHAEOLOGICAL_HERITAGE,
     TAIWAN_ISLAND_AND_YILAN_REGISTERED_HERITAGE,
     LOW_COVERAGE_AFRICAN_ASIAN_AND_AMERICAN_HERITAGE,
+    CHINA_GUANGXI_AND_FUJIAN_REGISTERED_SITES,
+    LOW_COVERAGE_WEST_AND_CENTRAL_AFRICAN_HERITAGE,
+    LOW_COVERAGE_SAHEL_NILE_AND_PACIFIC_HERITAGE,
 )
 
 
