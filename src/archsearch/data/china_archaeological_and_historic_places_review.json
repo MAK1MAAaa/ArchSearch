@@ -4048,25 +4048,25 @@
     },
     {
       "coordinate": {
-        "globe": "http://www.wikidata.org/entity/Q2",
-        "method": "wikidata",
-        "note": "Original WGS84 declaration retained as a public heritage representative point.",
+        "globe": null,
+        "method": "authority",
+        "note": "The fixed OpenStreetMap footprint matches the registered former Kwantung Agency Museum main building at 42 Lenin Street. The representative point lies inside this historic building footprint.",
         "point": [
-          121.234,
-          38.8083
+          121.2297348,
+          38.8075323
         ],
-        "precision": 0.011527988818853,
-        "rank": "normal",
-        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q5944378.json",
-        "statement_id": "Q5944378$3D297B48-A5AC-4AC3-BDC9-595FB886FD35"
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/202067280/8",
+        "statement_id": null
       },
       "independent_review": {
-        "method": "The Liaoning heritage source confirms the identity of the former Kwantung administration museum and its continued use as the main historic museum building in Lüshun. Independently checked source hashes, the named Earth coordinate, and the existing corpus and preceding mainland batch for exact identity and location duplicates.",
+        "method": "The Liaoning heritage register and museum charter identify the historic main building at 42 Lenin Street. The same designation number appears in the independently recomputed open building footprint. The new point locates the historic building.",
         "reviewed_at": "2026-12-07",
-        "reviewer": "Codex independent geographic-source audit",
+        "reviewer": "Codex independent official place and fixed coordinate audit",
         "status": "approved"
       },
-      "scope_note": "The coordinate declaration is coarse. It represents the old main precinct and does not locate individual buildings exactly or cover the museum collections. Publicly documented locality: 辽宁, 大连市旅顺口区.",
+      "scope_note": "The fixed OpenStreetMap footprint matches the registered former Kwantung Agency Museum main building at 42 Lenin Street. The representative point lies inside this historic building footprint.",
       "site": {
         "chronology": {
           "default_phase_id": null,
@@ -4078,11 +4078,12 @@
         },
         "contributors": [
           "辽宁省文化和旅游厅",
-          "Wikidata contributors"
+          "旅顺博物馆",
+          "© OpenStreetMap contributors"
         ],
         "description": "The former Kwantung-administered museum building in Lüshun survives as the main historical museum building of Lüshun Museum.",
         "description_zh": "大连旅顺关东厅博物馆旧址保留历史馆舍，后沿用为旅顺博物馆本馆。",
-        "details": "The coordinate declaration is coarse. It represents the old main precinct and does not locate individual buildings exactly or cover the museum collections. Publicly documented locality: 辽宁, 大连市旅顺口区.",
+        "details": "The fixed OpenStreetMap footprint matches the registered former Kwantung Agency Museum main building at 42 Lenin Street. The representative point lies inside this historic building footprint. 位置对应关东厅博物馆旧址，即旅顺博物馆主馆。",
         "geography": {
           "authority_id": "supplement:auth:cn-public:Q5944378",
           "countries": [
@@ -4116,8 +4117,8 @@
         "period_evidence": [],
         "periods": [],
         "repr_point": [
-          121.234,
-          38.8083
+          121.2297348,
+          38.8075323
         ],
         "source_kind": "supplement",
         "source_refs": [
@@ -4133,13 +4134,33 @@
           },
           {
             "accessed": "2026-12-07",
-            "excerpt": "Published Wikidata P625 coordinate: longitude 121.234, latitude 38.8083 (WGS84).",
+            "excerpt": "章程确认列宁街42号旅顺博物馆主馆即关东厅博物馆旧址。",
             "id": "auth:cn-public:Q5944378:evidence:2",
-            "license": "CC0",
-            "publisher": "Wikidata contributors",
-            "revision": "Wikidata revision 2578179826; retrieved 2026-12-07; SHA-256 9486dbf28ef8a73df8be44345951bfaaffed13af7913dec2412f02dd6f8fcc0f.",
-            "title": "Historic Lüshun Museum Main Building coordinate declaration",
-            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q5944378.json"
+            "license": null,
+            "publisher": "旅顺博物馆",
+            "revision": "Retrieved 2026-12-07; SHA-256 7bc2f503c09bc3c8ffcf3f8745c7bb7b735a16128e0963e0214ba5ad84203fdc.",
+            "title": "旅顺博物馆章程所载原关东厅博物馆主馆",
+            "uri": "https://www.lvshunmuseum.cn/Infoshared/NewsDetail.aspx?ID=1498"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Named mapped feature way 202067280, version 8.",
+            "id": "auth:cn-public:Q5944378:evidence:3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Retrieved 2026-12-07; SHA-256 a7fe5679f929888ab4fa7dfc14e2ab788898e1061730a357e531b46c79d6931a.",
+            "title": "Fixed OpenStreetMap feature: 旅顺博物馆",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/202067280/8"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The matching feature membership and vertices verify the representative location.",
+            "id": "auth:cn-public:Q5944378:evidence:4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Retrieved 2026-12-07; SHA-256 ce1fc539ac12bf12ac870e7ec396eb1f74490c65e91160d33f2927a160610f0f.",
+            "title": "OpenStreetMap geometry members: 旅顺博物馆",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/202067280/full"
           }
         ],
         "source_uri": "https://whly.ln.gov.cn/whly/wlzt/lnww/zdwwbhdw/36E8F6B55AEF43CEBA8763E1B741EFE1/index.shtml",
@@ -4155,9 +4176,19 @@
           "uri": "https://whly.ln.gov.cn/whly/wlzt/lnww/zdwwbhdw/36E8F6B55AEF43CEBA8763E1B741EFE1/index.shtml"
         },
         {
-          "filename": "source/Q5944378.json",
-          "sha256": "9486dbf28ef8a73df8be44345951bfaaffed13af7913dec2412f02dd6f8fcc0f",
-          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q5944378.json"
+          "filename": "source/b-review-lvshun-main-charter.html",
+          "sha256": "7bc2f503c09bc3c8ffcf3f8745c7bb7b735a16128e0963e0214ba5ad84203fdc",
+          "uri": "https://www.lvshunmuseum.cn/Infoshared/NewsDetail.aspx?ID=1498"
+        },
+        {
+          "filename": "source/b-review-lvshun-8.osm",
+          "sha256": "a7fe5679f929888ab4fa7dfc14e2ab788898e1061730a357e531b46c79d6931a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/202067280/8"
+        },
+        {
+          "filename": "source/b-review-lvshun-full.osm",
+          "sha256": "ce1fc539ac12bf12ac870e7ec396eb1f74490c65e91160d33f2927a160610f0f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/202067280/full"
         }
       ]
     },
@@ -4996,25 +5027,25 @@
     },
     {
       "coordinate": {
-        "globe": "http://www.wikidata.org/entity/Q2",
-        "method": "wikidata",
-        "note": "Original WGS84 declaration retained as a public heritage representative point.",
+        "globe": null,
+        "method": "authority",
+        "note": "The geotagged garden viewpoint in the eastern part of the mapped park represents the historic precinct. The municipal plan documents the protected garden fabric in this sector.",
         "point": [
-          121.229,
-          31.0024
+          121.227569,
+          31.00405
         ],
-        "precision": 0.010480309902749,
-        "rank": "normal",
-        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q8075048.json",
-        "statement_id": "Q8075048$01618074-EA68-4A8B-BF32-DE3DE852AB8C"
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://commons.wikimedia.org/w/index.php?title=File:Zuibaichi.jpg&oldid=1068715740",
+        "statement_id": null
       },
       "independent_review": {
-        "method": "The Songjiang heritage and exhibitions account names the historic Zuibaichi Garden. Its publicly declared coarse position remains a garden reference. Independently checked source hashes, the named Earth coordinate, and the existing corpus and preceding mainland batch for exact identity and location duplicates.",
+        "method": "Shanghai identifies the historic garden and publishes its protection sheet S8-72. The independent Commons source metadata gives the camera location of Fayhoo's named Zuibaichi photo; I verified its position within the fixed named garden outline, the photo and coordinate attribution, and the location role as a public in-garden viewpoint.",
         "reviewed_at": "2026-12-07",
-        "reviewer": "Codex independent geographic-source audit",
+        "reviewer": "Codex independent official place and fixed coordinate audit",
         "status": "approved"
       },
-      "scope_note": "The original Wikidata coordinate has a coarse precision declaration. It serves as an approximate garden reference, without locating individual halls or other installations. Publicly documented locality: 上海, 松江区人民南路.",
+      "scope_note": "The geotagged garden viewpoint in the eastern part of the mapped park represents the historic precinct. The municipal plan documents the protected garden fabric in this sector.",
       "site": {
         "chronology": {
           "default_phase_id": null,
@@ -5026,11 +5057,13 @@
         },
         "contributors": [
           "上海市人民政府",
-          "Wikidata contributors"
+          "上海市文化和旅游局",
+          "Fayhoo, Wikimedia Commons",
+          "© OpenStreetMap contributors"
         ],
         "description": "Zuibaichi in Songjiang is a historic garden and site of public exhibitions about local history.",
         "description_zh": "松江醉白池保存传统园林空间，也用于公开展示上海地方历史。",
-        "details": "The original Wikidata coordinate has a coarse precision declaration. It serves as an approximate garden reference, without locating individual halls or other installations. Publicly documented locality: 上海, 松江区人民南路.",
+        "details": "The geotagged garden viewpoint in the eastern part of the mapped park represents the historic precinct. The municipal plan documents the protected garden fabric in this sector. 代表点采用园内东段的公开摄影点。",
         "geography": {
           "authority_id": "supplement:auth:cn-public:Q8075048",
           "countries": [
@@ -5064,8 +5097,8 @@
         "period_evidence": [],
         "periods": [],
         "repr_point": [
-          121.229,
-          31.0024
+          121.227569,
+          31.00405
         ],
         "source_kind": "supplement",
         "source_refs": [
@@ -5081,13 +5114,43 @@
           },
           {
             "accessed": "2026-12-07",
-            "excerpt": "Published Wikidata P625 coordinate: longitude 121.229, latitude 31.0024 (WGS84).",
+            "excerpt": "第138页的法定图注明人民南路64号醉白池公园内、醉白池整体建筑及其环境，图示文物本体位于公园东段。",
             "id": "auth:cn-public:Q8075048:evidence:2",
-            "license": "CC0",
-            "publisher": "Wikidata contributors",
-            "revision": "Wikidata revision 2577434386; retrieved 2026-12-07; SHA-256 d535310f38259a327cf04798a3888e64f8b1e3b85e0af4d79ecb8077bc34f3b2.",
-            "title": "Zuibaichi Historic Garden coordinate declaration",
-            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q8075048.json"
+            "license": null,
+            "publisher": "上海市文化和旅游局",
+            "revision": "Retrieved 2026-12-07; SHA-256 7b0c936ba652efa3d4e4c092c7183b68d5c6fa3544e51e463c6afe1c38b48075.",
+            "title": "上海市文物保护单位醉白池保护范围图 S8-72",
+            "uri": "https://whlyj.sh.gov.cn/cmsres/1a/1a4769b5ccca4fe69f258cb217a463aa/d6ef3920b48ce0de4be34a048c978fd5.pdf#page=138"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "WGS 84 camera location 121.227569, 31.004050 within the named garden. The position is a public viewpoint reference.",
+            "id": "auth:cn-public:Q8075048:evidence:3",
+            "license": "CC0 for structured location; photograph CC BY-SA 3.0, Fayhoo",
+            "publisher": "Fayhoo, Wikimedia Commons",
+            "revision": "Retrieved 2026-12-07; SHA-256 bdb4eb68caf0bab2540cc8963b4d9191938a84d6c3335546d754ee8a5b8ab89b.",
+            "title": "Geotagged Zuibaichi garden photograph, Wikimedia Commons revision 1068715740",
+            "uri": "https://commons.wikimedia.org/w/index.php?title=File:Zuibaichi.jpg&oldid=1068715740"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Named mapped feature way 303267813, version 6.",
+            "id": "auth:cn-public:Q8075048:evidence:4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Retrieved 2026-12-07; SHA-256 5f3af260f97c0507c3f0ef5cee609db712ab5ea086dedfcdccf56f6bd73d8120.",
+            "title": "Fixed OpenStreetMap feature: 醉白池",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/303267813/6"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The matching feature membership and vertices verify the representative location.",
+            "id": "auth:cn-public:Q8075048:evidence:5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Retrieved 2026-12-07; SHA-256 f9b71b580761a6622698173a9519902a837960e35a5c7bfc1e17e2d1102f3020.",
+            "title": "OpenStreetMap geometry members: 醉白池",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/303267813/full"
           }
         ],
         "source_uri": "https://www.shanghai.gov.cn/nw15343/20260817/a40cbdd7dc6d4c6784370be78632e0bb.html",
@@ -5103,9 +5166,24 @@
           "uri": "https://www.shanghai.gov.cn/nw15343/20260817/a40cbdd7dc6d4c6784370be78632e0bb.html"
         },
         {
-          "filename": "source/Q8075048.json",
-          "sha256": "d535310f38259a327cf04798a3888e64f8b1e3b85e0af4d79ecb8077bc34f3b2",
-          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q8075048.json"
+          "filename": "source/b-review-zuibaichi-protection.pdf",
+          "sha256": "7b0c936ba652efa3d4e4c092c7183b68d5c6fa3544e51e463c6afe1c38b48075",
+          "uri": "https://whlyj.sh.gov.cn/cmsres/1a/1a4769b5ccca4fe69f258cb217a463aa/d6ef3920b48ce0de4be34a048c978fd5.pdf#page=138"
+        },
+        {
+          "filename": "source/b-review-zuibaichi-photo-location.html",
+          "sha256": "bdb4eb68caf0bab2540cc8963b4d9191938a84d6c3335546d754ee8a5b8ab89b",
+          "uri": "https://commons.wikimedia.org/w/index.php?title=File:Zuibaichi.jpg&oldid=1068715740"
+        },
+        {
+          "filename": "source/b-review-zuibaichi-6.osm",
+          "sha256": "5f3af260f97c0507c3f0ef5cee609db712ab5ea086dedfcdccf56f6bd73d8120",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/303267813/6"
+        },
+        {
+          "filename": "source/b-review-zuibaichi-full.osm",
+          "sha256": "f9b71b580761a6622698173a9519902a837960e35a5c7bfc1e17e2d1102f3020",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/303267813/full"
         }
       ]
     },

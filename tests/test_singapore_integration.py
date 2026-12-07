@@ -94,10 +94,10 @@ def test_country_catalogue_preserves_original_points_without_inventing_districts
     assert client.get("/api/subdivisions?country=CA").json()["assigned"] == 992
     assert client.get("/api/subdivisions?country=HK").json()["assigned"] == 138
     coverage = client.get("/api/coverage").json()
-    assert coverage["total"] == 7055 and len(coverage["countries"]) == 248
-    assert coverage["locations"] == {"mapped": 6659, "polar": 3, "unknown": 393}
+    assert coverage["total"] == 7132 and len(coverage["countries"]) == 248
+    assert coverage["locations"] == {"mapped": 6736, "polar": 3, "unknown": 393}
     assert coverage["chronology"] == {
-        "reviewed": 156, "insufficient": 3602, "not_reviewed": 3297,
+        "reviewed": 156, "insufficient": 3679, "not_reviewed": 3297,
     }
 
 
@@ -155,5 +155,5 @@ def test_twenty_paired_diagnostics_do_not_create_relevance_judgments(tmp_path: P
         f"sg{number:02d}" for number in range(1, 21)
     ]
     report = evaluate_corpus(tmp_path / "no-model", tmp_path / "sg-rankings.json", queries=queries)
-    assert report["corpus_count"] == 7055 and report["metrics"] is None
+    assert report["corpus_count"] == 7132 and report["metrics"] is None
     assert not report["qrels"]["confirmed"] and not report["runs_complete"]
