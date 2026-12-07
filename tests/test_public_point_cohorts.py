@@ -117,19 +117,19 @@ def test_public_point_search_catalogue_and_provenance(
             ("EG", "auth:eg-public:", 19),
             ("VN", "auth:vn-public:", 19),
             ("KH", "auth:kh-public:", 9),
-            ("TT", "auth:tt-public:", 10),
-            ("KN", "auth:kn-public:", 10),
+            ("TT", "auth:tt-public:", 11),
+            ("KN", "auth:kn-public:", 11),
             ("TN", "auth:tn-public:", 8),
             ("MA", "auth:ma-public:", 8),
             ("BZ", "auth:bz-public:", 11),
             ("GT", "auth:gt-public:", 8),
-            ("HN", "auth:hn-public:", 10),
+            ("HN", "auth:hn-public:", 11),
             ("SV", "auth:sv-public:", 10),
             ("TO", "auth:to-public:", 11),
             ("WS", "auth:ws-public:", 11),
             ("FJ", "auth:fj-public:", 11),
             ("VU", "auth:vu-public:", 11),
-            ("TZ", "auth:tz-public:", 7),
+            ("TZ", "auth:tz-public:", 8),
             ("UG", "auth:ug-public:", 10),
             ("KE", "auth:ke-public:", 6),
             ("UY", "auth:uy-public:", 11),
@@ -212,12 +212,12 @@ def test_public_point_search_catalogue_and_provenance(
             ("AU", "auth:au-nsw-shr:", 5),
             ("US", "auth:us-southwest:", 14),
             ("AZ", "auth:az-public:", 8),
-            ("AW", "auth:aw-public:", 11),
+            ("AW", "auth:aw-public:", 12),
             ("CW", "auth:cw-public:", 12),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
-            ("FO", "auth:fo-public:", 11),
-            ("GL", "auth:gl-public:", 11),
+            ("FO", "auth:fo-public:", 12),
+            ("GL", "auth:gl-public:", 12),
             ("IS", "auth:is-public:", 10),
         ):
             points = client.get(f"/api/catalogue?country={country}").json()["points"]
@@ -247,7 +247,7 @@ def test_public_point_search_catalogue_and_provenance(
             source["license"] == "CC BY 4.0" and "New South Wales" in source["publisher"]
             for source in elizabeth_farm["source_refs"]
         )
-        assert {"id": "AW", "label": "Aruba", "count": 11} in countries
+        assert {"id": "AW", "label": "Aruba", "count": 12} in countries
         assert {"id": "CW", "label": "Curaçao", "count": 12} in countries
         bushiribana = client.get("/api/sites/auth:aw-public:geonames-10280574").json()
         assert bushiribana["repr_point"] == [-69.97677, 12.55355]
@@ -266,8 +266,8 @@ def test_public_point_search_catalogue_and_provenance(
         rumicucho = client.get("/api/sites/auth:ec-public:Q6090782").json()
         assert rumicucho["repr_point"] == [-78.43145357121273, 0.011500124966946818]
         assert rumicucho["geography"]["countries"] == ["EC"]
-        assert {"id": "FO", "label": "Faroe Islands", "count": 11} in countries
-        assert {"id": "GL", "label": "Greenland", "count": 11} in countries
+        assert {"id": "FO", "label": "Faroe Islands", "count": 12} in countries
+        assert {"id": "GL", "label": "Greenland", "count": 12} in countries
         nuuk = client.get("/api/sites/auth:gl-public:Q3117388").json()
         assert nuuk["repr_point"] == [-51.7462, 64.1772]
         assert nuuk["geography"]["countries"] == ["GL"]
@@ -287,7 +287,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert malindi["geography"]["countries"] == ["KE"]
         assert malindi["chronology"]["status"] == "insufficient"
         assert {"id": "PR", "label": "Puerto Rico", "count": 11} in countries
-        assert {"id": "VI", "label": "United States Virgin Islands", "count": 11} in countries
+        assert {"id": "VI", "label": "United States Virgin Islands", "count": 12} in countries
         lighthouse = client.get("/api/sites/auth:nps-caribbean:81000560").json()
         assert lighthouse["repr_point"] == [-67.270805, 18.361977777777778]
         assert client.get("/api/sites/auth:nps-caribbean:97001269").status_code == 404
