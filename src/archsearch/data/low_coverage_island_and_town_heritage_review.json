@@ -1,0 +1,1215 @@
+{
+  "base_count": 7260,
+  "base_ids_sha256": "70a97f81b5daad69bc1a14cf9ac778ab18b4b3e1e6bbe84fb1b694e1dd3dac6c",
+  "base_sites_sha256": "2778be0dd4884b5db2d9fad8ba1495355902311d3e429cd96bbeebe6d36287d5",
+  "cohort_version": "low-coverage-island-and-town-heritage-v1",
+  "corpus_version": "global-v25",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded centroid of the hull of twelve individually mapped pans within the historic compartment area shown on the municipal map. The point represents the landscape at 0.001-degree scale.",
+        "point": [
+          -62.825,
+          17.891
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.832,17.887,-62.817,17.897",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Visually verified 1820 pond and channel construction in the management study physical page 68 (Figure 54) and the rectangular pan pattern within Ancienne Saline in the municipal map on physical page 15. Independently rebuilt the convex hull from the vertices of 12 ODbL salt-pans; the centroid rounds to [-62.825,17.891]. The geographical claim is to the historical saltworks group. Existing aliases and points were checked.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded centroid of the hull of twelve individually mapped pans within the historic compartment area shown on the municipal map. The point represents the landscape at 0.001-degree scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Agence Territoriale de l’Environnement / Impact Mer and Mangrove",
+          "Collectivité de Saint-Barthélemy / Université Paul-Valéry Montpellier 3 public archive",
+          "Agence Territoriale de l’Environnement, Saint-Barthélemy",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Grande Saline management study records salt production and the nineteenth-century construction of ponds, channels and embankments. A Saint-Barthélemy municipal map shows the surviving compartment pattern inside the former saltworks. The representative point identifies the historic pans as a group.",
+        "description_zh": "大盐田管理研究记录了当地制盐活动，并记载19世纪修建盐池、渠道和堤坝。圣巴泰勒米官方地图标出了旧盐田仍可辨认的分隔格局。代表点概略标示这组历史盐池。",
+        "details": "大盐田管理研究记录了当地制盐活动，并记载19世纪修建盐池、渠道和堤坝。圣巴泰勒米官方地图标出了旧盐田仍可辨认的分隔格局。代表点概略标示这组历史盐池。",
+        "geography": {
+          "authority_id": "supplement:auth:bl-public:grande-saline-historic-saltworks-landscape",
+          "countries": [
+            "BL"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents salt production and construction of embankments and channels around 1820.",
+            "id": "auth:bl-public:grande-saline-historic-saltworks-landscape:bl-grande-saline-diagnosis.pdf",
+            "license": null,
+            "publisher": "Agence Territoriale de l’Environnement / Impact Mer and Mangrove",
+            "revision": "2016 management study, Figure 54 on physical page 68 Original SHA-256 fe3d858a865432c4bc30bb3c0d3b7d6611f2cf13f2d606ceea7d302584378866.",
+            "title": "Grande Saline, état des lieux et diagnostic",
+            "uri": "https://www.pole-tropical.org/wp-content/uploads/2017/03/977_Impact_Mer_2016_MANG_Saint-Barthelemy_Diag_Grande_Saline_VP.pdf#page=68"
+          }
+        },
+        "id": "auth:bl-public:grande-saline-historic-saltworks-landscape",
+        "location_precision": null,
+        "names": [
+          "Grande Saline Historic Saltworks Landscape",
+          "圣巴泰勒米大盐田历史景观",
+          "Grande Saline saltworks",
+          "Ancienne Saline",
+          "Grande-Saline, Saint-Barthélemy",
+          "Anciens carreaux de sel de la Grande Saline"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -62.825,
+          17.891
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents salt production and construction of embankments and channels around 1820.",
+            "id": "auth:bl-public:grande-saline-historic-saltworks-landscape:bl-grande-saline-diagnosis.pdf",
+            "license": null,
+            "publisher": "Agence Territoriale de l’Environnement / Impact Mer and Mangrove",
+            "revision": "2016 management study, Figure 54 on physical page 68 Original SHA-256 fe3d858a865432c4bc30bb3c0d3b7d6611f2cf13f2d606ceea7d302584378866.",
+            "title": "Grande Saline, état des lieux et diagnostic",
+            "uri": "https://www.pole-tropical.org/wp-content/uploads/2017/03/977_Impact_Mer_2016_MANG_Saint-Barthelemy_Diag_Grande_Saline_VP.pdf#page=68"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Maps rectangular salt compartments inside the named Ancienne Saline.",
+            "id": "auth:bl-public:grande-saline-historic-saltworks-landscape:bl-grande-saline-municipal-map.pdf",
+            "license": null,
+            "publisher": "Collectivité de Saint-Barthélemy / Université Paul-Valéry Montpellier 3 public archive",
+            "revision": "Municipal topographic map, physical page 15 Original SHA-256 b2e20a67791cc831680a153f7aad90311b6fdb185852ae1af46947e38df6660f.",
+            "title": "Plan communal de la Grande Saline",
+            "uri": "https://exploit.univ-montp3.fr/data/DOSSIER_COMMUNAL/PLANS_EVACUATION/Plans_Saint_Barth%C3%A9lemy.pdf#page=15"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the managed Grande Saline wetland and its seasonal access protection.",
+            "id": "auth:bl-public:grande-saline-historic-saltworks-landscape:bl-grande-saline-environment-agency.html",
+            "license": null,
+            "publisher": "Agence Territoriale de l’Environnement, Saint-Barthélemy",
+            "revision": "Public wetland inventory with conservation status Original SHA-256 6ee57f4f3aa865cac91776190a43473ce9ea82217fcf6d47ce13f817fbee142f.",
+            "title": "Les étangs: Étang de Grande Saline",
+            "uri": "https://www.agencedelenvironnement.fr/fr/page/les-etangs"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides twelve mapped salt-pond outlines for the historic compartment cluster.",
+            "id": "auth:bl-public:grande-saline-historic-saltworks-landscape:bl-grande-saline-osm-context.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public geometry snapshot, 7 December 2026 Original SHA-256 51147993497e99057ea3d20bf6ddc986c27c3df94ad2790260c630d4b24f971a.",
+            "title": "Mapped Grande Saline salt pan cluster",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.832,17.887,-62.817,17.897"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines the Open Database Licence and contributor attribution for the pan outlines.",
+            "id": "auth:bl-public:grande-saline-historic-saltworks-landscape:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.pole-tropical.org/wp-content/uploads/2017/03/977_Impact_Mer_2016_MANG_Saint-Barthelemy_Diag_Grande_Saline_VP.pdf#page=68",
+        "title": "Grande Saline Historic Saltworks Landscape",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bl-grande-saline-diagnosis.pdf",
+          "sha256": "fe3d858a865432c4bc30bb3c0d3b7d6611f2cf13f2d606ceea7d302584378866",
+          "uri": "https://www.pole-tropical.org/wp-content/uploads/2017/03/977_Impact_Mer_2016_MANG_Saint-Barthelemy_Diag_Grande_Saline_VP.pdf#page=68"
+        },
+        {
+          "filename": "bl-grande-saline-municipal-map.pdf",
+          "sha256": "b2e20a67791cc831680a153f7aad90311b6fdb185852ae1af46947e38df6660f",
+          "uri": "https://exploit.univ-montp3.fr/data/DOSSIER_COMMUNAL/PLANS_EVACUATION/Plans_Saint_Barth%C3%A9lemy.pdf#page=15"
+        },
+        {
+          "filename": "bl-grande-saline-environment-agency.html",
+          "sha256": "6ee57f4f3aa865cac91776190a43473ce9ea82217fcf6d47ce13f817fbee142f",
+          "uri": "https://www.agencedelenvironnement.fr/fr/page/les-etangs"
+        },
+        {
+          "filename": "bl-grande-saline-osm-context.xml",
+          "sha256": "51147993497e99057ea3d20bf6ddc986c27c3df94ad2790260c630d4b24f971a",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-62.832,17.887,-62.817,17.897"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named way 675251491 v3; The interior point is in the named protected church corresponding to the current institution’s Moonlight Lane address.",
+        "point": [
+          -64.79247,
+          32.27558
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/675251491/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified Government Planning Listed Buildings Register physical page 38, item WK 010, as the same named church described by Bermuda's Culture Department and the institution's modern Moonlight Lane contact line. The construction by enslaved Bermudians and November 1827 dedication agree with the institutional sources. Verified the point lies within fixed named church way 675251491 v3 and distinguished the building from nearby community facilities. Checked source hashes and existing aliases and coordinates.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "The interior point is in the named protected church corresponding to the current institution’s Moonlight Lane address.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Bermuda Department of Planning",
+          "Bermuda Department of Culture",
+          "Cobbs Hill Methodist Church",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Bermuda’s Department of Culture documents that enslaved Bermudians built Cobbs Hill Methodist Church. The church dates its dedication to 1827, and Bermuda lists the building in its protected register. The point marks the named building.",
+        "description_zh": "百慕大文化部门记载，科布斯山卫理公会教堂由被奴役的百慕大人建造。教堂史料记载其于1827年举行奉献礼，建筑列入百慕大保护名录。代表点标示该建筑。",
+        "details": "百慕大文化部门记载，科布斯山卫理公会教堂由被奴役的百慕大人建造。教堂史料记载其于1827年举行奉献礼，建筑列入百慕大保护名录。代表点标示该建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:bm-public:warwick-cobbs-hill-methodist-historic-church",
+          "countries": [
+            "BM"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Names Cobbs Hill Methodist Church as a Grade 2 listed historic building in Warwick.",
+            "id": "auth:bm-public:warwick-cobbs-hill-methodist-historic-church:bm-cobbs-hill-planning-register.pdf",
+            "license": null,
+            "publisher": "Bermuda Department of Planning",
+            "revision": "2014 amended register, physical page 38, Grade 2 entry WK 010 Original SHA-256 2d6dc019dcfddd5bf95cd756f8e11fd6c852e6483cf05fdbf2735ae2914da686.",
+            "title": "Government of Bermuda Listed Buildings Register: WK 010",
+            "uri": "https://planning.gov.bm/wp-content/uploads/2018/11/Listed-Buildings-Register.pdf#page=38"
+          }
+        },
+        "id": "auth:bm-public:warwick-cobbs-hill-methodist-historic-church",
+        "location_precision": null,
+        "names": [
+          "Cobbs Hill Historic Methodist Church, Warwick",
+          "沃里克科布斯山历史卫理公会教堂",
+          "Cobbs Hill Methodist Church",
+          "Cobbs Hill Methodist Chapel",
+          "WK 010",
+          "6 Moonlight Lane"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -64.79247,
+          32.27558
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Names Cobbs Hill Methodist Church as a Grade 2 listed historic building in Warwick.",
+            "id": "auth:bm-public:warwick-cobbs-hill-methodist-historic-church:bm-cobbs-hill-planning-register.pdf",
+            "license": null,
+            "publisher": "Bermuda Department of Planning",
+            "revision": "2014 amended register, physical page 38, Grade 2 entry WK 010 Original SHA-256 2d6dc019dcfddd5bf95cd756f8e11fd6c852e6483cf05fdbf2735ae2914da686.",
+            "title": "Government of Bermuda Listed Buildings Register: WK 010",
+            "uri": "https://planning.gov.bm/wp-content/uploads/2018/11/Listed-Buildings-Register.pdf#page=38"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes construction of the church by enslaved Bermudians.",
+            "id": "auth:bm-public:warwick-cobbs-hill-methodist-historic-church:bm-cobbs-hill-culture.html",
+            "license": null,
+            "publisher": "Bermuda Department of Culture",
+            "revision": "Government overview of architectural and cultural heritage Original SHA-256 d64febb6e774affe948b152b051ea2244dc9b4dbfff996ff24ac57cb6f54fde1.",
+            "title": "Historical Heritage",
+            "uri": "https://culture.bm/culture-heritage/historical-heritage/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Records the 1827 church dedication and identifies the church at 6 Moonlight Lane.",
+            "id": "auth:bm-public:warwick-cobbs-hill-methodist-historic-church:bm-cobbs-hill-church.html",
+            "license": null,
+            "publisher": "Cobbs Hill Methodist Church",
+            "revision": "Institutional history and current Moonlight Lane address Original SHA-256 7178bbfd554b7dd1ab9279ecba81ddd18a3405cd514adcf356dccdfceeddd3b1.",
+            "title": "Cobbs Hill Methodist Church",
+            "uri": "https://cobbshillmethodist.com/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:bm-public:warwick-cobbs-hill-methodist-historic-church:bm-cobbs-hill-osm-v3.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 675251491 v3 Original SHA-256 d1cce89ebc6bed2b57e54ada2c4a19c05a0343d56aaacc73dd53f9fc453ed3a3.",
+            "title": "Fixed named OSM record: Cobbs Hill Methodist Church",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/675251491/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Complete named structure outline yields an interior representative point.",
+            "id": "auth:bm-public:warwick-cobbs-hill-methodist-historic-church:bm-cobbs-hill-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 675251491 v3 Original SHA-256 85933c950b0a0c90ee3ae159c7d10ea672a63e0ac066bc7e215cdc8fc85dee76.",
+            "title": "Complete OSM geometry: Cobbs Hill Methodist Church",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/675251491/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:bm-public:warwick-cobbs-hill-methodist-historic-church:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://planning.gov.bm/wp-content/uploads/2018/11/Listed-Buildings-Register.pdf#page=38",
+        "title": "Cobbs Hill Historic Methodist Church, Warwick",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bm-cobbs-hill-planning-register.pdf",
+          "sha256": "2d6dc019dcfddd5bf95cd756f8e11fd6c852e6483cf05fdbf2735ae2914da686",
+          "uri": "https://planning.gov.bm/wp-content/uploads/2018/11/Listed-Buildings-Register.pdf#page=38"
+        },
+        {
+          "filename": "bm-cobbs-hill-culture.html",
+          "sha256": "d64febb6e774affe948b152b051ea2244dc9b4dbfff996ff24ac57cb6f54fde1",
+          "uri": "https://culture.bm/culture-heritage/historical-heritage/"
+        },
+        {
+          "filename": "bm-cobbs-hill-church.html",
+          "sha256": "7178bbfd554b7dd1ab9279ecba81ddd18a3405cd514adcf356dccdfceeddd3b1",
+          "uri": "https://cobbshillmethodist.com/"
+        },
+        {
+          "filename": "bm-cobbs-hill-osm-v3.xml",
+          "sha256": "d1cce89ebc6bed2b57e54ada2c4a19c05a0343d56aaacc73dd53f9fc453ed3a3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/675251491/3"
+        },
+        {
+          "filename": "bm-cobbs-hill-osm-full.xml",
+          "sha256": "85933c950b0a0c90ee3ae159c7d10ea672a63e0ac066bc7e215cdc8fc85dee76",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/675251491/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Approximate locality representative defined by the midpoint of the official tourism coordinate and the mapped public park interior, rounded for area-scale use.",
+        "point": [
+          -76.697,
+          25.558
+        ],
+        "precision": 0.002,
+        "rank": null,
+        "source_uri": "https://www.bahamas.com/plan-your-trip/things-to-do/preachers-rock",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The official Bahamas visitor entry and georeferenced park identity both identify the North Eleuthera public area. Archaeological excavation reports independently establish Lucayan activity and seventeenth-century English settlers, distinct from other islands' Lucayan parks. Independently reproduced the park centroid and official-site midpoint, rounded to [-76.697,25.558]; georeferences are about 148 metres apart and the point at disclosed 0.002-degree scale refers to the broader locality only. Existing aliases and nearby positions were checked.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "Approximate locality representative defined by the midpoint of the official tourism coordinate and the mapped public park interior, rounded for area-scale use.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Bahamas Ministry of Tourism, Investments & Aviation",
+          "Jane S. Day / Florida Atlantic University",
+          "W. C. Schaffer, R. S. Carr, J. S. Day and M. P. Pateman / International Journal of Osteoarchaeology",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Archaeological investigations document Lucayan use of Preacher’s Cave in North Eleuthera and occupation by seventeenth-century English settlers. The Bahamas tourism ministry identifies the public heritage locality. The point marks the area at broad scale.",
+        "description_zh": "考古调查证实，卢卡亚人曾使用北伊柳塞拉岛的传教士洞，17世纪英格兰定居者也曾在此停留。巴哈马旅游部门公开介绍了这处遗产地。代表点概略标示其所在区域。",
+        "details": "考古调查证实，卢卡亚人曾使用北伊柳塞拉岛的传教士洞，17世纪英格兰定居者也曾在此停留。巴哈马旅游部门公开介绍了这处遗产地。代表点概略标示其所在区域。",
+        "geography": {
+          "authority_id": "supplement:auth:bs-public:north-eleuthera-preachers-cave-heritage-locality",
+          "countries": [
+            "BS"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the North Eleuthera public locality and its seventeenth-century associations.",
+            "id": "auth:bs-public:north-eleuthera-preachers-cave-heritage-locality:bs-preachers-cave-official.html",
+            "license": null,
+            "publisher": "Bahamas Ministry of Tourism, Investments & Aviation",
+            "revision": "Public heritage locality entry with embedded geographic metadata Original SHA-256 ea409574d84fc1768339b679d96ede666e0af4a1ab2ca459afef38376955ff5a.",
+            "title": "Preachers Cave, North Eleuthera",
+            "uri": "https://www.bahamas.com/plan-your-trip/things-to-do/preachers-rock"
+          }
+        },
+        "id": "auth:bs-public:north-eleuthera-preachers-cave-heritage-locality",
+        "location_precision": null,
+        "names": [
+          "Preacher’s Cave Public Heritage Locality, North Eleuthera",
+          "北伊柳塞拉岛传教士洞遗产地",
+          "Preacher’s Cave",
+          "Preachers Cave",
+          "Preachers Rock",
+          "Gene’s Bay Preacher’s Cave"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -76.697,
+          25.558
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the North Eleuthera public locality and its seventeenth-century associations.",
+            "id": "auth:bs-public:north-eleuthera-preachers-cave-heritage-locality:bs-preachers-cave-official.html",
+            "license": null,
+            "publisher": "Bahamas Ministry of Tourism, Investments & Aviation",
+            "revision": "Public heritage locality entry with embedded geographic metadata Original SHA-256 ea409574d84fc1768339b679d96ede666e0af4a1ab2ca459afef38376955ff5a.",
+            "title": "Preachers Cave, North Eleuthera",
+            "uri": "https://www.bahamas.com/plan-your-trip/things-to-do/preachers-rock"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents archaeological evidence for Indigenous and seventeenth-century occupation of the named cave.",
+            "id": "auth:bs-public:north-eleuthera-preachers-cave-heritage-locality:bs-preachers-cave-archaeological-thesis.html",
+            "license": null,
+            "publisher": "Jane S. Day / Florida Atlantic University",
+            "revision": "2010 doctoral thesis FADT1927305, institutional repository publication record Original SHA-256 90c89019b1700c2d3155312e3fb07827415b734133be455f06836ed56ad1c6b7.",
+            "title": "Preacher’s Cave",
+            "uri": "https://digitalcommons.fau.edu/etd_general_6/157/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Reports precontact Lucayan archaeological evidence linked to Preacher’s Cave in northern Eleuthera.",
+            "id": "auth:bs-public:north-eleuthera-preachers-cave-heritage-locality:bs-preachers-cave-research.pdf",
+            "license": null,
+            "publisher": "W. C. Schaffer, R. S. Carr, J. S. Day and M. P. Pateman / International Journal of Osteoarchaeology",
+            "revision": "2012; DOI 10.1002/oa.1180; physical page 1 Original SHA-256 9627d7304b2fda72ec884fe1aedb60bab447bf7f6c384cbb0907f5407269b081.",
+            "title": "Lucayan–Taíno Burials from Preacher’s Cave, Eleuthera, Bahamas",
+            "uri": "https://tiboko.com/wp-content/uploads/2023/07/Lucayan-Taino_Burials_from_Preachers_Cav.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Maps a named public park associated with the archaeological locality.",
+            "id": "auth:bs-public:north-eleuthera-preachers-cave-heritage-locality:bs-preachers-public-park-osm-v1.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 722192906 v1 Original SHA-256 876192c2f530dbaa2f2d22ed34e6b6c2240d20d3bc31a7a6a5aead6300a0c7f3.",
+            "title": "Versioned outline of the named Preacher’s Cave visitor park",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/722192906/1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the public park area used as a second geographic control for the wider site.",
+            "id": "auth:bs-public:north-eleuthera-preachers-cave-heritage-locality:bs-preachers-public-park-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 722192906 v1 Original SHA-256 eac047d698353ad492db74e827cd4ba14ebefcb819b5b357684c6766df3d2adc.",
+            "title": "Complete outline of the Preacher’s Cave visitor park",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/722192906/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines the Open Database Licence and provider attribution for the public park reference.",
+            "id": "auth:bs-public:north-eleuthera-preachers-cave-heritage-locality:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.bahamas.com/plan-your-trip/things-to-do/preachers-rock",
+        "title": "Preacher’s Cave Public Heritage Locality, North Eleuthera",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bs-preachers-cave-official.html",
+          "sha256": "ea409574d84fc1768339b679d96ede666e0af4a1ab2ca459afef38376955ff5a",
+          "uri": "https://www.bahamas.com/plan-your-trip/things-to-do/preachers-rock"
+        },
+        {
+          "filename": "bs-preachers-cave-archaeological-thesis.html",
+          "sha256": "90c89019b1700c2d3155312e3fb07827415b734133be455f06836ed56ad1c6b7",
+          "uri": "https://digitalcommons.fau.edu/etd_general_6/157/"
+        },
+        {
+          "filename": "bs-preachers-cave-research.pdf",
+          "sha256": "9627d7304b2fda72ec884fe1aedb60bab447bf7f6c384cbb0907f5407269b081",
+          "uri": "https://tiboko.com/wp-content/uploads/2023/07/Lucayan-Taino_Burials_from_Preachers_Cav.pdf#page=1"
+        },
+        {
+          "filename": "bs-preachers-public-park-osm-v1.xml",
+          "sha256": "876192c2f530dbaa2f2d22ed34e6b6c2240d20d3bc31a7a6a5aead6300a0c7f3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/722192906/1"
+        },
+        {
+          "filename": "bs-preachers-public-park-osm-full.xml",
+          "sha256": "eac047d698353ad492db74e827cd4ba14ebefcb819b5b357684c6766df3d2adc",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/722192906/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named node 4986910626 v4; The named current occupant’s point lies inside the verified public address footprint of the historic B-7 main house.",
+        "point": [
+          -51.745383,
+          64.169036
+        ],
+        "precision": 1e-06,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4986910626/4",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The national protected register identifies Nuuk's B-7 former mission as the building presently used by the Ombudsman. The current institution publishes Noorlernut 53, and Nuuk city atlas PDF physical page 36 describes the historic mission residence. Rebuilt numbered building way 256446169 v3 and confirmed the independently named occupant node 4986910626 v4 lies inside it. Earlier National Museum use corroborates the building identity. Existing aliases and points were checked.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "The named current occupant’s point lies inside the verified public address footprint of the historic B-7 main house.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Greenland National Museum and Archives",
+          "Kommuneqarfik Sermersooq",
+          "Ombudsman for Inatsisartut",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Greenland’s protected buildings register identifies B-7 as the former Ny Herrnhut mission station in Nuuk. The main building served religious and residential functions in the eighteenth century and later housed the national museum. The point locates the protected main building.",
+        "description_zh": "格陵兰保护建筑名录将B-7登记为努克新黑恩胡特旧传教站。主楼在18世纪用作礼拜场所和传教士住处，后来曾设格陵兰国家博物馆。代表点标示受保护的主楼。",
+        "details": "格陵兰保护建筑名录将B-7登记为努克新黑恩胡特旧传教站。主楼在18世纪用作礼拜场所和传教士住处，后来曾设格陵兰国家博物馆。代表点标示受保护的主楼。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:nuuk-b7-ny-herrnhut-mission-house",
+          "countries": [
+            "GL"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Lists the historic mission building on Noorlernut and identifies its current use as the Ombudsman’s office.",
+            "id": "auth:gl-public:nuuk-b7-ny-herrnhut-mission-house:gl-herrnhut-nka-protected.html",
+            "license": null,
+            "publisher": "Greenland National Museum and Archives",
+            "revision": "Protected buildings inventory, B-7; protection decision 12 April 1983 Original SHA-256 7f62ee8615884f123cd39656637bbe3f4adef5e439f2df0b6cdd7cb71e940f12.",
+            "title": "Fredede bygninger, Sermersooq Kommune: Nuuk B-7",
+            "uri": "https://da.nka.gl/museet/bygningsfredning/fredede-bygninger/find-dit-hus/sermersooq-kommune/"
+          }
+        },
+        "id": "auth:gl-public:nuuk-b7-ny-herrnhut-mission-house",
+        "location_precision": null,
+        "names": [
+          "Ny Herrnhut Historic Mission House (B-7), Nuuk",
+          "努克新黑恩胡特历史传教站主楼（B-7）",
+          "Ny Herrnhut",
+          "Ny Hernhut Missionstation",
+          "Herrnhuthuset",
+          "New Herrnhut Main House",
+          "B-7 Noorlernut 53"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -51.745383,
+          64.169036
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Lists the historic mission building on Noorlernut and identifies its current use as the Ombudsman’s office.",
+            "id": "auth:gl-public:nuuk-b7-ny-herrnhut-mission-house:gl-herrnhut-nka-protected.html",
+            "license": null,
+            "publisher": "Greenland National Museum and Archives",
+            "revision": "Protected buildings inventory, B-7; protection decision 12 April 1983 Original SHA-256 7f62ee8615884f123cd39656637bbe3f4adef5e439f2df0b6cdd7cb71e940f12.",
+            "title": "Fredede bygninger, Sermersooq Kommune: Nuuk B-7",
+            "uri": "https://da.nka.gl/museet/bygningsfredning/fredede-bygninger/find-dit-hus/sermersooq-kommune/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the early national museum opening in the Moravian mission and the move to the old trading warehouse.",
+            "id": "auth:gl-public:nuuk-b7-ny-herrnhut-mission-house:gl-herrnhut-museum-history.html",
+            "license": null,
+            "publisher": "Greenland National Museum and Archives",
+            "revision": "Institutional history of the Greenland museum Original SHA-256 02aa2318b07471e8be2831ca32f45ad22bdff1cd8cc8f49f6e28dc7f1a79d992.",
+            "title": "The History of NKA",
+            "uri": "https://en.nka.gl/about-nka/the-history-of-nka/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the eighteenth-century main building and its residential and religious roles.",
+            "id": "auth:gl-public:nuuk-b7-ny-herrnhut-mission-house:gl-herrnhut-city-atlas.pdf",
+            "license": null,
+            "publisher": "Kommuneqarfik Sermersooq",
+            "revision": "Built-environment atlas, Ny Herrnhut section, physical pages 20–21 Original SHA-256 4a8d4f83d5609704f7146836bf5429b9a94bc76a456593653ea645732bf667aa.",
+            "title": "Nuuk Byatlas: Ny Herrnhut",
+            "uri": "https://sermersooq2028.gl/media/2022/byatlas_dk_web.pdf#page=21"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Publishes the public office address at Noorlernut 53, 3900 Nuuk.",
+            "id": "auth:gl-public:nuuk-b7-ny-herrnhut-mission-house:gl-herrnhut-ombuds-current.html",
+            "license": null,
+            "publisher": "Ombudsman for Inatsisartut",
+            "revision": "Official current public address for the institution Original SHA-256 a6fc0c3c7290c945697d972923ae8c96b69d14076baca85de199dec32b88065a.",
+            "title": "Ombudsmanden for Inatsisartut",
+            "uri": "https://www.ombudsmand.gl/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The numbered building outline matches the official current address.",
+            "id": "auth:gl-public:nuuk-b7-ny-herrnhut-mission-house:gl-herrnhut-number53-osm-v3.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 256446169 v3 Original SHA-256 81761abbdbeaeae439aeb4e3f044281693617a781c731ac77b50a431ec9fc79d.",
+            "title": "Versioned footprint at Noorlernut house number 53",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/256446169/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The location of the named current office lies inside the officially identified address footprint.",
+            "id": "auth:gl-public:nuuk-b7-ny-herrnhut-mission-house:gl-herrnhut-number53-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 256446169 v3 Original SHA-256 1c66f18d7d050726f2e8b6b62f4811aa3a0b8c6afe9c5ff044bc0b16dacb477f.",
+            "title": "Complete footprint geometry at Noorlernut 53",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/256446169/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:gl-public:nuuk-b7-ny-herrnhut-mission-house:gl-herrnhut-ombuds-osm-v4.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 4986910626 v4 Original SHA-256 e25c252edfad81c7dd2dc06337d27b12dfa8293d92ec0bbceadacc454be2f3f7.",
+            "title": "Fixed named OSM record: Ombudsmanden Inatsisartut",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4986910626/4"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:gl-public:nuuk-b7-ny-herrnhut-mission-house:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/museet/bygningsfredning/fredede-bygninger/find-dit-hus/sermersooq-kommune/",
+        "title": "Ny Herrnhut Historic Mission House (B-7), Nuuk",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-herrnhut-nka-protected.html",
+          "sha256": "7f62ee8615884f123cd39656637bbe3f4adef5e439f2df0b6cdd7cb71e940f12",
+          "uri": "https://da.nka.gl/museet/bygningsfredning/fredede-bygninger/find-dit-hus/sermersooq-kommune/"
+        },
+        {
+          "filename": "gl-herrnhut-museum-history.html",
+          "sha256": "02aa2318b07471e8be2831ca32f45ad22bdff1cd8cc8f49f6e28dc7f1a79d992",
+          "uri": "https://en.nka.gl/about-nka/the-history-of-nka/"
+        },
+        {
+          "filename": "gl-herrnhut-city-atlas.pdf",
+          "sha256": "4a8d4f83d5609704f7146836bf5429b9a94bc76a456593653ea645732bf667aa",
+          "uri": "https://sermersooq2028.gl/media/2022/byatlas_dk_web.pdf#page=21"
+        },
+        {
+          "filename": "gl-herrnhut-ombuds-current.html",
+          "sha256": "a6fc0c3c7290c945697d972923ae8c96b69d14076baca85de199dec32b88065a",
+          "uri": "https://www.ombudsmand.gl/"
+        },
+        {
+          "filename": "gl-herrnhut-number53-osm-v3.xml",
+          "sha256": "81761abbdbeaeae439aeb4e3f044281693617a781c731ac77b50a431ec9fc79d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/256446169/3"
+        },
+        {
+          "filename": "gl-herrnhut-number53-osm-full.xml",
+          "sha256": "1c66f18d7d050726f2e8b6b62f4811aa3a0b8c6afe9c5ff044bc0b16dacb477f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/256446169/full"
+        },
+        {
+          "filename": "gl-herrnhut-ombuds-osm-v4.xml",
+          "sha256": "e25c252edfad81c7dd2dc06337d27b12dfa8293d92ec0bbceadacc454be2f3f7",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4986910626/4"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named node 2468339610 v3; The named coastal fort point is rounded to 0.001 degrees and represents the documented fort grounds.",
+        "point": [
+          -73.383,
+          19.8
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2468339610/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified Haiti ISPAN Bulletin 16 physical page 5 distinguishes Batterie de Vallière from the other coastal works, dates the surviving project document to 1773 and reports legal designation on 23 August 1995. Frozen named Fort Vallière ruins node 2468339610 v3 rounds consistently to the public locality. Existing aliases, attribution and points were checked.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "The named coastal fort point is rounded to 0.001 degrees and represents the documented fort grounds.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Institut de Sauvegarde du Patrimoine National, Haiti",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Haiti’s national heritage institute documents plans for Batterie de Vallière from 1773 and identifies its monumental stone gateway and coastal ramparts. Haiti designated it national heritage in 1995. The representative point identifies the former fort’s coastal site.",
+        "description_zh": "海地国家遗产保护机构记录了1773年瓦利埃尔炮台的工程图，以及遗存中的石砌门楼与海岸城墙。海地于1995年将其列为国家遗产。代表点标示炮台所在的海岸遗址。",
+        "details": "海地国家遗产保护机构记录了1773年瓦利埃尔炮台的工程图，以及遗存中的石砌门楼与海岸城墙。海地于1995年将其列为国家遗产。代表点标示炮台所在的海岸遗址。",
+        "geography": {
+          "authority_id": "supplement:auth:ht-public:mole-saint-nicolas-batterie-de-valliere",
+          "countries": [
+            "HT"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the national heritage designation, eighteenth-century plan and surviving coastal walls and entrance.",
+            "id": "auth:ht-public:mole-saint-nicolas-batterie-de-valliere:ht-valliere-ispan16-alt.pdf",
+            "license": null,
+            "publisher": "Institut de Sauvegarde du Patrimoine National, Haiti",
+            "revision": "Bulletin ISPAN 16, 1 September 2010, physical page 5 Original SHA-256 e22d724276fb6f4d045e45a9cc1655f23131537880abe3bef62ed685b573060f.",
+            "title": "Le Môle Saint-Nicolas, son patrimoine militaire: La Batterie de Vallière",
+            "uri": "https://static1.squarespace.com/static/53348503e4b09be6564e601a/t/5679bbada128e661e5c47e5c/1450818477864/BULLETIN%2BDE%2BL%27ISPAN%2BNo%2B16%2BWEB.pdf#page=5"
+          }
+        },
+        "id": "auth:ht-public:mole-saint-nicolas-batterie-de-valliere",
+        "location_precision": null,
+        "names": [
+          "Batterie de Vallière Historic Fort, Môle Saint-Nicolas",
+          "圣尼古拉角瓦利埃尔炮台遗址",
+          "Batterie de Vallière",
+          "Batterie de Vallières",
+          "Fort Vallière",
+          "Ruine Fort Valliere"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -73.383,
+          19.8
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the national heritage designation, eighteenth-century plan and surviving coastal walls and entrance.",
+            "id": "auth:ht-public:mole-saint-nicolas-batterie-de-valliere:ht-valliere-ispan16-alt.pdf",
+            "license": null,
+            "publisher": "Institut de Sauvegarde du Patrimoine National, Haiti",
+            "revision": "Bulletin ISPAN 16, 1 September 2010, physical page 5 Original SHA-256 e22d724276fb6f4d045e45a9cc1655f23131537880abe3bef62ed685b573060f.",
+            "title": "Le Môle Saint-Nicolas, son patrimoine militaire: La Batterie de Vallière",
+            "uri": "https://static1.squarespace.com/static/53348503e4b09be6564e601a/t/5679bbada128e661e5c47e5c/1450818477864/BULLETIN%2BDE%2BL%27ISPAN%2BNo%2B16%2BWEB.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:ht-public:mole-saint-nicolas-batterie-de-valliere:ht-valliere-osm-v3.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 2468339610 v3 Original SHA-256 ea10b76de9027c087ba6fae14714a985bb3cd37295e59639794d49ab8d93105d.",
+            "title": "Fixed named OSM record: Fort Vallière",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2468339610/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:ht-public:mole-saint-nicolas-batterie-de-valliere:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://static1.squarespace.com/static/53348503e4b09be6564e601a/t/5679bbada128e661e5c47e5c/1450818477864/BULLETIN%2BDE%2BL%27ISPAN%2BNo%2B16%2BWEB.pdf#page=5",
+        "title": "Batterie de Vallière Historic Fort, Môle Saint-Nicolas",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ht-valliere-ispan16-alt.pdf",
+          "sha256": "e22d724276fb6f4d045e45a9cc1655f23131537880abe3bef62ed685b573060f",
+          "uri": "https://static1.squarespace.com/static/53348503e4b09be6564e601a/t/5679bbada128e661e5c47e5c/1450818477864/BULLETIN%2BDE%2BL%27ISPAN%2BNo%2B16%2BWEB.pdf#page=5"
+        },
+        {
+          "filename": "ht-valliere-osm-v3.xml",
+          "sha256": "ea10b76de9027c087ba6fae14714a985bb3cd37295e59639794d49ab8d93105d",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2468339610/3"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named way 372242039 v1; A point rounded to 0.0001 degrees within the named historic mill locality in Anse La Raye. This geographic source does not date the current construction.",
+        "point": [
+          -61.0405,
+          13.9336
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/372242039/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The official Department of Finance identifies La Sikwi in Anse La Raye, and the tourism-board archive independently names Invergoil Estate and records the nineteenth-century sugar and molasses processing. The point falls within the fixed named building outline way 372242039 v1, while the site description links it to the former mill locality without assigning a fabric date to the present building. Checked sources, attribution and existing aliases and coordinates.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "A point rounded to 0.0001 degrees within the named historic mill locality in Anse La Raye. This geographic source does not date the current construction.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Department of Finance, Government of Saint Lucia",
+          "Saint Lucia Tourist Board, historical page archived by Cricinfo",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Saint Lucia’s Department of Finance identifies La Sikwi as a historic place in Anse La Raye. The tourism board’s historical account documents the nineteenth-century Invergoil Estate mill, where cane was processed for molasses and raw sugar. The point represents the named mill location.",
+        "description_zh": "圣卢西亚财政部门将拉西奎列为昂斯拉雷一处历史地点。旅游局的历史资料记载，19世纪的因弗戈伊尔庄园制糖厂曾加工甘蔗，生产糖蜜和原糖。代表点标示糖厂旧址。",
+        "details": "圣卢西亚财政部门将拉西奎列为昂斯拉雷一处历史地点。旅游局的历史资料记载，19世纪的因弗戈伊尔庄园制糖厂曾加工甘蔗，生产糖蜜和原糖。代表点标示糖厂旧址。",
+        "geography": {
+          "authority_id": "supplement:auth:lc-public:anse-la-raye-la-sikwi-historic-sugar-mill-site",
+          "countries": [
+            "LC"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies La Sikwi Sugar Mill as a historic place in the Anse La Raye district.",
+            "id": "auth:lc-public:anse-la-raye-la-sikwi-historic-sugar-mill-site:lc-la-sikwi-finance.html",
+            "license": null,
+            "publisher": "Department of Finance, Government of Saint Lucia",
+            "revision": "Saint Lucia government regional heritage overview Original SHA-256 32c8a10e9f210673c24ade6262e81fbaaf122418345352e8d67cb5d8b724b532.",
+            "title": "West-Central Quadrant, Anse La Raye",
+            "uri": "https://www.finance.gov.lc/programme_sections/view/12"
+          }
+        },
+        "id": "auth:lc-public:anse-la-raye-la-sikwi-historic-sugar-mill-site",
+        "location_precision": null,
+        "names": [
+          "La Sikwi Historic Sugar Mill Site, Anse La Raye",
+          "昂斯拉雷拉西奎历史糖厂旧址",
+          "La Sikwi Sugar Mill",
+          "La Sikwi Sugar Mill Plantation",
+          "Invergoil Estate Sugar Mill"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.0405,
+          13.9336
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies La Sikwi Sugar Mill as a historic place in the Anse La Raye district.",
+            "id": "auth:lc-public:anse-la-raye-la-sikwi-historic-sugar-mill-site:lc-la-sikwi-finance.html",
+            "license": null,
+            "publisher": "Department of Finance, Government of Saint Lucia",
+            "revision": "Saint Lucia government regional heritage overview Original SHA-256 32c8a10e9f210673c24ade6262e81fbaaf122418345352e8d67cb5d8b724b532.",
+            "title": "West-Central Quadrant, Anse La Raye",
+            "uri": "https://www.finance.gov.lc/programme_sections/view/12"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Locates the former mill at Invergoil Estate and describes production of molasses and raw sugar from 1860.",
+            "id": "auth:lc-public:anse-la-raye-la-sikwi-historic-sugar-mill-site:lc-la-sikwi-tourist-archive.html",
+            "license": null,
+            "publisher": "Saint Lucia Tourist Board, historical page archived by Cricinfo",
+            "revision": "Tourism-board historical account, public archive Original SHA-256 020baae55a223c9c2e99b89100fa4ad965bf01f5f594da2d9de771d2f2055eac.",
+            "title": "La Sikwi Sugar Mill, Saint Lucia Historical Attractions",
+            "uri": "https://i.imgci.com/stlucia/historical-attractions.html"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:lc-public:anse-la-raye-la-sikwi-historic-sugar-mill-site:lc-la-sikwi-osm-v1.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 372242039 v1 Original SHA-256 a59e994eb6d47095421034eafe7bb20012b8135d8fa63acd392bb885755c4aec.",
+            "title": "Fixed named OSM record: La Sikwi Sugar Mill Plantation",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/372242039/1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "A named industrial-building outline locates the present mill site at locality scale.",
+            "id": "auth:lc-public:anse-la-raye-la-sikwi-historic-sugar-mill-site:lc-la-sikwi-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 372242039 v1 Original SHA-256 e0e70220088fecee265d4924c88f1a087d2e59dd93753087acd3321833a13d4c.",
+            "title": "Complete OSM geometry: La Sikwi Sugar Mill Plantation",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/372242039/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:lc-public:anse-la-raye-la-sikwi-historic-sugar-mill-site:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.finance.gov.lc/programme_sections/view/12",
+        "title": "La Sikwi Historic Sugar Mill Site, Anse La Raye",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lc-la-sikwi-finance.html",
+          "sha256": "32c8a10e9f210673c24ade6262e81fbaaf122418345352e8d67cb5d8b724b532",
+          "uri": "https://www.finance.gov.lc/programme_sections/view/12"
+        },
+        {
+          "filename": "lc-la-sikwi-tourist-archive.html",
+          "sha256": "020baae55a223c9c2e99b89100fa4ad965bf01f5f594da2d9de771d2f2055eac",
+          "uri": "https://i.imgci.com/stlucia/historical-attractions.html"
+        },
+        {
+          "filename": "lc-la-sikwi-osm-v1.xml",
+          "sha256": "a59e994eb6d47095421034eafe7bb20012b8135d8fa63acd392bb885755c4aec",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/372242039/1"
+        },
+        {
+          "filename": "lc-la-sikwi-osm-full.xml",
+          "sha256": "e0e70220088fecee265d4924c88f1a087d2e59dd93753087acd3321833a13d4c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/372242039/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior of the locally mapped Catholic worship building associated with the photographed historic church. The representative point is published at 0.0005-degree locality precision.",
+        "point": [
+          -56.0435,
+          -25.0294
+        ],
+        "precision": 0.0005,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/256591396/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The National Secretariat's 2025 restoration announcement and the Caaguazú government visitor catalogue physical page 5 identify and picture the named adobe-and-wood Jesuit church in the town. The Paraguayan IPS document physical page 2 anchors the church by Avenida Sebastián La Rosa. The uniquely mapped Catholic worship building at the corresponding town centre supplies an interior point in fixed way 256591396 v1 at the stated coarse locality precision. It is distinct from similarly named churches in other Paraguayan towns. Existing aliases and points were checked.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "Interior of the locally mapped Catholic worship building associated with the photographed historic church. The representative point is published at 0.0005-degree locality precision.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Secretaría Nacional de Cultura, Paraguay",
+          "Gobierno Departamental del Caaguazú",
+          "Instituto de Previsión Social, Paraguay",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Paraguay’s National Secretariat of Culture identifies the surviving adobe-and-wood church as part of the Jesuit heritage of San Joaquín, in Caaguazú. It records completion of its restoration in 2025. The representative point marks the church location in town.",
+        "description_zh": "巴拉圭国家文化秘书处将卡瓜苏圣华金镇这座现存的土坯木构教堂列为耶稣会历史遗产，并记载修复工程于2025年完成。代表点标示镇内教堂的位置。",
+        "details": "巴拉圭国家文化秘书处将卡瓜苏圣华金镇这座现存的土坯木构教堂列为耶稣会历史遗产，并记载修复工程于2025年完成。代表点标示镇内教堂的位置。",
+        "geography": {
+          "authority_id": "supplement:auth:py-public:caaguazu-san-joaquin-santa-ana-historic-church",
+          "countries": [
+            "PY"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the restored Jesuit church standing in the town of San Joaquín, Caaguazú.",
+            "id": "auth:py-public:caaguazu-san-joaquin-santa-ana-historic-church:py-san-joaquin-culture-restoration.html",
+            "license": null,
+            "publisher": "Secretaría Nacional de Cultura, Paraguay",
+            "revision": "Official restoration report, March 2025 Original SHA-256 9d5216cb44e7891859e975bb8050e486d93c13635cd0d9be5cb2db2032f82ed7.",
+            "title": "Entrega del templo de San Joaquín y Santa Ana tras su restauración",
+            "uri": "https://cultura.gov.py/2025/03/entregan-llaves-del-templo-de-san-joaquin-y-santa-ana-tras-su-restauracion/"
+          }
+        },
+        "id": "auth:py-public:caaguazu-san-joaquin-santa-ana-historic-church",
+        "location_precision": null,
+        "names": [
+          "San Joaquín and Santa Ana Historic Church, Caaguazú",
+          "卡瓜苏圣华金与圣安娜历史教堂",
+          "Templo de San Joaquín y Santa Ana",
+          "Iglesia San Joaquín y Santa Ana",
+          "Iglesia de San Joaquín, Caaguazú"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -56.0435,
+          -25.0294
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the restored Jesuit church standing in the town of San Joaquín, Caaguazú.",
+            "id": "auth:py-public:caaguazu-san-joaquin-santa-ana-historic-church:py-san-joaquin-culture-restoration.html",
+            "license": null,
+            "publisher": "Secretaría Nacional de Cultura, Paraguay",
+            "revision": "Official restoration report, March 2025 Original SHA-256 9d5216cb44e7891859e975bb8050e486d93c13635cd0d9be5cb2db2032f82ed7.",
+            "title": "Entrega del templo de San Joaquín y Santa Ana tras su restauración",
+            "uri": "https://cultura.gov.py/2025/03/entregan-llaves-del-templo-de-san-joaquin-y-santa-ana-tras-su-restauracion/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies and illustrates the church by name and describes its traditional adobe and wood construction.",
+            "id": "auth:py-public:caaguazu-san-joaquin-santa-ana-historic-church:py-san-joaquin-official-tourism.pdf",
+            "license": null,
+            "publisher": "Gobierno Departamental del Caaguazú",
+            "revision": "Departmental visitor publication, physical page 5 Original SHA-256 97277de9a3a3b16e55e1ab177a9c074230a4abd1539729fdd57292b7081d0f67.",
+            "title": "Caaguazú histórico: Templo de San Joaquín y Santa Ana",
+            "uri": "https://www.gobernaciondelcaaguazu.gov.py/wp-content/uploads/2025/01/Catalogo-Verano-Caaguazu.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Uses the named San Joaquín church as a landmark on Avenida Sebastián la Rosa.",
+            "id": "auth:py-public:caaguazu-san-joaquin-santa-ana-historic-church:py-san-joaquin-ips-address.pdf",
+            "license": null,
+            "publisher": "Instituto de Previsión Social, Paraguay",
+            "revision": "Public service directory, physical page 2, station 120 Original SHA-256 c1cd86b7f6ff9953d2e4e304f18db99dcea3aef7f45760ea7b0836404c510aa6.",
+            "title": "IPS service points, San Joaquín",
+            "uri": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1604078485.pdf#page=2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the town’s mapped Catholic worship building by its function.",
+            "id": "auth:py-public:caaguazu-san-joaquin-santa-ana-historic-church:py-san-joaquin-church-v1.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 256591396 v1 Original SHA-256 6b7917011dc4a5410b301258303aca1a71b1527929b7ce434d136dc92fd1752d.",
+            "title": "Versioned Catholic church outline in San Joaquín",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/256591396/1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Allows a reproducible building-area representative point for the publicly documented local church.",
+            "id": "auth:py-public:caaguazu-san-joaquin-santa-ana-historic-church:py-san-joaquin-church-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 256591396 v1 Original SHA-256 d4fdbc63be74a7d565bb0ad06e3bbf4de964a6b1300422a2302d0b41b3d220e2.",
+            "title": "Complete Catholic church outline, San Joaquín",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/256591396/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines the Open Database Licence and contributor attribution for the open geometry.",
+            "id": "auth:py-public:caaguazu-san-joaquin-santa-ana-historic-church:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://cultura.gov.py/2025/03/entregan-llaves-del-templo-de-san-joaquin-y-santa-ana-tras-su-restauracion/",
+        "title": "San Joaquín and Santa Ana Historic Church, Caaguazú",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "py-san-joaquin-culture-restoration.html",
+          "sha256": "9d5216cb44e7891859e975bb8050e486d93c13635cd0d9be5cb2db2032f82ed7",
+          "uri": "https://cultura.gov.py/2025/03/entregan-llaves-del-templo-de-san-joaquin-y-santa-ana-tras-su-restauracion/"
+        },
+        {
+          "filename": "py-san-joaquin-official-tourism.pdf",
+          "sha256": "97277de9a3a3b16e55e1ab177a9c074230a4abd1539729fdd57292b7081d0f67",
+          "uri": "https://www.gobernaciondelcaaguazu.gov.py/wp-content/uploads/2025/01/Catalogo-Verano-Caaguazu.pdf#page=5"
+        },
+        {
+          "filename": "py-san-joaquin-ips-address.pdf",
+          "sha256": "c1cd86b7f6ff9953d2e4e304f18db99dcea3aef7f45760ea7b0836404c510aa6",
+          "uri": "https://portal.ips.gov.py/sistemas/ipsportal/archivos/archivos/1604078485.pdf#page=2"
+        },
+        {
+          "filename": "py-san-joaquin-church-v1.xml",
+          "sha256": "6b7917011dc4a5410b301258303aca1a71b1527929b7ce434d136dc92fd1752d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/256591396/1"
+        },
+        {
+          "filename": "py-san-joaquin-church-full.xml",
+          "sha256": "d4fdbc63be74a7d565bb0ad06e3bbf4de964a6b1300422a2302d0b41b3d220e2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/256591396/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Seven independently checked registered historic places including a public garden, a church associated with a historic school, a historic school and later nursing school, a protected house, a cultural saltworks landscape, a historic fortification and a restored mission church."
+}

@@ -1723,6 +1723,39 @@ LOW_COVERAGE_AMERICAS_ARCHAEOLOGICAL_AND_PUBLIC_HERITAGE = NamedPlaceCohort(
 )
 
 
+CHINA_REGISTERED_MAUSOLEUMS_AND_REGIONAL_SITES = NamedPlaceCohort(
+    "china-registered-mausoleums-and-regional-sites-v1",
+    "global-v25",
+    "china_registered_mausoleums_and_regional_sites",
+    "7d444bb44be28d5980759c46c3087752f6c403517b42dde2dbeccfea41e0c8f3",
+    "deadbeebd9be6ba7989ed221f3a604da87d15bc83dfb4db5d7f5bc5929f63213",
+)
+
+LOW_COVERAGE_ISLAND_AND_TOWN_HERITAGE = NamedPlaceCohort(
+    "low-coverage-island-and-town-heritage-v1",
+    "global-v25",
+    "low_coverage_island_and_town_heritage",
+    "1ccc25fe6b3e5bac58b51be49abd697ee6428c0b32048c6830ddc34a3759e10b",
+    "81309fc94f737ce034192f197de941f9c61e47f9a8c15785f4e4d4b29306bd7b",
+)
+
+LOW_COVERAGE_AFRICAN_SETTLEMENTS_AND_MONUMENTS = NamedPlaceCohort(
+    "low-coverage-african-settlements-and-monuments-v1",
+    "global-v25",
+    "low_coverage_african_settlements_and_monuments",
+    "217d319b7f0a909247e7fd17b8946b8e2e38dcc99ce5f34559a5b7528702e32f",
+    "6346c6129efaef4ba053df681c79323486c2eada03b0f03ed5cb591267c905bc",
+)
+
+LOW_COVERAGE_AFRICAN_AND_CARIBBEAN_LANDSCAPES = NamedPlaceCohort(
+    "low-coverage-african-and-caribbean-landscapes-v1",
+    "global-v25",
+    "low_coverage_african_and_caribbean_landscapes",
+    "5715f3c7956f896b1ff0082c05d34fd5dd125abbd4981a67174363a9faa1b1f7",
+    "82ef8b314edb2699911e9508a85e63548b9dec209f5d7a7f45b4a9c65cc57a7e",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -1899,6 +1932,10 @@ POINT_COHORTS = (
     LOW_COVERAGE_ISLAND_PUBLIC_HISTORY_AND_ARCHAEOLOGY,
     LOW_COVERAGE_AFRICAN_LEVANTINE_AND_URBAN_HERITAGE,
     LOW_COVERAGE_AMERICAS_ARCHAEOLOGICAL_AND_PUBLIC_HERITAGE,
+    CHINA_REGISTERED_MAUSOLEUMS_AND_REGIONAL_SITES,
+    LOW_COVERAGE_ISLAND_AND_TOWN_HERITAGE,
+    LOW_COVERAGE_AFRICAN_SETTLEMENTS_AND_MONUMENTS,
+    LOW_COVERAGE_AFRICAN_AND_CARIBBEAN_LANDSCAPES,
 )
 
 
