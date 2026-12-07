@@ -1823,6 +1823,31 @@ LOW_COVERAGE_AFRICAN_AND_ISLAND_HERITAGE = NamedPlaceCohort(
 )
 
 
+CHINA_YUNNAN_REGIONAL_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "china-yunnan-regional-registered-heritage-v1",
+    "global-v25",
+    "china_yunnan_regional_registered_heritage",
+    "b9680f2ac52320aa95e74365e8f51e23df2e3fc74c78af6a68aa2dcc4c2be5f6",
+    "4400d87f4f26d946ece8d42e8ac3e2a5770feade45d34684cd09caaa7ba30aec",
+)
+
+LOW_COVERAGE_PARISHES_AND_HERITAGE_SITES = NamedPlaceCohort(
+    "low-coverage-parishes-and-heritage-sites-v1",
+    "global-v25",
+    "low_coverage_parishes_and_heritage_sites",
+    "c945cfaf5b9112834cc14bf8afcc75df983cd1c2b5698d7e9368c31927c69773",
+    "4c6ea87b81599983b2270c7a170c1f8cd9ad988fda654669ade543d39f4e888b",
+)
+
+LOW_COVERAGE_ISLAND_HISTORICAL_LOCALITIES = NamedPlaceCohort(
+    "low-coverage-island-historical-localities-v1",
+    "global-v25",
+    "low_coverage_island_historical_localities",
+    "692f1357fb06f9d6f17fc7bf1163689438188028cd04a584b9921bace5efee94",
+    "b337552e61027ebc175babc8533b017fbac98bfab3e58ffa7804404a9443a1c0",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2011,6 +2036,9 @@ POINT_COHORTS = (
     LOW_COVERAGE_SAHEL_NILE_AND_PACIFIC_HERITAGE,
     CHINA_NINGXIA_HAINAN_FUJIAN_JIANGXI_HERITAGE,
     LOW_COVERAGE_AFRICAN_AND_ISLAND_HERITAGE,
+    CHINA_YUNNAN_REGIONAL_REGISTERED_HERITAGE,
+    LOW_COVERAGE_PARISHES_AND_HERITAGE_SITES,
+    LOW_COVERAGE_ISLAND_HISTORICAL_LOCALITIES,
 )
 
 
