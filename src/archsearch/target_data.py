@@ -1556,6 +1556,31 @@ SPARSE_CULTURAL_SITES_ARCTIC_AND_REGIONAL = NamedPlaceCohort(
 )
 
 
+MACAO_IMMOVABLE_HERITAGE_SECOND_INTAKE = NamedPlaceCohort(
+    "macao-immovable-heritage-second-intake-v1",
+    "global-v25",
+    "macao_immovable_heritage_second_intake",
+    "20c23f6c9c5ac137b79367dbd74c4094c987112bdcfca0727224b9faa925d272",
+    "72c7fb565037604c004a89ee5fdc439b0c54dc92e3d5251e3446c8f0c4e41a4c",
+)
+
+PRIORITY_ISLAND_HISTORIC_SITES = NamedPlaceCohort(
+    "priority-island-historic-sites-v1",
+    "global-v25",
+    "priority_island_historic_sites",
+    "19756bf206027793d40aa40c8ca21a4d89655649230e2dec1bd2b89c11213852",
+    "ee861770855dace9e3471c37ceb87676830743207a848fa1a18443f402f9bf48",
+)
+
+SPARSE_HISTORIC_MONUMENTS_AND_CULTURAL_SITES = NamedPlaceCohort(
+    "sparse-historic-monuments-and-cultural-sites-v1",
+    "global-v25",
+    "sparse_historic_monuments_and_cultural_sites",
+    "e04ae74350aa2e226923fa9d777a1e9ff55bcecd40066efc0a281109c055dba3",
+    "9d1acd3b91525ec11591afb8ea1b7477992c6289d9eedbff5e11fd9f644c4cad",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -1712,6 +1737,9 @@ POINT_COHORTS = (
     CHINA_PUBLIC_ARCHAEOLOGY_NORTHWEST_AND_OTHER_REGIONS,
     TAIWAN_LOCAL_MONUMENTS_SECOND_INTAKE,
     SPARSE_CULTURAL_SITES_ARCTIC_AND_REGIONAL,
+    MACAO_IMMOVABLE_HERITAGE_SECOND_INTAKE,
+    PRIORITY_ISLAND_HISTORIC_SITES,
+    SPARSE_HISTORIC_MONUMENTS_AND_CULTURAL_SITES,
 )
 
 
