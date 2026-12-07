@@ -1,0 +1,1366 @@
+{
+  "base_count": 7210,
+  "base_ids_sha256": "0aa1fc429556c9d2911dabe2c5978b74204bd0902258677733ae9971620613ad",
+  "base_sites_sha256": "91776c1ec218518cf44d1ea8e449d75b9993986f96cf2f9f713e5de5152c5dad",
+  "cohort_version": "low-coverage-island-public-history-and-archaeology-v1",
+  "corpus_version": "global-v25",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named node 961550090 v7; Rounded to 0.001 degrees at the named ancient city. The field station and modern locality are separate map objects.",
+        "point": [
+          -89.051,
+          17.835
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/961550090/7",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the Rio Bravo management plan physical page 61 distinguishes the archaeological site and its own visitation from the eco-lodge. The Cambridge field article and figure 1 document the named monumental city on the limestone ridge. Fixed OSM node 961550090 v7 matches the named site, with the retained 0.001-degree rounded point; the supplied candidate correctly omits the distant GeoNames reference. Checked source hashes, attribution, active aliases and nearby locations.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded to 0.001 degrees at the named ancient city. The field station and modern locality are separate map objects.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Programme for Belize",
+          "Boston University, La Milpa Archaeological Project",
+          "Christophe Helmke, Norman Hammond, Fred Valdez Jr. and Thomas Guderjan / Ancient Mesoamerica",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Programme for Belize identifies La Milpa as a major ancient Maya site within the Rio Bravo Conservation and Management Area. The archaeological project documents a city with monumental plazas on a limestone ridge. The representative point shows the ancient site area.",
+        "description_zh": "伯利兹保护机构将拉米尔帕列为里奥布拉沃保护管理区的一处大型玛雅遗址。考古调查在石灰岩山脊上记录了古城和大型广场。代表点标示古城遗址所在区域。",
+        "details": "伯利兹保护机构将拉米尔帕列为里奥布拉沃保护管理区的一处大型玛雅遗址。考古调查在石灰岩山脊上记录了古城和大型广场。代表点标示古城遗址所在区域。",
+        "geography": {
+          "authority_id": "supplement:auth:bz-public:la-milpa-maya-archaeological-site",
+          "countries": [
+            "BZ"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the named Maya archaeological site and distinguishes it from the conservation area eco-lodge.",
+            "id": "auth:bz-public:la-milpa-maya-archaeological-site:bz-la-milpa-rbcma-management.pdf",
+            "license": null,
+            "publisher": "Programme for Belize",
+            "revision": "Final draft, physical page 61, section 2.6.3 Original SHA-256 c9c496637cfc499fed8c1642089d667a0ad10d35b2793b0eab4093918abb4a1c.",
+            "title": "Rio Bravo Conservation and Management Area Management Plan",
+            "uri": "https://pfbelize.org/wp-content/uploads/2024/09/PFB-RBCMA-Management-Plan.pdf#page=61"
+          }
+        },
+        "id": "auth:bz-public:la-milpa-maya-archaeological-site",
+        "location_precision": null,
+        "names": [
+          "La Milpa Maya Archaeological Site",
+          "拉米尔帕玛雅古城遗址",
+          "La Milpa",
+          "La Milpa ancient Maya city",
+          "La Milpa Archaeological Project"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -89.051,
+          17.835
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the named Maya archaeological site and distinguishes it from the conservation area eco-lodge.",
+            "id": "auth:bz-public:la-milpa-maya-archaeological-site:bz-la-milpa-rbcma-management.pdf",
+            "license": null,
+            "publisher": "Programme for Belize",
+            "revision": "Final draft, physical page 61, section 2.6.3 Original SHA-256 c9c496637cfc499fed8c1642089d667a0ad10d35b2793b0eab4093918abb4a1c.",
+            "title": "Rio Bravo Conservation and Management Area Management Plan",
+            "uri": "https://pfbelize.org/wp-content/uploads/2024/09/PFB-RBCMA-Management-Plan.pdf#page=61"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes the major pre-Columbian Maya urban settlement and archaeological investigations.",
+            "id": "auth:bz-public:la-milpa-maya-archaeological-site:bz-la-milpa-boston-university.html",
+            "license": null,
+            "publisher": "Boston University, La Milpa Archaeological Project",
+            "revision": "Project overview in the SAA 1999 archive Original SHA-256 0ecdfcc1227c8e5f8a284b714398f18ddd9fa407335a8829806a49d9eec1f614.",
+            "title": "La Milpa Archaeological Project: Site Overview",
+            "uri": "https://www.bu.edu/lamilpa/LM_saa99/LaMilpa.html"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies La Milpa in the Rio Bravo landscape and documents its limestone-ridge monumental core.",
+            "id": "auth:bz-public:la-milpa-maya-archaeological-site:bz-la-milpa-archaeology-cambridge.pdf",
+            "license": "CC BY-NC-ND 4.0, linked article only",
+            "publisher": "Christophe Helmke, Norman Hammond, Fred Valdez Jr. and Thomas Guderjan / Ancient Mesoamerica",
+            "revision": "2024, DOI 10.1017/S0956536124000130, Figure 1, physical page 2 Original SHA-256 9b3990ec98a03f1959d4b5cbaa0964fde5ce4d8c4aa20a4b0f00118862d8dc51.",
+            "title": "The carved monuments of La Milpa, Belize",
+            "uri": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D657B7B244F2D6DC31D6919A64EAD6B/S0956536124000130a.pdf/carved_monuments_of_la_milpa_belize_results_of_photogrammetric_and_epigraphic_documentation.pdf#page=2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:bz-public:la-milpa-maya-archaeological-site:bz-la-milpa-osm-v7.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 961550090 v7 Original SHA-256 7d6b4ee6eeae65586dca10ba9864090dcb5397c8b05772b011fdd31e15871399.",
+            "title": "Fixed named OSM record: La Milpa",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/961550090/7"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:bz-public:la-milpa-maya-archaeological-site:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://pfbelize.org/wp-content/uploads/2024/09/PFB-RBCMA-Management-Plan.pdf#page=61",
+        "title": "La Milpa Maya Archaeological Site",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bz-la-milpa-rbcma-management.pdf",
+          "sha256": "c9c496637cfc499fed8c1642089d667a0ad10d35b2793b0eab4093918abb4a1c",
+          "uri": "https://pfbelize.org/wp-content/uploads/2024/09/PFB-RBCMA-Management-Plan.pdf#page=61"
+        },
+        {
+          "filename": "bz-la-milpa-boston-university.html",
+          "sha256": "0ecdfcc1227c8e5f8a284b714398f18ddd9fa407335a8829806a49d9eec1f614",
+          "uri": "https://www.bu.edu/lamilpa/LM_saa99/LaMilpa.html"
+        },
+        {
+          "filename": "bz-la-milpa-archaeology-cambridge.pdf",
+          "sha256": "9b3990ec98a03f1959d4b5cbaa0964fde5ce4d8c4aa20a4b0f00118862d8dc51",
+          "uri": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/4D657B7B244F2D6DC31D6919A64EAD6B/S0956536124000130a.pdf/carved_monuments_of_la_milpa_belize_results_of_photogrammetric_and_epigraphic_documentation.pdf#page=2"
+        },
+        {
+          "filename": "bz-la-milpa-osm-v7.xml",
+          "sha256": "7d6b4ee6eeae65586dca10ba9864090dcb5397c8b05772b011fdd31e15871399",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/961550090/7"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named node 11159744805 v3; Rounded to 0.001 degrees from the named public locality in the valley. It identifies the archaeological area as a group.",
+        "point": [
+          -61.643,
+          12.194
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/11159744805/3",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The community heritage organisation and field assessment identify Mount Rich within the inland ravine. The heritage itinerary names Montreuil separately and CDB physical page 150 places the interpretation centre away from the petroglyph locality. Fixed OSM node 11159744805 v3 matches the named group, rounded to 0.001 degree. Checked source hashes, attribution, active aliases and nearby locations.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "Rounded to 0.001 degrees from the named public locality in the valley. It identifies the archaeological area as a group.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Mt. Rich Youth Cultural and Environmental Development Organisation (MYCEDO)",
+          "MYCEDO with Grenada Ministry of Tourism support",
+          "Caribbean Development Bank / Mott MacDonald and Ecoengineering",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Mount Rich community heritage programme interprets Indigenous petroglyphs in an inland ravine of Saint Patrick Parish. Its public map and a regional assessment distinguish the rock-art locality from the Montreuil settlement evidence nearby. The map point represents the broader locality.",
+        "description_zh": "芒特里奇社区的遗产项目介绍圣帕特里克区内陆峡谷中留存的原住民岩刻。社区导览图和区域评估区分了岩刻地与附近蒙特勒伊的古聚落遗迹。代表点标示岩刻地所在区域。",
+        "details": "芒特里奇社区的遗产项目介绍圣帕特里克区内陆峡谷中留存的原住民岩刻。社区导览图和区域评估区分了岩刻地与附近蒙特勒伊的古聚落遗迹。代表点标示岩刻地所在区域。",
+        "geography": {
+          "authority_id": "supplement:auth:gd-public:mount-rich-petroglyph-heritage-locality",
+          "countries": [
+            "GD"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the Indigenous rock carvings and their public interpretation with community guides.",
+            "id": "auth:gd-public:mount-rich-petroglyph-heritage-locality:gd-mount-rich-myc-public.html",
+            "license": null,
+            "publisher": "Mt. Rich Youth Cultural and Environmental Development Organisation (MYCEDO)",
+            "revision": "Public community heritage programme Original SHA-256 a073af1a42c7a522455d695de92153c65326377e43a51a2d2d229a36194db30d.",
+            "title": "Mount Rich Carib Stone Interpretation Center",
+            "uri": "https://www.mycedo.org/"
+          }
+        },
+        "id": "auth:gd-public:mount-rich-petroglyph-heritage-locality",
+        "location_precision": null,
+        "names": [
+          "Mount Rich Petroglyph Heritage Locality",
+          "芒特里奇岩刻遗产地",
+          "Mt. Rich Petroglyphs",
+          "Carib Stone, Mount Rich",
+          "Mount Rich Carib Stone heritage locality",
+          "Q48814372"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.643,
+          12.194
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the Indigenous rock carvings and their public interpretation with community guides.",
+            "id": "auth:gd-public:mount-rich-petroglyph-heritage-locality:gd-mount-rich-myc-public.html",
+            "license": null,
+            "publisher": "Mt. Rich Youth Cultural and Environmental Development Organisation (MYCEDO)",
+            "revision": "Public community heritage programme Original SHA-256 a073af1a42c7a522455d695de92153c65326377e43a51a2d2d229a36194db30d.",
+            "title": "Mount Rich Carib Stone Interpretation Center",
+            "uri": "https://www.mycedo.org/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Separately identifies the Mount Rich petroglyph group and the Montreuil Amerindian site.",
+            "id": "auth:gd-public:mount-rich-petroglyph-heritage-locality:gd-mount-rich-myc-brochure.pdf",
+            "license": null,
+            "publisher": "MYCEDO with Grenada Ministry of Tourism support",
+            "revision": "Public map and interpretation leaflet, physical page 1 Original SHA-256 fcb466abd90e960e283dda7d253c1c63b2d4bfde75f0c032f3f2a12ce6b82fb0.",
+            "title": "The Mt. Rich and Montreuil Carib Stone and Village Tour",
+            "uri": "https://www.mycedo.org/MYCEDO%20Brochure.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Reports the inland Mount Rich petroglyph locality separate from the interpretation centre and coastal carvings.",
+            "id": "auth:gd-public:mount-rich-petroglyph-heritage-locality:gd-mount-rich-caribank-esia.pdf",
+            "license": null,
+            "publisher": "Caribbean Development Bank / Mott MacDonald and Ecoengineering",
+            "revision": "September 2023, Volume II, physical page 150 Original SHA-256 911669f10eefdc7e3d03f8974f96bde013e66a0d1aded764b6d0929d9905bf2e.",
+            "title": "Geothermal Energy Development Project, Cultural Heritage and Archaeology",
+            "uri": "https://www.caribank.org/sites/default/files/2023-09/Volume%20II%20-%20Environmental%20%26%20Social%20Impact%20Assessment%20ESIA.pdf#page=150"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:gd-public:mount-rich-petroglyph-heritage-locality:gd-mount-rich-osm-v3.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 11159744805 v3 Original SHA-256 111f4c740c7c089cd7016f43c9be3eabd77ec917ada469ed66ad8482a5e39d9d.",
+            "title": "Fixed named OSM record: Mt. Rich Petroglyphs",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/11159744805/3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:gd-public:mount-rich-petroglyph-heritage-locality:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.mycedo.org/",
+        "title": "Mount Rich Petroglyph Heritage Locality",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gd-mount-rich-myc-public.html",
+          "sha256": "a073af1a42c7a522455d695de92153c65326377e43a51a2d2d229a36194db30d",
+          "uri": "https://www.mycedo.org/"
+        },
+        {
+          "filename": "gd-mount-rich-myc-brochure.pdf",
+          "sha256": "fcb466abd90e960e283dda7d253c1c63b2d4bfde75f0c032f3f2a12ce6b82fb0",
+          "uri": "https://www.mycedo.org/MYCEDO%20Brochure.pdf#page=1"
+        },
+        {
+          "filename": "gd-mount-rich-caribank-esia.pdf",
+          "sha256": "911669f10eefdc7e3d03f8974f96bde013e66a0d1aded764b6d0929d9905bf2e",
+          "uri": "https://www.caribank.org/sites/default/files/2023-09/Volume%20II%20-%20Environmental%20%26%20Social%20Impact%20Assessment%20ESIA.pdf#page=150"
+        },
+        {
+          "filename": "gd-mount-rich-osm-v3.xml",
+          "sha256": "111f4c740c7c089cd7016f43c9be3eabd77ec917ada469ed66ad8482a5e39d9d",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/11159744805/3"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named node 9156109612 v1; A named archaeological place on motu Oavarei, rounded to 0.001 degrees at public locality scale.",
+        "point": [
+          -150.982,
+          -16.698
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/9156109612/1",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the Department of Culture and Heritage conservation notice and examined physical page 46 of the Huahine planning diagnosis. The text and photograph identify Manunu on the motu independently of the neighbouring settlements and fare pote. Verified the named archaeology node 9156109612 v1 and recalculated its 0.001-degree rounded reference. Checked source hashes, attribution, aliases and existing points within 100 metres.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "A named archaeological place on motu Oavarei, rounded to 0.001 degrees at public locality scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Direction de la culture et du patrimoine, French Polynesia",
+          "Commune de Huahine / French Polynesian planning service",
+          "Tahiti Tourisme",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "French Polynesia’s Department of Culture and Heritage documents Marae Manunu as a coastal ceremonial site of the Huahine Nui community. Its stepped stone platform was restored in 2022. The representative point is an approximate reference for the monument’s locality.",
+        "description_zh": "法属波利尼西亚文化遗产部门记载，马努努是胡阿希内努伊社区的海岸礼仪场，其阶梯式石台于2022年修复。代表点标示这处遗址所在区域。",
+        "details": "法属波利尼西亚文化遗产部门记载，马努努是胡阿希内努伊社区的海岸礼仪场，其阶梯式石台于2022年修复。代表点标示这处遗址所在区域。",
+        "geography": {
+          "authority_id": "supplement:auth:pf-public:maeva-marae-manunu-ceremonial-site",
+          "countries": [
+            "PF"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the coastal ceremonial platform at Maeva and its conservation in 2022.",
+            "id": "auth:pf-public:maeva-marae-manunu-ceremonial-site:pf-manunu-heritage-restoration.html",
+            "license": null,
+            "publisher": "Direction de la culture et du patrimoine, French Polynesia",
+            "revision": "Hiroʻa 184, April 2023; public restoration report Original SHA-256 7a2dedb64953c7f6fa1e61d0563d3f8e89b7d5ac5b187bfb78a8d79a9183d3b2.",
+            "title": "À Huahine: restauration du marae Manunu",
+            "uri": "https://www.service-public.pf/dcp/2023/05/16/a-huahine-restauration-du-marae-manunu/"
+          }
+        },
+        "id": "auth:pf-public:maeva-marae-manunu-ceremonial-site",
+        "location_precision": null,
+        "names": [
+          "Marae Manunu Ceremonial Site, Huahine",
+          "胡阿希内岛马努努古礼仪场",
+          "Marae Manunu",
+          "Manunu of Maeva",
+          "Marae Manunu de Maeva",
+          "ScH-2-18"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -150.982,
+          -16.698
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the coastal ceremonial platform at Maeva and its conservation in 2022.",
+            "id": "auth:pf-public:maeva-marae-manunu-ceremonial-site:pf-manunu-heritage-restoration.html",
+            "license": null,
+            "publisher": "Direction de la culture et du patrimoine, French Polynesia",
+            "revision": "Hiroʻa 184, April 2023; public restoration report Original SHA-256 7a2dedb64953c7f6fa1e61d0563d3f8e89b7d5ac5b187bfb78a8d79a9183d3b2.",
+            "title": "À Huahine: restauration du marae Manunu",
+            "uri": "https://www.service-public.pf/dcp/2023/05/16/a-huahine-restauration-du-marae-manunu/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Marae Manunu on motu Oavarei separately from the Maeva lake shore houses and fish grounds.",
+            "id": "auth:pf-public:maeva-marae-manunu-ceremonial-site:pf-manunu-huahine-planning.pdf",
+            "license": null,
+            "publisher": "Commune de Huahine / French Polynesian planning service",
+            "revision": "Municipal planning diagnosis, physical page 46 Original SHA-256 d1af10c61f2318c1b639d0aa98178d4ac669a561b192ca73e838bd89ced76946.",
+            "title": "Diagnostic environnemental de Huahine",
+            "uri": "https://www.ville-huahine.pf/wp-content/uploads/2018/02/Diagnostic-environnemental-huahine.pdf#page=46"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Lists Marae Manunu as a visitable heritage place separate from the Maeva visitor museum.",
+            "id": "auth:pf-public:maeva-marae-manunu-ceremonial-site:pf-manunu-public-tourism.html",
+            "license": null,
+            "publisher": "Tahiti Tourisme",
+            "revision": "Official named public heritage entry Original SHA-256 bed76a9f415ef226dfe47f276e24527fc493a79d7a8652eb2229ca963a134af8.",
+            "title": "Escape to Huahine",
+            "uri": "https://tahititourisme.pf/en-pf/islands-and-archipelagos/the-society-islands/huahine/escape-to-huahine/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:pf-public:maeva-marae-manunu-ceremonial-site:pf-manunu-osm-fixed.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 9156109612 v1 Original SHA-256 54e06445c46ff523049715c7c7be5e10ced1c68f2b0c7eb22b09c5faf9be3798.",
+            "title": "Fixed named OSM record: Marae Manunu",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/9156109612/1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:pf-public:maeva-marae-manunu-ceremonial-site:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.service-public.pf/dcp/2023/05/16/a-huahine-restauration-du-marae-manunu/",
+        "title": "Marae Manunu Ceremonial Site, Huahine",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pf-manunu-heritage-restoration.html",
+          "sha256": "7a2dedb64953c7f6fa1e61d0563d3f8e89b7d5ac5b187bfb78a8d79a9183d3b2",
+          "uri": "https://www.service-public.pf/dcp/2023/05/16/a-huahine-restauration-du-marae-manunu/"
+        },
+        {
+          "filename": "pf-manunu-huahine-planning.pdf",
+          "sha256": "d1af10c61f2318c1b639d0aa98178d4ac669a561b192ca73e838bd89ced76946",
+          "uri": "https://www.ville-huahine.pf/wp-content/uploads/2018/02/Diagnostic-environnemental-huahine.pdf#page=46"
+        },
+        {
+          "filename": "pf-manunu-public-tourism.html",
+          "sha256": "bed76a9f415ef226dfe47f276e24527fc493a79d7a8652eb2229ca963a134af8",
+          "uri": "https://tahititourisme.pf/en-pf/islands-and-archipelagos/the-society-islands/huahine/escape-to-huahine/"
+        },
+        {
+          "filename": "pf-manunu-osm-fixed.xml",
+          "sha256": "54e06445c46ff523049715c7c7be5e10ced1c68f2b0c7eb22b09c5faf9be3798",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/9156109612/1"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The camera position of a named public exterior photograph provides a low-precision reference for the meeting-house area, separate from the museum research library.",
+        "point": [
+          134.4757,
+          7.3377
+        ],
+        "precision": 0.0005,
+        "rank": null,
+        "source_uri": "https://commons.wikimedia.org/wiki/File:Bai_er_a_Ngesechel_a_Cherechar_in_Belau_National_Museum,_Koror,_Palau_(9720085543).jpg",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The Ethnologisches Museum account identifies a 1991 meeting house reconstruction on the Belau National Museum grounds. Matt Kieffer’s licensed Commons metadata for exterior and separately published interior views agrees on camera coordinates; the rounded locality clearly describes the photo reference instead of asserting a building footprint. Verified licence and identity metadata and distinguished the museum research library at 148 metres in the active corpus.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "The camera position of a named public exterior photograph provides a low-precision reference for the meeting-house area, separate from the museum research library.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ethnologisches Museum, Staatliche Museen zu Berlin",
+          "Belau National Museum",
+          "Matt Kieffer / Wikimedia Commons"
+        ],
+        "description": "The Ethnologisches Museum in Berlin documents a traditional Palauan meeting house rebuilt in 1991 on the grounds of the Belau National Museum in Koror. Name and location are cross-referenced against a licensed photographic record. The map point represents its area on the museum grounds.",
+        "description_zh": "柏林民族学博物馆记载，科罗尔贝劳国家博物馆院内的这座帕劳传统议事堂于1991年重建。具名照片为其位置提供了独立参照。代表点标示议事堂所在的院区位置。",
+        "details": "柏林民族学博物馆记载，科罗尔贝劳国家博物馆院内的这座帕劳传统议事堂于1991年重建。具名照片为其位置提供了独立参照。代表点标示议事堂所在的院区位置。",
+        "geography": {
+          "authority_id": "supplement:auth:pw-public:koror-belau-museum-traditional-bai",
+          "countries": [
+            "PW"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies a 1991 reconstruction standing on the Belau National Museum grounds in Koror.",
+            "id": "auth:pw-public:koror-belau-museum-traditional-bai:pw-bai-koror-humboldt.html",
+            "license": null,
+            "publisher": "Ethnologisches Museum, Staatliche Museen zu Berlin",
+            "revision": "Official institutional account, 4 August 2022 Original SHA-256 a816aea1647b41185b79d2e555aab27350e148c24d6bcb4fb9cfbd8be9d34d55.",
+            "title": "Reroofing the Meeting House and Assembling a Double-Hulled Canoe",
+            "uri": "https://www.smb.museum/en/whats-new/detail/humboldt-forum-reroofing-the-meeting-house-and-assembling-a-double-hulled-canoe/"
+          }
+        },
+        "id": "auth:pw-public:koror-belau-museum-traditional-bai",
+        "location_precision": null,
+        "names": [
+          "Bai er a Ngesechel a Cherechar, Koror",
+          "科罗尔贝劳国家博物馆传统议事堂",
+          "Bai ra Ngesechel ar Cherchar",
+          "Museum Bai of Koror",
+          "Belau National Museum Bai",
+          "Bai er a Ngesech el a Cherechar"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          134.4757,
+          7.3377
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies a 1991 reconstruction standing on the Belau National Museum grounds in Koror.",
+            "id": "auth:pw-public:koror-belau-museum-traditional-bai:pw-bai-koror-humboldt.html",
+            "license": null,
+            "publisher": "Ethnologisches Museum, Staatliche Museen zu Berlin",
+            "revision": "Official institutional account, 4 August 2022 Original SHA-256 a816aea1647b41185b79d2e555aab27350e148c24d6bcb4fb9cfbd8be9d34d55.",
+            "title": "Reroofing the Meeting House and Assembling a Double-Hulled Canoe",
+            "uri": "https://www.smb.museum/en/whats-new/detail/humboldt-forum-reroofing-the-meeting-house-and-assembling-a-double-hulled-canoe/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the public national museum location in Ngerbeched, Koror.",
+            "id": "auth:pw-public:koror-belau-museum-traditional-bai:pw-bai-koror-cultural-museum.html",
+            "license": null,
+            "publisher": "Belau National Museum",
+            "revision": "Official public location record, Ngerbeched Hamlet Original SHA-256 3f238693756a1f0d20641b51aa4dc4d1ed1410eeee5d06359876c4d441c02ac5.",
+            "title": "Belau National Museum General Information",
+            "uri": "https://palaunationalmuseum.pw/general-information/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the named structure on the museum grounds and provides camera-location metadata for an exterior view.",
+            "id": "auth:pw-public:koror-belau-museum-traditional-bai:pw-bai-koror-commons-photo.html",
+            "license": "CC BY-SA 2.0, photograph and credited metadata",
+            "publisher": "Matt Kieffer / Wikimedia Commons",
+            "revision": "Photographic documentation from 5 September 2013; original Flickr 9720085543 Original SHA-256 3a92fa6b3fb361d4ce543347dee6c41dcd69522821186a26859825614bbc4eac.",
+            "title": "Bai er a Ngesechel a Cherechar in Belau National Museum, Koror",
+            "uri": "https://commons.wikimedia.org/wiki/File:Bai_er_a_Ngesechel_a_Cherechar_in_Belau_National_Museum,_Koror,_Palau_(9720085543).jpg"
+          }
+        ],
+        "source_uri": "https://www.smb.museum/en/whats-new/detail/humboldt-forum-reroofing-the-meeting-house-and-assembling-a-double-hulled-canoe/",
+        "title": "Bai er a Ngesechel a Cherechar, Koror",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pw-bai-koror-humboldt.html",
+          "sha256": "a816aea1647b41185b79d2e555aab27350e148c24d6bcb4fb9cfbd8be9d34d55",
+          "uri": "https://www.smb.museum/en/whats-new/detail/humboldt-forum-reroofing-the-meeting-house-and-assembling-a-double-hulled-canoe/"
+        },
+        {
+          "filename": "pw-bai-koror-cultural-museum.html",
+          "sha256": "3f238693756a1f0d20641b51aa4dc4d1ed1410eeee5d06359876c4d441c02ac5",
+          "uri": "https://palaunationalmuseum.pw/general-information/"
+        },
+        {
+          "filename": "pw-bai-koror-commons-photo.html",
+          "sha256": "3a92fa6b3fb361d4ce543347dee6c41dcd69522821186a26859825614bbc4eac",
+          "uri": "https://commons.wikimedia.org/wiki/File:Bai_er_a_Ngesechel_a_Cherechar_in_Belau_National_Museum,_Koror,_Palau_(9720085543).jpg"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named way 205621666 v15; Named aerodrome geometry at locality scale, representing the historic airfield site in general. The published point carries 0.001-degree spatial resolution.",
+        "point": [
+          160.05,
+          -9.429
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/205621666/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "World Bank physical page 27 identifies the present public civil airport as the former Henderson Field and establishes wartime origin. The ANU history distinguishes Henderson and Kukum. Verified the rounded point lies within the named, fixed v15 civil aerodrome way 205621666, used only as a locality reference for the historic site. Checked source hashes, attribution, aliases and existing points within 100 metres.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "Named aerodrome geometry at locality scale, representing the historic airfield site in general. The published point carries 0.001-degree spatial resolution.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "World Bank and Solomon Islands project authorities",
+          "Clive Moore / ANU Press",
+          "Australian War Memorial",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The World Bank’s civil aviation project documents that Honiara International Airport occupies the former Henderson Field site built during the Second World War. Australian National University research distinguishes this historic ground from other former airfields around Honiara. The representative point marks the broad site.",
+        "description_zh": "世界银行的民航项目文件记载，霍尼亚拉国际机场位于第二次世界大战期间建设的亨德森机场旧址。澳大利亚国立大学的研究区分了这处历史机场与霍尼亚拉附近其他旧机场。代表点标示机场旧址所在区域。",
+        "details": "世界银行的民航项目文件记载，霍尼亚拉国际机场位于第二次世界大战期间建设的亨德森机场旧址。澳大利亚国立大学的研究区分了这处历史机场与霍尼亚拉附近其他旧机场。代表点标示机场旧址所在区域。",
+        "geography": {
+          "authority_id": "supplement:auth:sb-public:guadalcanal-historic-henderson-airfield-site",
+          "countries": [
+            "SB"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the current civilian airport site with the former wartime Henderson Field.",
+            "id": "auth:sb-public:guadalcanal-historic-henderson-airfield-site:sb-henderson-world-bank.pdf",
+            "license": null,
+            "publisher": "World Bank and Solomon Islands project authorities",
+            "revision": "Project P166622, physical page 27, aviation history paragraph 58 Original SHA-256 d69f6498e43fb5e762b9d77d3653128aa9cf60b0b5f7244ab56cc5eac7db2e9e.",
+            "title": "Solomon Islands Roads and Aviation Project",
+            "uri": "https://documents1.worldbank.org/curated/en/621001554084042298/pdf/Solomon-Islands-Roads-and-Aviation-Project.pdf#page=27"
+          }
+        },
+        "id": "auth:sb-public:guadalcanal-historic-henderson-airfield-site",
+        "location_precision": null,
+        "names": [
+          "Historic Henderson Airfield Site, Guadalcanal",
+          "瓜达尔卡纳尔岛亨德森历史机场旧址",
+          "Henderson Field",
+          "Henderson Airfield",
+          "Honiara International Airport—Henderson Field",
+          "Q859876"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          160.05,
+          -9.429
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the current civilian airport site with the former wartime Henderson Field.",
+            "id": "auth:sb-public:guadalcanal-historic-henderson-airfield-site:sb-henderson-world-bank.pdf",
+            "license": null,
+            "publisher": "World Bank and Solomon Islands project authorities",
+            "revision": "Project P166622, physical page 27, aviation history paragraph 58 Original SHA-256 d69f6498e43fb5e762b9d77d3653128aa9cf60b0b5f7244ab56cc5eac7db2e9e.",
+            "title": "Solomon Islands Roads and Aviation Project",
+            "uri": "https://documents1.worldbank.org/curated/en/621001554084042298/pdf/Solomon-Islands-Roads-and-Aviation-Project.pdf#page=27"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Distinguishes original Henderson Airfield from the Kukum airfield and other nearby wartime facilities.",
+            "id": "auth:sb-public:guadalcanal-historic-henderson-airfield-site:sb-henderson-anu-press.xhtml",
+            "license": null,
+            "publisher": "Clive Moore / ANU Press",
+            "revision": "Chapter 2, published historical study Original SHA-256 c354012ebee015ef16d7a7533be31364f0ed75d60144512dd861e1dde09c9c3d.",
+            "title": "Honiara: the wartime locations of Henderson and Kukum airfields",
+            "uri": "https://press-files.anu.edu.au/downloads/press/n9664/html/ch02.xhtml?page=11"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the civilian airport on the former field site in Guadalcanal.",
+            "id": "auth:sb-public:guadalcanal-historic-henderson-airfield-site:sb-henderson-australia-war-memorial.html",
+            "license": null,
+            "publisher": "Australian War Memorial",
+            "revision": "Official photographic catalogue C1035378, 2003 Original SHA-256 8bb50fa77eb2746a9da56dddc848bd596dcff1e02eb6bdf81256d7c951154a0c.",
+            "title": "Honiara International Airport, formerly Henderson Field",
+            "uri": "https://www.awm.gov.au/collection/C1035378"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:sb-public:guadalcanal-historic-henderson-airfield-site:sb-henderson-airport-osm-v15.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 205621666 v15 Original SHA-256 147dd5157962e887e2b129adaaf29a577a5db7265dd99038d967cf06b4d9428c.",
+            "title": "Fixed named OSM record: Honiara International Airport",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/205621666/15"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Complete named structure outline yields an interior representative point.",
+            "id": "auth:sb-public:guadalcanal-historic-henderson-airfield-site:sb-henderson-airport-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 205621666 v15 Original SHA-256 b478e0039670594bd9916b2d2e367c25b8c7932c637023b7292832e478698319.",
+            "title": "Complete OSM geometry: Honiara International Airport",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/205621666/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:sb-public:guadalcanal-historic-henderson-airfield-site:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://documents1.worldbank.org/curated/en/621001554084042298/pdf/Solomon-Islands-Roads-and-Aviation-Project.pdf#page=27",
+        "title": "Historic Henderson Airfield Site, Guadalcanal",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sb-henderson-world-bank.pdf",
+          "sha256": "d69f6498e43fb5e762b9d77d3653128aa9cf60b0b5f7244ab56cc5eac7db2e9e",
+          "uri": "https://documents1.worldbank.org/curated/en/621001554084042298/pdf/Solomon-Islands-Roads-and-Aviation-Project.pdf#page=27"
+        },
+        {
+          "filename": "sb-henderson-anu-press.xhtml",
+          "sha256": "c354012ebee015ef16d7a7533be31364f0ed75d60144512dd861e1dde09c9c3d",
+          "uri": "https://press-files.anu.edu.au/downloads/press/n9664/html/ch02.xhtml?page=11"
+        },
+        {
+          "filename": "sb-henderson-australia-war-memorial.html",
+          "sha256": "8bb50fa77eb2746a9da56dddc848bd596dcff1e02eb6bdf81256d7c951154a0c",
+          "uri": "https://www.awm.gov.au/collection/C1035378"
+        },
+        {
+          "filename": "sb-henderson-airport-osm-v15.xml",
+          "sha256": "147dd5157962e887e2b129adaaf29a577a5db7265dd99038d967cf06b4d9428c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/205621666/15"
+        },
+        {
+          "filename": "sb-henderson-airport-osm-full.xml",
+          "sha256": "b478e0039670594bd9916b2d2e367c25b8c7932c637023b7292832e478698319",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/205621666/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named way 169999818 v5; An interior reference for the named La Brea lake outline, rounded to 0.001 degrees. It provides no location for individual finds.",
+        "point": [
+          -61.627,
+          10.235
+        ],
+        "precision": 0.001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/169999818/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The National Trust inventory classifies Pitch Lake as Natural Heritage. The Cranfield accepted manuscript documents pre-Columbian wooden carvings and explicitly describes accidental extraction and loss of find context. Independently reconstructed the fixed named lake way 169999818 v5 and found the rounded point inside it, consistent with lake-area scope. Checked source hashes, attribution, active aliases and nearby locations.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "An interior reference for the named La Brea lake outline, rounded to 0.001 degrees. It provides no location for individual finds.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Trust of Trinidad and Tobago",
+          "Trinidad and Tobago National Commission for UNESCO",
+          "Joanna Ostapkowicz et al. / Journal of Archaeological Science: Reports, Cranfield University repository",
+          "Fiona Brock et al. / USDA Forest Service research catalogue",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The National Trust identifies the natural asphalt lake at La Brea. Archaeological research documents pre-Columbian wooden objects recovered incidentally during commercial extraction. The point identifies the lake area as a whole. Individual find locations are unavailable.",
+        "description_zh": "特立尼达和多巴哥国家信托将拉布雷亚沥青湖列为自然遗产地。考古研究记录了商业开采时偶然发现的前哥伦布时期木器。代表点标示整片湖区，单件遗物的发现位置未确定。",
+        "details": "特立尼达和多巴哥国家信托将拉布雷亚沥青湖列为自然遗产地。考古研究记录了商业开采时偶然发现的前哥伦布时期木器。代表点标示整片湖区，单件遗物的发现位置未确定。",
+        "geography": {
+          "authority_id": "supplement:auth:tt-public:la-brea-pitch-lake-archaeological-find-locality",
+          "countries": [
+            "TT"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the public natural asphalt feature at La Brea and documents historical extraction.",
+            "id": "auth:tt-public:la-brea-pitch-lake-archaeological-find-locality:tt-pitch-lake-national-trust.html",
+            "license": null,
+            "publisher": "National Trust of Trinidad and Tobago",
+            "revision": "Official public Natural Heritage entry Original SHA-256 293941c5dc9ef128f69c4ffe984485800f0807b8a54a0bea85cb3caf00457ebb.",
+            "title": "Pitch Lake",
+            "uri": "https://nationaltrust.tt/location/pitch-lake/"
+          }
+        },
+        "id": "auth:tt-public:la-brea-pitch-lake-archaeological-find-locality",
+        "location_precision": null,
+        "names": [
+          "La Brea Pitch Lake Archaeological Find Locality",
+          "拉布雷亚沥青湖考古遗物发现地",
+          "La Brea Pitch Lake",
+          "Pitch Lake of La Brea",
+          "La Brea asphalt lake",
+          "UNESCO tentative reference 5645"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.627,
+          10.235
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the public natural asphalt feature at La Brea and documents historical extraction.",
+            "id": "auth:tt-public:la-brea-pitch-lake-archaeological-find-locality:tt-pitch-lake-national-trust.html",
+            "license": null,
+            "publisher": "National Trust of Trinidad and Tobago",
+            "revision": "Official public Natural Heritage entry Original SHA-256 293941c5dc9ef128f69c4ffe984485800f0807b8a54a0bea85cb3caf00457ebb.",
+            "title": "Pitch Lake",
+            "uri": "https://nationaltrust.tt/location/pitch-lake/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Describes Indigenous cultural associations with the natural feature. The submission is a tentative entry.",
+            "id": "auth:tt-public:la-brea-pitch-lake-archaeological-find-locality:tt-pitch-lake-unescotentative.html",
+            "license": null,
+            "publisher": "Trinidad and Tobago National Commission for UNESCO",
+            "revision": "World Heritage Centre Tentative Lists submission 5645, 2011 Original SHA-256 0c0a4fde8626c72c0dfe3269c8fbf3f0b8b4ff274b056a52220ac89fadbdf542.",
+            "title": "La Brea Pitch Lake",
+            "uri": "https://whc.unesco.org/en/tentativelists/5645/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents chance finds recovered during commercial extraction and the resulting loss of archaeological find context.",
+            "id": "auth:tt-public:la-brea-pitch-lake-archaeological-find-locality:tt-pitch-lake-archaeology-cranfield.pdf",
+            "license": null,
+            "publisher": "Joanna Ostapkowicz et al. / Journal of Archaeological Science: Reports, Cranfield University repository",
+            "revision": "2017, DOI 10.1016/j.jasrep.2017.08.018, physical page 2 Original SHA-256 0e98c7f1d90aed57191c99ed3e83e4f98c90f4d552ed0dfbee24dbf610d0f6a7.",
+            "title": "Black pitch, carved histories",
+            "uri": "https://dspace.lib.cranfield.ac.uk/bitstream/1826/12730/3/Black_pitch_carved_histories-2017.pdf#page=2"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies pre-Columbian wood objects recovered during mining and the lack of stratigraphic context.",
+            "id": "auth:tt-public:la-brea-pitch-lake-archaeological-find-locality:tt-pitch-lake-treesearch.html",
+            "license": null,
+            "publisher": "Fiona Brock et al. / USDA Forest Service research catalogue",
+            "revision": "2017, formally refereed, Treesearch publication 56458 Original SHA-256 b35c986dab0cfc65bafec94578633bb0a709976bf26ae5646d2cadea99fe9fbd.",
+            "title": "Radiocarbon dating wooden carvings and skeletal remains from Pitch Lake, Trinidad",
+            "uri": "https://research.fs.usda.gov/treesearch/56458"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:tt-public:la-brea-pitch-lake-archaeological-find-locality:tt-pitch-lake-osm-v5.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 169999818 v5 Original SHA-256 1c1c9c20543ef17cdaec2188e3e373915b8b3c2ddb5428641a0f187d9276fa19.",
+            "title": "Fixed named OSM record: La Brea Pitch Lake",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/169999818/5"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "The complete mapped La Brea asphalt lake perimeter supports a broad interior point.",
+            "id": "auth:tt-public:la-brea-pitch-lake-archaeological-find-locality:tt-pitch-lake-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 169999818 v5 Original SHA-256 939ef2495616e2d0e5419c7eb93a9f8993e8c77612e286348a122412f44dd1b2.",
+            "title": "Complete OSM geometry: La Brea Pitch Lake",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/169999818/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:tt-public:la-brea-pitch-lake-archaeological-find-locality:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://nationaltrust.tt/location/pitch-lake/",
+        "title": "La Brea Pitch Lake Archaeological Find Locality",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tt-pitch-lake-national-trust.html",
+          "sha256": "293941c5dc9ef128f69c4ffe984485800f0807b8a54a0bea85cb3caf00457ebb",
+          "uri": "https://nationaltrust.tt/location/pitch-lake/"
+        },
+        {
+          "filename": "tt-pitch-lake-unescotentative.html",
+          "sha256": "0c0a4fde8626c72c0dfe3269c8fbf3f0b8b4ff274b056a52220ac89fadbdf542",
+          "uri": "https://whc.unesco.org/en/tentativelists/5645/"
+        },
+        {
+          "filename": "tt-pitch-lake-archaeology-cranfield.pdf",
+          "sha256": "0e98c7f1d90aed57191c99ed3e83e4f98c90f4d552ed0dfbee24dbf610d0f6a7",
+          "uri": "https://dspace.lib.cranfield.ac.uk/bitstream/1826/12730/3/Black_pitch_carved_histories-2017.pdf#page=2"
+        },
+        {
+          "filename": "tt-pitch-lake-treesearch.html",
+          "sha256": "b35c986dab0cfc65bafec94578633bb0a709976bf26ae5646d2cadea99fe9fbd",
+          "uri": "https://research.fs.usda.gov/treesearch/56458"
+        },
+        {
+          "filename": "tt-pitch-lake-osm-v5.xml",
+          "sha256": "1c1c9c20543ef17cdaec2188e3e373915b8b3c2ddb5428641a0f187d9276fa19",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/169999818/5"
+        },
+        {
+          "filename": "tt-pitch-lake-osm-full.xml",
+          "sha256": "939ef2495616e2d0e5419c7eb93a9f8993e8c77612e286348a122412f44dd1b2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/169999818/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded point derived from the named way 304650890 v1; The named park polygon provides an interior, park-scale representative point for the publicly documented historic grounds.",
+        "point": [
+          167.1743,
+          -15.5157
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/304650890/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Cross-checked the museum's historical account and the national atlas placing present Unity Park by the Sarakata River. The independently published local park precinct record confirms the park and a separate monument. Rebuilt the fixed named park way 304650890 v1 and confirmed the proposed representative point lies within the closed geometry. Checked source hashes, attribution, aliases and existing points within 100 metres.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "The named park polygon provides an interior, park-scale representative point for the publicly documented historic grounds.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "South Pacific WWII Museum",
+          "Pacific Community, derived from VANRIS and ADB topographic data",
+          "American War Memorials Overseas",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The South Pacific WWII Museum documents that its site in Unity Park, Luganville, formed part of a wartime naval base. The public park now provides a reference for the historic grounds near the Sarakata River. The point represents the park area.",
+        "description_zh": "南太平洋二战博物馆的历史资料记载，卢甘维尔团结公园的馆址曾属二战时期的海军基地。如今的公共公园为辨认萨拉卡塔河旁的历史场地提供参照。代表点标示公园范围。",
+        "details": "南太平洋二战博物馆的历史资料记载，卢甘维尔团结公园的馆址曾属二战时期的海军基地。如今的公共公园为辨认萨拉卡塔河旁的历史场地提供参照。代表点标示公园范围。",
+        "geography": {
+          "authority_id": "supplement:auth:vu-public:luganville-unity-park-historic-wartime-grounds",
+          "countries": [
+            "VU"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the public museum grounds as part of a wartime naval base at the Sarakata River mouth.",
+            "id": "auth:vu-public:luganville-unity-park-historic-wartime-grounds:vu-luganville-unity-historical-lease.html",
+            "license": null,
+            "publisher": "South Pacific WWII Museum",
+            "revision": "Public site histories and documented government-supported lease Original SHA-256 0b0056d7ae7530b5df3c788796bf9d6f6c61f5e45a64b6812287a8615a648301.",
+            "title": "About Us: the museum site in Unity Park",
+            "uri": "https://southpacificwwiimuseum.com/about-us/"
+          }
+        },
+        "id": "auth:vu-public:luganville-unity-park-historic-wartime-grounds",
+        "location_precision": null,
+        "names": [
+          "Unity Park Historic Wartime Grounds, Luganville",
+          "卢甘维尔团结公园历史场地",
+          "Unity Park",
+          "Unity Park former wartime grounds",
+          "Luganville Unity Park",
+          "South Pacific WWII Museum site"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          167.1743,
+          -15.5157
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the public museum grounds as part of a wartime naval base at the Sarakata River mouth.",
+            "id": "auth:vu-public:luganville-unity-park-historic-wartime-grounds:vu-luganville-unity-historical-lease.html",
+            "license": null,
+            "publisher": "South Pacific WWII Museum",
+            "revision": "Public site histories and documented government-supported lease Original SHA-256 0b0056d7ae7530b5df3c788796bf9d6f6c61f5e45a64b6812287a8615a648301.",
+            "title": "About Us: the museum site in Unity Park",
+            "uri": "https://southpacificwwiimuseum.com/about-us/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Distinguishes historic use of the Unity Park grounds from the modern museum buildings.",
+            "id": "auth:vu-public:luganville-unity-park-historic-wartime-grounds:vu-luganville-unity-museum-heritage.html",
+            "license": null,
+            "publisher": "South Pacific WWII Museum",
+            "revision": "Museum project, site and architectural history Original SHA-256 79548102f8a872d5bffe6fa6529d43363b67d46bb65a80dd7c4c0a8e3fc668ca.",
+            "title": "Stage One",
+            "uri": "https://southpacificwwiimuseum.com/stage-one/"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Unity Park and its urban context in Luganville.",
+            "id": "auth:vu-public:luganville-unity-park-historic-wartime-grounds:vu-luganville-official-atlas.pdf",
+            "license": null,
+            "publisher": "Pacific Community, derived from VANRIS and ADB topographic data",
+            "revision": "Physical page 3, urban map at 1:17,500 Original SHA-256 dee5035b25bca584d5d947e59f281b66fcd8dce6c764d5f1d6f99e112df9208b.",
+            "title": "Vanuatu Atlas: Map of Luganville, Espiritu Santo",
+            "uri": "https://gsd.spc.int/sopac/snapshot/atlas/Vanuatu%20Atlas.pdf#page=3"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies Unity Park as the public precinct containing the museum and a separate memorial.",
+            "id": "auth:vu-public:luganville-unity-park-historic-wartime-grounds:vu-luganville-unity-independent-memorial.html",
+            "license": null,
+            "publisher": "American War Memorials Overseas",
+            "revision": "Public register site 2333 Original SHA-256 c75c4789e0d5258018038d81d86548150e65820617dae79bf0806334e67acf7f.",
+            "title": "Espiritu Santo Island: Unity Park",
+            "uri": "https://www.uswarmemorials.org/html/site_details.php?SiteID=2333"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides the named geometry used to identify the place.",
+            "id": "auth:vu-public:luganville-unity-park-historic-wartime-grounds:vu-luganville-unity-osm-v1.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 304650890 v1 Original SHA-256 672aabdaf1c1bb689b23887780ab6e91e974bfe82ae9bd17304288396fe905f7.",
+            "title": "Fixed named OSM record: Unity Park",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/304650890/1"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Complete named structure outline yields an interior representative point.",
+            "id": "auth:vu-public:luganville-unity-park-historic-wartime-grounds:vu-luganville-unity-osm-full.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Full geometry of OpenStreetMap way 304650890 v1 Original SHA-256 8d39b7dbbb057f821513d9bbeecf5f859b2412977f17a0d1ce5340919dc17859.",
+            "title": "Complete OSM geometry: Unity Park",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/304650890/full"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines contribution attribution and the ODbL licence for the map data.",
+            "id": "auth:vu-public:luganville-unity-park-historic-wartime-grounds:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://southpacificwwiimuseum.com/about-us/",
+        "title": "Unity Park Historic Wartime Grounds, Luganville",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "vu-luganville-unity-historical-lease.html",
+          "sha256": "0b0056d7ae7530b5df3c788796bf9d6f6c61f5e45a64b6812287a8615a648301",
+          "uri": "https://southpacificwwiimuseum.com/about-us/"
+        },
+        {
+          "filename": "vu-luganville-unity-museum-heritage.html",
+          "sha256": "79548102f8a872d5bffe6fa6529d43363b67d46bb65a80dd7c4c0a8e3fc668ca",
+          "uri": "https://southpacificwwiimuseum.com/stage-one/"
+        },
+        {
+          "filename": "vu-luganville-official-atlas.pdf",
+          "sha256": "dee5035b25bca584d5d947e59f281b66fcd8dce6c764d5f1d6f99e112df9208b",
+          "uri": "https://gsd.spc.int/sopac/snapshot/atlas/Vanuatu%20Atlas.pdf#page=3"
+        },
+        {
+          "filename": "vu-luganville-unity-independent-memorial.html",
+          "sha256": "c75c4789e0d5258018038d81d86548150e65820617dae79bf0806334e67acf7f",
+          "uri": "https://www.uswarmemorials.org/html/site_details.php?SiteID=2333"
+        },
+        {
+          "filename": "vu-luganville-unity-osm-v1.xml",
+          "sha256": "672aabdaf1c1bb689b23887780ab6e91e974bfe82ae9bd17304288396fe905f7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/304650890/1"
+        },
+        {
+          "filename": "vu-luganville-unity-osm-full.xml",
+          "sha256": "8d39b7dbbb057f821513d9bbeecf5f859b2412977f17a0d1ce5340919dc17859",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/304650890/full"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative locality point generated by aligning the government map item 17 with five related road and landmark controls, and confirming historic locality with the university report. It represents the former property at approximately 0.0005-degree scale.",
+        "point": [
+          -171.7635,
+          -13.8334
+        ],
+        "precision": 0.0005,
+        "rank": null,
+        "source_uri": "https://www.mwti.gov.ws/wp-content/uploads/2022/09/Apia-Urban-Design-Standards_Final.pdf#page=69",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Visually checked item 17 on government physical page 69 against its surrounding road junctions, and independently recalculated the affine relocation to [-171.7634526, -13.8333681], matching the published rounded point. The largest control deviation was about 20.25 metres within the disclosed 0.0005-degree locality scale. National University of Samoa physical page 19 identifies the earlier courthouse at Ifiifi and Beach Road, the 1902 replacement, and its survival until 2020. Checked source hashes, attribution, aliases and existing points within 100 metres.",
+        "reviewed_at": "2026-12-07",
+        "reviewer": "Codex independent geographic-source audit",
+        "status": "approved"
+      },
+      "scope_note": "Representative locality point generated by aligning the government map item 17 with five related road and landmark controls, and confirming historic locality with the university report. It represents the former property at approximately 0.0005-degree scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked public historical identity, geographic scope and representative-point sources.",
+          "note": "No historical phase is assigned in this point-only supplement.",
+          "phases": [],
+          "reviewed_at": "2026-12-07",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Samoa, Ministry of Works, Transport and Infrastructure",
+          "National University of Samoa, Centre for Samoan Studies",
+          "Unitec Institute of Technology and Technical University of Munich, Architecture of Oceania Symposium",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The National University of Samoa documents an early twentieth-century courthouse at the historic judicial site near Ifiʻifi Street and Beach Road in Apia. Samoa’s government mapped the former building as a place with heritage value. The building was demolished in 2020. The point represents the former site.",
+        "description_zh": "萨摩亚国立大学的研究记载，阿皮亚原司法用地在20世纪初建有法院，位于伊菲伊菲街与海滨路附近。政府遗产图标出了该建筑。旧法院于2020年拆除，代表点标示原址。",
+        "details": "萨摩亚国立大学的研究记载，阿皮亚原司法用地在20世纪初建有法院，位于伊菲伊菲街与海滨路附近。政府遗产图标出了该建筑。旧法院于2020年拆除，代表点标示原址。",
+        "geography": {
+          "authority_id": "supplement:auth:ws-public:apia-old-courthouse-historic-site",
+          "countries": [
+            "WS"
+          ],
+          "note": "Modern source territory for geographic aggregation.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the historical courthouse on the harbour road near Ifiifi Street as map item 17.",
+            "id": "auth:ws-public:apia-old-courthouse-historic-site:ws-apia-court-original-government-map.pdf",
+            "license": null,
+            "publisher": "Government of Samoa, Ministry of Works, Transport and Infrastructure",
+            "revision": "Physical page 69, harbour heritage map item 17 Original SHA-256 7ab044dfb0474161e11b78d3af9c4f4b6080c0a557a71a841b60f0e88703e68d.",
+            "title": "Apia Urban Design Standards, Items with Heritage Value",
+            "uri": "https://www.mwti.gov.ws/wp-content/uploads/2022/09/Apia-Urban-Design-Standards_Final.pdf#page=69"
+          }
+        },
+        "id": "auth:ws-public:apia-old-courthouse-historic-site",
+        "location_precision": null,
+        "names": [
+          "Former Apia Courthouse Site",
+          "阿皮亚旧法院原址",
+          "Old Courthouse Building, Apia",
+          "Former Apia Courthouse",
+          "Old Government Building Court House",
+          "Ifiʻifi Street Old Courthouse"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -171.7635,
+          -13.8334
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Identifies the historical courthouse on the harbour road near Ifiifi Street as map item 17.",
+            "id": "auth:ws-public:apia-old-courthouse-historic-site:ws-apia-court-original-government-map.pdf",
+            "license": null,
+            "publisher": "Government of Samoa, Ministry of Works, Transport and Infrastructure",
+            "revision": "Physical page 69, harbour heritage map item 17 Original SHA-256 7ab044dfb0474161e11b78d3af9c4f4b6080c0a557a71a841b60f0e88703e68d.",
+            "title": "Apia Urban Design Standards, Items with Heritage Value",
+            "uri": "https://www.mwti.gov.ws/wp-content/uploads/2022/09/Apia-Urban-Design-Standards_Final.pdf#page=69"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Documents the early courthouse at Beach Road and Ifiifi Street and the 2020 loss of the replacement building.",
+            "id": "auth:ws-public:apia-old-courthouse-historic-site:ws-apia-court-heritage-nus.pdf",
+            "license": null,
+            "publisher": "National University of Samoa, Centre for Samoan Studies",
+            "revision": "July 2024, physical page 19 Original SHA-256 6bf36c934b9fea40faa047f164b423d846f81b611f7c33c19bc7fb2d6a3a3959.",
+            "title": "Vaimea Historic and Heritage Report",
+            "uri": "https://nus.edu.ws/ACH/Books/Fonoti2024_VAIMEA%20HISTORIC%20AND%20HERITAGE%20REPORT.pdf#page=19"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Discusses the early twentieth-century historic courthouse and its demolition in June 2020.",
+            "id": "auth:ws-public:apia-old-courthouse-historic-site:ws-apia-court-scholarly-conference.pdf",
+            "license": null,
+            "publisher": "Unitec Institute of Technology and Technical University of Munich, Architecture of Oceania Symposium",
+            "revision": "June 2022, physical page 50 Original SHA-256 c4f88a5319afeb9db7b28853d72b5b0ca3c3eda4c028647cd851284bf44dd1e8.",
+            "title": "The Toss of a Coin: Issues of Heritage and Conservation for the Courthouse in Apia/Samoa",
+            "uri": "https://www.arc.ed.tum.de/fileadmin/w00cgv/ltg/pdf/Architecture_of_Oceania__Auckland-Munich__29_June-1_July_2022__Abstracts-Booklet.pdf#page=50"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Provides road intersections and public landmarks to cross-reference the former courthouse on the heritage map.",
+            "id": "auth:ws-public:apia-old-courthouse-historic-site:ws-apia-court-osm-urban-bbox.xml",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Current street and building geometries used as map controls Original SHA-256 a9c3f95a74345023185c056892e62380563e4e38e2b724ac741555c82fe87e77.",
+            "title": "Apia waterfront, open street reference",
+            "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-171.777,-13.838,-171.759,-13.824"
+          },
+          {
+            "accessed": "2026-12-07",
+            "excerpt": "Defines attribution and the Open Database Licence for the open map controls.",
+            "id": "auth:ws-public:apia-old-courthouse-historic-site:osm-licence.html",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public contributor attribution and data-licensing statement Original SHA-256 6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.mwti.gov.ws/wp-content/uploads/2022/09/Apia-Urban-Design-Standards_Final.pdf#page=69",
+        "title": "Former Apia Courthouse Site",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ws-apia-court-original-government-map.pdf",
+          "sha256": "7ab044dfb0474161e11b78d3af9c4f4b6080c0a557a71a841b60f0e88703e68d",
+          "uri": "https://www.mwti.gov.ws/wp-content/uploads/2022/09/Apia-Urban-Design-Standards_Final.pdf#page=69"
+        },
+        {
+          "filename": "ws-apia-court-heritage-nus.pdf",
+          "sha256": "6bf36c934b9fea40faa047f164b423d846f81b611f7c33c19bc7fb2d6a3a3959",
+          "uri": "https://nus.edu.ws/ACH/Books/Fonoti2024_VAIMEA%20HISTORIC%20AND%20HERITAGE%20REPORT.pdf#page=19"
+        },
+        {
+          "filename": "ws-apia-court-scholarly-conference.pdf",
+          "sha256": "c4f88a5319afeb9db7b28853d72b5b0ca3c3eda4c028647cd851284bf44dd1e8",
+          "uri": "https://www.arc.ed.tum.de/fileadmin/w00cgv/ltg/pdf/Architecture_of_Oceania__Auckland-Munich__29_June-1_July_2022__Abstracts-Booklet.pdf#page=50"
+        },
+        {
+          "filename": "ws-apia-court-osm-urban-bbox.xml",
+          "sha256": "a9c3f95a74345023185c056892e62380563e4e38e2b724ac741555c82fe87e77",
+          "uri": "https://api.openstreetmap.org/api/0.6/map?bbox=-171.777,-13.838,-171.759,-13.824"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "6f4a62fdc2cc31a29e94f6ea1ff5876d672732e63c286d34398c8adbdb81873f",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "Independently verified island and coastal public history, archaeological localities and named heritage places from current low-coverage source regions."
+}
