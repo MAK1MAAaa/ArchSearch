@@ -69,10 +69,10 @@ def test_public_point_search_catalogue_and_provenance(
         assert spain["total"] == 69
         assert sum(point["id"].startswith("auth:es-dera:") for point in spain["points"]) == 23
         taiwan = client.get("/api/catalogue?country=TW").json()
-        assert taiwan["total"] == len(taiwan["points"]) == 94
+        assert taiwan["total"] == len(taiwan["points"]) == 144
         assert all(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"])
         countries = client.get("/api/coverage").json()["countries"]
-        assert {"id": "TW", "label": "Taiwan", "count": 94} in countries
+        assert {"id": "TW", "label": "Taiwan", "count": 144} in countries
         detail = client.get("/api/sites/auth:tw-moc:19831228000008").json()
         assert detail["title"] == "赤嵌樓"
         assert detail["chronology"]["phases"] == []
@@ -119,7 +119,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("MA", "auth:ma-public:", 8),
             ("BZ", "auth:bz-public:", 9),
             ("GT", "auth:gt-public:", 8),
-            ("HN", "auth:hn-public:", 8),
+            ("HN", "auth:hn-public:", 9),
             ("SV", "auth:sv-public:", 9),
             ("TO", "auth:to-public:", 9),
             ("WS", "auth:ws-public:", 9),
@@ -134,7 +134,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("UZ", "auth:uz-public:", 8),
             ("GB", "auth:gb-nhle:", 29),
             ("EC", "auth:ec-public:", 7),
-            ("SR", "auth:sr-public:", 7),
+            ("SR", "auth:sr-public:", 8),
             ("BO", "auth:bo-public:", 7),
             ("AR", "auth:ar-public:", 6),
             ("BR", "auth:br-public:", 3),
@@ -172,8 +172,8 @@ def test_public_point_search_catalogue_and_provenance(
             ("MD", "auth:md-public:", 10),
             ("RO", "auth:ro-public:", 10),
             ("BM", "auth:bm-public:", 10),
-            ("KY", "auth:ky-public:", 9),
-            ("NU", "auth:nu-public:", 9),
+            ("KY", "auth:ky-public:", 10),
+            ("NU", "auth:nu-public:", 10),
             ("KR", "auth:kr-khs:", 21),
             ("BG", "auth:bg-public:", 9),
             ("RS", "auth:rs-public:", 10),
@@ -188,7 +188,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("CM", "auth:cm-public:", 7),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 8),
-            ("CN", "auth:cn-public:", 183),
+            ("CN", "auth:cn-public:", 219),
             ("TR", "auth:tr-public:", 13),
             ("MZ", "auth:mz-public:", 9),
             ("AO", "auth:ao-public:", 8),
@@ -200,7 +200,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("ML", "auth:ml-public:", 6),
             ("MU", "auth:mu-public:", 11),
             ("SC", "auth:sc-public:", 9),
-            ("MG", "auth:mg-public:", 8),
+            ("MG", "auth:mg-public:", 9),
             ("MV", "auth:mv-public:", 11),
             ("AU", "auth:au-ga2012:", 16),
             ("AU", "auth:au-public:", 11),
@@ -486,7 +486,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert "its own ticketed route" in pelisor["details"]
 
         assert {"id": "BM", "label": "Bermuda", "count": 10} in countries
-        assert {"id": "KY", "label": "Cayman Islands", "count": 9} in countries
+        assert {"id": "KY", "label": "Cayman Islands", "count": 10} in countries
         talava = client.get("/api/sites/auth:nu-public:talava-arches").json()
         assert talava["repr_point"] == [-169.87741666666668, -18.95925]
         assert any(

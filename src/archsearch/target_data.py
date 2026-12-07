@@ -1531,6 +1531,31 @@ LOW_COVERAGE_PACIFIC_AND_ATLANTIC_HERITAGE = NamedPlaceCohort(
 )
 
 
+CHINA_PUBLIC_ARCHAEOLOGY_NORTHWEST_AND_OTHER_REGIONS = NamedPlaceCohort(
+    "china-public-archaeology-northwest-and-other-regions-v1",
+    "global-v25",
+    "china_public_archaeology_northwest_and_other_regions",
+    "35f23151ce5c8425201927e7abd2c9fee829c648cb2507bd1eb02c58ff3e4d6c",
+    "4228b78738d1b8ca45963d21b727729baf06267033d4b07b8cfb2be6c341dfc6",
+)
+
+TAIWAN_LOCAL_MONUMENTS_SECOND_INTAKE = NamedPlaceCohort(
+    "taiwan-local-monuments-second-intake-v1",
+    "global-v25",
+    "taiwan_local_monuments_second_intake",
+    "66f8d618ae556ed202646a01f04bf14ea602f3af78b218c19fa10bb5374434b8",
+    "9c6940b56c5e63687da794e48dcff60870e0715c27f75d72a7810cf3cc96272a",
+)
+
+SPARSE_CULTURAL_SITES_ARCTIC_AND_REGIONAL = NamedPlaceCohort(
+    "sparse-cultural-sites-arctic-and-regional-v1",
+    "global-v25",
+    "sparse_cultural_sites_arctic_and_regional",
+    "e2b7f3b12a76456712c4819fed9528659335928fbf9518ead7c746393d1a3852",
+    "bee3ae2696aa1472216068f36a1a704012acec84e04f8a48f74e4001d632ec3c",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -1684,6 +1709,9 @@ POINT_COHORTS = (
     CHINA_NORTHERN_AND_REGIONAL_HERITAGE,
     HONG_KONG_GRADED_HERITAGE_EXTENSION,
     LOW_COVERAGE_PACIFIC_AND_ATLANTIC_HERITAGE,
+    CHINA_PUBLIC_ARCHAEOLOGY_NORTHWEST_AND_OTHER_REGIONS,
+    TAIWAN_LOCAL_MONUMENTS_SECOND_INTAKE,
+    SPARSE_CULTURAL_SITES_ARCTIC_AND_REGIONAL,
 )
 
 
