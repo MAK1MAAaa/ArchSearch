@@ -2614,19 +2614,13 @@ select {
   background: #dfe7e5;
 }
 
-.modern-map-attribution {
+.map-approval-mark {
   position: absolute;
   z-index: 500;
-  left: 12px;
+  left: 10px;
   bottom: 8px;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 2px 10px;
-  max-width: calc(100% - 80px);
-  min-height: 27px;
   margin: 0;
-  padding: 2px 8px;
+  padding: 2px 6px;
   border: 1px solid var(--border-default);
   border-radius: var(--radius-sm);
   background: var(--bg-surface);
@@ -2635,8 +2629,8 @@ select {
   line-height: 1.4;
 }
 
-.comparison-modern-shell:has(.modern-map-attribution:not([hidden])) .leaflet-bottom.leaflet-left {
-  bottom: 54px;
+.comparison-modern-shell:has(.map-approval-mark:not([hidden])) .leaflet-bottom.leaflet-left {
+  bottom: 36px;
 }
 
 .comparison-frame #map,
@@ -2657,35 +2651,6 @@ select {
 #history-map:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: -3px;
-}
-
-.map-caption {
-  position: absolute;
-  left: 12px;
-  top: 12px;
-  z-index: 450;
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  max-width: calc(100% - 70px);
-  padding: 5px 10px;
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-pill);
-  background: rgba(253, 251, 247, 0.9);
-  backdrop-filter: blur(6px);
-  color: var(--ink-secondary);
-  font-size: 10px;
-  font-weight: 500;
-  box-shadow: var(--shadow-xs);
-  pointer-events: none;
-}
-
-.map-caption-dot {
-  width: 6px;
-  height: 6px;
-  flex-shrink: 0;
-  border-radius: 50%;
-  background: var(--accent);
 }
 
 .map-compass {
@@ -2939,88 +2904,105 @@ select {
 }
 
 .map-attribution-shell {
-  display: inline-flex;
-  align-items: center;
   pointer-events: auto;
-  outline: none;
 }
 
-.map-attribution-pill {
+.map-attribution-trigger {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  min-height: 24px;
-  padding: 3px 9px;
+  gap: 7px;
+  min-height: 27px;
+  padding: 3px 10px;
   border: 1px solid var(--border-default);
   border-radius: var(--radius-pill);
   background: rgba(253, 251, 247, 0.92);
   backdrop-filter: blur(6px);
   color: var(--ink-secondary);
-  font: 500 10.5px/1.3 var(--font-sans);
+  font: 500 11px/1.3 var(--font-sans);
   letter-spacing: 0.02em;
   white-space: nowrap;
   box-shadow: var(--shadow-xs);
-  cursor: default;
+  cursor: pointer;
+  list-style: none;
   transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
 }
 
-.map-attribution-shell:hover .map-attribution-pill,
-.map-attribution-shell:focus-within .map-attribution-pill {
+.map-attribution-trigger::-webkit-details-marker {
+  display: none;
+}
+
+.map-attribution-trigger::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  margin-top: 2px;
+  border-right: 1px solid currentColor;
+  border-bottom: 1px solid currentColor;
+  transform: rotate(225deg);
+}
+
+.map-attribution-shell[open] > .map-attribution-trigger::after {
+  margin-top: -2px;
+  transform: rotate(45deg);
+}
+
+.map-attribution-trigger:hover,
+.map-attribution-shell[open] > .map-attribution-trigger {
   border-color: var(--accent-border);
   background: var(--bg-elevated);
   color: var(--accent-deep);
   box-shadow: var(--shadow-sm);
 }
 
-.map-attribution-shell:focus-visible .map-attribution-pill {
+.map-attribution-trigger:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
 
-.map-attribution-shell .leaflet-control-attribution {
+.map-attribution-panel {
   position: absolute;
   right: 0;
-  bottom: calc(100% + 8px);
+  bottom: calc(100% + 6px);
   width: max-content;
   max-width: min(320px, 100%);
-  margin: 0 !important;
-  padding: 8px 11px !important;
+  padding: 8px 11px;
   border: 1px solid var(--border-default);
   border-radius: var(--radius-md);
-  background: rgba(253, 251, 247, 0.97) !important;
+  background: rgba(253, 251, 247, 0.97);
   backdrop-filter: blur(10px);
-  color: var(--ink-secondary) !important;
-  font: 11px/1.6 var(--font-sans) !important;
-  white-space: normal;
+  color: var(--ink-secondary);
+  font: 11px/1.6 var(--font-sans);
+  overflow-wrap: anywhere;
   box-shadow: var(--shadow-md);
-  opacity: 0;
-  visibility: hidden;
-  pointer-events: none;
-  transform: translateY(6px) scale(0.97);
-  transform-origin: bottom right;
-  transition: opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1), transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0.22s;
 }
 
-.map-attribution-shell .leaflet-control-attribution::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  right: 0;
-  top: 100%;
-  height: 10px;
+.map-attribution-shell:not([open]) > .map-attribution-panel {
+  display: none;
 }
 
-.map-attribution-shell:hover .leaflet-control-attribution,
-.map-attribution-shell:focus-within .leaflet-control-attribution {
-  opacity: 1;
-  visibility: visible;
-  pointer-events: auto;
-  transform: translateY(0) scale(1);
-  transition: opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1), transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), visibility 0s linear 0s;
+.map-attribution-panel .leaflet-control-attribution {
+  float: none;
+  margin: 0;
+  padding: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
 }
 
-.map-attribution-shell .leaflet-control-attribution a {
-  color: var(--sage-deep) !important;
+.modern-map-attribution {
+  display: grid;
+  gap: 3px;
+  margin: 0;
+}
+
+.map-attribution-panel a {
+  color: var(--sage-deep);
+}
+
+@media (pointer: coarse) {
+  .map-attribution-trigger {
+    min-height: 44px;
+  }
 }
 
 .leaflet-bottom.leaflet-left {

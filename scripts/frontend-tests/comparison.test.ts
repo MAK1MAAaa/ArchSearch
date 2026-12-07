@@ -97,7 +97,7 @@ interface Helpers { create(options: { modern: MapView; historical: MapView; init
 const scripts = ['map-view', 'density', 'history', 'comparison'].map(name => ts.transpileModule(readFileSync(`src/archsearch/frontend/${name}.ts`, 'utf8'), { compilerOptions: { module: ts.ModuleKind.None, target: ts.ScriptTarget.ES2022 } }).outputText).join('\n');
 const land = { type: 'FeatureCollection', features: [{ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 10], [0, 0]]] } }] };
 function harness(initial: Partial<State> = {}, small = false) {
-  const ids = ['retry-modern-land', 'comparison-sync', 'comparison-modern-status', 'comparison-modern-badge', 'modern-map-attribution', 'modern-map-approval', 'tile-warning', 'tile-warning-text', 'comparison-evidence', 'comparison-evidence-title', 'comparison-evidence-date', 'comparison-evidence-quote', 'comparison-evidence-sources', 'comparison-evidence-open'];
+  const ids = ['retry-modern-land', 'comparison-sync', 'comparison-modern-status', 'comparison-modern-badge', 'modern-map-attribution', 'modern-map-approval', 'modern-map-review-number', 'tile-warning', 'tile-warning-text', 'comparison-evidence', 'comparison-evidence-title', 'comparison-evidence-date', 'comparison-evidence-quote', 'comparison-evidence-sources', 'comparison-evidence-open'];
   const nodes = new Map(ids.map(id => [id, new Element()]));
   nodes.get('tile-warning')!.hidden = true; const pending: ((value: { ok: boolean; json(): Promise<unknown> }) => void)[] = [];
   const circles: Layer[] = []; const selected: string[] = []; const selectionOptions: ({ moveMap?: boolean } | undefined)[] = []; let changes = 0;
@@ -543,6 +543,7 @@ test('modern reference stays pending until both official WMTS layers load', asyn
   h.tiles[1].fire('load'); await tick();
   assert.equal(h.controller.snapshot(null).modern.basemap, 'loading');
   assert.equal(h.node('modern-map-attribution').hidden, true);
+  assert.equal(h.node('modern-map-review-number').hidden, true);
   assert.equal(h.controller.snapshot(null).modern.approval, null);
   tileLoaded(h.tiles[1]); await tick();
   assert.equal(h.controller.snapshot(null).modern.basemap, 'tianditu');
@@ -552,6 +553,8 @@ test('modern reference stays pending until both official WMTS layers load', asyn
   assert.equal(h.node('modern-map-approval').textContent, `底图审图号 ${verifiedConfig.approval.number}`);
   assert.equal(h.node('modern-map-approval').href, verifiedConfig.approval.source_url);
   assert.equal(h.node('modern-map-attribution').hidden, false);
+  assert.equal(h.node('modern-map-review-number').hidden, false);
+  assert.equal(h.node('modern-map-review-number').textContent, verifiedConfig.approval.number);
   assert.equal(h.tiles.every(layer => layer.options.opacity === 1), true);
   assert.equal(JSON.stringify(h.controller.snapshot(null)).includes(verifiedConfig.browser_key), false);
 });
@@ -564,6 +567,8 @@ test('an official tile error removes both layers and clears review evidence unti
   assert.equal(h.controller.snapshot(null).modern.approval, null);
   assert.equal(h.node('modern-map-approval').href, '');
   assert.equal(h.node('modern-map-attribution').hidden, true);
+  assert.equal(h.node('modern-map-review-number').hidden, true);
+  assert.equal(h.node('modern-map-review-number').textContent, '');
   assert.equal(h.tiles.slice(0, 2).some(layer => h.modern.hasLayer(layer)), false);
   await respond(h, land);
   assert.equal(h.controller.snapshot(null).modern.basemap, 'natural');
@@ -573,6 +578,7 @@ test('an official tile error removes both layers and clears review evidence unti
   tileLoaded(h.tiles[2]); tileLoaded(h.tiles[3]); await tick();
   assert.equal(h.controller.snapshot(null).modern.basemap, 'tianditu');
   assert.equal(h.node('modern-map-approval').textContent, '审图号待核验');
+  assert.equal(h.node('modern-map-review-number').hidden, true);
   assert.equal(h.controller.snapshot(null).modern.approval, null);
   assert.equal(h.node('tile-warning').hidden, true);
 });

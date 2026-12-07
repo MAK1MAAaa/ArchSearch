@@ -536,20 +536,29 @@
         map.on("zoom zoomend load", () => syncSlider());
         syncSlider();
     }
-    function enhanceAttribution(map) {
+    function enhanceAttribution(map, extra) {
         const container = map.attributionControl?.getContainer();
         const parent = container?.parentElement;
         if (!container || !parent)
             return;
-        const shell = element("div", "map-attribution-shell");
-        shell.tabIndex = 0;
-        shell.setAttribute("aria-label", "地图数据来源与许可，悬停或聚焦展开");
-        const pill = element("span", "map-attribution-pill", "© 来源");
-        pill.setAttribute("aria-hidden", "true");
+        const shell = element("details", "map-attribution-shell");
+        const trigger = element("summary", "map-attribution-trigger", "© 来源");
+        const panel = element("div", "map-attribution-panel");
         parent.insertBefore(shell, container);
-        shell.append(pill, container);
+        shell.append(trigger, panel);
+        panel.append(container);
+        if (extra)
+            panel.append(extra);
         L.DomEvent.disableClickPropagation(shell);
         L.DomEvent.disableScrollPropagation(shell);
+        shell.addEventListener("toggle", () => map.fire("archsearch:attributionchange"));
+        shell.addEventListener("keydown", (event) => {
+            if (event.key !== "Escape" || !shell.open)
+                return;
+            event.stopPropagation();
+            shell.open = false;
+            trigger.focus();
+        });
     }
     function initializeMap() {
         if (typeof L === "undefined") {
@@ -577,7 +586,7 @@
         const modernZoom = L.control.zoom({ position: "bottomleft" }).addTo(state.map);
         attachZoomSlider(state.map, modernZoom);
         state.map.attributionControl?.setPrefix(false);
-        enhanceAttribution(state.map);
+        enhanceAttribution(state.map, byId("modern-map-attribution", HTMLParagraphElement));
         state.markerLayer = L.layerGroup().addTo(state.map);
         state.map.on("moveend", () => {
             const marker = state.selectionMarker;
