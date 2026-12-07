@@ -1756,6 +1756,31 @@ LOW_COVERAGE_AFRICAN_AND_CARIBBEAN_LANDSCAPES = NamedPlaceCohort(
 )
 
 
+CHINA_NORTHWEST_AND_HAINAN_ARCHAEOLOGICAL_HERITAGE = NamedPlaceCohort(
+    "china-northwest-and-hainan-archaeological-heritage-v1",
+    "global-v25",
+    "china_northwest_and_hainan_archaeological_heritage",
+    "9fdc06c50637685b3ed94f3ca7bcf7c825138c8f524df558dada7b2b10abbdc3",
+    "795ecc4ceb9fb484102d35db93eb40d8ccb611afde0a18f8e3c1d38bbdb3cdd9",
+)
+
+TAIWAN_ISLAND_AND_YILAN_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "taiwan-island-and-yilan-registered-heritage-v1",
+    "global-v25",
+    "taiwan_island_and_yilan_registered_heritage",
+    "ed3a1f7aa1858d1fd5c4ef1b6149e60e5cf4315e7c1998cf305204757df586d7",
+    "ac89baaf3206ba7055e6902f3a69ae0991f10048e32d429956982da1f5f1f5d7",
+)
+
+LOW_COVERAGE_AFRICAN_ASIAN_AND_AMERICAN_HERITAGE = NamedPlaceCohort(
+    "low-coverage-african-asian-and-american-heritage-v1",
+    "global-v25",
+    "low_coverage_african_asian_and_american_heritage",
+    "7fac2ca82828495ec2471481613bb21b7929cc30dd0876f6b1da2152a18f5eb4",
+    "84f459b2f59e36770ed0e1a7efe016c02b2a4555f072d7dca05f2ae85ba2a46f",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -1936,6 +1961,9 @@ POINT_COHORTS = (
     LOW_COVERAGE_ISLAND_AND_TOWN_HERITAGE,
     LOW_COVERAGE_AFRICAN_SETTLEMENTS_AND_MONUMENTS,
     LOW_COVERAGE_AFRICAN_AND_CARIBBEAN_LANDSCAPES,
+    CHINA_NORTHWEST_AND_HAINAN_ARCHAEOLOGICAL_HERITAGE,
+    TAIWAN_ISLAND_AND_YILAN_REGISTERED_HERITAGE,
+    LOW_COVERAGE_AFRICAN_ASIAN_AND_AMERICAN_HERITAGE,
 )
 
 

@@ -69,14 +69,14 @@ def test_public_point_search_catalogue_and_provenance(
         assert spain["total"] == 69
         assert sum(point["id"].startswith("auth:es-dera:") for point in spain["points"]) == 23
         taiwan = client.get("/api/catalogue?country=TW").json()
-        assert taiwan["total"] == len(taiwan["points"]) == 196
-        assert sum(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"]) == 183
+        assert taiwan["total"] == len(taiwan["points"]) == 228
+        assert sum(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"]) == 215
         assert all(
             point["id"].startswith(("auth:tw-moc:", "auth:tw-public:"))
             for point in taiwan["points"]
         )
         countries = client.get("/api/coverage").json()["countries"]
-        assert {"id": "TW", "label": "Taiwan", "count": 196} in countries
+        assert {"id": "TW", "label": "Taiwan", "count": 228} in countries
         detail = client.get("/api/sites/auth:tw-moc:19831228000008").json()
         assert detail["title"] == "赤嵌樓"
         assert detail["chronology"]["phases"] == []
@@ -142,7 +142,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("BO", "auth:bo-public:", 7),
             ("AR", "auth:ar-public:", 6),
             ("BR", "auth:br-public:", 3),
-            ("GY", "auth:gy-public:", 6),
+            ("GY", "auth:gy-public:", 7),
             ("NO", "auth:no-askeladden:", 8),
             ("JP", "auth:jp-public:", 20),
             ("NA", "auth:na-public:", 10),
@@ -191,8 +191,8 @@ def test_public_point_search_catalogue_and_provenance(
             ("CV", "auth:cv-public:", 10),
             ("CM", "auth:cm-public:", 8),
             ("CO", "auth:co-public:", 5),
-            ("VE", "auth:ve-public:", 9),
-            ("CN", "auth:cn-public:", 386),
+            ("VE", "auth:ve-public:", 10),
+            ("CN", "auth:cn-public:", 407),
             ("TR", "auth:tr-public:", 13),
             ("MZ", "auth:mz-public:", 10),
             ("AO", "auth:ao-public:", 9),
