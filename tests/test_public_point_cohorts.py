@@ -69,10 +69,14 @@ def test_public_point_search_catalogue_and_provenance(
         assert spain["total"] == 69
         assert sum(point["id"].startswith("auth:es-dera:") for point in spain["points"]) == 23
         taiwan = client.get("/api/catalogue?country=TW").json()
-        assert taiwan["total"] == len(taiwan["points"]) == 183
-        assert all(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"])
+        assert taiwan["total"] == len(taiwan["points"]) == 189
+        assert sum(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"]) == 183
+        assert all(
+            point["id"].startswith(("auth:tw-moc:", "auth:tw-public:"))
+            for point in taiwan["points"]
+        )
         countries = client.get("/api/coverage").json()["countries"]
-        assert {"id": "TW", "label": "Taiwan", "count": 183} in countries
+        assert {"id": "TW", "label": "Taiwan", "count": 189} in countries
         detail = client.get("/api/sites/auth:tw-moc:19831228000008").json()
         assert detail["title"] == "赤嵌樓"
         assert detail["chronology"]["phases"] == []
@@ -212,7 +216,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("CW", "auth:cw-public:", 10),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
-            ("FO", "auth:fo-public:", 10),
+            ("FO", "auth:fo-public:", 11),
             ("GL", "auth:gl-public:", 10),
             ("IS", "auth:is-public:", 10),
         ):
@@ -262,7 +266,7 @@ def test_public_point_search_catalogue_and_provenance(
         rumicucho = client.get("/api/sites/auth:ec-public:Q6090782").json()
         assert rumicucho["repr_point"] == [-78.43145357121273, 0.011500124966946818]
         assert rumicucho["geography"]["countries"] == ["EC"]
-        assert {"id": "FO", "label": "Faroe Islands", "count": 10} in countries
+        assert {"id": "FO", "label": "Faroe Islands", "count": 11} in countries
         assert {"id": "GL", "label": "Greenland", "count": 10} in countries
         nuuk = client.get("/api/sites/auth:gl-public:Q3117388").json()
         assert nuuk["repr_point"] == [-51.7462, 64.1772]
