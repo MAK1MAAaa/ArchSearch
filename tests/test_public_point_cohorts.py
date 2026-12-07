@@ -101,9 +101,9 @@ def test_public_point_search_catalogue_and_provenance(
             ("PE", "auth:pe-mincul:", 9),
             ("IN", "auth:in-public:", 51),
             ("LK", "auth:lk-public:", 6),
-            ("BD", "auth:bd-public:", 9),
-            ("NP", "auth:np-public:", 9),
-            ("PK", "auth:pk-public:", 5),
+            ("BD", "auth:bd-public:", 10),
+            ("NP", "auth:np-public:", 10),
+            ("PK", "auth:pk-public:", 6),
             ("CR", "auth:public-americas:cr-", 4),
             ("PA", "auth:public-americas:pa-", 1),
             ("CO", "auth:public-americas:co-", 4),
@@ -121,9 +121,9 @@ def test_public_point_search_catalogue_and_provenance(
             ("GT", "auth:gt-public:", 8),
             ("HN", "auth:hn-public:", 9),
             ("SV", "auth:sv-public:", 9),
-            ("TO", "auth:to-public:", 9),
+            ("TO", "auth:to-public:", 10),
             ("WS", "auth:ws-public:", 9),
-            ("FJ", "auth:fj-public:", 9),
+            ("FJ", "auth:fj-public:", 10),
             ("VU", "auth:vu-public:", 9),
             ("TZ", "auth:tz-public:", 7),
             ("UG", "auth:ug-public:", 10),
@@ -179,7 +179,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("RS", "auth:rs-public:", 10),
             ("RW", "auth:rw-public:", 9),
             ("LA", "auth:la-public:", 9),
-            ("BT", "auth:bt-public:", 9),
+            ("BT", "auth:bt-public:", 10),
             ("DZ", "auth:dz-public:", 5),
             ("SE", "auth:se-public:", 26),
             ("SE", "auth:se-raa:", 2),
@@ -188,7 +188,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("CM", "auth:cm-public:", 7),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 8),
-            ("CN", "auth:cn-public:", 264),
+            ("CN", "auth:cn-public:", 301),
             ("TR", "auth:tr-public:", 13),
             ("MZ", "auth:mz-public:", 9),
             ("AO", "auth:ao-public:", 8),
@@ -208,7 +208,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("AU", "auth:au-nsw-shr:", 5),
             ("US", "auth:us-southwest:", 14),
             ("AZ", "auth:az-public:", 7),
-            ("AW", "auth:aw-public:", 10),
+            ("AW", "auth:aw-public:", 11),
             ("CW", "auth:cw-public:", 10),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
@@ -243,7 +243,7 @@ def test_public_point_search_catalogue_and_provenance(
             source["license"] == "CC BY 4.0" and "New South Wales" in source["publisher"]
             for source in elizabeth_farm["source_refs"]
         )
-        assert {"id": "AW", "label": "Aruba", "count": 10} in countries
+        assert {"id": "AW", "label": "Aruba", "count": 11} in countries
         assert {"id": "CW", "label": "Curaçao", "count": 10} in countries
         bushiribana = client.get("/api/sites/auth:aw-public:geonames-10280574").json()
         assert bushiribana["repr_point"] == [-69.97677, 12.55355]

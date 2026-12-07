@@ -1598,6 +1598,31 @@ LOW_COVERAGE_TRANSBORDER_AND_PUBLIC_HERITAGE = NamedPlaceCohort(
 )
 
 
+CHINA_SOUTHWEST_ANHUI_AND_HENAN_HERITAGE = NamedPlaceCohort(
+    "china-southwest-anhui-and-henan-heritage-v1",
+    "global-v25",
+    "china_southwest_anhui_and_henan_heritage",
+    "e3953ea6b3f34f2be1f265c1821cc97614ec15855594ff2b811b146ed83915d4",
+    "d9ab34b5aa4c13cbdc3005fdbadf6f2fa42de6fe65550c26a259be306dcf18aa",
+)
+
+HONG_KONG_HISTORIC_TEMPLES_AND_CIVIC_BUILDINGS = NamedPlaceCohort(
+    "hong-kong-historic-temples-and-civic-buildings-v1",
+    "global-v25",
+    "hong_kong_historic_temples_and_civic_buildings",
+    "b81a7d8f2ebc86ece26277cce8deba2ad614719b0d47170ebad53800ae4de8f8",
+    "dae18a3c3e496b19c0e58f8b1b3a5796c4f6b0c792569355502205545458703d",
+)
+
+LOW_COVERAGE_SOUTH_ASIAN_AND_ISLAND_ARCHAEOLOGY = NamedPlaceCohort(
+    "low-coverage-south-asian-and-island-archaeology-v1",
+    "global-v25",
+    "low_coverage_south_asian_and_island_archaeology",
+    "db30ce868e8fbfa80f1fc1c2f242373749ec9ea112a71ed4bbc59b48635eeff9",
+    "26d621c49c7ce4533993ba86578cc716eedb1697578a91888d2f30f4bb159273",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -1759,6 +1784,9 @@ POINT_COHORTS = (
     SPARSE_HISTORIC_MONUMENTS_AND_CULTURAL_SITES,
     CHINA_REGIONAL_PROTECTED_ARCHAEOLOGY,
     LOW_COVERAGE_TRANSBORDER_AND_PUBLIC_HERITAGE,
+    CHINA_SOUTHWEST_ANHUI_AND_HENAN_HERITAGE,
+    HONG_KONG_HISTORIC_TEMPLES_AND_CIVIC_BUILDINGS,
+    LOW_COVERAGE_SOUTH_ASIAN_AND_ISLAND_ARCHAEOLOGY,
 )
 
 
