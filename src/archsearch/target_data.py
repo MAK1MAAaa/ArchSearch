@@ -1430,6 +1430,31 @@ TAIWAN_ICULTURE_LOCAL_MONUMENTS = NamedPlaceCohort(
 )
 
 
+CHINA_ARCHAEOLOGICAL_AND_HISTORIC_PLACES = NamedPlaceCohort(
+    "china-archaeological-and-historic-places-v1",
+    "global-v25",
+    "china_archaeological_and_historic_places",
+    "8f4e3b2abe894757f08ca94e4cbe127f034322a5340edd6edcaa0de29141e16d",
+    "3572551b52afd4fdd7804c471c1d731840efdb5b1aed045dd721c3cd188d3821",
+)
+
+MACAO_IMMOVABLE_HERITAGE_PUBLIC = NamedPlaceCohort(
+    "macao-immovable-heritage-public-v1",
+    "global-v25",
+    "macao_immovable_heritage_public",
+    "525608bb0f78c9f0e90b16f5909e3f29a3c9eef3de3bed1616df27b2e298bc58",
+    "3ee9a97a6e0e2404c549ae391ba3b3713372bf8222ae746b814a5c9cd9364e09",
+)
+
+LOW_COVERAGE_HISTORIC_INVENTORIES = NamedPlaceCohort(
+    "low-coverage-historic-inventories-v1",
+    "global-v25",
+    "low_coverage_historic_inventories",
+    "c11f39641dcb579ebe6a46461001a41ca3ccc2260b87cd3068263d597772adc2",
+    "971b0de53517487f9b062f1a6403260c7c398a974619ffd76955684d0b703f04",
+)
+
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -1571,6 +1596,9 @@ POINT_COHORTS = (
     SPARSE_MIDWAY_PUBLIC_HISTORY,
     LOW_COVERAGE_ARCHAEOLOGY_AND_CIVIC_SITES,
     TAIWAN_ICULTURE_LOCAL_MONUMENTS,
+    CHINA_ARCHAEOLOGICAL_AND_HISTORIC_PLACES,
+    MACAO_IMMOVABLE_HERITAGE_PUBLIC,
+    LOW_COVERAGE_HISTORIC_INVENTORIES,
 )
 
 

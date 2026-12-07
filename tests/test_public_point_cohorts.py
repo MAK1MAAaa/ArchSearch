@@ -117,7 +117,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("KN", "auth:kn-public:", 8),
             ("TN", "auth:tn-public:", 8),
             ("MA", "auth:ma-public:", 8),
-            ("BZ", "auth:bz-public:", 8),
+            ("BZ", "auth:bz-public:", 9),
             ("GT", "auth:gt-public:", 8),
             ("HN", "auth:hn-public:", 8),
             ("SV", "auth:sv-public:", 8),
@@ -125,15 +125,15 @@ def test_public_point_search_catalogue_and_provenance(
             ("WS", "auth:ws-public:", 8),
             ("FJ", "auth:fj-public:", 8),
             ("VU", "auth:vu-public:", 8),
-            ("TZ", "auth:tz-public:", 5),
-            ("UG", "auth:ug-public:", 8),
+            ("TZ", "auth:tz-public:", 6),
+            ("UG", "auth:ug-public:", 9),
             ("KE", "auth:ke-public:", 6),
             ("UY", "auth:uy-public:", 11),
             ("PY", "auth:py-public:", 8),
             ("KZ", "auth:kz-public:", 6),
             ("UZ", "auth:uz-public:", 8),
             ("GB", "auth:gb-nhle:", 29),
-            ("EC", "auth:ec-public:", 6),
+            ("EC", "auth:ec-public:", 7),
             ("SR", "auth:sr-public:", 7),
             ("BO", "auth:bo-public:", 7),
             ("AR", "auth:ar-public:", 6),
@@ -142,7 +142,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("NO", "auth:no-askeladden:", 8),
             ("JP", "auth:jp-public:", 20),
             ("NA", "auth:na-public:", 9),
-            ("BW", "auth:bw-public:", 8),
+            ("BW", "auth:bw-public:", 9),
             ("ZW", "auth:zw-public:", 6),
             ("ZM", "auth:zm-public:", 8),
             ("ID", "auth:id-public:", 19),
@@ -150,8 +150,8 @@ def test_public_point_search_catalogue_and_provenance(
             ("TJ", "auth:tj-public:", 7),
             ("GB", "auth:gb-dfc-hed:", 60),
             ("SN", "auth:sn-public:", 8),
-            ("BJ", "auth:bj-public:", 7),
-            ("TG", "auth:tg-public:", 8),
+            ("BJ", "auth:bj-public:", 8),
+            ("TG", "auth:tg-public:", 9),
             ("GH", "auth:gh-public:", 7),
             ("NG", "auth:ng-public:", 7),
             ("PH", "auth:ph-public:", 10),
@@ -177,7 +177,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("KR", "auth:kr-khs:", 21),
             ("BG", "auth:bg-public:", 9),
             ("RS", "auth:rs-public:", 10),
-            ("RW", "auth:rw-public:", 8),
+            ("RW", "auth:rw-public:", 9),
             ("LA", "auth:la-public:", 9),
             ("BT", "auth:bt-public:", 9),
             ("DZ", "auth:dz-public:", 5),
@@ -188,7 +188,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("CM", "auth:cm-public:", 7),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 7),
-            ("CN", "auth:cn-public:", 10),
+            ("CN", "auth:cn-public:", 57),
             ("TR", "auth:tr-public:", 13),
             ("MZ", "auth:mz-public:", 8),
             ("AO", "auth:ao-public:", 8),
@@ -208,8 +208,8 @@ def test_public_point_search_catalogue_and_provenance(
             ("AU", "auth:au-nsw-shr:", 5),
             ("US", "auth:us-southwest:", 14),
             ("AZ", "auth:az-public:", 5),
-            ("AW", "auth:aw-public:", 9),
-            ("CW", "auth:cw-public:", 9),
+            ("AW", "auth:aw-public:", 10),
+            ("CW", "auth:cw-public:", 10),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
             ("FO", "auth:fo-public:", 9),
@@ -243,8 +243,8 @@ def test_public_point_search_catalogue_and_provenance(
             source["license"] == "CC BY 4.0" and "New South Wales" in source["publisher"]
             for source in elizabeth_farm["source_refs"]
         )
-        assert {"id": "AW", "label": "Aruba", "count": 9} in countries
-        assert {"id": "CW", "label": "Curaçao", "count": 9} in countries
+        assert {"id": "AW", "label": "Aruba", "count": 10} in countries
+        assert {"id": "CW", "label": "Curaçao", "count": 10} in countries
         bushiribana = client.get("/api/sites/auth:aw-public:geonames-10280574").json()
         assert bushiribana["repr_point"] == [-69.97677, 12.55355]
         assert any(
