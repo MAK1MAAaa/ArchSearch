@@ -223,7 +223,7 @@ const ArchSearchHistory = (() => {
     const ui = {
       panel: byId<HTMLElement>("history-controls"), applied: byId<HTMLElement>("history-applied-year"),
       feedback: byId<HTMLElement>("history-feedback"), error: byId<HTMLElement>("history-error"), source: byId<HTMLElement>("history-source"),
-      retry: byId<HTMLButtonElement>("history-retry"), caption: document.getElementById("history-map-caption"),
+      retry: byId<HTMLButtonElement>("history-retry"),
       linkage: automaticOnly ? byId<HTMLElement>("history-linkage-status") : document.getElementById("history-linkage-status"),
     };
     let ready = false;
@@ -450,7 +450,6 @@ const ArchSearchHistory = (() => {
       if (frame !== null && desired.boundaries) {
         ui.source.append(document.createTextNode(" · "), safeSource(frame.source.uri, `${text(frame.source.name, "Cliopatria")} ${frame.version}`), document.createTextNode(" · "), safeSource(frame.source.license_uri, text(frame.source.license, "CC BY 4.0")));
       }
-      if (ui.caption) ui.caption.textContent = `${frame !== null && desired.boundaries ? "历史政权疆域概略" : "地点代表位置"} · ${desired.basemap === "historical" ? "现代海岸线参照" : "现代 OSM 底图"}`;
       const actual = document.getElementById("comparison-history-year");
       if (actual) {
         const yearLabel = committed ? formatYear(committed.year) : null;
@@ -487,8 +486,9 @@ const ArchSearchHistory = (() => {
     function labelExclusions(): LabelRect[] {
       if (!map) return [];
       const container = map.getContainer(), origin = container.getBoundingClientRect();
-      const nodes = [...Array.from(container.querySelectorAll<HTMLElement>(".site-marker-icon, .catalogue-cluster-marker, .leaflet-control, .leaflet-popup")),
-        ...Array.from(container.parentElement?.querySelectorAll<HTMLElement>(".map-caption") ?? [])];
+      const nodes = Array.from(container.querySelectorAll<HTMLElement>(
+        ".site-marker-icon, .catalogue-cluster-marker, .leaflet-control, .leaflet-popup, .map-attribution-shell, .map-attribution-panel",
+      ));
       return nodes.map((node) => {
         const bounds = node.getBoundingClientRect();
         return { x: bounds.left - origin.left, y: bounds.top - origin.top, width: bounds.width, height: bounds.height };
@@ -812,7 +812,7 @@ const ArchSearchHistory = (() => {
       map.getContainer()?.addEventListener("mouseleave", clearHoverPreview);
     }
     if (fixedHistorical && map) {
-      map.on("resize archsearch:markerschange popupopen popupclose", schedulePolityLabels);
+      map.on("resize archsearch:markerschange archsearch:attributionchange popupopen popupclose", schedulePolityLabels);
       map.on("movestart", () => { labelsMoving = true; hidePolityLabels(); });
       map.on("moveend", () => { labelsMoving = false; schedulePolityLabels(); });
       map.on("zoomstart", () => { labelsZooming = true; hidePolityLabels(); });

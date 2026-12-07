@@ -53,6 +53,7 @@ const ArchSearchComparison = (() => {
             sync: byId("comparison-sync"), modernStatus: byId("comparison-modern-status"),
             modernBadge: optionalById("comparison-modern-badge"),
             attribution: optionalById("modern-map-attribution"), approval: optionalById("modern-map-approval"),
+            reviewNumber: optionalById("modern-map-review-number"),
             warning: byId("tile-warning"), warningText: byId("tile-warning-text"),
             retryLand: byId("retry-modern-land"),
             evidence: optionalById("comparison-evidence"), evidenceTitle: optionalById("comparison-evidence-title"),
@@ -120,14 +121,20 @@ const ArchSearchComparison = (() => {
                     : displayed === "natural" ? "本地自然轮廓" : displayed === "loading" ? "底图加载中" : "底图暂不可用";
                 ui.modernBadge.dataset.basemap = displayed;
             }
+            const official = displayed === "tianditu";
+            const visibleApproval = official ? approval : null;
             if (ui.attribution)
-                ui.attribution.hidden = displayed !== "tianditu";
+                ui.attribution.hidden = !official;
             if (ui.approval) {
-                ui.approval.textContent = displayed === "tianditu" ? approval ? `底图审图号 ${approval.number}` : "审图号待核验" : "";
-                if (displayed === "tianditu" && approval)
-                    ui.approval.href = approval.source_url;
+                ui.approval.textContent = visibleApproval ? `底图审图号 ${visibleApproval.number}` : official ? "审图号待核验" : "";
+                if (visibleApproval)
+                    ui.approval.href = visibleApproval.source_url;
                 else
                     ui.approval.removeAttribute("href");
+            }
+            if (ui.reviewNumber) {
+                ui.reviewNumber.textContent = visibleApproval?.number ?? "";
+                ui.reviewNumber.hidden = !visibleApproval;
             }
             if (modern) {
                 const container = modern.getContainer();

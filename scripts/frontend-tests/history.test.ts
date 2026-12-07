@@ -193,7 +193,7 @@ function frame(year: number, options: { from?: number; to?: number; id?: string;
 }
 
 function setup(withMap = true, fixedHistorical = false, sharedRenderer: object | null = null, automaticOnly = false, includeLegacyControls = !automaticOnly) {
-  const ids = ['history-controls', 'history-year', 'history-range', 'history-apply', 'history-previous-year', 'history-next-year', 'history-previous-frame', 'history-next-frame', 'history-basemap-historical', 'history-basemap-modern', 'history-boundaries', 'history-applied-year', 'history-draft-year', 'history-feedback', 'history-error', 'history-source', 'history-retry', 'history-map-caption', 'comparison-history-year'];
+  const ids = ['history-controls', 'history-year', 'history-range', 'history-apply', 'history-previous-year', 'history-next-year', 'history-previous-frame', 'history-next-frame', 'history-basemap-historical', 'history-basemap-modern', 'history-boundaries', 'history-applied-year', 'history-draft-year', 'history-feedback', 'history-error', 'history-source', 'history-retry', 'comparison-history-year'];
   if (automaticOnly) ids.push('history-linkage-status');
   const nodes = new Map(ids.map((id) => [id, new FakeElement()]));
   const legacyIds = ['history-year', 'history-range', 'history-apply', 'history-previous-year', 'history-next-year', 'history-previous-frame', 'history-next-frame', 'history-basemap-historical', 'history-basemap-modern', 'history-boundaries', 'history-draft-year'];
@@ -304,7 +304,7 @@ test('labels avoid marker and control rectangles and do not force tiny, offscree
   assert.deepEqual(Array.from(helpers.layoutPolityLabels(values, { width: 400, height: NaN })), []);
 });
 
-test('historical label refresh batches map changes and avoids point markers and sibling captions without requesting another year', async () => {
+test('historical label refresh batches map changes and avoids markers and open attribution without requesting another year', async () => {
   const env = setup(true, true); env.map.zoom = 7; await env.finishInitial();
   const boundary = env.layers.find(layer => layer.options.pane === 'history-boundaries')!;
   const visible = () => boundary.members.filter(layer => layer.tooltipOpen);
@@ -313,11 +313,12 @@ test('historical label refresh batches map changes and avoids point markers and 
   const marker = new FakeElement(); marker.bounds = { left: 270, top: 180, width: 60, height: 40 }; env.map.container.fixtureNodes = [marker];
   for (const event of ['moveend', 'resize', 'archsearch:markerschange']) env.map.fire(event);
   assert.equal(env.animationFrames.length, 1); env.flushLabels(); assert.equal(visible().length, 0);
-  env.map.container.fixtureNodes = [];
-  const shell = new FakeElement(), caption = new FakeElement(); caption.bounds = { left: 260, top: 180, width: 80, height: 40 };
-  shell.fixtureNodes = [caption]; env.map.container.parentElement = shell;
-  env.map.fire('archsearch:markerschange'); env.flushLabels(); assert.equal(visible().length, 0);
-  shell.fixtureNodes = []; env.map.width = 390; env.map.height = 200;
+  const attribution = new FakeElement(); attribution.bounds = { left: 260, top: 180, width: 80, height: 40 };
+  env.map.container.fixtureNodes = [attribution];
+  env.map.fire('archsearch:attributionchange'); env.flushLabels(); assert.equal(visible().length, 0);
+  attribution.bounds = { left: 0, top: 0, width: 0, height: 0 };
+  env.map.fire('archsearch:attributionchange'); env.flushLabels(); assert.equal(visible().length, 1);
+  env.map.container.fixtureNodes = []; env.map.width = 390; env.map.height = 200;
   env.map.fire('resize'); env.flushLabels(); assert.equal(visible().length, 1);
   env.map.fire('movestart'); assert.equal(visible().length, 0);
   env.map.fire('archsearch:markerschange'); env.flushLabels(); assert.equal(visible().length, 0);

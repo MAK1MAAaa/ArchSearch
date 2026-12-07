@@ -2,7 +2,7 @@
 
 现代图使用天地图的 Web Mercator 矢量底图 `vec_w` 和中文注记 `cva_w`。两层负责现代境界和地名。遗址点仍按其来源坐标叠加。历史图继续使用 Cliopatria 年度疆域和本地自然轮廓，两图共享缩放并支持同步平移。[天地图地图服务文档](https://lbs.tianditu.gov.cn/server/MapService.html)
 
-2026 年 12 月 7 日核对天地图国家门户。首页地图把矢量底图与中文注记合用，标注 `GS（2026）4921号`。页面在两种瓦片均成功加载后，在现代图左下角常显天地图署名和对应底图审图号。该号码的依据是天地图底图。工程应用中的遗址专题叠加、历史地图及对外发布另按适用的地图审核规定处理。[天地图国家门户](https://www.tianditu.gov.cn/) · [天地图版权声明](https://www.tianditu.gov.cn/about/copyright) · [地图审核管理规定](https://www.fmprc.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhflfg/dtdmxgfl/202303/P020230313586143347764.pdf)
+2026 年 12 月 7 日核对天地图国家门户。首页地图把矢量底图与中文注记合用，标注 `GS（2026）4921号`。两种瓦片均成功加载后，现代图左下角常显对应的底图审图号，右下角“来源”可展开查看天地图完整署名与审图依据。该号码对应天地图底图。工程应用中的遗址专题叠加、历史地图及对外发布另按适用的地图审核规定处理。[天地图国家门户](https://www.tianditu.gov.cn/) · [天地图版权声明](https://www.tianditu.gov.cn/about/copyright) · [地图审核管理规定](https://www.fmprc.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhflfg/dtdmxgfl/202303/P020230313586143347764.pdf)
 
 ## 本地配置
 
