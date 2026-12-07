@@ -120,7 +120,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("BZ", "auth:bz-public:", 9),
             ("GT", "auth:gt-public:", 8),
             ("HN", "auth:hn-public:", 8),
-            ("SV", "auth:sv-public:", 8),
+            ("SV", "auth:sv-public:", 9),
             ("TO", "auth:to-public:", 9),
             ("WS", "auth:ws-public:", 9),
             ("FJ", "auth:fj-public:", 9),
@@ -152,8 +152,8 @@ def test_public_point_search_catalogue_and_provenance(
             ("SN", "auth:sn-public:", 8),
             ("BJ", "auth:bj-public:", 8),
             ("TG", "auth:tg-public:", 9),
-            ("GH", "auth:gh-public:", 7),
-            ("NG", "auth:ng-public:", 7),
+            ("GH", "auth:gh-public:", 8),
+            ("NG", "auth:ng-public:", 8),
             ("PH", "auth:ph-public:", 10),
             ("MY", "auth:my-public:", 11),
             ("EE", "auth:ee-kpois:", 11),
@@ -188,12 +188,12 @@ def test_public_point_search_catalogue_and_provenance(
             ("CM", "auth:cm-public:", 7),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 7),
-            ("CN", "auth:cn-public:", 79),
+            ("CN", "auth:cn-public:", 112),
             ("TR", "auth:tr-public:", 13),
-            ("MZ", "auth:mz-public:", 8),
+            ("MZ", "auth:mz-public:", 9),
             ("AO", "auth:ao-public:", 8),
             ("CZ", "auth:cz-npu:", 28),
-            ("SL", "auth:sl-public:", 8),
+            ("SL", "auth:sl-public:", 9),
             ("LR", "auth:lr-public:", 8),
             ("GM", "auth:gm-public:", 7),
             ("MR", "auth:mr-public:", 8),
@@ -213,7 +213,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
             ("FO", "auth:fo-public:", 10),
-            ("GL", "auth:gl-public:", 9),
+            ("GL", "auth:gl-public:", 10),
             ("IS", "auth:is-public:", 10),
         ):
             points = client.get(f"/api/catalogue?country={country}").json()["points"]
@@ -263,7 +263,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert rumicucho["repr_point"] == [-78.43145357121273, 0.011500124966946818]
         assert rumicucho["geography"]["countries"] == ["EC"]
         assert {"id": "FO", "label": "Faroe Islands", "count": 10} in countries
-        assert {"id": "GL", "label": "Greenland", "count": 9} in countries
+        assert {"id": "GL", "label": "Greenland", "count": 10} in countries
         nuuk = client.get("/api/sites/auth:gl-public:Q3117388").json()
         assert nuuk["repr_point"] == [-51.7462, 64.1772]
         assert nuuk["geography"]["countries"] == ["GL"]
