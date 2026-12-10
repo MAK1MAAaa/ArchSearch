@@ -104,6 +104,7 @@ const ArchSearchLlm = (() => {
         let keyCleared = false;
         let initialized = false;
         let returnFocus = null;
+        let serviceStatus = "";
         function showSettings() {
             if (ui.panel.open)
                 return;
@@ -161,10 +162,11 @@ const ArchSearchLlm = (() => {
             const modelCharacters = Array.from(config?.model ?? "");
             const shortModel = modelCharacters.length > 28 ? modelCharacters.slice(0, 27).join("") + "…" : modelCharacters.join("");
             const enhancementStatus = ui.enabled.checked ? ready ? "LLM 增强已开启" : "LLM 增强待配置" : "LLM 增强未开启";
+            const statusDetail = `${serviceStatus ? `${serviceStatus}；` : ""}${fullStatus}；${enhancementStatus}`;
             ui.active.textContent = config?.model ? `${config.provider === "ollama" ? "Ollama" : "API"} · ${shortModel}` : "未配置";
             ui.active.title = fullStatus;
-            ui.open.title = `${fullStatus}；${enhancementStatus}`;
-            ui.open.setAttribute("aria-label", `模型设置：${fullStatus}；${enhancementStatus}`);
+            ui.open.title = `设置（${statusDetail}）`;
+            ui.open.setAttribute("aria-label", `设置：${statusDetail}`);
             ui.open.setAttribute("aria-expanded", String(ui.panel.open));
             ui.open.dataset.configured = String(ready);
             ui.open.dataset.enhanced = String(ui.enabled.checked);
@@ -396,6 +398,7 @@ const ArchSearchLlm = (() => {
             getConfig: () => config ? { ...config } : null,
             setRequested(value) { ui.enabled.checked = value; render(); options.onChange(); },
             requestOptions() { return ui.enabled.checked ? { enhance: true, ...(config?.model ? { llm_revision: config.revision } : {}) } : {}; },
+            setServiceStatus(label) { serviceStatus = label; render(); },
             showSettings,
         };
     }

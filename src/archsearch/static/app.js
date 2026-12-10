@@ -10,15 +10,15 @@
     const ui = {
         form: byId("search-form", HTMLFormElement), query: byId("query", HTMLInputElement), searchButton: byId("search-button", HTMLButtonElement),
         buttonLabel: byId("search-button-label", HTMLSpanElement), typeFilter: byId("type-filter", HTMLSelectElement),
-        limitFilter: byId("limit-filter", HTMLSelectElement), modeExplanation: byId("mode-explanation", HTMLParagraphElement),
+        limitFilter: byId("limit-filter", HTMLSelectElement),
         preparationNote: byId("preparation-note", HTMLDivElement), preparationReason: byId("preparation-reason", HTMLParagraphElement),
         requestError: byId("request-error", HTMLDivElement), announcement: byId("announcement", HTMLParagraphElement),
-        statusDot: byId("status-dot", HTMLSpanElement), runtimeLabel: byId("runtime-label", HTMLSpanElement),
-        runtimeCompact: byId("runtime-compact", HTMLSpanElement),
+        statusDot: byId("status-dot", HTMLSpanElement), settingsStatusDot: byId("settings-status-dot", HTMLSpanElement),
+        runtimeLabel: byId("runtime-label", HTMLSpanElement),
         workspace: byId("workspace", HTMLElement),
         resultsPanel: byId("results-panel", HTMLDivElement), resultCount: byId("result-count", HTMLSpanElement),
         resultSummary: byId("result-summary", HTMLParagraphElement), activeMode: byId("active-mode", HTMLSpanElement),
-        resultContext: byId("result-context", HTMLParagraphElement), exampleHint: byId("example-hint", HTMLParagraphElement),
+        resultContext: byId("result-context", HTMLParagraphElement),
         enhancementNote: byId("llm-result-note", HTMLElement), enhancementSummary: byId("llm-result-summary", HTMLParagraphElement),
         enhancementQueries: byId("llm-result-query-list", HTMLOListElement),
         resultTools: byId("result-tools", HTMLDivElement), copyLink: byId("copy-search-link", HTMLButtonElement),
@@ -283,8 +283,6 @@
         ui.emptyClearType.hidden = !state.hasSearched || state.results.length > 0 || !ui.typeFilter.value || state.searching || ui.typeFilter.disabled;
         ui.activeMode.textContent = state.completedSearch?.response.enhancement?.applied ? "LLM · RRF" : "SEMANTIC";
         ui.preparationNote.hidden = !state.statusLoaded || state.semanticReady;
-        ui.modeExplanation.textContent = "用中文描述问题，专名可保留原文，在多语种源资料中寻找相近候选；排序分数不是相关概率，仍需核验来源。";
-        ui.exampleHint.textContent = "中文问题示例，专名可保留原文；示例同步地点类型并开始检索。";
         document.querySelectorAll("[data-query-zh]").forEach((button) => {
             const query = button.dataset.queryZh;
             const label = button.querySelector(".example-label");
@@ -296,10 +294,15 @@
         });
         ArchSearchWorkspace.refreshSearchSummary();
     }
+    function setStatusIndicator(variant, label) {
+        const dotClass = variant ? `status-dot ${variant}` : "status-dot";
+        ui.statusDot.className = dotClass;
+        ui.settingsStatusDot.className = dotClass;
+        ui.runtimeLabel.textContent = label;
+        llmView?.setServiceStatus(label);
+    }
     async function loadStatus() {
-        ui.runtimeLabel.textContent = "检查本地服务";
-        ui.runtimeCompact.textContent = "检查中";
-        ui.statusDot.className = "status-dot";
+        setStatusIndicator("", "检查本地服务");
         try {
             const status = await api("/api/status");
             historyStatus = status.history;
@@ -310,21 +313,18 @@
             currentRegisteredAreasVersion = status.registered_areas?.version ?? null;
             registeredAreas?.setCorpusVersion(currentCorpusVersion, currentRegisteredAreasVersion);
             state.semanticReady = status.semantic?.ready === true;
-            ui.statusDot.className = `status-dot ${state.semanticReady ? "is-ready" : "is-warning"}`;
-            ui.runtimeLabel.textContent = state.semanticReady ? "本地语义检索就绪" : state.corpusReady ? "语义模型待准备" : "等待资料准备";
-            ui.runtimeCompact.textContent = state.semanticReady ? "就绪" : "未就绪";
+            const runtimeText = state.semanticReady ? "本地语义检索就绪" : state.corpusReady ? "语义模型待准备" : "等待资料准备";
+            setStatusIndicator(state.semanticReady ? "is-ready" : "is-warning", runtimeText);
             const reason = typeof status.semantic?.reason === "string" ? status.semantic.reason : "";
-            ui.preparationReason.textContent = `${reason ? `${reason}。` : ""}请按 README 完成本地模型与索引准备，然后使用检索栏的状态按钮刷新。`;
+            ui.preparationReason.textContent = `${reason ? `${reason}。` : ""}请按 README 完成本地模型与索引准备，然后在右上角设置中刷新运行状态。`;
             state.statusError = state.corpusReady ? null : "本地资料集尚未准备。请先按 README 导入资料，再刷新运行状态。";
             announce(state.semanticReady ? "本地语义检索已就绪。" : "本地语义模型尚未就绪，请按 README 准备。");
         }
         catch (error) {
             state.statusLoaded = true;
             state.semanticReady = false;
-            ui.statusDot.className = "status-dot is-warning";
-            ui.runtimeLabel.textContent = "服务连接失败";
-            ui.runtimeCompact.textContent = "异常";
-            ui.preparationReason.textContent = "无法确认本地模型状态。请检查服务是否启动，再使用检索栏的状态按钮刷新。";
+            setStatusIndicator("is-warning", "服务连接失败");
+            ui.preparationReason.textContent = "无法确认本地模型状态。请检查服务是否启动，再在右上角设置中刷新运行状态。";
             state.statusError = `运行状态检查失败：${errorMessage(error)}`;
         }
         finally {
@@ -374,7 +374,7 @@
             ui.typeFilter.disabled = !retained;
             if (!retained)
                 ui.typeFilter.options[0].textContent = "类型暂不可用";
-            state.facetError = `类型列表加载失败：${errorMessage(error)} ${retained ? "保留已加载的类型；可再次刷新。" : "可手动检索全部类型，或使用检索栏的状态按钮重试。"}`;
+            state.facetError = `类型列表加载失败：${errorMessage(error)} ${retained ? "保留已加载的类型；可再次刷新。" : "可手动检索全部类型，或在右上角设置中刷新运行状态重试。"}`;
         }
         finally {
             renderServiceError();

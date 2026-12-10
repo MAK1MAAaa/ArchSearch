@@ -7,17 +7,17 @@
     <meta name="description" content="通过中文研究问题探索全球历史遗址资料、独立年代证据与历史政权疆域概略。">
     <title>考古图志 · 全球历史遗址资料检索</title>
     <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
-    <link rel="stylesheet" href="/static/styles.css?v=20261210-2">
-    <link rel="stylesheet" href="/static/site-header.css">
+    <link rel="stylesheet" href="/static/styles.css?v=20261210-3">
+    <link rel="stylesheet" href="/static/site-header.css?v=20261210-3">
     <script defer src="/static/vendor/leaflet/leaflet.js"></script>
     <script defer src="/static/research.js?v=20261207-1"></script>
     <script defer src="/static/map-view.js?v=20261125-11"></script>
     <script defer src="/static/history.js?v=20261207-4"></script>
     <script defer src="/static/registered-areas.js?v=20261125-11"></script>
-    <script defer src="/static/llm.js?v=20261125-11"></script>
+    <script defer src="/static/llm.js?v=20261210-3"></script>
     <script defer src="/static/comparison.js?v=20261207-2"></script>
     <script defer src="/static/workspace.js?v=20261210-2"></script>
-    <script defer src="/static/app.js?v=20261210-2"></script>
+    <script defer src="/static/app.js?v=20261210-3"></script>
   </head>
   <body class="research-workbench workbench-idle"><nav class="skip-navigation" aria-label="快捷导航"><a class="skip-link" href="#query">跳到检索</a><a class="skip-link" href="#workspace-toggle-sidebar" data-workbench-skip hidden>跳到资料面板</a><a class="skip-link" href="#map" data-workbench-skip hidden>跳到地图</a></nav>
     <!-- site:header -->
@@ -27,7 +27,7 @@
             <label class="visually-hidden" for="query">描述你的研究问题</label>
             <div class="search-input-row">
               <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></svg>
-              <input id="query" name="query" type="search" maxlength="500" required placeholder="例如：寻找古代港口遗址" aria-describedby="mode-explanation">
+              <input id="query" name="query" type="search" maxlength="500" required placeholder="例如：寻找古代港口遗址">
               <button id="search-button" class="primary-button" type="submit" disabled><span id="search-button-label">开始检索</span><span class="button-arrow" aria-hidden="true">↗</span></button>
             </div>
             <div class="search-options search-toolbar">
@@ -38,8 +38,8 @@
               <div class="filter-group limit-filter"><label for="limit-filter">结果数</label><select id="limit-filter" name="limit"><option value="10">10 条</option><option value="20">20 条</option><option value="50">50 条</option></select></div>
                 </div>
               </details>
-              <details id="workspace-examples" class="workspace-examples"><summary>示例<span class="visually-hidden">与说明</span></summary><div class="workspace-examples-body"><p id="mode-explanation" class="mode-explanation">多语言向量模型支持中文查询；返回的是相近候选，分数并非相关概率。</p>
-            <div class="example-queries" role="group" aria-label="按地点类型尝试示例查询" aria-describedby="example-hint">
+              <details id="workspace-examples" class="workspace-examples"><summary>示例</summary><div class="workspace-examples-body">
+            <div class="example-queries" role="group" aria-label="按地点类型尝试示例查询">
               <span>试着寻找</span>
               <button type="button" data-label="港口遗址" data-query-zh="寻找古代港口遗址" data-query-en="port" data-type="port"><span class="example-label">港口遗址</span><span aria-hidden="true">↗</span></button>
               <button type="button" data-label="罗马浴场" data-query-zh="寻找罗马浴场" data-query-en="baths" data-type="bath"><span class="example-label">罗马浴场</span><span aria-hidden="true">↗</span></button>
@@ -53,14 +53,7 @@
               <button type="button" data-label="新加坡古迹" data-query-zh="寻找新加坡的历史清真寺和寺庙" data-query-en="Singapore mosque temple" data-type="historic-site"><span class="example-label">新加坡古迹</span><span aria-hidden="true">↗</span></button>
               <button type="button" data-label="巴西文化遗址" data-query-zh="寻找巴西的历史教堂和修道院" data-query-en="historic churches and monasteries in Minas Gerais Brazil" data-type="historic-site"><span class="example-label">巴西文化遗址</span><span aria-hidden="true">↗</span></button>
             </div>
-            <p id="example-hint" class="example-hint">语义检索可用中文问题，专名可保留原文；点击示例同步地点类型并开始检索。</p>
           </div></details>
-              <button id="llm-open-settings" class="llm-settings-trigger" type="button" aria-haspopup="dialog" aria-controls="llm-settings"><span>模型</span><span id="llm-active-model">未配置</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m6 3 5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-              <button id="refresh-status" class="runtime-badge" type="button" title="重新检查运行状态" aria-label="重新检查运行状态" aria-describedby="runtime-label">
-                <span id="status-dot" class="status-dot" aria-hidden="true"></span>
-                <span id="runtime-label">检查本地服务</span>
-                <span id="runtime-compact" class="runtime-compact" aria-hidden="true">检查中</span>
-              </button>
             </div>
             <div id="search-progress" class="search-progress" hidden>
               <p id="search-progress-label" class="search-progress-label" tabindex="-1">正在检索本地资料。</p>
@@ -70,14 +63,27 @@
           <dialog id="llm-settings" class="llm-settings-dialog" aria-labelledby="llm-settings-title">
             <header class="llm-settings-heading">
               <div>
-                <span class="eyebrow small-eyebrow">QUERY ENHANCEMENT / 查询增强</span>
-                <h2 id="llm-settings-title">模型配置</h2>
+                <span class="eyebrow small-eyebrow">SETTINGS / 工作台设置</span>
+                <h2 id="llm-settings-title">设置</h2>
               </div>
-              <button id="llm-close-settings" class="modal-close-button" type="button" aria-label="关闭模型配置" title="关闭"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.75 5.75 14.25 14.25M14.25 5.75l-8.5 8.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg></button>
+              <button id="llm-close-settings" class="modal-close-button" type="button" aria-label="关闭设置" title="关闭"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.75 5.75 14.25 14.25M14.25 5.75l-8.5 8.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg></button>
             </header>
+            <div class="settings-service-bar">
+              <div class="settings-service-status">
+                <span class="llm-status-label">本地服务</span>
+                <p class="settings-service-value">
+                  <span id="settings-status-dot" class="status-dot" aria-hidden="true"></span>
+                  <span id="runtime-label">检查本地服务</span>
+                </p>
+              </div>
+              <button id="refresh-status" class="interaction-button settings-refresh-button" type="button" title="重新检查运行状态" aria-label="重新检查运行状态" aria-describedby="runtime-label">刷新状态</button>
+            </div>
             <div class="llm-overview-bar">
               <div class="llm-status-block">
-                <span class="llm-status-label">当前状态</span>
+                <div class="llm-status-heading">
+                  <span class="llm-status-label">模型配置</span>
+                  <span id="llm-active-model" class="llm-active-model-pill">未配置</span>
+                </div>
                 <p id="llm-config-summary" class="llm-config-summary">LLM 未配置</p>
               </div>
               <div class="llm-dialog-toggle">

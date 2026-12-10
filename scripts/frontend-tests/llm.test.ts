@@ -8,7 +8,7 @@ interface Config { provider: 'ollama' | 'openai'; base_url: string; model: strin
 interface Controller {
   load(): Promise<void>; discover(): Promise<void>; apply(clear?: boolean): Promise<void>;
   ready(): boolean; enabled(): boolean; getConfig(): Config | null; setRequested(value: boolean): void;
-  requestOptions(): { enhance?: true; llm_revision?: number }; showSettings(): void;
+  requestOptions(): { enhance?: true; llm_revision?: number }; setServiceStatus(label: string): void; showSettings(): void;
 }
 interface Helpers {
   create(options: { onChange(): void; request<T>(path: string, init?: RequestInit): Promise<T>; debounceMs?: number }): Controller;
@@ -180,6 +180,9 @@ test('long model names stay short in the toolbar while the full status distingui
   assert.match(summary.textContent, /LLM 增强已开启/u);
   assert.equal(h.element('llm-open-settings').dataset.configured, 'true');
   assert.equal(h.element('llm-open-settings').dataset.enhanced, 'true');
+  h.controller.setServiceStatus('本地语义检索就绪');
+  assert.equal(h.element('llm-open-settings').title.includes('本地语义检索就绪'), true);
+  assert.equal(h.element('llm-open-settings').attributes.get('aria-label')?.includes('本地语义检索就绪'), true);
   assert.equal(h.element('llm-open-settings').attributes.get('aria-label')?.includes(longModel), true);
   h.controller.showSettings(); h.element('llm-close-settings').fire('click');
   assert.equal(h.controller.enabled(), true);

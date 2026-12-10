@@ -87,7 +87,26 @@ def test_only_landing_shows_navigation_and_complete_reference(
         assert 'class="site-header-action"' not in workbench
         assert 'id="workspace-reference"' not in workbench
         assert 'id="reference-sources"' not in workbench
+        assert 'id="mode-explanation"' not in workbench
+        assert 'id="example-hint"' not in workbench
+        assert 'id="llm-open-settings"' not in landing
+        assert 'id="status-dot"' not in landing
+        assert 'id="llm-open-settings" class="site-header-settings"' in workbench
+        assert 'id="status-dot"' in workbench and 'id="settings-status-dot"' in workbench
         assert 'id="refresh-status"' in workbench and 'id="query"' in workbench
+        header_match = re.search(r"<header\b[^>]*>([\s\S]*?)</header>", workbench)
+        assert header_match is not None
+        assert 'id="llm-open-settings"' in header_match[1]
+        assert 'id="status-dot"' in header_match[1]
+        assert 'id="runtime-label"' not in header_match[1]
+        assert 'id="llm-active-model"' not in header_match[1]
+        dialog_match = re.search(
+            r'<dialog\b[^>]*id="llm-settings"[^>]*>([\s\S]*?)</dialog>', workbench,
+        )
+        assert dialog_match is not None
+        assert 'id="refresh-status"' in dialog_match[1]
+        assert 'id="runtime-label"' in dialog_match[1]
+        assert 'id="llm-active-model"' in dialog_match[1]
         assert re.search(r'<body\b[^>]*\bclass="[^"]*\bworkbench-idle\b', workbench)
         assert re.search(r'<section\b(?=[^>]*\bid="workspace")[^>]*\shidden(?:\s|>)', workbench)
         assert client.get("/static/landing.html").text == landing

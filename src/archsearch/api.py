@@ -89,11 +89,12 @@ _TEMPLATE_DIR = PACKAGE_DIR / "templates"
 
 def _render_page(filename: str, *, is_landing: bool = False, **fields: str) -> HTMLResponse:
     header = (_TEMPLATE_DIR / "site-header.html").read_text(encoding="utf-8")
-    navigation = ""
     reference = ""
     if is_landing:
         navigation = (_TEMPLATE_DIR / "site-navigation.html").read_text(encoding="utf-8")
         reference = (_TEMPLATE_DIR / "site-reference.html").read_text(encoding="utf-8")
+    else:
+        navigation = (_TEMPLATE_DIR / "site-workbench-actions.html").read_text(encoding="utf-8")
     header = header.replace("<!-- site:navigation -->", navigation)
     document = (STATIC_DIR / filename).read_text(encoding="utf-8")
     document = document.replace("<!-- site:header -->", header)

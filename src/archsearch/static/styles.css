@@ -417,10 +417,6 @@ select {
   gap: 8px;
 }
 
-.workbench-idle .search-toolbar .llm-settings-trigger {
-  margin-left: 0;
-}
-
 .search-section {
   position: sticky;
   top: 0;
@@ -543,9 +539,7 @@ select {
 }
 
 .search-filters > summary,
-.workspace-examples > summary,
-.llm-settings-trigger,
-.runtime-badge {
+.workspace-examples > summary {
   display: inline-flex;
   align-items: center;
   gap: 7px;
@@ -565,19 +559,9 @@ select {
 }
 
 .search-filters > summary:hover,
-.workspace-examples > summary:hover,
-.llm-settings-trigger:hover,
-.runtime-badge:hover:not(:disabled) {
+.workspace-examples > summary:hover {
   border-color: var(--accent-border);
   background: var(--bg-hover);
-}
-
-.runtime-badge {
-  white-space: nowrap;
-}
-
-.runtime-compact {
-  display: none;
 }
 
 .search-filters > summary::-webkit-details-marker,
@@ -697,19 +681,11 @@ select {
   flex: 0 0 auto;
 }
 
-.mode-explanation,
-.example-hint {
-  font-size: 12px;
-  line-height: 1.7;
-  color: var(--ink-muted);
-}
-
 .example-queries {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 7px;
-  margin-top: 10px;
 }
 
 .example-queries > span {
@@ -746,71 +722,6 @@ select {
   color: var(--accent);
   font-size: 12px;
   line-height: 1;
-}
-
-.example-hint {
-  margin-top: 9px;
-}
-
-/* LLM Trigger Button */
-.llm-settings-trigger {
-  flex: 0 1 auto;
-  max-width: 300px;
-  text-align: left;
-}
-
-.llm-settings-trigger > span:first-child {
-  flex-shrink: 0;
-  font-weight: 600;
-}
-
-.llm-settings-trigger #llm-active-model {
-  flex: 1;
-  order: 1;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  color: var(--ink-muted);
-  font-weight: 400;
-}
-
-.llm-settings-trigger::after {
-  content: "待配";
-  flex: 0 0 auto;
-  order: 2;
-  padding: 2px 6px;
-  border-radius: var(--radius-pill);
-  background: var(--bg-subtle);
-  color: var(--ink-muted);
-  font-size: 10px;
-  font-weight: 600;
-  white-space: nowrap;
-}
-
-.llm-settings-trigger[data-configured="true"]::after {
-  content: "增强关";
-  background: var(--bg-subtle);
-  color: var(--ink-secondary);
-}
-
-.llm-settings-trigger[data-configured="true"][data-enhanced="true"] {
-  border-color: var(--accent-border);
-  background: var(--accent-soft);
-}
-
-.llm-settings-trigger[data-configured="true"][data-enhanced="true"]::after {
-  content: "增强开";
-  background: var(--accent);
-  color: #fffaf4;
-}
-
-.llm-settings-trigger svg {
-  flex: 0 0 12px;
-  order: 3;
-  width: 12px;
-  height: 12px;
-  color: var(--accent);
 }
 
 /* Search Progress & Notices */
@@ -4293,6 +4204,41 @@ select {
   color: var(--ink-primary);
 }
 
+.settings-service-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 0 0 auto;
+  gap: 16px;
+  padding: 12px 24px;
+  border-bottom: 1px solid var(--border-subtle);
+  background: var(--bg-elevated);
+}
+
+.settings-service-status {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.settings-service-value {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  color: var(--ink-primary);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.settings-refresh-button {
+  flex: 0 0 auto;
+  min-height: 36px;
+}
+
 .llm-overview-bar {
   display: flex;
   align-items: center;
@@ -4310,6 +4256,28 @@ select {
   display: flex;
   flex-direction: column;
   gap: 2px;
+}
+
+.llm-status-heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.llm-active-model-pill {
+  max-width: 240px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding: 1px 8px;
+  border: 1px solid var(--border-default);
+  border-radius: var(--radius-pill);
+  background: var(--bg-elevated);
+  color: var(--ink-secondary);
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.6;
 }
 
 .llm-status-label {
@@ -4676,10 +4644,6 @@ select {
   .search-toolbar {
     flex: 1 0 100%;
   }
-
-  .llm-settings-trigger {
-    margin-left: auto;
-  }
 }
 
 @media (max-width: 900px) {
@@ -4908,54 +4872,6 @@ select {
     flex-basis: 100%;
   }
 
-  .llm-settings-trigger {
-    flex: 0 0 68px;
-    max-width: 68px;
-    min-height: 44px;
-    margin-left: 0;
-    padding: 6px;
-    gap: 4px;
-    justify-content: center;
-  }
-
-  .runtime-badge {
-    flex: 0 0 74px;
-    min-height: 44px;
-    justify-content: center;
-    gap: 5px;
-    margin-inline-start: auto;
-    padding: 6px;
-  }
-
-  .runtime-badge #runtime-label {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-  }
-
-  .runtime-compact {
-    display: inline;
-  }
-
-  .llm-settings-trigger #llm-active-model,
-  .llm-settings-trigger svg {
-    display: none;
-  }
-
-  .llm-settings-trigger::after {
-    content: "待配";
-  }
-
-  .llm-settings-trigger[data-configured="true"]::after {
-    content: "关";
-  }
-
-  .llm-settings-trigger[data-configured="true"][data-enhanced="true"]::after {
-    content: "开";
-  }
-
   .map-heading {
     justify-content: flex-end;
     padding: 6px 10px 6px 122px;
@@ -5066,6 +4982,10 @@ select {
   }
 
   .llm-settings-heading {
+    padding: 12px 16px;
+  }
+
+  .settings-service-bar {
     padding: 12px 16px;
   }
 
