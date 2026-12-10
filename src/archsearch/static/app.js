@@ -1195,6 +1195,20 @@
             section.append(content);
         return section;
     }
+    function detailDisclosure(label, body, className = "", meta) {
+        const details = element("details", className ? `detail-disclosure ${className}` : "detail-disclosure");
+        const summary = element("summary", "detail-disclosure-trigger");
+        summary.append(element("span", "detail-disclosure-title", label));
+        if (meta)
+            summary.append(element("span", "detail-disclosure-meta", meta));
+        const panel = element("div", "detail-disclosure-body");
+        if (Array.isArray(body))
+            panel.append(...body);
+        else
+            panel.append(body);
+        details.append(summary, panel);
+        return details;
+    }
     function chipList(values, fallback) {
         if (!values.length)
             return element("p", "detail-empty-text", fallback);
@@ -1208,17 +1222,30 @@
         row.append(element("dt", null, label), element("dd", null, value));
         return row;
     }
+    function specRow(label, content) {
+        const row = element("div", "detail-spec-row");
+        row.append(element("dt", null, label));
+        const dd = element("dd");
+        if (typeof content === "string")
+            dd.textContent = content;
+        else if (Array.isArray(content))
+            dd.append(...content);
+        else
+            dd.append(content);
+        row.append(dd);
+        return row;
+    }
     function evidenceList(evidence) {
         const list = element("div", "evidence-list");
         for (const item of evidence) {
             const row = element("article", "evidence-item");
             const resource = item.resource_type === "Name" ? "名称记录" : "位置记录";
-            row.append(element("p", "evidence-title", `${resource} · ${periodLabel(item.period_id)}`));
-            const meta = element("dl", "evidence-meta-grid");
-            meta.append(fact("分期标注把握", sourceLabel(item.confidence, confidenceLabels)), fact("记录与地点关联", sourceLabel(item.association_certainty, certaintyLabels)), fact("原始记录时间", `${sourceYear(item.start)} — ${sourceYear(item.end)}`));
+            const topline = element("div", "evidence-topline");
+            topline.append(element("p", "evidence-title", `${resource} · ${periodLabel(item.period_id)}`), element("span", "evidence-range", `${sourceYear(item.start)} — ${sourceYear(item.end)}`));
+            const sub = element("p", "evidence-sub", `把握：${sourceLabel(item.confidence, confidenceLabels)} · 关联：${sourceLabel(item.association_certainty, certaintyLabels)}`);
             const links = element("div", "evidence-links");
             links.append(safeLink(item.resource_uri, "原始记录 ↗"), safeLink(item.period_uri, "时期定义 ↗"));
-            row.append(meta, links);
+            row.append(topline, sub, links);
             list.append(row);
         }
         return list;
@@ -1243,56 +1270,64 @@
         const review = site.chronology;
         const content = element("div", "chronology-content");
         if (!review) {
-            content.append(element("p", null, "当前资料尚无断代核验记录。"));
+            content.append(element("p", "detail-empty-text", "当前资料尚无断代核验记录。"));
             return content;
         }
         const reviewLabel = {
             reviewed: "已有来源支持的阶段", insufficient: "已核验，断代未确定", not_reviewed: "断代尚未核验",
         };
         const header = element("div", "chronology-header");
-        header.append(element("span", `chronology-status-badge is-${review.status}`, reviewLabel[review.status]));
+        const statusWrap = element("div", "chronology-status-group");
+        statusWrap.append(element("span", `chronology-status-badge is-${review.status}`, reviewLabel[review.status]));
         if (review.reviewed_at)
-            header.append(element("span", "chronology-reviewed-at", `核验日期 ${review.reviewed_at}`));
-        const audit = element("details", "chronology-audit");
-        audit.append(element("summary", null, "核验方式"), element("p", "detail-note", review.method));
-        header.append(audit);
+            statusWrap.append(element("span", "chronology-reviewed-at", `核验于 ${review.reviewed_at}`));
+        header.append(statusWrap);
         content.append(header);
         if (review.note)
             content.append(element("p", "chronology-lead", review.note));
-        if (!review.phases.length)
-            return content;
-        const kinds = { construction: "建造", use: "使用", rebuild: "改建", destruction: "毁损", other: "其他事件" };
-        const precision = { exact_year: "明确单年", approximate_year: "约略年份", range: "区间年代", period: "时期描述" };
-        content.append(element("p", "detail-note", "年代仅依据来源自动联动。区间、约略或未知年代保留最后成功背景，不提供任意年或手选时间点；各阶段不视为连续生命周期。"));
-        const phaseList = element("div", "phase-list");
-        for (const phase of review.phases) {
-            const current = phase.id === (selectedPhaseId ?? review.default_phase_id);
-            const section = element("section", current ? "phase-record is-current" : "phase-record");
-            const phaseHeader = element("div", "phase-header");
-            const phaseMain = element("div", "phase-header-main");
-            phaseMain.append(element("span", "phase-kind-badge", kinds[phase.kind]), element("h5", null, phase.label));
-            if (current)
-                phaseMain.append(element("span", "phase-current-badge", "当前资料阶段"));
-            const dates = phase.start_year === null && phase.end_year === null ? "来源未给出可换算的年份" : phase.start_year === phase.end_year
-                ? sourceYear(phase.start_year) : `${sourceYear(phase.start_year)} — ${sourceYear(phase.end_year)}`;
-            phaseHeader.append(phaseMain, element("span", "phase-dates", `${precision[phase.precision]} · ${dates}`));
-            section.append(phaseHeader);
-            if (phase.note)
-                section.append(element("p", "detail-note", phase.note));
-            if (phase.sources.length) {
-                const sources = element("div", "phase-sources");
-                for (const source of phase.sources) {
-                    const card = element("div", "phase-source-card");
-                    const evidence = element("blockquote", "phase-evidence", source.excerpt);
-                    evidence.lang = "en";
-                    card.append(evidence, safeLink(source.uri, source.title, "phase-source-link"), element("p", "phase-source-meta", `${source.publisher} · ${source.license ?? "许可见原始来源"} · ${source.revision ?? "版本未提供"}`));
-                    sources.append(card);
+        if (review.phases.length) {
+            const kinds = { construction: "建造", use: "使用", rebuild: "改建", destruction: "毁损", other: "其他事件" };
+            const precision = { exact_year: "明确单年", approximate_year: "约略年份", range: "区间年代", period: "时期描述" };
+            const phaseList = element("ol", "phase-timeline");
+            for (const phase of review.phases) {
+                const current = phase.id === (selectedPhaseId ?? review.default_phase_id);
+                const item = element("li", current ? "phase-node is-current" : "phase-node");
+                const dot = element("span", "phase-node-dot");
+                dot.setAttribute("aria-hidden", "true");
+                const body = element("div", "phase-node-body");
+                const phaseHeader = element("div", "phase-header");
+                const phaseMain = element("div", "phase-header-main");
+                phaseMain.append(element("h5", null, phase.label), element("span", "phase-kind-badge", kinds[phase.kind]));
+                if (current)
+                    phaseMain.append(element("span", "phase-current-badge", "当前阶段"));
+                const dates = phase.start_year === null && phase.end_year === null ? "来源未给出可换算年份" : phase.start_year === phase.end_year
+                    ? sourceYear(phase.start_year) : `${sourceYear(phase.start_year)} — ${sourceYear(phase.end_year)}`;
+                phaseHeader.append(phaseMain, element("span", "phase-dates", `${precision[phase.precision]} · ${dates}`));
+                body.append(phaseHeader);
+                if (phase.note)
+                    body.append(element("p", "phase-note", phase.note));
+                if (phase.sources.length) {
+                    const sources = element("div", "phase-sources");
+                    for (const source of phase.sources) {
+                        const quoteWrap = element("div", "phase-source-entry");
+                        const evidence = element("blockquote", "phase-evidence", source.excerpt);
+                        evidence.lang = "en";
+                        const cite = element("div", "phase-source-cite");
+                        cite.append(safeLink(source.uri, `${source.title} ↗`, "phase-source-link"), element("span", "phase-source-meta", `${source.publisher} · ${source.license ?? "许可见原始来源"} · ${source.revision ?? "版本未提供"}`));
+                        quoteWrap.append(evidence, cite);
+                        sources.append(quoteWrap);
+                    }
+                    body.append(sources);
                 }
-                section.append(sources);
+                item.append(dot, body);
+                phaseList.append(item);
             }
-            phaseList.append(section);
+            content.append(phaseList);
+            content.append(element("p", "detail-footnote-note", "历史图仅按明确单年自动联动；区间、约略或未知年代保留参考背景，各阶段不视为连续生命周期。"));
         }
-        content.append(phaseList);
+        if (review.method) {
+            content.append(detailDisclosure("查看断代核验方式", element("p", "detail-note", review.method), "chronology-audit"));
+        }
         return content;
     }
     function followPhase(phase) {
@@ -1318,9 +1353,9 @@
             ato_legal: "原法律文书字段",
             livro_de_tombo: "原登记簿字段",
         };
-        content.append(element("p", "detail-note", `${rows.length} 条来源行对应当前同一登记整体，来源行数不作为遗址数量。字段名称为界面说明，葡萄牙语原值完整保留；登记、法律和簿册字段不转换成建造或使用年代。`));
+        content.append(element("p", "detail-note", `${rows.length} 条来源行对应当前同一登记整体，葡萄牙语原值完整保留；登记、法律和簿册字段不转换成建造或使用年代。`));
         if (rows.some((row) => ArchSearchResearch.minasSourceFields.some((field) => row[field] === "0"))) {
-            content.append(element("p", "detail-note minas-zero-note", "原值“0”按原文保留。数据字典的通用缺失值标记与登记簿字段的具体说明存在歧义，此处不统一解释为缺失、年份或保护状态。"));
+            content.append(element("p", "detail-note minas-zero-note", "原值“0”按原文保留，不统一解释为缺失、年份或保护状态。"));
         }
         for (const row of rows) {
             const record = element("section", "minas-source-record");
@@ -1347,7 +1382,7 @@
     function merimeeSourceContent(site, source) {
         const content = element("div", "merimee-source");
         const record = source.source_record;
-        content.append(element("p", "detail-note", "名录包括曾受或现受保护的记录；下列内容保留来源表述，不据此判断当前法律状态。保护限定部分与完整建筑、庄园或街区不能直接等同，保护文书日期也不作为历史阶段。"));
+        content.append(element("p", "detail-note", "名录包含曾受或现受保护记录，保护限定部分与完整建筑不等同，保护文书日期不作为历史阶段。"));
         const scope = element("section", "merimee-protection");
         scope.append(element("h5", null, "原文保护范围 · Precision_de_la_protection"));
         const protection = element("p", "merimee-protection-text", record.Precision_de_la_protection || "原字段为空字符串；请核对下方范围依据与官方来源。");
@@ -1368,7 +1403,7 @@
         content.append(scope);
         const fields = element("dl", "merimee-source-fields");
         const selectedFields = [
-            ["Reference", "原名录记录编号（不作为法定地块身份）"],
+            ["Reference", "原名录记录编号"],
             ["Typologie_de_la_protection", "原保护类型字段"],
             ["Date_et_typologie_de_la_protection", "原保护日期／类型字段（非历史阶段）"],
             ["Commune_forme_editoriale", "来源 Commune（全文保留）"],
@@ -1385,55 +1420,60 @@
             group.append(value);
             fields.append(group);
         }
-        content.append(fields, element("p", "detail-note", "原 Region 与项目的现代国家／地区关联分别保留；来源 Commune 全串不拆分，也不据此认定整体全部位于该分区。"), element("p", "detail-note", "项目仅在有已核公开坐标时采用来源点作参考位置，不将其视为整体中心；来源未说明点的生成方法与定位精度。原坐标为空时保留缺失，不用地址、行政中心或零坐标补点。"));
+        content.append(fields, element("p", "detail-footnote-note", "原 Region 与现代国家／地区分别保留；来源 Commune 不拆分；仅采用已核公开坐标，原坐标为空时保留缺失。"));
         const contextFields = ["Description_de_l_edifice", "Historique"];
         if (contextFields.some((key) => record[key] !== "")) {
-            const context = element("details", "merimee-prose");
-            context.append(element("summary", null, "阅读来源的法文描述与历史原文"));
+            const proseNodes = [];
             for (const key of contextFields) {
                 if (record[key] === "")
                     continue;
-                context.append(element("h5", null, key === "Historique" ? "来源历史原文 · Historique" : "来源建筑描述 · Description_de_l_edifice"));
+                proseNodes.push(element("h5", "merimee-prose-heading", key === "Historique" ? "来源历史原文 · Historique" : "来源建筑描述 · Description_de_l_edifice"));
                 const paragraph = element("p", "merimee-protection-text", record[key]);
                 paragraph.lang = "fr";
-                context.append(paragraph);
+                proseNodes.push(paragraph);
             }
-            content.append(context);
+            content.append(detailDisclosure("阅读法文建筑描述与历史原文", proseNodes, "merimee-prose", "FR"));
         }
-        const original = element("details", "merimee-original");
+        const raw = element("pre", "merimee-raw", site.details);
+        raw.lang = "fr";
+        const original = detailDisclosure("查看完整原始记录", raw, "merimee-original", "78 个字段");
         original.dataset.siteId = site.id;
         const previous = ui.detailContent.querySelector(".merimee-original");
         original.open = previous?.dataset.siteId === site.id && previous.open;
-        original.append(element("summary", null, "展开完整原始记录（78 个字段）"));
-        const raw = element("pre", "merimee-raw", site.details);
-        raw.lang = "fr";
-        original.append(raw);
         content.append(original);
         return content;
     }
+    let activeDetailTab = null;
     function renderDetail(site, matchedFields = []) {
         const focusWasInContent = ui.detailContent.contains(document.activeElement);
         const minas = ArchSearchResearch.parseMinasSource(site);
         const merimee = ArchSearchResearch.parseMerimeeSource(site);
         const sourceNames = {
-            pleiades: "PLEIADES", global: "CURATED", unesco: "UNESCO DATAHUB", ats: "ATS HSM", supplement: "CULTURAL SUPPLEMENT",
+            pleiades: "Pleiades", global: "策展档案", unesco: "UNESCO DataHub", ats: "南极历史名录", supplement: "官方文化补充",
         };
         const reviewStatus = site.chronology?.status ?? "not_reviewed";
         const reviewBadges = {
             reviewed: "已有来源阶段", insufficient: "断代未确定", not_reviewed: "尚未核验",
         };
         const hero = element("header", "detail-hero");
-        const badges = element("div", "detail-badges");
-        badges.append(element("span", "detail-badge is-source", sourceNames[site.source_kind] ?? "SOURCE"), element("code", "detail-id-chip", site.id), element("span", `detail-badge is-chronology is-${reviewStatus}`, reviewBadges[reviewStatus]));
+        const eyebrowRow = element("div", "detail-eyebrow-row");
+        const badgeGroup = element("div", "detail-badges");
+        badgeGroup.append(element("span", "detail-badge is-source", sourceNames[site.source_kind] ?? "SOURCE"), element("span", `detail-badge is-chronology is-${reviewStatus}`, reviewBadges[reviewStatus]));
+        eyebrowRow.append(badgeGroup, element("code", "detail-id-chip", site.id));
         const title = element("h3", null, displayTitle(site));
         title.id = "detail-title";
         if (minas)
             title.lang = "pt-BR";
         else if (merimee)
             title.lang = "fr";
-        hero.append(badges, title);
+        hero.append(eyebrowRow, title);
         if (displayTitle(site) !== site.title) {
-            hero.append(element("p", "detail-source-title", `来源标题原文：${site.title || "未提供"}`));
+            const sourceTitle = element("p", "detail-source-title", site.title || "未提供");
+            if (minas)
+                sourceTitle.lang = "pt-BR";
+            else if (merimee)
+                sourceTitle.lang = "fr";
+            hero.append(sourceTitle);
         }
         const phases = site.chronology?.phases ?? [];
         const activePhase = phases.find((phase) => phase.id === (selectedPhaseId ?? site.chronology?.default_phase_id)) ?? null;
@@ -1450,15 +1490,18 @@
         }
         hero.append(quickFacts);
         const editorial = site.source_kind === "supplement" && !site.id.startsWith("wd:") && !site.id.startsWith("auth:sg-nhb:") && !minas && !merimee;
-        hero.append(element("p", "detail-hero-note", minas ? "以下为葡萄牙语原登记字段；未生成历史摘要或中文别名。" : merimee ? "以下为法文原名录记录与保护范围；未生成历史摘要或中文别名。" : editorial ? "描述和摘要依据所列来源整理，不冒充官方原文；逐条原文见来源摘录，历史阶段另据证据核验。" : "来源原文保留原语言；未生成历史摘要。"));
-        const nodes = [hero];
+        // Tab 1: Overview & Chronology (human-first reading flow)
+        const overviewPanel = element("div", "detail-tab-panel");
+        overviewPanel.id = "detail-tabpanel-overview";
+        overviewPanel.setAttribute("role", "tabpanel");
+        overviewPanel.setAttribute("aria-labelledby", "detail-tab-overview");
         const showOriginalDesc = !merimee && (!minas || hasSourceText(site.description));
         const showChineseDesc = Boolean(site.description_zh && hasSourceText(site.description_zh));
         if (showOriginalDesc || showChineseDesc) {
-            const overview = element("section", "detail-section detail-overview");
+            const overview = element("section", "detail-block detail-overview");
             const buildBlock = (heading, textValue, lang) => {
                 const block = element("div", "detail-lang-block");
-                block.append(element("h4", null, heading));
+                block.append(element("h4", "detail-block-eyebrow", heading));
                 const body = element("p", "detail-description", textValue);
                 body.lang = lang;
                 block.append(body);
@@ -1475,95 +1518,168 @@
             }
             if (container !== overview)
                 overview.append(container);
-            nodes.push(overview);
+            overview.append(element("p", "detail-provenance-caption", minas ? "葡萄牙语原登记字段，未生成历史摘要或中文别名。" : merimee ? "法文原名录记录与保护范围，未生成历史摘要或中文别名。" : editorial ? "摘要依据所列来源整理，不冒充官方原文；逐条原文见“来源与许可”页签。" : "来源原文保留原语言，未由模型生成摘要。"));
+            overviewPanel.append(overview);
         }
-        const details = merimee ? merimeeSourceContent(site, merimee) : minas ? minasSourceContent(minas) : element("p", null, hasSourceText(site.details)
-            ? site.details : `当前导出未提供补充内容${site.details.trim() ? `（原始值：${site.details}）` : ""}。`);
-        if (!minas && !merimee && hasSourceText(site.details))
-            details.lang = site.id.startsWith("auth:fr-merimee:") ? "fr" : "en";
-        const sourceSection = detailSection(site.source_kind === "supplement" ? "来源结构化信息与范围说明" : "原始补充记录", details, "detail-section detail-card");
-        if (merimee)
-            nodes.push(sourceSection);
-        nodes.push(detailSection("年代证据与地图联动", phaseContent(site), "detail-section detail-card"));
-        if (!merimee)
-            nodes.push(sourceSection);
-        const metaGrid = element("div", "detail-meta-grid");
-        const facts = element("dl", "detail-facts");
-        facts.append(fact("代表点", coordinateLabel(site)), fact(site.source_kind === "pleiades" ? "原始精度" : "定位精度分类", sourceLabel(site.location_precision, { precise: "精确", rough: "概略" })));
-        const space = detailSection("空间信息 · WGS84", facts, "detail-section detail-meta-card");
-        space.append(element("p", "detail-note", "精度按来源标签展示，不承诺米级误差；代表点不等同于实测发掘坐标。"));
+        if (merimee) {
+            overviewPanel.append(detailSection("保护范围与原名录要点", merimeeSourceContent(site, merimee), "detail-block"));
+        }
+        overviewPanel.append(detailSection("历史年代与证据", phaseContent(site), "detail-block"));
+        // Tab 2: Spatial & Archival Spec Sheet (single clean catalog table)
+        const archivePanel = element("div", "detail-tab-panel");
+        archivePanel.id = "detail-tabpanel-archive";
+        archivePanel.setAttribute("role", "tabpanel");
+        archivePanel.setAttribute("aria-labelledby", "detail-tab-archive");
+        const specList = element("dl", "detail-spec-list");
+        const precisionLabel = sourceLabel(site.location_precision, { precise: "精确", rough: "概略" });
         const positionStatus = ArchSearchMapView.locationStatus(site.repr_point);
-        if (positionStatus === "polar") {
-            space.append(element("p", "detail-note", "原坐标超出主地图Web Mercator投影范围；主地图不夹取纬度。"));
-        }
-        else if (positionStatus === "unknown") {
-            space.append(element("p", "detail-note", site.source_kind === "supplement"
-                ? "本记录未采用可信公开代表点，不以近邻、行政中心或零坐标替代。来源公开范围如有提供，会按其来源类型单独列出；多边形不补成代表点，也不表示原址实际未知。"
-                : "来源未给出已知的遗址真实位置，不绘制遗址标记；如有最后目击参照，仅保留在来源说明中。"));
-        }
-        if (site.location_precision === "rough") {
-            space.append(element("p", "detail-note", "rough 表示应在某个范围内寻找地点；代表点可能只是该范围的中心。"));
-        }
-        metaGrid.append(space);
+        const coordNodes = [
+            element("div", "detail-spec-inline", `${coordinateLabel(site)} · ${site.source_kind === "pleiades" ? "原始精度" : "定位精度"}：${precisionLabel}`),
+            element("p", "detail-spec-hint", positionStatus === "polar"
+                ? "原坐标超出主地图 Web Mercator 投影范围；主地图不夹取纬度。"
+                : positionStatus === "unknown"
+                    ? (site.source_kind === "supplement"
+                        ? "未采用公开代表点，不以近邻或行政中心替代；公开多边形范围另列于下方。"
+                        : "来源未给出遗址真实位置，不绘制地图标记。")
+                    : site.location_precision === "rough"
+                        ? "rough 表示应在某范围内寻找地点；代表点可能仅为范围中心，不等同于发掘坐标。"
+                        : "WGS84 代表点按来源标签展示，不等同于实测发掘坐标。"),
+        ];
+        specList.append(specRow("空间与坐标", coordNodes));
         if (site.geography) {
             const geography = site.geography;
-            const geoFacts = element("dl", "detail-facts");
-            geoFacts.append(fact("国家／地区", site.source_kind === "ats" ? "不作主权归属标注" : geography.countries.join(" · ") || "来源未明确"), fact("分区", geography.regions.map((region) => region === "antarctica" ? "南极洲（独立区域分类）" : region).join(" · ") || "来源未提供"));
-            const scope = detailSection("来源名录中的国家／地区与分区", geoFacts, "detail-section detail-meta-card");
-            scope.append(element("p", "detail-note", geography.note), element("p", "detail-note", `名录可用定位点记录：${geography.point_count}。${geography.point_count ? "可定位时只展示一个代表点，不表示全部组成地点。" : "未采用可用代表点，不绘制遗址标记；来源公开范围如有提供另列。"}此处是来源名录标签，不代表历史政治归属。`), safeLink(geography.source.uri, geography.source.title, "detail-inline-link"));
-            metaGrid.append(scope);
+            const geoSummary = [
+                site.source_kind === "ats" ? "南极洲（不作主权归属标注）" : (geography.countries.join(" · ") || "国家／地区未明确"),
+                geography.regions.map((region) => region === "antarctica" ? "南极洲（独立区域分类）" : region).join(" · "),
+            ].filter(Boolean).join(" / ");
+            const geoNodes = [
+                element("div", "detail-spec-inline", geoSummary),
+                element("p", "detail-spec-hint", `${geography.note} 名录可用定位点：${geography.point_count}（不代表历史政治归属）。`),
+                safeLink(geography.source.uri, `${geography.source.title} ↗`, "detail-inline-link"),
+            ];
+            specList.append(specRow("名录地区与分区", geoNodes));
         }
-        metaGrid.append(detailSection("名称与别名", chipList(strings(site.names), "原始资料未提供其他名称。"), "detail-section detail-meta-card"));
-        metaGrid.append(detailSection("来源类型标签", chipList(strings(site.types).map((value) => primaryTypeLabels[value]
-            ? `${typeLabel(value)}（${value}）` : value), "原始资料未提供类型。"), "detail-section detail-meta-card"));
-        const periods = detailSection("原始时期标签", chipList(strings(site.periods).map(periodLabel), "原始资料未提供时期标签。"), "detail-section detail-meta-card");
-        periods.append(element("p", "detail-note", "标签来自名称或位置记录；多个时期标签不能证明地点持续使用，也不能直接视为建造年代。"));
-        metaGrid.append(periods);
+        specList.append(specRow("名称与别名", chipList(strings(site.names), "原始资料未提供其他名称。")));
+        specList.append(specRow("来源类型", chipList(strings(site.types).map((value) => primaryTypeLabels[value]
+            ? `${typeLabel(value)}（${value}）` : value), "原始资料未提供类型。")));
+        const periodNodes = [chipList(strings(site.periods).map(periodLabel), "原始资料未提供时期标签。")];
+        if (strings(site.periods).length) {
+            periodNodes.push(element("p", "detail-spec-hint", "标签来自名称或位置记录，不直接视为持续使用或建造年代。"));
+        }
+        specList.append(specRow("原始时期标签", periodNodes));
         const fields = strings(matchedFields).map((field) => fieldLabels[field] || field);
         if (state.results.some((result) => result.site.id === site.id)) {
-            const matches = detailSection("字词片段匹配字段", chipList(fields, "未发现查询与检索字段的字词片段重叠。"), "detail-section detail-meta-card");
-            matches.append(element("p", "detail-note", "仅展示成功检索的字词重叠，不解释语义模型的排序依据；中文问题仍可能检索到英文候选。"));
-            metaGrid.append(matches);
+            specList.append(specRow("词面匹配字段", [
+                chipList(fields, "无字词片段直接重叠（由多语言语义向量召回）。"),
+                element("p", "detail-spec-hint", "仅展示词面重叠，不解释语义向量排序依据。"),
+            ]));
         }
-        else
-            metaGrid.append(detailSection("选择方式", "通过研究链接直接打开；未附带本次语义检索排序分数。", "detail-section detail-meta-card"));
-        metaGrid.append(detailSection("资料贡献者", chipList(strings(site.contributors), "当前导出未提供贡献者信息，请在原始来源中核验。"), "detail-section detail-meta-card"));
-        nodes.push(metaGrid);
+        else {
+            specList.append(specRow("打开方式", "通过研究链接直接打开（无本次检索排序分数）。"));
+        }
+        specList.append(specRow("资料贡献者", chipList(strings(site.contributors), "当前导出未提供，请在原始来源核验。")));
+        if (!merimee && !minas && hasSourceText(site.details)) {
+            const detailParagraph = element("p", "detail-spec-prose", site.details);
+            detailParagraph.lang = site.id.startsWith("auth:fr-merimee:") ? "fr" : "en";
+            specList.append(specRow(site.source_kind === "supplement" ? "结构化补充" : "原始补充记录", detailParagraph));
+        }
+        archivePanel.append(detailSection("档案规格与空间信息", specList, "detail-block"));
+        if (minas) {
+            archivePanel.append(detailSection("葡萄牙语原登记行", minasSourceContent(minas), "detail-block"));
+        }
         if (registeredAreas)
-            nodes.push(registeredAreas.element);
+            archivePanel.append(registeredAreas.element);
+        // Tab 3: Sources, Licenses & Period Evidence
+        const sourcesPanel = element("div", "detail-tab-panel");
+        sourcesPanel.id = "detail-tabpanel-sources";
+        sourcesPanel.setAttribute("role", "tabpanel");
+        sourcesPanel.setAttribute("aria-labelledby", "detail-tab-sources");
+        const sourceRefs = site.source_refs ?? [];
+        const sources = element("div", "detail-sources-list");
+        for (const [idx, source] of sourceRefs.entries()) {
+            const row = element("article", "detail-source-row");
+            const num = element("span", "detail-source-num", String(idx + 1).padStart(2, "0"));
+            const body = element("div", "detail-source-body");
+            body.append(safeLink(source.uri, `${source.title} ↗`, "detail-source-card-link"), element("p", "detail-source-meta", `${source.publisher} · ${source.license ?? "许可见原始来源"} · ${source.revision ?? "版本未提供"}`));
+            if (site.source_kind === "supplement" && source.excerpt.trim()) {
+                const excerpt = element("blockquote", "detail-source-excerpt", source.excerpt);
+                excerpt.lang = "en";
+                body.append(excerpt);
+            }
+            row.append(num, body);
+            sources.append(row);
+        }
+        sourcesPanel.append(detailSection("来源与开放许可", sourceRefs.length ? sources : "当前资料未附带来源列表，请通过底部链接核验。", "detail-block"));
         const evidence = Array.isArray(site.period_evidence) ? site.period_evidence : [];
         if (evidence.length) {
             const roman = evidence.filter((item) => item.period_id === "roman");
             const other = evidence.filter((item) => item.period_id !== "roman");
-            const section = detailSection("入选分期依据", element("p", "evidence-summary", `名称或位置记录中有 ${roman.length} 条 roman 分期关联。`), "detail-section detail-card");
-            section.append(element("p", "detail-note", "本语料以 roman（前30—公元300年）筛选。下方起止年份属于整条原始记录，可能跨越多个分期，不是该分期的起止或遗址的确切断代。"));
-            section.append(evidenceList(roman));
+            const evidenceSection = detailSection("入选分期依据", element("p", "evidence-summary", `名称或位置记录中有 ${roman.length} 条 roman 分期关联（前 30 — 公元 300 年）。`), "detail-block");
+            evidenceSection.append(element("p", "detail-footnote-note", "下方起止年份属于整条原始记录，可能跨越多个分期，不视为该遗址的确切断代。"));
+            evidenceSection.append(evidenceList(roman));
             if (other.length) {
-                const more = element("details", "evidence-more");
-                more.append(element("summary", null, `查看其他时期关联（${other.length} 条）`), evidenceList(other));
-                section.append(more);
+                evidenceSection.append(detailDisclosure("查看其他时期关联", evidenceList(other), "evidence-more", `${other.length} 条`));
             }
-            nodes.push(section);
+            sourcesPanel.append(evidenceSection);
         }
-        else {
-            nodes.push(detailSection("时期证据与来源", "原始资料未提供可展示的时期证据。", "detail-section detail-card"));
+        // Segmented tab navigation
+        const tabDefs = [
+            { id: "overview", label: "概览与年代", panel: overviewPanel },
+            { id: "archive", label: "空间与档案", panel: archivePanel },
+            { id: "sources", label: `来源与许可${sourceRefs.length ? ` · ${sourceRefs.length}` : ""}`, panel: sourcesPanel },
+        ];
+        const selectedTab = activeDetailTab?.siteId === site.id ? activeDetailTab.tab : "overview";
+        activeDetailTab = { siteId: site.id, tab: selectedTab };
+        const tablist = element("div", "detail-tabs");
+        tablist.setAttribute("role", "tablist");
+        tablist.setAttribute("aria-label", "档案详情分区");
+        const tabButtons = [];
+        const activateTab = (next, moveFocus = false) => {
+            activeDetailTab = { siteId: site.id, tab: next };
+            tabDefs.forEach((def, idx) => {
+                const isCurrent = def.id === next;
+                const btn = tabButtons[idx];
+                btn.setAttribute("aria-selected", String(isCurrent));
+                btn.tabIndex = isCurrent ? 0 : -1;
+                btn.classList.toggle("is-active", isCurrent);
+                def.panel.hidden = !isCurrent;
+                if (isCurrent && moveFocus)
+                    btn.focus({ preventScroll: true });
+            });
+        };
+        for (const [idx, def] of tabDefs.entries()) {
+            const btn = element("button", "detail-tab", def.label);
+            btn.type = "button";
+            btn.id = `detail-tab-${def.id}`;
+            btn.dataset.tab = def.id;
+            btn.setAttribute("role", "tab");
+            btn.setAttribute("aria-controls", def.panel.id);
+            btn.addEventListener("click", () => activateTab(def.id));
+            btn.addEventListener("keydown", (event) => {
+                if (event.key === "ArrowRight") {
+                    event.preventDefault();
+                    activateTab(tabDefs[(idx + 1) % tabDefs.length].id, true);
+                }
+                else if (event.key === "ArrowLeft") {
+                    event.preventDefault();
+                    activateTab(tabDefs[(idx - 1 + tabDefs.length) % tabDefs.length].id, true);
+                }
+                else if (event.key === "Home") {
+                    event.preventDefault();
+                    activateTab(tabDefs[0].id, true);
+                }
+                else if (event.key === "End") {
+                    event.preventDefault();
+                    activateTab(tabDefs[tabDefs.length - 1].id, true);
+                }
+            });
+            tabButtons.push(btn);
+            tablist.append(btn);
         }
-        const sources = element("div", "detail-sources-list");
-        for (const source of site.source_refs ?? []) {
-            const card = element("article", "detail-source-card");
-            card.append(safeLink(source.uri, source.title, "detail-source-card-link"), element("p", "detail-source-meta", `${source.publisher} · ${source.license ?? "许可见原始来源"} · ${source.revision ?? "版本未提供"}`));
-            if (site.source_kind === "supplement" && source.excerpt.trim()) {
-                const excerpt = element("blockquote", "detail-source-excerpt", source.excerpt);
-                excerpt.lang = "en";
-                card.append(excerpt);
-            }
-            sources.append(card);
-        }
-        nodes.push(detailSection("来源与许可", sources, "detail-section detail-card"));
+        activateTab(selectedTab);
         const footer = element("footer", "detail-footer");
-        footer.append(element("p", "detail-note", "引用时保留地点编号、原始链接、版本与贡献者；不同来源遵循各自许可。"), safeLink(site.source_uri, "查看原始资料 ↗", "detail-source-link"));
-        nodes.push(footer);
-        ui.detailContent.replaceChildren(...nodes);
+        footer.append(element("p", "detail-footnote-note", "引用时保留地点编号、原始链接、版本与贡献者；不同来源遵循各自许可。"), safeLink(site.source_uri, "查看原始资料 ↗", "detail-source-link"));
+        ui.detailContent.replaceChildren(hero, tablist, overviewPanel, archivePanel, sourcesPanel, footer);
         if (focusWasInContent && !ui.detailPanel.hidden)
             ui.detailPanel.focus({ preventScroll: true });
     }
