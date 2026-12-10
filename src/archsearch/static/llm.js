@@ -93,8 +93,9 @@ const ArchSearchLlm = (() => {
             privacy: document.getElementById("llm-provider-note"),
             error: node("llm-error"),
         };
-        const openaiOnly = Boolean(ui.provider.options?.length)
-            && !Array.from(ui.provider.options).some((option) => option.value === "ollama");
+        const providerOptions = "options" in ui.provider ? ui.provider.options : undefined;
+        const openaiOnly = ui.provider.tagName !== "SELECT"
+            || (Boolean(providerOptions?.length) && !Array.from(providerOptions).some((option) => option.value === "ollama"));
         const send = options.request ?? request;
         let config = null;
         let models = [];
@@ -176,7 +177,9 @@ const ArchSearchLlm = (() => {
             ui.open.setAttribute("aria-expanded", String(ui.panel.open));
             ui.open.dataset.configured = String(ready);
             ui.open.dataset.enhanced = String(ui.enabled.checked);
-            ui.summary.textContent = `${fullStatus}。${ui.enabled.checked ? ready ? "LLM 增强已开启。" : "已请求增强，需先应用模型。" : "LLM 增强未开启。"}基础语义检索使用本地 E5 模型。`;
+            ui.summary.textContent = ready
+                ? `${source} · ${ui.enabled.checked ? "LLM 增强已开启" : "LLM 增强未开启"}`
+                : ui.enabled.checked ? "需先应用模型后开启增强" : "仅本地 E5 语义检索";
             ui.startupWarning.hidden = config?.environment_config_invalid !== true;
             ui.keyGroup.hidden = provider() !== "openai";
             ui.key.disabled = provider() !== "openai" || applying;

@@ -7,17 +7,17 @@
     <meta name="description" content="通过中文研究问题探索全球历史遗址资料、独立年代证据与历史政权疆域概略。">
     <title>考古图志 · 全球历史遗址资料检索</title>
     <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
-    <link rel="stylesheet" href="/static/styles.css?v=20261210-7">
+    <link rel="stylesheet" href="/static/styles.css?v=20261210-8">
     <link rel="stylesheet" href="/static/site-header.css?v=20261210-3">
     <script defer src="/static/vendor/leaflet/leaflet.js"></script>
     <script defer src="/static/research.js?v=20261207-1"></script>
     <script defer src="/static/map-view.js?v=20261125-11"></script>
     <script defer src="/static/history.js?v=20261207-4"></script>
     <script defer src="/static/registered-areas.js?v=20261125-11"></script>
-    <script defer src="/static/llm.js?v=20261210-4"></script>
+    <script defer src="/static/llm.js?v=20261210-8"></script>
     <script defer src="/static/comparison.js?v=20261210-5"></script>
     <script defer src="/static/workspace.js?v=20261210-4"></script>
-    <script defer src="/static/app.js?v=20261210-7"></script>
+    <script defer src="/static/app.js?v=20261210-8"></script>
   </head>
   <body class="research-workbench workbench-idle"><nav class="skip-navigation" aria-label="快捷导航"><a class="skip-link" href="#query">跳到检索</a><a class="skip-link" href="#workspace-toggle-sidebar" data-workbench-skip hidden>跳到资料面板</a><a class="skip-link" href="#map" data-workbench-skip hidden>跳到地图</a></nav>
     <!-- site:header -->
@@ -77,7 +77,7 @@
                   <span class="llm-status-label">模型配置</span>
                   <span id="llm-active-model" class="llm-active-model-pill">未配置</span>
                 </div>
-                <p id="llm-config-summary" class="llm-config-summary">LLM 未配置</p>
+                <p id="llm-config-summary" class="llm-config-summary">仅本地 E5 语义检索</p>
               </div>
               <div class="llm-dialog-toggle">
                 <label class="llm-enhance-toggle">
@@ -95,7 +95,7 @@
                     <span class="llm-section-tag">ENDPOINT</span>
                   </div>
                   <div class="llm-config-grid">
-                    <div class="llm-field"><label for="llm-provider">模型服务</label><select id="llm-provider"><option value="openai" selected>OpenAI 兼容 API</option></select></div>
+                    <div class="llm-field"><span class="llm-field-label">模型服务</span><input id="llm-provider" type="hidden" value="openai"><p class="llm-static-value">OpenAI 兼容 API</p></div>
                     <div class="llm-field llm-endpoint-field"><label for="llm-base-url">Base URL</label><input id="llm-base-url" type="url" maxlength="2048" value="" placeholder="https://api.example.com/v1" spellcheck="false" autocomplete="off"></div>
                     <div id="llm-api-key-group" class="llm-field llm-secret-field"><label for="llm-api-key">API Key</label><input id="llm-api-key" type="password" maxlength="8192" autocomplete="off" spellcheck="false" placeholder="可留空" aria-describedby="llm-key-hint"><p id="llm-key-hint" class="llm-hint">密钥仅在本次服务内存中使用。</p></div>
                   </div>
@@ -125,10 +125,10 @@
 <aside id="workspace-sidebar" class="workspace-sidebar" aria-label="可收起的资料面板"><div class="workspace-sidebar-heading"><span>研究资料</span></div>
 <section id="workspace-results-view" class="workspace-tabpanel" aria-label="检索结果"><div id="results-panel" class="results-panel" aria-busy="false">
             <header class="panel-heading"><div><span class="eyebrow small-eyebrow">RESULTS / 候选资料</span><h2>检索结果 <span id="result-count" class="result-count">00</span></h2></div><span id="active-mode" class="small-tag">语义检索</span></header>
-            <section id="llm-result-note" class="llm-result-note" aria-label="本次查询增强" hidden><p id="llm-result-summary"></p><details id="llm-result-queries"><summary>查看本次实际检索查询</summary><ol id="llm-result-query-list"></ol></details><p class="llm-hint">模型改写可能误译专名，请核对原文证据。分享只保存增强开关，接收端需有已应用模型；导出保留本次实际模型与改写。</p></section>
             <div class="result-overview">
               <p id="result-summary" class="result-summary" tabindex="-1">从一个问题开始，探索遗址与它的历史语境。</p>
               <dl id="result-context" class="result-context" hidden></dl>
+              <details id="llm-result-queries" class="result-queries" hidden><summary>查看本次实际检索查询</summary><ol id="llm-result-query-list"></ol></details>
             </div>
             <div id="result-tools" class="result-tools" hidden>
               <div class="result-tools-actions">

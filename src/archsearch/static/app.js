@@ -19,7 +19,7 @@
         resultsPanel: byId("results-panel", HTMLDivElement), resultCount: byId("result-count", HTMLSpanElement),
         resultSummary: byId("result-summary", HTMLParagraphElement), activeMode: byId("active-mode", HTMLSpanElement),
         resultContext: byId("result-context", HTMLDListElement),
-        enhancementNote: byId("llm-result-note", HTMLElement), enhancementSummary: byId("llm-result-summary", HTMLParagraphElement),
+        enhancementQueriesDisclosure: byId("llm-result-queries", HTMLDetailsElement),
         enhancementQueries: byId("llm-result-query-list", HTMLOListElement),
         resultTools: byId("result-tools", HTMLDivElement), copyLink: byId("copy-search-link", HTMLButtonElement),
         exportResults: byId("export-results", HTMLButtonElement), toolsFeedback: byId("result-tools-feedback", HTMLParagraphElement),
@@ -775,36 +775,41 @@
         ui.resultCount.textContent = String(state.results.length).padStart(2, "0");
         ArchSearchWorkspace.setSearchResultCount(state.results.length);
         ui.activeMode.textContent = data.enhancement?.applied ? "LLM · RRF" : "语义检索";
-        ui.enhancementNote.hidden = !data.enhancement;
         ui.enhancementQueries.replaceChildren();
-        if (data.enhancement) {
-            const enhanced = data.enhancement;
-            ui.enhancementSummary.textContent = enhanced.applied
-                ? `本次使用 ${enhanced.provider === "ollama" ? "Ollama" : "API"} · ${enhanced.model} 扩展查询，以 RRF 融合排名；增强耗时 ${Math.round(enhanced.elapsed_ms)} ms。改写不是来源证据。`
-                : `增强失败，已按原查询检索。尝试模型：${enhanced.model}。${enhanced.reason || "模型未完成查询改写。"}`;
+        const enhanced = data.enhancement;
+        if (enhanced?.queries.length) {
             enhanced.queries.forEach((query) => { ui.enhancementQueries.append(element("li", null, query)); });
+            ui.enhancementQueriesDisclosure.hidden = false;
         }
-        else
-            ui.enhancementSummary.textContent = "";
+        else {
+            ui.enhancementQueriesDisclosure.open = false;
+            ui.enhancementQueriesDisclosure.hidden = true;
+        }
         const elapsed = Number.isFinite(data.elapsed_ms) ? `${Math.round(data.elapsed_ms)} ms` : "未提供";
         const totalCount = Number.isFinite(data.total_candidates) ? data.total_candidates.toLocaleString("zh-CN") : null;
         const totalScope = totalCount ? `${totalCount} 条资料` : "当前语料";
         const queryHighlight = element("strong", "result-query-highlight", `「${data.query}」`);
         if (state.results.length > 0) {
-            const methodPhrase = data.enhancement?.applied
-                ? `通过 LLM 扩展检索并以 RRF 融合排序，从 ${totalScope} 中选出 ${state.results.length} 条候选资料。`
-                : `完成本地语义检索，从 ${totalScope} 中选出 ${state.results.length} 条相近候选。`;
+            const methodPhrase = enhanced?.applied
+                ? `通过 ${enhanced.model} 扩展检索并以 RRF 融合排序，从 ${totalScope} 中选出 ${state.results.length} 条候选资料。`
+                : enhanced
+                    ? `完成本地语义检索，从 ${totalScope} 中选出 ${state.results.length} 条相近候选（${enhanced.model} 增强未完成，已回退原查询）。`
+                    : `完成本地语义检索，从 ${totalScope} 中选出 ${state.results.length} 条相近候选。`;
             ui.resultSummary.replaceChildren(document.createTextNode("已围绕 "), queryHighlight, document.createTextNode(` ${methodPhrase}`));
         }
         else {
-            ui.resultSummary.replaceChildren(document.createTextNode("已围绕 "), queryHighlight, document.createTextNode(` 完成检索，在 ${totalScope} 中未找到匹配候选。`));
+            const fallbackNote = enhanced && !enhanced.applied ? `（${enhanced.model} 增强未完成）` : "";
+            ui.resultSummary.replaceChildren(document.createTextNode("已围绕 "), queryHighlight, document.createTextNode(` 完成检索，在 ${totalScope} 中未找到匹配候选${fallbackNote}。`));
         }
         const metaEntries = [
-            ["检索方式", data.enhancement?.applied ? "LLM · RRF" : "本地语义检索"],
+            ["检索方式", enhanced?.applied ? "LLM · RRF" : "本地语义检索"],
             ["候选范围", totalCount ? `${totalCount} 条` : "本地语料"],
-            ["响应耗时", elapsed],
+            ["检索耗时", elapsed],
             ["语料版本", data.corpus_version],
         ];
+        if (enhanced?.applied) {
+            metaEntries.splice(1, 0, ["增强模型", enhanced.model], ["增强耗时", `${Math.round(enhanced.elapsed_ms)} ms`]);
+        }
         if (context.type)
             metaEntries.splice(1, 0, ["地点类型", typeLabel(context.type)]);
         ui.resultContext.replaceChildren(...metaEntries.map(([label, value]) => {

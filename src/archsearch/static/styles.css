@@ -926,41 +926,37 @@ select {
   letter-spacing: 0.06em;
 }
 
-.llm-result-note {
-  margin: 10px 12px 0;
-  padding: 10px 12px;
-  border: 1px solid var(--accent-border);
-  border-left: 3px solid var(--accent);
-  border-radius: var(--radius-sm);
-  background: var(--accent-soft);
-  font-size: 12px;
-  line-height: 1.7;
-  overflow-wrap: anywhere;
-}
-
-.llm-result-note details > summary {
-  cursor: pointer;
-  min-height: 36px;
-  padding: 6px 0;
-  color: var(--accent-deep);
-  font-weight: 500;
-}
-
-.llm-result-note ol {
-  margin: 4px 0 8px;
-  padding-left: 18px;
-  list-style: decimal;
-}
-
-.llm-result-note li {
-  margin-top: 4px;
-  white-space: pre-wrap;
-}
-
 .result-overview {
   padding: 12px 14px;
   border-bottom: 1px solid var(--border-subtle);
   background: var(--bg-subtle-soft);
+}
+
+.result-queries {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-subtle);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.result-queries > summary {
+  cursor: pointer;
+  color: var(--accent-deep);
+  font-weight: 500;
+}
+
+.result-queries ol {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  list-style: decimal;
+  color: var(--ink-secondary);
+}
+
+.result-queries li {
+  margin-top: 3px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .result-summary {
@@ -4249,7 +4245,7 @@ select {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 2px;
+  gap: 5px;
 }
 
 .llm-status-heading {
@@ -4260,16 +4256,16 @@ select {
 }
 
 .llm-active-model-pill {
-  max-width: 240px;
+  max-width: 260px;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
-  padding: 1px 8px;
+  padding: 1px 9px;
   border: 1px solid var(--border-default);
   border-radius: var(--radius-pill);
   background: var(--bg-elevated);
-  color: var(--ink-secondary);
-  font-size: 11px;
+  color: var(--ink-primary);
+  font-size: 11.5px;
   font-weight: 500;
   line-height: 1.6;
 }
@@ -4282,14 +4278,13 @@ select {
 }
 
 .llm-config-summary {
-  max-height: 68px;
-  overflow: auto;
+  margin: 0;
   padding: 0;
   border: 0;
   background: transparent;
-  color: var(--ink-secondary);
-  font-size: 12.5px;
-  line-height: 1.55;
+  color: var(--ink-muted);
+  font-size: 12px;
+  line-height: 1.45;
   overflow-wrap: anywhere;
 }
 
@@ -4447,9 +4442,24 @@ select {
   min-width: 0;
 }
 
-.llm-field > label {
+.llm-field > label,
+.llm-field-label {
   color: var(--ink-secondary);
   font-size: 12px;
+  font-weight: 500;
+}
+
+.llm-static-value {
+  display: flex;
+  align-items: center;
+  min-height: 40px;
+  margin: 0;
+  padding: 7px 11px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+  background: var(--bg-subtle-soft);
+  color: var(--ink-primary);
+  font-size: 13px;
   font-weight: 500;
 }
 

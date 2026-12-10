@@ -98,6 +98,9 @@ def test_only_landing_shows_navigation_and_complete_reference(
         assert 'id="next-result"' not in workbench
         assert 'class="map-density-note"' not in workbench
         assert 'class="result-tools-description"' not in workbench
+        assert 'id="llm-result-note"' not in workbench
+        assert '<select id="llm-provider"' not in workbench
+        assert 'OpenAI 兼容 API' in workbench
         assert workbench.index('id="workspace-examples"') < workbench.index('id="search-button"')
         assert 'id="llm-provider-note"' not in workbench
         assert 'id="llm-feedback"' not in workbench

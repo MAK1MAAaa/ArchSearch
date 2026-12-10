@@ -173,8 +173,8 @@ test('long model names stay short in the toolbar while the full status distingui
   await start(h, { ...config, model: longModel, revision: 3 });
   const active = h.element('llm-active-model'), summary = h.element('llm-config-summary');
   assert.ok(active.textContent.length < 40); assert.match(active.textContent, /…$/u);
-  assert.equal(active.title.includes(longModel), true); assert.equal(summary.textContent.includes(longModel), true);
-  assert.match(summary.textContent, /LLM 增强未开启.*本地 E5/u);
+  assert.equal(active.title.includes(longModel), true);
+  assert.match(summary.textContent, /LLM 增强未开启/u);
   assert.equal(h.controller.enabled(), false); assert.deepEqual(plain(h.controller.requestOptions()), {});
   h.element('llm-enhance').checked = true; h.element('llm-enhance').fire('change');
   assert.match(summary.textContent, /LLM 增强已开启/u);
@@ -324,7 +324,7 @@ test('environment configuration hydrates safe pool metadata and auto discovers w
   assert.equal(h.element('llm-api-key').value, '');
   assert.equal(JSON.parse(h.pending[1].init.body as string).api_key, null);
   assert.equal(h.controller.enabled(), false); assert.deepEqual(plain(h.controller.requestOptions()), {});
-  assert.match(h.element('llm-config-summary').textContent, /env-model.*环境配置/u);
+  assert.match(h.element('llm-config-summary').textContent, /环境配置/u);
   assert.match(h.element('llm-key-hint').textContent, /2 个密钥.*尚未确认.*环境配置/u);
 });
 
