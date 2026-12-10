@@ -18,7 +18,7 @@
         workspace: byId("workspace", HTMLElement),
         resultsPanel: byId("results-panel", HTMLDivElement), resultCount: byId("result-count", HTMLSpanElement),
         resultSummary: byId("result-summary", HTMLParagraphElement), activeMode: byId("active-mode", HTMLSpanElement),
-        resultContext: byId("result-context", HTMLParagraphElement),
+        resultContext: byId("result-context", HTMLDListElement),
         enhancementNote: byId("llm-result-note", HTMLElement), enhancementSummary: byId("llm-result-summary", HTMLParagraphElement),
         enhancementQueries: byId("llm-result-query-list", HTMLOListElement),
         resultTools: byId("result-tools", HTMLDivElement), copyLink: byId("copy-search-link", HTMLButtonElement),
@@ -278,7 +278,7 @@
         ui.retrySearch.disabled = state.failedSearch === null || state.searching || !modeAvailable(state.failedSearch.mode)
             || (state.failedSearch.enhance === true && !llmView?.ready());
         ui.retrySearch.title = state.failedSearch ? `恢复并重试：${state.failedSearch.query}` : "";
-        ui.activeMode.textContent = state.completedSearch?.response.enhancement?.applied ? "LLM · RRF" : "SEMANTIC";
+        ui.activeMode.textContent = state.completedSearch?.response.enhancement?.applied ? "LLM · RRF" : "语义检索";
         ui.preparationNote.hidden = !state.statusLoaded || state.semanticReady;
         document.querySelectorAll("[data-query-zh]").forEach((button) => {
             const query = button.dataset.queryZh;
@@ -774,7 +774,7 @@
         ui.list.replaceChildren();
         ui.resultCount.textContent = String(state.results.length).padStart(2, "0");
         ArchSearchWorkspace.setSearchResultCount(state.results.length);
-        ui.activeMode.textContent = data.enhancement?.applied ? "LLM · RRF" : "SEMANTIC";
+        ui.activeMode.textContent = data.enhancement?.applied ? "LLM · RRF" : "语义检索";
         ui.enhancementNote.hidden = !data.enhancement;
         ui.enhancementQueries.replaceChildren();
         if (data.enhancement) {
@@ -786,13 +786,32 @@
         }
         else
             ui.enhancementSummary.textContent = "";
-        const elapsed = Number.isFinite(data.elapsed_ms) ? `${Math.round(data.elapsed_ms)} ms` : "耗时未提供";
-        const candidates = Number.isFinite(data.total_candidates)
-            ? data.enhancement?.applied ? `合并原查询与改写后，在 ${data.total_candidates} 条候选资料中，`
-                : `在当前范围的 ${data.total_candidates} 条资料中，`
-            : "";
-        ui.resultSummary.textContent = `${candidates}展示 ${state.results.length} 条 · ${elapsed}`;
-        ui.resultContext.textContent = `本次查询：“${data.query}” · 语义检索 · ${context.type ? typeLabel(context.type) : "全部类型"} · 最多 ${context.limit} 条 · 语料 ${data.corpus_version}`;
+        const elapsed = Number.isFinite(data.elapsed_ms) ? `${Math.round(data.elapsed_ms)} ms` : "未提供";
+        const totalCount = Number.isFinite(data.total_candidates) ? data.total_candidates.toLocaleString("zh-CN") : null;
+        const totalScope = totalCount ? `${totalCount} 条资料` : "当前语料";
+        const queryHighlight = element("strong", "result-query-highlight", `「${data.query}」`);
+        if (state.results.length > 0) {
+            const methodPhrase = data.enhancement?.applied
+                ? `通过 LLM 扩展检索并以 RRF 融合排序，从 ${totalScope} 中选出 ${state.results.length} 条候选资料。`
+                : `完成本地语义检索，从 ${totalScope} 中选出 ${state.results.length} 条相近候选。`;
+            ui.resultSummary.replaceChildren(document.createTextNode("已围绕 "), queryHighlight, document.createTextNode(` ${methodPhrase}`));
+        }
+        else {
+            ui.resultSummary.replaceChildren(document.createTextNode("已围绕 "), queryHighlight, document.createTextNode(` 完成检索，在 ${totalScope} 中未找到匹配候选。`));
+        }
+        const metaEntries = [
+            ["检索方式", data.enhancement?.applied ? "LLM · RRF" : "本地语义检索"],
+            ["候选范围", totalCount ? `${totalCount} 条` : "本地语料"],
+            ["响应耗时", elapsed],
+            ["语料版本", data.corpus_version],
+        ];
+        if (context.type)
+            metaEntries.splice(1, 0, ["地点类型", typeLabel(context.type)]);
+        ui.resultContext.replaceChildren(...metaEntries.map(([label, value]) => {
+            const item = element("div", "result-meta-item");
+            item.append(element("dt", null, label), element("dd", null, value));
+            return item;
+        }));
         ui.resultContext.hidden = false;
         ui.empty.hidden = state.results.length > 0;
         if (state.results.length === 0) {
