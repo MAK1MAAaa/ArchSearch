@@ -96,6 +96,7 @@ const ArchSearchWorkspace = (() => {
       changed();
     }
     function measure(): void {
+      if (grid.hidden) return;
       const documentTop = grid.getBoundingClientRect().top + window.scrollY;
       const available = Math.max(430, window.innerHeight - documentTop - 14);
       grid.style.setProperty("--workspace-height", `${Math.round(available)}px`);
@@ -229,7 +230,7 @@ const ArchSearchWorkspace = (() => {
     if (typeof ResizeObserver !== "undefined" && search) new ResizeObserver(measure).observe(search);
     activateResults(); measure(); refreshSearchSummary();
     return {
-      openDetail, closeDetail, setSidebarCollapsed, refreshSearchSummary,
+      openDetail, closeDetail, setSidebarCollapsed, refreshSearchSummary, measure,
       isSidebarCollapsed: (): boolean => collapsed,
       setSearchResultCount: (count: number): void => { resultCount = count; updateToggleLabel(); },
       revealMaps: (): void => { if (narrow() && !collapsed) setSidebarCollapsed(true); },

@@ -162,7 +162,8 @@ button svg {
   color: var(--ink-muted);
 }
 
-.visually-hidden {
+.visually-hidden,
+.research-workbench:not(.workbench-idle) #search-title {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -337,6 +338,88 @@ select {
 /* ==========================================================================
    4. Search Command Bar & Notices
    ========================================================================== */
+
+.workbench-idle {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  background:
+    radial-gradient(ellipse at 50% 43%, var(--bg-surface) 0, transparent 66%),
+    var(--bg-canvas);
+}
+
+.workbench-idle > .page-shell {
+  display: grid;
+  flex: 1;
+  align-items: center;
+  padding-block: clamp(2rem, 8vh, 5rem);
+}
+
+.workbench-idle > .page-shell > main {
+  min-width: 0;
+}
+
+.workbench-idle .search-section {
+  position: relative;
+  width: min(100%, 48rem);
+  margin-inline: auto;
+  padding: 0;
+  background: transparent;
+  backdrop-filter: none;
+}
+
+.workbench-idle #search-title {
+  margin-bottom: clamp(1.25rem, 3.6vw, 2.25rem);
+  color: var(--ink-primary);
+  font: 700 clamp(2.5rem, 6vw, 5rem)/1.14 var(--font-serif);
+  letter-spacing: -.045em;
+  text-align: center;
+}
+
+.workbench-idle #search-form {
+  gap: 12px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.workbench-idle .search-input-row {
+  flex: 1 0 100%;
+  min-height: 64px;
+  padding: 5px 6px 5px clamp(10px, 2.4vw, 20px);
+  border-color: var(--border-strong);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.workbench-idle .search-input-row:focus-within {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(159, 71, 45, 0.11), var(--shadow-sm);
+}
+
+.workbench-idle .search-input-row input {
+  height: 48px;
+  font-size: clamp(1rem, 1.65vw, 1.125rem);
+}
+
+.workbench-idle .search-input-row input::placeholder {
+  color: var(--ink-muted);
+}
+
+.workbench-idle .primary-button {
+  min-height: 48px;
+}
+
+.workbench-idle .search-toolbar {
+  flex-basis: 100%;
+  justify-content: center;
+  gap: 8px;
+}
+
+.workbench-idle .search-toolbar .llm-settings-trigger {
+  margin-left: 0;
+}
 
 .search-section {
   position: sticky;

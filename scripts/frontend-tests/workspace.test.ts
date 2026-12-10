@@ -40,12 +40,14 @@ interface Helper {
   isSidebarCollapsed():boolean;
   setSearchResultCount(count:number):void;
   revealMaps():void;
+  measure():void;
   refreshSearchSummary():void;
 }
 const compiled=ts.transpileModule(readFileSync('src/archsearch/frontend/workspace.ts','utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.None}}).outputText;
-function setup(options:{saved?:string;small?:boolean;storageFails?:boolean}={}) {
+function setup(options:{saved?:string;small?:boolean;storageFails?:boolean;hidden?:boolean}={}) {
   const ids=['workspace','workspace-divider','workspace-sidebar','workspace-toggle-sidebar','workspace-toggle-sidebar-label','workspace-results-view','detail-dialog','detail-panel','close-detail','workspace-examples','llm-settings','search-filters','search-filter-summary','type-filter','limit-filter','map-tools','close-map-tools'];
   const nodes=new Map(ids.map(id=>[id,new Element()]));
+  nodes.get('workspace')!.hidden=options.hidden??false;
   nodes.get('workspace-sidebar')!.contained.add(nodes.get('workspace-results-view')!);
   nodes.get('map-tools')!.contained.add(nodes.get('close-map-tools')!);
   const document=new EventTarget() as EventTarget&{activeElement:Element|null;getElementById(id:string):Element|undefined;querySelector(selector:string):Element};
@@ -68,6 +70,21 @@ function setup(options:{saved?:string;small?:boolean;storageFails?:boolean}={}) 
 
 test('the workspace opens results without changing search state',()=>{
   const h=setup();assert.equal(h.node('workspace-results-view').hidden,false);assert.equal(h.writes.length,0);
+});
+
+test('workspace measurements wait for visibility and can run synchronously before map setup', () => {
+  const h = setup({hidden: true, saved: '{"sidebar_width":500}'});
+  const grid = h.node('workspace');
+  h.window.dispatchEvent(new Event('resize'));
+  assert.equal(grid.values.get('--workspace-height'), undefined);
+  assert.equal(grid.values.get('--sidebar-width'), undefined);
+
+  grid.hidden = false;
+  grid.bounds.top = 164;
+  h.helper.measure();
+  assert.equal(grid.values.get('--workspace-height'), '822px');
+  assert.equal(grid.values.get('--sidebar-width'), '500px');
+  assert.equal(h.writes.length, 0);
 });
 
 test('search progress, cancellation and retry are reachable outside the collapsible sidebar', () => {

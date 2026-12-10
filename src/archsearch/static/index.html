@@ -7,9 +7,8 @@
     <meta name="description" content="通过中文研究问题探索全球历史遗址资料、独立年代证据与历史政权疆域概略。">
     <title>考古图志 · 全球历史遗址资料检索</title>
     <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
-    <link rel="stylesheet" href="/static/styles.css?v=20261210-1">
+    <link rel="stylesheet" href="/static/styles.css?v=20261210-2">
     <link rel="stylesheet" href="/static/site-header.css">
-    <link rel="stylesheet" href="/static/site-reference.css">
     <script defer src="/static/vendor/leaflet/leaflet.js"></script>
     <script defer src="/static/research.js?v=20261207-1"></script>
     <script defer src="/static/map-view.js?v=20261125-11"></script>
@@ -17,13 +16,13 @@
     <script defer src="/static/registered-areas.js?v=20261125-11"></script>
     <script defer src="/static/llm.js?v=20261125-11"></script>
     <script defer src="/static/comparison.js?v=20261207-2"></script>
-    <script defer src="/static/workspace.js?v=20261125-11"></script>
-    <script defer src="/static/app.js?v=20261210-1"></script>
+    <script defer src="/static/workspace.js?v=20261210-2"></script>
+    <script defer src="/static/app.js?v=20261210-2"></script>
   </head>
-  <body class="research-workbench"><nav class="skip-navigation" aria-label="快捷导航"><a class="skip-link" href="#query">跳到检索</a><a class="skip-link" href="#workspace-toggle-sidebar">跳到资料面板</a><a class="skip-link" href="#map">跳到地图</a></nav>
+  <body class="research-workbench workbench-idle"><nav class="skip-navigation" aria-label="快捷导航"><a class="skip-link" href="#query">跳到检索</a><a class="skip-link" href="#workspace-toggle-sidebar" data-workbench-skip hidden>跳到资料面板</a><a class="skip-link" href="#map" data-workbench-skip hidden>跳到地图</a></nav>
     <!-- site:header -->
     <div class="page-shell"><main><section class="search-section" aria-labelledby="search-title">
-          <h1 id="page-title" class="visually-hidden">全球历史遗址研究地图工作台</h1><h2 id="search-title" class="visually-hidden">检索遗址资料</h2>
+          <h1 id="search-title">寻找一处遗址</h1>
           <form id="search-form" autocomplete="off">
             <label class="visually-hidden" for="query">描述你的研究问题</label>
             <div class="search-input-row">
@@ -126,7 +125,7 @@
           <div id="retry-panel" class="retry-panel" hidden><button id="retry-search" class="interaction-button" type="button" disabled>按原条件重试</button></div>
           <div id="service-error" class="notice error-notice" role="alert" hidden></div>
           <p id="announcement" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></p>
-        </section><section id="workspace" class="workspace" aria-label="资料与双图工作台">
+        </section><section id="workspace" class="workspace" aria-label="资料与双图工作台" hidden>
 <button id="workspace-toggle-sidebar" class="workspace-sidebar-toggle" type="button" aria-controls="workspace-sidebar" aria-expanded="true" aria-label="收起资料面板，扩大双图区域"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M12.5 5 7.5 10l5 5M3 4v12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="workspace-toggle-sidebar-label">收起资料</span></button>
 <aside id="workspace-sidebar" class="workspace-sidebar" aria-label="可收起的资料面板"><div class="workspace-sidebar-heading"><span>研究资料</span></div>
 <section id="workspace-results-view" class="workspace-tabpanel" aria-label="检索结果"><div id="results-panel" class="results-panel" aria-busy="false">
@@ -186,10 +185,7 @@
             </div>
 
             <footer class="map-footnote"><span><span class="legend-dot"></span>圆形编号：检索排名</span><span id="viewport-count" class="viewport-count" title="仅按本次返回候选的代表点中心统计，不改变检索与排序。" hidden>当前地图范围内 0 / 本次返回 0</span><span>定位点，非精确发掘坐标</span></footer>
-          </div></section><details id="workspace-reference" class="workspace-reference">
-            <summary><span class="reference-title">使用说明与来源许可</span><span class="reference-summary-meta">操作指南 · 阅读边界 · 数据署名</span></summary>
-            <!-- site:reference -->
-          </details></main></div><dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title"><aside id="detail-panel" class="detail-panel" aria-labelledby="detail-title" tabindex="-1" hidden>
+          </div></section></main></div><dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title"><aside id="detail-panel" class="detail-panel" aria-labelledby="detail-title" tabindex="-1" hidden>
                 <div class="detail-topline">
                   <span class="eyebrow small-eyebrow">SOURCE NOTE / 资料详情</span>
                   <div class="detail-topline-actions">

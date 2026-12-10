@@ -15,6 +15,7 @@
         requestError: byId("request-error", HTMLDivElement), announcement: byId("announcement", HTMLParagraphElement),
         statusDot: byId("status-dot", HTMLSpanElement), runtimeLabel: byId("runtime-label", HTMLSpanElement),
         runtimeCompact: byId("runtime-compact", HTMLSpanElement),
+        workspace: byId("workspace", HTMLElement),
         resultsPanel: byId("results-panel", HTMLDivElement), resultCount: byId("result-count", HTMLSpanElement),
         resultSummary: byId("result-summary", HTMLParagraphElement), activeMode: byId("active-mode", HTMLSpanElement),
         resultContext: byId("result-context", HTMLParagraphElement), exampleHint: byId("example-hint", HTMLParagraphElement),
@@ -58,6 +59,10 @@
     let linkError = initialLink.error ?? initialView.error ?? initialComparison.error;
     let invalidLink = linkError !== null;
     let pendingSelectionRestore = !invalidLink && initialView.selection.site !== null;
+    // Old workbench URLs could record drifting centers even at the default world zoom.
+    const hasStandaloneMapView = !invalidLink && !initialLink.request && !initialView.selection.site
+        && ((initialView.view?.year ?? 117) !== 117 || !initialComparison.state.sync_centers
+            || [initialComparison.state.modern_view, initialComparison.state.history_view].some((view) => (view?.zoom ?? 1) > 1));
     let currentLink = window.location.href;
     let runtimeRefresh = null;
     let mapView = null;
@@ -66,6 +71,7 @@
     let verifiedDetail = null;
     let currentRegisteredAreasVersion = null;
     let historyView = null;
+    let historyStatus;
     let selectedPhaseId = null;
     let restoringView = true;
     let initialStatePending = true;
@@ -296,15 +302,8 @@
         ui.statusDot.className = "status-dot";
         try {
             const status = await api("/api/status");
-            historyView?.configure(status.history);
-            if (restoringView) {
-                restoringView = false;
-                if (initialView.view) {
-                    historyView?.setBasemap(initialView.view.basemap, "site");
-                    historyView?.setBoundaries(initialView.view.boundaries, "site");
-                    historyView?.setYear(initialView.view.year, "site");
-                }
-            }
+            historyStatus = status.history;
+            configureHistory();
             state.statusLoaded = true;
             state.corpusReady = Number(status.corpus?.count) > 0;
             currentCorpusVersion = typeof status.corpus?.version === "string" ? status.corpus.version : null;
@@ -578,6 +577,66 @@
                 marker.setLatLng([location.lat, ArchSearchMapView.wrapLongitude(location.lng, center)]);
             }
         });
+    }
+    function configureHistory() {
+        if (!historyView)
+            return;
+        historyView.configure(historyStatus);
+        if (!restoringView)
+            return;
+        restoringView = false;
+        if (initialView.view) {
+            historyView.setBasemap(initialView.view.basemap, "site");
+            historyView.setBoundaries(initialView.view.boundaries, "site");
+            historyView.setYear(initialView.view.year, "site");
+        }
+    }
+    function revealWorkspace(restoreCameras = true) {
+        if (!ui.workspace.hidden)
+            return;
+        ui.workspace.hidden = false;
+        document.body.classList.remove("workbench-idle");
+        document.querySelectorAll("[data-workbench-skip]").forEach((link) => { link.hidden = false; });
+        ArchSearchWorkspace.measure();
+        initializeMap();
+        mapComparison = ArchSearchComparison.create({
+            modern: state.map, historical: historicalMap, initial: initialComparison.state,
+            onSelect: (id, opener, options) => { void selectSite(id, { fromMap: true, opener, moveMap: options?.moveMap ?? true, showDetail: options?.moveMap !== false }); },
+            onChanged: saveViewLink,
+            onEvidence: openCurrentDetail,
+        });
+        if (!restoreCameras)
+            mapComparison.noteInteraction();
+        historyView = ArchSearchHistory.create({
+            map: historicalMap, tiles: null, fixedHistorical: true, automaticOnly: true, sharedRenderer: mapComparison.getHistoricalRenderer(),
+            onCommittedView: saveViewLink,
+            onUserAction: () => {
+                restoringView = false;
+                if (invalidLink) {
+                    invalidLink = false;
+                    linkError = null;
+                }
+            },
+        });
+        mapView = ArchSearchMapView.create({ map: state.map, countLabel: ui.viewportCount, scopeLabel: "现代图范围内" });
+        registeredAreas = ArchSearchRegisteredAreas.create({
+            map: state.map,
+            onShow: () => {
+                closeDetail(false);
+                if (window.matchMedia("(max-width: 780px)").matches) {
+                    byId("registered-areas-show", HTMLButtonElement).scrollIntoView({ block: "nearest", behavior: "instant" });
+                    byId("map", HTMLDivElement).scrollIntoView({ block: "start", behavior: "instant" });
+                }
+            },
+            onVisibilityChange: (visible) => { ui.detailPanel.classList.toggle("is-viewing-registered-area", visible); },
+            getPadding: () => {
+                return { topLeft: [24, 24], bottomRight: [24, 24] };
+            },
+        });
+        ui.mapEmptyLabel.hidden = true;
+        registeredAreas.setCorpusVersion(currentCorpusVersion, currentRegisteredAreasVersion);
+        if (state.statusLoaded)
+            configureHistory();
     }
     function fitMap() {
         if (!state.map)
@@ -942,6 +1001,10 @@
         unresolvedSearchLink = null;
         linkError = null;
         invalidLink = false;
+        if (pendingSelectionRestore && ui.workspace.hidden && state.selectedId === initialView.selection.site) {
+            state.detailController?.abort();
+            state.selectedId = null;
+        }
         pendingSelectionRestore = false;
         state.restoringLink = false;
         if (restoringSearchController && restoringSearchController === state.searchController)
@@ -985,7 +1048,7 @@
             pendingSelectionRestore = false;
         }
         else if (request && prepareLinkedSearch(request)) {
-            const search = runSearch(request);
+            const search = runSearch(request, true);
             restoringSearchController = state.searchController;
             try {
                 await search;
@@ -1065,7 +1128,7 @@
         setLoading(false, "cancelled");
         announce(state.searchFeedback);
     }
-    async function runSearch(request) {
+    async function runSearch(request, restoring = false) {
         ArchSearchWorkspace.activateResults({ focus: false });
         if (state.searching && state.activeSearch && sameRequest(state.activeSearch, request))
             return;
@@ -1116,6 +1179,7 @@
             const enhancement = ArchSearchResearch.validateEnhancement(request, data.enhancement);
             if (enhancement)
                 data.enhancement = enhancement;
+            revealWorkspace(restoring);
             renderResults(data, { type: request.type, limit: request.limit, country: request.country, region: request.region,
                 ...(request.subdivision ? { subdivision: request.subdivision } : {}),
                 ...(request.enhance ? { enhance: true, llm_revision: request.llm_revision } : {}) });
@@ -1205,7 +1269,7 @@
     }
     function saveViewLink() {
         ui.exportResults.disabled = state.completedSearch === null;
-        if (initialStatePending || invalidLink || pendingSelectionRestore || unresolvedSearchLink)
+        if (ui.workspace.hidden || initialStatePending || invalidLink || pendingSelectionRestore || unresolvedSearchLink)
             return;
         const link = ArchSearchResearch.buildLink(new URL(window.location.href), state.completedSearch?.request ?? null, historyView?.getView() ?? null, { site: state.selectedId, phase: selectedPhaseId }, null, mapComparison?.state() ?? null);
         currentLink = link;
@@ -1661,6 +1725,7 @@
                 historyView?.retainBackground("所选资料没有已核验的明确年份；历史图保留最后成功背景。");
         };
         if (known) {
+            revealWorkspace(restoring);
             choosePhase(known);
             presentSelection(known, result?.matched_fields ?? [], true, moveMap);
             if (!showDetail && moveMap && !restoring) {
@@ -1688,6 +1753,7 @@
                 return;
             if (!isRecord(site) || site.id !== id)
                 throw new Error("详情返回的遗址编号与当前选择不一致。");
+            revealWorkspace(restoring);
             if (!known || JSON.stringify(site) !== JSON.stringify(known)) {
                 if (!known)
                     choosePhase(site);
@@ -1814,41 +1880,8 @@
     }
     llmView = ArchSearchLlm.create({ onChange: () => { updateSearchAvailability(); } });
     llmView.setRequested(pendingLink?.enhance === true);
-    initializeMap();
-    mapComparison = ArchSearchComparison.create({
-        modern: state.map, historical: historicalMap, initial: initialComparison.state,
-        onSelect: (id, opener, options) => { void selectSite(id, { fromMap: true, opener, moveMap: options?.moveMap ?? true, showDetail: options?.moveMap !== false }); },
-        onChanged: saveViewLink,
-        onEvidence: openCurrentDetail,
-    });
-    historyView = ArchSearchHistory.create({
-        map: historicalMap, tiles: null, fixedHistorical: true, automaticOnly: true, sharedRenderer: mapComparison.getHistoricalRenderer(),
-        onCommittedView: saveViewLink,
-        onUserAction: () => {
-            restoringView = false;
-            if (invalidLink) {
-                invalidLink = false;
-                linkError = null;
-            }
-        },
-    });
-    mapView = ArchSearchMapView.create({ map: state.map, countLabel: ui.viewportCount, scopeLabel: "现代图范围内" });
-    registeredAreas = ArchSearchRegisteredAreas.create({
-        map: state.map,
-        onShow: () => {
-            closeDetail(false);
-            if (window.matchMedia("(max-width: 780px)").matches) {
-                byId("registered-areas-show", HTMLButtonElement).scrollIntoView({ block: "nearest", behavior: "instant" });
-                byId("map", HTMLDivElement).scrollIntoView({ block: "start", behavior: "instant" });
-            }
-        },
-        onVisibilityChange: (visible) => { ui.detailPanel.classList.toggle("is-viewing-registered-area", visible); },
-        getPadding: () => {
-            return { topLeft: [24, 24], bottomRight: [24, 24] };
-        },
-    });
-    ui.mapEmptyLabel.hidden = true;
-    registeredAreas.setCorpusVersion(currentCorpusVersion, currentRegisteredAreasVersion);
+    if (hasStandaloneMapView)
+        revealWorkspace();
     updateSelectionControls();
     updateSearchAvailability();
     refreshRuntime().then(finishLinkRestore).finally(() => { mapComparison?.restoreInitialViews(); initialStatePending = false; saveViewLink(); });

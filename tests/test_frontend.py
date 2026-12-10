@@ -67,22 +67,29 @@ def test_homepage_and_legacy_workbench_links(tmp_path: Path, sample_sites: list[
         assert 'href="/" aria-label="考古图志首页"' in workbench.text
 
 
-def test_pages_share_navigation_and_complete_reference(
+def test_only_landing_shows_navigation_and_complete_reference(
     tmp_path: Path, sample_sites: list[Site],
 ) -> None:
     with TestClient(create_app(home=tmp_path, sites=sample_sites)) as client:
         landing = client.get("/").text
         workbench = client.get("/explore").text
         for page in (landing, workbench):
-            assert 'href="/#reference"' in page
             assert "ARCHSEARCH" in page
-            assert 'id="reference-usage"' in page and "先发现，再核验。" in page
-            assert 'id="reference-limits"' in page and "分数与匹配" in page
-            assert 'id="reference-sources"' in page and "Singapore Open Data Licence 1.0" in page
-            assert "<!-- site:" not in page and "{{ header_action_" not in page
-        assert "进入工作台" in landing
-        assert "返回首页" in workbench and 'id="refresh-status"' in workbench
+            assert 'href="/" aria-label="考古图志首页"' in page
+            assert "<!-- site:" not in page
+        assert 'aria-label="首页导航"' in landing and 'href="/#reference"' in landing
+        assert 'id="reference-usage"' in landing and "先发现，再核验。" in landing
+        assert 'id="reference-limits"' in landing and "分数与匹配" in landing
+        assert 'id="reference-sources"' in landing and "Singapore Open Data Licence 1.0" in landing
+        assert 'class="site-header-action" href="/explore">进入工作台' in landing
         assert "<script" not in landing
+        assert 'class="site-nav"' not in workbench
+        assert 'class="site-header-action"' not in workbench
+        assert 'id="workspace-reference"' not in workbench
+        assert 'id="reference-sources"' not in workbench
+        assert 'id="refresh-status"' in workbench and 'id="query"' in workbench
+        assert re.search(r'<body\b[^>]*\bclass="[^"]*\bworkbench-idle\b', workbench)
+        assert re.search(r'<section\b(?=[^>]*\bid="workspace")[^>]*\shidden(?:\s|>)', workbench)
         assert client.get("/static/landing.html").text == landing
         assert client.get("/static/index.html").text == workbench
 

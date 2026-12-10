@@ -87,11 +87,14 @@ _TIANDITU_IMAGE_SOURCES = tuple(f"https://t{subdomain}.tianditu.gov.cn" for subd
 _TEMPLATE_DIR = PACKAGE_DIR / "templates"
 
 
-def _render_page(filename: str, action_href: str, action_label: str, **fields: str) -> HTMLResponse:
+def _render_page(filename: str, *, is_landing: bool = False, **fields: str) -> HTMLResponse:
     header = (_TEMPLATE_DIR / "site-header.html").read_text(encoding="utf-8")
-    header = header.replace("{{ header_action_href }}", escape(action_href))
-    header = header.replace("{{ header_action_label }}", escape(action_label))
-    reference = (_TEMPLATE_DIR / "site-reference.html").read_text(encoding="utf-8")
+    navigation = ""
+    reference = ""
+    if is_landing:
+        navigation = (_TEMPLATE_DIR / "site-navigation.html").read_text(encoding="utf-8")
+        reference = (_TEMPLATE_DIR / "site-reference.html").read_text(encoding="utf-8")
+    header = header.replace("<!-- site:navigation -->", navigation)
     document = (STATIC_DIR / filename).read_text(encoding="utf-8")
     document = document.replace("<!-- site:header -->", header)
     document = document.replace("<!-- site:reference -->", reference)
@@ -534,7 +537,7 @@ def create_app(
         if not _WORKBENCH_SHARE_PARAMETERS.isdisjoint(request.query_params):
             return RedirectResponse(f"{WORKBENCH_PATH}?{request.url.query}")
         return _render_page(
-            "landing.html", WORKBENCH_PATH, "进入工作台",
+            "landing.html", is_landing=True,
             corpus_records=f"{len(corpus):,}",
             corpus_countries=f"{len(catalogue_index.country_counts):,}",
             corpus_regions=f"{len(catalogue_index.region_counts):,}",
@@ -544,7 +547,7 @@ def create_app(
     @app.api_route("/static/index.html", methods=["GET", "HEAD"], include_in_schema=False)
     @app.get(WORKBENCH_PATH, include_in_schema=False)
     def workbench() -> HTMLResponse:
-        return _render_page("index.html", "/", "返回首页")
+        return _render_page("index.html")
 
     app.mount("/static", StaticFiles(directory=STATIC_DIR, check_dir=False), name="static")
     return app
