@@ -23,10 +23,6 @@ const ArchSearchWorkspace = (() => {
         const resultPanel = node("workspace-results-view");
         const dialog = node("detail-dialog"), detail = node("detail-panel"), close = node("close-detail");
         const modelDialog = node("llm-settings");
-        const typeFilter = document.getElementById("type-filter");
-        const limitFilter = document.getElementById("limit-filter");
-        const filterSummary = document.getElementById("search-filter-summary");
-        const filterMenu = document.getElementById("search-filters");
         const mapTools = node("map-tools");
         const closeMapTools = document.getElementById("close-map-tools");
         let width = defaultWidth, preferredWidth = defaultWidth;
@@ -203,19 +199,8 @@ const ArchSearchWorkspace = (() => {
             restoreFocus = true;
             window.dispatchEvent(new Event("archsearch:detailclose"));
         });
-        function refreshSearchSummary() {
-            if (!typeFilter || !limitFilter || !filterSummary || !filterMenu)
-                return;
-            const typeLabel = typeFilter.value ? typeFilter.selectedOptions[0]?.textContent?.trim() || typeFilter.value : "全部";
-            const limit = limitFilter.value || "10";
-            filterSummary.textContent = `${typeLabel} · ${limit} 条`;
-            filterSummary.title = `地点类型：${typeLabel}；结果数：${limit} 条`;
-            filterMenu.dataset.active = String(Boolean(typeFilter.value) || limit !== "10");
-        }
-        typeFilter?.addEventListener("change", refreshSearchSummary);
-        limitFilter?.addEventListener("change", refreshSearchSummary);
         const examplesMenu = node("workspace-examples");
-        const menus = filterMenu ? [examplesMenu, filterMenu] : [examplesMenu];
+        const menus = [examplesMenu];
         function lockedExamplesMenu(menu) {
             return menu === examplesMenu && Boolean(document.body?.classList?.contains("workbench-idle"));
         }
@@ -286,9 +271,8 @@ const ArchSearchWorkspace = (() => {
             new ResizeObserver(measure).observe(search);
         activateResults();
         measure();
-        refreshSearchSummary();
         return {
-            openDetail, closeDetail, setSidebarCollapsed, refreshSearchSummary, measure,
+            openDetail, closeDetail, setSidebarCollapsed, measure,
             isSidebarCollapsed: () => collapsed,
             setSearchResultCount: (count) => { resultCount = count; updateToggleLabel(); },
             revealMaps: () => { if (narrow() && !collapsed)

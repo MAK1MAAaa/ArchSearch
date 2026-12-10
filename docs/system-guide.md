@@ -2,13 +2,13 @@
 
 安装和日常启动见[项目 README](../README.md)。本指南保留详细操作、来源批次、重建、接口与维护说明。除“本地阶段汇报”明确要求进入材料目录外，所有终端命令均在仓库根目录执行；示例中的`src/`、`scripts/`及`.archsearch/`仍是仓库根相对路径。
 
-目录：[当前范围](#scope) · [地图与浏览](#usage) · [资料与许可](#sources) · [开发、重建与评测](#development) · [远程访问](#remote) · [历史截图与汇报](#appendix)
+目录：[当前范围](#scope) · [地图与浏览](#usage) · [资料与许可](#sources) · [开发、重建与评测](#development) · [远程访问](#remote) · [界面实景与汇报](#appendix)
 
 <a id="scope"></a>
 
 ## 当前范围
 
-当前语料`global-v25`共7602条，覆盖248个来源国家／地区标签和7个资料分组，详见[公共文化点位补充](#公共文化点位补充)。基础检索使用本地CPU运行`multilingual-e5-small`，并提供BM25切换；现在可选Ollama／OpenAI兼容API进行查询改写与RRF排名融合。模型设置、启动和实际限制见[LLM查询增强说明](llm-search.md)，生成内容不替代来源证据。
+当前语料 `global-v25` 共 7,602 条，覆盖 248 个来源国家／地区标签和 7 个资料分组，详见[公共文化点位补充](#公共文化点位补充)。工作台前端以本地 CPU 运行 `intfloat/multilingual-e5-small` 执行中文／多语种语义检索，并可在右上角“设置”中接入 OpenAI 兼容 API 进行查询改写与 RRF 排名融合（后端接口及离线评测继续保留 BM25 基线，`.env` 亦兼容原生 Ollama）。模型设置、启动和实际限制见[LLM查询增强说明](llm-search.md)，生成内容不替代来源证据。
 
 ### 公共文化点位补充
 
@@ -398,53 +398,51 @@ uv run --no-sync python -X utf8 -m archsearch.target_data --cohort sparse_midway
 
 ## 地图与浏览使用
 
-页面底部“使用说明与来源许可”集中提供操作指南、资料阅读边界和来源署名。外层及各分组均可独立折叠；按需展开阅读，原始许可链接、取得日期及逐条资料中的权利说明继续保留。
+宣传首页（`/`）采用零 `<script>` 纯静态架构与纯 CSS 过渡，依次呈现首屏与语料概况、研究工作台实景（`#workbench`）、双图对照（`#compare`）、遗址档案（`#evidence`）、典型遗址入口（`#places`），以及位于页尾的三章全幅 `#reference`（`01 / 使用方法`、`02 / 资料范围与阅读边界`、`03 / 来源与许可`）；所有原始许可链接、取得日期及逐条资料中的权利说明均完整保留。
 
 ### 阅读结果与证据
 
-页面提供港口、浴场、别墅庄园、剧场、佛教石窟、工业遗产、南美考古、Menjez原名以及莎士比亚墓的示例。一般示例沿当前模式使用中文问题／保留原文专名或英文关键词，并同步选择类型；明确标为“Menjez 原名 · BM25”的末项由用户主动选择关键词基线。它们用于熟悉操作，不代表总体检索效果；原固定20对双语问题保持，另有各批次独立诊断查询，全部未确认相关性标注。
+检索工作台（`/explore`）内置 11 项中文示例：`港口遗址`、`罗马浴场`、`乡村别墅`、`古代剧场`、`佛教石窟`、`莎士比亚墓`、`工业遗产`、`南美考古`、`李鄭屋漢墓`、`新加坡古迹`、`巴西文化遗址`。这些示例用于快速体验跨语种语义发现与双图对照，不代表总体检索效果；原固定 20 对双语问题及各批次独立诊断查询继续保留于离线评测，全部未确认人工相关性标注。
 
-结果上方保留成功提交时的查询、模式、类型、结果上限和资料版本。语义模式显示参与排序的资料数量，BM25显示有字词匹配的数量；这些数量不代表经人工确认的相关地点。改写输入或请求失败后，旧结果仍与原来的查询上下文对应。不同模式、不同查询的分数不能直接比较。
+结果栏顶部的中文概要区（`.result-overview`）以中文说明与 2×2 元信息网格展示本次查询、检索方式、候选范围、耗时与语料版本；开启 LLM 增强时，模型名称、增强耗时、RRF 融合说明及可展开的“查看本次实际检索查询”列表统一合并在该概要区内（不再渲染独立提示框）。改写输入或请求失败后，旧结果仍与原来的查询上下文对应；不同查询的语义或 RRF 分数均不是相关概率，不能直接跨查询数值比较。
 
-目录式描述优先展示可用的原始补充记录，并注明原文来源；`Untitled`显示为“未命名地点 · #编号”，详情继续保留来源标题。空补充字段和字面值`None`/`null`明确标为未提供，不生成中文历史摘要，也不改变规范化语料及索引文本。
+目录式描述优先展示可用的原始补充记录，并注明原文来源；`Untitled` 显示为“未命名地点 · #编号”，详情继续保留来源标题。空补充字段和字面值 `None` / `null` 明确标为未提供，不生成中文历史摘要，也不改变规范化语料及索引文本。
 
-原500条详情保留入选所需的`roman`分期依据，其他时期关联可展开阅读。起止年份属于整条名称或位置记录，可能跨越多个时期，不能当作单个分期的边界或遗址建造年代。负年显示为公元前，正年显示为公元；缺失值和0保持明确的来源状态。`confidence`与`association_certainty`提供中文释义并保留原值，推断类注明“无同时代证据”，依据[官方置信词表](https://pleiades.stoa.org/vocabularies/attestation-confidence)；`precise`/`rough`遵循[官方GIS字段定义](https://atlantides.org/downloads/pleiades/gis/)，不承诺米级误差或发掘坐标，概略代表点可能只是一个范围的中心。新增全球资料另外展示权威出处、Wikidata身份与代表点来源。
+原 500 条详情保留入选所需的 `roman` 分期依据，其他时期关联可在遗址档案中查阅。起止年份属于整条名称或位置记录，可能跨越多个时期，不能当作单个分期的边界或遗址建造年代。负年显示为公元前，正年显示为公元；缺失值和 0 保持明确的来源状态。`confidence` 与 `association_certainty` 提供中文释义并保留原值，推断类注明“无同时代证据”，依据[官方置信词表](https://pleiades.stoa.org/vocabularies/attestation-confidence)；`precise` / `rough` 遵循[官方GIS字段定义](https://atlantides.org/downloads/pleiades/gis/)，不承诺米级误差或发掘坐标，概略代表点可能只是一个范围的中心。新增全球资料另外展示权威出处、Wikidata 身份与代表点来源。
 
-“原文字词匹配字段”仅说明词面重叠，不解释语义模型的排序依据。顶部“示例与说明”和页面下方的方法指南说明发现、比较、核验三步用法，以及抽样范围、多标签类型计数、代表点和检索分数的阅读边界。
+“原文字词匹配字段”仅说明词面重叠，不解释语义模型的排序依据。首页 `#reference` 的三个独立章节完整说明发现、阅读、核验三步方法，以及语料范围、断代三态、多标签类型计数、代表点与检索分数的阅读边界。
 
 ### 检索与地图交互
 
-检索区保留问题输入与示例，默认返回 10 条结果；初始未搜索时示例直接展开在搜索框下方并隐藏“示例”按钮，首次搜索后自动收起为“示例”入口，不悬浮覆盖地图。本地服务状态刷新、OpenAI 兼容 API 模型配置及LLM增强开关统一收进右上角“设置”弹窗，顶部入口仅展示服务状态指示灯，完整服务状态与长模型名在弹窗内展示；支持关闭按钮、Escape和遮罩关闭，返回原入口，不因关闭自动应用草稿或开启增强。手机端保持紧凑工具栏，配置内容在弹窗内滚动。
+工作台初始以居中态呈现“寻找一处遗址”检索框，并在下方直接展开示例标签（初始隐藏“示例”按钮），默认返回 10 条相近候选（前端已移除筛选下拉与条数选择器，保持界面简洁；后端接口仍保留筛选参数）。首次查询成功后自动展开左侧资料面板与右侧双图，示例收拢为位于“开始检索”左侧的“示例”下拉按钮。本地服务状态刷新、OpenAI 兼容 API 模型配置及 LLM 增强开关统一收进右上角带状态指示灯的“设置”弹窗，顶部入口仅展示指示灯与“设置”字样；弹窗支持关闭按钮、`Escape` 和遮罩关闭并返回原入口，不因关闭自动应用草稿或开启增强。手机端保持紧凑布局，设置内容在弹窗内滚动。
 
-顶部集中检索和运行状态，标题范围随实际加载的语料更新；左侧悬浮资料面板可展开／收起，其中“检索结果／全库浏览”分别保留检索候选与无查询目录。桌面展开时为地图预留空间，收起后双图铺满工作区；可拖动面板右缘，或聚焦分隔条后用左右方向键、Home／End调整宽度。宽度与收起状态保存在本机，旧版宽度偏好兼容。
+工作区展开后左侧为可收起、可拖动调宽（`280–580 px`，亦支持键盘聚焦分隔条用方向键及 `Home` / `End` 调节）的资料面板，聚焦展示 `RESULTS / 候选资料` 概要、研究工具（“复制研究链接”“导出本次结果”）与候选列表；收起后双图铺满工作区，且顶部入口显示当前结果数量。宽度与收起状态保存在本机，旧版宽度偏好兼容；无查询目录接口（`/api/sites`、`/api/catalogue`）继续由后端提供并兼容旧分享链接中的目录参数。
 
-窄屏首次默认收起面板，两图上下排列。检索完成后，收起的面板入口会显示结果数，点击即可阅读列表。主动定位有主图代表点的候选会收起面板显示两图。详情使用独立弹窗，关闭后回到仍可见的入口。极区定位会展开全库中的独立示意。详见[悬浮面板与双图操作](map-comparison.md)。
+窄屏首次默认收起资料面板，两图上下排列。检索完成后，收起的面板入口显示结果数，点击即可展开阅读；主动定位有主图代表点的候选会自动收起面板返回双图。遗址详情采用独立 `ARCHIVE DOSSIER · 遗址档案` 弹窗，关闭后回到仍可见的入口。详见[双图操作与年代状态](map-comparison.md)。
 
-工作区展开后同时展示现代与历史两图。现代图优先使用天地图官方矢量底图和中文注记。历史图使用本地 Natural Earth 参照和 Clio 历史疆域，默认背景为全球视图、公元 117 年。两图共享结果、选择和缩放（共同 1—9 级），主动选址统一为 4 级区域视图，中心位置可独立控制或同步。历史复合政体以无填色虚线绘制，点击可查看来源原名、适用时段和许可。[双图操作与年代状态](map-comparison.md) · [天地图配置与标准样图核对](modern-boundaries.md)
+双图区域左右并列呈现“现代位置”与“历史政权疆域概略”。现代图优先加载天地图官方矢量底图与中文注记，历史图使用本地 Natural Earth 参照与 Cliopatria 历史疆域（默认参考年为公元 117 年）。两图**保持常开同步平移与同级缩放**（共同 1—9 级），主动定位统一使用 4 级区域视图。两图缩放 `+ / −` 与滑块统一置于左侧上下居中并在移开后自动收起；现代图左下角审图号（如 `GS(2026)4921号`）、右上角正方形指南针与两图右下角 `© 来源` 均默认半透明，悬停、聚焦或展开时清晰可见。历史复合政体以无填色虚线绘制，点击可查看来源原名、适用时段和许可。[双图操作与年代状态](map-comparison.md) · [天地图配置与标准样图核对](modern-boundaries.md)
 
-地图上方“图层与说明”默认收起，包含平移同步、现代／历史图例和来源。标题与实际成功背景年保持可见。无候选且未选地点时收起操作，出现候选或选中全库资料后恢复。手机端缩放和操作入口至少 44 px。
+地图上方“图层与说明”默认收起，包含现代底图说明、历史疆域图例、来源及适用范围说明（不设同步开关）。候选操作栏显示当前选中序号、总数、地点名以及“查看详情”和“定位选中”两个操作按钮（已移除“全部点位”“上一条”“下一条”）。标题旁状态徽章常显底图与实际成功背景年，悬停或聚焦可展开联动详情。
 
-主动点击或键盘确认遗址时，默认历史阶段的明确单年自动切图；约略年份、区间、时期及断代未知只展示来源证据，并保留最后成功的历史背景，不挑选任意年份。详情列出全部来源阶段供阅读；旧分享链接的已保存年份与阶段仍可恢复。悬停或聚焦预览不切年。来源早于公元前3400年等超出覆盖的阶段保持真实日期并提示“该年份无可用疆域数据”，保留成功地图，不夹到最近年份。
+主动点击或键盘确认遗址时，默认历史阶段的明确单年自动切图；约略年份、区间、时期及断代未知只展示来源证据，并保留最后成功的历史背景，不挑选任意年份。遗址档案弹窗列出全部来源阶段供阅读；旧分享链接的已保存年份与阶段仍可恢复。悬停或聚焦预览不切年。来源早于公元前 3400 年等超出覆盖的阶段保持真实日期并提示“该年份无可用疆域数据”，保留成功地图，不夹到最近年份。
 
-右图的醒目联动状态比较来源年代与实际成功背景年，保留参考背景时明确“不能视为该遗址年代”。当前只有33条默认阶段为明确单年，其他资料使用最后成功的背景年。旧链接指定不同背景、请求失败或超范围时会展示实际背景年及来源年代。新检索清除所选资料后同步清除旧语境。旧15／4级双图链接按历史缩放对齐，并提示尺度已调整，分别保存的中心仍可恢复。
+右图状态提示比较来源年代与实际成功背景年，保留参考背景时明确说明“不能视为该遗址年代”。当前仅有 33 条默认阶段为明确单年，其他资料保留最后成功的背景年。旧链接指定不同背景、请求失败或超范围时会分别展示实际背景年及来源年代。新检索清除所选资料后同步清除旧语境。旧 15／4 级双图链接按历史缩放对齐并提示尺度已调整。
 
-年份请求采用200毫秒防抖、请求取消与响应身份检查。切换到另一处资料会取消前一处尚未提交的年份；旧成功或旧失败响应都不能回写新视图。失败时错误提示与“当前地图”年份分开展示，疆域及年份标签保持最后成功状态。遗址标记在疆域之上，位置仅供参照，不自动判断历史政治归属。跨日期变更线的结果按最短经度弧定位，显示副本保持源坐标不变，列表和地图范围统计仍对应原候选。
+年份请求采用 200 毫秒防抖、请求取消与响应身份检查。切换到另一处资料会取消前一处尚未提交的年份；旧成功或旧失败响应都不能回写新视图。失败时错误提示与当前地图年份分开展示，疆域及年份标签保持最后成功状态。遗址标记在疆域之上，位置仅供参照，不自动判断历史政治归属。跨日期变更线的结果按最短经度弧定位，显示副本保持源坐标不变，列表和地图范围统计仍对应原候选。
 
-顶部检索区在请求期间显示进度和“取消本次检索”，资料面板收起时仍可操作。首次语义检索可能需要加载本地模型。相同条件只提交一次，改写问题后可以主动重提。取消会停止浏览器等待并保留上次的列表、地图、链接和导出快照。已经开始的服务端计算可能仍会完成。
+顶部检索区在请求期间显示进度和“取消本次检索”，资料面板收起时仍可操作。首次语义检索可能需要加载本地模型。相同条件只提交一次，改写问题后可主动重提。取消会停止浏览器等待并保留上次的列表、地图、链接和导出快照。已经开始的服务端计算可能仍会完成。
 
-请求失败后可在顶部选择“按原条件重试”，使用失败时的查询、模式、类型、结果上限和地域条件发起检索。筛选区和空结果区均可清除当前类型。清空问题会结束对旧请求的等待。
+请求失败后可在顶部点击“按原条件重试”，按失败时的查询条件重新发起检索。清空问题会结束对旧请求的等待。右上角“设置”弹窗内的“刷新状态”按钮会重新检查后端运行状态与模型就绪状态，模型准备完成后刷新即可解锁检索。
 
-右上角“设置”弹窗内的刷新按钮会同时检查运行状态并重新加载类型，首次类型加载失败后可用该按钮重试。刷新幂等替换类型选项并保留当前选择，不会清除并发出现的搜索错误；类型暂时刷新失败时保留之前加载成功的选项，已失效的选择会明确提示，要求改选或主动清除。
+列表卡片点击或键盘确认会选中并定位两张地图；卡片中的“资料详情”、地图编号标记及候选栏“查看详情”均打开新版 `ARCHIVE DOSSIER · 遗址档案` 弹窗。“定位选中”关闭详情、将同一代表点重新定位到两张地图并聚焦现代标记。
 
-地图上方可按当前结果排名逐条浏览，显示选中序号、总数及地点名；首末位置不会循环。列表卡片点击或键盘确认会选中并定位两张地图；卡片的“资料详情”、地图编号标记及“查看详情”打开弹窗。“定位选中”关闭详情、将同一代表点重新定位到两张地图并聚焦现代标记。“全部点位”恢复当前返回结果的整体范围。
+悬停或用键盘聚焦结果卡片、地图标记，会同时预览对应的卡片与标记，并显示地点提示；焦点预览优先于鼠标。预览保留原来的选中项，不主动移动地图、滚动列表或请求详情；点击或 `Enter` / 空格才选择资料。重合点位也可以通过列表逐条预览与选择。
 
-悬停或用键盘聚焦结果卡片、地图标记，会同时预览对应的卡片与标记，并显示地点提示；焦点预览优先于鼠标。预览保留原来的选中项，不主动移动地图、滚动列表或请求详情；点击或Enter/空格才选择资料。重合点位也可以通过列表逐条预览与选择。
+地图下方显示“当前地图范围内 X / 本次返回 N”，按代表点中心是否落在现代图容器内计算，详情弹窗不参与范围计算；列表为范围外地点提示“当前地图范围外”，无有效标记时说明无可用代表点。平移、缩放和调整窗口大小会更新提示，仍保留原始排名和全部返回候选，不提交新的检索。
 
-地图下方显示“当前地图范围内 X / 本次返回 N”，按代表点中心是否落在整个地图容器内计算，详情弹窗不参与地图容器范围计算；列表只为范围外地点提示“当前地图范围外”，无有效标记时说明无可用代表点。平移、缩放和调整窗口大小会更新提示，仍保留原始排名和全部返回候选，不提交新的检索；该候选提示与主动固定的目录范围条件独立。
+新版遗址档案弹窗顶部吸顶栏提供“导出资料 JSON”与关闭按钮，主体依次为徽章与遗址 ID、暖石色四列对齐核心指标条（代表坐标、断代阶段、地点类型、来源地区）以及 `概览与年代`、`空间与档案`、`来源与许可` 三页签分区，包含无边框中英对照正文、纵向历史年代时间轴、来源公开登记范围多边形控制及可追溯原文链接。支持 `Escape`、关闭按钮及点击遮罩关闭，焦点返回实际打开按钮；关闭不清除选中项或已经主动显示的来源范围。晚到的详情响应不会重新打开已关闭的弹窗。
 
-当前详情为独立弹窗，原文、来源、断代和可用的来源范围均在其中。支持Escape、关闭按钮及点击遮罩关闭，焦点返回实际打开按钮；关闭不清除选中项或已经主动显示的来源范围。晚到的详情响应不会重新打开已关闭的弹窗。地图范围内候选数量以现代图容器为准，历史图平移不改变目录范围或检索排名。
-
-页面开头提供键盘可见的检索、资料面板和地图快捷入口。地图聚焦后可用方向键平移、加减键缩放，再按 Tab 到标记，用 Enter 或空格打开详情。在输入框用 Enter 提交会继续保留输入焦点。用提交或重试按钮发起时，焦点到进度说明，再按 Tab 可到取消按钮。焦点仍在等待区域时，成功后可到结果入口，失败后可到重试或错误提示，取消后回到输入框。用户已移到其他可用控件时会保留焦点。
+页面开头提供键盘可见的检索、资料面板和地图快捷入口。地图聚焦后可用方向键平移、加减键缩放，再按 `Tab` 到标记，用 `Enter` 或空格打开档案弹窗。在输入框用 `Enter` 提交会继续保留输入焦点；用提交或重试按钮发起时，焦点移至进度说明，再按 `Tab` 可到取消按钮。焦点仍在等待区域时，成功后移至结果入口，失败后移至重试或错误提示，取消后回到输入框；用户已移到其他可用控件时保留当前焦点。
 
 ### 全球覆盖与完整目录
 
@@ -452,7 +450,9 @@ uv run --no-sync python -X utf8 -m archsearch.target_data --cohort sparse_midway
 
 这批名录记录保留来源的中文描述与六语名称；806条新增记录有官方中文描述，该批缺失翻译或英文原文时如实留空，不自动补写。新934条均标为“断代尚未核验”，不把世界遗产列入年份变成建造年代。原149处有来源支持阶段、451处证据不足的断代核验结果保持不变。
 
-左侧“全库浏览”提供覆盖统计、互相联动的国家／地区与来源分区下拉、原始单点／聚合点层及每页50条的可键盘操作目录。目录按标题排序，未提交查询也可浏览。点击有主图坐标的普通目录条目可定位双图。无主图坐标、极区和固定范围条目直接打开资料详情，关闭后焦点返回原条目。点击全库来源圆点可保留当前视角。编号标记属于当前检索候选，“选”标记对应独立选中的地点。
+以下记录全库目录、来源省／地区与范围过滤的数据契约与接口能力（当前精简版 `/explore` 界面聚焦语义检索与双图对照，上述无查询目录及多维过滤由后端 `/api/sites`、`/api/catalogue`、`/api/subdivisions` 接口及前端助手模块持续支持并兼容旧分享链接）：
+
+原界面中“全库浏览”提供覆盖统计、互相联动的国家／地区与来源分区下拉、原始单点／聚合点层及每页50条的可键盘操作目录。目录按标题排序，未提交查询也可浏览。点击有主图坐标的普通目录条目可定位双图。无主图坐标、极区和固定范围条目直接打开资料详情，关闭后焦点返回原条目。点击全库来源圆点可保留当前视角。编号标记属于当前检索候选，“选”标记对应独立选中的地点。
 
 目录国家／地区条件用于下一次主动提交的检索；浏览、翻页和切换图层时，已有成功检索的条件与排名保持不变。查询参数 `country/region` 保存成功检索的过滤。`browse_country/browse_region/browse_subdivision/browse_chronology/browse_offset/browse_bbox/points` 单独保存最后成功目录范围及即时点层开关。目录请求失败时保留成功列表与点层，分享和导出也保留该成功范围。无查询的目录与地图链接可以直接恢复遗址；模型缺失时保留待恢复查询，用户操作优先于晚到的初始化恢复。
 
@@ -472,7 +472,7 @@ uv run --no-sync archsearch coverage
 uv run --no-sync python -m archsearch.catalogue_data --rebuild --download
 ```
 
-默认缓存为 `.archsearch/downloads/unesco-datahub-v1/`；可用 `--source-cache <目录>` 指定已有固定快照。下载内容必须匹配冻结SHA，官方数据改版后应保留本地快照或明确更新来源版本。派生资料的署名、加工与同方式共享条款见 [名录资料许可](../src/archsearch/data/CATALOGUE_LICENSE.md)。覆盖及浏览器验收见 [全球覆盖记录](global-coverage.md)。
+默认缓存为 `.archsearch/downloads/unesco-datahub-v1/`；可用 `--source-cache <目录>` 指定已有固定快照。下载内容必须匹配冻结SHA，官方数据改版后应保留本地快照或明确更新来源版本。派生资料的署名、加工与同方式共享条款见 [名录资料许可](../src/archsearch/data/CATALOGUE_LICENSE.md)。覆盖及浏览器验收见 [全球覆盖记录](archive/global-coverage.md)。
 
 ### 来源省／地区浏览
 
@@ -495,7 +495,7 @@ Canada 目录支持13个来源省／地区：992个加拿大对象都有经过�
 uv run --no-sync python -m archsearch.subdivisions --rebuild
 ```
 
-接口包括 `GET /api/subdivisions?country=CA`（也可用HK）和 `GET /api/sites/{id}/subdivisions`；`GET /api/sites`、`GET /api/catalogue` 与 `POST /api/search` 支持成对的 `country=CA`／`subdivision=CA:ontario`，或`country=HK`／`subdivision=HK:southern`。地区标识是项目命名空间，不是ISO行政区代码。索引状态见 `/api/status.subdivisions`。[来源与加工](../src/archsearch/data/SUBDIVISIONS-LICENSE.md)、[加拿大地区验收](subdivisions-validation.md)及[香港扩充验收](hong-kong-validation.md)说明各批版本。
+接口包括 `GET /api/subdivisions?country=CA`（也可用HK）和 `GET /api/sites/{id}/subdivisions`；`GET /api/sites`、`GET /api/catalogue` 与 `POST /api/search` 支持成对的 `country=CA`／`subdivision=CA:ontario`，或`country=HK`／`subdivision=HK:southern`。地区标识是项目命名空间，不是ISO行政区代码。索引状态见 `/api/status.subdivisions`。[来源与加工](../src/archsearch/data/SUBDIVISIONS-LICENSE.md)、[加拿大地区验收](archive/subdivisions-validation.md)及[香港扩充验收](archive/hong-kong-validation.md)说明各批版本。
 
 ### 串联遗产的完整源定位记录
 
@@ -513,7 +513,7 @@ uv run --no-sync python -m archsearch.spatial_data --rebuild
 uv run --no-sync python -m archsearch.spatial_data --rebuild --download
 ```
 
-默认原档目录与UNESCO名录重建共用，可用 `--source-cache <目录>` 指定。`world_locations.json`与清单绑定源文件、1033个身份和原始点序列；完整下载缓存不入Git。此批不改1625条文本、原坐标、阶段或语义索引合同，无需为地图源点重新下载模型。[源点许可](../src/archsearch/data/SPATIAL-LICENSE.md)与[完整验收记录](source-locations-validation.md)保留来源、加工及实际浏览器结果。
+默认原档目录与UNESCO名录重建共用，可用 `--source-cache <目录>` 指定。`world_locations.json`与清单绑定源文件、1033个身份和原始点序列；完整下载缓存不入Git。此批不改1625条文本、原坐标、阶段或语义索引合同，无需为地图源点重新下载模型。[源点许可](../src/archsearch/data/SPATIAL-LICENSE.md)与[完整验收记录](archive/source-locations-validation.md)保留来源、加工及实际浏览器结果。
 
 ### 按当前地图范围浏览
 
@@ -523,7 +523,7 @@ uv run --no-sync python -m archsearch.spatial_data --rebuild --download
 
 范围为WGS84的`west,south,east,north`闭区间，西界大于东界表示跨日期变更线，±180°按同一经线处理；经度跨度达到一周时使用`-180…180`。只规范化捕获的地图显示副本，不改写资料坐标。范围固定后保留经纬度文字，分享链接以`browse_bbox`保存。无效、重复或零面积范围会明确报错，须主动清除或重新捕获，不会静默恢复成全库成功状态；有效检索仍可独立恢复。错误范围尚未解决时保留原地址，暂停研究视图复制与导出，避免用原错误链接冒充当前检索；明确恢复目录后重新启用。
 
-目录响应核对范围、资料版本、定位版本及匹配方式后才替换成功快照；取消、晚到响应、失败或版本不一致均保留之前的成功范围、列表和点层。源定位侧车不可用时明确退回仅原代表点匹配，响应及导出声明`representative-only`，不扩大范围。版本2导出的`browse`保存实际成功的`bbox`、`spatial_match_mode`和`spatial_version`。该功能批次未修改当时1689条语料、检索文档或E5索引；原历史说明中升级3116条语料时须重新`prepare`，当前完整语料的准备步骤见[项目 README](../README.md)。[范围浏览验收](map-bounds-validation.md)记录接口、故障与真实浏览器结果。
+目录响应核对范围、资料版本、定位版本及匹配方式后才替换成功快照；取消、晚到响应、失败或版本不一致均保留之前的成功范围、列表和点层。源定位侧车不可用时明确退回仅原代表点匹配，响应及导出声明`representative-only`，不扩大范围。版本2导出的`browse`保存实际成功的`bbox`、`spatial_match_mode`和`spatial_version`。该功能批次未修改当时1689条语料、检索文档或E5索引；原历史说明中升级3116条语料时须重新`prepare`，当前完整语料的准备步骤见[项目 README](../README.md)。[范围浏览验收](archive/map-bounds-validation.md)记录接口、故障与真实浏览器结果。
 
 以下各资料批次记录其冻结来源及当时增量，历史验收文件保留当时语料计数；当前完整语料、地图点数和索引要求见[当前范围](#scope)、本指南覆盖统计与[项目 README](../README.md)。
 
@@ -558,7 +558,7 @@ API允许公元前3400年至公元2024年，负数表示公元前，不提供0�
 
 本地 [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) 1:110m陆地轮廓随应用分发，`static/data/land-source.json`记录固定提交、SHA256和公有领域许可。它是现代自然地理参照，未重建古海岸，也不提供现代国界。Cliopatria遵循CC BY 4.0，保留 James S. Bennett、Cliopatria贡献者和Seshat署名、来源及加工说明。疆域是来源中的历史重建，空间和时间精度不一，不等于逐年精确实测国界。
 
-界面、Leaflet、Natural Earth 轮廓和已准备的历史疆域均在本地。断网时现代图显示陆地轮廓，历史图与点位联动继续工作。联网时现代图可通过授权的浏览器端 Key 使用天地图。语义模型未准备时，页面提供准备指引和 BM25 选项。
+界面、Leaflet、Natural Earth 轮廓和已准备的历史疆域均在本地。断网时现代图显示陆地轮廓，历史图与点位联动继续工作。联网时现代图可通过授权的浏览器端 Key 使用天地图。语义模型未准备时，页面提供准备指引，待准备完成后可在右上角“设置”中刷新状态解锁语义检索（后端接口仍保留 BM25 基线）。
 
 <a id="sources"></a>
 
@@ -586,7 +586,7 @@ Leaflet 1.9.4 按 BSD-2-Clause 许可本地分发，许可位于 `src/archsearch
 
 122项均采用原WGS84公开参考点，仅转换原纬度／经度顺序；生成方法和精度未说明，`location_precision`保持`null`，不生成中心点。原法文标题、完整78字段、限定保护范围及Observations保留；没有新增别名或历史阶段，保护／修改日期不自动跳转历史年份。部分范围与较大对象可能重叠，不声称122项是空间互斥的完整遗址。
 
-资料采用[Licence Ouverte / Open Licence2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0)，保留法国文化部、原字段署名、固定来源、取得日2026-11-05及加工说明，不延伸至链接照片和第三方内容。本批有独立的来源事实、复核报告及派生文件校验，不修改既有449项的冻结来源合同。见[本批来源与许可](../src/archsearch/data/MERIMEE-EXTENSION-LICENSE.md)及[本批验收](merimee-extension-validation.md)。
+资料采用[Licence Ouverte / Open Licence2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0)，保留法国文化部、原字段署名、固定来源、取得日2026-11-05及加工说明，不延伸至链接照片和第三方内容。本批有独立的来源事实、复核报告及派生文件校验，不修改既有449项的冻结来源合同。见[本批来源与许可](../src/archsearch/data/MERIMEE-EXTENSION-LICENSE.md)及[本批验收](archive/merimee-extension-validation.md)。
 
 ```powershell
 # 从随仓库分发的已复核事实离线重建；普通安装不需要原网页缓存
@@ -601,8 +601,6 @@ uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-merim
 ```
 
 新增20对中英文诊断查询，尚无确认的人工相关性标注，Recall@5、nDCG@10等指标保持`null`。六个预定目标的中文查询在全库BM25及E5中均未进入Top10，含原法文专名的英文对照均第1。用户预先知道目标所在区域并手选GF／YT／PM后，六题中文E5依次为第3、2、7、2、4、1，中文BM25仍未进入Top10；这不是盲测或自动区域识别。YT、PM各只有16条本批资料，小候选集合的排名不等于准确率。可用原法文专名BM25和国家／地区、来源市镇目录直接浏览，资料扩充仍未解决全库中文专名漏检。
-
-![法属圭亚那、马约特与圣皮埃尔和密克隆资料及来源范围](merimee-extension-preview.png)
 
 ### 圭亚那文化遗址与年代证据
 
@@ -625,7 +623,7 @@ uv run --no-sync archsearch prepare
 
 详情优先显示法文保护范围、原市镇、原分组与观察记录，并可展开完整78字段。部分记录仅涉及立面、屋顶、烟囱或庭院；名录包含曾经或当前受保护对象，不将原标题自动扩大为全建筑现行保护。保护、撤销、更新和建筑世纪原值不生成历史阶段，选择本批对象不自动跳转历史年份。没有生成中文别名。
 
-资料按[Licence Ouverte / Open Licence2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0)保留法国文化部、数据集、取得日2026-11-05及加工说明；外链照片和附件不在本批许可声明内。具体冻结来源、精度和范围限制见[来源说明](../src/archsearch/data/MERIMEE-LICENSE.md)，本地实际结果见[本批验收](merimee-validation.md)。
+资料按[Licence Ouverte / Open Licence2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0)保留法国文化部、数据集、取得日2026-11-05及加工说明；外链照片和附件不在本批许可声明内。具体冻结来源、精度和范围限制见[来源说明](../src/archsearch/data/MERIMEE-LICENSE.md)，本地实际结果见[本批验收](archive/merimee-validation.md)。
 
 ```powershell
 # 更新后重建7602×384索引，并重启服务；固定模型可离线复用
@@ -667,7 +665,7 @@ uv run --no-sync python -m archsearch.minas_data --verify-source-cache .archsear
 uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-minas.json --output .archsearch/reports/evaluation-minas.json
 ```
 
-源CSV及字典、许可与具体加工边界见[来源说明](../src/archsearch/data/MINAS-LICENSE.md)及[本批验收](minas-validation.md)。本批20对中英查询用于发现诊断，中文问题不成为条目中文别名；未确认人工相关性标注时指标继续为`null`。
+源CSV及字典、许可与具体加工边界见[来源说明](../src/archsearch/data/MINAS-LICENSE.md)及[本批验收](archive/minas-validation.md)。本批20对中英查询用于发现诊断，中文问题不成为条目中文别名；未确认人工相关性标注时指标继续为`null`。
 
 六个预定目标的纯中文BM25与E5均未进入Top10，含原葡语专名的英文对照均第1；增加国家条件也未解决这六题。保留全部真实失败，不把资料数量扩充说成中文召回已完善。可使用原葡语名称BM25或先按已知来源市镇浏览；地区条件来自用户明确选择，不是模型自动解析中文地名。
 
@@ -693,7 +691,7 @@ uv run --no-sync python -m archsearch.singapore_data --verify-source-cache .arch
 uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-singapore.json --output .archsearch/reports/evaluation-singapore.json
 ```
 
-[来源与许可](../src/archsearch/data/SINGAPORE-LICENSE.md)及[本批验收](singapore-validation.md)保留具体范围和坐标限制。新增20对中英诊断没有人工相关性标签，指标继续为`null`。
+[来源与许可](../src/archsearch/data/SINGAPORE-LICENSE.md)及[本批验收](archive/singapore-validation.md)保留具体范围和坐标限制。新增20对中英诊断没有人工相关性标签，指标继续为`null`。
 
 中文专名仍有实际漏检：固定六目标诊断中，“天福宫”的中文E5未进Top10，中文BM25五题目标未进Top10；六目标的两种英文模式均第1。这是发现诊断，不能推算准确率。失败排名完整保留，可使用原名BM25和Singapore目录直接查看。
 
@@ -722,7 +720,7 @@ uv run --no-sync python -m archsearch.hong_kong_areas --rebuild --source-cache .
 uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-hong-kong.json --output .archsearch/reports/evaluation-hong-kong.json
 ```
 
-CSDI采用自定义使用条款，署名香港特别行政区政府、CSDI平台及古迹办，并承认相关权利；不标作CC0或OGL。古迹办链接网页的权利另行保留，只采用必要事实及短证据，不复制历史介绍全文或照片。[来源与加工](../src/archsearch/data/HONG-KONG-LICENSE.md)及[本批验收与实测截图](hong-kong-validation.md)说明来源日期、整体粒度和实际检索限制。新增20对中英诊断题不预填相关性，指标保持`null`。390px下来源范围按钮至少44px高，断网时保留目录、检索和本地多边形。
+CSDI采用自定义使用条款，署名香港特别行政区政府、CSDI平台及古迹办，并承认相关权利；不标作CC0或OGL。古迹办链接网页的权利另行保留，只采用必要事实及短证据，不复制历史介绍全文或照片。[来源与加工](../src/archsearch/data/HONG-KONG-LICENSE.md)及[本批验收与实测截图](archive/hong-kong-validation.md)说明来源日期、整体粒度和实际检索限制。新增20对中英诊断题不预填相关性，指标保持`null`。390px下来源范围按钮至少44px高，断网时保留目录、检索和本地多边形。
 
 ### 加拿大历史文化资料
 
@@ -745,15 +743,9 @@ uv run --no-sync archsearch prepare
 uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-canada.json --output .archsearch/reports/evaluation-canada.json
 ```
 
-升级须重建7602×384索引并重启服务，可离线复用固定模型；旧1999条索引会被明确拒绝，BM25仍可用。政府发布数据适用 Open Government Licence – Canada，Wikidata结构化声明适用CC0，其他网页及第三方内容保留各自权利。参考点保留原始坐标声明、版本及角色，不是精确发掘坐标，不从范围计算中心。[来源与加工](../src/archsearch/data/CANADA-LICENSE.md)和[本批验收](canada-validation.md)保留具体边界与实际失败排名。新增20对中英检索诊断不预填相关性，未确认人工标注的指标继续为`null`。中文E5仍会漏检新资料，原名BM25和国家目录可直接使用。
-
-![加拿大资料目录与1930年历史参照](canada-preview.png)
+升级须重建7602×384索引并重启服务，可离线复用固定模型；旧1999条索引会被明确拒绝，BM25仍可用。政府发布数据适用 Open Government Licence – Canada，Wikidata结构化声明适用CC0，其他网页及第三方内容保留各自权利。参考点保留原始坐标声明、版本及角色，不是精确发掘坐标，不从范围计算中心。[来源与加工](../src/archsearch/data/CANADA-LICENSE.md)和[本批验收](archive/canada-validation.md)保留具体边界与实际失败排名。新增20对中英检索诊断不预填相关性，未确认人工标注的指标继续为`null`。中文E5仍会漏检新资料，原名BM25和国家目录可直接使用。
 
 ### NPS太平洋资料分组
-
-实际1940条版本的本地检索、NPS双井资料与1930年历史地图（外网阻断）：
-
-![NPS太平洋文化资料与历史地图](nps-pacific-preview.png)
 
 `nps-pacific`是本项目按NPS登记资料七种`State`名称建立的资料分组，不是UNESCO官方分区，也不表示主权归属。来源州／地区名称通过UN官方country-or-area表关联ISO双字母代码，国家／地区标签用于来源目录统计；既有资料保留原始分区，核验到同一对象的登记可追加来源地区与项目分组，原始记录及值仍可追溯。分组支持目录、检索条件与独立浏览链接分别保存。
 
@@ -772,13 +764,9 @@ uv run --no-sync python -m archsearch.nps_data --verify-source-cache .archsearch
 uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-nps-pacific.json --output .archsearch/reports/evaluation-nps-pacific.json
 ```
 
-普通安装不需要原始网页或范围缓存。派生资料随仓库分发；缺失或损坏NPS定位侧车时，全库点层明确退回代表点，基础检索仍可用，重建侧车后重启。升级须重建7602×384索引，可离线复用既有固定模型；旧1807条索引会明确失效。来源采用政府结构化登记事实，提名文件、图片、第三方文本保留各自权利，不统一套用CC0或DataHub许可。见[来源与加工](../src/archsearch/data/NPS-LICENSE.md)及[验收记录](nps-pacific-validation.md)。新增20对中英主题诊断没有人工相关性标注，指标继续为`null`。
+普通安装不需要原始网页或范围缓存。派生资料随仓库分发；缺失或损坏NPS定位侧车时，全库点层明确退回代表点，基础检索仍可用，重建侧车后重启。升级须重建7602×384索引，可离线复用既有固定模型；旧1807条索引会明确失效。来源采用政府结构化登记事实，提名文件、图片、第三方文本保留各自权利，不统一套用CC0或DataHub许可。见[来源与加工](../src/archsearch/data/NPS-LICENSE.md)及[验收记录](archive/nps-pacific-validation.md)。新增20对中英主题诊断没有人工相关性标注，指标继续为`null`。
 
 ### 澳大利亚文化资料与现代登记范围
-
-实际1999条版本的地区资料、主动范围查看与1930年历史参照（外网阻断）：
-
-![澳大利亚文化资料与现代登记范围](australia-preview.png)
 
 `australia-nhl-v1`对完整冻结的60个待核业务身份逐条复核，新增59条、Recherche Bay东北半岛（105665）因与既有整体范围关系尚未厘清而保留待核。本批46条Historic、13条Indigenous对象不是全部澳大利亚文化遗产的完整清单，也不是世界遗产新认定。原1940条所有字段、顺序和检索文本完整保留；新资料原名及原始字段保留，不生成历史简介、中文译名或阶段日期。
 
@@ -802,7 +790,7 @@ uv run --no-sync archsearch prepare
 uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-australia.json --output .archsearch/reports/evaluation-australia.json
 ```
 
-正常启动不需要原页面或GIS缓存，规范化范围随仓库分发；完整原响应、网页缓存和模型不入Git。原档目录可用`--source-cache <目录>`指定，上游变更后不得静默换源。公开GIS／登记结构化事实按CC BY 3.0 Australia保留署名及加工说明；官方网页短引文及其他来源各自保留权利，不扩展许可到整页正文。见[来源与许可](../src/archsearch/data/AUSTRALIA-LICENSE.md)和[本批验证](australia-validation.md)。新增20对主题诊断不预填相关性，未确认人工标注的指标继续为`null`。
+正常启动不需要原页面或GIS缓存，规范化范围随仓库分发；完整原响应、网页缓存和模型不入Git。原档目录可用`--source-cache <目录>`指定，上游变更后不得静默换源。公开GIS／登记结构化事实按CC BY 3.0 Australia保留署名及加工说明；官方网页短引文及其他来源各自保留权利，不扩展许可到整页正文。见[来源与许可](../src/archsearch/data/AUSTRALIA-LICENSE.md)和[本批验证](archive/australia-validation.md)。新增20对主题诊断不预填相关性，未确认人工标注的指标继续为`null`。
 
 ### 太平洋与非洲内陆文化资料
 
@@ -820,7 +808,7 @@ uv run --no-sync python -m archsearch.pacific_data --verify-source-cache .archse
 uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-pacific.json --output .archsearch/reports/evaluation-pacific.json
 ```
 
-重建只编译冻结复核事实；升级后重新`prepare`生成7602×384索引并重启服务，可离线复用已下载模型，旧1800条索引会明确失效，BM25保持可用。导出增加本批版本和混合权利说明，不套用其他名录许可。[来源与加工](../src/archsearch/data/PACIFIC-LICENSE.md)及[验收记录](pacific-validation.md)保留定位限制和真实交互证据。新增20对中英诊断不预填相关性，所有未确认标注的评测指标继续为`null`。 首七个专名诊断中，中文E5均未进Top10，英文E5均第1；失败问题完整保留。原文专名可明确使用BM25或地区目录访问，不会隐式切换检索方式。
+重建只编译冻结复核事实；升级后重新`prepare`生成7602×384索引并重启服务，可离线复用已下载模型，旧1800条索引会明确失效，BM25保持可用。导出增加本批版本和混合权利说明，不套用其他名录许可。[来源与加工](../src/archsearch/data/PACIFIC-LICENSE.md)及[验收记录](archive/pacific-validation.md)保留定位限制和真实交互证据。新增20对中英诊断不预填相关性，所有未确认标注的评测指标继续为`null`。 首七个专名诊断中，中文E5均未进Top10，英文E5均第1；失败问题完整保留。原文专名可明确使用BM25或地区目录访问，不会隐式切换检索方式。
 
 ### 非洲内陆文化资料补充
 
@@ -838,7 +826,7 @@ uv run --no-sync python -m archsearch.africa_data --verify-source-cache .archsea
 uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-africa.json --output .archsearch/reports/evaluation-africa.json
 ```
 
-重建只编译随代码分发的冻结复核事实。升级后重新`prepare`生成7602×384向量并重启服务，已下载模型可以离线复用，旧1795条索引会被明确拒绝；BM25保持可用。[来源与许可](../src/archsearch/data/AFRICA-LICENSE.md)和[验收记录](africa-validation.md)保留范围与点位限制。新增20对中英诊断是面向该批的专名及主题探测，不是盲测或相关性确认，所有指标继续为`null`。 本批五个中英专名对照中，中文E5四条未进Top10，失败排名完整保留；原文专名较稀少时可明确选择BM25，并结合国家／地区筛选或直接打开目录。
+重建只编译随代码分发的冻结复核事实。升级后重新`prepare`生成7602×384向量并重启服务，已下载模型可以离线复用，旧1795条索引会被明确拒绝；BM25保持可用。[来源与许可](../src/archsearch/data/AFRICA-LICENSE.md)和[验收记录](archive/africa-validation.md)保留范围与点位限制。新增20对中英诊断是面向该批的专名及主题探测，不是盲测或相关性确认，所有指标继续为`null`。 本批五个中英专名对照中，中文E5四条未进Top10，失败排名完整保留；原文专名较稀少时可明确选择BM25，并结合国家／地区筛选或直接打开目录。
 
 ### 海牙名录中的文化原址与历史建筑
 
@@ -859,7 +847,7 @@ uv run --no-sync archsearch prepare
 uv run --no-sync python -m archsearch.protection_data --verify-source-cache .archsearch/downloads/protection-supplement-v1
 ```
 
-普通运行只读随代码分发的冻结复核、资料、定位侧车和清单。完整源导出、官方登记PDF及机构页面缓存不进入Git；DataHub资料衍生遵循同方式共享，辅助来源不被自动重新许可。升级须重新`prepare`生成7602×384向量并重启服务，已有模型可离线复用。[许可与来源](../src/archsearch/data/PROTECTION-LICENSE.md)及[验收记录](protection-validation.md)说明完整175行审查、地图与检索证据和仍待核的范围。
+普通运行只读随代码分发的冻结复核、资料、定位侧车和清单。完整源导出、官方登记PDF及机构页面缓存不进入Git；DataHub资料衍生遵循同方式共享，辅助来源不被自动重新许可。升级须重新`prepare`生成7602×384向量并重启服务，已有模型可离线复用。[许可与来源](../src/archsearch/data/PROTECTION-LICENSE.md)及[验收记录](archive/protection-validation.md)说明完整175行审查、地图与检索证据和仍待核的范围。
 
 新增[20对海牙资料诊断查询](../src/archsearch/data/queries-protection.json)，连同既有四套问题分别比较BM25／E5 × 中文／英文，仍不预填相关性。来源只有名称而没有历史描述的条目，E5可能漏掉稀有专名；“寻找 Menjez 的巨石墓群”即未进Top10，失败问题仍在诊断中。界面的“Menjez 原名 · BM25”明确表示按完整来源名称使用关键词基线，点击才同步切换单选模式并发起一次检索，模型未准备时同样可用；它不是语义失败后的隐式降级。原检索模式、来源点范围、年份和历史阶段仍分别保存。
 
@@ -884,7 +872,7 @@ uv run --no-sync archsearch prepare
 uv run --no-sync python -m archsearch.southamerica_data --verify-source-cache .archsearch/downloads/southamerica-supplement-v1
 ```
 
-普通安装只需随代码分发的冻结复核、规范化资料与清单，无需完整来源缓存；重建是对已审查事实的确定性编译。该批最初扩展到1700条；当前重新`prepare`生成7602×384向量，已下载模型可离线复用，旧1689／1700条索引会明确失效；BM25保持可用。[来源与许可](../src/archsearch/data/SOUTHAMERICA-LICENSE.md)和[本批验收](southamerica-validation.md)保留具体来源限制与检查结果。
+普通安装只需随代码分发的冻结复核、规范化资料与清单，无需完整来源缓存；重建是对已审查事实的确定性编译。该批最初扩展到1700条；当前重新`prepare`生成7602×384向量，已下载模型可离线复用，旧1689／1700条索引会明确失效；BM25保持可用。[来源与许可](../src/archsearch/data/SOUTHAMERICA-LICENSE.md)和[本批验收](archive/southamerica-validation.md)保留具体来源限制与检查结果。
 
 新增[20对南美诊断查询](../src/archsearch/data/queries-southamerica.json)，含命名地点发现与地区主题。它用于BM25／E5 × 中文／英文的排名、耗时比较，不是代表性盲测；四套问题各自有独立标注合同，未确认相关性前指标均为`null`。
 
@@ -919,7 +907,7 @@ uv run --no-sync python -m archsearch.regional_data --verify-source-cache .archs
 
 重建只编译随代码分发的冻结复核事实；普通安装不需要原始页面或PDF缓存。`regional_supplement_review.json`、`regional_sites.json`与`regional_manifest.json`分别保存复核、规范化记录与来源合同，固定排序前缀为`regional-supplement-v1:`。该批首次扩充到1689条；当前完整语料，重新`prepare`生成7602×384索引，已下载模型可以离线复用。个别来源点缺失不影响基本检索、目录、分享和导出。[许可与加工](../src/archsearch/data/REGIONAL-LICENSE.md)逐条保留权利边界。
 
-[区域验收记录](regional-coverage-validation.md)说明完整来源审查、中文匹配修复、真实离线浏览器和同口径空间诊断。632个固定粗网格样点中距现有资料点超过1000km的数量由129降至34；这不是全球面积或考古覆盖率，许多小岛不在该网格内。
+[区域验收记录](archive/regional-coverage-validation.md)说明完整来源审查、中文匹配修复、真实离线浏览器和同口径空间诊断。632个固定粗网格样点中距现有资料点超过1000km的数量由129降至34；这不是全球面积或考古覆盖率，许多小岛不在该网格内。
 
 新增[20对地区诊断查询](../src/archsearch/data/queries-regional.json)，用于比较BM25／E5 × 中文／英文在这些新增主题上的排名与耗时；这是针对本批的诊断集，不是代表性盲测。原两套查询保持不变，全部相关性标注仍待人工确认，评测指标为`null`：
 
@@ -946,7 +934,7 @@ uv run --no-sync archsearch prepare
 uv run --no-sync python -m archsearch.supplement_data --verify-source-cache .archsearch/downloads/country-supplement-v1
 ```
 
-`country_supplement_review.json` 固定审查事实、原1625条合同与独立复核；`supplement_sites.json` 按 `SHA256("country-supplement-v1:"+id)` 排序；`supplement_manifest.json` 冻结编译结果、国家标签、坐标依据和来源快照SHA。重建是对已审查事实的确定性编译，不是自动抓取并重新认定权威页面；源快照缺失不影响普通安装和运行。后续来源更新需要重新复核并发布新版清单。[来源与许可](../src/archsearch/data/SUPPLEMENT-LICENSE.md)保留逐条权利状态与加工范围；[验收记录](country-supplement-validation.md)说明来源复核、检索与真实离线浏览器结果。
+`country_supplement_review.json` 固定审查事实、原1625条合同与独立复核；`supplement_sites.json` 按 `SHA256("country-supplement-v1:"+id)` 排序；`supplement_manifest.json` 冻结编译结果、国家标签、坐标依据和来源快照SHA。重建是对已审查事实的确定性编译，不是自动抓取并重新认定权威页面；源快照缺失不影响普通安装和运行。后续来源更新需要重新复核并发布新版清单。[来源与许可](../src/archsearch/data/SUPPLEMENT-LICENSE.md)保留逐条权利状态与加工范围；[验收记录](archive/country-supplement-validation.md)说明来源复核、检索与真实离线浏览器结果。
 
 ### 南极历史资料与极区定位
 
@@ -965,7 +953,7 @@ uv run --no-sync python -m archsearch.polar_data --rebuild --download
 uv run --no-sync archsearch prepare
 ```
 
-默认源缓存 `.archsearch/downloads/ats-hsm-v1/` 不入Git；已有缓存可省略 `--download`，或使用 `--source-cache <目录>`。下载拒绝与冻结SHA不符的更新；运行期不访问ATS。规范化资料已随代码分发，普通安装不必下载源缓存，只需重新 `prepare` 更新E5索引。实际来源、离线交互及验收见 [南极扩充记录](antarctic-coverage.md)。
+默认源缓存 `.archsearch/downloads/ats-hsm-v1/` 不入Git；已有缓存可省略 `--download`，或使用 `--source-cache <目录>`。下载拒绝与冻结SHA不符的更新；运行期不访问ATS。规范化资料已随代码分发，普通安装不必下载源缓存，只需重新 `prepare` 更新E5索引。实际来源、离线交互及验收见 [南极扩充记录](archive/antarctic-coverage.md)。
 
 ### 保留的600条资料与断代核验
 
@@ -987,7 +975,7 @@ uv run --no-sync archsearch prepare
 
 ### 模型与本地数据准备
 
-本地服务的宣传首页为 `http://127.0.0.1:8000/`，检索工作台位于 `/explore`，API状态地址为 `/api/status`。首次准备下载固定版本E5模型（单份权重约471MB）并构建7602×384向量，需要联网。升级语料后须重新运行 `prepare`，旧索引会被明确识别为失效；已下载模型可离线复用。基础检索后续只使用本地资源；首次查询包含模型加载，后续复用编码器。基础E5采用CPU推理，运行不需要Node.js或外部模型API密钥；可选LLM由Ollama或明确配置的API提供，见[模型设置](llm-search.md)。
+本地服务的宣传首页为 `http://127.0.0.1:8000/`，检索工作台位于 `/explore`，API 状态地址为 `/api/status`。首次准备下载固定版本 E5 模型（单份权重约 471 MB）并构建 `7602 × 384` 向量，需要联网。升级语料后须重新运行 `prepare`，旧索引会被明确识别为失效；已下载模型可离线复用。基础检索后续只使用本地资源；首次查询包含模型加载，后续复用编码器。基础 E5 采用 CPU 推理，运行不需要 Node.js 或外部模型 API 密钥；可选 LLM 增强通过页面设置中的 OpenAI 兼容 API（或 `.env` 配置的 OpenAI 兼容 API / 原生 Ollama）提供，见[模型设置](llm-search.md)。
 
 `/api/status` 的语义就绪状态表示本地资源已校验，首次查询可以按需加载编码器。模型加载、编码和 RRF 多查询评分与状态读取使用独立的锁。一次语义检索始终核对同一份模型和向量，发现准备中的资源变化时返回可重试的 503。BM25 可独立运行。
 
@@ -1017,7 +1005,7 @@ pnpm test:frontend
 pnpm test:workflows
 ```
 
-`pnpm build`生成`static/app.js`、`research.js`、`map-view.js`、`history.js`、`explore.js`、`polar-view.js`、`registered-areas.js`及各自source map，均随源码提交；应用逻辑编辑TypeScript，由构建生成JavaScript。`research.ts`处理独立检索／目录链接和版本2导出，`map-view.ts`处理预览、跨日期线定位与范围提示，`history.ts`处理历史视图，`explore.ts`处理全库目录、覆盖与点层，`polar-view.ts`处理极区投影、未知位置和独立键盘定位，`registered-areas.ts`处理现代登记范围读取、主动查看与实际显示快照。测试执行实际助手源码，覆盖竞争请求、三态断代、地理过滤、成功快照、图层和范围统计。Leaflet保留本地原版资源。运行仍只需Python和已生成资源，Node.js与pnpm用于开发构建。
+`pnpm build` 按 `tsconfig.frontend.json` 将 `src/archsearch/frontend/` 下的 8 个核心 TypeScript 模块（`app.ts`、`research.ts`、`map-view.ts`、`history.ts`、`registered-areas.ts`、`llm.ts`、`comparison.ts`、`workspace.ts`）编译到 `src/archsearch/static/` 并生成各自 `.js.map` source map，随源码同步提交；应用逻辑只编辑 TypeScript，不手工修改生成文件，Leaflet 1.9.4 保留本地原版第三方资源。测试执行实际助手源码，覆盖竞争请求、三态断代、成功快照、双图同步、工作台折叠、LLM 配置、天地图回退与登记范围显示。宣传首页 `landing.html` 保持零 `<script>` 纯静态 HTML + CSS。运行仍只需 Python 和已生成静态资源，Node.js 与 pnpm 仅用于开发构建。
 
 CI在Windows与Ubuntu执行Python锁定安装、Ruff、mypy、pytest，以及pnpm冻结锁文件安装、TypeScript检查、构建、前端交互助手测试和真实Octokit回归；同时校验编译产物与源码一致，不下载模型或全量资料。`main`要求一个批准及`quality-gate`，管理员同样受约束，禁止强推和删除。默认分支的`workflow_run`核实可信仓库、作者、分支、最新CI及当前head后，由Actions机器人批准并自动squash合并；审批任务不检出或运行PR代码。
 
@@ -1033,18 +1021,21 @@ CI在Windows与Ubuntu执行Python锁定安装、Ruff、mypy、pytest，以及pnp
 
 | 接口 | 用途 |
 | --- | --- |
-| `GET /api/status` | 语料版本、数量、语义状态、历史版本与年份，以及独立源点和现代登记范围就绪状态 |
-| `GET /api/history/boundaries?year=...` | 本地年度政权疆域GeoJSON、原始区间、来源与帧元数据 |
-| `GET /api/facets` | 类型ID、中文标签和数量 |
+| `GET /api/status` | 语料版本、数量、语义状态、历史版本与年份、LLM 公开配置，以及独立源点、省区索引和现代登记范围就绪状态 |
+| `GET /api/maps/modern` | 现代底图配置（获授权的天地图浏览器端 Key、已核验审图号与来源链接，或本地自然轮廓降级状态） |
+| `GET /api/history/boundaries?year=...` | 本地年度政权疆域 GeoJSON、原始区间、来源与帧元数据 |
+| `GET /api/facets` | 类型 ID、中文标签和数量 |
 | `GET /api/coverage` | 全库国家／分区、来源、断代三态、定位三态及两类官方名录覆盖分母 |
-| `GET /api/catalogue` | 全库定位目录，含原repr_point、定位状态、完整source_points及同序来源标签，可选country／region／type交集 |
-| `GET /api/sites` | 无查询分页目录，offset及limit（1—100），国家／分区／省区／类型、可选断代状态和bbox取交集，返回实际匹配方式与定位版本 |
-| `POST /api/search` | 查询、模式、筛选与可选LLM查询增强及RRF排名 |
+| `GET /api/subdivisions` | 按国家／地区返回来源省／地区索引选项与计数（如 `?country=CA`、`?country=HK`） |
+| `GET /api/catalogue` | 全库定位目录，含原 `repr_point`、定位状态、完整 `source_points` 及同序来源标签，可选 `country`／`region`／`type` 交集 |
+| `GET /api/sites` | 无查询分页目录，`offset` 及 `limit`（1—100），支持国家／分区／省区／类型、可选断代状态和 `bbox` 取交集，返回实际匹配方式与定位版本 |
+| `POST /api/search` | 查询、模式（`semantic`/`bm25`）、筛选与可选 LLM 查询增强及 RRF 排名 |
 | `GET /api/llm/config`、`POST /api/llm/config` | 读取／应用当前服务内存中的模型配置，不回传密钥 |
-| `POST /api/llm/models` | 根据草稿地址和密钥获取模型列表，支持Ollama／OpenAI兼容API |
+| `POST /api/llm/models` | 根据草稿地址和密钥获取模型列表，支持 OpenAI 兼容 API 与原生 Ollama |
 | `GET /api/sites/{id}` | 原文、别名、代表点、分期证据、多来源、核验状态、历史阶段和默认阶段 |
-| `GET /api/sites/{id}/areas` | 独立现代登记范围原环、来源SHA、版本与许可；无范围与未就绪分开表示 |
-| `GET /api/sites/{id}/locations` | 原代表点与已审可绘定位序列分别返回，按地点绑定真正来源、组合版本、标签和许可；无效侧车503，不影响基础检索 |
+| `GET /api/sites/{id}/subdivisions` | 指定遗址的来源省／地区关联与依据 |
+| `GET /api/sites/{id}/areas` | 独立现代登记范围原环、来源 SHA、版本与许可；无范围与未就绪分开表示 |
+| `GET /api/sites/{id}/locations` | 原代表点与已审可绘定位序列分别返回，按地点绑定真正来源、组合版本、标签和许可；无效侧车 503，不影响基础检索 |
 | `GET /openapi.json` | 完整接口与字段定义 |
 
 地图目录示例：`GET /api/sites?bbox=-60.05,-3.16,-60,-3.10&limit=50`。`bbox`只接受单个1—200字符的十进制CSV，四个数均须有限，经度为±180°、纬度为±90°，南界小于北界；全经度请用`-180,south,180,north`。响应回显`bbox`并提供`spatial_match_mode`与`spatial_version`；`GET /api/catalogue`拒绝`bbox`，仍用作全库来源点缓存，`POST /api/search`也不接受此字段。
@@ -1110,7 +1101,7 @@ uv run --no-sync pytest
 
 初始化 `main` 后，所有功能在 `feature/dev` 开发。每个完整功能批次同步本文档，经过本地检查、独立审查和 CI，再由 GitHub Actions 机器人批准并 squash 合并；`main` 要求 `quality-gate` 和一个批准。
 
-输入中文研究问题，在结果列表与地图间双向定位，查看原文、分期证据、代表点精度和来源。支持语义/BM25、类型与国家／分区过滤、10/20/50条结果，以及原研究问题、全球问题和地区诊断各20对双语评测查询。
+输入中文研究问题，在结果列表与常开同步双图间双向定位，通过新版三页签遗址档案弹窗查看中英对照正文、纵向分期证据、代表点精度与原始来源。工作台支持本地多语言语义检索与可选 OpenAI 兼容 API 查询增强，后端接口同时保留 BM25 基线、多维筛选及原研究问题、全球问题和地区诊断双语评测查询。
 
 <a id="remote"></a>
 
@@ -1128,47 +1119,41 @@ tailscale serve status
 
 按首次HTTPS配置提示完成设置，将输出的`https://<设备名>.<tailnet>.ts.net`地址复制到Mac浏览器。该地址通过 [Tailscale Serve](https://tailscale.com/docs/features/tailscale-serve)代理本机`127.0.0.1:8000`，只在获准的tailnet内访问。Serve需要后端服务持续运行。
 
-演示前在 Mac 验证中文查询、关键词切换、双图年代联动、地图点选和详情弹窗。历史疆域和自然地理轮廓由 Windows 本地服务提供，天地图由 Mac 浏览器依应用授权直接请求。无法访问时先确认 Windows 服务、两端在线状态与 tailnet 访问策略，再检查 `tailscale serve status`。
+演示前在 Mac 验证宣传首页、中文语义查询、常开双图同步与年代联动、地图点选、遗址档案弹窗及右上角“设置”。历史疆域和自然地理轮廓由 Windows 本地服务提供，天地图由 Mac 浏览器依应用授权直接请求。无法访问时先确认 Windows 服务、两端在线状态与 tailnet 访问策略，再检查 `tailscale serve status`。
 
 <a id="appendix"></a>
 
-## 历史截图与本地汇报
+## 界面实景与本地汇报
 
-### 历史界面预览
+### 最新界面实景
 
-上一批`global-v8`的多来源定位：Menjez原名使用明确选择的BM25，父条目与来源组成点仍为一条文化资料，1930年历史参照保留。详情如实显示来源没有历史描述、断代尚未核验：
+以下为当前版本（`global-v25`，7,602 条资料）的真实运行界面截图，早期迭代的过时界面 PNG 已随重构清理：
 
-![海牙名录文化地点与多来源地图](protection-preview.png)
+1. **宣传首页首屏（`/`）**：零 `<script>` 纯静态编排与顶部五项导航。
 
-上一版`global-v7`的南美资料实际检索：Monte Verde排名、原文与独立中文译文，以及保留的1930年历史参照。断外网使用本地模型、历史库和自然地理轮廓；该排名实例不是总体相关性证明：
+![考古图志宣传首页首屏](landing-hero.webp)
 
-![南美文化遗址检索与来源详情](southamerica-preview.png)
+2. **工作台初始态（`/explore`）**：居中检索框、下方直接展开的中文示例与右上角状态灯“设置”按钮。
 
-上一版`global-v6`的1689条资料与6069个主图逻辑绘点，未提交查询或选择遗址的本地全球视图（2024年，相邻世界副本）：
+![工作台首屏聚焦检索与中文示例](workbench-idle.webp)
 
-![北方、岛屿与内陆补充后的全球资料图](regional-coverage-preview.png)
+3. **研究工作台展开态**：检索“寻找佛教石窟”后的新版中文结果概要、10 条候选资料与莫高窟公元 366 年双图对照。
 
-实际1663条资料、197个来源国家／地区与6046个主图绘点的覆盖面板（断网本地参照）：
+![研究工作台展开态：中文结果概要与莫高窟公元366年双图对照](../src/archsearch/static/landing/workbench.webp)
 
-![补充国家文化遗址后的全球覆盖](country-supplement-preview.png)
+4. **双图对照特写**：莎士比亚墓在现代天地图（`GS(2026)4921号`）与公元 1616 年历史疆域上的常开同步对照，展示左侧自动收起缩放控件与半透明地图角标。
 
-实际1625条资料与6011个主图绘点，包含完整源定位记录及必要原代表点（2024年，断网本地参照）：
+![莎士比亚墓现代天地图与公元1616年历史疆域双图对照](../src/archsearch/static/landing/compare.webp)
 
-![完整源定位记录的全球历史地图](source-locations-preview.png)
+5. **新版遗址档案弹窗（`ARCHIVE DOSSIER`）**：四列暖石色对齐核心指标栏、三页签切换、中英对照描述与纵向年代时间轴。
 
-实际1625条版本的南极定位示意，90处源坐标与1条未知位置分别展示（断网本地参照）：
+![莎士比亚墓新版遗址档案弹窗](../src/archsearch/static/landing/evidence.webp)
 
-![南极历史资料与独立极区定位](antarctic-coverage-preview.png)
+6. **窄屏移动端布局（`390×844`）**：紧凑搜索栏与上下排列的现代天地图及历史政权疆域双图。
 
-实际1534条全库目录、覆盖统计与历史地图（断网本地参照）：
+![390px 移动端双图对照](mobile-compare.webp)
 
-![全球文化遗产覆盖与完整目录](global-coverage-preview.png)
-
-实际600条本地模型中文查询与离线历史地图截图（117年）：
-
-![考古图志中文语义检索与历史地图联动](history-preview.png)
-
-本次真实数据、离线浏览器及性能验收记录见 [历史地图验收](history-validation.md)。人工相关性标注未完成，性能通过不等于检索相关性已获证明。
+历史版本各批次的离线验证、接口与数据核验记录见对应 `docs/archive/*-validation.md` 及 [历史地图验收](archive/history-validation.md)。人工相关性标注未完成，性能或界面检查通过不等于检索相关性已获证明。
 
 ### 本地阶段汇报
 

@@ -76,7 +76,6 @@ const ArchSearchComparison = (() => {
         let selectedMarker = null;
         let cameraActions = 0;
         let modernTouched = false, historicalTouched = false;
-        let catalogueSignature = "";
         let candidateValues = [];
         const mapSizes = new Map();
         function recordMapSizes() {
@@ -95,11 +94,6 @@ const ArchSearchComparison = (() => {
             pane.style.zIndex = "350";
             sourceRenderer = L.canvas({ pane: "history-boundaries" });
         }
-        const density = historical && sourceRenderer && typeof ArchSearchDensity !== "undefined"
-            ? ArchSearchDensity.create({ map: historical, pane: "history-boundaries", renderer: sourceRenderer, cellSize: 128, cluster: false,
-                onSelect: (id, opener) => onSelect(id, opener, { moveMap: false }) })
-            : null;
-        const catalogueLayer = density?.layer.addTo(historical) ?? null;
         if (modern) {
             for (const [name, order] of [["comparison-modern-land", 190], ["comparison-modern-tiles", 191], ["comparison-modern-labels", 200]]) {
                 const pane = modern.getPane(name) ?? modern.createPane(name);
@@ -460,7 +454,6 @@ const ArchSearchComparison = (() => {
                 marker.getElement()?.setAttribute("aria-pressed", String(active));
                 marker.setZIndexOffset(active ? 1500 : 0);
             }
-            density?.select(selected?.id ?? null);
             historical?.fire("archsearch:markerschange");
         }
         function setCandidates(values, fit = true) {
@@ -505,20 +498,6 @@ const ArchSearchComparison = (() => {
             for (const map of maps)
                 sizeChanged(map);
             onChanged();
-        }
-        function setCatalogue(values, visible) {
-            const signature = visible ? JSON.stringify(values) : "hidden";
-            if (signature === catalogueSignature)
-                return;
-            catalogueSignature = signature;
-            if (!historical || !catalogueLayer || !density)
-                return;
-            density.setData(values);
-            if (visible && !historical.hasLayer(catalogueLayer))
-                catalogueLayer.addTo(historical);
-            else if (!visible && historical.hasLayer(catalogueLayer))
-                historical.removeLayer(catalogueLayer);
-            renderSelection();
         }
         function setSelection(value, focus = false) {
             selectedMarker?.remove();
@@ -653,7 +632,7 @@ const ArchSearchComparison = (() => {
         if (modern)
             void loadModernBasemap();
         return {
-            setCandidates, fitCandidates, setCatalogue, setSelection, focusSelected, invalidateSizes,
+            setCandidates, fitCandidates, setSelection, focusSelected, invalidateSizes,
             getHistoricalRenderer: () => sourceRenderer,
             noteInteraction() { modernTouched = true; historicalTouched = true; cameraActions++; alignedLegacyZoom = false; render(); },
             actionVersion: () => cameraActions,
