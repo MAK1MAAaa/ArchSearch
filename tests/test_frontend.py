@@ -89,6 +89,18 @@ def test_only_landing_shows_navigation_and_complete_reference(
         assert 'id="reference-sources"' not in workbench
         assert 'id="mode-explanation"' not in workbench
         assert 'id="example-hint"' not in workbench
+        assert 'id="search-filters"' not in workbench
+        assert 'id="type-filter"' not in workbench
+        assert 'id="limit-filter"' not in workbench
+        assert 'id="llm-provider-note"' not in workbench
+        assert 'id="llm-feedback"' not in workbench
+        assert 'class="llm-method-note"' not in workbench
+        assert 'class="llm-security-note"' not in workbench
+        assert 'value="ollama"' not in workbench
+        assert 'value="openai"' in workbench
+        assert re.search(
+            r'<details\b(?=[^>]*\bid="workspace-examples")[^>]*\sopen(?:\s|>)', workbench,
+        )
         assert 'id="llm-open-settings"' not in landing
         assert 'id="status-dot"' not in landing
         assert 'id="llm-open-settings" class="site-header-settings"' in workbench

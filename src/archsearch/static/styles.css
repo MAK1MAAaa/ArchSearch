@@ -417,6 +417,30 @@ select {
   gap: 8px;
 }
 
+.workbench-idle .workspace-examples {
+  width: 100%;
+}
+
+.workbench-idle .workspace-examples > summary {
+  display: none;
+}
+
+.workbench-idle .workspace-examples-body {
+  position: static;
+  max-height: none;
+  overflow: visible;
+  margin-top: 0;
+  padding: 6px 0 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.workbench-idle .example-queries {
+  justify-content: center;
+}
+
 .search-section {
   position: sticky;
   top: 0;
@@ -530,7 +554,6 @@ select {
   min-width: 0;
 }
 
-.search-filters,
 .workspace-examples {
   position: static;
   flex: 0 1 auto;
@@ -538,7 +561,6 @@ select {
   max-width: 100%;
 }
 
-.search-filters > summary,
 .workspace-examples > summary {
   display: inline-flex;
   align-items: center;
@@ -558,18 +580,15 @@ select {
   transition: border-color 0.16s ease, background-color 0.16s ease;
 }
 
-.search-filters > summary:hover,
 .workspace-examples > summary:hover {
   border-color: var(--accent-border);
   background: var(--bg-hover);
 }
 
-.search-filters > summary::-webkit-details-marker,
 .workspace-examples > summary::-webkit-details-marker {
   display: none;
 }
 
-.search-filters > summary::after,
 .workspace-examples > summary::after {
   content: "";
   flex: 0 0 auto;
@@ -582,40 +601,17 @@ select {
   transition: transform 0.16s ease;
 }
 
-.search-filters[open] > summary::after,
 .workspace-examples[open] > summary::after {
   margin-top: 3px;
   transform: rotate(225deg);
 }
 
-.search-filter-summary {
-  min-width: 0;
-  max-width: 185px;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-  color: var(--ink-muted);
-  font-weight: 400;
-}
-
-.search-filters[data-active="true"] > summary {
-  border-color: var(--accent-border);
-  background: var(--accent-soft);
-}
-
-.search-filters[data-active="true"] .search-filter-summary {
-  color: var(--accent-deep);
-  font-weight: 500;
-}
-
-.search-filters[open] > summary,
 .workspace-examples[open] > summary {
   border-color: var(--accent);
   background: var(--accent-soft);
   color: var(--accent-deep);
 }
 
-.search-filters-body,
 .workspace-examples-body {
   position: absolute;
   top: calc(100% + 6px);
@@ -629,56 +625,6 @@ select {
   border-radius: var(--radius-md);
   background: var(--bg-surface);
   box-shadow: var(--shadow-md);
-}
-
-.search-filters-body {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 10px 20px;
-}
-
-.filter-group {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  min-width: 0;
-  font-size: 12px;
-}
-
-.filter-group label {
-  color: var(--ink-secondary);
-  white-space: nowrap;
-  font-weight: 500;
-}
-
-.filter-group select {
-  min-width: 0;
-  min-height: 38px;
-  padding: 5px 10px;
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-sm);
-  background-color: var(--bg-surface);
-  color: var(--ink-primary);
-  font-size: 12px;
-}
-
-.type-filter-group {
-  flex: 1 1 280px;
-}
-
-.type-filter-group select {
-  flex: 1;
-  max-width: 300px;
-}
-
-.filter-clear-button {
-  flex-shrink: 0;
-  min-height: 38px;
-}
-
-.limit-filter {
-  flex: 0 0 auto;
 }
 
 .example-queries {
@@ -4397,17 +4343,6 @@ select {
   scrollbar-gutter: stable;
 }
 
-.llm-method-note {
-  margin: 0;
-  padding: 9px 13px;
-  border-left: 2.5px solid var(--accent-border);
-  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
-  background: var(--bg-subtle-soft);
-  color: var(--ink-secondary);
-  font-size: 12px;
-  line-height: 1.65;
-}
-
 .llm-section-card {
   padding: 15px 16px;
   border: 1px solid var(--border-default);
@@ -4504,7 +4439,6 @@ select {
 }
 
 .llm-hint,
-.llm-feedback,
 .llm-error {
   margin: 0;
   font-size: 12px;
@@ -4522,28 +4456,6 @@ select {
   line-height: 1.6;
 }
 
-#llm-provider-note {
-  margin-top: 12px;
-  padding-top: 10px;
-  border-top: 1px dotted var(--border-default);
-  font-size: 11.5px;
-  line-height: 1.6;
-}
-
-.llm-feedback {
-  margin-top: 10px;
-  padding: 7px 11px;
-  border: 1px solid var(--sage-border);
-  border-radius: var(--radius-sm);
-  background: var(--sage-soft);
-  color: var(--sage-deep);
-  font-weight: 500;
-}
-
-.llm-feedback:empty {
-  display: none;
-}
-
 .llm-error {
   padding: 9px 12px;
   border: 1px solid var(--accent-border);
@@ -4556,13 +4468,6 @@ select {
 
 .llm-section-card .llm-error {
   margin-top: 10px;
-}
-
-.llm-security-note {
-  margin: 0;
-  color: var(--ink-muted);
-  font-size: 11.5px;
-  line-height: 1.6;
 }
 
 .llm-actions {
@@ -4733,25 +4638,22 @@ select {
     padding: 2px 0 8px;
   }
 
-  .search-section:has(#search-filters[open], #workspace-examples[open]) {
+  .search-section:has(#workspace-examples[open]) {
     position: relative;
     backdrop-filter: none;
     background: transparent;
   }
 
-  .search-filters[open],
   .workspace-examples[open] {
     flex: 1 1 100%;
     order: 10;
   }
 
-  .search-filters[open] > summary,
   .workspace-examples[open] > summary {
     width: fit-content;
     padding: 6px 12px;
   }
 
-  .search-filters-body,
   .workspace-examples-body {
     position: static;
     max-height: none;
@@ -4760,6 +4662,12 @@ select {
     padding: 10px;
     box-shadow: none;
     background: var(--bg-subtle-soft);
+  }
+
+  .workbench-idle .workspace-examples-body {
+    margin-top: 0;
+    padding: 6px 0 0;
+    background: transparent;
   }
 
   .results-panel .panel-heading {
@@ -4801,65 +4709,12 @@ select {
     font-size: 12px;
   }
 
-  .search-filters {
-    flex: 0 0 58px;
-  }
-
-  .search-filters > summary {
-    width: 100%;
-    min-height: 44px;
-    justify-content: center;
-    gap: 4px;
-    padding: 6px;
-  }
-
-  .search-filters > summary::after {
-    display: none;
-  }
-
-  .search-filter-summary {
-    flex: 0 0 6px;
-    width: 6px;
-    height: 6px;
-    padding: 0;
-    border-radius: 50%;
-    background: var(--accent);
-    font-size: 0;
-    visibility: hidden;
-  }
-
-  .search-filters[data-active="true"] .search-filter-summary {
-    visibility: visible;
-  }
-
-  .search-filters[open] {
-    flex-basis: 100%;
-  }
-
-  .search-filters[open] > summary {
-    width: fit-content;
-    padding: 6px 12px;
-  }
-
-  .search-filters-body {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    gap: 8px;
-    padding: 10px;
-  }
-
-  .search-filters .filter-group {
-    width: 100%;
-  }
-
-  .search-filters .filter-group select {
-    flex: 1;
-    max-width: none;
-    font-size: 16px;
-  }
-
   .workspace-examples {
     flex: 0 0 58px;
+  }
+
+  .workbench-idle .workspace-examples {
+    flex: 1 1 100%;
   }
 
   .workspace-examples > summary {

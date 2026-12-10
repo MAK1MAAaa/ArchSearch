@@ -9,8 +9,8 @@
     }
     const ui = {
         form: byId("search-form", HTMLFormElement), query: byId("query", HTMLInputElement), searchButton: byId("search-button", HTMLButtonElement),
-        buttonLabel: byId("search-button-label", HTMLSpanElement), typeFilter: byId("type-filter", HTMLSelectElement),
-        limitFilter: byId("limit-filter", HTMLSelectElement),
+        buttonLabel: byId("search-button-label", HTMLSpanElement),
+        examplesMenu: byId("workspace-examples", HTMLDetailsElement),
         preparationNote: byId("preparation-note", HTMLDivElement), preparationReason: byId("preparation-reason", HTMLParagraphElement),
         requestError: byId("request-error", HTMLDivElement), announcement: byId("announcement", HTMLParagraphElement),
         statusDot: byId("status-dot", HTMLSpanElement), settingsStatusDot: byId("settings-status-dot", HTMLSpanElement),
@@ -33,7 +33,6 @@
         openSelectedDetail: byId("open-selected-detail", HTMLButtonElement),
         tileWarning: byId("tile-warning", HTMLDivElement), tileWarningText: byId("tile-warning-text", HTMLSpanElement),
         mapEmptyLabel: byId("map-empty-label", HTMLDivElement), viewportCount: byId("viewport-count", HTMLElement),
-        clearType: byId("clear-type", HTMLButtonElement), emptyClearType: byId("empty-clear-type", HTMLButtonElement),
         searchProgress: byId("search-progress", HTMLDivElement), progressLabel: byId("search-progress-label", HTMLParagraphElement),
         cancelSearch: byId("cancel-search", HTMLButtonElement), retryPanel: byId("retry-panel", HTMLDivElement),
         retrySearch: byId("retry-search", HTMLButtonElement), serviceError: byId("service-error", HTMLDivElement),
@@ -46,7 +45,7 @@
         hasSearched: false, displayedMode: null, results: [], selectedId: null, selectedSite: null, selectionMarker: null, typeLabels: new Map(),
         completedSearch: null, restoringLink: false, detailOpener: null,
         searchController: null, detailController: null, searchSequence: 0,
-        activeSearch: null, failedSearch: null, searchFeedback: null, statusError: null, facetError: null,
+        activeSearch: null, failedSearch: null, searchFeedback: null, statusError: null,
         map: null, markerLayer: null, markers: new Map(),
     };
     const initialUrl = new URL(window.location.href);
@@ -185,14 +184,15 @@
         ui.requestError.hidden = !message;
     }
     function renderServiceError() {
-        const message = [state.statusError, state.facetError].filter(Boolean).join(" ");
+        const message = state.statusError ?? "";
         ui.serviceError.textContent = message;
         ui.serviceError.hidden = !message;
     }
+    const DEFAULT_SEARCH_LIMIT = 10;
     function formRequest() {
         return {
-            query: ui.query.value.trim(), mode: currentMode(), type: ui.typeFilter.value || null,
-            limit: Number(ui.limitFilter.value), ...llmView?.requestOptions(),
+            query: ui.query.value.trim(), mode: currentMode(), type: null,
+            limit: DEFAULT_SEARCH_LIMIT, ...llmView?.requestOptions(),
         };
     }
     function sameRequest(left, right) {
@@ -279,8 +279,6 @@
         ui.retrySearch.disabled = state.failedSearch === null || state.searching || !modeAvailable(state.failedSearch.mode)
             || (state.failedSearch.enhance === true && !llmView?.ready());
         ui.retrySearch.title = state.failedSearch ? `恢复并重试：${state.failedSearch.query}` : "";
-        ui.clearType.disabled = !ui.typeFilter.value || ui.typeFilter.disabled;
-        ui.emptyClearType.hidden = !state.hasSearched || state.results.length > 0 || !ui.typeFilter.value || state.searching || ui.typeFilter.disabled;
         ui.activeMode.textContent = state.completedSearch?.response.enhancement?.applied ? "LLM · RRF" : "SEMANTIC";
         ui.preparationNote.hidden = !state.statusLoaded || state.semanticReady;
         document.querySelectorAll("[data-query-zh]").forEach((button) => {
@@ -288,11 +286,10 @@
             const label = button.querySelector(".example-label");
             if (label)
                 label.textContent = button.dataset.label || query || "示例";
-            button.disabled = !available || !enhancementReady || ui.typeFilter.disabled || !Array.from(ui.typeFilter.options).some((option) => option.value === button.dataset.type);
-            button.setAttribute("aria-label", `检索示例：${query || ""}；类型：${typeLabel(button.dataset.type || "")}`);
+            button.disabled = !available || !enhancementReady;
+            button.setAttribute("aria-label", `检索示例：${query || ""}`);
             button.lang = "zh-CN";
         });
-        ArchSearchWorkspace.refreshSearchSummary();
     }
     function setStatusIndicator(variant, label) {
         const dotClass = variant ? `status-dot ${variant}` : "status-dot";
@@ -337,48 +334,18 @@
         try {
             const facets = await api("/api/facets");
             if (!Array.isArray(facets.types) || !facets.types.length)
-                throw new Error("服务未返回可用的类型列表。");
-            const selected = ui.typeFilter.value;
-            const previousLabel = selected ? typeLabel(selected) : "";
+                return;
             const labels = new Map();
-            const options = [element("option", null, "全部类型")];
-            options[0].value = "";
-            for (const item of facets.types || []) {
-                if (typeof item.id !== "string")
+            for (const item of facets.types) {
+                if (typeof item.id !== "string" || labels.has(item.id))
                     continue;
-                const label = typeof item.label === "string" ? item.label : labelFromId(item.id);
-                if (labels.has(item.id))
-                    continue;
-                labels.set(item.id, label);
-                const option = element("option", null, `${label} (${Number(item.count) || 0})`);
-                option.value = item.id;
-                options.push(option);
+                labels.set(item.id, typeof item.label === "string" ? item.label : labelFromId(item.id));
             }
-            if (!labels.size)
-                throw new Error("类型列表无效。");
-            state.typeLabels = labels;
-            state.facetError = null;
-            if (selected && !labels.has(selected)) {
-                const missing = element("option", null, `${previousLabel}（当前不可用）`);
-                missing.value = selected;
-                missing.disabled = true;
-                options.push(missing);
-                state.facetError = "当前选择的类型已不可用。请改选类型或明确清除筛选后检索。";
-            }
-            ui.typeFilter.replaceChildren(...options);
-            ui.typeFilter.value = selected;
-            ui.typeFilter.disabled = false;
+            if (labels.size)
+                state.typeLabels = labels;
         }
-        catch (error) {
-            const retained = state.typeLabels.size > 0;
-            ui.typeFilter.disabled = !retained;
-            if (!retained)
-                ui.typeFilter.options[0].textContent = "类型暂不可用";
-            state.facetError = `类型列表加载失败：${errorMessage(error)} ${retained ? "保留已加载的类型；可再次刷新。" : "可手动检索全部类型，或在右上角设置中刷新运行状态重试。"}`;
-        }
-        finally {
-            renderServiceError();
-            updateSearchAvailability();
+        catch {
+            /* Type labels fall back to built-in primary labels when facets are unavailable. */
         }
     }
     function refreshRuntime() {
@@ -596,6 +563,7 @@
             return;
         ui.workspace.hidden = false;
         document.body.classList.remove("workbench-idle");
+        ui.examplesMenu.open = false;
         document.querySelectorAll("[data-workbench-skip]").forEach((link) => { link.hidden = false; });
         ArchSearchWorkspace.measure();
         initializeMap();
@@ -1016,11 +984,6 @@
             showError("当前网页仅支持语义检索，已移除关键词基线；请改用语义检索重新查询。");
             return false;
         }
-        if (request.type && (ui.typeFilter.disabled || !Array.from(ui.typeFilter.options).some((option) => option.value === request.type))) {
-            showError("链接中的地点类型无法确认。请检查类型是否有效，或重新选择后手动检索；本次未自动扩大检索范围。");
-            return false;
-        }
-        ui.typeFilter.value = request.type || "";
         llmView?.setRequested(request.enhance === true);
         if (request.enhance) {
             const config = llmView?.getConfig();
@@ -1152,11 +1115,8 @@
                 return;
             }
         }
-        if (request.type && !state.typeLabels.has(request.type)) {
-            showError("当前类型无法确认。请刷新类型列表、改选类型或明确清除筛选后检索。");
-            setLoading(false);
-            return;
-        }
+        if (!document.body.classList.contains("workbench-idle"))
+            ui.examplesMenu.open = false;
         const controller = new AbortController();
         state.searchController = controller;
         state.activeSearch = { ...request };
@@ -1208,27 +1168,9 @@
         const request = state.failedSearch;
         if (!request || state.searching || request.mode !== "semantic")
             return;
-        if (request.type && !state.typeLabels.has(request.type)) {
-            showError("上次失败请求的类型已不可用，未放宽原条件。请刷新类型或重新选择后检索。");
-            return;
-        }
         ui.query.value = request.query;
-        ui.typeFilter.value = request.type || "";
-        ui.limitFilter.value = String(request.limit);
         llmView?.setRequested(request.enhance === true);
         void runSearch(request);
-    }
-    function clearTypeFilter() {
-        const returnFocus = document.activeElement === ui.clearType || document.activeElement === ui.emptyClearType;
-        ui.typeFilter.value = "";
-        applyChangedFilter();
-        if (returnFocus) {
-            if (state.searching) {
-                focusWithinView(ui.progressLabel);
-            }
-            else
-                focusWithinView(ui.query);
-        }
     }
     function detailSection(title, content, className = "detail-section") {
         const section = element("section", className);
@@ -1815,15 +1757,6 @@
         registeredAreas?.select(site.id, displayTitle(site));
         ArchSearchWorkspace.openDetail(opener);
     }
-    function applyChangedFilter() {
-        exampleIntent.invalidate();
-        cancelLinkRestore();
-        updateSearchAvailability();
-        if (!ui.query.value.trim() && state.searching)
-            cancelCurrentSearch();
-        else if ((state.hasSearched || state.searching) && ui.query.value.trim())
-            search();
-    }
     const exampleIntent = ArchSearchResearch.createExampleIntent();
     ui.form.addEventListener("submit", search);
     ui.form.addEventListener("input", (event) => {
@@ -1838,18 +1771,13 @@
         exampleIntent.invalidate();
         cancelLinkRestore();
     });
-    ui.typeFilter.addEventListener("change", applyChangedFilter);
-    ui.limitFilter.addEventListener("change", applyChangedFilter);
     document.querySelectorAll("[data-query-zh]").forEach((button) => {
         button.addEventListener("click", () => {
             exampleIntent.invalidate();
             ui.query.value = button.dataset.queryZh || "";
-            const type = button.dataset.type || "";
-            ui.typeFilter.value = Array.from(ui.typeFilter.options).some((option) => option.value === type) ? type : "";
             updateSearchAvailability();
-            const examplesMenu = document.getElementById("workspace-examples");
-            if (examplesMenu instanceof HTMLDetailsElement)
-                examplesMenu.open = false;
+            if (!document.body.classList.contains("workbench-idle"))
+                ui.examplesMenu.open = false;
             ui.query.focus();
             void search();
         });
@@ -1859,8 +1787,6 @@
     ui.copyLink.addEventListener("click", copySearchLink);
     ui.exportResults.addEventListener("click", exportSearchResults);
     ui.exportSiteEvidence.addEventListener("click", exportSiteEvidence);
-    ui.clearType.addEventListener("click", clearTypeFilter);
-    ui.emptyClearType.addEventListener("click", clearTypeFilter);
     ui.cancelSearch.addEventListener("click", cancelCurrentSearch);
     ui.retrySearch.addEventListener("click", retryFailedSearch);
     ui.previousResult.addEventListener("click", () => browseResult(-1));
@@ -1876,7 +1802,6 @@
     if (pendingLink) {
         state.restoringLink = true;
         ui.query.value = pendingLink.query;
-        ui.limitFilter.value = String(pendingLink.limit);
     }
     llmView = ArchSearchLlm.create({ onChange: () => { updateSearchAvailability(); } });
     llmView.setRequested(pendingLink?.enhance === true);
