@@ -7,45 +7,31 @@
     <meta name="description" content="通过中文研究问题探索全球历史遗址资料、独立年代证据与历史政权疆域概略。">
     <title>考古图志 · 全球历史遗址资料检索</title>
     <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
-    <link rel="stylesheet" href="/static/styles.css?v=20261207-4">
+    <link rel="stylesheet" href="/static/styles.css?v=20261210-11">
+    <link rel="stylesheet" href="/static/site-header.css?v=20261210-4">
     <script defer src="/static/vendor/leaflet/leaflet.js"></script>
     <script defer src="/static/research.js?v=20261207-1"></script>
     <script defer src="/static/map-view.js?v=20261125-11"></script>
     <script defer src="/static/history.js?v=20261207-4"></script>
     <script defer src="/static/registered-areas.js?v=20261125-11"></script>
-    <script defer src="/static/llm.js?v=20261125-11"></script>
-    <script defer src="/static/comparison.js?v=20261207-2"></script>
-    <script defer src="/static/workspace.js?v=20261125-11"></script>
-    <script defer src="/static/app.js?v=20261207-4"></script>
+    <script defer src="/static/llm.js?v=20261210-8"></script>
+    <script defer src="/static/comparison.js?v=20261210-6"></script>
+    <script defer src="/static/workspace.js?v=20261210-5"></script>
+    <script defer src="/static/app.js?v=20261210-9"></script>
   </head>
-  <body class="research-workbench"><nav class="skip-navigation" aria-label="快捷导航"><a class="skip-link" href="#query">跳到检索</a><a class="skip-link" href="#workspace-toggle-sidebar">跳到资料面板</a><a class="skip-link" href="#map">跳到地图</a></nav><div class="page-shell"><header class="masthead">
-        <a class="brand" href="/" aria-label="考古图志首页">
-          <svg class="brand-mark" viewBox="0 0 40 44" fill="none" aria-hidden="true"><path d="M5 38h30M8 34h24M11 31V17h18v14M15.5 30V19.5m9 10.5V19.5M6.5 14.5 20 5l13.5 9.5h-27Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 1.5V5M3 14.5h3.5m27 0H37" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><circle cx="20" cy="11.2" r="1.1" fill="currentColor"/></svg>
-          <span><strong>考古图志</strong><span class="brand-english">ARCHAEO / FIELDNOTES</span></span>
-        </a>
-        <div class="masthead-right">
-          <div class="workspace-scope" aria-label="当前本地语料"><span><strong id="corpus-count">—</strong> 条来源资料</span><span id="workspace-coverage">核对覆盖范围</span><span id="corpus-period">古代至近现代</span></div>
-          <button id="refresh-status" class="runtime-badge" type="button" title="重新检查运行状态"><span id="status-dot" class="status-dot"></span><span id="runtime-label">检查本地服务</span></button>
-        </div>
-      </header><main><section class="search-section" aria-labelledby="search-title">
-          <h1 id="page-title" class="visually-hidden">全球历史遗址研究地图工作台</h1><h2 id="search-title" class="visually-hidden">检索遗址资料</h2>
+  <body class="research-workbench workbench-idle"><nav class="skip-navigation" aria-label="快捷导航"><a class="skip-link" href="#query">跳到检索</a><a class="skip-link" href="#workspace-toggle-sidebar" data-workbench-skip hidden>跳到资料面板</a><a class="skip-link" href="#map" data-workbench-skip hidden>跳到地图</a></nav>
+    <!-- site:header -->
+    <div class="page-shell"><main><section class="search-section" aria-labelledby="search-title">
+          <h1 id="search-title">寻找一处遗址</h1>
           <form id="search-form" autocomplete="off">
             <label class="visually-hidden" for="query">描述你的研究问题</label>
             <div class="search-input-row">
               <svg class="search-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.5"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="1.5"/></svg>
-              <input id="query" name="query" type="search" maxlength="500" required placeholder="例如：寻找古代港口遗址" aria-describedby="mode-explanation">
-              <button id="search-button" class="primary-button" type="submit" disabled><span id="search-button-label">开始检索</span><span class="button-arrow" aria-hidden="true">↗</span></button>
+              <input id="query" name="query" type="search" maxlength="500" required placeholder="例如：寻找古代港口遗址">
             </div>
             <div class="search-options search-toolbar">
-              <details id="search-filters" class="search-filters">
-                <summary><span>筛选</span><span id="search-filter-summary" class="search-filter-summary">全部类型 · 10 条</span></summary>
-                <div class="search-filters-body">
-              <div class="filter-group type-filter-group"><label for="type-filter">地点类型</label><select id="type-filter" name="type"><option value="">全部类型</option></select><button id="clear-type" class="interaction-button filter-clear-button" type="button" disabled>清除类型</button></div>
-              <div class="filter-group limit-filter"><label for="limit-filter">结果数</label><select id="limit-filter" name="limit"><option value="10">10 条</option><option value="20">20 条</option><option value="50">50 条</option></select></div>
-                </div>
-              </details>
-              <details id="workspace-examples" class="workspace-examples"><summary>示例<span class="visually-hidden">与说明</span></summary><div class="workspace-examples-body"><p id="mode-explanation" class="mode-explanation">多语言向量模型支持中文查询；返回的是相近候选，分数并非相关概率。</p>
-            <div class="example-queries" role="group" aria-label="按地点类型尝试示例查询" aria-describedby="example-hint">
+              <details id="workspace-examples" class="workspace-examples" open><summary>示例</summary><div class="workspace-examples-body">
+            <div class="example-queries" role="group" aria-label="尝试示例查询">
               <span>试着寻找</span>
               <button type="button" data-label="港口遗址" data-query-zh="寻找古代港口遗址" data-query-en="port" data-type="port"><span class="example-label">港口遗址</span><span aria-hidden="true">↗</span></button>
               <button type="button" data-label="罗马浴场" data-query-zh="寻找罗马浴场" data-query-en="baths" data-type="bath"><span class="example-label">罗马浴场</span><span aria-hidden="true">↗</span></button>
@@ -59,10 +45,9 @@
               <button type="button" data-label="新加坡古迹" data-query-zh="寻找新加坡的历史清真寺和寺庙" data-query-en="Singapore mosque temple" data-type="historic-site"><span class="example-label">新加坡古迹</span><span aria-hidden="true">↗</span></button>
               <button type="button" data-label="巴西文化遗址" data-query-zh="寻找巴西的历史教堂和修道院" data-query-en="historic churches and monasteries in Minas Gerais Brazil" data-type="historic-site"><span class="example-label">巴西文化遗址</span><span aria-hidden="true">↗</span></button>
             </div>
-            <p id="example-hint" class="example-hint">语义检索可用中文问题，专名可保留原文；点击示例同步地点类型并开始检索。</p>
           </div></details>
-              <button id="llm-open-settings" class="llm-settings-trigger" type="button" aria-haspopup="dialog" aria-controls="llm-settings"><span>模型</span><span id="llm-active-model">未配置</span><svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="m6 3 5 5-5 5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
             </div>
+            <button id="search-button" class="primary-button" type="submit" disabled><span id="search-button-label">开始检索</span><span class="button-arrow" aria-hidden="true">↗</span></button>
             <div id="search-progress" class="search-progress" hidden>
               <p id="search-progress-label" class="search-progress-label" tabindex="-1">正在检索本地资料。</p>
               <button id="cancel-search" class="interaction-button" type="button" hidden disabled>取消本次检索</button>
@@ -71,15 +56,28 @@
           <dialog id="llm-settings" class="llm-settings-dialog" aria-labelledby="llm-settings-title">
             <header class="llm-settings-heading">
               <div>
-                <span class="eyebrow small-eyebrow">QUERY ENHANCEMENT / 查询增强</span>
-                <h2 id="llm-settings-title">模型配置</h2>
+                <span class="eyebrow small-eyebrow">SETTINGS / 工作台设置</span>
+                <h2 id="llm-settings-title">设置</h2>
               </div>
-              <button id="llm-close-settings" class="modal-close-button" type="button" aria-label="关闭模型配置" title="关闭"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.75 5.75 14.25 14.25M14.25 5.75l-8.5 8.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg></button>
+              <button id="llm-close-settings" class="modal-close-button" type="button" aria-label="关闭设置" title="关闭"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.75 5.75 14.25 14.25M14.25 5.75l-8.5 8.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg></button>
             </header>
+            <div class="settings-service-bar">
+              <div class="settings-service-status">
+                <span class="llm-status-label">本地服务</span>
+                <p class="settings-service-value">
+                  <span id="settings-status-dot" class="status-dot" aria-hidden="true"></span>
+                  <span id="runtime-label">检查本地服务</span>
+                </p>
+              </div>
+              <button id="refresh-status" class="interaction-button settings-refresh-button" type="button" title="重新检查运行状态" aria-label="重新检查运行状态" aria-describedby="runtime-label">刷新状态</button>
+            </div>
             <div class="llm-overview-bar">
               <div class="llm-status-block">
-                <span class="llm-status-label">当前状态</span>
-                <p id="llm-config-summary" class="llm-config-summary">LLM 未配置</p>
+                <div class="llm-status-heading">
+                  <span class="llm-status-label">模型配置</span>
+                  <span id="llm-active-model" class="llm-active-model-pill">未配置</span>
+                </div>
+                <p id="llm-config-summary" class="llm-config-summary">仅本地 E5 语义检索</p>
               </div>
               <div class="llm-dialog-toggle">
                 <label class="llm-enhance-toggle">
@@ -91,18 +89,16 @@
             <form id="llm-settings-form" class="llm-settings-form" autocomplete="off" aria-busy="false">
               <div class="llm-settings-body">
                 <p id="llm-startup-warning" class="llm-error" role="status" hidden>LLM 启动配置有误，基础检索与地图仍可使用。可在这里应用当前会话的模型，或检查 .env 和启动环境变量，修正后重启服务。</p>
-                <p class="llm-method-note">让模型改写与扩展检索词，再从本地语料检索并融合排名。改写仅用于发现资料，不能替代来源证据。</p>
                 <section class="llm-section-card" aria-labelledby="llm-connection-heading">
                   <div class="llm-section-header">
                     <h3 id="llm-connection-heading">服务连接</h3>
                     <span class="llm-section-tag">ENDPOINT</span>
                   </div>
                   <div class="llm-config-grid">
-                    <div class="llm-field"><label for="llm-provider">模型服务</label><select id="llm-provider"><option value="ollama">本地 Ollama</option><option value="openai">OpenAI 兼容 API</option></select></div>
-                    <div class="llm-field llm-endpoint-field"><label for="llm-base-url">Base URL</label><input id="llm-base-url" type="url" maxlength="2048" value="http://127.0.0.1:11434" placeholder="https://api.example.com/v1" spellcheck="false" autocomplete="off" aria-describedby="llm-provider-note"></div>
-                    <div id="llm-api-key-group" class="llm-field llm-secret-field" hidden><label for="llm-api-key">API Key</label><input id="llm-api-key" type="password" maxlength="8192" autocomplete="off" spellcheck="false" placeholder="可留空" aria-describedby="llm-key-hint"><p id="llm-key-hint" class="llm-hint">密钥仅在本次服务内存中使用。</p></div>
+                    <div class="llm-field"><span class="llm-field-label">模型服务</span><input id="llm-provider" type="hidden" value="openai"><p class="llm-static-value">OpenAI 兼容 API</p></div>
+                    <div class="llm-field llm-endpoint-field"><label for="llm-base-url">Base URL</label><input id="llm-base-url" type="url" maxlength="2048" value="" placeholder="https://api.example.com/v1" spellcheck="false" autocomplete="off"></div>
+                    <div id="llm-api-key-group" class="llm-field llm-secret-field"><label for="llm-api-key">API Key</label><input id="llm-api-key" type="password" maxlength="8192" autocomplete="off" spellcheck="false" placeholder="可留空" aria-describedby="llm-key-hint"><p id="llm-key-hint" class="llm-hint">密钥仅在本次服务内存中使用。</p></div>
                   </div>
-                  <p id="llm-provider-note" class="llm-hint">从 Windows 后端连接本机 Ollama，仅获取已有模型。</p>
                 </section>
                 <section class="llm-section-card" aria-labelledby="llm-model-heading">
                   <div class="llm-section-header">
@@ -110,10 +106,8 @@
                     <button id="llm-refresh-models" class="interaction-button llm-refresh-button" type="button">刷新模型列表</button>
                   </div>
                   <div class="llm-field llm-model-field"><label class="visually-hidden" for="llm-model">可选模型</label><select id="llm-model" disabled><option value="">先获取模型列表</option></select></div>
-                  <p id="llm-feedback" class="llm-feedback" role="status" aria-live="polite">正在检查模型配置；基础检索继续可用。</p>
                   <p id="llm-error" class="llm-error" role="alert" hidden></p>
                 </section>
-                <p class="llm-security-note">.env 启动配置可自动加载，页面修改只保留当前服务会话；密钥不写入浏览器存储、分享链接或导出。</p>
               </div>
               <footer class="llm-actions">
                 <button id="llm-clear-config" class="interaction-button llm-clear-button" type="button" disabled>清除已应用模型与密钥</button>
@@ -126,38 +120,37 @@
           <div id="retry-panel" class="retry-panel" hidden><button id="retry-search" class="interaction-button" type="button" disabled>按原条件重试</button></div>
           <div id="service-error" class="notice error-notice" role="alert" hidden></div>
           <p id="announcement" class="visually-hidden" role="status" aria-live="polite" aria-atomic="true"></p>
-        </section><section id="workspace" class="workspace" aria-label="资料与双图工作台">
+        </section><section id="workspace" class="workspace" aria-label="资料与双图工作台" hidden>
 <button id="workspace-toggle-sidebar" class="workspace-sidebar-toggle" type="button" aria-controls="workspace-sidebar" aria-expanded="true" aria-label="收起资料面板，扩大双图区域"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M12.5 5 7.5 10l5 5M3 4v12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="workspace-toggle-sidebar-label">收起资料</span></button>
 <aside id="workspace-sidebar" class="workspace-sidebar" aria-label="可收起的资料面板"><div class="workspace-sidebar-heading"><span>研究资料</span></div>
 <section id="workspace-results-view" class="workspace-tabpanel" aria-label="检索结果"><div id="results-panel" class="results-panel" aria-busy="false">
-            <header class="panel-heading"><div><span class="eyebrow small-eyebrow">RESULTS / 候选资料</span><h2>检索结果 <span id="result-count" class="result-count">00</span></h2></div><span id="active-mode" class="small-tag">SEMANTIC</span></header>
-            <section id="llm-result-note" class="llm-result-note" aria-label="本次查询增强" hidden><p id="llm-result-summary"></p><details id="llm-result-queries"><summary>查看本次实际检索查询</summary><ol id="llm-result-query-list"></ol></details><p class="llm-hint">模型改写可能误译专名，请核对原文证据。分享只保存增强开关，接收端需有已应用模型；导出保留本次实际模型与改写。</p></section>
-            <p id="result-summary" class="result-summary" tabindex="-1">从一个问题开始，探索遗址与它的历史语境。</p>
-            <p id="result-context" class="result-context" hidden></p>
+            <header class="panel-heading"><div><span class="eyebrow small-eyebrow">RESULTS / 候选资料</span><h2>检索结果 <span id="result-count" class="result-count">00</span></h2></div><span id="active-mode" class="small-tag">语义检索</span></header>
+            <div class="result-overview">
+              <p id="result-summary" class="result-summary" tabindex="-1">从一个问题开始，探索遗址与它的历史语境。</p>
+              <dl id="result-context" class="result-context" hidden></dl>
+              <details id="llm-result-queries" class="result-queries" hidden><summary>查看本次实际检索查询</summary><ol id="llm-result-query-list"></ol></details>
+            </div>
             <div id="result-tools" class="result-tools" hidden>
               <div class="result-tools-actions">
                 <button id="copy-search-link" class="research-button" type="button" disabled><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m8 12 4-4M7.5 6.5l1.7-1.7a3.9 3.9 0 0 1 5.5 5.5L13 12m-6-4-1.7 1.7a3.9 3.9 0 0 0 5.5 5.5l1.7-1.7" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg><span>复制研究链接</span></button>
                 <button id="export-results" class="research-button" type="button" disabled><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 3v9m-3-3 3 3 3-3M4 12v4h12v-4" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>导出本次结果</span></button>
               </div>
-              <p class="result-tools-description">保存成功检索条件、实际显示的地图年份及遗址阶段选择；复查需访问同一服务，待加载或失败年份不冒充已显示年份。</p>
               <p id="result-tools-feedback" class="result-tools-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
               <div id="share-link-panel" class="share-link-panel" hidden>
                 <label for="share-link">研究视图链接（可选中后手动复制）</label>
                 <input id="share-link" class="share-link-input" type="text" readonly autocomplete="off" spellcheck="false" aria-describedby="result-tools-feedback">
               </div>
             </div>
-            <div id="results-empty" class="empty-state"><span class="empty-illustration" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><path d="M16 62h48M22 56h36M27 50V31h26v19M33 48V34m14 14V34M20 27l20-14 20 14H20Z" stroke="currentColor" stroke-width="1.3"/><circle cx="40" cy="40" r="34" stroke="currentColor" stroke-dasharray="2 5" opacity=".4"/></svg></span><h3 id="empty-title">研究，从提问开始</h3><p id="empty-description">输入中文研究问题，或从检索栏示例进入。<br>每条候选资料都可回到原始来源核验。</p><button id="empty-clear-type" class="interaction-button empty-clear-type" type="button" hidden>清除类型再检索</button><span class="empty-coordinate" aria-hidden="true">GLOBAL / SOURCE-VERIFIED</span></div>
+            <div id="results-empty" class="empty-state"><span class="empty-illustration" aria-hidden="true"><svg viewBox="0 0 80 80" fill="none"><path d="M16 62h48M22 56h36M27 50V31h26v19M33 48V34m14 14V34M20 27l20-14 20 14H20Z" stroke="currentColor" stroke-width="1.3"/><circle cx="40" cy="40" r="34" stroke="currentColor" stroke-dasharray="2 5" opacity=".4"/></svg></span><h3 id="empty-title">研究，从提问开始</h3><p id="empty-description">输入中文研究问题，或从检索栏示例进入。<br>每条候选资料都可回到原始来源核验。</p><span class="empty-coordinate" aria-hidden="true">GLOBAL / SOURCE-VERIFIED</span></div>
             <ol id="results-list" class="results-list" aria-label="遗址候选结果"></ol>
             <div id="loading-state" class="loading-state" hidden aria-hidden="true"><div></div><div></div><div></div></div>
             <footer class="result-footnote">检索结果用于资料发现，历史关联仍需人工核验。</footer>
           </div></section></aside><div id="workspace-divider" class="workspace-divider" role="separator" aria-label="调整资料侧栏宽度" aria-orientation="vertical" aria-controls="workspace-sidebar" aria-valuemin="280" aria-valuemax="580" aria-valuenow="350" tabindex="0"></div><div class="map-panel">
-            <header class="panel-heading map-heading"><div><span class="eyebrow small-eyebrow">MAP WORKSPACE / 研究地图</span><h2>双图对照</h2></div><button id="fit-map" class="text-button" type="button" title="显示全部检索结果"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3 7V3h4m6 0h4v4m0 6v4h-4M7 17H3v-4" stroke="currentColor" stroke-width="1.4"/></svg>全部点位</button>
-            <label class="comparison-sync-toggle"><input id="comparison-sync" type="checkbox" checked><span>双图同步</span></label>
+            <header class="panel-heading map-heading"><div><span class="eyebrow small-eyebrow">MAP WORKSPACE / 研究地图</span><h2>双图对照</h2></div>
             <details id="map-tools" class="map-tools">
               <summary><span>图层与说明</span><span class="map-tools-summary-note">底图 · 图例与来源</span></summary>
               <div class="map-tools-body">
-                <div class="map-tools-popover-header"><div><strong>图层与说明</strong><p>现代位置与来源年份的政权疆域概略对照。</p></div><button id="close-map-tools" class="modal-close-button" type="button" aria-label="关闭图层与说明" title="关闭"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.75 5.75 14.25 14.25M14.25 5.75l-8.5 8.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg></button></div>
-                <p class="map-density-note">双图同步开启时，拖拽或缩放任一地图都会实时带动另一张地图平移和缩放；圆形编号保留检索排名，背景年不用于筛选遗址。</p>
+                <div class="map-tools-popover-header"><div><strong>图层与说明</strong></div><button id="close-map-tools" class="modal-close-button" type="button" aria-label="关闭图层与说明" title="关闭"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.75 5.75 14.25 14.25M14.25 5.75l-8.5 8.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg></button></div>
                 <section class="map-tools-section" aria-labelledby="modern-tools-title">
                   <h4 id="modern-tools-title">现代底图</h4>
                   <p>天地图提供现代境界和地名。审图号随成功显示的底图标注。</p>
@@ -168,7 +161,7 @@
             </details>
             </header>
 
-            <div class="map-selection-bar" role="group" aria-label="候选浏览"><p id="selection-summary" class="selection-summary">选择候选，查看地图与原始资料</p><div id="selection-actions" class="selection-actions" hidden><button id="open-selected-detail" class="interaction-button" type="button" disabled>查看详情</button><button id="previous-result" class="interaction-button" type="button" disabled>上一条</button><button id="next-result" class="interaction-button" type="button" disabled>下一条</button><button id="locate-selected" class="interaction-button" type="button" disabled>定位选中</button></div></div>
+            <div class="map-selection-bar" role="group" aria-label="候选浏览"><p id="selection-summary" class="selection-summary">选择候选，查看地图与原始资料</p><div id="selection-actions" class="selection-actions" hidden><button id="open-selected-detail" class="interaction-button" type="button" disabled>查看详情</button><button id="locate-selected" class="interaction-button" type="button" disabled>定位选中</button></div></div>
             <p id="map-keyboard-help" class="map-keyboard-help visually-hidden">方向键平移，+ / − 缩放；编号标记 Enter / 空格打开详情；悬停仅预览。</p>
             <div id="tile-warning" class="tile-warning" role="status" hidden><span id="tile-warning-text">天地图暂未加载，遗址标记仍可使用。</span><button id="retry-modern-land" type="button">重试天地图</button></div>
             <div id="map-comparison" class="comparison-columns">
@@ -186,70 +179,9 @@
             </div>
 
             <footer class="map-footnote"><span><span class="legend-dot"></span>圆形编号：检索排名</span><span id="viewport-count" class="viewport-count" title="仅按本次返回候选的代表点中心统计，不改变检索与排序。" hidden>当前地图范围内 0 / 本次返回 0</span><span>定位点，非精确发掘坐标</span></footer>
-          </div></section><details id="workspace-reference" class="workspace-reference">
-            <summary><span class="reference-title">使用说明与来源许可</span><span class="reference-summary-meta">操作指南 · 阅读边界 · 数据署名</span></summary>
-            <div class="reference-body">
-              <details class="reference-panel" id="reference-usage">
-                <summary><span class="reference-index" aria-hidden="true">01</span><span class="reference-panel-title"><strong>使用方法</strong><span>从提出问题到核验原文</span></span></summary>
-                <div class="reference-content">
-                  <p class="reference-intro"><strong>先发现，再核验。</strong>用问题找到候选，阅读来源原文，再核对地图位置与来源记录。</p>
-                  <ol class="reference-steps">
-                  <li><strong>提出问题。</strong>输入中文问题进行语义检索，专名可保留原文。要限定地点类型，请使用类型筛选。</li>
-                  <li><strong>阅读候选。</strong>对照名称、类型和原始描述；打开详情，查看时期记录、资料贡献者与原始来源。</li>
-                  <li><strong>核验位置。</strong>选择结果或地图标记，结合来源中的位置精度与记录范围判断候选是否适合研究问题。</li>
-                </ol>
-                  <p class="reference-tip">资料面板可收起，桌面可拖动右缘调宽；两图默认同步平移与同级缩放。点击结果定位，点击“资料详情”打开弹窗。区间或未知年代保留参考背景，不据此补造遗址年份。</p>
-                </div>
-              </details>
-              <details class="reference-panel" id="reference-limits">
-                <summary><span class="reference-index" aria-hidden="true">02</span><span class="reference-panel-title"><strong>资料范围与阅读边界</strong><span>范围、断代、位置与检索分数</span></span></summary>
-                <div class="reference-content">
-                  <dl class="reference-limits">
-                  <div><dt>数据范围</dt><dd>保留原有500条地中海罗马资料及100条已核对阶段的全球遗址，并扩充官方文化／混合世界遗产及南极历史遗址名录。资料总量、国家／地区和分区覆盖按当前本地版本显示，并非全球全部遗址目录。来源包括 Pleiades、UNESCO、DataHub、Wikidata、ATS、NPS、CSDI及各地官方文化名录。NPS太平洋资料分组是按登记来源建立的项目分组，不表示历史主权；受限点与只有来源多边形的资料保留空代表坐标。</dd></div>
-                  <div><dt>断代状态</dt><dd>断代分为“有来源支持的阶段”“已核验，断代未确定”和“断代尚未核验”。选择有明确单年事件的资料时，历史图可对照该年份。列入世界遗产的年份不视为遗址建造年。</dd></div>
-                  <div><dt>时期含义</dt><dd>原500条资料因名称或位置记录具有 roman 分期关联而入选；该条件不适用于新增全球资料，也不表示地点始建于该时期。独立历史阶段保留事件、精度与原文依据，不补齐时期缺口。</dd></div>
-                  <div><dt>类型计数</dt><dd>同一地点可同时具有多个类型。各类型的资料数量存在交叠，不可相加作为遗址总数。</dd></div>
-                  <div><dt>位置与底图</dt><dd>标记为地点代表点，precise / rough 不承诺米级精度或发掘坐标；未知或极区位置保留来源坐标，不在主图上伪造代表点。Natural Earth 为现代海岸线与自然地理参照；Cliopatria 历史政权疆域概略存在概略范围与争议，不能据代表点自动判定政治归属。</dd></div>
-                  <div><dt>分数与匹配</dt><dd>语义检索按文本相近度排序；问题中的年代与空间表述仍需人工核验原始来源。</dd></div>
-                </dl>
-                </div>
-              </details>
-              <details class="reference-panel" id="reference-sources">
-                <summary><span class="reference-index" aria-hidden="true">03</span><span class="reference-panel-title"><strong>来源与许可</strong><span>按资料、地图和组件分别查看</span></span></summary>
-                <div class="reference-content reference-sources">
-                  <section class="reference-source-group" aria-labelledby="reference-sites-title">
-                    <h3 id="reference-sites-title">遗址资料</h3>
-                    <ul class="reference-source-list">
-                      <li><a href="https://pleiades.stoa.org/" target="_blank" rel="noopener noreferrer">Pleiades · CC BY 3.0</a></li>
-                      <li><a href="https://whc.unesco.org/en/disclaimer/" target="_blank" rel="noopener noreferrer">UNESCO 许可指引 · CC BY-SA 3.0 IGO</a></li>
-                      <li><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">DataHub 名录 · CC BY-SA 4.0</a></li>
-                      <li><a href="https://www.wikidata.org/wiki/Wikidata:Licensing" target="_blank" rel="noopener noreferrer">Wikidata · CC0</a></li>
-                      <li><a href="https://www.ats.aq/e/protected.html" target="_blank" rel="noopener noreferrer">ATS 南极历史资料 · CC BY 4.0</a></li>
-                      <li><a href="https://www.nps.gov/aboutus/disclaimer.htm" target="_blank" rel="noopener noreferrer">NPS 政府登记事实 · 第三方权利保留</a></li>
-                      <li><a href="https://portal.csdi.gov.hk/csdi-webpage/doc/TNC" target="_blank" rel="noopener noreferrer">香港特区政府／古迹办 · CSDI 来源与权利</a></li>
-                      <li><a href="https://ntg.gov.gy/monuments/" target="_blank" rel="noopener noreferrer">圭亚那国家信托名录 · 事实摘要与短摘录，权利依来源</a></li>
-                      <li class="reference-source-notice"><aside aria-label="新加坡开放资料署名"><h4>新加坡古迹资料</h4><p>新加坡古迹资料采用 <a href="https://data.gov.sg/datasets/d_b29c230ec6b609e29ed42f71ca9a8767/view" target="_blank" rel="noopener noreferrer">National Heritage Board 经 data.gov.sg 提供的 Monuments (GEOJSON)</a>，取得日期 2026-11-05，按 <a href="https://data.gov.sg/open-data-licence" target="_blank" rel="noopener noreferrer">Singapore Open Data Licence 1.0</a> 使用。</p></aside></li>
-                      <li class="reference-source-notice"><aside aria-label="巴西米纳斯吉拉斯州开放资料署名"><h4>巴西登记资料</h4><p>巴西登记资料采用 <a href="https://dados.mg.gov.br/dataset/bens-tombados" target="_blank" rel="noopener noreferrer">Iepha-MG 经 dados.mg.gov.br 发布的 Patrimônio Cultural Tombado</a>，取得日期 2026-11-05，按 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> 整理为登记范围与原市镇字段；源未给坐标，保留未知位置。</p></aside></li>
-                    </ul>
-                  </section>
-                  <section class="reference-source-group" aria-labelledby="reference-maps-title">
-                    <h3 id="reference-maps-title">地图资料</h3>
-                    <ul class="reference-source-list">
-                      <li><span class="reference-source-label">历史政权疆域概略</span><p><a href="https://github.com/Seshat-Global-History-Databank/cliopatria" target="_blank" rel="noopener noreferrer">Cliopatria</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p></li>
-                      <li><span class="reference-source-label">现代底图与自然地理</span><p><a href="https://www.tianditu.gov.cn/" target="_blank" rel="noopener noreferrer">天地图</a> · <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">Natural Earth · 公有领域</a></p></li>
-                    </ul>
-                  </section>
-                  <section class="reference-source-group" aria-labelledby="reference-components-title">
-                    <h3 id="reference-components-title">组件</h3>
-                    <ul class="reference-source-list"><li><span class="reference-source-label">地图组件</span><p><a href="https://leafletjs.com/" target="_blank" rel="noopener noreferrer">Leaflet 1.9.4</a></p></li></ul>
-                  </section>
-                </div>
-              </details>
-              <footer class="reference-footer"><span class="reference-footer-brand">考古图志</span><p>具体资料的许可与版本以各条原始来源为准。</p></footer>
-            </div>
-          </details></main></div><dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title"><aside id="detail-panel" class="detail-panel" aria-labelledby="detail-title" tabindex="-1" hidden>
+          </div></section></main></div><dialog id="detail-dialog" class="detail-dialog" aria-labelledby="detail-title"><aside id="detail-panel" class="detail-panel" aria-labelledby="detail-title" tabindex="-1" hidden>
                 <div class="detail-topline">
-                  <span class="eyebrow small-eyebrow">SOURCE NOTE / 资料详情</span>
+                  <span class="eyebrow small-eyebrow">ARCHIVE DOSSIER · 遗址档案</span>
                   <div class="detail-topline-actions">
                     <button id="export-site-evidence" class="interaction-button" type="button" aria-describedby="site-export-feedback" disabled>导出资料 JSON</button>
                     <button id="close-detail" class="modal-close-button" type="button" aria-label="关闭资料详情" title="关闭"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5.75 5.75 14.25 14.25M14.25 5.75l-8.5 8.5" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"/></svg></button>

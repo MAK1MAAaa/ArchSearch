@@ -1,4 +1,4 @@
-"""Same-origin HTTP API and static research interface."""
+"""Same-origin HTTP API and site pages."""
 
 from __future__ import annotations
 
@@ -6,6 +6,7 @@ import ipaddress
 import os
 import re
 from collections import Counter
+from html import escape
 from pathlib import Path
 from time import perf_counter
 from typing import Any, Literal
@@ -14,7 +15,7 @@ from urllib.parse import urlsplit
 from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.exception_handlers import request_validation_exception_handler
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from starlette.middleware.base import RequestResponseEndpoint
@@ -26,6 +27,7 @@ from archsearch.config import (
     DEFAULT_HOME,
     MODEL_ID,
     MODEL_REVISION,
+    PACKAGE_DIR,
     PERIOD_LABEL,
     STATIC_DIR,
     TYPE_LABELS,
@@ -69,11 +71,37 @@ from archsearch.subdivisions import (
     SubdivisionUnavailable,
 )
 
+WORKBENCH_PATH = "/explore"
+_WORKBENCH_SHARE_PARAMETERS = frozenset({
+    "q", "mode", "type", "limit", "country", "region", "subdivision", "enhance",
+    "year", "basemap", "boundaries", "site", "phase",
+    "maps", "modern_base", "sync_centers", "modern_view", "history_view",
+    "browse_country", "browse_region", "browse_subdivision", "browse_chronology",
+    "browse_offset", "points", "browse_bbox",
+})
 HISTORY_PATH = "/api/history/boundaries"
 HISTORY_PREPARE = "请运行 uv run --no-sync archsearch prepare-history 准备或修复历史疆域缓存。"
 HISTORY_CACHE_CONTROL = "private, no-cache"
 _ENTITY_TAG = r'(?:W/)?"[\x21\x23-\x7e\x80-\xff]*"'
 _TIANDITU_IMAGE_SOURCES = tuple(f"https://t{subdomain}.tianditu.gov.cn" for subdomain in range(8))
+_TEMPLATE_DIR = PACKAGE_DIR / "templates"
+
+
+def _render_page(filename: str, *, is_landing: bool = False, **fields: str) -> HTMLResponse:
+    header = (_TEMPLATE_DIR / "site-header.html").read_text(encoding="utf-8")
+    reference = ""
+    if is_landing:
+        navigation = (_TEMPLATE_DIR / "site-navigation.html").read_text(encoding="utf-8")
+        reference = (_TEMPLATE_DIR / "site-reference.html").read_text(encoding="utf-8")
+    else:
+        navigation = (_TEMPLATE_DIR / "site-workbench-actions.html").read_text(encoding="utf-8")
+    header = header.replace("<!-- site:navigation -->", navigation)
+    document = (STATIC_DIR / filename).read_text(encoding="utf-8")
+    document = document.replace("<!-- site:header -->", header)
+    document = document.replace("<!-- site:reference -->", reference)
+    for name, value in fields.items():
+        document = document.replace(f"{{{{ {name} }}}}", escape(value))
+    return HTMLResponse(document)
 
 
 def _matches_request_origin(request: Request, origin: str) -> bool:
@@ -504,9 +532,23 @@ def create_app(
         response.headers["X-ArchSearch-Corpus-Version"] = CORPUS_VERSION
         return site
 
+    @app.api_route("/static/landing.html", methods=["GET", "HEAD"], include_in_schema=False)
     @app.get("/", include_in_schema=False)
-    def homepage() -> FileResponse:
-        return FileResponse(STATIC_DIR / "index.html")
+    def homepage(request: Request) -> Response:
+        if not _WORKBENCH_SHARE_PARAMETERS.isdisjoint(request.query_params):
+            return RedirectResponse(f"{WORKBENCH_PATH}?{request.url.query}")
+        return _render_page(
+            "landing.html", is_landing=True,
+            corpus_records=f"{len(corpus):,}",
+            corpus_countries=f"{len(catalogue_index.country_counts):,}",
+            corpus_regions=f"{len(catalogue_index.region_counts):,}",
+            corpus_period=PERIOD_LABEL,
+        )
+
+    @app.api_route("/static/index.html", methods=["GET", "HEAD"], include_in_schema=False)
+    @app.get(WORKBENCH_PATH, include_in_schema=False)
+    def workbench() -> HTMLResponse:
+        return _render_page("index.html")
 
     app.mount("/static", StaticFiles(directory=STATIC_DIR, check_dir=False), name="static")
     return app

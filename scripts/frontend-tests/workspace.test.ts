@@ -40,22 +40,21 @@ interface Helper {
   isSidebarCollapsed():boolean;
   setSearchResultCount(count:number):void;
   revealMaps():void;
-  refreshSearchSummary():void;
+  measure():void;
 }
 const compiled=ts.transpileModule(readFileSync('src/archsearch/frontend/workspace.ts','utf8'),{compilerOptions:{target:ts.ScriptTarget.ES2022,module:ts.ModuleKind.None}}).outputText;
-function setup(options:{saved?:string;small?:boolean;storageFails?:boolean}={}) {
-  const ids=['workspace','workspace-divider','workspace-sidebar','workspace-toggle-sidebar','workspace-toggle-sidebar-label','workspace-results-view','detail-dialog','detail-panel','close-detail','workspace-examples','llm-settings','search-filters','search-filter-summary','type-filter','limit-filter','map-tools','close-map-tools'];
+function setup(options:{saved?:string;small?:boolean;storageFails?:boolean;hidden?:boolean}={}) {
+  const ids=['workspace','workspace-divider','workspace-sidebar','workspace-toggle-sidebar','workspace-toggle-sidebar-label','workspace-results-view','detail-dialog','detail-panel','close-detail','workspace-examples','llm-settings','map-tools','close-map-tools'];
   const nodes=new Map(ids.map(id=>[id,new Element()]));
+  nodes.get('workspace')!.hidden=options.hidden??false;
   nodes.get('workspace-sidebar')!.contained.add(nodes.get('workspace-results-view')!);
   nodes.get('map-tools')!.contained.add(nodes.get('close-map-tools')!);
   const document=new EventTarget() as EventTarget&{activeElement:Element|null;getElementById(id:string):Element|undefined;querySelector(selector:string):Element};
   const search=new Element();search.bounds={left:0,top:0,width:1400,right:1400,bottom:111,height:111};
   document.activeElement=null; document.getElementById=id=>nodes.get(id); document.querySelector=()=>search;
-  for(const id of ['workspace-examples','search-filters','map-tools']) {
+  for(const id of ['workspace-examples','map-tools']) {
     const menu=nodes.get(id)!,summary=new Element();summary.bounds={left:0,top:200,width:200,right:200,bottom:244,height:44};summary.onFocus=()=>{document.activeElement=summary;};menu.summary=summary;menu.contained.add(summary);
   }
-  nodes.get('search-filters')!.contained.add(nodes.get('type-filter')!);nodes.get('search-filters')!.contained.add(nodes.get('limit-filter')!);
-  nodes.get('limit-filter')!.value='10';
   for(const node of nodes.values())node.onFocus=()=>{document.activeElement=node;};
   const window=new EventTarget() as EventTarget&{innerHeight:number;scrollY:number;matchMedia(query:string):{matches:boolean}};
   window.innerHeight=1000; window.scrollY=0; window.matchMedia=()=>({matches:options.small??false});
@@ -68,6 +67,21 @@ function setup(options:{saved?:string;small?:boolean;storageFails?:boolean}={}) 
 
 test('the workspace opens results without changing search state',()=>{
   const h=setup();assert.equal(h.node('workspace-results-view').hidden,false);assert.equal(h.writes.length,0);
+});
+
+test('workspace measurements wait for visibility and can run synchronously before map setup', () => {
+  const h = setup({hidden: true, saved: '{"sidebar_width":500}'});
+  const grid = h.node('workspace');
+  h.window.dispatchEvent(new Event('resize'));
+  assert.equal(grid.values.get('--workspace-height'), undefined);
+  assert.equal(grid.values.get('--sidebar-width'), undefined);
+
+  grid.hidden = false;
+  grid.bounds.top = 164;
+  h.helper.measure();
+  assert.equal(grid.values.get('--workspace-height'), '822px');
+  assert.equal(grid.values.get('--sidebar-width'), '500px');
+  assert.equal(h.writes.length, 0);
 });
 
 test('search progress, cancellation and retry are reachable outside the collapsible sidebar', () => {
@@ -178,36 +192,22 @@ test('only a real backdrop click closes the native dialog',()=>{
   const h=setup();const dialog=h.node('detail-dialog');dialog.bounds={left:100,top:100,right:700,bottom:700,width:600,height:600};h.helper.openDetail();
   dialog.fire('click',{clientX:200,clientY:200});assert.equal(dialog.open,true);dialog.fire('click',{clientX:20,clientY:20});assert.equal(dialog.open,false);
 });
-test('inline filter and example menus close each other and Escape returns focus from hidden fields to the summary',()=>{
-  const h=setup();h.node('workspace-examples').open=true;h.node('search-filters').open=true;h.node('search-filters').fire('toggle');assert.equal(h.node('workspace-examples').open,false);
-  h.node('type-filter').focus();
+test('Escape closes open example menu and returns focus from hidden fields to its summary',()=>{
+  const h=setup();const menu=h.node('workspace-examples'),item=new Element();menu.contained.add(item);menu.open=true;
+  h.document.activeElement=item;
   const escape=new Event('keydown',{cancelable:true});Object.defineProperty(escape,'key',{value:'Escape'});h.document.dispatchEvent(escape);
-  assert.equal(h.node('search-filters').open,false);assert.equal(escape.defaultPrevented,true);
-  assert.equal(h.document.activeElement,h.node('search-filters').summary);assert.equal(h.helper.isSidebarCollapsed(),false);
+  assert.equal(menu.open,false);assert.equal(escape.defaultPrevented,true);
+  assert.equal(h.document.activeElement,menu.summary);assert.equal(h.helper.isSidebarCollapsed(),false);
 });
 
-test('filter summaries reflect user changes and programmatic restoration without altering preferences',()=>{
-  const h=setup(),summary=h.node('search-filter-summary'),type=h.node('type-filter'),limit=h.node('limit-filter');
-  assert.equal(summary.textContent,'全部 · 10 条');
-  assert.equal(h.node('search-filters').dataset.active,'false');
-  const option=new Element();option.textContent='历史遗址';type.value='historic-site';type.selectedOptions=[option];type.fire('change');
-  assert.equal(summary.textContent,'历史遗址 · 10 条');
-  assert.equal(h.node('search-filters').dataset.active,'true');
-  limit.value='20';limit.fire('change');assert.equal(summary.textContent,'历史遗址 · 20 条');
-  type.value='';limit.value='50';h.helper.refreshSearchSummary();
-  assert.equal(summary.textContent,'全部 · 50 条');assert.equal(summary.title,'地点类型：全部；结果数：50 条');
-  assert.equal(h.node('search-filters').dataset.active,'true');limit.value='10';h.helper.refreshSearchSummary();assert.equal(h.node('search-filters').dataset.active,'false');
-  assert.equal(h.writes.length,0);
-});
-
-test('opening model settings folds inline menus and Escape leaves model dialog focus and sidebar state alone',()=>{
+test('opening model settings folds the example menu and Escape leaves model dialog focus and sidebar state alone',()=>{
   const h=setup(),model=h.node('llm-settings');
-  h.node('workspace-examples').open=true;h.node('search-filters').open=true;
+  h.node('workspace-examples').open=true;
   h.window.dispatchEvent(new Event('archsearch:modelsettingsopen'));
-  assert.equal(h.node('workspace-examples').open,false);assert.equal(h.node('search-filters').open,false);
-  model.open=true;const field=new Element();h.document.activeElement=field;h.node('search-filters').open=true;
+  assert.equal(h.node('workspace-examples').open,false);
+  model.open=true;const field=new Element();h.document.activeElement=field;h.node('workspace-examples').open=true;
   const escape=new Event('keydown',{cancelable:true});Object.defineProperty(escape,'key',{value:'Escape'});h.document.dispatchEvent(escape);
-  assert.equal(model.open,true);assert.equal(h.node('search-filters').open,true);assert.equal(escape.defaultPrevented,false);
+  assert.equal(model.open,true);assert.equal(h.node('workspace-examples').open,true);assert.equal(escape.defaultPrevented,false);
   assert.equal(h.document.activeElement,field);assert.equal(h.helper.isSidebarCollapsed(),false);assert.equal(h.writes.length,0);
 });
 
@@ -226,10 +226,10 @@ test('map tools notify layout changes independently without changing persisted s
 
 test('Escape inside open map tools closes only that disclosure and restores its visible summary',()=>{
   const h=setup(),tools=h.node('map-tools'),field=new Element();tools.contained.add(field);tools.open=true;
-  h.node('search-filters').open=true;h.document.activeElement=field;
+  h.node('workspace-examples').open=true;h.document.activeElement=field;
   const escape=new Event('keydown',{cancelable:true});Object.defineProperty(escape,'key',{value:'Escape'});h.document.dispatchEvent(escape);
   assert.equal(escape.defaultPrevented,true);assert.equal(tools.open,false);assert.equal(h.document.activeElement,tools.summary);
-  assert.equal(h.node('search-filters').open,true);assert.equal(h.helper.isSidebarCollapsed(),false);assert.equal(h.writes.length,0);
+  assert.equal(h.node('workspace-examples').open,true);assert.equal(h.helper.isSidebarCollapsed(),false);assert.equal(h.writes.length,0);
 });
 
 test('Escape elsewhere leaves map tools open and preserves the existing sidebar keyboard action',()=>{
@@ -379,7 +379,7 @@ test('Escape respects menus, modal dialogs and map popup focus before folding th
   const h=setup();const escape=()=>{const event=new Event('keydown',{cancelable:true});Object.defineProperty(event,'key',{value:'Escape'});h.document.dispatchEvent(event);return event;};
   const map=new Element();h.document.activeElement=map;escape();assert.equal(h.helper.isSidebarCollapsed(),false);
   const item=new Element();h.node('workspace-results-view').contained.add(item);
-  h.document.activeElement=item;h.node('search-filters').open=true;escape();assert.equal(h.node('search-filters').open,false);assert.equal(h.helper.isSidebarCollapsed(),false);
+  h.document.activeElement=item;h.node('workspace-examples').open=true;escape();assert.equal(h.node('workspace-examples').open,false);assert.equal(h.helper.isSidebarCollapsed(),false);
   h.node('llm-settings').open=true;escape();assert.equal(h.node('llm-settings').open,true);assert.equal(h.helper.isSidebarCollapsed(),false);h.node('llm-settings').open=false;
   h.helper.openDetail();escape();assert.equal(h.helper.isSidebarCollapsed(),false);h.helper.closeDetail();
   h.document.activeElement=item;assert.equal(escape().defaultPrevented,true);assert.equal(h.helper.isSidebarCollapsed(),true);assert.equal(h.document.activeElement,h.node('workspace-toggle-sidebar'));

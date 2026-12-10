@@ -23,8 +23,6 @@ const ArchSearchWorkspace = (() => {
         const resultPanel = node("workspace-results-view");
         const dialog = node("detail-dialog"), detail = node("detail-panel"), close = node("close-detail");
         const modelDialog = node("llm-settings");
-        const typeFilter = node("type-filter"), limitFilter = node("limit-filter");
-        const filterSummary = node("search-filter-summary"), filterMenu = node("search-filters");
         const mapTools = node("map-tools");
         const closeMapTools = document.getElementById("close-map-tools");
         let width = defaultWidth, preferredWidth = defaultWidth;
@@ -106,6 +104,8 @@ const ArchSearchWorkspace = (() => {
             changed();
         }
         function measure() {
+            if (grid.hidden)
+                return;
             const documentTop = grid.getBoundingClientRect().top + window.scrollY;
             const available = Math.max(430, window.innerHeight - documentTop - 14);
             grid.style.setProperty("--workspace-height", `${Math.round(available)}px`);
@@ -199,17 +199,14 @@ const ArchSearchWorkspace = (() => {
             restoreFocus = true;
             window.dispatchEvent(new Event("archsearch:detailclose"));
         });
-        function refreshSearchSummary() {
-            const typeLabel = typeFilter.value ? typeFilter.selectedOptions[0]?.textContent?.trim() || typeFilter.value : "全部";
-            const limit = limitFilter.value || "10";
-            filterSummary.textContent = `${typeLabel} · ${limit} 条`;
-            filterSummary.title = `地点类型：${typeLabel}；结果数：${limit} 条`;
-            filterMenu.dataset.active = String(Boolean(typeFilter.value) || limit !== "10");
+        const examplesMenu = node("workspace-examples");
+        const menus = [examplesMenu];
+        function lockedExamplesMenu(menu) {
+            return menu === examplesMenu && Boolean(document.body?.classList?.contains("workbench-idle"));
         }
-        typeFilter.addEventListener("change", refreshSearchSummary);
-        limitFilter.addEventListener("change", refreshSearchSummary);
-        const menus = [node("workspace-examples"), filterMenu];
         function closeMenu(menu, restore = false) {
+            if (lockedExamplesMenu(menu))
+                return;
             const summary = menu.querySelector("summary");
             const hidesFocus = menu.contains(document.activeElement) && document.activeElement !== summary;
             menu.open = false;
@@ -258,7 +255,7 @@ const ArchSearchWorkspace = (() => {
                 event.preventDefault();
                 return;
             }
-            const hadMenu = menus.some(menu => menu.open);
+            const hadMenu = menus.some(menu => menu.open && !lockedExamplesMenu(menu));
             for (const menu of menus)
                 if (menu.open)
                     closeMenu(menu, true);
@@ -274,9 +271,8 @@ const ArchSearchWorkspace = (() => {
             new ResizeObserver(measure).observe(search);
         activateResults();
         measure();
-        refreshSearchSummary();
         return {
-            openDetail, closeDetail, setSidebarCollapsed, refreshSearchSummary,
+            openDetail, closeDetail, setSidebarCollapsed, measure,
             isSidebarCollapsed: () => collapsed,
             setSearchResultCount: (count) => { resultCount = count; updateToggleLabel(); },
             revealMaps: () => { if (narrow() && !collapsed)

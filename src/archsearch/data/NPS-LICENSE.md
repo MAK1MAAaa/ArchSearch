@@ -37,4 +37,4 @@ Tulauta Village 的单条官方元数据明确限制地址披露，优先于公�
 
 5 个已有对象只在运行期追加来源地区目录关联，保留旧国家或地区、原分区、坐标、阶段、原来源值及引用前缀，不增加 Site。18 个待核对象不追加目录、不获取几何，包含元数据身份冲突、可移动对象及父子范围关系未确定等情形；不能因本批未纳入而声称其不是文化遗产。
 
-来源合同、逐条源审与整合报告 SHA-256 分别为 `8d567d54e8f4b43c04b7ccdcfef37d89cc3d53ad7e52878d3f2193213c8af99d`、`891b23a18c71b836a48bd507a17a7a77a75f01fd7b84b93d0fada5b5fdef096e`、`7887ba97b6376eb86438ec5a3f50a1d32c8ff1538fc83a3719679836018620e1`。核验方法与当前验证状态见 [NPS 批次验证记录](../../../docs/nps-pacific-validation.md)。
+来源合同、逐条源审与整合报告 SHA-256 分别为 `8d567d54e8f4b43c04b7ccdcfef37d89cc3d53ad7e52878d3f2193213c8af99d`、`891b23a18c71b836a48bd507a17a7a77a75f01fd7b84b93d0fada5b5fdef096e`、`7887ba97b6376eb86438ec5a3f50a1d32c8ff1538fc83a3719679836018620e1`。核验方法与当前验证状态见 [NPS 批次验证记录](../../../docs/archive/nps-pacific-validation.md)。

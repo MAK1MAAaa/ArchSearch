@@ -35,4 +35,4 @@ HMS Sirius（`106167`）保留原官方 Location **Kingston, EXT, Australia**、
 
 125 件必要来源文件在维护环境的 `.archsearch/downloads/australia-nhl-v1` 保存并逐件校验 SHA，包括原始响应及明确标识的网页正文派生快照；后者不冒充原始 HTTP 字节。完整来源缓存、模型和评测输出不进入 Git。正常运行只读随项目分发的固定资料和范围侧车，不下载来源；准备命令仅在显式 `--download` 时请求固定公开几何并核验大小与 SHA 后发布。
 
-逐条源审、方案投影及工程报告 SHA-256 分别为 `b67bd41424df6df95c6dc4fe0a3ec352d1d376cc9ffd2d1877c339dd98477b70`、`bb2775051443d346affb14b49d1a3d3eb5ab86dc3a9dc5861fc13441f6f60928`、`43f4bbcf762ef96e906f309fd541f31513e679d404269e5dbee2a9daf0106bb0`。完整验证状态见[本批验证记录](../../../docs/australia-validation.md)。
+逐条源审、方案投影及工程报告 SHA-256 分别为 `b67bd41424df6df95c6dc4fe0a3ec352d1d376cc9ffd2d1877c339dd98477b70`、`bb2775051443d346affb14b49d1a3d3eb5ab86dc3a9dc5861fc13441f6f60928`、`43f4bbcf762ef96e906f309fd541f31513e679d404269e5dbee2a9daf0106bb0`。完整验证状态见[本批验证记录](../../../docs/archive/australia-validation.md)。

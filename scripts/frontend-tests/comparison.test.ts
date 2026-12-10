@@ -86,7 +86,6 @@ interface Selected { id: string; title: string; repr_point: [number, number] | n
 interface Frame { year: number; boundaries: boolean; frame_id: string | null; source_version: string | null }
 interface Controller {
   setCandidates(values: { id: string; title: string; repr_point: [number, number] | null; rank: number }[], fit?: boolean): void;
-  setCatalogue(values: { id: string; title: string; coordinate: [number, number]; representative: boolean }[], visible: boolean): void;
   setSelection(value: Selected | null, focus?: boolean): void;
   focusSelected(options?: { preserveCamera?: boolean }): boolean;
   getMarker(id: string): Layer | null; restoreInitialViews(): void; noteInteraction(): void; actionVersion(): number;
@@ -94,7 +93,7 @@ interface Controller {
   state(): State; snapshot(value: Frame | null): { layout: string; modern: { role: string; basemap: string; approval: { number: string; source_url: string } | null }; historical: { role: string; year: number | null; source_version: string | null } };
 }
 interface Helpers { create(options: { modern: MapView; historical: MapView; initial: State; onSelect(id: string, opener: Element | null, options?: { moveMap?: boolean }): void; onChanged(): void; onEvidence(): void }): Controller }
-const scripts = ['map-view', 'density', 'history', 'comparison'].map(name => ts.transpileModule(readFileSync(`src/archsearch/frontend/${name}.ts`, 'utf8'), { compilerOptions: { module: ts.ModuleKind.None, target: ts.ScriptTarget.ES2022 } }).outputText).join('\n');
+const scripts = ['map-view', 'history', 'comparison'].map(name => ts.transpileModule(readFileSync(`src/archsearch/frontend/${name}.ts`, 'utf8'), { compilerOptions: { module: ts.ModuleKind.None, target: ts.ScriptTarget.ES2022 } }).outputText).join('\n');
 const land = { type: 'FeatureCollection', features: [{ type: 'Feature', properties: {}, geometry: { type: 'Polygon', coordinates: [[[0, 0], [10, 0], [10, 10], [0, 0]]] } }] };
 function harness(initial: Partial<State> = {}, small = false) {
   const ids = ['retry-modern-land', 'comparison-sync', 'comparison-modern-status', 'comparison-modern-badge', 'modern-map-attribution', 'modern-map-approval', 'modern-map-review-number', 'tile-warning', 'tile-warning-text', 'comparison-evidence', 'comparison-evidence-title', 'comparison-evidence-date', 'comparison-evidence-quote', 'comparison-evidence-sources', 'comparison-evidence-open'];
@@ -171,17 +170,10 @@ test('missing official configuration loads physical land without changing histor
   assert.match(h.node('tile-warning-text').textContent,/未配置可用/u);
   assert.equal(h.modern.getCenter().lng,0); assert.equal(h.historical.getCenter().lng,0);
 });
-test('source placements preserve coordinates and world copies in a pane above historical polygons', () => {
-  const h=harness(); const values=[{id:'auth:fixture:coast',title:'Source reference',coordinate:[179,-18] as [number,number],representative:false}];
-  h.controller.setCatalogue(values,true); assert.equal(h.circles.length,2);
-  assert.deepEqual(h.circles.map(circle=>circle.getLatLng().lng),[-181,179]);
-  assert.equal(h.historical.panes.get('history-boundaries')?.style.zIndex,'350');
-  assert.equal(h.historical.panes.has('comparison-source-points'),false);
-  assert.ok(h.circles.every(circle=>circle.options.renderer===h.controller.getHistoricalRenderer()));
-  h.circles[1].fire('click'); assert.deepEqual(h.selected,['auth:fixture:coast']);
-  assert.deepEqual(JSON.parse(JSON.stringify(h.selectionOptions)), [{moveMap:false}]);
-  h.controller.setCatalogue(values,true); assert.equal(h.circles.length,2);
-  assert.deepEqual(values[0].coordinate,[179,-18]);
+test('historical canvas renderer uses the history-boundaries pane', () => {
+  const h = harness();
+  assert.equal(h.historical.panes.get('history-boundaries')?.style.zIndex, '350');
+  assert.ok(h.controller.getHistoricalRenderer());
 });
 test('unknown coordinates do not create zero markers and unknown dates retain their state', () => {
   const h=harness(); h.controller.setCandidates([{id:'unknown',title:'Unknown',repr_point:null,rank:1}]);
@@ -257,11 +249,12 @@ test('explicit locate focuses both map roles while preserved or unavailable sele
   assert.equal(h.controller.focusSelected(),false); assert.equal(h.controller.actionVersion(),before);
 });
 
-test('source-point selection preserves the clicked view but numbered candidates keep normal locating', () => {
-  const h = harness(); h.controller.setCatalogue([{id:'source',title:'Component',coordinate:[20,10],representative:false}],true);
-  h.circles[0].fire('click'); assert.deepEqual(JSON.parse(JSON.stringify(h.selectionOptions)),[{moveMap:false}]);
+test('numbered candidate markers keep normal locating on click', () => {
+  const h = harness();
   h.controller.setCandidates([{id:selectedSite.id,title:selectedSite.title,repr_point:selectedSite.repr_point,rank:1}],false);
-  h.controller.getMarker(selectedSite.id)?.fire('click'); assert.equal(h.selectionOptions.at(-1),undefined);
+  h.controller.getMarker(selectedSite.id)?.fire('click');
+  assert.deepEqual(h.selected, [selectedSite.id]);
+  assert.equal(h.selectionOptions.at(-1), undefined);
 });
 
 test('legacy different zooms align to the historical view while preserving both saved centers', () => {
@@ -392,20 +385,6 @@ test('source phase evidence does not claim a retained or linked background match
   assert.doesNotMatch(h.node('comparison-evidence-date').textContent,/自动联动/u);
 });
 
-test('source placements do not cluster coincident points on the historical map', () => {
-  const h=harness();
-  const values=[
-    {id:'auth:fixture:alpha',title:'Alpha',coordinate:[10,20] as [number,number],representative:true},
-    {id:'auth:fixture:beta',title:'Beta',coordinate:[10,20] as [number,number],representative:false},
-    {id:'auth:fixture:gamma',title:'Gamma',coordinate:[10.01,20.01] as [number,number],representative:false},
-  ];
-  h.controller.setCatalogue(values,true);
-  assert.equal(h.historical.container.dataset.densityClusters,'0');
-  assert.equal(h.circles.length,3);
-  h.circles[1].fire('click');
-  assert.deepEqual(h.selected,['auth:fixture:beta']);
-});
-
 test('live move and zoom events synchronize modern and historical maps in both directions before moveend', () => {
   const h=harness({sync_centers:true});
   h.modern.center={lat:34.2,lng:108.9};
@@ -454,27 +433,6 @@ test('invalidateSizes preserves separate saved centers during layout resize and 
   h.historical.fire('dragend');
   h.historical.fire('moveend');
   assert.deepEqual(h.modern.getCenter(),{lat:35.1,lng:139.7});
-});
-
-test('comparison initializes cleanly even when ArchSearchDensity is not loaded', () => {
-  const noDensityScripts = ['map-view', 'history', 'comparison'].map(name => ts.transpileModule(readFileSync(`src/archsearch/frontend/${name}.ts`, 'utf8'), { compilerOptions: { module: ts.ModuleKind.None, target: ts.ScriptTarget.ES2022 } }).outputText).join('\n');
-  const ids = ['retry-modern-land', 'comparison-sync', 'comparison-modern-status', 'tile-warning', 'tile-warning-text', 'comparison-evidence', 'comparison-evidence-title', 'comparison-evidence-date', 'comparison-evidence-quote', 'comparison-evidence-sources', 'comparison-evidence-open'];
-  const nodes = new Map(ids.map(id => [id, new Element()]));
-  nodes.get('tile-warning')!.hidden = true;
-  const context = createContext({ URL, Error, AbortSignal, window: { matchMedia: () => ({ matches: false }) }, requestAnimationFrame: (fn: () => void) => fn(),
-    ResizeObserver: class { observe(): void {} },
-    document: { getElementById: (id: string) => nodes.get(id), createElement: () => new Element() },
-    fetch: () => new Promise(() => undefined),
-    L: { canvas: (options: object) => ({ ...options }), geoJSON: (_value: unknown, options: Record<string, unknown>) => new Layer(options), layerGroup: () => new Layer(),
-      marker: (coordinate: [number, number]|{lat:number;lng:number}, options: Record<string, unknown>) => new Layer(options).setLatLng(coordinate), divIcon: (value: unknown) => value,
-      circleMarker: (coordinate: [number, number], options: Record<string, unknown>) => new Layer(options).setLatLng(coordinate),
-      latLngBounds: (points: [number, number][]) => ({points}), point: (x: number, y: number) => ({x,y}) },
-  });
-  const helper = runInContext(noDensityScripts+'\nArchSearchComparison;', context) as Helpers;
-  const modern = new MapView(), historical = new MapView();
-  const controller = helper.create({ modern, historical, initial: { modern_basemap: 'tianditu', sync_centers: true, modern_view: null, history_view: null }, onSelect: () => undefined, onChanged: () => undefined, onEvidence: () => undefined });
-  controller.setCandidates([selectedSite].map((site, index) => ({ id: site.id, title: site.title, repr_point: site.repr_point, rank: index + 1 })));
-  assert.equal(controller.state().sync_centers, true);
 });
 
 test('modern basemap retry coalesces overlapping requests and retains both views', async () => {

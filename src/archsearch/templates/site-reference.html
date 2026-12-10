@@ -1,0 +1,137 @@
+<section class="reference-band reference-band-paper" id="reference-usage" aria-labelledby="reference-usage-title">
+  <div class="frame section-frame">
+    <p class="reference-eyebrow">01 / 使用方法</p>
+    <div class="section-intro">
+      <h2 id="reference-usage-title">先发现，再核验。</h2>
+      <div class="section-copy">
+        <p>用问题找到候选，阅读来源原文，再核对地图位置与来源记录。</p>
+      </div>
+    </div>
+    <ol class="reference-steps">
+      <li>
+        <span class="reference-step-index" aria-hidden="true">01</span>
+        <h3>提出问题</h3>
+        <p>输入中文问题进行语义检索，专名可保留原文；默认返回 10 条相近候选，也可从示例快速开始。</p>
+      </li>
+      <li>
+        <span class="reference-step-index" aria-hidden="true">02</span>
+        <h3>阅读候选</h3>
+        <p>对照名称、类型和原始描述；打开详情，查看时期记录、资料贡献者与原始来源。</p>
+      </li>
+      <li>
+        <span class="reference-step-index" aria-hidden="true">03</span>
+        <h3>核验位置</h3>
+        <p>选择结果或地图标记，结合来源中的位置精度与记录范围判断候选是否适合研究问题。</p>
+      </li>
+    </ol>
+    <p class="reference-tip">资料面板可收起，桌面可拖动右缘调宽；两图保持常开同步平移与同级缩放，缩放滑块位于左侧居中且移开自动收起。点击结果定位，点击“资料详情”打开弹窗；右上角指示灯可打开设置刷新本地服务或接入 OpenAI 兼容 API。</p>
+  </div>
+</section>
+
+<section class="reference-band reference-band-stone" id="reference-limits" aria-labelledby="reference-limits-title">
+  <div class="frame section-frame">
+    <p class="reference-eyebrow">02 / 资料范围与阅读边界</p>
+    <div class="section-intro">
+      <h2 id="reference-limits-title">范围、断代<br>与阅读边界。</h2>
+      <div class="section-copy">
+        <p>在对照现代位置与历史疆域之前，先明确语料覆盖、断代精度、代表点与检索分数的适用范围。</p>
+      </div>
+    </div>
+    <dl class="reference-limits">
+      <div>
+        <dt>数据范围</dt>
+        <dd>保留原有500条地中海罗马资料及100条已核对阶段的全球遗址，并扩充官方文化／混合世界遗产及南极历史遗址名录。资料总量、国家／地区和分区覆盖按当前本地版本显示，并非全球全部遗址目录。来源包括 Pleiades、UNESCO、DataHub、Wikidata、ATS、NPS、CSDI及各地官方文化名录。NPS太平洋资料分组是按登记来源建立的项目分组，不表示历史主权；受限点与只有来源多边形的资料保留空代表坐标。</dd>
+      </div>
+      <div>
+        <dt>断代状态</dt>
+        <dd>断代分为“有来源支持的阶段”“已核验，断代未确定”和“断代尚未核验”。选择有明确单年事件的资料时，历史图可对照该年份。列入世界遗产的年份不视为遗址建造年。</dd>
+      </div>
+      <div>
+        <dt>时期含义</dt>
+        <dd>原500条资料因名称或位置记录具有 roman 分期关联而入选；该条件不适用于新增全球资料，也不表示地点始建于该时期。独立历史阶段保留事件、精度与原文依据，不补齐时期缺口。</dd>
+      </div>
+      <div>
+        <dt>类型计数</dt>
+        <dd>同一地点可同时具有多个类型。各类型的资料数量存在交叠，不可相加作为遗址总数。</dd>
+      </div>
+      <div>
+        <dt>位置与底图</dt>
+        <dd>标记为地点代表点，precise / rough 不承诺米级精度或发掘坐标；未知或极区位置保留来源坐标，不在主图上伪造代表点。Natural Earth 为现代海岸线与自然地理参照；Cliopatria 历史政权疆域概略存在概略范围与争议，不能据代表点自动判定政治归属。</dd>
+      </div>
+      <div>
+        <dt>分数与匹配</dt>
+        <dd>语义检索按文本相近度排序；问题中的年代与空间表述仍需人工核验原始来源。</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="reference-band reference-band-atlas" id="reference-sources" aria-labelledby="reference-sources-title">
+  <div class="frame section-frame">
+    <p class="reference-eyebrow">03 / 来源与许可</p>
+    <div class="section-intro">
+      <h2 id="reference-sources-title">每一条记录，<br>都有据可查。</h2>
+      <div class="section-copy">
+        <p>按遗址资料、地图底图与开源组件分别列出原始出处与开放许可。</p>
+      </div>
+    </div>
+
+    <div class="reference-sources-grid">
+      <div class="reference-source-column" aria-labelledby="reference-sites-title">
+        <h3 id="reference-sites-title">遗址资料</h3>
+        <ul class="reference-source-list reference-source-list-two">
+          <li><a href="https://pleiades.stoa.org/" target="_blank" rel="noopener noreferrer">Pleiades · CC BY 3.0 <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://whc.unesco.org/en/disclaimer/" target="_blank" rel="noopener noreferrer">UNESCO 许可指引 · CC BY-SA 3.0 IGO <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">DataHub 名录 · CC BY-SA 4.0 <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.wikidata.org/wiki/Wikidata:Licensing" target="_blank" rel="noopener noreferrer">Wikidata · CC0 <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.ats.aq/e/protected.html" target="_blank" rel="noopener noreferrer">ATS 南极历史资料 · CC BY 4.0 <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.nps.gov/aboutus/disclaimer.htm" target="_blank" rel="noopener noreferrer">NPS 政府登记事实 · 第三方权利保留 <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://portal.csdi.gov.hk/csdi-webpage/doc/TNC" target="_blank" rel="noopener noreferrer">香港特区政府／古迹办 · CSDI 来源与权利 <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://ntg.gov.gy/monuments/" target="_blank" rel="noopener noreferrer">圭亚那国家信托名录 · 事实摘要与短摘录 <span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </div>
+
+      <div class="reference-source-side">
+        <div class="reference-source-column" aria-labelledby="reference-maps-title">
+          <h3 id="reference-maps-title">地图资料</h3>
+          <ul class="reference-source-list">
+            <li>
+              <span class="reference-source-label">历史政权疆域概略</span>
+              <p><a href="https://github.com/Seshat-Global-History-Databank/cliopatria" target="_blank" rel="noopener noreferrer">Cliopatria</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></p>
+            </li>
+            <li>
+              <span class="reference-source-label">现代底图与自然地理</span>
+              <p><a href="https://www.tianditu.gov.cn/" target="_blank" rel="noopener noreferrer">天地图</a> · <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">Natural Earth · 公有领域</a></p>
+            </li>
+          </ul>
+        </div>
+
+        <div class="reference-source-column" aria-labelledby="reference-components-title">
+          <h3 id="reference-components-title">组件</h3>
+          <ul class="reference-source-list">
+            <li>
+              <span class="reference-source-label">地图组件</span>
+              <p><a href="https://leafletjs.com/" target="_blank" rel="noopener noreferrer">Leaflet 1.9.4</a></p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="reference-notices">
+      <aside class="reference-notice-item" aria-label="新加坡开放资料署名">
+        <h3>新加坡古迹资料</h3>
+        <p>新加坡古迹资料采用 <a href="https://data.gov.sg/datasets/d_b29c230ec6b609e29ed42f71ca9a8767/view" target="_blank" rel="noopener noreferrer">National Heritage Board 经 data.gov.sg 提供的 Monuments (GEOJSON)</a>，取得日期 2026-11-05，按 <a href="https://data.gov.sg/open-data-licence" target="_blank" rel="noopener noreferrer">Singapore Open Data Licence 1.0</a> 使用。</p>
+      </aside>
+      <aside class="reference-notice-item" aria-label="巴西米纳斯吉拉斯州开放资料署名">
+        <h3>巴西登记资料</h3>
+        <p>巴西登记资料采用 <a href="https://dados.mg.gov.br/dataset/bens-tombados" target="_blank" rel="noopener noreferrer">Iepha-MG 经 dados.mg.gov.br 发布的 Patrimônio Cultural Tombado</a>，取得日期 2026-11-05，按 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> 整理为登记范围与原市镇字段；源未给坐标，保留未知位置。</p>
+      </aside>
+    </div>
+
+    <div class="reference-colophon">
+      <span class="reference-colophon-brand">考古图志 <small>ArchSearch</small></span>
+      <p>具体资料的许可与版本以各条原始来源为准。</p>
+    </div>
+  </div>
+</section>

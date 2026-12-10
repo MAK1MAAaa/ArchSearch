@@ -86,11 +86,16 @@ const ArchSearchLlm = (() => {
             keyHint: node("llm-key-hint"), model: node("llm-model"),
             refresh: node("llm-refresh-models"), apply: node("llm-apply"),
             clear: node("llm-clear-config"), enabled: node("llm-enhance"),
-            active: node("llm-active-model"), feedback: node("llm-feedback"),
+            active: node("llm-active-model"),
+            feedback: document.getElementById("llm-feedback"),
             summary: node("llm-config-summary"),
             startupWarning: node("llm-startup-warning"),
-            privacy: node("llm-provider-note"), error: node("llm-error"),
+            privacy: document.getElementById("llm-provider-note"),
+            error: node("llm-error"),
         };
+        const providerOptions = "options" in ui.provider ? ui.provider.options : undefined;
+        const openaiOnly = ui.provider.tagName !== "SELECT"
+            || (Boolean(providerOptions?.length) && !Array.from(providerOptions).some((option) => option.value === "ollama"));
         const send = options.request ?? request;
         let config = null;
         let models = [];
@@ -104,6 +109,7 @@ const ArchSearchLlm = (() => {
         let keyCleared = false;
         let initialized = false;
         let returnFocus = null;
+        let serviceStatus = "";
         function showSettings() {
             if (ui.panel.open)
                 return;
@@ -136,7 +142,9 @@ const ArchSearchLlm = (() => {
             returnFocus = null;
             target.focus({ preventScroll: true });
         });
-        function provider() { return ui.provider.value === "openai" ? "openai" : "ollama"; }
+        function provider() { return openaiOnly || ui.provider.value === "openai" ? "openai" : "ollama"; }
+        function setFeedback(text) { if (ui.feedback)
+            ui.feedback.textContent = text; }
         function sameEndpoint() {
             try {
                 return config !== null && config.provider === provider() && endpoint(config.base_url) === endpoint(ui.base.value);
@@ -161,14 +169,17 @@ const ArchSearchLlm = (() => {
             const modelCharacters = Array.from(config?.model ?? "");
             const shortModel = modelCharacters.length > 28 ? modelCharacters.slice(0, 27).join("") + "…" : modelCharacters.join("");
             const enhancementStatus = ui.enabled.checked ? ready ? "LLM 增强已开启" : "LLM 增强待配置" : "LLM 增强未开启";
+            const statusDetail = `${serviceStatus ? `${serviceStatus}；` : ""}${fullStatus}；${enhancementStatus}`;
             ui.active.textContent = config?.model ? `${config.provider === "ollama" ? "Ollama" : "API"} · ${shortModel}` : "未配置";
             ui.active.title = fullStatus;
-            ui.open.title = `${fullStatus}；${enhancementStatus}`;
-            ui.open.setAttribute("aria-label", `模型设置：${fullStatus}；${enhancementStatus}`);
+            ui.open.title = `设置（${statusDetail}）`;
+            ui.open.setAttribute("aria-label", `设置：${statusDetail}`);
             ui.open.setAttribute("aria-expanded", String(ui.panel.open));
             ui.open.dataset.configured = String(ready);
             ui.open.dataset.enhanced = String(ui.enabled.checked);
-            ui.summary.textContent = `${fullStatus}。${ui.enabled.checked ? ready ? "LLM 增强已开启。" : "已请求增强，需先应用模型。" : "LLM 增强未开启。"}基础语义检索使用本地 E5 模型。`;
+            ui.summary.textContent = ready
+                ? `${source} · ${ui.enabled.checked ? "LLM 增强已开启" : "LLM 增强未开启"}`
+                : ui.enabled.checked ? "需先应用模型后开启增强" : "仅本地 E5 语义检索";
             ui.startupWarning.hidden = config?.environment_config_invalid !== true;
             ui.keyGroup.hidden = provider() !== "openai";
             ui.key.disabled = provider() !== "openai" || applying;
@@ -184,11 +195,12 @@ const ArchSearchLlm = (() => {
             ui.keyHint.textContent = !keyCleared && sameEndpoint() && config?.has_api_key
                 ? `当前地址已配置 ${config.key_count} 个密钥；${config.active_key_index === null ? "尚未确认可用槽位" : `上次成功槽位 ${config.active_key_index + 1}/${config.key_count}`}；来源：${source}。留空保留整个列表，填写新值会作为本会话单个密钥替换。`
                 : "可留空；填写新值会在本会话中使用单个密钥，不写入分享链接、导出或浏览器存储。";
-            ui.privacy.textContent = provider() === "ollama"
-                ? "从 Windows 后端连接本机 Ollama；仅列出已有模型，不会自动下载。优先测试 qwen3.5:9b，2b 可作速度优先备选。"
-                : "填写 OpenAI 兼容服务地址（通常以 /v1 结尾）；开启增强后只发送查询，不发送资料正文。";
+            if (ui.privacy)
+                ui.privacy.textContent = provider() === "ollama"
+                    ? "从 Windows 后端连接本机 Ollama；仅列出已有模型，不会自动下载。优先测试 qwen3.5:9b，2b 可作速度优先备选。"
+                    : "填写 OpenAI 兼容服务地址（通常以 /v1 结尾）；开启增强后只发送查询，不发送资料正文。";
             if (draftChanged && config?.model && !discovering && !applying && ui.error.hidden)
-                ui.feedback.textContent = `草稿尚未应用；下一次增强仍使用 ${config.model}。`;
+                setFeedback(`草稿尚未应用；下一次增强仍使用 ${config.model}。`);
         }
         function showError(value) { ui.error.textContent = value; ui.error.hidden = !value; }
         function clearModels() {
@@ -212,7 +224,7 @@ const ArchSearchLlm = (() => {
             invalidateDiscovery();
             showError("");
             draftChanged = true;
-            ui.feedback.textContent = ui.base.value.trim() ? "等待连接信息输入完成后获取模型。" : "填写 Base URL 后自动获取模型。";
+            setFeedback(ui.base.value.trim() ? "等待连接信息输入完成后获取模型。" : "填写 Base URL 后自动获取模型。");
             notify();
             if (!ui.base.value.trim())
                 return;
@@ -236,7 +248,7 @@ const ArchSearchLlm = (() => {
             const appliedPool = provider() === "openai" && sameEndpoint() && keyValue() === null;
             const appliedRevision = config?.revision ?? null;
             discovering = true;
-            ui.feedback.textContent = "正在获取服务端已有模型。";
+            setFeedback("正在获取服务端已有模型。");
             notify();
             try {
                 const data = parseModels(await send("/api/llm/models", {
@@ -265,13 +277,13 @@ const ArchSearchLlm = (() => {
                 const previous = sameEndpoint() && models.some((item) => item.id === config?.model) ? config?.model : null;
                 ui.model.value = previous ?? models.find((item) => item.id === "qwen3.5:9b")?.id
                     ?? models.find((item) => item.id === "qwen3.5:2b")?.id ?? "";
-                ui.feedback.textContent = models.length ? `已获取 ${models.length} 个模型${data.truncated ? "（列表已截断）" : ""}；选择后点击“应用所选模型”。` : "未发现模型。请在 Ollama 中准备 Qwen 模型后刷新。";
+                setFeedback(models.length ? `已获取 ${models.length} 个模型${data.truncated ? "（列表已截断）" : ""}；选择后点击“应用所选模型”。` : "未发现模型。请在 Ollama 中准备 Qwen 模型后刷新。");
             }
             catch (error) {
                 if (sequence !== discoverySequence || controller.signal.aborted)
                     return;
                 showError(`模型列表获取失败：${safeError(error)}`);
-                ui.feedback.textContent = "基础检索继续可用；检查服务地址后可以重试。";
+                setFeedback("基础检索继续可用；检查服务地址后可以重试。");
             }
             finally {
                 if (sequence === discoverySequence) {
@@ -318,15 +330,15 @@ const ArchSearchLlm = (() => {
                 ui.key.value = "";
                 keyCleared = false;
                 draftChanged = false;
-                ui.provider.value = saved.provider;
-                ui.base.value = saved.base_url;
+                ui.provider.value = openaiOnly ? "openai" : saved.provider;
+                ui.base.value = openaiOnly && saved.provider !== "openai" ? "" : saved.base_url;
                 if (clear) {
                     invalidateDiscovery();
                     ui.enabled.checked = false;
                 }
                 else
                     ui.model.value = saved.model;
-                ui.feedback.textContent = clear ? "已清除运行内存中的模型与密钥；本地 .env 未修改，重启时会重新读取。LLM 增强已关闭。" : `已应用 ${saved.model}；勾选“LLM 增强”后用于下一次检索。`;
+                setFeedback(clear ? "已清除运行内存中的模型与密钥；本地 .env 未修改，重启时会重新读取。LLM 增强已关闭。" : `已应用 ${saved.model}；勾选“LLM 增强”后用于下一次检索。`);
             }
             catch (error) {
                 if (sequence === configSequence)
@@ -356,10 +368,10 @@ const ArchSearchLlm = (() => {
                     showError("");
                     invalidateDiscovery();
                     keyCleared = false;
-                    ui.provider.value = value.provider;
-                    ui.base.value = value.base_url;
+                    ui.provider.value = openaiOnly ? "openai" : value.provider;
+                    ui.base.value = openaiOnly && value.provider !== "openai" ? "" : value.base_url;
                     ui.key.value = "";
-                    ui.feedback.textContent = value.model ? `已加载${value.config_source === "env" ? "环境配置" : "当前会话"}中的 ${value.model}。` : "获取已有模型并应用后，可开启 LLM 增强。";
+                    setFeedback(value.model ? `已加载${value.config_source === "env" ? "环境配置" : "当前会话"}中的 ${value.model}。` : "获取已有模型并应用后，可开启 LLM 增强。");
                     notify();
                     if (ui.base.value.trim())
                         void discover();
@@ -396,6 +408,7 @@ const ArchSearchLlm = (() => {
             getConfig: () => config ? { ...config } : null,
             setRequested(value) { ui.enabled.checked = value; render(); options.onChange(); },
             requestOptions() { return ui.enabled.checked ? { enhance: true, ...(config?.model ? { llm_revision: config.revision } : {}) } : {}; },
+            setServiceStatus(label) { serviceStatus = label; render(); },
             showSettings,
         };
     }

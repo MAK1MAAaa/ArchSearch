@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f8f5ee">
+    <meta name="description" content="考古图志收录全球文化遗址资料。用自然语言寻找遗址，在常开同步的现代与历史地图上对照同一地点，追溯年代与原始来源。">
+    <title>考古图志 ArchSearch · 循着遗址，走进历史</title>
+    <link rel="stylesheet" href="/static/site-header.css?v=20261210-4">
+    <link rel="stylesheet" href="/static/site-reference.css?v=20261210-3">
+    <link rel="stylesheet" href="/static/landing.css?v=20261210-5">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <!-- site:header -->
+
+    <main id="main">
+      <section class="hero frame" aria-labelledby="hero-title">
+        <p class="hero-kicker">LOCAL SEMANTIC ARCHIVE · 全球文化遗址双图检索</p>
+        <div class="hero-intro">
+          <h1 id="hero-title">循着遗址，<br><span>走进历史。</span></h1>
+          <div class="hero-copy">
+            <p>输入中文问题即刻检索，在常开同步的现代与历史地图上对照同一地点，沿原始资料核验年代与来处。</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="/explore">开始探索 <span aria-hidden="true">↗</span></a>
+              <a class="text-link hero-secondary-link" href="#reference">使用说明与边界 <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <div class="hero-image">
+            <img src="/static/landing/roman-forum.webp" alt="从帕拉蒂尼山俯看罗马古广场，古代柱廊与石墙分布在长形谷地中"
+              width="2400" height="727" fetchpriority="high">
+          </div>
+          <figcaption class="figure-caption">
+            <span>罗马古广场 · 意大利罗马</span>
+            <span><a href="https://commons.wikimedia.org/wiki/File:Panorama_of_the_Roman_Forum_(Forum_Romanum)_from_Palantine_Hill_-_Rome,_Italy.jpg">摄影 Matt Brisher</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · 缩放及裁切</span>
+          </figcaption>
+        </figure>
+        <section class="corpus-overview" aria-labelledby="corpus-title">
+          <div>
+            <h2 id="corpus-title">本地语料概况</h2>
+            <p id="corpus-period">{{ corpus_period }}</p>
+          </div>
+          <dl class="corpus-metrics">
+            <div><dt>来源资料</dt><dd id="corpus-records">{{ corpus_records }} <span>条</span></dd></div>
+            <div><dt>国家／地区</dt><dd id="corpus-countries">{{ corpus_countries }} <span>个</span></dd></div>
+            <div><dt>资料分组</dt><dd id="corpus-regions">{{ corpus_regions }} <span>个</span></dd></div>
+          </dl>
+        </section>
+      </section>
+
+      <section class="workbench-showcase" id="workbench" aria-labelledby="workbench-title">
+        <div class="frame section-frame">
+          <p class="section-eyebrow">RESEARCH WORKBENCH · 研究工作台</p>
+          <div class="section-intro">
+            <h2 id="workbench-title">从中文问题，<br>直达候选与图面。</h2>
+            <div class="section-copy">
+              <p>打开工作台即见居中检索框与中文示例；发起查询后同步展开中文结果概要、候选列表与双图视图，默认返回 10 条相近候选。</p>
+              <a class="text-link" href="/explore?q=%E5%AF%BB%E6%89%BE%E4%BD%9B%E6%95%99%E7%9F%B3%E7%AA%9F&amp;mode=semantic&amp;limit=10&amp;site=wd%3AQ43286&amp;phase=wd-Q43286-1">在工作台体验这次检索 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <figure class="workbench-figure">
+            <div class="workbench-image">
+              <img src="/static/landing/workbench.webp?v=20261210-5" alt="考古图志工作台实景：检索“寻找佛教石窟”后的中文结果概要、10 条候选资料、右上角服务状态灯设置按钮以及莫高窟公元 366 年双图对照界面"
+                width="1024" height="640" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="figure-caption">
+              <span>工作台实景 · 检索“寻找佛教石窟”并定位莫高窟（公元 366 年）</span>
+              <span>现代底图 天地图（GS(2026)4921号） · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth · 公共领域</a> · <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+            </figcaption>
+          </figure>
+          <ul class="workflow-pillars" aria-label="工作台核心体验">
+            <li>
+              <span class="pillar-index" aria-hidden="true">01</span>
+              <h3>首屏聚焦检索</h3>
+              <p>打开工作台即见居中检索框与中文示例，发起查询后示例自动收拢至检索按钮左侧，保持画面清爽。</p>
+            </li>
+            <li>
+              <span class="pillar-index" aria-hidden="true">02</span>
+              <h3>本地语义与可选增强</h3>
+              <p>内置本地 E5 多语言向量检索，右上角设置按钮指示灯实时呈现就绪状态；也可配置 OpenAI 兼容 API 做 RRF 融合排序。</p>
+            </li>
+            <li>
+              <span class="pillar-index" aria-hidden="true">03</span>
+              <h3>中文概要与研究导出</h3>
+              <p>左侧资料栏以中文概要与元信息呈现检索范围、耗时与候选卡片，支持复制研究链接与导出结果或单条遗址 JSON。</p>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="atlas" id="compare" aria-labelledby="compare-title">
+        <div class="frame section-frame">
+          <p class="section-eyebrow">DUAL-MAP COMPARISON · 双图对照</p>
+          <div class="section-intro">
+            <h2 id="compare-title">同一地点，<br>两个时间视角。</h2>
+            <div class="section-copy">
+              <p>现代天地图与历史政权疆域常开同步平移与同级缩放；选择有明确单年记录的遗址时，历史图自动对照对应年份。</p>
+              <a class="text-link" href="/explore?site=auth%3Agb-shakespeare%3Agrave&amp;phase=burial-1616">查看莎士比亚墓的双图对照 <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <figure class="atlas-figure">
+            <div class="atlas-image">
+              <img src="/static/landing/compare.webp?v=20261210-5" alt="英国斯特拉特福的莎士比亚墓在现代天地图与公元 1616 年历史政权疆域图上的双图对照，显示左侧自动收起缩放控件、半透明正方形指南针、审图号与底图来源"
+                width="994" height="404" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="figure-caption">
+              <span>莎士比亚墓 · 公元 1616 年</span>
+              <span>现代底图 天地图（GS(2026)4921号） · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth · 公共领域</a> · <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+            </figcaption>
+          </figure>
+          <div class="atlas-highlights">
+            <div>
+              <h3>常开双图同步</h3>
+              <p>拖拽、平移或通过左侧自动收起的缩放滑块操作任一地图，另一张同步响应并保持共同缩放尺度。</p>
+            </div>
+            <div>
+              <h3>明确单年联动</h3>
+              <p>仅按已核验的明确单年事件切换历史疆域；时间区间与未知年代保留参考背景，不臆测断代。</p>
+            </div>
+            <div>
+              <h3>克制的地图角标</h3>
+              <p>审图号、正方形指南针与底图来源默认半透明呈现，悬停即清晰可读，减少对地图画面的遮挡。</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="evidence frame section-frame" id="evidence" aria-labelledby="evidence-title">
+        <div class="section-copy">
+          <p class="section-eyebrow">ARCHIVE DOSSIER · 遗址档案</p>
+          <h2 id="evidence-title">从地点出发，<br>回到原始资料。</h2>
+          <p>以档案视图重新组织每条遗址记录：顶部暖石色栏呈现核心指标，三页签分区承载中英对照、历史年代与来源许可。</p>
+          <ul class="evidence-points">
+            <li><span>三页签档案视图</span>按“概览与年代”“空间与档案”“来源与许可”分栏查阅，告别层层嵌套的多级折叠</li>
+            <li><span>中英对照与纵向年表</span>无边框双栏对照中文摘要与英文出处，沿时间轴逐条追溯事件精度与单年依据</li>
+            <li><span>核心指标与档案导出</span>一目了然核对代表坐标、断代阶段、地点类型与来源地区，并支持导出单条资料 JSON</li>
+          </ul>
+          <a class="text-link" href="/explore?site=auth%3Agb-shakespeare%3Agrave&amp;phase=burial-1616">查看遗址档案 <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="evidence-figure">
+          <div class="evidence-image">
+            <img src="/static/landing/evidence.webp?v=20261210-5" alt="莎士比亚墓的新版遗址档案弹窗，展示四列暖石色核心指标栏、三页签导航、中英对照描述及公元 1616 年纵向历史年代时间轴"
+              width="654" height="574" loading="lazy" decoding="async">
+          </div>
+          <figcaption class="figure-caption">
+            <span>考古图志 · 遗址档案</span>
+            <span>莎士比亚墓 · auth:gb-shakespeare:grave</span>
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="places" id="places" aria-labelledby="places-title">
+        <div class="frame section-frame">
+          <p class="section-eyebrow">CURATED PLACES · 探索遗址</p>
+          <div class="section-intro">
+            <h2 id="places-title">从一个地方开始。</h2>
+            <div class="section-copy">
+              <p>点击任一典型遗址直达工作台，直接展开双图对照与原始资料记录。</p>
+            </div>
+          </div>
+          <ul class="place-list">
+            <li>
+              <a href="/explore?site=wd%3AQ43286&amp;phase=wd-Q43286-1">
+                <span class="place-region">中国 · 敦煌</span>
+                <span class="place-name">莫高窟</span>
+                <span class="place-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="/explore?site=wd%3AQ16920958&amp;phase=wd-Q16920958-1">
+                <span class="place-region">意大利 · 坎帕尼亚</span>
+                <span class="place-name">庞贝考古区</span>
+                <span class="place-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a href="/explore?site=wd%3AQ3331815">
+                <span class="place-region">秘鲁 · 库斯科</span>
+                <span class="place-name">马丘比丘</span>
+                <span class="place-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <div id="reference" class="reference-chapters">
+        <!-- site:reference -->
+      </div>
+    </main>
+  </body>
+</html>

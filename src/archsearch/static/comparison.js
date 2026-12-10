@@ -50,7 +50,7 @@ const ArchSearchComparison = (() => {
         };
         const optionalById = (id) => document.getElementById(id);
         const ui = {
-            sync: byId("comparison-sync"), modernStatus: byId("comparison-modern-status"),
+            sync: optionalById("comparison-sync"), modernStatus: byId("comparison-modern-status"),
             modernBadge: optionalById("comparison-modern-badge"),
             attribution: optionalById("modern-map-attribution"), approval: optionalById("modern-map-approval"),
             reviewNumber: optionalById("modern-map-review-number"),
@@ -62,7 +62,7 @@ const ArchSearchComparison = (() => {
         };
         let displayed = modern ? "loading" : "unavailable";
         let approval = null;
-        let sync = initial.sync_centers;
+        let sync = ui.sync ? initial.sync_centers : true;
         let syncing = false;
         let restoringCameras = false;
         let resizing = false;
@@ -76,7 +76,6 @@ const ArchSearchComparison = (() => {
         let selectedMarker = null;
         let cameraActions = 0;
         let modernTouched = false, historicalTouched = false;
-        let catalogueSignature = "";
         let candidateValues = [];
         const mapSizes = new Map();
         function recordMapSizes() {
@@ -95,11 +94,6 @@ const ArchSearchComparison = (() => {
             pane.style.zIndex = "350";
             sourceRenderer = L.canvas({ pane: "history-boundaries" });
         }
-        const density = historical && sourceRenderer && typeof ArchSearchDensity !== "undefined"
-            ? ArchSearchDensity.create({ map: historical, pane: "history-boundaries", renderer: sourceRenderer, cellSize: 128, cluster: false,
-                onSelect: (id, opener) => onSelect(id, opener, { moveMap: false }) })
-            : null;
-        const catalogueLayer = density?.layer.addTo(historical) ?? null;
         if (modern) {
             for (const [name, order] of [["comparison-modern-land", 190], ["comparison-modern-tiles", 191], ["comparison-modern-labels", 200]]) {
                 const pane = modern.getPane(name) ?? modern.createPane(name);
@@ -109,8 +103,10 @@ const ArchSearchComparison = (() => {
         }
         function changed() { render(); onChanged(); }
         function render() {
-            ui.sync.checked = sync;
-            ui.sync.disabled = modern === null || historical === null;
+            if (ui.sync) {
+                ui.sync.checked = sync;
+                ui.sync.disabled = modern === null || historical === null;
+            }
             ui.modernStatus.textContent = displayed === "tianditu" ? `天地图 · 矢量底图与中文注记${approval ? "" : " · 审图号待核验"}`
                 : displayed === "natural" ? "本地自然轮廓 · 现代地理参照"
                     : displayed === "loading" ? "正在加载天地图；定位点可独立使用" : "现代底图暂不可用，定位点与资料仍保留";
@@ -458,7 +454,6 @@ const ArchSearchComparison = (() => {
                 marker.getElement()?.setAttribute("aria-pressed", String(active));
                 marker.setZIndexOffset(active ? 1500 : 0);
             }
-            density?.select(selected?.id ?? null);
             historical?.fire("archsearch:markerschange");
         }
         function setCandidates(values, fit = true) {
@@ -503,20 +498,6 @@ const ArchSearchComparison = (() => {
             for (const map of maps)
                 sizeChanged(map);
             onChanged();
-        }
-        function setCatalogue(values, visible) {
-            const signature = visible ? JSON.stringify(values) : "hidden";
-            if (signature === catalogueSignature)
-                return;
-            catalogueSignature = signature;
-            if (!historical || !catalogueLayer || !density)
-                return;
-            density.setData(values);
-            if (visible && !historical.hasLayer(catalogueLayer))
-                catalogueLayer.addTo(historical);
-            else if (!visible && historical.hasLayer(catalogueLayer))
-                historical.removeLayer(catalogueLayer);
-            renderSelection();
         }
         function setSelection(value, focus = false) {
             selectedMarker?.remove();
@@ -628,12 +609,12 @@ const ArchSearchComparison = (() => {
                 map.getContainer().addEventListener(event, touch, { passive: true });
         }
         ui.retryLand.addEventListener("click", () => { void loadModernBasemap(); });
-        ui.sync.addEventListener("change", () => {
+        ui.sync?.addEventListener("change", () => {
             modernTouched = true;
             historicalTouched = true;
             cameraActions++;
             alignedLegacyZoom = false;
-            sync = ui.sync.checked;
+            sync = ui.sync?.checked ?? true;
             if (modern && historical)
                 syncFrom(modern, historical);
             changed();
@@ -651,7 +632,7 @@ const ArchSearchComparison = (() => {
         if (modern)
             void loadModernBasemap();
         return {
-            setCandidates, fitCandidates, setCatalogue, setSelection, focusSelected, invalidateSizes,
+            setCandidates, fitCandidates, setSelection, focusSelected, invalidateSizes,
             getHistoricalRenderer: () => sourceRenderer,
             noteInteraction() { modernTouched = true; historicalTouched = true; cameraActions++; alignedLegacyZoom = false; render(); },
             actionVersion: () => cameraActions,

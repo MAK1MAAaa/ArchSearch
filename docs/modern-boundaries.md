@@ -1,8 +1,8 @@
 # 天地图现代底图
 
-现代图使用天地图的 Web Mercator 矢量底图 `vec_w` 和中文注记 `cva_w`。两层负责现代境界和地名。遗址点仍按其来源坐标叠加。历史图继续使用 Cliopatria 年度疆域和本地自然轮廓，两图共享缩放并支持同步平移。[天地图地图服务文档](https://lbs.tianditu.gov.cn/server/MapService.html)
+现代图使用天地图的 Web Mercator 矢量底图 `vec_w` 和中文注记 `cva_w`。两层负责现代境界和地名。遗址点仍按其来源坐标叠加。历史图继续使用 Cliopatria 年度疆域和本地自然轮廓，双图保持常开同步平移与同级缩放。[天地图地图服务文档](https://lbs.tianditu.gov.cn/server/MapService.html)
 
-2026 年 12 月 7 日核对天地图国家门户。首页地图把矢量底图与中文注记合用，标注 `GS（2026）4921号`。两种瓦片均成功加载后，现代图左下角常显对应的底图审图号，右下角“来源”可展开查看天地图完整署名与审图依据。该号码对应天地图底图。工程应用中的遗址专题叠加、历史地图及对外发布另按适用的地图审核规定处理。[天地图国家门户](https://www.tianditu.gov.cn/) · [天地图版权声明](https://www.tianditu.gov.cn/about/copyright) · [地图审核管理规定](https://www.fmprc.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhflfg/dtdmxgfl/202303/P020230313586143347764.pdf)
+2026 年 12 月 7 日核对天地图国家门户。首页地图把矢量底图与中文注记合用，标注 `GS（2026）4921号`。两种瓦片均成功加载后，现代图左下角常显对应的底图审图号，右上角为正方形指南针，右下角 `© 来源` 可展开查看天地图完整署名与审图依据；审图号、指南针与 `© 来源` 在默认静止状态下呈统一半透明样式，悬停、聚焦或展开时恢复完全不透明，以减少对地图画面的遮挡。该号码对应天地图底图。工程应用中的遗址专题叠加、历史地图及对外发布另按适用的地图审核规定处理。[天地图国家门户](https://www.tianditu.gov.cn/) · [天地图版权声明](https://www.tianditu.gov.cn/about/copyright) · [地图审核管理规定](https://www.fmprc.gov.cn/web/wjb_673085/zzjg_673183/bjhysws_674671/bhflfg/dtdmxgfl/202303/P020230313586143347764.pdf)
 
 ## 本地配置
 
@@ -27,6 +27,8 @@
 | 珠江口 | 放大检查香港、澳门采用特别行政区表示，核对适用比例尺与注记。 |
 | 南海诸岛 | 从海南以南向南核对东沙、西沙、中沙、南沙及曾母暗沙等，并检查黄岩岛和海上相关表示。 |
 
-本机预览已使用应用授权的浏览器端 Key 核对真实瓦片。4 至 8 级视野抽查了中国全景、西部及东北陆界、港澳台、钓鱼岛和赤尾屿、南海四大群岛、黄岩岛与曾母暗沙。桌面及 390 px 视口均能看到天地图署名和底图审图号。服务端与前端自动测试另使用隔离样例验证失败回退。
+本机预览已使用应用授权的浏览器端 Key 核对真实瓦片。4 至 8 级视野抽查了中国全景、西部及东北陆界、港澳台、钓鱼岛和赤尾屿、南海四大群岛、黄岩岛与曾母暗沙。桌面及 390 px 视口均能看到天地图署名和底图审图号；最新实景见 [workbench.webp](../src/archsearch/static/landing/workbench.webp)、[compare.webp](../src/archsearch/static/landing/compare.webp) 与下方 390 px 移动端对照图。服务端与前端自动测试另使用隔离样例验证失败回退。
 
-上一版本的 Natural Earth 线和交互面作为可复现资料留在仓库。当前离线现代图使用 Natural Earth 自然陆地轮廓，旧政治矢量未接入现行页面。[前版线来源清单](../src/archsearch/static/data/modern-boundaries-source.json) · [前版交互面来源清单](../src/archsearch/static/data/modern-countries-source.json) · [Natural Earth 许可](https://www.naturalearthdata.com/about/terms-of-use/)
+![390px 移动端天地图底图、审图号与历史疆域双图对照](mobile-compare.webp)
+
+当前离线现代图仅保留 Natural Earth 自然陆地轮廓（[land-source.json](../src/archsearch/static/data/land-source.json)），旧版未接入现行页面的 Natural Earth 政治线与交互国家面已从仓库移除。[Natural Earth 许可](https://www.naturalearthdata.com/about/terms-of-use/)

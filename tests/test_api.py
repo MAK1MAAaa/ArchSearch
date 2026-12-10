@@ -88,7 +88,9 @@ def test_map_csp_authorizes_only_official_tile_images_and_key_stays_off_status(
         assert response.headers["cross-origin-resource-policy"] == "same-origin"
         assert "access-control-allow-origin" not in response.headers
         status = client.get("/api/status")
-        assert key not in status.text and key not in client.get("/").text
+        assert key not in status.text
+        for route in ("/", "/explore"):
+            assert key not in client.get(route).text
         policy = dict(
             item.strip().split(" ", 1)
             for item in status.headers["content-security-policy"].split(";")
