@@ -346,29 +346,6 @@ h2 {
   margin-bottom: 0;
 }
 
-.site-footer {
-  border-top: 1px solid var(--rule);
-}
-
-.footer-inner {
-  display: flex;
-  min-height: 6rem;
-  justify-content: space-between;
-  align-items: center;
-  gap: 1.15rem;
-}
-
-.footer-brand {
-  text-decoration: none;
-  font: 700 1.24rem/1.2 var(--serif);
-}
-
-.footer-brand span {
-  margin-inline-start: .55rem;
-  color: var(--muted);
-  font: 500 .88rem/1.2 var(--sans);
-}
-
 @media (max-width: 760px) {
   .hero-intro, .section-intro, .evidence, .corpus-overview {
     grid-template-columns: minmax(0, 1fr);
@@ -395,12 +372,6 @@ h2 {
   .place-list {
     grid-template-columns: 1fr;
     gap: .65rem;
-  }
-}
-
-@media (max-width: 390px) {
-  .footer-brand span {
-    display: none;
   }
 }
 
