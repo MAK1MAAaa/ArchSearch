@@ -66,7 +66,7 @@ const ArchSearchComparison = (() => {
     };
     const optionalById = <T extends HTMLElement>(id: string): T | null => document.getElementById(id) as T | null;
     const ui = {
-      sync: byId<HTMLInputElement>("comparison-sync"), modernStatus: byId<HTMLElement>("comparison-modern-status"),
+      sync: optionalById<HTMLInputElement>("comparison-sync"), modernStatus: byId<HTMLElement>("comparison-modern-status"),
       modernBadge: optionalById<HTMLElement>("comparison-modern-badge"),
       attribution: optionalById<HTMLElement>("modern-map-attribution"), approval: optionalById<HTMLAnchorElement>("modern-map-approval"),
       reviewNumber: optionalById<HTMLElement>("modern-map-review-number"),
@@ -78,7 +78,7 @@ const ArchSearchComparison = (() => {
     };
     let displayed: ModernBasemap = modern ? "loading" : "unavailable";
     let approval: Approval | null = null;
-    let sync = initial.sync_centers;
+    let sync = ui.sync ? initial.sync_centers : true;
     let syncing = false;
     let restoringCameras = false;
     let resizing = false;
@@ -123,7 +123,7 @@ const ArchSearchComparison = (() => {
     }
     function changed(): void { render(); onChanged(); }
     function render(): void {
-      ui.sync.checked = sync; ui.sync.disabled = modern === null || historical === null;
+      if (ui.sync) { ui.sync.checked = sync; ui.sync.disabled = modern === null || historical === null; }
       ui.modernStatus.textContent = displayed === "tianditu" ? `天地图 · 矢量底图与中文注记${approval ? "" : " · 审图号待核验"}`
         : displayed === "natural" ? "本地自然轮廓 · 现代地理参照"
           : displayed === "loading" ? "正在加载天地图；定位点可独立使用" : "现代底图暂不可用，定位点与资料仍保留";
@@ -534,9 +534,9 @@ const ArchSearchComparison = (() => {
       for (const event of ["pointerdown", "wheel", "keydown"]) map.getContainer().addEventListener(event, touch, { passive: true });
     }
     ui.retryLand.addEventListener("click", () => { void loadModernBasemap(); });
-    ui.sync.addEventListener("change", () => {
+    ui.sync?.addEventListener("change", () => {
       modernTouched = true; historicalTouched = true; cameraActions++; alignedLegacyZoom = false;
-      sync = ui.sync.checked;
+      sync = ui.sync?.checked ?? true;
       if (modern && historical) syncFrom(modern, historical);
       changed();
     });

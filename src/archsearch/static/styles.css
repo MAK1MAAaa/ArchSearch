@@ -377,7 +377,7 @@ select {
 }
 
 .workbench-idle #search-form {
-  gap: 12px;
+  gap: 12px 8px;
   padding: 0;
   border: 0;
   background: transparent;
@@ -385,9 +385,10 @@ select {
 }
 
 .workbench-idle .search-input-row {
-  flex: 1 0 100%;
-  min-height: 64px;
-  padding: 5px 6px 5px clamp(10px, 2.4vw, 20px);
+  order: 1;
+  flex: 1 1 260px;
+  min-height: 60px;
+  padding: 5px 14px 5px clamp(12px, 2.4vw, 20px);
   border-color: var(--border-strong);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);
@@ -408,13 +409,22 @@ select {
 }
 
 .workbench-idle .primary-button {
-  min-height: 48px;
+  order: 2;
+  min-height: 60px;
+  padding: 8px 22px;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
 }
 
 .workbench-idle .search-toolbar {
+  order: 3;
   flex-basis: 100%;
   justify-content: center;
   gap: 8px;
+}
+
+.workbench-idle .search-progress {
+  order: 4;
 }
 
 .workbench-idle .workspace-examples {
@@ -1845,42 +1855,6 @@ select {
   flex-shrink: 0;
 }
 
-.comparison-sync-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  min-height: 36px;
-  padding: 5px 11px;
-  border: 1px solid var(--border-default);
-  border-radius: var(--radius-sm);
-  background: var(--bg-surface);
-  color: var(--ink-primary);
-  font-size: 12px;
-  font-weight: 500;
-  white-space: nowrap;
-  cursor: pointer;
-  flex-shrink: 0;
-  transition: background-color 0.16s ease, border-color 0.16s ease;
-}
-
-.comparison-sync-toggle:hover {
-  border-color: var(--accent-border);
-  background: var(--bg-hover);
-}
-
-.comparison-sync-toggle:has(input:checked) {
-  border-color: var(--accent-border);
-  background: var(--accent-soft);
-  color: var(--accent-deep);
-}
-
-.comparison-sync-toggle input {
-  width: 15px;
-  height: 15px;
-  margin: 0;
-  accent-color: var(--accent);
-}
-
 /* Map Tools Popover */
 .map-tools {
   position: static;
@@ -2010,13 +1984,6 @@ select {
   width: 16px;
   height: 16px;
   accent-color: var(--accent);
-}
-
-.map-density-note {
-  grid-column: 1 / -1;
-  color: var(--ink-muted);
-  font-size: 12px;
-  line-height: 1.7;
 }
 
 .map-tools-section {
@@ -2462,10 +2429,6 @@ select {
   line-height: 1.4;
 }
 
-.comparison-modern-shell:has(.map-approval-mark:not([hidden])) .leaflet-bottom.leaflet-left {
-  bottom: 36px;
-}
-
 .comparison-frame #map,
 .comparison-frame #history-map {
   position: absolute;
@@ -2628,21 +2591,47 @@ select {
 }
 
 .leaflet-control-zoom {
+  margin: 0 !important;
   overflow: hidden;
   border: 1px solid var(--border-default) !important;
-  border-radius: var(--radius-md) !important;
-  background: rgba(253, 251, 247, 0.94) !important;
+  border-left: 0 !important;
+  border-radius: 0 var(--radius-md) var(--radius-md) 0 !important;
+  background: rgba(253, 251, 247, 0.92) !important;
   box-shadow: var(--shadow-sm) !important;
+  opacity: 0.66;
+  transform: translateX(-4px);
+  transition: opacity 0.2s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease;
+}
+
+.leaflet-bottom.leaflet-left:hover .leaflet-control-zoom,
+.leaflet-control-zoom:hover,
+.leaflet-control-zoom:focus-within,
+.leaflet-control-zoom.is-dragging {
+  opacity: 1;
+  transform: translateX(0);
+  background: rgba(253, 251, 247, 0.96) !important;
+  box-shadow: var(--shadow-md) !important;
 }
 
 .leaflet-control-zoom a {
+  width: 24px !important;
+  height: 24px !important;
+  line-height: 24px !important;
+  background: transparent !important;
+  color: var(--ink-primary) !important;
+  border-bottom-color: var(--border-subtle) !important;
+  font: 15px/24px Georgia, serif !important;
+  transition: width 0.22s cubic-bezier(0.22, 1, 0.36, 1), height 0.22s cubic-bezier(0.22, 1, 0.36, 1), line-height 0.22s cubic-bezier(0.22, 1, 0.36, 1), font-size 0.22s ease, background-color 0.16s ease, color 0.16s ease;
+}
+
+.leaflet-bottom.leaflet-left:hover .leaflet-control-zoom a,
+.leaflet-control-zoom:hover a,
+.leaflet-control-zoom:focus-within a,
+.leaflet-control-zoom.is-dragging a {
   width: 34px !important;
   height: 32px !important;
   line-height: 32px !important;
-  background: rgba(253, 251, 247, 0.94) !important;
-  color: var(--ink-primary) !important;
-  border-bottom-color: var(--border-subtle) !important;
-  font: 18px/32px Georgia, serif !important;
+  font-size: 18px !important;
 }
 
 .leaflet-control-zoom a.leaflet-control-zoom-out {
@@ -2659,10 +2648,26 @@ select {
   display: flex;
   align-items: center;
   justify-content: center;
+  width: 24px;
+  height: 0;
+  padding: 0;
+  overflow: hidden;
+  opacity: 0;
+  pointer-events: none;
+  background: transparent;
+  transition: width 0.22s cubic-bezier(0.22, 1, 0.36, 1), height 0.22s cubic-bezier(0.22, 1, 0.36, 1), padding 0.22s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.18s ease;
+}
+
+.leaflet-bottom.leaflet-left:hover .map-zoom-slider-wrap,
+.leaflet-control-zoom:hover .map-zoom-slider-wrap,
+.leaflet-control-zoom:focus-within .map-zoom-slider-wrap,
+.leaflet-control-zoom.is-dragging .map-zoom-slider-wrap {
   width: 34px;
   height: 96px;
   padding: 11px 0;
-  background: rgba(253, 251, 247, 0.94);
+  overflow: visible;
+  opacity: 1;
+  pointer-events: auto;
 }
 
 .map-zoom-slider {
@@ -2839,8 +2844,11 @@ select {
 }
 
 .leaflet-bottom.leaflet-left {
-  bottom: 10px;
-  left: 8px;
+  top: 50%;
+  bottom: auto;
+  left: 0;
+  padding: 8px 10px 8px 0;
+  transform: translateY(-50%);
 }
 
 .site-marker-icon {
@@ -4541,16 +4549,6 @@ select {
   }
 }
 
-@media (max-width: 1100px) {
-  .search-input-row {
-    flex-basis: 100%;
-  }
-
-  .search-toolbar {
-    flex: 1 0 100%;
-  }
-}
-
 @media (max-width: 900px) {
   .page-shell {
     padding: 0 12px;
@@ -4608,6 +4606,16 @@ select {
   }
 
   .leaflet-control-zoom a {
+    width: 30px !important;
+    height: 30px !important;
+    line-height: 30px !important;
+    font-size: 17px !important;
+  }
+
+  .leaflet-bottom.leaflet-left:hover .leaflet-control-zoom a,
+  .leaflet-control-zoom:hover a,
+  .leaflet-control-zoom:focus-within a,
+  .leaflet-control-zoom.is-dragging a {
     width: 44px !important;
     height: 44px !important;
     line-height: 44px !important;
@@ -4615,6 +4623,13 @@ select {
   }
 
   .map-zoom-slider-wrap {
+    width: 30px;
+  }
+
+  .leaflet-bottom.leaflet-left:hover .map-zoom-slider-wrap,
+  .leaflet-control-zoom:hover .map-zoom-slider-wrap,
+  .leaflet-control-zoom:focus-within .map-zoom-slider-wrap,
+  .leaflet-control-zoom.is-dragging .map-zoom-slider-wrap {
     width: 44px;
     height: 92px;
   }

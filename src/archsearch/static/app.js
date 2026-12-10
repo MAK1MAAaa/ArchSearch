@@ -37,8 +37,7 @@
         cancelSearch: byId("cancel-search", HTMLButtonElement), retryPanel: byId("retry-panel", HTMLDivElement),
         retrySearch: byId("retry-search", HTMLButtonElement), serviceError: byId("service-error", HTMLDivElement),
         selectionSummary: byId("selection-summary", HTMLParagraphElement), selectionActions: byId("selection-actions", HTMLDivElement),
-        previousResult: byId("previous-result", HTMLButtonElement),
-        nextResult: byId("next-result", HTMLButtonElement), locateSelected: byId("locate-selected", HTMLButtonElement),
+        locateSelected: byId("locate-selected", HTMLButtonElement),
     };
     const state = {
         corpusReady: false, semanticReady: false, statusLoaded: false, searching: false,
@@ -440,6 +439,7 @@
                 return;
             activePointerId = null;
             slider.classList.remove("is-dragging");
+            container.classList.remove("is-dragging");
             if (slider.hasPointerCapture(pointerId))
                 slider.releasePointerCapture(pointerId);
         };
@@ -451,6 +451,7 @@
             activePointerId = event.pointerId;
             slider.setPointerCapture(event.pointerId);
             slider.classList.add("is-dragging");
+            container.classList.add("is-dragging");
             applyFromClientY(event.clientY, true);
         });
         slider.addEventListener("pointermove", (event) => {
@@ -512,7 +513,6 @@
         if (typeof L === "undefined") {
             byId("map", HTMLDivElement).append(element("div", "map-unavailable", "地图组件未能加载。你仍可检索并阅读候选资料的原文与坐标。"));
             byId("history-map", HTMLDivElement).append(element("div", "map-unavailable", "历史地图组件未能加载；年代证据与原文仍可查阅。"));
-            byId("fit-map", HTMLButtonElement).disabled = true;
             return;
         }
         const animateZoom = !prefersReducedMotion();
@@ -666,9 +666,6 @@
             ui.selectionSummary.tabIndex = -1;
             ui.selectionSummary.focus({ preventScroll: true });
         }
-        ui.previousResult.disabled = index <= 0;
-        ui.nextResult.disabled = !state.results.length || index >= state.results.length - 1;
-        ui.nextResult.textContent = index < 0 ? "查看首条" : "下一条";
         const polar = selected && ArchSearchMapView.locationStatus(selected.repr_point) === "polar";
         ui.locateSelected.textContent = polar ? "查看极区位置" : "定位选中";
         ui.locateSelected.disabled = !selected || sourcePoint(selected) === null || (!state.map && !polar);
@@ -691,13 +688,6 @@
             start_year: phase?.start_year ?? null, end_year: phase?.end_year ?? null });
         mapComparison?.setSelection({ id: site.id, title: displayTitle(site), repr_point: site.repr_point,
             status: review?.status ?? "not_reviewed", phase }, focus);
-    }
-    function browseResult(direction) {
-        const index = state.results.findIndex((result) => result.site.id === state.selectedId);
-        const target = index < 0 ? direction === 1 ? 0 : -1 : index + direction;
-        const result = state.results[target];
-        if (result)
-            selectSite(result.site.id);
     }
     function locateCurrentSite() {
         const site = currentSelectedSite();
@@ -868,7 +858,7 @@
         ui.shareLinkPanel.hidden = true;
         ui.shareLink.value = state.completedSearch.link;
         if (removedFocus || (previousFocus instanceof HTMLButtonElement && previousFocus.disabled
-            && [ui.previousResult, ui.nextResult, ui.locateSelected].includes(previousFocus))) {
+            && previousFocus === ui.locateSelected)) {
             focusWithinView(ui.resultSummary);
         }
         announce(`检索完成，返回 ${state.results.length} 条候选资料。相似度分数并非相关概率，请核验来源。`);
@@ -1783,14 +1773,11 @@
         });
     });
     byId("refresh-status", HTMLButtonElement).addEventListener("click", refreshRuntime);
-    byId("fit-map", HTMLButtonElement).addEventListener("click", () => { mapComparison?.noteInteraction(); closeDetail(false); ArchSearchWorkspace.revealMaps(); fitMap(); });
     ui.copyLink.addEventListener("click", copySearchLink);
     ui.exportResults.addEventListener("click", exportSearchResults);
     ui.exportSiteEvidence.addEventListener("click", exportSiteEvidence);
     ui.cancelSearch.addEventListener("click", cancelCurrentSearch);
     ui.retrySearch.addEventListener("click", retryFailedSearch);
-    ui.previousResult.addEventListener("click", () => browseResult(-1));
-    ui.nextResult.addEventListener("click", () => browseResult(1));
     ui.locateSelected.addEventListener("click", locateCurrentSite);
     ui.openSelectedDetail.addEventListener("click", openCurrentDetail);
     window.addEventListener("archsearch:detailclose", () => {

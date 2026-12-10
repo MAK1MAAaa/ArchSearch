@@ -92,6 +92,12 @@ def test_only_landing_shows_navigation_and_complete_reference(
         assert 'id="search-filters"' not in workbench
         assert 'id="type-filter"' not in workbench
         assert 'id="limit-filter"' not in workbench
+        assert 'id="comparison-sync"' not in workbench
+        assert 'id="fit-map"' not in workbench
+        assert 'id="previous-result"' not in workbench
+        assert 'id="next-result"' not in workbench
+        assert 'class="map-density-note"' not in workbench
+        assert workbench.index('id="workspace-examples"') < workbench.index('id="search-button"')
         assert 'id="llm-provider-note"' not in workbench
         assert 'id="llm-feedback"' not in workbench
         assert 'class="llm-method-note"' not in workbench
