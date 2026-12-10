@@ -1,4 +1,4 @@
-"""Same-origin HTTP API and static research interface."""
+"""Same-origin HTTP API and static site pages."""
 
 from __future__ import annotations
 
@@ -14,7 +14,7 @@ from urllib.parse import urlsplit
 from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.exception_handlers import request_validation_exception_handler
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import FileResponse, JSONResponse
+from fastapi.responses import FileResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from starlette.middleware.base import RequestResponseEndpoint
@@ -69,6 +69,14 @@ from archsearch.subdivisions import (
     SubdivisionUnavailable,
 )
 
+WORKBENCH_PATH = "/explore"
+_WORKBENCH_SHARE_PARAMETERS = frozenset({
+    "q", "mode", "type", "limit", "country", "region", "subdivision", "enhance",
+    "year", "basemap", "boundaries", "site", "phase",
+    "maps", "modern_base", "sync_centers", "modern_view", "history_view",
+    "browse_country", "browse_region", "browse_subdivision", "browse_chronology",
+    "browse_offset", "points", "browse_bbox",
+})
 HISTORY_PATH = "/api/history/boundaries"
 HISTORY_PREPARE = "请运行 uv run --no-sync archsearch prepare-history 准备或修复历史疆域缓存。"
 HISTORY_CACHE_CONTROL = "private, no-cache"
@@ -505,7 +513,13 @@ def create_app(
         return site
 
     @app.get("/", include_in_schema=False)
-    def homepage() -> FileResponse:
+    def homepage(request: Request) -> Response:
+        if not _WORKBENCH_SHARE_PARAMETERS.isdisjoint(request.query_params):
+            return RedirectResponse(f"{WORKBENCH_PATH}?{request.url.query}")
+        return FileResponse(STATIC_DIR / "landing.html")
+
+    @app.get(WORKBENCH_PATH, include_in_schema=False)
+    def workbench() -> FileResponse:
         return FileResponse(STATIC_DIR / "index.html")
 
     app.mount("/static", StaticFiles(directory=STATIC_DIR, check_dir=False), name="static")
