@@ -6,28 +6,13 @@
     <meta name="theme-color" content="#f8f5ee">
     <meta name="description" content="考古图志收录全球文化遗址资料。用自然语言寻找遗址，对照现代地图和历史疆域，追溯年代与来源。">
     <title>考古图志 ArchSearch · 循着遗址，走进历史</title>
+    <link rel="stylesheet" href="/static/site-header.css">
+    <link rel="stylesheet" href="/static/site-reference.css">
     <link rel="stylesheet" href="/static/landing.css">
   </head>
   <body>
     <a class="skip-link" href="#main">跳到正文</a>
-    <header class="site-header" id="top">
-      <div class="frame header-inner">
-        <a class="brand" href="/" aria-label="考古图志首页">
-          <svg class="brand-mark" viewBox="0 0 40 44" fill="none" aria-hidden="true">
-            <path d="M5 38h30M8 34h24M11 31V17h18v14M15.5 30V19.5m9 10.5V19.5M6.5 14.5 20 5l13.5 9.5h-27Z" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M20 1.5V5M3 15h3m28 0h3" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
-            <circle cx="20" cy="11.2" r="1.1" fill="currentColor"/>
-          </svg>
-          <span class="brand-name">考古图志<small>ARCHSEARCH</small></span>
-        </a>
-        <nav class="site-nav" aria-label="首页导航">
-          <a href="#compare">双图对照</a>
-          <a href="#evidence">来源证据</a>
-          <a href="#places">探索遗址</a>
-        </nav>
-        <a class="button button-outline" href="/explore">进入工作台 <span aria-hidden="true">↗</span></a>
-      </div>
-    </header>
+    <!-- site:header -->
 
     <main id="main">
       <section class="hero frame" aria-labelledby="hero-title">
@@ -48,6 +33,17 @@
             <span><a href="https://commons.wikimedia.org/wiki/File:Panorama_of_the_Roman_Forum_(Forum_Romanum)_from_Palantine_Hill_-_Rome,_Italy.jpg">摄影 Matt Brisher</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a> · 缩放及裁切</span>
           </figcaption>
         </figure>
+        <section class="corpus-overview" aria-labelledby="corpus-title">
+          <div>
+            <h2 id="corpus-title">本地语料概况</h2>
+            <p id="corpus-period">{{ corpus_period }}</p>
+          </div>
+          <dl class="corpus-metrics">
+            <div><dt>来源资料</dt><dd id="corpus-records">{{ corpus_records }} <span>条</span></dd></div>
+            <div><dt>国家／地区</dt><dd id="corpus-countries">{{ corpus_countries }} <span>个</span></dd></div>
+            <div><dt>资料分组</dt><dd id="corpus-regions">{{ corpus_regions }} <span>个</span></dd></div>
+          </dl>
+        </section>
       </section>
 
       <section class="atlas" id="compare" aria-labelledby="compare-title">
@@ -113,6 +109,13 @@
               </a>
             </li>
           </ul>
+        </div>
+      </section>
+
+      <section class="frame section-frame" id="reference" aria-labelledby="reference-title">
+        <h2 id="reference-title">使用说明与来源许可</h2>
+        <div class="workspace-reference landing-reference">
+          <!-- site:reference -->
         </div>
       </section>
     </main>

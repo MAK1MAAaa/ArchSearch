@@ -1,10 +1,11 @@
+import re
 from html.parser import HTMLParser
 from pathlib import Path
 
 from fastapi.testclient import TestClient
 
 from archsearch.api import create_app
-from archsearch.domain import Site
+from archsearch.domain import Geography, Site, SourceReference
 
 
 class LocalAssets(HTMLParser):
@@ -64,3 +65,48 @@ def test_homepage_and_legacy_workbench_links(tmp_path: Path, sample_sites: list[
         assert workbench.url.fragment == "map"
         assert 'id="search-form"' in workbench.text
         assert 'href="/" aria-label="考古图志首页"' in workbench.text
+
+
+def test_pages_share_navigation_and_complete_reference(
+    tmp_path: Path, sample_sites: list[Site],
+) -> None:
+    with TestClient(create_app(home=tmp_path, sites=sample_sites)) as client:
+        landing = client.get("/").text
+        workbench = client.get("/explore").text
+        for page in (landing, workbench):
+            assert 'href="/#reference"' in page
+            assert "ARCHSEARCH" in page
+            assert 'id="reference-usage"' in page and "先发现，再核验。" in page
+            assert 'id="reference-limits"' in page and "分数与匹配" in page
+            assert 'id="reference-sources"' in page and "Singapore Open Data Licence 1.0" in page
+            assert "<!-- site:" not in page and "{{ header_action_" not in page
+        assert "进入工作台" in landing
+        assert "返回首页" in workbench and 'id="refresh-status"' in workbench
+        assert "<script" not in landing
+        assert client.get("/static/landing.html").text == landing
+        assert client.get("/static/index.html").text == workbench
+
+
+def test_landing_corpus_figures_follow_current_catalogue(
+    tmp_path: Path, sample_sites: list[Site],
+) -> None:
+    source = SourceReference(
+        id="landing-geography", title="Fixture membership", uri="https://example.org/catalogue",
+        publisher="Fixture source", license="CC0",
+    )
+    sample_sites[0] = sample_sites[0].model_copy(update={"geography": Geography(
+        countries=["CN", "JP"], regions=["asia-pacific"], source=source,
+    )})
+    with TestClient(create_app(home=tmp_path, sites=sample_sites)) as client:
+        coverage = client.get("/api/coverage").json()
+        period = client.get("/api/status").json()["corpus"]["period"]
+        figures = {
+            "corpus-records": f"{coverage['total']:,}",
+            "corpus-countries": f"{len(coverage['countries']):,}",
+            "corpus-regions": f"{len(coverage['regions']):,}",
+            "corpus-period": period,
+        }
+        landing = client.get("/").text
+        for element_id, value in figures.items():
+            match = re.search(rf'id="{element_id}">([^<]+)', landing)
+            assert match is not None and match[1].strip() == value

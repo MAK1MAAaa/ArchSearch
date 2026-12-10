@@ -157,8 +157,7 @@
     preparationNote: byId("preparation-note", HTMLDivElement), preparationReason: byId("preparation-reason", HTMLParagraphElement),
     requestError: byId("request-error", HTMLDivElement), announcement: byId("announcement", HTMLParagraphElement),
     statusDot: byId("status-dot", HTMLSpanElement), runtimeLabel: byId("runtime-label", HTMLSpanElement),
-    corpusCount: byId("corpus-count", HTMLElement), corpusPeriod: byId("corpus-period", HTMLElement),
-    coverage: byId("workspace-coverage", HTMLElement),
+    runtimeCompact: byId("runtime-compact", HTMLSpanElement),
     resultsPanel: byId("results-panel", HTMLDivElement), resultCount: byId("result-count", HTMLSpanElement),
     resultSummary: byId("result-summary", HTMLParagraphElement), activeMode: byId("active-mode", HTMLSpanElement),
     resultContext: byId("result-context", HTMLParagraphElement), exampleHint: byId("example-hint", HTMLParagraphElement),
@@ -209,7 +208,6 @@
   let mapView: ReturnType<typeof ArchSearchMapView.create> | null = null;
   let registeredAreas: ReturnType<typeof ArchSearchRegisteredAreas.create> | null = null;
   let currentCorpusVersion: string | null = null;
-  let coverageSummary: { version: string; countries: number; regions: number } | null = null;
   let verifiedDetail: { site: Site; corpusVersion: string } | null = null;
   let currentRegisteredAreasVersion: string | null = null;
   let historyView: ReturnType<typeof ArchSearchHistory.create> | null = null;
@@ -450,25 +448,10 @@
     ArchSearchWorkspace.refreshSearchSummary();
   }
 
-  function updateScopeHeader(): void {
-    ui.coverage.textContent = coverageSummary && coverageSummary.version === currentCorpusVersion
-      ? `${coverageSummary.countries} 个国家／地区 · ${coverageSummary.regions} 个资料分组`
-      : "全球文化遗址 · 覆盖统计加载中";
-    ui.coverage.title = currentCorpusVersion ? `当前语料 ${currentCorpusVersion}；来源覆盖不代表全球完整清单。` : "正在核对本地语料版本。";
-  }
-
-  async function loadCoverageSummary(): Promise<void> {
-    try {
-      const data = await api<{ corpus_version?: unknown; countries?: unknown[]; regions?: unknown[] }>("/api/coverage");
-      if (typeof data.corpus_version === "string" && Array.isArray(data.countries) && Array.isArray(data.regions)) {
-        coverageSummary = { version: data.corpus_version, countries: data.countries.length, regions: data.regions.length };
-        updateScopeHeader();
-      }
-    } catch { /* Coverage metadata is optional in the header summary. */ }
-  }
-
   async function loadStatus(): Promise<void> {
     ui.runtimeLabel.textContent = "检查本地服务";
+    ui.runtimeCompact.textContent = "检查中";
+    ui.statusDot.className = "status-dot";
     try {
       const status = await api<StatusResponse>("/api/status");
       historyView?.configure(status.history);
@@ -486,13 +469,11 @@
       currentRegisteredAreasVersion = status.registered_areas?.version ?? null;
       registeredAreas?.setCorpusVersion(currentCorpusVersion, currentRegisteredAreasVersion);
       state.semanticReady = status.semantic?.ready === true;
-      ui.corpusCount.textContent = Number(status.corpus?.count || 0).toLocaleString("zh-CN");
-      if (status.corpus?.period) ui.corpusPeriod.textContent = status.corpus.period;
-      updateScopeHeader();
       ui.statusDot.className = `status-dot ${state.semanticReady ? "is-ready" : "is-warning"}`;
       ui.runtimeLabel.textContent = state.semanticReady ? "本地语义检索就绪" : state.corpusReady ? "语义模型待准备" : "等待资料准备";
+      ui.runtimeCompact.textContent = state.semanticReady ? "就绪" : "未就绪";
       const reason = typeof status.semantic?.reason === "string" ? status.semantic.reason : "";
-      ui.preparationReason.textContent = `${reason ? `${reason}。` : ""}请按 README 完成本地模型与索引准备，然后点击右上角刷新运行状态。`;
+      ui.preparationReason.textContent = `${reason ? `${reason}。` : ""}请按 README 完成本地模型与索引准备，然后使用检索栏的状态按钮刷新。`;
       state.statusError = state.corpusReady ? null : "本地资料集尚未准备。请先按 README 导入资料，再刷新运行状态。";
       announce(state.semanticReady ? "本地语义检索已就绪。" : "本地语义模型尚未就绪，请按 README 准备。");
     } catch (error) {
@@ -500,7 +481,8 @@
       state.semanticReady = false;
       ui.statusDot.className = "status-dot is-warning";
       ui.runtimeLabel.textContent = "服务连接失败";
-      ui.preparationReason.textContent = "无法确认本地模型状态。请检查服务是否启动，再点击右上角刷新运行状态。";
+      ui.runtimeCompact.textContent = "异常";
+      ui.preparationReason.textContent = "无法确认本地模型状态。请检查服务是否启动，再使用检索栏的状态按钮刷新。";
       state.statusError = `运行状态检查失败：${errorMessage(error)}`;
     } finally {
       renderServiceError();
@@ -544,7 +526,7 @@
       const retained = state.typeLabels.size > 0;
       ui.typeFilter.disabled = !retained;
       if (!retained) ui.typeFilter.options[0].textContent = "类型暂不可用";
-      state.facetError = `类型列表加载失败：${errorMessage(error)} ${retained ? "保留已加载的类型；可再次刷新。" : "可手动检索全部类型，或点击右上角刷新重试。"}`;
+      state.facetError = `类型列表加载失败：${errorMessage(error)} ${retained ? "保留已加载的类型；可再次刷新。" : "可手动检索全部类型，或使用检索栏的状态按钮重试。"}`;
     } finally {
       renderServiceError();
       updateSearchAvailability();
@@ -555,7 +537,7 @@
     if (runtimeRefresh) return runtimeRefresh;
     const refreshButton = byId("refresh-status", HTMLButtonElement);
     refreshButton.disabled = true;
-    const job = Promise.allSettled([loadStatus(), loadFacets(), loadCoverageSummary(), llmView?.load()]).then(() => undefined).finally(() => {
+    const job = Promise.allSettled([loadStatus(), loadFacets(), llmView?.load()]).then(() => undefined).finally(() => {
       runtimeRefresh = null;
       refreshButton.disabled = false;
     });
