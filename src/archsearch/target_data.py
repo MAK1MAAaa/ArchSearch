@@ -2749,6 +2749,38 @@ HEARD_ISLAND_GUINEA_BISSAU_LOW_COVERAGE = NamedPlaceCohort(
     "90204b5ab76485e8812484c6acedb8c1a9134c36f7a1da128ef410801eecd5c5",
 )
 
+CAYMAN_GRENADA_SAINT_VINCENT_ISLANDS_HERITAGE = NamedPlaceCohort(
+    "cayman-grenada-saint-vincent-islands-heritage-v1",
+    "global-v26",
+    "cayman_grenada_saint_vincent_islands_heritage",
+    "0df2d24c8fdfffdcfd5645a371f4be846b7d89b5283b9cfe4c55368455204bf5",
+    "a8854cf310cb3b7f779f729f00832fd7bd71b031a3ec1db5da612d9df0060993",
+)
+
+UZBEKISTAN_SYRIA_PUBLIC_ARCHAEOLOGY = NamedPlaceCohort(
+    "uzbekistan-syria-public-archaeology-v1",
+    "global-v26",
+    "uzbekistan_syria_public_archaeology",
+    "9e31a51f912dc4aeac6640e49ce7f3b4c7690a95b0e3bbc238ae151a64ce17b5",
+    "e51fca37f01d5191bb984aceab8977da5caeac6cd92b704d02f506227bcb4bd8",
+)
+
+EQUATORIAL_GUINEA_BISSAU_ESWATINI_SAO_TOME_CAMBODIA_HERITAGE = NamedPlaceCohort(
+    "equatorial-guinea-bissau-eswatini-sao-tome-cambodia-heritage-v1",
+    "global-v26",
+    "equatorial_guinea_bissau_eswatini_sao_tome_cambodia_heritage",
+    "2d639b53fc300af58e6a14dc5c8a512a903c838da839e67505251948fd38b115",
+    "cfa291d8be6fb9db14e1a47095f14add26acc34239a929a9b098b0917ab76211",
+)
+
+WESTERN_SAHARA_PUBLIC_ARCHITECTURAL_HERITAGE = NamedPlaceCohort(
+    "western-sahara-public-architectural-heritage-v1",
+    "global-v26",
+    "western_sahara_public_architectural_heritage",
+    "baed2ad609b574f1df7b50a2e84781629d464c979d1addb3ac8028dd36558d18",
+    "f66e49d335b27491c8f08777aa4c24fb9a5228c122a01fa8fbfa3b865529b34d",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -3052,6 +3084,10 @@ POINT_COHORTS = (
     PARAGUAY_PUBLIC_RAILWAY_AND_TOWN_HERITAGE,
     CHINA_HUNAN_YONGZHOU_HUAIHUA_SHAOYANG_HERITAGE,
     HEARD_ISLAND_GUINEA_BISSAU_LOW_COVERAGE,
+    CAYMAN_GRENADA_SAINT_VINCENT_ISLANDS_HERITAGE,
+    UZBEKISTAN_SYRIA_PUBLIC_ARCHAEOLOGY,
+    EQUATORIAL_GUINEA_BISSAU_ESWATINI_SAO_TOME_CAMBODIA_HERITAGE,
+    WESTERN_SAHARA_PUBLIC_ARCHITECTURAL_HERITAGE,
 )
 
 
