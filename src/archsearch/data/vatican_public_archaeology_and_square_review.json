@@ -1,0 +1,300 @@
+{
+  "base_count": 8569,
+  "base_ids_sha256": "7a22c18f22556b870025ac4254bc02df672f9fddeb7edc680ca8912b29ea0aab",
+  "base_sites_sha256": "f486243171cbfa12601612e3667004aed58dead6e48664b331cee52113fed3fc",
+  "cohort_version": "vatican-public-archaeology-and-square-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point in the independently documented square. It describes the square and its framing colonnade, not the basilica interior, the obelisk, or the World Heritage property as a whole.",
+        "point": [
+          12.457238888888888,
+          41.902183055555554
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q83425.json?revision=2561492069",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "梵蒂冈圣伯多禄大殿管理机构及圣座资料分别记录亚历山大七世委托、贝尔尼尼广场及柱廊。核验 Wikidata Q83425 固定版本及明确地球坐标声明，拼合 OSM 7012828 v29 七段外环和四内环，代表点在外环内且不落内环。与 whc:286 的 UNESCO 世遗代表点约10.3米，但该记录边界覆盖整个梵蒂冈城国，并无独立广场组成点；广场另有独立身份、地理证据与资料范围。现有圣伯多禄大殿本体距约316米，广场按独立点纳入。 原件校验及当前语料标点排重通过。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point in the independently documented square. It describes the square and its framing colonnade, not the basilica interior, the obelisk, or the World Heritage property as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Fabbrica di San Pietro",
+          "Wikidata contributors",
+          "Holy See",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The open square and its surrounding colonnade form Bernini's public ensemble commissioned by Alexander VII.",
+        "description_zh": "圣伯多禄广场及环绕广场的柱廊组成由教宗亚历山大七世委托贝尔尼尼设计的公共建筑群。",
+        "details": "圣伯多禄广场及环绕广场的柱廊组成由教宗亚历山大七世委托贝尔尼尼设计的公共建筑群。",
+        "geography": {
+          "authority_id": "supplement:auth:va-public:saint-peters-square-bernini-public-ensemble",
+          "countries": [
+            "VA"
+          ],
+          "note": "Representative point in the independently documented square. It describes the square and its framing colonnade, not the basilica interior, the obelisk, or the World Heritage property as a whole.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The basilica's institutional website describes the named square and Bernini's colonnade project.",
+            "id": "auth:va-public:saint-peters-square-bernini-public-ensemble:source-1",
+            "license": null,
+            "publisher": "Fabbrica di San Pietro",
+            "revision": "Institutional page on Saint Peter's Square and its architecture. Original SHA-256 f6651a93d8c3177050dc19bd74ca1812d237c8776a6eaa03f24330f2058c6601.",
+            "title": "Saint Peter's Square",
+            "uri": "https://www.basilicasanpietro.va/en/san-pietro/the-square"
+          }
+        },
+        "id": "auth:va-public:saint-peters-square-bernini-public-ensemble",
+        "location_precision": null,
+        "names": [
+          "梵蒂冈圣伯多禄广场与贝尔尼尼柱廊",
+          "Piazza San Pietro",
+          "Place Saint-Pierre"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          12.457238888888888,
+          41.902183055555554
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The basilica's institutional website describes the named square and Bernini's colonnade project.",
+            "id": "auth:va-public:saint-peters-square-bernini-public-ensemble:source-1",
+            "license": null,
+            "publisher": "Fabbrica di San Pietro",
+            "revision": "Institutional page on Saint Peter's Square and its architecture. Original SHA-256 f6651a93d8c3177050dc19bd74ca1812d237c8776a6eaa03f24330f2058c6601.",
+            "title": "Saint Peter's Square",
+            "uri": "https://www.basilicasanpietro.va/en/san-pietro/the-square"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The structured record locates the square at a point within the documented plaza.",
+            "id": "auth:va-public:saint-peters-square-bernini-public-ensemble:source-2",
+            "license": "CC0",
+            "publisher": "Wikidata contributors",
+            "revision": "Q83425 revision 2561492069; Earth statement q83425$D3F993AB-4684-4128-B607-D78ED29C29BB. Original SHA-256 9b2e400880ec8951f6204333869c14f2e39e07ba8d83c4fa3a1b51e99c3d5593.",
+            "title": "Saint Peter's Square representative location",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q83425.json?revision=2561492069"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Holy See distinguishes the colonnade work of 1656–1667.",
+            "id": "auth:va-public:saint-peters-square-bernini-public-ensemble:source-3",
+            "license": null,
+            "publisher": "Holy See",
+            "revision": "Vatican gallery entry for the colonnade. Original SHA-256 2612f010d4f6c69d9c5ab2ecd47e0f994c9f278bbe3cadc9220264bd3142deb5.",
+            "title": "Bernini's Colonnade",
+            "uri": "https://www.vatican.va/content/vatican/en/ra/colonnato-statue-santi.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The named polygon independently verifies the square point.",
+            "id": "auth:va-public:saint-peters-square-bernini-public-ensemble:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Relation 7012828 version 29, reconstructed from public outer and inner member ways. Original SHA-256 15eaeb060feb23b24027c3ddcda119611e504ee76411d1c916badae2cf7297bb.",
+            "title": "Piazza San Pietro public space outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/relation/7012828/full.json"
+          }
+        ],
+        "source_uri": "https://www.basilicasanpietro.va/en/san-pietro/the-square",
+        "title": "Saint Peter's Square and Bernini Colonnade, Vatican City",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "va-st-peters-square-authority.html",
+          "sha256": "f6651a93d8c3177050dc19bd74ca1812d237c8776a6eaa03f24330f2058c6601",
+          "uri": "https://www.basilicasanpietro.va/en/san-pietro/the-square"
+        },
+        {
+          "filename": "va-st-peters-square-wd-r2561492069.json",
+          "sha256": "9b2e400880ec8951f6204333869c14f2e39e07ba8d83c4fa3a1b51e99c3d5593",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q83425.json?revision=2561492069"
+        },
+        {
+          "filename": "va-st-peters-square-colonnade.html",
+          "sha256": "2612f010d4f6c69d9c5ab2ecd47e0f994c9f278bbe3cadc9220264bd3142deb5",
+          "uri": "https://www.vatican.va/content/vatican/en/ra/colonnato-statue-santi.html"
+        },
+        {
+          "filename": "va-st-peter-square-osm-relation-full.json",
+          "sha256": "15eaeb060feb23b24027c3ddcda119611e504ee76411d1c916badae2cf7297bb",
+          "uri": "https://api.openstreetmap.org/api/0.6/relation/7012828/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Approximate representative point of the archaeological cemetery area; it does not identify any individual tomb or visitor access point.",
+        "point": [
+          12.456093,
+          41.905735
+        ],
+        "precision": 0.0005,
+        "rank": null,
+        "source_uri": "https://vici.org/vici/58750",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "复读梵蒂冈博物馆墓地专题和文物部门说明。原 PDF 第一页北向箭头朝下，黄色矩形标出大殿以北的凯旋大道沿线遗存，另标大殿下的 Via Cornelia 墓地。博物馆亦分别列 Autoparco 和 Santa Rosa 两片发掘区。Vici 58750 JSON-LD 与候选一致，Pleiades 578501279 另一公开图点约21米邻近并有交叉引用，罗马市文旅公开地点距候选约69米。此点以墓区为尺度，不定位墓穴或入口。与当前语料近邻松果庭院等非同一对象。 原件校验及当前语料标点排重通过。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Approximate representative point of the archaeological cemetery area; it does not identify any individual tomb or visitor access point.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Vatican Museums",
+          "Ludwinski and Jeffrey A. Becker, Vici.org",
+          "Pleiades contributors"
+        ],
+        "description": "The Roman cemetery on the slopes along the Via Triumphalis preserves burials in several forms. The Vatican Museums document its related excavated sectors and distinguish it from the Via Cornelia cemetery.",
+        "description_zh": "凯旋大道旁的山坡保留了多种古罗马墓葬。梵蒂冈博物馆记录了相邻发掘区，并将这片墓地与科尔内利亚大道墓地区分。",
+        "details": "凯旋大道旁的山坡保留了多种古罗马墓葬。梵蒂冈博物馆记录了相邻发掘区，并将这片墓地与科尔内利亚大道墓地区分。",
+        "geography": {
+          "authority_id": "supplement:auth:va-public:via-triumphalis-roman-necropolis",
+          "countries": [
+            "VA"
+          ],
+          "note": "Approximate representative point of the archaeological cemetery area; it does not identify any individual tomb or visitor access point.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum describes this Roman roadside cemetery, terrace layout and multiple types of burials.",
+            "id": "auth:va-public:via-triumphalis-roman-necropolis:source-1",
+            "license": null,
+            "publisher": "Vatican Museums",
+            "revision": "Museum permanent archaeological collection site entry. Original SHA-256 713693527b10a310116a70704614d325bb5b00705a02fae73e8ea0e922027ef2.",
+            "title": "Necropolis of the Via Triumphalis",
+            "uri": "https://www.museivaticani.va/content/museivaticani/en/patrimonio-naturale-archeologico/aree-archeologiche/necropoli-della-via-triumphalis/necropoli-della-via-triumphalis.html"
+          }
+        },
+        "id": "auth:va-public:via-triumphalis-roman-necropolis",
+        "location_precision": null,
+        "names": [
+          "梵蒂冈凯旋大道古罗马墓地",
+          "Necropoli della Via Triumphalis",
+          "Via Triumphalis Necropolis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          12.456093,
+          41.905735
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum describes this Roman roadside cemetery, terrace layout and multiple types of burials.",
+            "id": "auth:va-public:via-triumphalis-roman-necropolis:source-1",
+            "license": null,
+            "publisher": "Vatican Museums",
+            "revision": "Museum permanent archaeological collection site entry. Original SHA-256 713693527b10a310116a70704614d325bb5b00705a02fae73e8ea0e922027ef2.",
+            "title": "Necropolis of the Via Triumphalis",
+            "uri": "https://www.museivaticani.va/content/museivaticani/en/patrimonio-naturale-archeologico/aree-archeologiche/necropoli-della-via-triumphalis/necropoli-della-via-triumphalis.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The atlas record identifies a geographic reference for the named archaeological burial area.",
+            "id": "auth:va-public:via-triumphalis-roman-necropolis:source-2",
+            "license": "CC0",
+            "publisher": "Ludwinski and Jeffrey A. Becker, Vici.org",
+            "revision": "Vici 58750, last updated 2026-06-18. The JSON-LD geographic metadata is CC0. Original SHA-256 dc4fa3c9761bdc0ac9c9d7cefc542fb098864e126729299be36ffebc6fd4fc1a.",
+            "title": "Via Triumphalis necropolis representative position",
+            "uri": "https://vici.org/vici/58750"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This north-down map marks the Triumphal Way archaeological landscape north of the basilica and separates the Via Cornelia cemetery.",
+            "id": "auth:va-public:via-triumphalis-roman-necropolis:source-3",
+            "license": null,
+            "publisher": "Vatican Museums",
+            "revision": "Museum archaeological-site map, physical page 1, labelled north arrow and 300 metre scale. Original SHA-256 2f7d602780adaf2d592b5a8cfc1419733121e83e35833131defaee54f0f2d938.",
+            "title": "Separate positions of the Via Triumphalis and Via Cornelia cemeteries",
+            "uri": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/eventi/2013/MV_8_Via_triumphalis_mappa.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "An independent published representative coordinate refers to the same archaeological landscape.",
+            "id": "auth:va-public:via-triumphalis-roman-necropolis:source-4",
+            "license": "CC BY 3.0",
+            "publisher": "Pleiades contributors",
+            "revision": "Place 578501279, spatial data and checked primary reference to the Vatican Museums. Archived original SHA-256. Original SHA-256 71e48fa3b363d65480e76f93fda950adf7d7123124088aa6b8c6bb3f681c9752.",
+            "title": "Pleiades 578501279, Via Triumphalis necropolis",
+            "uri": "https://pleiades.stoa.org/places/578501279/json"
+          }
+        ],
+        "source_uri": "https://www.museivaticani.va/content/museivaticani/en/patrimonio-naturale-archeologico/aree-archeologiche/necropoli-della-via-triumphalis/necropoli-della-via-triumphalis.html",
+        "title": "Via Triumphalis Roman Necropolis, Vatican City",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "va-via-triumphalis-museum-authority.html",
+          "sha256": "713693527b10a310116a70704614d325bb5b00705a02fae73e8ea0e922027ef2",
+          "uri": "https://www.museivaticani.va/content/museivaticani/en/patrimonio-naturale-archeologico/aree-archeologiche/necropoli-della-via-triumphalis/necropoli-della-via-triumphalis.html"
+        },
+        {
+          "filename": "va-via-triumphalis-vici.html",
+          "sha256": "dc4fa3c9761bdc0ac9c9d7cefc542fb098864e126729299be36ffebc6fd4fc1a",
+          "uri": "https://vici.org/vici/58750"
+        },
+        {
+          "filename": "va-via-triumphalis-published-locality.pdf",
+          "sha256": "2f7d602780adaf2d592b5a8cfc1419733121e83e35833131defaee54f0f2d938",
+          "uri": "https://www.museivaticani.va/content/dam/museivaticani/pdf/eventi_novita/iniziative/eventi/2013/MV_8_Via_triumphalis_mappa.pdf#page=1"
+        },
+        {
+          "filename": "va-via-triumphalis-pleiades.json",
+          "sha256": "71e48fa3b363d65480e76f93fda950adf7d7123124088aa6b8c6bb3f681c9752",
+          "uri": "https://pleiades.stoa.org/places/578501279/json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "梵蒂冈凯旋大道古罗马墓地与圣伯多禄广场"
+}

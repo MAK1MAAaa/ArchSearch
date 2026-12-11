@@ -2781,6 +2781,46 @@ WESTERN_SAHARA_PUBLIC_ARCHITECTURAL_HERITAGE = NamedPlaceCohort(
     "f66e49d335b27491c8f08777aa4c24fb9a5228c122a01fa8fbfa3b865529b34d",
 )
 
+CHINA_CHONGQING_QIANJIANG_SHIZHU_FENGDU_HERITAGE = NamedPlaceCohort(
+    "china-chongqing-qianjiang-shizhu-fengdu-heritage-v1",
+    "global-v26",
+    "china_chongqing_qianjiang_shizhu_fengdu_heritage",
+    "9169ee49b325011eb06284d9ffdde20845f2c8ac2f9ba96048607d4143491b72",
+    "439fd5ae9a17a94846f75e18afc614178140ccd33309ef0b4e8d230a5679624d",
+)
+
+SURINAME_EL_SALVADOR_HISTORIC_PUBLIC_BUILDINGS = NamedPlaceCohort(
+    "suriname-el-salvador-historic-public-buildings-v1",
+    "global-v26",
+    "suriname_el_salvador_historic_public_buildings",
+    "4b10cf30259e07acfcc52f13ae48472b8526663dacf329a6077b52ee48292f2c",
+    "879c5a5a6744951c63f284f28059865441d0400b59943fede8207b40e22072b2",
+)
+
+VATICAN_PUBLIC_ARCHAEOLOGY_AND_SQUARE = NamedPlaceCohort(
+    "vatican-public-archaeology-and-square-v1",
+    "global-v26",
+    "vatican_public_archaeology_and_square",
+    "3d001eca9acac69d6efe457c99967ea53860e157cb4c1e559244b74f3000afa6",
+    "af69231d8ee8c82bcf552703e98e4c4c07d1347efed259158340be83c9769f66",
+)
+
+UZBEKISTAN_SYRIA_DOCUMENTED_HISTORICAL_LANDMARKS = NamedPlaceCohort(
+    "uzbekistan-syria-documented-historical-landmarks-v1",
+    "global-v26",
+    "uzbekistan_syria_documented_historical_landmarks",
+    "caaf87ebdbc8ee3d83e68e5e6ce19c9d99d17770be45b3e984e6531b612179eb",
+    "510669baa8779ad8758d35b0c15fa62ff36b84ddff07eb473c505dc361cf4fae",
+)
+
+PITCAIRN_MARSHALL_PUBLIC_HISTORIC_PLACES = NamedPlaceCohort(
+    "pitcairn-marshall-public-historic-places-v1",
+    "global-v26",
+    "pitcairn_marshall_public_historic_places",
+    "7320cff044ad8a4b25a0e0b26b1c57c89a03496d827789282ae4e7df7e8416f9",
+    "3fd1408c02e6e64c20a1813cc9f59f5df01d9a2d7cd7fe5e2fab9755884dcd2a",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -3088,6 +3128,11 @@ POINT_COHORTS = (
     UZBEKISTAN_SYRIA_PUBLIC_ARCHAEOLOGY,
     EQUATORIAL_GUINEA_BISSAU_ESWATINI_SAO_TOME_CAMBODIA_HERITAGE,
     WESTERN_SAHARA_PUBLIC_ARCHITECTURAL_HERITAGE,
+    CHINA_CHONGQING_QIANJIANG_SHIZHU_FENGDU_HERITAGE,
+    SURINAME_EL_SALVADOR_HISTORIC_PUBLIC_BUILDINGS,
+    VATICAN_PUBLIC_ARCHAEOLOGY_AND_SQUARE,
+    UZBEKISTAN_SYRIA_DOCUMENTED_HISTORICAL_LANDMARKS,
+    PITCAIRN_MARSHALL_PUBLIC_HISTORIC_PLACES,
 )
 
 
