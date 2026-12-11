@@ -1,0 +1,477 @@
+{
+  "base_count": 8090,
+  "base_ids_sha256": "21f253a3aa4cfff600f049d3f14df191deaa4dc140c3c09a6c3a3c4f9ed2362b",
+  "base_sites_sha256": "47e11f1616e590186e62fe32ffa09f0aa7c590fc012eeeecdd4b1041689b17c0",
+  "cohort_version": "central-europe-additional-archaeological-and-historic-places-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative Swiss cultural property inventory point for the villa and mosaics.",
+        "point": [
+          6.536605,
+          46.743468
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.geo.admin.ch/rest/services/ech/MapServer/ch.babs.kulturgueter/6366/extendedHtmlPopup?lang=de",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "逐字节核对瑞士联邦 KGS 在线项 6366 的 LV95 2531068/1177317，向瑞士联邦地形局 REFRAME 独立提交转换，得到 6.5366052302/46.7434676906，与六位小数一致。区域官方旅游 POI 的 6.5365633182/46.7434669288 相距约3.2米，公开的是同一展出马赛克的别墅遗址。识别到2026沃州清单PDF另记北坐标1177631，二者是同一编号的不同代表点，当前记录明确使用在线查得到且受游客地图独立支持的坐标。全量语料与组团附属点无重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "独立资料复核代理 global_africa_asia",
+        "status": "approved"
+      },
+      "scope_note": "Representative Swiss cultural property inventory point for the villa and mosaics.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Federal Office for Civil Protection, Switzerland",
+          "Orbe-Boscéaz Roman Mosaics visitor site"
+        ],
+        "description": "Roman mosaics survive at the former villa at Boscéaz near Orbe. The archaeological property is entered in the Swiss national cultural property inventory.",
+        "description_zh": "奥尔布附近的博塞亚兹罗马别墅遗址保存罗马时期的马赛克地面。该遗址列入瑞士国家文化财产名录。",
+        "details": "奥尔布附近的博塞亚兹罗马别墅遗址保存罗马时期的马赛克地面。该遗址列入瑞士国家文化财产名录。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:orbe-bosceaz-roman-villa-mosaics",
+          "countries": [
+            "CH"
+          ],
+          "note": "Representative Swiss cultural property inventory point for the villa and mosaics.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The inventory identifies Boscéaz, villa gallo-romaine avec mosaïques and publishes its representative Swiss grid point.",
+            "id": "auth:ch-public:orbe-bosceaz-roman-villa-mosaics:source-1",
+            "license": null,
+            "publisher": "Federal Office for Civil Protection, Switzerland",
+            "revision": "National item 6366, LV95 easting 2531068 northing 1177317, transformed to WGS 84. Original SHA-256 06ed05076221b7e91344185852a8c20468a849280be2116626095b08d4c5a114.",
+            "title": "Inventory of Cultural Property of National Significance, KGS 6366",
+            "uri": "https://api.geo.admin.ch/rest/services/ech/MapServer/ch.babs.kulturgueter/6366/extendedHtmlPopup?lang=de"
+          }
+        },
+        "id": "auth:ch-public:orbe-bosceaz-roman-villa-mosaics",
+        "location_precision": null,
+        "names": [
+          "Boscéaz",
+          "Villa gallo-romaine de Boscéaz",
+          "奥尔布博塞亚兹罗马别墅及马赛克"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          6.536605,
+          46.743468
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The inventory identifies Boscéaz, villa gallo-romaine avec mosaïques and publishes its representative Swiss grid point.",
+            "id": "auth:ch-public:orbe-bosceaz-roman-villa-mosaics:source-1",
+            "license": null,
+            "publisher": "Federal Office for Civil Protection, Switzerland",
+            "revision": "National item 6366, LV95 easting 2531068 northing 1177317, transformed to WGS 84. Original SHA-256 06ed05076221b7e91344185852a8c20468a849280be2116626095b08d4c5a114.",
+            "title": "Inventory of Cultural Property of National Significance, KGS 6366",
+            "uri": "https://api.geo.admin.ch/rest/services/ech/MapServer/ch.babs.kulturgueter/6366/extendedHtmlPopup?lang=de"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Visitor information identifies the mosaic remains in the Roman villa property at Boscéaz.",
+            "id": "auth:ch-public:orbe-bosceaz-roman-villa-mosaics:source-2",
+            "license": null,
+            "publisher": "Orbe-Boscéaz Roman Mosaics visitor site",
+            "revision": "Published visiting information and building name for the 2026 season. Original SHA-256 72c36be73052be4c3c2a0bc01fe55fa86207072e1fc9c34e0d04fd85469a67a3.",
+            "title": "Roman mosaics of Boscéaz in Orbe",
+            "uri": "https://www.mosaiques-orbe.ch/"
+          }
+        ],
+        "source_uri": "https://api.geo.admin.ch/rest/services/ech/MapServer/ch.babs.kulturgueter/6366/extendedHtmlPopup?lang=de",
+        "title": "Orbe-Boscéaz Roman Villa and Mosaics",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-orbe-gov-record.html",
+          "sha256": "06ed05076221b7e91344185852a8c20468a849280be2116626095b08d4c5a114",
+          "uri": "https://api.geo.admin.ch/rest/services/ech/MapServer/ch.babs.kulturgueter/6366/extendedHtmlPopup?lang=de"
+        },
+        {
+          "filename": "ch-orbe-museum.html",
+          "sha256": "72c36be73052be4c3c2a0bc01fe55fa86207072e1fc9c34e0d04fd85469a67a3",
+          "uri": "https://www.mosaiques-orbe.ch/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "National register representative point for the camp and settlement at archaeological complex scale.",
+        "point": [
+          8.220066,
+          47.480931
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api3.geo.admin.ch/rest/services/kgs/MapServer/ch.babs.kulturgueter/284/extendedHtmlPopup?lang=de",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "逐字节核对瑞士联邦 KGS 在线项 284 的 LV95 2658900/1259200，瑞士联邦地形局 REFRAME 独立转换得到 8.2200658757/47.4809310341。国家文保清单和阿尔高博物馆游径均确认铁器时代城址、军团营地及居民区的组合身份。未将点位解释为游径单处发掘建筑。全量语料与组团附属点无重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "独立资料复核代理 global_africa_asia",
+        "status": "approved"
+      },
+      "scope_note": "National register representative point for the camp and settlement at archaeological complex scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Federal Office for Civil Protection, Switzerland",
+          "Museum Aargau"
+        ],
+        "description": "The national inventory identifies an Iron Age fortified site, Roman legionary camp and vicus at Windisch. The museum trail links visible remains in the area.",
+        "description_zh": "瑞士国家文保名录记载温迪施的铁器时代设防聚落、罗马军团营地和附属居民区。当地博物馆游径串联多处可见遗存。",
+        "details": "瑞士国家文保名录记载温迪施的铁器时代设防聚落、罗马军团营地和附属居民区。当地博物馆游径串联多处可见遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:vindonissa-archaeological-camp-and-settlement",
+          "countries": [
+            "CH"
+          ],
+          "note": "National register representative point for the camp and settlement at archaeological complex scale.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The inventory identifies VINDONISSA and publishes its representative Swiss grid point.",
+            "id": "auth:ch-public:vindonissa-archaeological-camp-and-settlement:source-1",
+            "license": null,
+            "publisher": "Federal Office for Civil Protection, Switzerland",
+            "revision": "National item 284, LV95 easting 2658900 northing 1259200, transformed to WGS 84. Original SHA-256 6012f926491af82972207ab2991d07a612409bda6ffa16a1add88ee0008468d5.",
+            "title": "Inventory of Cultural Property of National Significance, KGS 284",
+            "uri": "https://api3.geo.admin.ch/rest/services/kgs/MapServer/ch.babs.kulturgueter/284/extendedHtmlPopup?lang=de"
+          }
+        },
+        "id": "auth:ch-public:vindonissa-archaeological-camp-and-settlement",
+        "location_precision": null,
+        "names": [
+          "Vindonissa",
+          "Oppidum and legionary camp at Windisch",
+          "温多尼萨军团营地及聚落遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          8.220066,
+          47.480931
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The inventory identifies VINDONISSA and publishes its representative Swiss grid point.",
+            "id": "auth:ch-public:vindonissa-archaeological-camp-and-settlement:source-1",
+            "license": null,
+            "publisher": "Federal Office for Civil Protection, Switzerland",
+            "revision": "National item 284, LV95 easting 2658900 northing 1259200, transformed to WGS 84. Original SHA-256 6012f926491af82972207ab2991d07a612409bda6ffa16a1add88ee0008468d5.",
+            "title": "Inventory of Cultural Property of National Significance, KGS 284",
+            "uri": "https://api3.geo.admin.ch/rest/services/kgs/MapServer/ch.babs.kulturgueter/284/extendedHtmlPopup?lang=de"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The trail describes the visible Roman remains as a group of separately identified places across Windisch.",
+            "id": "auth:ch-public:vindonissa-archaeological-camp-and-settlement:source-2",
+            "license": null,
+            "publisher": "Museum Aargau",
+            "revision": "Published exhibition and visitor guide to the Roman sites of Vindonissa. Original SHA-256 34cd290afaaced48be7669e5c37702cc376b2ec6e406e85d737338e530a86cbf.",
+            "title": "Roman sites of the Vindonissa Legionary Trail",
+            "uri": "https://www.museumaargau.ch/en/legionary-trail/roman-sites"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum outlines archaeological investigation of the legionary camp and associated buildings.",
+            "id": "auth:ch-public:vindonissa-archaeological-camp-and-settlement:source-3",
+            "license": null,
+            "publisher": "Museum Aargau",
+            "revision": "Museum research and presentation page. Original SHA-256 62cc91c0b474f6704c8fbd727a706151c0f98a7b241ba2a1d08b4c7a3729b440.",
+            "title": "Archaeological research at Vindonissa",
+            "uri": "https://www.museumaargau.ch/en/legionary-trail/archaeological-research"
+          }
+        ],
+        "source_uri": "https://api3.geo.admin.ch/rest/services/kgs/MapServer/ch.babs.kulturgueter/284/extendedHtmlPopup?lang=de",
+        "title": "Vindonissa Legionary Camp and Archaeological Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-vindonissa-kgp284.html",
+          "sha256": "6012f926491af82972207ab2991d07a612409bda6ffa16a1add88ee0008468d5",
+          "uri": "https://api3.geo.admin.ch/rest/services/kgs/MapServer/ch.babs.kulturgueter/284/extendedHtmlPopup?lang=de"
+        },
+        {
+          "filename": "ch-vindonissa-museum.html",
+          "sha256": "34cd290afaaced48be7669e5c37702cc376b2ec6e406e85d737338e530a86cbf",
+          "uri": "https://www.museumaargau.ch/en/legionary-trail/roman-sites"
+        },
+        {
+          "filename": "ch-vindonissa-excavation.html",
+          "sha256": "62cc91c0b474f6704c8fbd727a706151c0f98a7b241ba2a1d08b4c7a3729b440",
+          "uri": "https://www.museumaargau.ch/en/legionary-trail/archaeological-research"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the named archaeological precinct outline. It covers the excavated complex at site scale.",
+        "point": [
+          13.969162,
+          44.916686
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/426766670/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "伊斯特拉考古博物馆及旅游局公开资料确认 Valtura 附近 Glavica 山丘上正式开放的古代城址，史前城墙及墓地、罗马广场和神庙有同源支持。复核 OSM way 426766670 v7 的16个唯一顶点和闭合环，逐段射线计算确认新点位在遗址图斑内部。源证保留 ODbL 署名，按公开整体遗址规模解释。原 Vici 点落在图斑外约55.5米，已移除。全量语料与组团附属点无重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "独立资料复核代理 global_africa_asia",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the named archaeological precinct outline. It covers the excavated complex at site scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Archaeological Museum of Istria",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The archaeology of the fortified settlement includes prehistoric ramparts and burials, with a Roman forum and temple remains on the central plateau.",
+        "description_zh": "内萨克提乌姆遗址有史前城垣与墓葬，中央台地还保存罗马广场和神庙等遗存。",
+        "details": "内萨克提乌姆遗址有史前城垣与墓葬，中央台地还保存罗马广场和神庙等遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:hr-public:nesactium-valtura-archaeological-site",
+          "countries": [
+            "HR"
+          ],
+          "note": "Representative point inside the named archaeological precinct outline. It covers the excavated complex at site scale.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum describes prehistoric ramparts and the cemetery as well as the Roman forum and other buildings.",
+            "id": "auth:hr-public:nesactium-valtura-archaeological-site:source-1",
+            "license": null,
+            "publisher": "Archaeological Museum of Istria",
+            "revision": "Official public visitor information and archaeological overview for the Valtura site. Original SHA-256 3742ce06dfbb6eef8003b99475a423eb9883120b38069ccf63cc20006a2b2177.",
+            "title": "Nesactium",
+            "uri": "https://www.ami-pula.hr/en/locations/nesactium/"
+          }
+        },
+        "id": "auth:hr-public:nesactium-valtura-archaeological-site",
+        "location_precision": null,
+        "names": [
+          "Nezakcij",
+          "Nesactium",
+          "瓦尔图拉内萨克提乌姆遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          13.969162,
+          44.916686
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum describes prehistoric ramparts and the cemetery as well as the Roman forum and other buildings.",
+            "id": "auth:hr-public:nesactium-valtura-archaeological-site:source-1",
+            "license": null,
+            "publisher": "Archaeological Museum of Istria",
+            "revision": "Official public visitor information and archaeological overview for the Valtura site. Original SHA-256 3742ce06dfbb6eef8003b99475a423eb9883120b38069ccf63cc20006a2b2177.",
+            "title": "Nesactium",
+            "uri": "https://www.ami-pula.hr/en/locations/nesactium/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The named archaeological site outline covers the Valtura archaeological precinct.",
+            "id": "auth:hr-public:nesactium-valtura-archaeological-site:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Closed way 426766670, version 7, published 16 June 2026. The representative point is inside its mapped outline. Original SHA-256 ee0c3684066ecdae061b99abc4088761bc2cf1dec3dfa3e70524dbb9e54ad614.",
+            "title": "Nesactium public archaeological site",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/426766670/full.json"
+          }
+        ],
+        "source_uri": "https://www.ami-pula.hr/en/locations/nesactium/",
+        "title": "Nesactium Archaeological Site, Valtura",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "hr-nesactium-museum.html",
+          "sha256": "3742ce06dfbb6eef8003b99475a423eb9883120b38069ccf63cc20006a2b2177",
+          "uri": "https://www.ami-pula.hr/en/locations/nesactium/"
+        },
+        {
+          "filename": "hr-nesactium-independent-osm.json",
+          "sha256": "ee0c3684066ecdae061b99abc4088761bc2cf1dec3dfa3e70524dbb9e54ad614",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/426766670/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Museum-directions representative point for the named castle compound.",
+        "point": [
+          20.379642,
+          47.904052
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.egrivar.hu/en/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对城堡博物馆史述，包括中世纪主教建筑及1552年守城。访客主页具名 Egri Vár 导航链接的 8m2 经纬字段为47.9040518/20.3796421，按六位小数匹配。独立拼接 OSM 18318703 v2 的5条外环边，确认点在城堡轮廓内部。埃格尔市政游径另外有同名代表位置，符合堡垒范围。全量语料与组团附属点无重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "独立资料复核代理 global_africa_asia",
+        "status": "approved"
+      },
+      "scope_note": "Museum-directions representative point for the named castle compound.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "István Dobó Castle Museum"
+        ],
+        "description": "The medieval episcopal castle was expanded with later fortifications. The castle museum describes its defence in the 1552 siege.",
+        "description_zh": "埃格尔城堡由中世纪主教城堡发展而来，后来增筑防御工事。城堡博物馆记载了1552年的守城经过。",
+        "details": "埃格尔城堡由中世纪主教城堡发展而来，后来增筑防御工事。城堡博物馆记载了1552年的守城经过。",
+        "geography": {
+          "authority_id": "supplement:auth:hu-public:eger-historic-castle",
+          "countries": [
+            "HU"
+          ],
+          "note": "Museum-directions representative point for the named castle compound.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The castle museum distinguishes the medieval episcopal complex and the later fortifications, and documents the siege of 1552.",
+            "id": "auth:hu-public:eger-historic-castle:source-1",
+            "license": null,
+            "publisher": "István Dobó Castle Museum",
+            "revision": "Castle Museum historical overview, under Castle History. Original SHA-256 8eca8ae7c49bb123f4f0e951283ca1317c1f9d6d2be4138af2c772e177a8a189.",
+            "title": "A short history of Eger Castle",
+            "uri": "https://www.egrivar.hu/en/c/history"
+          }
+        },
+        "id": "auth:hu-public:eger-historic-castle",
+        "location_precision": null,
+        "names": [
+          "Egri vár",
+          "Eger Castle",
+          "埃格尔城堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          20.379642,
+          47.904052
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The castle museum distinguishes the medieval episcopal complex and the later fortifications, and documents the siege of 1552.",
+            "id": "auth:hu-public:eger-historic-castle:source-1",
+            "license": null,
+            "publisher": "István Dobó Castle Museum",
+            "revision": "Castle Museum historical overview, under Castle History. Original SHA-256 8eca8ae7c49bb123f4f0e951283ca1317c1f9d6d2be4138af2c772e177a8a189.",
+            "title": "A short history of Eger Castle",
+            "uri": "https://www.egrivar.hu/en/c/history"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum's named Egri Vár directions link supplies the Eger Castle place marker.",
+            "id": "auth:hu-public:eger-historic-castle:source-2",
+            "license": null,
+            "publisher": "István Dobó Castle Museum",
+            "revision": "Published place link, geographic marker in the 8m2 coordinate fields. Original SHA-256 eb0a81fba8d34c44c1ecd3e691db6f32c1790497301552073aa1feac7beeba82.",
+            "title": "Eger Castle visitor website",
+            "uri": "https://www.egrivar.hu/en/"
+          }
+        ],
+        "source_uri": "https://www.egrivar.hu/en/c/history",
+        "title": "Eger Castle, Hungary",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "hu-eger-history.html",
+          "sha256": "8eca8ae7c49bb123f4f0e951283ca1317c1f9d6d2be4138af2c772e177a8a189",
+          "uri": "https://www.egrivar.hu/en/c/history"
+        },
+        {
+          "filename": "hu-eger-museum.html",
+          "sha256": "eb0a81fba8d34c44c1ecd3e691db6f32c1790497301552073aa1feac7beeba82",
+          "uri": "https://www.egrivar.hu/en/"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "瑞士、克罗地亚和匈牙利具名考古与历史地点"
+}

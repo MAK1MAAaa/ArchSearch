@@ -2309,6 +2309,46 @@ AFRICA_ADDITIONAL_LOW_COVERAGE_HISTORICAL_SITES = NamedPlaceCohort(
     "bc0a96d8ed462b89373c058c78bc4a78460b4a7c16f3db029803a01f18a3456b",
 )
 
+MACAO_HISTORIC_EDUCATION_ROUTE_SITES = NamedPlaceCohort(
+    "macao-historic-education-route-sites-v1",
+    "global-v26",
+    "macao_historic_education_route_sites",
+    "08db7f012a65a869c7a0e4873c28f441a3b3f9061696dc5d001cca6c6210d251",
+    "c3ca4567bcf47bbcd8ca8065c19e898d3fde0632f899dff5dcdd1ebfcfcd0f7e",
+)
+
+HONG_KONG_GRADED_HERITAGE_PUBLIC_SITES_SECOND = NamedPlaceCohort(
+    "hong-kong-graded-heritage-public-sites-second-v1",
+    "global-v26",
+    "hong_kong_graded_heritage_public_sites_second",
+    "f18915c5da8afdd9613e39ea1f8a7f07b6e5deff900f4004c4dbf5aa00f2a061",
+    "c1345ae9068db024ecc313342a6476dbe677d973ce4a3ada49d19afdb82ced57",
+)
+
+CHINA_HENAN_SHANDONG_HEBEI_PUBLIC_ARCHAEOLOGICAL_SITES = NamedPlaceCohort(
+    "china-henan-shandong-hebei-public-archaeological-sites-v1",
+    "global-v26",
+    "china_henan_shandong_hebei_public_archaeological_sites",
+    "e26bf2b8b4dc148ac20570ba1b3306d14c03b27024969923bebe88fcf5ec1ceb",
+    "e2e8570c166ea3219f5e79a68ebcdceb5f0515604911cc33cc5d1f853d275a24",
+)
+
+GREENLAND_FAROE_SOUTH_ATLANTIC_PACIFIC_HERITAGE = NamedPlaceCohort(
+    "greenland-faroe-south-atlantic-pacific-heritage-v1",
+    "global-v26",
+    "greenland_faroe_south_atlantic_pacific_heritage",
+    "158d29176a47eb61a501704b39f2d961ee2c11bb00add6ce3a2bda3a8f22aa0d",
+    "0995d222e08520f4b47d0b262ad8d7d44fdd45f762faf4d9679e1c343937ec48",
+)
+
+CENTRAL_EUROPE_ADDITIONAL_ARCHAEOLOGICAL_AND_HISTORIC_PLACES = NamedPlaceCohort(
+    "central-europe-additional-archaeological-and-historic-places-v1",
+    "global-v26",
+    "central_europe_additional_archaeological_and_historic_places",
+    "018f50843517d8b8ea1844b0d5f19edd9204932f517cd1b99bb84f9cc2ffa5f5",
+    "efd53c82d80d56394a428477b4dd4e3aa4dd5709e301baf4989bbc2fcf48cf0c",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2557,6 +2597,11 @@ POINT_COHORTS = (
     LAOS_HEUAN_HIN_PUBLIC_HERITAGE,
     EASTERN_CARIBBEAN_ARCHAEOLOGICAL_AND_HISTORIC_PLACES,
     AFRICA_ADDITIONAL_LOW_COVERAGE_HISTORICAL_SITES,
+    MACAO_HISTORIC_EDUCATION_ROUTE_SITES,
+    HONG_KONG_GRADED_HERITAGE_PUBLIC_SITES_SECOND,
+    CHINA_HENAN_SHANDONG_HEBEI_PUBLIC_ARCHAEOLOGICAL_SITES,
+    GREENLAND_FAROE_SOUTH_ATLANTIC_PACIFIC_HERITAGE,
+    CENTRAL_EUROPE_ADDITIONAL_ARCHAEOLOGICAL_AND_HISTORIC_PLACES,
 )
 
 

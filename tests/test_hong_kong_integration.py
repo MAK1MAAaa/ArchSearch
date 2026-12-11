@@ -77,16 +77,23 @@ def test_country_and_district_catalogues_preserve_unknowns_without_geocoding(
 ) -> None:
     client = hong_kong_client
     page = client.get("/api/sites", params={"country": "HK", "limit": 100}).json()
-    assert page["total"] == 227 and len(page["sites"]) == 100
+    assert page["total"] == 256 and len(page["sites"]) == 100
     declared = [site for site in page["sites"] if site["id"].startswith("auth:hk-amo:")]
     assert declared and all(site["repr_point"] is None for site in declared)
-    mapped = client.get("/api/sites", params={
-        "country": "HK", "bbox": "-180,-90,180,90", "limit": 100,
-    }).json()
-    assert mapped["total"] == len(mapped["sites"]) == 87
-    assert all(site["id"].startswith("auth:hk-public:") for site in mapped["sites"])
+    query = {"country": "HK", "bbox": "-180,-90,180,90", "limit": 100}
+    mapped = client.get("/api/sites", params=query).json()
+    assert mapped["total"] == 116
+    mapped_sites = mapped["sites"]
+    assert len(mapped_sites) == min(100, mapped["total"])
+    for offset in range(100, mapped["total"], 100):
+        next_page = client.get("/api/sites", params={**query, "offset": offset}).json()
+        assert next_page["total"] == mapped["total"]
+        assert len(next_page["sites"]) == min(100, mapped["total"] - offset)
+        mapped_sites.extend(next_page["sites"])
+    assert len({site["id"] for site in mapped_sites}) == len(mapped_sites) == mapped["total"]
+    assert all(site["id"].startswith("auth:hk-public:") for site in mapped_sites)
     blue_house_id = "auth:hk-public:am99-0958-02"
-    blue_house = next(site for site in mapped["sites"] if site["id"] == blue_house_id)
+    blue_house = next(site for site in mapped_sites if site["id"] == blue_house_id)
     assert blue_house["repr_point"] == [114.17411, 22.27392]
     assert any(
         "DATA.GOV.HK" in reference["publisher"] and reference["license"]
@@ -94,7 +101,7 @@ def test_country_and_district_catalogues_preserve_unknowns_without_geocoding(
     )
     facets = client.get("/api/subdivisions?country=HK").json()
     assert facets["ready"] and facets["supported"]
-    assert (facets["total"], facets["assigned"], facets["unassigned"]) == (227, 138, 89)
+    assert (facets["total"], facets["assigned"], facets["unassigned"]) == (256, 138, 118)
     assert len(facets["subdivisions"]) == 17
     assert sum(row["count"] for row in facets["subdivisions"]) == 139
     assert "来源要素地区" in facets["note"] and "不表示整体或全部几何" in facets["note"]
@@ -114,7 +121,7 @@ def test_source_polygons_are_separate_from_points_and_registration_extents(
 ) -> None:
     client = hong_kong_client
     status = client.get("/api/status").json()
-    assert status["corpus"]["count"] == 8035 and not status["semantic"]["ready"]
+    assert status["corpus"]["count"] == 8094 and not status["semantic"]["ready"]
     assert status["registered_areas"]["ready"]
     assert status["registered_areas"]["version"] == "registered-areas-v1+hong-kong-polygons-v1"
     assert (status["registered_areas"]["sites"], status["registered_areas"]["features"],
@@ -162,5 +169,5 @@ def test_twenty_paired_diagnostics_leave_relevance_metrics_unconfirmed(tmp_path:
         f"hk{number:02d}" for number in range(1, 21)
     ]
     report = evaluate_corpus(tmp_path / "no-model", tmp_path / "hk-rankings.json", queries=queries)
-    assert report["corpus_count"] == 8035 and report["metrics"] is None
+    assert report["corpus_count"] == 8094 and report["metrics"] is None
     assert not report["qrels"]["confirmed"] and not report["runs_complete"]
