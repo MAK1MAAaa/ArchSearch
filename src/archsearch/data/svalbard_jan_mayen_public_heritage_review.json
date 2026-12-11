@@ -1,0 +1,705 @@
+{
+  "base_count": 8476,
+  "base_ids_sha256": "350b497fa4d4f4b33bfe5ff001e3a2b3afdf359e401a4cb6707e228603060efa",
+  "base_sites_sha256": "b8a8cd10cb36e62db9be9ee7fe408e2c5366f4625d9dfdf3cb51425bcf079b14",
+  "cohort_version": "svalbard-jan-mayen-public-heritage-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Point within the registered standing house. The broader historic landscape has separate features.",
+        "point": [
+          15.69657,
+          78.47857
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E139317%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "斯瓦尔巴总督 2013 目录原件物理第123页写明 Nordenskiöld 为 AB Isfjorden 于1872年兴建首期小屋，并为1882—83国际极地年改扩建。独立选取 EPSG:4326 GML 中 139317-4 Svenskhuset，交换纬经轴后复算图斑内部点，得到 [15.69657,78.47857]。图斑区分其他观测设施和墓地。核验原件摘要与 NLOD 1.0，既有主数据和附属点无同对象。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "Point within the registered standing house. The broader historic landscape has separate features.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Governor of Svalbard",
+          "Riksantikvaren via Geonorge"
+        ],
+        "description": "Nordenskiöld’s mining company put up Svenskhuset in 1872. It later served an expedition during the first International Polar Year.",
+        "description_zh": "诺登舍尔德的矿业公司于1872年建造了瑞典小屋。该建筑随后用于首次国际极地年期间的考察。",
+        "details": "诺登舍尔德的矿业公司于1872年建造了瑞典小屋。该建筑随后用于首次国际极地年期间的考察。",
+        "geography": {
+          "authority_id": "supplement:auth:sj-askeladden:139317-4",
+          "countries": [
+            "SJ"
+          ],
+          "note": "Point within the registered standing house. The broader historic landscape has separate features.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The governor records the house in 1872 and its later use by a scientific expedition.",
+            "id": "auth:sj-askeladden:139317-4:source-1",
+            "license": null,
+            "publisher": "Governor of Svalbard",
+            "revision": "Published heritage report, physical page 123. Original SHA-256 4e5b29f14beb88d733ba5b561f562129f176f8f0fe2d545bff37d016ea8bd96b.",
+            "title": "Svenskhuset, Kapp Thordsen",
+            "uri": "https://www.sysselmesteren.no/contentassets/a8a4f6d45992499f96f4b2f2ea69ea32/katalog_prioriterte_kulturminner_paa_svalbard_versjon_1_1_2013_komprimert-1.pdf#page=123"
+          }
+        },
+        "id": "auth:sj-askeladden:139317-4",
+        "location_precision": null,
+        "names": [
+          "卡普托尔森瑞典历史小屋",
+          "Svenskhuset",
+          "Svenskehuset",
+          "Nordenskiöld House"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          15.69657,
+          78.47857
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The governor records the house in 1872 and its later use by a scientific expedition.",
+            "id": "auth:sj-askeladden:139317-4:source-1",
+            "license": null,
+            "publisher": "Governor of Svalbard",
+            "revision": "Published heritage report, physical page 123. Original SHA-256 4e5b29f14beb88d733ba5b561f562129f176f8f0fe2d545bff37d016ea8bd96b.",
+            "title": "Svenskhuset, Kapp Thordsen",
+            "uri": "https://www.sysselmesteren.no/contentassets/a8a4f6d45992499f96f4b2f2ea69ea32/katalog_prioriterte_kulturminner_paa_svalbard_versjon_1_1_2013_komprimert-1.pdf#page=123"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official feature names Svenskhuset and maps its registered heritage outline.",
+            "id": "auth:sj-askeladden:139317-4:source-2",
+            "license": "Norwegian Licence for Open Government Data 1.0",
+            "publisher": "Riksantikvaren via Geonorge",
+            "revision": "Askeladden 139317-4, WFS 2.0.0; extraction 2026-12-08T21:12:38.964; EPSG:4326 GML latitude then longitude. Original SHA-256 1af54127bf22d4fc5031d2326d44267e14dadace83fb39f95b3f6c5a9a26b105.",
+            "title": "Askeladden 139317-4 — Svenskhuset",
+            "uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E139317%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30"
+          }
+        ],
+        "source_uri": "https://www.sysselmesteren.no/contentassets/a8a4f6d45992499f96f4b2f2ea69ea32/katalog_prioriterte_kulturminner_paa_svalbard_versjon_1_1_2013_komprimert-1.pdf#page=123",
+        "title": "Svenskhuset Historic House, Kapp Thordsen",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sj-svalbard-governor-priority-register.pdf",
+          "sha256": "4e5b29f14beb88d733ba5b561f562129f176f8f0fe2d545bff37d016ea8bd96b",
+          "uri": "https://www.sysselmesteren.no/contentassets/a8a4f6d45992499f96f4b2f2ea69ea32/katalog_prioriterte_kulturminner_paa_svalbard_versjon_1_1_2013_komprimert-1.pdf#page=123"
+        },
+        {
+          "filename": "sj-geonorge-component-139317.gml",
+          "sha256": "1af54127bf22d4fc5031d2326d44267e14dadace83fb39f95b3f6c5a9a26b105",
+          "uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E139317%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Point within the officially registered main building of the former station. Other stations are separate sites.",
+        "point": [
+          -8.46128,
+          71.01393
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E272875%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "挪威极地研究所报告155第8.6节，物理第193页写1949年动工及运行至1962年。GML 272875-1 Hovedhuset 指名旧站主楼，经纬置换后独立复算图斑内部 [-8.46128,71.01393]；正式地名册 Gamle Metten 记录为同旧站范围的概略地点，坐标未替代主楼。与1921年最早站和1962年后新站分开。核验原件 SHA 及 GML NLOD 1.0，既有目录无对象。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "Point within the officially registered main building of the former station. Other stations are separate sites.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Norwegian Polar Institute",
+          "Riksantikvaren via Geonorge"
+        ],
+        "description": "Work on the Gamle Metten meteorological and radio station began in 1949. The now historic station operated until 1962.",
+        "description_zh": "旧气象和无线电站于1949年开工，运行至1962年，现为历史站址。",
+        "details": "旧气象和无线电站于1949年开工，运行至1962年，现为历史站址。",
+        "geography": {
+          "authority_id": "supplement:auth:sj-askeladden:272875-1",
+          "countries": [
+            "SJ"
+          ],
+          "note": "Point within the officially registered main building of the former station. Other stations are separate sites.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The polar institute reports when the former complex was built and when it stopped operating.",
+            "id": "auth:sj-askeladden:272875-1:source-1",
+            "license": null,
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Published heritage report, physical page 193. Original SHA-256 6505cde7e7fe74ffc11d91f4a0760a2afc1aee0a6c8c5523cc5dcdcf09b1355b.",
+            "title": "Gamle Metten former station",
+            "uri": "https://kudos.dfo.no/dokument/3d82d5f9-90f8-4350-b303-5cc51bda82e8/filer/799e3aa3-aacf-44c2-9837-4616011d8fc9.pdf#page=193"
+          }
+        },
+        "id": "auth:sj-askeladden:272875-1",
+        "location_precision": null,
+        "names": [
+          "扬马延岛旧气象站",
+          "Gamle Metten",
+          "Gamle metten"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -8.46128,
+          71.01393
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The polar institute reports when the former complex was built and when it stopped operating.",
+            "id": "auth:sj-askeladden:272875-1:source-1",
+            "license": null,
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Published heritage report, physical page 193. Original SHA-256 6505cde7e7fe74ffc11d91f4a0760a2afc1aee0a6c8c5523cc5dcdcf09b1355b.",
+            "title": "Gamle Metten former station",
+            "uri": "https://kudos.dfo.no/dokument/3d82d5f9-90f8-4350-b303-5cc51bda82e8/filer/799e3aa3-aacf-44c2-9837-4616011d8fc9.pdf#page=193"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official gazetteer identifies the former station in Stasjonsbukta, distinct from the earliest station.",
+            "id": "auth:sj-askeladden:272875-1:source-2",
+            "license": null,
+            "publisher": "Norwegian Polar Institute",
+            "revision": "NPI place 5dc502e9-0b77-4212-a577-1f6618567273, publication revision 2022-11-16. Original SHA-256 db8a6780f6790ad4bf7efd9df22ccd87894dcf11b51a8a8c8a2bf46934a79e04.",
+            "title": "Official gazetteer — Gamle Metten",
+            "uri": "https://api.npolar.no/placename/5dc502e9-0b77-4212-a577-1f6618567273"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official feature names Hovedhuset and maps its registered heritage outline.",
+            "id": "auth:sj-askeladden:272875-1:source-3",
+            "license": "Norwegian Licence for Open Government Data 1.0",
+            "publisher": "Riksantikvaren via Geonorge",
+            "revision": "Askeladden 272875-1, WFS 2.0.0; extraction 2026-12-08T21:49:19.606; EPSG:4326 GML latitude then longitude. Original SHA-256 510f0bd4938056344d17746b7711f524cbe4952de42e20870729268786c72b10.",
+            "title": "Askeladden 272875-1 — Hovedhuset",
+            "uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E272875%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30"
+          }
+        ],
+        "source_uri": "https://kudos.dfo.no/dokument/3d82d5f9-90f8-4350-b303-5cc51bda82e8/filer/799e3aa3-aacf-44c2-9837-4616011d8fc9.pdf#page=193",
+        "title": "Gamle Metten Former Weather Station, Jan Mayen",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sj-jan-mayen-historical-landmarks.pdf",
+          "sha256": "6505cde7e7fe74ffc11d91f4a0760a2afc1aee0a6c8c5523cc5dcdcf09b1355b",
+          "uri": "https://kudos.dfo.no/dokument/3d82d5f9-90f8-4350-b303-5cc51bda82e8/filer/799e3aa3-aacf-44c2-9837-4616011d8fc9.pdf#page=193"
+        },
+        {
+          "filename": "sj-jan-mayen-gamle-metten-npdc.json",
+          "sha256": "db8a6780f6790ad4bf7efd9df22ccd87894dcf11b51a8a8c8a2bf46934a79e04",
+          "uri": "https://api.npolar.no/placename/5dc502e9-0b77-4212-a577-1f6618567273"
+        },
+        {
+          "filename": "sj-geonorge-component-272875.gml",
+          "sha256": "510f0bd4938056344d17746b7711f524cbe4952de42e20870729268786c72b10",
+          "uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E272875%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Site-level point within the registered whaling remains area. Individual artifacts and burials are outside the point scope.",
+        "point": [
+          -8.68383,
+          70.97155
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E303523%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "挪威极地研究所报告155物理第183页识别 Kvalrossbukta 早期捕鲸设施及建筑加工遗存。独立选择 GML 中 303523-1 Hvalfangststasjon - ruiner，经纬转换后复算遗迹面内 [-8.68383,70.97155]，使用岸站公开登记尺度，无独立器物或墓地坐标。原件 SHA 和 NLOD 1.0 核验通过，旧库及附属点无同岸站。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "Site-level point within the registered whaling remains area. Individual artifacts and burials are outside the point scope.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Norwegian Polar Institute",
+          "Riksantikvaren via Geonorge"
+        ],
+        "description": "The shore of Kvalrossbukta retains archaeological evidence of early whaling, including remains related to buildings and processing activity.",
+        "description_zh": "克瓦尔罗斯湾沿岸保存有早期捕鲸的考古证据，包括建筑与加工活动相关的遗存。",
+        "details": "克瓦尔罗斯湾沿岸保存有早期捕鲸的考古证据，包括建筑与加工活动相关的遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:sj-askeladden:303523-1",
+          "countries": [
+            "SJ"
+          ],
+          "note": "Site-level point within the registered whaling remains area. Individual artifacts and burials are outside the point scope.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The official report identifies structural and processing remains associated with historical whaling in the bay.",
+            "id": "auth:sj-askeladden:303523-1:source-1",
+            "license": null,
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Published heritage report, physical page 183. Original SHA-256 6505cde7e7fe74ffc11d91f4a0760a2afc1aee0a6c8c5523cc5dcdcf09b1355b.",
+            "title": "Kvalrossbukta whaling archaeological landscape",
+            "uri": "https://kudos.dfo.no/dokument/3d82d5f9-90f8-4350-b303-5cc51bda82e8/filer/799e3aa3-aacf-44c2-9837-4616011d8fc9.pdf#page=183"
+          }
+        },
+        "id": "auth:sj-askeladden:303523-1",
+        "location_precision": null,
+        "names": [
+          "扬马延岛克瓦尔罗斯湾历史捕鲸岸站",
+          "Kvalrossbukta",
+          "Hvalrossbukta"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -8.68383,
+          70.97155
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official report identifies structural and processing remains associated with historical whaling in the bay.",
+            "id": "auth:sj-askeladden:303523-1:source-1",
+            "license": null,
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Published heritage report, physical page 183. Original SHA-256 6505cde7e7fe74ffc11d91f4a0760a2afc1aee0a6c8c5523cc5dcdcf09b1355b.",
+            "title": "Kvalrossbukta whaling archaeological landscape",
+            "uri": "https://kudos.dfo.no/dokument/3d82d5f9-90f8-4350-b303-5cc51bda82e8/filer/799e3aa3-aacf-44c2-9837-4616011d8fc9.pdf#page=183"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official feature names Hvalfangststasjon - ruiner and maps its registered heritage outline.",
+            "id": "auth:sj-askeladden:303523-1:source-2",
+            "license": "Norwegian Licence for Open Government Data 1.0",
+            "publisher": "Riksantikvaren via Geonorge",
+            "revision": "Askeladden 303523-1, WFS 2.0.0; extraction 2026-12-08T22:00:55.741; EPSG:4326 GML latitude then longitude. Original SHA-256 222af9d35e66e0b7398e904554eb5b60fe7f83515ce93acbb13267aeab3f2e1c.",
+            "title": "Askeladden 303523-1 — Hvalfangststasjon - ruiner",
+            "uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E303523%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30"
+          }
+        ],
+        "source_uri": "https://kudos.dfo.no/dokument/3d82d5f9-90f8-4350-b303-5cc51bda82e8/filer/799e3aa3-aacf-44c2-9837-4616011d8fc9.pdf#page=183",
+        "title": "Kvalrossbukta Historic Whaling Shore, Jan Mayen",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sj-jan-mayen-historical-landmarks.pdf",
+          "sha256": "6505cde7e7fe74ffc11d91f4a0760a2afc1aee0a6c8c5523cc5dcdcf09b1355b",
+          "uri": "https://kudos.dfo.no/dokument/3d82d5f9-90f8-4350-b303-5cc51bda82e8/filer/799e3aa3-aacf-44c2-9837-4616011d8fc9.pdf#page=183"
+        },
+        {
+          "filename": "sj-geonorge-component-303523.gml",
+          "sha256": "222af9d35e66e0b7398e904554eb5b60fe7f83515ce93acbb13267aeab3f2e1c",
+          "uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E303523%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Historic settlement representative point within the registered former office remains.",
+        "point": [
+          19.20936,
+          74.4782
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E92952%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "总督 2013 目录物理第198页将煤矿和聚落记为1916年开始，并独立列举办公室、铁路与其他设施。GML 92952-14 名为 Kontor，复算建筑遗存图斑内部 [19.20936,74.47820]，符合整处通海姆聚落代表点、位置注明取自旧办公遗迹的范围。属于 NLOD 1.0 已公开批次，未把相邻储藏或墓地作为点。与旧库及已绘附属点无重合。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "Historic settlement representative point within the registered former office remains.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Governor of Svalbard",
+          "Riksantikvaren via Geonorge"
+        ],
+        "description": "Coal mining began at Tunheim on Bear Island in 1916. Settlement and industrial remains are documented in the heritage inventory.",
+        "description_zh": "熊岛通海姆于1916年开始采煤。文化遗产名录记录了当地的聚落和产业遗存。",
+        "details": "熊岛通海姆于1916年开始采煤。文化遗产名录记录了当地的聚落和产业遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:sj-askeladden:92952",
+          "countries": [
+            "SJ"
+          ],
+          "note": "Historic settlement representative point within the registered former office remains.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The governor catalogs the mining settlement and identifies the former mining and settlement footprint.",
+            "id": "auth:sj-askeladden:92952:source-1",
+            "license": null,
+            "publisher": "Governor of Svalbard",
+            "revision": "Published heritage report, physical page 198. Original SHA-256 4e5b29f14beb88d733ba5b561f562129f176f8f0fe2d545bff37d016ea8bd96b.",
+            "title": "Tunheim historic mining landscape",
+            "uri": "https://www.sysselmesteren.no/contentassets/a8a4f6d45992499f96f4b2f2ea69ea32/katalog_prioriterte_kulturminner_paa_svalbard_versjon_1_1_2013_komprimert-1.pdf#page=198"
+          }
+        },
+        "id": "auth:sj-askeladden:92952",
+        "location_precision": null,
+        "names": [
+          "熊岛通海姆历史矿业聚落",
+          "Tunheim",
+          "Tunheim, Bjørnøya"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          19.20936,
+          74.4782
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The governor catalogs the mining settlement and identifies the former mining and settlement footprint.",
+            "id": "auth:sj-askeladden:92952:source-1",
+            "license": null,
+            "publisher": "Governor of Svalbard",
+            "revision": "Published heritage report, physical page 198. Original SHA-256 4e5b29f14beb88d733ba5b561f562129f176f8f0fe2d545bff37d016ea8bd96b.",
+            "title": "Tunheim historic mining landscape",
+            "uri": "https://www.sysselmesteren.no/contentassets/a8a4f6d45992499f96f4b2f2ea69ea32/katalog_prioriterte_kulturminner_paa_svalbard_versjon_1_1_2013_komprimert-1.pdf#page=198"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official feature names Kontor and maps its registered heritage outline.",
+            "id": "auth:sj-askeladden:92952:source-2",
+            "license": "Norwegian Licence for Open Government Data 1.0",
+            "publisher": "Riksantikvaren via Geonorge",
+            "revision": "Askeladden 92952-14, WFS 2.0.0; extraction 2026-12-08T22:49:53.125; EPSG:4326 GML latitude then longitude. Original SHA-256 8bf3803ad33b3d8537ad727adb397c5bdfe2052fe9722c316666b0751d370355.",
+            "title": "Askeladden 92952-14 — Kontor",
+            "uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E92952%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30"
+          }
+        ],
+        "source_uri": "https://www.sysselmesteren.no/contentassets/a8a4f6d45992499f96f4b2f2ea69ea32/katalog_prioriterte_kulturminner_paa_svalbard_versjon_1_1_2013_komprimert-1.pdf#page=198",
+        "title": "Tunheim Historic Mining Settlement, Bjørnøya",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sj-svalbard-governor-priority-register.pdf",
+          "sha256": "4e5b29f14beb88d733ba5b561f562129f176f8f0fe2d545bff37d016ea8bd96b",
+          "uri": "https://www.sysselmesteren.no/contentassets/a8a4f6d45992499f96f4b2f2ea69ea32/katalog_prioriterte_kulturminner_paa_svalbard_versjon_1_1_2013_komprimert-1.pdf#page=198"
+        },
+        {
+          "filename": "sj-geonorge-component-92952.gml",
+          "sha256": "8bf3803ad33b3d8537ad727adb397c5bdfe2052fe9722c316666b0751d370355",
+          "uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E92952%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Point within the named protected house at Camp Morton, excluding other site components.",
+        "point": [
+          14.89722,
+          77.78986
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E93442%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "总督 2013 目录物理第171页将 Michelsenhuset 木屋与 Clara Ville 和矿业构件分别列出，核实莫顿营地的考察与采矿背景。选 GML 93442-2 指名构件，EPSG:4326 原纬经顺序转换后重新获得图斑内部 [14.89722,77.78986]。原件 SHA 与坐标授权 NLOD 1.0 均确认，旧库未登记本营地对应建筑。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "Point within the named protected house at Camp Morton, excluding other site components.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Governor of Svalbard",
+          "Riksantikvaren via Geonorge"
+        ],
+        "description": "The Michelsen House is a historic building at Camp Morton, a former mining and expedition site at Bellsund.",
+        "description_zh": "米克尔森小屋是贝尔松海峡一处历史建筑，位于曾用于采矿和考察的莫顿营地。",
+        "details": "米克尔森小屋是贝尔松海峡一处历史建筑，位于曾用于采矿和考察的莫顿营地。",
+        "geography": {
+          "authority_id": "supplement:auth:sj-askeladden:93442-2",
+          "countries": [
+            "SJ"
+          ],
+          "note": "Point within the named protected house at Camp Morton, excluding other site components.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The heritage inventory names Michelsenhuset and distinguishes it from the other house and industrial features.",
+            "id": "auth:sj-askeladden:93442-2:source-1",
+            "license": null,
+            "publisher": "Governor of Svalbard",
+            "revision": "Published heritage report, physical page 171. Original SHA-256 4e5b29f14beb88d733ba5b561f562129f176f8f0fe2d545bff37d016ea8bd96b.",
+            "title": "Camp Morton and Michelsen House",
+            "uri": "https://www.sysselmesteren.no/contentassets/a8a4f6d45992499f96f4b2f2ea69ea32/katalog_prioriterte_kulturminner_paa_svalbard_versjon_1_1_2013_komprimert-1.pdf#page=171"
+          }
+        },
+        "id": "auth:sj-askeladden:93442-2",
+        "location_precision": null,
+        "names": [
+          "莫顿营地米克尔森历史小屋",
+          "Michelsenhuset",
+          "Michelsen's House",
+          "Camp Morton"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          14.89722,
+          77.78986
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The heritage inventory names Michelsenhuset and distinguishes it from the other house and industrial features.",
+            "id": "auth:sj-askeladden:93442-2:source-1",
+            "license": null,
+            "publisher": "Governor of Svalbard",
+            "revision": "Published heritage report, physical page 171. Original SHA-256 4e5b29f14beb88d733ba5b561f562129f176f8f0fe2d545bff37d016ea8bd96b.",
+            "title": "Camp Morton and Michelsen House",
+            "uri": "https://www.sysselmesteren.no/contentassets/a8a4f6d45992499f96f4b2f2ea69ea32/katalog_prioriterte_kulturminner_paa_svalbard_versjon_1_1_2013_komprimert-1.pdf#page=171"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official feature names Michelsenhuset and maps its registered heritage outline.",
+            "id": "auth:sj-askeladden:93442-2:source-2",
+            "license": "Norwegian Licence for Open Government Data 1.0",
+            "publisher": "Riksantikvaren via Geonorge",
+            "revision": "Askeladden 93442-2, WFS 2.0.0; extraction 2026-12-08T22:50:08.488; EPSG:4326 GML latitude then longitude. Original SHA-256 4c25d851792f93c5da1b8111d8d2269e3bfd8acfed8664e549d19b79ad3e1585.",
+            "title": "Askeladden 93442-2 — Michelsenhuset",
+            "uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E93442%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30"
+          }
+        ],
+        "source_uri": "https://www.sysselmesteren.no/contentassets/a8a4f6d45992499f96f4b2f2ea69ea32/katalog_prioriterte_kulturminner_paa_svalbard_versjon_1_1_2013_komprimert-1.pdf#page=171",
+        "title": "Michelsen House at Historic Camp Morton",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sj-svalbard-governor-priority-register.pdf",
+          "sha256": "4e5b29f14beb88d733ba5b561f562129f176f8f0fe2d545bff37d016ea8bd96b",
+          "uri": "https://www.sysselmesteren.no/contentassets/a8a4f6d45992499f96f4b2f2ea69ea32/katalog_prioriterte_kulturminner_paa_svalbard_versjon_1_1_2013_komprimert-1.pdf#page=171"
+        },
+        {
+          "filename": "sj-geonorge-component-93442.gml",
+          "sha256": "4c25d851792f93c5da1b8111d8d2269e3bfd8acfed8664e549d19b79ad3e1585",
+          "uri": "https://wfs.geonorge.no/skwms1/wfs.kulturminner?service=WFS&version=2.0.0&request=GetFeature&typeNames=app%3AEnkeltminne&srsName=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A4326&FILTER=%3Cfes%3AFilter+xmlns%3Afes%3D%22http%3A%2F%2Fwww.opengis.net%2Ffes%2F2.0%22%3E%3Cfes%3APropertyIsEqualTo%3E%3Cfes%3AValueReference%3ElokalitetId%3C%2Ffes%3AValueReference%3E%3Cfes%3ALiteral%3E93442%3C%2Ffes%3ALiteral%3E%3C%2Ffes%3APropertyIsEqualTo%3E%3C%2Ffes%3AFilter%3E&count=30"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Official historical site representative point at Jameson Bay, distinct from Gamle Metten.",
+        "point": [
+          -8.3368,
+          70.9783
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.npolar.no/placename/c1c546f0-57e6-464d-5341-f1cd1f1c7759",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "挪威极地研究所报告155物理第190页明确1921年詹姆森湾最早气象站与依法保护的现存遗迹。独立比对官方地名册 ID c1c546f0-57e6-464d-5341-f1cd1f1c7759、2022-11-16 修订，GeoJSON 原始经纬 [-8.3368,70.9783] 无变换并与另处 Gamle Metten 区分。其挪威极地地名开放数据存在公开 CC BY 4.0 登记；标注来源为 Norwegian Polar Institute。原件和旧库去重通过。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "Official historical site representative point at Jameson Bay, distinct from Gamle Metten.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Norwegian Polar Institute"
+        ],
+        "description": "Jan Mayen’s first meteorological station was established near Jameson Bay in 1921. Its surviving traces are protected.",
+        "description_zh": "扬马延岛第一座气象站于1921年在詹姆森湾附近设立，留存遗迹受到保护。",
+        "details": "扬马延岛第一座气象站于1921年在詹姆森湾附近设立，留存遗迹受到保护。",
+        "geography": {
+          "authority_id": "supplement:auth:sj-public:jan-mayen-eldste-metten-weather-station-remains",
+          "countries": [
+            "SJ"
+          ],
+          "note": "Official historical site representative point at Jameson Bay, distinct from Gamle Metten.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The report documents the earliest named station and the remains at Jamesonbukta.",
+            "id": "auth:sj-public:jan-mayen-eldste-metten-weather-station-remains:source-1",
+            "license": null,
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Published heritage report, physical page 190. Original SHA-256 6505cde7e7fe74ffc11d91f4a0760a2afc1aee0a6c8c5523cc5dcdcf09b1355b.",
+            "title": "Eldste Metten and 1921 meteorological station",
+            "uri": "https://kudos.dfo.no/dokument/3d82d5f9-90f8-4350-b303-5cc51bda82e8/filer/799e3aa3-aacf-44c2-9837-4616011d8fc9.pdf#page=190"
+          }
+        },
+        "id": "auth:sj-public:jan-mayen-eldste-metten-weather-station-remains",
+        "location_precision": null,
+        "names": [
+          "扬马延岛最早气象站遗址",
+          "Eldste Metten",
+          "Eldste metten"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -8.3368,
+          70.9783
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The report documents the earliest named station and the remains at Jamesonbukta.",
+            "id": "auth:sj-public:jan-mayen-eldste-metten-weather-station-remains:source-1",
+            "license": null,
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Published heritage report, physical page 190. Original SHA-256 6505cde7e7fe74ffc11d91f4a0760a2afc1aee0a6c8c5523cc5dcdcf09b1355b.",
+            "title": "Eldste Metten and 1921 meteorological station",
+            "uri": "https://kudos.dfo.no/dokument/3d82d5f9-90f8-4350-b303-5cc51bda82e8/filer/799e3aa3-aacf-44c2-9837-4616011d8fc9.pdf#page=190"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official name entry gives the named station site representative point.",
+            "id": "auth:sj-public:jan-mayen-eldste-metten-weather-station-remains:source-2",
+            "license": null,
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Record c1c546f0-57e6-464d-5341-f1cd1f1c7759, revision 2022-11-16T10:17:24.278757Z. GeoJSON orders longitude before latitude. Original SHA-256 831496d0dde5bea4c0454e7f78b9d32d53a2f724c01fa07b02aaece514de4134.",
+            "title": "Official polar gazetteer — Eldste metten",
+            "uri": "https://api.npolar.no/placename/c1c546f0-57e6-464d-5341-f1cd1f1c7759"
+          }
+        ],
+        "source_uri": "https://kudos.dfo.no/dokument/3d82d5f9-90f8-4350-b303-5cc51bda82e8/filer/799e3aa3-aacf-44c2-9837-4616011d8fc9.pdf#page=190",
+        "title": "Eldste Metten Weather Station Remains, Jan Mayen",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sj-jan-mayen-historical-landmarks.pdf",
+          "sha256": "6505cde7e7fe74ffc11d91f4a0760a2afc1aee0a6c8c5523cc5dcdcf09b1355b",
+          "uri": "https://kudos.dfo.no/dokument/3d82d5f9-90f8-4350-b303-5cc51bda82e8/filer/799e3aa3-aacf-44c2-9837-4616011d8fc9.pdf#page=190"
+        },
+        {
+          "filename": "sj-jan-mayen-eldste-metten-npdc.json",
+          "sha256": "831496d0dde5bea4c0454e7f78b9d32d53a2f724c01fa07b02aaece514de4134",
+          "uri": "https://api.npolar.no/placename/c1c546f0-57e6-464d-5341-f1cd1f1c7759"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "斯瓦尔巴和扬马延的历史房屋、矿镇与海岸遗迹"
+}

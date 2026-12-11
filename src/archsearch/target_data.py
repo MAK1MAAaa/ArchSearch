@@ -2677,6 +2677,46 @@ ESTONIA_PUBLIC_HISTORIC_REGISTER = NamedPlaceCohort(
     "2440318e89211a6ee6b9312f309a711253fa94ab0313d912dbb4130faffe2f9f",
 )
 
+BAHAMAS_BERMUDA_PUBLIC_HISTORIC_PLACES = NamedPlaceCohort(
+    "bahamas-bermuda-public-historic-places-v1",
+    "global-v26",
+    "bahamas_bermuda_public_historic_places",
+    "28915d2eb09eac67daa20293d410401a05749b58142af593823558955c2d8818",
+    "b3d3f525887529da23de790a3917be200bb2bc760ec9f7d434d5f263cb598440",
+)
+
+BURUNDI_ERITREA_JORDAN_PUBLIC_HISTORIC_PLACES = NamedPlaceCohort(
+    "burundi-eritrea-jordan-public-historic-places-v1",
+    "global-v26",
+    "burundi_eritrea_jordan_public_historic_places",
+    "0553dace7610914766fdae3ef5bfe0ce1bc7d565e91fa8248fc24753af0f2fd7",
+    "29d78b4d311eed7f4c11a60c05a31b9ef7e22a5bede2017093ffac3c8bc7aa54",
+)
+
+CHINA_ANHUI_XUANCHENG_ANQING_BOZHOU_HERITAGE = NamedPlaceCohort(
+    "china-anhui-xuancheng-anqing-bozhou-heritage-v1",
+    "global-v26",
+    "china_anhui_xuancheng_anqing_bozhou_heritage",
+    "c6627319a35d34ccd74db90674de6fa22e418a1456a47d03d8200e42cdb68fad",
+    "17fe3c85fe71d8c41666de18226dc9f0c69ebf75f1d5ac97587edb8b5dfb3cae",
+)
+
+JAMAICA_GUATEMALA_PUBLIC_HISTORIC_AND_MAYA_SITES = NamedPlaceCohort(
+    "jamaica-guatemala-public-historic-and-maya-sites-v1",
+    "global-v26",
+    "jamaica_guatemala_public_historic_and_maya_sites",
+    "589048cae8da2bbf5cd416bed073ce835d31a1f402da8d82f33e5b7b076f1616",
+    "f6076cc2da49e779d29b44ef187ea7c1dc4bb99990f593f89e17aa2cb6ef40ad",
+)
+
+SVALBARD_JAN_MAYEN_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "svalbard-jan-mayen-public-heritage-v1",
+    "global-v26",
+    "svalbard_jan_mayen_public_heritage",
+    "e718ad7910a5abde0d096e6b5dd0376b8ded35dcc78502df990c33c08efb3fa0",
+    "d1e0dc353eaa991021b6d26e3c2b63f9ad5ce4b1707c740f11434933075e921d",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2971,6 +3011,11 @@ POINT_COHORTS = (
     MAURITIUS_SENEGAL_CONGO_PUBLIC_HISTORIC_PLACES,
     JERSEY_PUBLIC_FORTS_AND_WATERMILL,
     ESTONIA_PUBLIC_HISTORIC_REGISTER,
+    BAHAMAS_BERMUDA_PUBLIC_HISTORIC_PLACES,
+    BURUNDI_ERITREA_JORDAN_PUBLIC_HISTORIC_PLACES,
+    CHINA_ANHUI_XUANCHENG_ANQING_BOZHOU_HERITAGE,
+    JAMAICA_GUATEMALA_PUBLIC_HISTORIC_AND_MAYA_SITES,
+    SVALBARD_JAN_MAYEN_PUBLIC_HERITAGE,
 )
 
 

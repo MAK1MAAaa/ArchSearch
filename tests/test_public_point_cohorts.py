@@ -122,7 +122,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("TN", "auth:tn-public:", 8),
             ("MA", "auth:ma-public:", 8),
             ("BZ", "auth:bz-public:", 15),
-            ("GT", "auth:gt-public:", 8),
+            ("GT", "auth:gt-public:", 13),
             ("HN", "auth:hn-public:", 16),
             ("SV", "auth:sv-public:", 11),
             ("TO", "auth:to-public:", 14),
@@ -175,7 +175,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("PT", "auth:pt-public:", 17),
             ("MD", "auth:md-public:", 14),
             ("RO", "auth:ro-public:", 10),
-            ("BM", "auth:bm-public:", 13),
+            ("BM", "auth:bm-public:", 18),
             ("KY", "auth:ky-public:", 13),
             ("NU", "auth:nu-public:", 14),
             ("KR", "auth:kr-khs:", 21),
@@ -192,7 +192,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("CM", "auth:cm-public:", 12),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 11),
-            ("CN", "auth:cn-public:", 741),
+            ("CN", "auth:cn-public:", 750),
             ("TR", "auth:tr-public:", 13),
             ("MZ", "auth:mz-public:", 15),
             ("AO", "auth:ao-public:", 12),
@@ -489,7 +489,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert pelisor["repr_point"] == [25.53915, 45.36057]
         assert "its own ticketed route" in pelisor["details"]
 
-        assert {"id": "BM", "label": "Bermuda", "count": 13} in countries
+        assert {"id": "BM", "label": "Bermuda", "count": 18} in countries
         assert {"id": "KY", "label": "Cayman Islands", "count": 13} in countries
         talava = client.get("/api/sites/auth:nu-public:talava-arches").json()
         assert talava["repr_point"] == [-169.87741666666668, -18.95925]
