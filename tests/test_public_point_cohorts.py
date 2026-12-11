@@ -166,7 +166,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("MK", "auth:mk-public:", 10),
             ("OM", "auth:om-public:", 7),
             ("BH", "auth:bh-public:", 9),
-            ("QA", "auth:qa-public:", 10),
+            ("QA", "auth:qa-public:", 13),
             ("GE", "auth:ge-public:", 10),
             ("AM", "auth:am-public:", 10),
             ("LT", "auth:lt-kvr:", 12),
@@ -181,14 +181,14 @@ def test_public_point_search_catalogue_and_provenance(
             ("KR", "auth:kr-khs:", 21),
             ("BG", "auth:bg-public:", 9),
             ("RS", "auth:rs-public:", 10),
-            ("RW", "auth:rw-public:", 10),
+            ("RW", "auth:rw-public:", 14),
             ("LA", "auth:la-public:", 9),
             ("BT", "auth:bt-public:", 11),
             ("DZ", "auth:dz-public:", 5),
             ("SE", "auth:se-public:", 26),
             ("SE", "auth:se-raa:", 2),
             ("PL", "auth:pl-public:", 20),
-            ("CV", "auth:cv-public:", 10),
+            ("CV", "auth:cv-public:", 13),
             ("CM", "auth:cm-public:", 12),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 10),
@@ -218,7 +218,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("AT", "auth:at-public:", 5),
             ("FO", "auth:fo-public:", 12),
             ("GL", "auth:gl-public:", 12),
-            ("IS", "auth:is-public:", 10),
+            ("IS", "auth:is-public:", 12),
         ):
             points = client.get(f"/api/catalogue?country={country}").json()["points"]
             added = [point for point in points if point["id"].startswith(prefix)]
@@ -286,7 +286,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert malindi["repr_point"] == [40.12965, -3.22395]
         assert malindi["geography"]["countries"] == ["KE"]
         assert malindi["chronology"]["status"] == "insufficient"
-        assert {"id": "PR", "label": "Puerto Rico", "count": 11} in countries
+        assert {"id": "PR", "label": "Puerto Rico", "count": 14} in countries
         assert {"id": "VI", "label": "United States Virgin Islands", "count": 12} in countries
         lighthouse = client.get("/api/sites/auth:nps-caribbean:81000560").json()
         assert lighthouse["repr_point"] == [-67.270805, 18.361977777777778]

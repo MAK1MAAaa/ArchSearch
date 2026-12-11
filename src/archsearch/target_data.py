@@ -2013,6 +2013,30 @@ HONG_KONG_GRADED_HISTORICAL_PLACES = NamedPlaceCohort(
     "bfde0ebb064f1a79da83020ea9b5b85894c5cef53f322deb04ddcaeb555f0399",
 )
 
+GULF_HISTORICAL_SITES = NamedPlaceCohort(
+    "gulf-historical-sites-v1",
+    "global-v26",
+    "gulf_historical_sites",
+    "10bf5ea4c2c90d0e742e5c7685402d215a65de20ba8e94475c44eff1f2407d54",
+    "507728751f21a29bf3ed61e5a67ecefd25856935fd5264f8603b1ba74aa1e91d",
+)
+
+CABO_VERDE_AND_RWANDA_HERITAGE = NamedPlaceCohort(
+    "cabo-verde-and-rwanda-heritage-v1",
+    "global-v26",
+    "cabo_verde_and_rwanda_heritage",
+    "a22f20053fe96a4fd2d0cd6505af4c31630eb6ab49164bab8cb0290e3c3aaa78",
+    "9ad0283ec295d0bdd7cb4c1681240b3f49dac9107e3488fe34c71cbb3822a3c0",
+)
+
+PACIFIC_ATLANTIC_AND_EUROPE_HERITAGE = NamedPlaceCohort(
+    "pacific-atlantic-and-europe-heritage-v1",
+    "global-v26",
+    "pacific_atlantic_and_europe_heritage",
+    "b08cad748436b376fd6b87297f1c3799ed61b6383eed228c3bc918f85b5a104f",
+    "89d92346eeee20ef7eb26b39708fb44a2b6ab74068201ea8dfdbb828846be170",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2224,6 +2248,9 @@ POINT_COHORTS = (
     ATLANTIC_REGIONAL_HERITAGE_LOW_COVERAGE,
     CHINA_NORTH_AND_NORTHEAST_REGISTERED_HERITAGE,
     HONG_KONG_GRADED_HISTORICAL_PLACES,
+    GULF_HISTORICAL_SITES,
+    CABO_VERDE_AND_RWANDA_HERITAGE,
+    PACIFIC_ATLANTIC_AND_EUROPE_HERITAGE,
 )
 
 
