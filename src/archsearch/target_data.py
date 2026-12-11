@@ -2037,6 +2037,46 @@ PACIFIC_ATLANTIC_AND_EUROPE_HERITAGE = NamedPlaceCohort(
     "89d92346eeee20ef7eb26b39708fb44a2b6ab74068201ea8dfdbb828846be170",
 )
 
+CHINA_MIDDLE_YANGTZE_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "china-middle-yangtze-registered-heritage-v1",
+    "global-v26",
+    "china_middle_yangtze_registered_heritage",
+    "33b24da936fd3692c8e05025819de378f313e2379c2c731b8daf265957418a65",
+    "b8034320a9e1bb7fde21bf49aaa7153e511260d5f844147acbad3be0d809bfe6",
+)
+
+MACAO_HISTORIC_CENTRE_ROUTE_SITES = NamedPlaceCohort(
+    "macao-historic-centre-route-sites-v1",
+    "global-v26",
+    "macao_historic_centre_route_sites",
+    "0af9d8e6cc8d9ff0ce86329ca581b81a4ed2069281345ce189d6f0a1598e105d",
+    "de768e28baeda286335e51806bef38bf6473f8b5b5c9756307e8f4d8cdf58d02",
+)
+
+AMERICAS_AND_EUROPE_LOW_COVERAGE_HERITAGE = NamedPlaceCohort(
+    "americas-and-europe-low-coverage-heritage-v1",
+    "global-v26",
+    "americas_and_europe_low_coverage_heritage",
+    "8fad94dd59e5b6029765c11719a0d6c940bd4ea08d7b0bac2a97b93f1eb43e5d",
+    "9ad791fd716ad467dd5ba5dca79746567bcebfb05ef1a20426c9d6dcc8a44d7d",
+)
+
+MOZAMBIQUE_SIERRA_LEONE_GHANA_HISTORICAL_SITES = NamedPlaceCohort(
+    "mozambique-sierra-leone-ghana-historical-sites-v1",
+    "global-v26",
+    "mozambique_sierra_leone_ghana_historical_sites",
+    "b4618efdd21b0827cea8e63370b38a59f74e5b5cd80cbca89194b608c86b21bd",
+    "9e05f9b77b69489fd99a502487abd6b67908c7670b42aedce8e326fd093ef320",
+)
+
+EMIRATES_KUWAIT_TAJIKISTAN_HISTORICAL_SITES = NamedPlaceCohort(
+    "emirates-kuwait-tajikistan-historical-sites-v1",
+    "global-v26",
+    "emirates_kuwait_tajikistan_historical_sites",
+    "0b2d13c190939ba26779a69d4b90c1c99aa2a394ddb68f2f43390576c5257613",
+    "6276ab3284e8a187c87b03d34df016c9a3a885dd1e04da2da0fa38e1f0b5166a",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2251,6 +2291,11 @@ POINT_COHORTS = (
     GULF_HISTORICAL_SITES,
     CABO_VERDE_AND_RWANDA_HERITAGE,
     PACIFIC_ATLANTIC_AND_EUROPE_HERITAGE,
+    CHINA_MIDDLE_YANGTZE_REGISTERED_HERITAGE,
+    MACAO_HISTORIC_CENTRE_ROUTE_SITES,
+    AMERICAS_AND_EUROPE_LOW_COVERAGE_HERITAGE,
+    MOZAMBIQUE_SIERRA_LEONE_GHANA_HISTORICAL_SITES,
+    EMIRATES_KUWAIT_TAJIKISTAN_HISTORICAL_SITES,
 )
 
 
