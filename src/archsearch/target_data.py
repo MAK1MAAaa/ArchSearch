@@ -2821,6 +2821,46 @@ PITCAIRN_MARSHALL_PUBLIC_HISTORIC_PLACES = NamedPlaceCohort(
     "3fd1408c02e6e64c20a1813cc9f59f5df01d9a2d7cd7fe5e2fab9755884dcd2a",
 )
 
+CHINA_HEILONGJIANG_QIQIHAR_YILAN_SUIFENHE_HERITAGE = NamedPlaceCohort(
+    "china-heilongjiang-qiqihar-yilan-suifenhe-heritage-v1",
+    "global-v26",
+    "china_heilongjiang_qiqihar_yilan_suifenhe_heritage",
+    "b7e5a33a1d1103d6505660776d1890fce5eab65b613087be8e79dd9aba0440e7",
+    "119b4c86f93a831ea4f20edf6eaa920f2b5f71952cf56700d749981821659ed9",
+)
+
+CHRISTMAS_ISLAND_PHYONGSONG_PUBLIC_HISTORY = NamedPlaceCohort(
+    "christmas-island-phyongsong-public-history-v1",
+    "global-v26",
+    "christmas_island_phyongsong_public_history",
+    "dd4ba39e21bd56824f5e1a000aa8ff2c659e27aa6555c8853ad65a85894eaf25",
+    "eec45871d8e69889551e238d5638309a493b6a4f731edad61e60f0b99659aa58",
+)
+
+ARUBA_PUBLIC_HISTORICAL_CIVIC_SITES = NamedPlaceCohort(
+    "aruba-public-historical-civic-sites-v1",
+    "global-v26",
+    "aruba_public_historical_civic_sites",
+    "6cb41de22a6d70714a47b5f25cab1dc6d97d4586b2c88abfb03c645354487d95",
+    "673664b5cdafff20f79b03eea40f190f171fb87a4159f83b8631470e54b91933",
+)
+
+COTE_DIVOIRE_GAMBIA_KUWAIT_PUBLIC_HISTORICAL_SITES = NamedPlaceCohort(
+    "cote-divoire-gambia-kuwait-public-historical-sites-v1",
+    "global-v26",
+    "cote_divoire_gambia_kuwait_public_historical_sites",
+    "4a80e3c3a8f5cb0871be03e55626d9b16a8e42f3bfccd521e56e0864fb25ff78",
+    "0e11ffed5037fef0cfa28b45f4dea355b2f72eca6ac0129f5cf95b94fe476aa1",
+)
+
+CHRISTMAS_ISLAND_MALTA_PUBLIC_HISTORICAL_SITES = NamedPlaceCohort(
+    "christmas-island-malta-public-historical-sites-v1",
+    "global-v26",
+    "christmas_island_malta_public_historical_sites",
+    "1e7290698562923e74dd3db636353e07aaa9c714d6983a89bedf8afd5f48690f",
+    "7db4e4eeabd5ac01e5d7b8c4e0681502cab75fe72a37efac24d7a8cd76c57f2b",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -3133,6 +3173,11 @@ POINT_COHORTS = (
     VATICAN_PUBLIC_ARCHAEOLOGY_AND_SQUARE,
     UZBEKISTAN_SYRIA_DOCUMENTED_HISTORICAL_LANDMARKS,
     PITCAIRN_MARSHALL_PUBLIC_HISTORIC_PLACES,
+    CHINA_HEILONGJIANG_QIQIHAR_YILAN_SUIFENHE_HERITAGE,
+    CHRISTMAS_ISLAND_PHYONGSONG_PUBLIC_HISTORY,
+    ARUBA_PUBLIC_HISTORICAL_CIVIC_SITES,
+    COTE_DIVOIRE_GAMBIA_KUWAIT_PUBLIC_HISTORICAL_SITES,
+    CHRISTMAS_ISLAND_MALTA_PUBLIC_HISTORICAL_SITES,
 )
 
 

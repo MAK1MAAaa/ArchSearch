@@ -1,0 +1,1337 @@
+{
+  "base_count": 8601,
+  "base_ids_sha256": "b248e4ce90204f5dd8fa5ad5f400670ca41a4009e8a0ca2e3694acbf6c556c6d",
+  "base_sites_sha256": "dbdd7ba61ae35a6d3762d7fb56c944dc6d9da176b979334828b146138658fc7b",
+  "cohort_version": "aruba-public-historical-civic-sites-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point in the named church building at Caya Frans Figaroa 16, excluding the adjacent graveyard.",
+        "point": [
+          -70.03122,
+          12.56256
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/368077911/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "基金逐项记录明确 Caya Frans Figaroa 16、1916年现存石堂、1928年雕刻陈设及更早同堂区建筑。基金未列为受保护文物，候选也无此声明；取教堂本体并排除相邻墓园，与基线 Alto Vista 小堂分开。复算固定 way 368077911 v7（Saint Anna）节点及具名图斑，代表点在轮廓内。核验原件哈希、当前语料身份和地图组成点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex heritage-source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point in the named church building at Caya Frans Figaroa 16, excluding the adjacent graveyard.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Stichting Monumentenfonds Aruba",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The present stone church of Saint Anne in Noord dates to 1916. Its history includes earlier church buildings for the same congregation, and its carved furnishings arrived in 1928.",
+        "description_zh": "诺德圣安娜教堂现存石构建筑可追溯至1916年。堂区历史还包括此前的教堂建筑，雕刻木质陈设于1928年运抵阿鲁巴。",
+        "details": "诺德圣安娜教堂现存石构建筑可追溯至1916年。堂区历史还包括此前的教堂建筑，雕刻木质陈设于1928年运抵阿鲁巴。",
+        "geography": {
+          "authority_id": "supplement:auth:aw-public:noord-historic-saint-anne-church",
+          "countries": [
+            "AW"
+          ],
+          "note": "Representative point in the named church building at Caya Frans Figaroa 16, excluding the adjacent graveyard.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Distinguishes the present church established in 1916 from its predecessors and documents the 1928 furnishings.",
+            "id": "auth:aw-public:noord-historic-saint-anne-church:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 5f2adfcd4cc2133b3e85ee07e77ccf96c0e589624eaab540ac6ca025837556fa.",
+            "title": "Saint Anne’s Church, Noord",
+            "uri": "https://monumentenfondsaruba.org/saint-annes-church-noord-1916/"
+          }
+        },
+        "id": "auth:aw-public:noord-historic-saint-anne-church",
+        "location_precision": null,
+        "names": [
+          "诺德历史圣安娜教堂",
+          "Sint-Annakerk, Noord",
+          "Misa Santa Ana, Aruba"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -70.03122,
+          12.56256
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Distinguishes the present church established in 1916 from its predecessors and documents the 1928 furnishings.",
+            "id": "auth:aw-public:noord-historic-saint-anne-church:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 5f2adfcd4cc2133b3e85ee07e77ccf96c0e589624eaab540ac6ca025837556fa.",
+            "title": "Saint Anne’s Church, Noord",
+            "uri": "https://monumentenfondsaruba.org/saint-annes-church-noord-1916/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named mapped polygon and its member coordinates.",
+            "id": "auth:aw-public:noord-historic-saint-anne-church:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 368077911 version 7 and its nodes in original XML. Original SHA-256 43b5cbb120255ba8203817281d07666892f323adadabb4737d542908d2b79977.",
+            "title": "OpenStreetMap: Saint Anna",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/368077911/full"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fixed revision confirms the feature identity and member list.",
+            "id": "auth:aw-public:noord-historic-saint-anne-church:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 368077911 version 7. Original SHA-256 898c58fe9577da758914a0bcd40d981e502c20257c37f7d8d5b740a77e527148.",
+            "title": "OpenStreetMap: Saint Anna, version 7",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/368077911/7"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents contributor attribution and the ODbL.",
+            "id": "auth:aw-public:noord-historic-saint-anne-church:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence and attribution statement. Original SHA-256 d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://monumentenfondsaruba.org/saint-annes-church-noord-1916/",
+        "title": "Historic Saint Anne’s Church, Noord",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aw-noord-st-anna.html",
+          "sha256": "5f2adfcd4cc2133b3e85ee07e77ccf96c0e589624eaab540ac6ca025837556fa",
+          "uri": "https://monumentenfondsaruba.org/saint-annes-church-noord-1916/"
+        },
+        {
+          "filename": "aw-noord-church-saint-anne-way-full-v7.xml",
+          "sha256": "43b5cbb120255ba8203817281d07666892f323adadabb4737d542908d2b79977",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/368077911/full"
+        },
+        {
+          "filename": "aw-noord-church-saint-anne-way-v7.xml",
+          "sha256": "898c58fe9577da758914a0bcd40d981e502c20257c37f7d8d5b740a77e527148",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/368077911/7"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point within the Caya G.F. Betico Croes 98 building, part of the historically documented 96–98 property.",
+        "point": [
+          -70.03259,
+          12.51945
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/369433367/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "基金记录1934年许可、96–98号的商住格局，以及独立保护和后续修复。固定地图图斑确认具体门牌98号及同一街道，作为双门牌历史建筑代表点；附近同姓、旧政府办公楼和 Cas Veneranda 均不在这个地块。复算固定 way 369433367 v3（Caya G.F. Betico Croes 98）节点及具名图斑，代表点在轮廓内。核验原件哈希、当前语料身份和地图组成点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex heritage-source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point within the Caya G.F. Betico Croes 98 building, part of the historically documented 96–98 property.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Stichting Monumentenfonds Aruba",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The former Debrot family shop and dwelling originated in the 1930s on Caya Betico Croes. The heritage profile records the shop on the street level and the residence upstairs.",
+        "description_zh": "德布罗特家族旧商宅兴起于20世纪30年代，位于贝蒂科·克鲁斯街。文保档案记录了底层商铺和楼上的住宅。",
+        "details": "德布罗特家族旧商宅兴起于20世纪30年代，位于贝蒂科·克鲁斯街。文保档案记录了底层商铺和楼上的住宅。",
+        "geography": {
+          "authority_id": "supplement:auth:aw-public:oranjestad-caya-betico-croes-cas-debrot-historic-house",
+          "countries": [
+            "AW"
+          ],
+          "note": "Representative point within the Caya G.F. Betico Croes 98 building, part of the historically documented 96–98 property.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The listed monument at Caya Betico Croes 96–98 originated as a merchant’s shop and residence under building permits issued in 1934.",
+            "id": "auth:aw-public:oranjestad-caya-betico-croes-cas-debrot-historic-house:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 81604ff4fa2c5e880f5800b24cb859e3d817ebcbd41a96d690e5ceff29cc393d.",
+            "title": "Cas Debrot",
+            "uri": "https://monumentenfondsaruba.org/debrot-house-1934/"
+          }
+        },
+        "id": "auth:aw-public:oranjestad-caya-betico-croes-cas-debrot-historic-house",
+        "location_precision": null,
+        "names": [
+          "奥拉涅斯塔德德布罗特历史商宅",
+          "Debrot House",
+          "Cas Debrot, Caya Betico Croes 98"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -70.03259,
+          12.51945
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The listed monument at Caya Betico Croes 96–98 originated as a merchant’s shop and residence under building permits issued in 1934.",
+            "id": "auth:aw-public:oranjestad-caya-betico-croes-cas-debrot-historic-house:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 81604ff4fa2c5e880f5800b24cb859e3d817ebcbd41a96d690e5ceff29cc393d.",
+            "title": "Cas Debrot",
+            "uri": "https://monumentenfondsaruba.org/debrot-house-1934/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The custodian discusses conservation of the former merchant house and store after its protected designation.",
+            "id": "auth:aw-public:oranjestad-caya-betico-croes-cas-debrot-historic-house:source-2",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Public restoration announcement. Original SHA-256 218e96a2bdf17446e4745e33350696c3da28cad13f53574046356186ca9f6a06.",
+            "title": "Restoration of Cas Debrot begins",
+            "uri": "https://monumentenfondsaruba.org/restoration-of-cas-debrot-begins/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The mapped shop building has the named street address 98.",
+            "id": "auth:aw-public:oranjestad-caya-betico-croes-cas-debrot-historic-house:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 369433367, map version 3. Original SHA-256 1c9cb72691df123043f74ee1809f7914dc036f14a4abe592ba77e89cb812b131.",
+            "title": "Caya G.F. Betico Croes 98, building outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/369433367/full"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The original object specifies the confirmed house number and street.",
+            "id": "auth:aw-public:oranjestad-caya-betico-croes-cas-debrot-historic-house:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 369433367, map version 3. Original SHA-256 4d232c7225b4f1090e7cf99e2f4bd3e7b75b4d69a38a72bce0a1140736124cc6.",
+            "title": "Caya G.F. Betico Croes 98, fixed address",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/369433367/3"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents contributor attribution and the ODbL.",
+            "id": "auth:aw-public:oranjestad-caya-betico-croes-cas-debrot-historic-house:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence and attribution statement. Original SHA-256 d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://monumentenfondsaruba.org/debrot-house-1934/",
+        "title": "Cas Debrot Historic Merchant House, Oranjestad",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aw-cas-debrot-record.html",
+          "sha256": "81604ff4fa2c5e880f5800b24cb859e3d817ebcbd41a96d690e5ceff29cc393d",
+          "uri": "https://monumentenfondsaruba.org/debrot-house-1934/"
+        },
+        {
+          "filename": "aw-ojs-cas-debrot-restoration.html",
+          "sha256": "218e96a2bdf17446e4745e33350696c3da28cad13f53574046356186ca9f6a06",
+          "uri": "https://monumentenfondsaruba.org/restoration-of-cas-debrot-begins/"
+        },
+        {
+          "filename": "aw-oranjestad-debrot-way-full-v3.xml",
+          "sha256": "1c9cb72691df123043f74ee1809f7914dc036f14a4abe592ba77e89cb812b131",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/369433367/full"
+        },
+        {
+          "filename": "aw-oranjestad-debrot-way-v3.xml",
+          "sha256": "4d232c7225b4f1090e7cf99e2f4bd3e7b75b4d69a38a72bce0a1140736124cc6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/369433367/3"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative position within the named Oranjestad water tower footprint.",
+        "point": [
+          -70.03394,
+          12.52118
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/450673541/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "基金塔条目与年报物理第5页均标 John G. Emanstraat 67，并另列圣尼古拉斯 Bernhardstraat 164 水塔。两座同年供水用塔是不同地点。单塔轮廓取点，与约200米外法院及约200米外教堂区分。复算固定 way 450673541 v2（Watertower Oranjestad）节点及具名图斑，代表点在轮廓内。核验原件哈希、当前语料身份和地图组成点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex heritage-source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative position within the named Oranjestad water tower footprint.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Stichting Monumentenfonds Aruba",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Oranjestad water tower opened in 1939 as part of Aruba’s drinking-water network. The tower stands on John G. Emanstraat.",
+        "description_zh": "奥拉涅斯塔德水塔于1939年启用，属于阿鲁巴早期饮用水供应系统。水塔位于约翰·埃曼街。",
+        "details": "奥拉涅斯塔德水塔于1939年启用，属于阿鲁巴早期饮用水供应系统。水塔位于约翰·埃曼街。",
+        "geography": {
+          "authority_id": "supplement:auth:aw-public:oranjestad-historic-1939-water-tower",
+          "countries": [
+            "AW"
+          ],
+          "note": "Representative position within the named Oranjestad water tower footprint.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the Oranjestad water tower at John G. Emanstraat 67 and distinguishes it from the San Nicolas tower.",
+            "id": "auth:aw-public:oranjestad-historic-1939-water-tower:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 3696c702a6e57ebbd91053a75a2d75dba427d6ba5db85246c066eb2a88f3ecba.",
+            "title": "Oranjestad Water Tower of 1939",
+            "uri": "https://monumentenfondsaruba.org/water-tower-oranjestad-1939/"
+          }
+        },
+        "id": "auth:aw-public:oranjestad-historic-1939-water-tower",
+        "location_precision": null,
+        "names": [
+          "奥拉涅斯塔德历史水塔",
+          "Watertoren Oranjestad",
+          "Water Tower, John G. Emanstraat"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -70.03394,
+          12.52118
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the Oranjestad water tower at John G. Emanstraat 67 and distinguishes it from the San Nicolas tower.",
+            "id": "auth:aw-public:oranjestad-historic-1939-water-tower:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 3696c702a6e57ebbd91053a75a2d75dba427d6ba5db85246c066eb2a88f3ecba.",
+            "title": "Oranjestad Water Tower of 1939",
+            "uri": "https://monumentenfondsaruba.org/water-tower-oranjestad-1939/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Lists John G. Emanstraat 67 and the distinct San Nicolas address.",
+            "id": "auth:aw-public:oranjestad-historic-1939-water-tower:source-2",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Annual report 2024, physical p. 5, building inventory. Original SHA-256 867b433c3976466dcfd8d990cff710e50d72672edcce18dc89eacc622a684206.",
+            "title": "Monuments Fund building inventory: Oranjestad Water Tower",
+            "uri": "https://monumentenfondsaruba.org/wp-content/uploads/2025/12/JAARVERSLAG-2024-LAY-OUT.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named mapped polygon and its member coordinates.",
+            "id": "auth:aw-public:oranjestad-historic-1939-water-tower:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 450673541 version 2 and its nodes in original XML. Original SHA-256 30c0463e68e7e4e7de4ab7af40ec643586708099cd484946c32ea3e43a136691.",
+            "title": "OpenStreetMap: Watertower Oranjestad",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/450673541/full"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fixed revision confirms the feature identity and member list.",
+            "id": "auth:aw-public:oranjestad-historic-1939-water-tower:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 450673541 version 2. Original SHA-256 029a1ea734cbff3d9fc6317ce752ed95d7476e60c08e66b6f28f9b8989efb2c5.",
+            "title": "OpenStreetMap: Watertower Oranjestad, version 2",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/450673541/2"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents contributor attribution and the ODbL.",
+            "id": "auth:aw-public:oranjestad-historic-1939-water-tower:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence and attribution statement. Original SHA-256 d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://monumentenfondsaruba.org/water-tower-oranjestad-1939/",
+        "title": "Historic Oranjestad Water Tower",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aw-1939-oranjestad-water.html",
+          "sha256": "3696c702a6e57ebbd91053a75a2d75dba427d6ba5db85246c066eb2a88f3ecba",
+          "uri": "https://monumentenfondsaruba.org/water-tower-oranjestad-1939/"
+        },
+        {
+          "filename": "aw-heritage-annual-report-2024.pdf",
+          "sha256": "867b433c3976466dcfd8d990cff710e50d72672edcce18dc89eacc622a684206",
+          "uri": "https://monumentenfondsaruba.org/wp-content/uploads/2025/12/JAARVERSLAG-2024-LAY-OUT.pdf#page=5"
+        },
+        {
+          "filename": "aw-oranjestad-water-tower-way-full-v2.xml",
+          "sha256": "30c0463e68e7e4e7de4ab7af40ec643586708099cd484946c32ea3e43a136691",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/450673541/full"
+        },
+        {
+          "filename": "aw-oranjestad-water-tower-way-v2.xml",
+          "sha256": "029a1ea734cbff3d9fc6317ce752ed95d7476e60c08e66b6f28f9b8989efb2c5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/450673541/2"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the public historic Courthouse building footprint.",
+        "point": [
+          -70.03578,
+          12.52163
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/81368789/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "基金逐项资料确认 John G. Emanstraat 51 的1936年政府楼。阿鲁巴历史馆原件分述1936—37年为邮局扩建的西翼和二战前另建的东北翼，后翼与后期加建不纳入法规范围；前后资料并不互斥。采用现公开法院与前述1911年政府楼不同地址的代表点。复算固定 way 81368789 v4（Courthouse）节点及具名图斑，代表点在轮廓内。核验原件哈希、当前语料身份和地图组成点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex heritage-source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the public historic Courthouse building footprint.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Stichting Monumentenfonds Aruba",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The building now known as the Oranjestad Courthouse opened in 1936 as a government building. Its western wing was added soon afterward.",
+        "description_zh": "这座现称奥拉涅斯塔德法院的大楼于1936年启用，最初作为政府办公楼，西翼随后扩建。",
+        "details": "这座现称奥拉涅斯塔德法院的大楼于1936年启用，最初作为政府办公楼，西翼随后扩建。",
+        "geography": {
+          "authority_id": "supplement:auth:aw-public:oranjestad-john-eman-1936-historic-courthouse",
+          "countries": [
+            "AW"
+          ],
+          "note": "Representative point inside the public historic Courthouse building footprint.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Distinguishes the 1936 government building on John G. Emanstraat from the earlier offices elsewhere.",
+            "id": "auth:aw-public:oranjestad-john-eman-1936-historic-courthouse:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 a3ef7d72184d1bc31b079a20ff59a9c38c6c84b50357b1173c77f9882fd5410e.",
+            "title": "Courthouse of 1936",
+            "uri": "https://monumentenfondsaruba.org/courthouse-1936/"
+          }
+        },
+        "id": "auth:aw-public:oranjestad-john-eman-1936-historic-courthouse",
+        "location_precision": null,
+        "names": [
+          "奥拉涅斯塔德1936年历史法院大楼",
+          "Courthouse, John G. Emanstraat",
+          "Government Offices Building of 1936, Oranjestad"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -70.03578,
+          12.52163
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Distinguishes the 1936 government building on John G. Emanstraat from the earlier offices elsewhere.",
+            "id": "auth:aw-public:oranjestad-john-eman-1936-historic-courthouse:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 a3ef7d72184d1bc31b079a20ff59a9c38c6c84b50357b1173c77f9882fd5410e.",
+            "title": "Courthouse of 1936",
+            "uri": "https://monumentenfondsaruba.org/courthouse-1936/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named mapped polygon and its member coordinates.",
+            "id": "auth:aw-public:oranjestad-john-eman-1936-historic-courthouse:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 81368789 version 4 and its nodes in original XML. Original SHA-256 150b68cc8b9940171e7c4e54b784f328922d830768dd15301a78c2b410b18147.",
+            "title": "OpenStreetMap: Courthouse",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/81368789/full"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fixed revision confirms the feature identity and member list.",
+            "id": "auth:aw-public:oranjestad-john-eman-1936-historic-courthouse:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 81368789 version 4. Original SHA-256 7f08bfaec27544cd37af43ff99f50b9d908e1bca8fcd8e054788d07ea48595ef.",
+            "title": "OpenStreetMap: Courthouse, version 4",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/81368789/4"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents contributor attribution and the ODbL.",
+            "id": "auth:aw-public:oranjestad-john-eman-1936-historic-courthouse:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence and attribution statement. Original SHA-256 d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://monumentenfondsaruba.org/courthouse-1936/",
+        "title": "Historic 1936 Courthouse, Oranjestad",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aw-1936-courthouse.html",
+          "sha256": "a3ef7d72184d1bc31b079a20ff59a9c38c6c84b50357b1173c77f9882fd5410e",
+          "uri": "https://monumentenfondsaruba.org/courthouse-1936/"
+        },
+        {
+          "filename": "aw-oranjestad-courthouse-way-full-v4.xml",
+          "sha256": "150b68cc8b9940171e7c4e54b784f328922d830768dd15301a78c2b410b18147",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/81368789/full"
+        },
+        {
+          "filename": "aw-oranjestad-courthouse-way-v4.xml",
+          "sha256": "7f08bfaec27544cd37af43ff99f50b9d908e1bca8fcd8e054788d07ea48595ef",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/81368789/4"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Rounded published location of the protected kiln on Ranchostraat.",
+        "point": [
+          -70.0379,
+          12.5215
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://commons.wikimedia.org/wiki/File:Kalkoven_in_Ranchostraat,_ovengat_-_20651931_-_RCE.jpg",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "基金逐项记录及阿鲁巴国家图书馆资料确认兰乔街历史石灰窑。荷兰文物机构照片档案提供明确的拍摄对象位置，另有2022年现场外观照片明确同一文物编号；两条照片记录共用所示对象坐标，未作为两个独立坐标来源。与约69米外考古博物馆埃屈里宅院不同。复算两件公开照片的对象位置到代表点距离4.9米。核验原件哈希、当前语料身份和地图组成点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex heritage-source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Rounded published location of the protected kiln on Ranchostraat.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Stichting Monumentenfonds Aruba",
+          "Cultural Heritage Agency of the Netherlands, catalogue hosted by Wikimedia Commons"
+        ],
+        "description": "The protected lime kiln on Ranchostraat dates to the late nineteenth century. It records the local production of lime for building and mortar.",
+        "description_zh": "兰乔街的受保护石灰窑可追溯至19世纪末，见证了当地烧制建筑及砂浆用石灰的历史。",
+        "details": "兰乔街的受保护石灰窑可追溯至19世纪末，见证了当地烧制建筑及砂浆用石灰的历史。",
+        "geography": {
+          "authority_id": "supplement:auth:aw-public:oranjestad-rancho-historic-lime-kiln",
+          "countries": [
+            "AW"
+          ],
+          "note": "Rounded published location of the protected kiln on Ranchostraat.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individually protected lime kiln and describes local production of lime for building.",
+            "id": "auth:aw-public:oranjestad-rancho-historic-lime-kiln:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 9f626549f1a6ae5c53936111308d7c3257deb18ea61560cff9a7568e200b42d7.",
+            "title": "Rancho Lime Kiln",
+            "uri": "https://monumentenfondsaruba.org/lime-kiln-1892/"
+          }
+        },
+        "id": "auth:aw-public:oranjestad-rancho-historic-lime-kiln",
+        "location_precision": null,
+        "names": [
+          "奥拉涅斯塔德兰乔历史石灰窑",
+          "Rancho Lime Kiln",
+          "Forno di Kalki, Ranchostraat"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -70.0379,
+          12.5215
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individually protected lime kiln and describes local production of lime for building.",
+            "id": "auth:aw-public:oranjestad-rancho-historic-lime-kiln:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 9f626549f1a6ae5c53936111308d7c3257deb18ea61560cff9a7568e200b42d7.",
+            "title": "Rancho Lime Kiln",
+            "uri": "https://monumentenfondsaruba.org/lime-kiln-1892/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Historical catalogue identifies the kiln on Ranchostraat and provides the location of the depicted object.",
+            "id": "auth:aw-public:oranjestad-rancho-historic-lime-kiln:source-2",
+            "license": "CC0 for structured geolocation",
+            "publisher": "Cultural Heritage Agency of the Netherlands, catalogue hosted by Wikimedia Commons",
+            "revision": "RCE inventory TGHJ_010; archived object photograph and structured object location. Original SHA-256 42b110d77696a2d70038ff16e30252ce3c073bb89222eed1d7f6334bc83d06f3.",
+            "title": "Kalkoven in Ranchostraat, RCE object TGHJ_010",
+            "uri": "https://commons.wikimedia.org/wiki/File:Kalkoven_in_Ranchostraat,_ovengat_-_20651931_-_RCE.jpg"
+          }
+        ],
+        "source_uri": "https://monumentenfondsaruba.org/lime-kiln-1892/",
+        "title": "Rancho Historic Lime Kiln, Oranjestad",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aw-lime-kiln-record.html",
+          "sha256": "9f626549f1a6ae5c53936111308d7c3257deb18ea61560cff9a7568e200b42d7",
+          "uri": "https://monumentenfondsaruba.org/lime-kiln-1892/"
+        },
+        {
+          "filename": "aw-lime-kiln-rce-commons.html",
+          "sha256": "42b110d77696a2d70038ff16e30252ce3c073bb89222eed1d7f6334bc83d06f3",
+          "uri": "https://commons.wikimedia.org/wiki/File:Kalkoven_in_Ranchostraat,_ovengat_-_20651931_-_RCE.jpg"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the original cultural centre building footprint at Vondellaan 2.",
+        "point": [
+          -70.027,
+          12.50968
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/38483286/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "阿鲁巴政府的机构资料、2026年公共文化设施公告和文保基金档案均确认1958年启用、原称 Cultureel Centrum 和 Vondellaan 2 馆址。附属设施与改造计划不扩大遗产代表点，图斑为原演艺建筑。复算固定 way 38483286 v3（Cas di Cultura Theatre and Cultural Center）节点及具名图斑，代表点在轮廓内。核验原件哈希、当前语料身份和地图组成点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex heritage-source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the original cultural centre building footprint at Vondellaan 2.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Aruba",
+          "Stichting Monumentenfonds Aruba",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Aruba’s performing arts centre on Vondellaan opened in 1958 under the name Cultureel Centrum. It later became known as Cas di Cultura.",
+        "description_zh": "阿鲁巴位于冯德兰街的演艺中心于1958年以“文化中心”之名开放，后改称“文化之家”。",
+        "details": "阿鲁巴位于冯德兰街的演艺中心于1958年以“文化中心”之名开放，后改称“文化之家”。",
+        "geography": {
+          "authority_id": "supplement:auth:aw-public:oranjestad-vondellaan-cas-di-cultura-historic-centre",
+          "countries": [
+            "AW"
+          ],
+          "note": "Representative point inside the original cultural centre building footprint at Vondellaan 2.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The official government profile confirms the 1958 opening and Vondellaan 2 site.",
+            "id": "auth:aw-public:oranjestad-vondellaan-cas-di-cultura-historic-centre:source-1",
+            "license": null,
+            "publisher": "Government of Aruba",
+            "revision": "Aruba government cultural institution directory. Original SHA-256 065a817cf2f24a8c128e326aaf765c0b3d01435dd19bd50539599c5c358c0438.",
+            "title": "Cas di Cultura Aruba",
+            "uri": "https://www.gobierno.aw/en/cas-di-cultura-aruba-cdc"
+          }
+        },
+        "id": "auth:aw-public:oranjestad-vondellaan-cas-di-cultura-historic-centre",
+        "location_precision": null,
+        "names": [
+          "奥拉涅斯塔德历史文化之家演艺中心",
+          "Cas di Cultura Theatre and Cultural Center",
+          "Cultureel Centrum, Vondellaan"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -70.027,
+          12.50968
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official government profile confirms the 1958 opening and Vondellaan 2 site.",
+            "id": "auth:aw-public:oranjestad-vondellaan-cas-di-cultura-historic-centre:source-1",
+            "license": null,
+            "publisher": "Government of Aruba",
+            "revision": "Aruba government cultural institution directory. Original SHA-256 065a817cf2f24a8c128e326aaf765c0b3d01435dd19bd50539599c5c358c0438.",
+            "title": "Cas di Cultura Aruba",
+            "uri": "https://www.gobierno.aw/en/cas-di-cultura-aruba-cdc"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the 1958 opening, original name and public cultural role.",
+            "id": "auth:aw-public:oranjestad-vondellaan-cas-di-cultura-historic-centre:source-2",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 7b3a25db62e34de6734631afb5e028a90b44883c41e5e80e4f979034711df22d.",
+            "title": "Cas di Cultura",
+            "uri": "https://monumentenfondsaruba.org/cas-di-cultura-1958/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named mapped polygon and its member coordinates.",
+            "id": "auth:aw-public:oranjestad-vondellaan-cas-di-cultura-historic-centre:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 38483286 version 3 and its nodes in original XML. Original SHA-256 6d131b13a805e78cd58948320cf46958a1446b8ec354f5751c751897331457d9.",
+            "title": "OpenStreetMap: Cas di Cultura Theatre and Cultural Center",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/38483286/full"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fixed revision confirms the feature identity and member list.",
+            "id": "auth:aw-public:oranjestad-vondellaan-cas-di-cultura-historic-centre:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 38483286 version 3. Original SHA-256 a9d9ee465d42e14cfda120a3beb0a8fda9745bbbf8dbad992b906cbd129d1379.",
+            "title": "OpenStreetMap: Cas di Cultura Theatre and Cultural Center, version 3",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/38483286/3"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents contributor attribution and the ODbL.",
+            "id": "auth:aw-public:oranjestad-vondellaan-cas-di-cultura-historic-centre:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence and attribution statement. Original SHA-256 d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.gobierno.aw/en/cas-di-cultura-aruba-cdc",
+        "title": "Historic Cas di Cultura Performing Arts Centre, Oranjestad",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aw-cas-di-cultura-gov.html",
+          "sha256": "065a817cf2f24a8c128e326aaf765c0b3d01435dd19bd50539599c5c358c0438",
+          "uri": "https://www.gobierno.aw/en/cas-di-cultura-aruba-cdc"
+        },
+        {
+          "filename": "aw-cas-di-cultura-fund.html",
+          "sha256": "7b3a25db62e34de6734631afb5e028a90b44883c41e5e80e4f979034711df22d",
+          "uri": "https://monumentenfondsaruba.org/cas-di-cultura-1958/"
+        },
+        {
+          "filename": "aw-oranjestad-cas-di-cultura-way-full-v3.xml",
+          "sha256": "6d131b13a805e78cd58948320cf46958a1446b8ec354f5751c751897331457d9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/38483286/full"
+        },
+        {
+          "filename": "aw-oranjestad-cas-di-cultura-way-v3.xml",
+          "sha256": "a9d9ee465d42e14cfda120a3beb0a8fda9745bbbf8dbad992b906cbd129d1379",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/38483286/3"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative position inside the named building at Zoutmanstraat 1, with later Cosecha use.",
+        "point": [
+          -70.03677,
+          12.51912
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/38755792/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "阿鲁巴文保基金逐项档案确认1911年启用、Zoutmanstraat 1、历年海关、邮局和电报用途，Cosecha是后来的历史用途。阿鲁巴政府修复交接原件另确认后续部门使用，并分述此前使用的 Fort Zoutman，与基线已收堡垒、考古博物馆现址和约66米外 Eloy Arends 住宅、48米外旧新教堂分别核对。复算固定 way 38755792 v6（Cosecha Building）节点及具名图斑，代表点在轮廓内。核验原件哈希、当前语料身份和地图组成点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex heritage-source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative position inside the named building at Zoutmanstraat 1, with later Cosecha use.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Stichting Monumentenfonds Aruba",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Aruba’s Government Offices on Zoutmanstraat opened in 1911. The two-storey building housed public services including customs, postal and telegraph offices.",
+        "description_zh": "佐特曼街的政府办公楼于1911年启用。这座两层建筑曾容纳海关、邮局和电报等公共服务机构。",
+        "details": "佐特曼街的政府办公楼于1911年启用。这座两层建筑曾容纳海关、邮局和电报等公共服务机构。",
+        "geography": {
+          "authority_id": "supplement:auth:aw-public:oranjestad-zoutmanstraat-1911-historic-government-offices",
+          "countries": [
+            "AW"
+          ],
+          "note": "Representative position inside the named building at Zoutmanstraat 1, with later Cosecha use.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the old government building at Zoutmanstraat 1 and documents its successive uses.",
+            "id": "auth:aw-public:oranjestad-zoutmanstraat-1911-historic-government-offices:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 94dfdf4d9d986a11f7c245ae16575576714417c6051f1782dd4179814790da41.",
+            "title": "1911 Government Offices Building",
+            "uri": "https://monumentenfondsaruba.org/1911-government-offices-building/"
+          }
+        },
+        "id": "auth:aw-public:oranjestad-zoutmanstraat-1911-historic-government-offices",
+        "location_precision": null,
+        "names": [
+          "奥拉涅斯塔德1911年旧政府办公楼",
+          "1911 Government Offices Building",
+          "Cosecha Building, Zoutmanstraat 1"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -70.03677,
+          12.51912
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the old government building at Zoutmanstraat 1 and documents its successive uses.",
+            "id": "auth:aw-public:oranjestad-zoutmanstraat-1911-historic-government-offices:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 94dfdf4d9d986a11f7c245ae16575576714417c6051f1782dd4179814790da41.",
+            "title": "1911 Government Offices Building",
+            "uri": "https://monumentenfondsaruba.org/1911-government-offices-building/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named mapped polygon and its member coordinates.",
+            "id": "auth:aw-public:oranjestad-zoutmanstraat-1911-historic-government-offices:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 38755792 version 6 and its nodes in original XML. Original SHA-256 f1356072126f552c29679706b098ffa857e8c5be6a1d6e5bf1c49385d16d023b.",
+            "title": "OpenStreetMap: Cosecha Building",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/38755792/full"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fixed revision confirms the feature identity and member list.",
+            "id": "auth:aw-public:oranjestad-zoutmanstraat-1911-historic-government-offices:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 38755792 version 6. Original SHA-256 a437dc1f7b1d074eea1c64f58d5e7cd720d89a72a3bf7b529cf2955ce3605fac.",
+            "title": "OpenStreetMap: Cosecha Building, version 6",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/38755792/6"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents contributor attribution and the ODbL.",
+            "id": "auth:aw-public:oranjestad-zoutmanstraat-1911-historic-government-offices:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence and attribution statement. Original SHA-256 d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://monumentenfondsaruba.org/1911-government-offices-building/",
+        "title": "Historic 1911 Government Offices, Oranjestad",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aw-1911-office.html",
+          "sha256": "94dfdf4d9d986a11f7c245ae16575576714417c6051f1782dd4179814790da41",
+          "uri": "https://monumentenfondsaruba.org/1911-government-offices-building/"
+        },
+        {
+          "filename": "aw-zoutmanstraat-1911-office-way-full-v6.xml",
+          "sha256": "f1356072126f552c29679706b098ffa857e8c5be6a1d6e5bf1c49385d16d023b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/38755792/full"
+        },
+        {
+          "filename": "aw-zoutmanstraat-1911-office-way-v6.xml",
+          "sha256": "a437dc1f7b1d074eea1c64f58d5e7cd720d89a72a3bf7b529cf2955ce3605fac",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/38755792/6"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the fixed historic shop footprint at Van der Veen Zeppenfeldtstraat 27.",
+        "point": [
+          -69.90927,
+          12.43463
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/639938564/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "基金逐项条目和年报物理第5页证实 Zeppenfeldtstraat 27 的独立商宅及社区博物馆。其他基金回顾提及1930年代、1940年代，两者均不排斥约1940年的表述。基线 Museum of Industry 的水塔相距约138米，为不同门牌和档案条目。该点不是普通同名店铺。复算固定 way 639938564 v4（Nicolas store/ Kulture Cafe）节点及具名图斑，代表点在轮廓内。核验原件哈希、当前语料身份和地图组成点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex heritage-source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the fixed historic shop footprint at Van der Veen Zeppenfeldtstraat 27.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Stichting Monumentenfonds Aruba",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Nicolaas Store began as a shop around 1940. An upper floor was added as a residence, and the restored protected building later housed a community museum.",
+        "description_zh": "尼古拉斯商铺约于1940年开设，后来增建楼上住宅。受保护建筑修缮后用作社区博物馆。",
+        "details": "尼古拉斯商铺约于1940年开设，后来增建楼上住宅。受保护建筑修缮后用作社区博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:aw-public:san-nicolas-historic-nicolaas-store-community-museum",
+          "countries": [
+            "AW"
+          ],
+          "note": "Representative point inside the fixed historic shop footprint at Van der Veen Zeppenfeldtstraat 27.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents the protected former shop and home at number 27, with subsequent community museum use.",
+            "id": "auth:aw-public:san-nicolas-historic-nicolaas-store-community-museum:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 2e3b4d425c769d73323f70808012073939a06a818f3e03a968bf3d91fc9e768c.",
+            "title": "Nicolaas Store",
+            "uri": "https://monumentenfondsaruba.org/nicolaas-store-1940/"
+          }
+        },
+        "id": "auth:aw-public:san-nicolas-historic-nicolaas-store-community-museum",
+        "location_precision": null,
+        "names": [
+          "圣尼古拉斯历史尼古拉斯商铺",
+          "Nicolaas Store, San Nicolas",
+          "San Nicolas Community Museum, Nicolaas Store"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -69.90927,
+          12.43463
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents the protected former shop and home at number 27, with subsequent community museum use.",
+            "id": "auth:aw-public:san-nicolas-historic-nicolaas-store-community-museum:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 2e3b4d425c769d73323f70808012073939a06a818f3e03a968bf3d91fc9e768c.",
+            "title": "Nicolaas Store",
+            "uri": "https://monumentenfondsaruba.org/nicolaas-store-1940/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Lists the separately named museum and cafe at 27 Van der Veen Zeppenfeldtstraat.",
+            "id": "auth:aw-public:san-nicolas-historic-nicolaas-store-community-museum:source-2",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Annual report 2024, physical p. 5, building inventory. Original SHA-256 867b433c3976466dcfd8d990cff710e50d72672edcce18dc89eacc622a684206.",
+            "title": "Monuments Fund building inventory: Nicolaas Store",
+            "uri": "https://monumentenfondsaruba.org/wp-content/uploads/2025/12/JAARVERSLAG-2024-LAY-OUT.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named mapped polygon and its member coordinates.",
+            "id": "auth:aw-public:san-nicolas-historic-nicolaas-store-community-museum:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 639938564 version 4 and its nodes in original XML. Original SHA-256 b5e0828b58dd4e57fa73e2450afbce4e541fdc8f570961239ddf3976ccad7c06.",
+            "title": "OpenStreetMap: Nicolas store/ Kulture Cafe",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/639938564/full"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fixed revision confirms the feature identity and member list.",
+            "id": "auth:aw-public:san-nicolas-historic-nicolaas-store-community-museum:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 639938564 version 4. Original SHA-256 53354f758bc0827a9c987ecf5e9d7b1b6deb563137ee2912cd930df90cd38da3.",
+            "title": "OpenStreetMap: Nicolas store/ Kulture Cafe, version 4",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/639938564/4"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents contributor attribution and the ODbL.",
+            "id": "auth:aw-public:san-nicolas-historic-nicolaas-store-community-museum:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence and attribution statement. Original SHA-256 d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://monumentenfondsaruba.org/nicolaas-store-1940/",
+        "title": "Historic Nicolaas Store, San Nicolas",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aw-nicolaas-store.html",
+          "sha256": "2e3b4d425c769d73323f70808012073939a06a818f3e03a968bf3d91fc9e768c",
+          "uri": "https://monumentenfondsaruba.org/nicolaas-store-1940/"
+        },
+        {
+          "filename": "aw-heritage-annual-report-2024.pdf",
+          "sha256": "867b433c3976466dcfd8d990cff710e50d72672edcce18dc89eacc622a684206",
+          "uri": "https://monumentenfondsaruba.org/wp-content/uploads/2025/12/JAARVERSLAG-2024-LAY-OUT.pdf#page=5"
+        },
+        {
+          "filename": "aw-san-nicolas-nicolaas-store-way-full-v4.xml",
+          "sha256": "b5e0828b58dd4e57fa73e2450afbce4e541fdc8f570961239ddf3976ccad7c06",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/639938564/full"
+        },
+        {
+          "filename": "aw-san-nicolas-nicolaas-store-way-v4.xml",
+          "sha256": "53354f758bc0827a9c987ecf5e9d7b1b6deb563137ee2912cd930df90cd38da3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/639938564/4"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point in the historic hilltop church building. It does not include the surrounding industrial and housing district.",
+        "point": [
+          -69.88428,
+          12.41966
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/97566669/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "基金以业主身份分述1929年会众活动与1939年山上现存堂宇，Pan-Am、Lago 与 Seroe Colorado 是同堂建筑的继用名称。只取教堂结构图斑，未扩大到炼油厂居住区、旧日校或附近石窟。复算固定 way 97566669 v5（Seroe Colorado Community Church）节点及具名图斑，代表点在轮廓内。核验原件哈希、当前语料身份和地图组成点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex heritage-source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point in the historic hilltop church building. It does not include the surrounding industrial and housing district.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Stichting Monumentenfonds Aruba",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Seroe Colorado Community Church was built in 1939 for the former Lago Colony. The building’s history records community life associated with the refinery settlement.",
+        "description_zh": "塞罗科罗拉多社区教堂于1939年为原拉戈社区而建。建筑记录了炼油工业聚落的社区生活。",
+        "details": "塞罗科罗拉多社区教堂于1939年为原拉戈社区而建。建筑记录了炼油工业聚落的社区生活。",
+        "geography": {
+          "authority_id": "supplement:auth:aw-public:seroe-colorado-lago-historic-community-church",
+          "countries": [
+            "AW"
+          ],
+          "note": "Representative point in the historic hilltop church building. It does not include the surrounding industrial and housing district.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Records the community church’s construction in 1939 for the Lago Colony and its changing names.",
+            "id": "auth:aw-public:seroe-colorado-lago-historic-community-church:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 991913cc980ab6d324efe010dd9cef3b828c968be8fd75868d6859cdf43bfa4a.",
+            "title": "Seroe Colorado Community Church",
+            "uri": "https://monumentenfondsaruba.org/seroe-colorado-community-church-1939/"
+          }
+        },
+        "id": "auth:aw-public:seroe-colorado-lago-historic-community-church",
+        "location_precision": null,
+        "names": [
+          "阿鲁巴塞罗科罗拉多历史社区教堂",
+          "Lago Community Church",
+          "Pan-Am Community Church, Seroe Colorado"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -69.88428,
+          12.41966
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Records the community church’s construction in 1939 for the Lago Colony and its changing names.",
+            "id": "auth:aw-public:seroe-colorado-lago-historic-community-church:source-1",
+            "license": null,
+            "publisher": "Stichting Monumentenfonds Aruba",
+            "revision": "Monuments Fund public monument profile. Original SHA-256 991913cc980ab6d324efe010dd9cef3b828c968be8fd75868d6859cdf43bfa4a.",
+            "title": "Seroe Colorado Community Church",
+            "uri": "https://monumentenfondsaruba.org/seroe-colorado-community-church-1939/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named mapped polygon and its member coordinates.",
+            "id": "auth:aw-public:seroe-colorado-lago-historic-community-church:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 97566669 version 5 and its nodes in original XML. Original SHA-256 72a6a94c2e7386b8b5a701fa61f91a89b0aee1cb6e872fdce02117f2b9f54173.",
+            "title": "OpenStreetMap: Seroe Colorado Community Church",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/97566669/full"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fixed revision confirms the feature identity and member list.",
+            "id": "auth:aw-public:seroe-colorado-lago-historic-community-church:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 97566669 version 5. Original SHA-256 d5dba5330bf870f4d634a35b5541322b49243054d26109867083d4626b9438c9.",
+            "title": "OpenStreetMap: Seroe Colorado Community Church, version 5",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/97566669/5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents contributor attribution and the ODbL.",
+            "id": "auth:aw-public:seroe-colorado-lago-historic-community-church:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence and attribution statement. Original SHA-256 d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://monumentenfondsaruba.org/seroe-colorado-community-church-1939/",
+        "title": "Historic Seroe Colorado Community Church, Aruba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aw-seroe-colorado-church.html",
+          "sha256": "991913cc980ab6d324efe010dd9cef3b828c968be8fd75868d6859cdf43bfa4a",
+          "uri": "https://monumentenfondsaruba.org/seroe-colorado-community-church-1939/"
+        },
+        {
+          "filename": "aw-seroe-colorado-lago-church-way-full-v5.xml",
+          "sha256": "72a6a94c2e7386b8b5a701fa61f91a89b0aee1cb6e872fdce02117f2b9f54173",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/97566669/full"
+        },
+        {
+          "filename": "aw-seroe-colorado-lago-church-way-v5.xml",
+          "sha256": "d5dba5330bf870f4d634a35b5541322b49243054d26109867083d4626b9438c9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/97566669/5"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "阿鲁巴历史公共建筑与工业遗产"
+}
