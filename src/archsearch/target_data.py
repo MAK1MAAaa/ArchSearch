@@ -2717,6 +2717,38 @@ SVALBARD_JAN_MAYEN_PUBLIC_HERITAGE = NamedPlaceCohort(
     "d1e0dc353eaa991021b6d26e3c2b63f9ad5ce4b1707c740f11434933075e921d",
 )
 
+MONGOLIA_PAKISTAN_PHILIPPINES_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "mongolia-pakistan-philippines-public-heritage-v1",
+    "global-v26",
+    "mongolia_pakistan_philippines_public_heritage",
+    "0fd25831877127a29b96ed79710812cfc720e3e5c2bd021489eeee4398e88e10",
+    "6095e94156a8705c3e87705c797d9745c83aef9f90c5e67e8459e591b027feb5",
+)
+
+PARAGUAY_PUBLIC_RAILWAY_AND_TOWN_HERITAGE = NamedPlaceCohort(
+    "paraguay-public-railway-and-town-heritage-v1",
+    "global-v26",
+    "paraguay_public_railway_and_town_heritage",
+    "fbd601750706e991bff45cd1730a3089888fe8912dad920a23e81f868a8e3f78",
+    "d41f19663e65a1ef0998386d8c3dac3ef50f75fd814be656b80a3b6a9876d29c",
+)
+
+CHINA_HUNAN_YONGZHOU_HUAIHUA_SHAOYANG_HERITAGE = NamedPlaceCohort(
+    "china-hunan-yongzhou-huaihua-shaoyang-heritage-v1",
+    "global-v26",
+    "china_hunan_yongzhou_huaihua_shaoyang_heritage",
+    "cb399f39b93536de28ca64a4c385831d4694ffd88e82fcbf6a7fc5bdb190ad5f",
+    "491c9df7865d06300859ecb64939caf9f2784d6834f4763e392f9d8357486663",
+)
+
+HEARD_ISLAND_GUINEA_BISSAU_LOW_COVERAGE = NamedPlaceCohort(
+    "heard-island-guinea-bissau-low-coverage-v1",
+    "global-v26",
+    "heard_island_guinea_bissau_low_coverage",
+    "0c33263f8c02ef18e3d6b42539ae8824fadfb26e430b16d1e7602a59a13d2a54",
+    "90204b5ab76485e8812484c6acedb8c1a9134c36f7a1da128ef410801eecd5c5",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -3016,6 +3048,10 @@ POINT_COHORTS = (
     CHINA_ANHUI_XUANCHENG_ANQING_BOZHOU_HERITAGE,
     JAMAICA_GUATEMALA_PUBLIC_HISTORIC_AND_MAYA_SITES,
     SVALBARD_JAN_MAYEN_PUBLIC_HERITAGE,
+    MONGOLIA_PAKISTAN_PHILIPPINES_PUBLIC_HERITAGE,
+    PARAGUAY_PUBLIC_RAILWAY_AND_TOWN_HERITAGE,
+    CHINA_HUNAN_YONGZHOU_HUAIHUA_SHAOYANG_HERITAGE,
+    HEARD_ISLAND_GUINEA_BISSAU_LOW_COVERAGE,
 )
 
 

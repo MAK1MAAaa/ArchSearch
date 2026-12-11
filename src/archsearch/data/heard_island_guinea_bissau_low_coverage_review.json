@@ -1,0 +1,314 @@
+{
+  "base_count": 8521,
+  "base_ids_sha256": "e8f101a7f8298686c366b11a2bc50d8c320342362d9eb4cce7db4a3ea1720ad9",
+  "base_sites_sha256": "a4c82c24c1250ab4f260206e0c128b668ae729196cc42068b4ab28510a218b04",
+  "cohort_version": "heard-island-guinea-bissau-low-coverage-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the separately named standing church in Bolama, distinct from the historical civic buildings.",
+        "point": [
+          -15.4754,
+          11.57586
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q54370779.json?revision=2522202641",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Fátima Missionária 对博拉马堂区神父的实地访问明确1871年成立的堂区及仍存教堂。里斯本市报刊馆1938年史料物理第7页区分堂区创建、1881年首座教堂、火损及后建现堂，支持两个时间层次。固定Wikidata P625复算，Geofabrik原件解包与只读GPKG完全一致，并独立解码OSM 496871830的闭合具名轮廓，候选位于内部。与距233米的既有博拉马行政城镇整体代表点与468米外旧总督府均不同，教区目录还区分约35公里外比绍Bôr同名堂。 全部原件SHA-256及现有地图组成点已独立复算。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex heritage-source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the separately named standing church in Bolama, distinct from the historical civic buildings.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Fátima Missionária",
+          "GCatholic",
+          "Wikidata contributors",
+          "© OpenStreetMap contributors; Geofabrik"
+        ],
+        "description": "The standing church of Saint Joseph belongs to the historic Bolama parish. The parish’s documented origins predate the present building.",
+        "description_zh": "现存圣若瑟教堂属于博拉马的历史堂区，堂区有文献记载的沿革早于现有堂舍。",
+        "details": "现存圣若瑟教堂属于博拉马的历史堂区，堂区有文献记载的沿革早于现有堂舍。",
+        "geography": {
+          "authority_id": "supplement:auth:gw-public:bolama-saint-joseph-historic-church",
+          "countries": [
+            "GW"
+          ],
+          "note": "Representative point inside the separately named standing church in Bolama, distinct from the historical civic buildings.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Catholic publication identifies the established parish founded in 1871 and its standing Saint Joseph church.",
+            "id": "auth:gw-public:bolama-saint-joseph-historic-church:source-1",
+            "license": null,
+            "publisher": "Fátima Missionária",
+            "revision": "Published heritage visit account with the Bolama parish priest. Original SHA-256 5f42111df443ae9163bce5487a80a4036823d62c54e6216220cb8f51436be10d.",
+            "title": "Bolama parish and its historic Saint Joseph Church",
+            "uri": "https://www.fatimamissionaria.pt/40578/"
+          }
+        },
+        "id": "auth:gw-public:bolama-saint-joseph-historic-church",
+        "location_precision": null,
+        "names": [
+          "博拉马圣若瑟历史教堂",
+          "Igreja de São José de Bolama",
+          "Igreja São José, Bolama"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -15.4754,
+          11.57586
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Catholic publication identifies the established parish founded in 1871 and its standing Saint Joseph church.",
+            "id": "auth:gw-public:bolama-saint-joseph-historic-church:source-1",
+            "license": null,
+            "publisher": "Fátima Missionária",
+            "revision": "Published heritage visit account with the Bolama parish priest. Original SHA-256 5f42111df443ae9163bce5487a80a4036823d62c54e6216220cb8f51436be10d.",
+            "title": "Bolama parish and its historic Saint Joseph Church",
+            "uri": "https://www.fatimamissionaria.pt/40578/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The public church directory distinguishes the named Bolama parish from other churches dedicated to Saint Joseph.",
+            "id": "auth:gw-public:bolama-saint-joseph-historic-church:source-2",
+            "license": null,
+            "publisher": "GCatholic",
+            "revision": "Church directory record 153123. Original SHA-256 f78c43d061a18ced37a62b7cee3c4af3821deb2989e9b535ba038cd560aaf68d.",
+            "title": "Igreja São José, Bolama, Bafatá Diocese",
+            "uri": "https://gcatholic.org/churches/africa/153123"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Wikidata entity identifies the church in Bolama and provides its geographic representative coordinate.",
+            "id": "auth:gw-public:bolama-saint-joseph-historic-church:source-3",
+            "license": "CC0",
+            "publisher": "Wikidata contributors",
+            "revision": "Q54370779 revision 2522202641; Earth statement Q54370779$8f5f54e8-4e0d-9272-1261-c1839ce5c3fa. Original SHA-256 d7de542bb5dc8803cfe15298120cc44be5a3d3f43f00f6c2f971e5b51198efe8.",
+            "title": "Igreja de São José de Bolama, representative location",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q54370779.json?revision=2522202641"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The named building footprint independently confirms the church representative point.",
+            "id": "auth:gw-public:bolama-saint-joseph-historic-church:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors; Geofabrik",
+            "revision": "2026-12-10T21:21:06Z OGC CRS84, gis_osm_buildings_a_free, OSM 496871830. A different same-name POI is excluded. Original SHA-256 063bffc673520f6b233718c6e6d575fc315407cbd559389b88fe87cc87491062.",
+            "title": "Guinea-Bissau snapshot: Igreja de São José",
+            "uri": "https://download.geofabrik.de/africa/guinea-bissau-261210-free.gpkg.zip"
+          }
+        ],
+        "source_uri": "https://www.fatimamissionaria.pt/40578/",
+        "title": "Saint Joseph Historic Church, Bolama",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gw-bolama-catholic-official-feature.html",
+          "sha256": "5f42111df443ae9163bce5487a80a4036823d62c54e6216220cb8f51436be10d",
+          "uri": "https://www.fatimamissionaria.pt/40578/"
+        },
+        {
+          "filename": "gw-bolama-jose-gcatholic.html",
+          "sha256": "f78c43d061a18ced37a62b7cee3c4af3821deb2989e9b535ba038cd560aaf68d",
+          "uri": "https://gcatholic.org/churches/africa/153123"
+        },
+        {
+          "filename": "gw-bolama-saint-joseph-wd-r2522202641.json",
+          "sha256": "d7de542bb5dc8803cfe15298120cc44be5a3d3f43f00f6c2f971e5b51198efe8",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q54370779.json?revision=2522202641"
+        },
+        {
+          "filename": "gw-guinea-bissau-geofabrik-geopackage-261210.zip",
+          "sha256": "063bffc673520f6b233718c6e6d575fc315407cbd559389b88fe87cc87491062",
+          "uri": "https://download.geofabrik.de/africa/guinea-bissau-261210-free.gpkg.zip"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Approximate representative point for the published historic shoreline landscape. It does not identify individual ruins, artifacts or burial locations.",
+        "point": [
+          73.385,
+          -53.055
+        ],
+        "precision": 0.01,
+        "rank": null,
+        "source_uri": "https://www.antarctica.gov.au/site/assets/files/47619/map13099-a4heard_and_mcd.pdf#page=1",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "亲自核对 McGowan 原件物理第2页 Fig. 1 与物理第6页正文。西南湾在图上与 Atlas Cove、Corinthian Bay 及湾间地点分列。正文转述 Burton 与 Williams 在西南湾海滩记录的圆形及椭圆结构且年代未定。澳大利亚南极局参考图13099区分西南湾、洞湾、Kildalkey岬与Gazert岬，且不借用图上的敏感目标符号；按 EPSG:4326 公式计算政府WMS的代表点像素(300,360)为实色陆地，同纬位置(175,360)为透明海面，已有Atlas Cove站和Sealers Corner相距各约4.0及4.1公里。仅收录公开论著所述湾岸景观，保留约略精度，未发布单体遗迹或遗物位置，也未给出访问承诺。 全部原件SHA-256及现有地图组成点已独立复算。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex heritage-source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Approximate representative point for the published historic shoreline landscape. It does not identify individual ruins, artifacts or burial locations.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Angela McGowan, Royal Society of Tasmania",
+          "Australian Antarctic Division, Australian Antarctic Data Centre",
+          "U. Harris, Australian Antarctic Data Centre"
+        ],
+        "description": "Archaeological reporting documents former sealing-related structures along South West Bay on Heard Island. It describes roughly round and elliptical hut remains.",
+        "description_zh": "考古报告记载了赫德岛西南湾岸边与早期捕海豹活动相关的构筑物，包含近圆形和椭圆形的棚屋遗迹。",
+        "details": "考古报告记载了赫德岛西南湾岸边与早期捕海豹活动相关的构筑物，包含近圆形和椭圆形的棚屋遗迹。",
+        "geography": {
+          "authority_id": "supplement:auth:hm-public:south-west-bay-historic-sealing-landscape",
+          "countries": [
+            "HM"
+          ],
+          "note": "Approximate representative point for the published historic shoreline landscape. It does not identify individual ruins, artifacts or burial locations.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Figure 1 marks South West Bay separately from other places documented in the historical survey.",
+            "id": "auth:hm-public:south-west-bay-historic-sealing-landscape:source-1",
+            "license": null,
+            "publisher": "Angela McGowan, Royal Society of Tasmania",
+            "revision": "Papers and Proceedings of the Royal Society of Tasmania 133(2), 2000, p. 62, figure 1. Original SHA-256 9dea417ae46da0cffc3fba8957f989eaa50a2300502eedbeacce2440fe954ac2.",
+            "title": "On their own — geographic distribution of Heard Island sealing sites",
+            "uri": "https://eprints.utas.edu.au/13601/4/2000_McGowan_On_rst.pdf#page=2"
+          }
+        },
+        "id": "auth:hm-public:south-west-bay-historic-sealing-landscape",
+        "location_precision": null,
+        "names": [
+          "赫德岛西南湾历史捕海豹遗址景观",
+          "South West Bay Beach Historic Sealing Shore"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          73.385,
+          -53.055
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Figure 1 marks South West Bay separately from other places documented in the historical survey.",
+            "id": "auth:hm-public:south-west-bay-historic-sealing-landscape:source-1",
+            "license": null,
+            "publisher": "Angela McGowan, Royal Society of Tasmania",
+            "revision": "Papers and Proceedings of the Royal Society of Tasmania 133(2), 2000, p. 62, figure 1. Original SHA-256 9dea417ae46da0cffc3fba8957f989eaa50a2300502eedbeacce2440fe954ac2.",
+            "title": "On their own — geographic distribution of Heard Island sealing sites",
+            "uri": "https://eprints.utas.edu.au/13601/4/2000_McGowan_On_rst.pdf#page=2"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The report distinguishes circular and elliptical hut forms documented on the shore.",
+            "id": "auth:hm-public:south-west-bay-historic-sealing-landscape:source-2",
+            "license": null,
+            "publisher": "Angela McGowan, Royal Society of Tasmania",
+            "revision": "Papers and Proceedings of the Royal Society of Tasmania 133(2), 2000, p. 66. Original SHA-256 9dea417ae46da0cffc3fba8957f989eaa50a2300502eedbeacce2440fe954ac2.",
+            "title": "On their own — South West Bay hut remains",
+            "uri": "https://eprints.utas.edu.au/13601/4/2000_McGowan_On_rst.pdf#page=6"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official grid and coastline locate the named South West Bay shore on Heard Island.",
+            "id": "auth:hm-public:south-west-bay-historic-sealing-landscape:source-3",
+            "license": null,
+            "publisher": "Australian Antarctic Division, Australian Antarctic Data Centre",
+            "revision": "Published map 13099, WGS84 UTM Zone 43 with degree grid. Original SHA-256 9068fb788e84db97cc862d3f9f33f735361caee6b9d49a20563b2c9f855b7242.",
+            "title": "Heard Island official geographic reference map 13099",
+            "uri": "https://www.antarctica.gov.au/site/assets/files/47619/map13099-a4heard_and_mcd.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The local government geospatial view cross-checks the representative point against the published coastline.",
+            "id": "auth:hm-public:south-west-bay-historic-sealing-landscape:source-4",
+            "license": "CC BY 4.0",
+            "publisher": "Australian Antarctic Division, Australian Antarctic Data Centre",
+            "revision": "AAD WMS 1.1.1, EPSG:4326; map bounds 73.360,-53.085,73.410,-53.035; land reference only. Original SHA-256 9d98b59070416615b9ed7a6807095ee2db4f6a993896aae208d2ea0e2232194b.",
+            "title": "HIMI coastal polygon service, South West Bay view",
+            "uri": "https://data.aad.gov.au/geoserver/Mapping/wms?service=WMS&version=1.1.1&request=GetMap&layers=Mapping%3Ahimi_coastline_py&styles=&srs=EPSG%3A4326&bbox=73.360%2C-53.085%2C73.410%2C-53.035&width=600&height=900&format=image%2Fpng&transparent=true"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The institutional catalogue documents the coastline mapping and its open-data attribution.",
+            "id": "auth:hm-public:south-west-bay-historic-sealing-landscape:source-5",
+            "license": "CC BY 4.0",
+            "publisher": "U. Harris, Australian Antarctic Data Centre",
+            "revision": "Published data version 1, metadata revised 2018-08-15. Original SHA-256 5ecf9f8b0312919cac9a6dbc763c82137e0af360ddc789914e72135f37bcab09.",
+            "title": "Heard Island digitising 2009, version 1",
+            "uri": "https://data.aad.gov.au/metadata/records/Heard_Island_digitising_2009"
+          }
+        ],
+        "source_uri": "https://eprints.utas.edu.au/13601/4/2000_McGowan_On_rst.pdf#page=2",
+        "title": "South West Bay Historic Sealing Landscape, Heard Island",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "hm-1999-mcgowan-published.pdf",
+          "sha256": "9dea417ae46da0cffc3fba8957f989eaa50a2300502eedbeacce2440fe954ac2",
+          "uri": "https://eprints.utas.edu.au/13601/4/2000_McGowan_On_rst.pdf#page=2"
+        },
+        {
+          "filename": "hm-1999-mcgowan-published.pdf",
+          "sha256": "9dea417ae46da0cffc3fba8957f989eaa50a2300502eedbeacce2440fe954ac2",
+          "uri": "https://eprints.utas.edu.au/13601/4/2000_McGowan_On_rst.pdf#page=6"
+        },
+        {
+          "filename": "hm-official-heard-island-coast-map13099.pdf",
+          "sha256": "9068fb788e84db97cc862d3f9f33f735361caee6b9d49a20563b2c9f855b7242",
+          "uri": "https://www.antarctica.gov.au/site/assets/files/47619/map13099-a4heard_and_mcd.pdf#page=1"
+        },
+        {
+          "filename": "hm-aad-mapping-himi-west-coastline-open.png",
+          "sha256": "9d98b59070416615b9ed7a6807095ee2db4f6a993896aae208d2ea0e2232194b",
+          "uri": "https://data.aad.gov.au/geoserver/Mapping/wms?service=WMS&version=1.1.1&request=GetMap&layers=Mapping%3Ahimi_coastline_py&styles=&srs=EPSG%3A4326&bbox=73.360%2C-53.085%2C73.410%2C-53.035&width=600&height=900&format=image%2Fpng&transparent=true"
+        },
+        {
+          "filename": "hm-mapping-coastline-digitization-license.html",
+          "sha256": "5ecf9f8b0312919cac9a6dbc763c82137e0af360ddc789914e72135f37bcab09",
+          "uri": "https://data.aad.gov.au/metadata/records/Heard_Island_digitising_2009"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "赫德岛历史湾岸与几内亚比绍博拉马教堂"
+}
