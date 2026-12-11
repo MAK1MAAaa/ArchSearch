@@ -2149,6 +2149,54 @@ SEYCHELLES_CENTRAL_AND_EASTERN_AFRICAN_HISTORICAL_SITES = NamedPlaceCohort(
     "e747f47ee8eb45dcfd433b19b757f98734664ff45042fe79df005b37ce72cec2",
 )
 
+CHINA_SOUTHWEST_AND_GANSU_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "china-southwest-and-gansu-registered-heritage-v1",
+    "global-v26",
+    "china_southwest_and_gansu_registered_heritage",
+    "a94bb4c8546251506504b4df873874625c8db4ce17748f72a8424a512201cb08",
+    "a71371c8ca465ea303751d16522283423c3997d861750178e87d4aaa45635ca2",
+)
+
+PACIFIC_AND_INDIAN_OCEAN_PUBLIC_HISTORIC_LOCALITIES = NamedPlaceCohort(
+    "pacific-and-indian-ocean-public-historic-localities-v1",
+    "global-v26",
+    "pacific_and_indian_ocean_public_historic_localities",
+    "ca448eaa6cdc0ecc324c8bdc3f3281c94de9d987a494ce4780386a715cc5baa7",
+    "3fd5067911af3f0d4dd36be7a2d9710cb8f3f78a2116b77e2a927468493994eb",
+)
+
+EASTERN_MEDITERRANEAN_AND_ASIAN_HERITAGE = NamedPlaceCohort(
+    "eastern-mediterranean-and-asian-heritage-v1",
+    "global-v26",
+    "eastern_mediterranean_and_asian_heritage",
+    "9bdada04b7fb7066e8701fdd5af42d734b4f805c5de5edd76803949adb795b6c",
+    "bd52b8e82e9ed0e4c11b3835282be45a57579935fedaa3708af93c495bfc4994",
+)
+
+WEST_AND_CENTRAL_AFRICA_LOW_COVERAGE_HISTORICAL_PLACES = NamedPlaceCohort(
+    "west-and-central-africa-low-coverage-historical-places-v1",
+    "global-v26",
+    "west_and_central_africa_low_coverage_historical_places",
+    "1959b808017ce42605ccb1760b25b5e1a2695d5bf62ebcc17810fb840bc003b7",
+    "164e0ee115aa8f836b6b0b76a6446b6700755d0ab9727d018dda1227f964f719",
+)
+
+SOUTH_SUDAN_PUBLIC_HISTORICAL_PLACES = NamedPlaceCohort(
+    "south-sudan-public-historical-places-v1",
+    "global-v26",
+    "south_sudan_public_historical_places",
+    "e192634c31208a0fa1b418837c0e0ca285855ed8847fa6890dd7be6872d866f3",
+    "074b4d13021ef3c4f3290954af8e8c0a1592b077f9832bad5be7ab7f20bc1aeb",
+)
+
+TAIWAN_REGISTERED_PUBLIC_HERITAGE_SECOND_EXTENSION = NamedPlaceCohort(
+    "taiwan-registered-public-heritage-second-extension-v1",
+    "global-v26",
+    "taiwan_registered_public_heritage_second_extension",
+    "5558d324e9f68fb0cdd4555e5ec4d8f20d34edb43307e2f15342d3e8dbeff769",
+    "abf7537c15ccf1fb59c6da709c4ff5d119f4e433f91232e948d33caac100ec43",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2377,6 +2425,12 @@ POINT_COHORTS = (
     BOTSWANA_FRANCISTOWN_PUBLIC_HISTORICAL_SITES,
     LOW_COVERAGE_AMERICAN_AND_PACIFIC_LANDMARKS,
     SEYCHELLES_CENTRAL_AND_EASTERN_AFRICAN_HISTORICAL_SITES,
+    CHINA_SOUTHWEST_AND_GANSU_REGISTERED_HERITAGE,
+    PACIFIC_AND_INDIAN_OCEAN_PUBLIC_HISTORIC_LOCALITIES,
+    EASTERN_MEDITERRANEAN_AND_ASIAN_HERITAGE,
+    WEST_AND_CENTRAL_AFRICA_LOW_COVERAGE_HISTORICAL_PLACES,
+    SOUTH_SUDAN_PUBLIC_HISTORICAL_PLACES,
+    TAIWAN_REGISTERED_PUBLIC_HERITAGE_SECOND_EXTENSION,
 )
 
 

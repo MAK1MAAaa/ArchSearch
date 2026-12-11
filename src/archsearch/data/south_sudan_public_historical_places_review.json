@@ -1,0 +1,435 @@
+{
+  "base_count": 7866,
+  "base_ids_sha256": "594128e1c1a44f921c7e9db9656952c9874aa19d2f94292d2b6d5e0b00894f8d",
+  "base_sites_sha256": "ab610f6c1c7c6f47c54201ffaf8d19fbcb365a756f8a8d5d41f49a3f31bba651",
+  "cohort_version": "south-sudan-public-historical-places-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取朱巴国家体育场公开地图中的球场中心，经纬四舍五入至四位小数。1962年对应原体育场，2024年对应改造后重启。",
+        "point": [
+          31.6159,
+          4.843
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/218584320/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Juba's archival photograph and map project names the stadium constructed in 1962 and FIFA identifies the renovated venue and its reopening in 2024. The official municipal visit register identifies the same property. Reconstructed the public pitch geometry for way 218584320 v2 and verified the rounded point is inside the outline.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "代表点取朱巴国家体育场公开地图中的球场中心，经纬四舍五入至四位小数。1962年对应原体育场，2024年对应改造后重启。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Juba in the Making public history project",
+          "Fédération Internationale de Football Association",
+          "Juba City Council",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The stadium was built in 1962 and its reconstructed venue reopened in 2024. The site is associated with football, wrestling and other public events in Juba.",
+        "description_zh": "朱巴国家体育场建于1962年，重修后的场馆于2024年重新开放。场址长期承办朱巴的足球、摔跤和公共活动。",
+        "details": "朱巴国家体育场建于1962年，重修后的场馆于2024年重新开放。场址长期承办朱巴的足球、摔跤和公共活动。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:historic-juba-national-stadium",
+          "countries": [
+            "SS"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents construction in 1962 and photographs the stadium before and after its renovation.",
+            "id": "auth:ss-public:historic-juba-national-stadium:ss-juba-stadium-local-history.html",
+            "license": null,
+            "publisher": "Juba in the Making public history project",
+            "revision": "Retrieved public source. Original SHA-256 4baa473fbef796045249842d04d6105db924f535668e980e1ef64f50ba0d1204.",
+            "title": "Juba National Stadium through sports and civic history",
+            "uri": "https://jubainthemaking.com/juba-stadium/"
+          }
+        },
+        "id": "auth:ss-public:historic-juba-national-stadium",
+        "location_precision": null,
+        "names": [
+          "Juba National Stadium Historic Site",
+          "朱巴国家体育场历史场址",
+          "Juba National Stadium",
+          "Juba Stadium",
+          "Stade de Djouba"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          31.6159,
+          4.843
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents construction in 1962 and photographs the stadium before and after its renovation.",
+            "id": "auth:ss-public:historic-juba-national-stadium:ss-juba-stadium-local-history.html",
+            "license": null,
+            "publisher": "Juba in the Making public history project",
+            "revision": "Retrieved public source. Original SHA-256 4baa473fbef796045249842d04d6105db924f535668e980e1ef64f50ba0d1204.",
+            "title": "Juba National Stadium through sports and civic history",
+            "uri": "https://jubainthemaking.com/juba-stadium/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Records the reopening of the renovated stadium in June 2024 and its use for a World Cup qualification match.",
+            "id": "auth:ss-public:historic-juba-national-stadium:ss-juba-stadium-fifa.html",
+            "license": null,
+            "publisher": "Fédération Internationale de Football Association",
+            "revision": "FIFA public report, 11 June 2024. Original SHA-256 99040cbd4a4161ccde3b5d59f4dc71bc95cdb5b081c740af4c53ee66f60a9333.",
+            "title": "FIFA inauguration report: the renovated Juba National Stadium",
+            "uri": "https://inside.fifa.com/organisation/president/news/fifa-president-and-president-of-south-sudan-inaugurate-revamped-juba"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies Juba Stadium as a city landmark and records its reopening in 2024.",
+            "id": "auth:ss-public:historic-juba-national-stadium:ss-juba-stadium-council.html",
+            "license": null,
+            "publisher": "Juba City Council",
+            "revision": "Retrieved public source. Original SHA-256 caee3c6507030982c9cfb6b0759c6f41ea88c2b8f710465b68033e9994fc8c75.",
+            "title": "Juba landmarks: the national stadium",
+            "uri": "https://jcc.gov.ss/en/about-juba/visit"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This public playing-field outline is inside the dated stadium complex.",
+            "id": "auth:ss-public:historic-juba-national-stadium:ss-juba-stadium-pitch-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 218584320 v2 and its retrieved corner nodes. Original SHA-256 048b083ecf59be8b1e7f67190519578a30ffadbcf4cfd8a85ef950c38aea613e.",
+            "title": "Public map footprint of the Juba Stadium playing field",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/218584320/full.json"
+          }
+        ],
+        "source_uri": "https://jubainthemaking.com/juba-stadium/",
+        "title": "Juba National Stadium Historic Site",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-juba-stadium-local-history.html",
+          "sha256": "4baa473fbef796045249842d04d6105db924f535668e980e1ef64f50ba0d1204",
+          "uri": "https://jubainthemaking.com/juba-stadium/"
+        },
+        {
+          "filename": "ss-juba-stadium-fifa.html",
+          "sha256": "99040cbd4a4161ccde3b5d59f4dc71bc95cdb5b081c740af4c53ee66f60a9333",
+          "uri": "https://inside.fifa.com/organisation/president/news/fifa-president-and-president-of-south-sudan-inaugurate-revamped-juba"
+        },
+        {
+          "filename": "ss-juba-stadium-council.html",
+          "sha256": "caee3c6507030982c9cfb6b0759c6f41ea88c2b8f710465b68033e9994fc8c75",
+          "uri": "https://jcc.gov.ss/en/about-juba/visit"
+        },
+        {
+          "filename": "ss-juba-stadium-pitch-osm.json",
+          "sha256": "048b083ecf59be8b1e7f67190519578a30ffadbcf4cfd8a85ef950c38aea613e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/218584320/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点采用交通部在2024年实测的孔约孔约市场公共道路位置，坐标四舍五入至四位小数。档案地图记录的是市场范围，摊位和建筑年代没有单独核定。",
+        "point": [
+          31.6108,
+          4.8331
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://mofp.gov.ss/wp-content/uploads/2024/12/2051240817-ESIA-Report-MOT-V3-clean.pdf#page=96",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The historical map catalogue associates the earlier market area with Konyo Konyo, and the Juba City Council names the same public market and Bur Lo Tome. Transport ministry PDF page 96 identifies the site description and survey location ANL-10. Converted its decimal minutes to [31.6108, 4.8331], the public road representative location.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "代表点采用交通部在2024年实测的孔约孔约市场公共道路位置，坐标四舍五入至四位小数。档案地图记录的是市场范围，摊位和建筑年代没有单独核定。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Brendan Tuttle / Juba in the Making",
+          "Juba City Council",
+          "Ministry of Transport, Republic of South Sudan"
+        ],
+        "description": "The public market area is shown in historical maps of Juba. Juba City Council identifies today’s market by the names Konyo Konyo and Bur Lo Tome.",
+        "description_zh": "朱巴历史地图已标出这片市集区域。朱巴市政会记载现今市集称作孔约孔约，当地巴里语旧称为布尔洛托梅。",
+        "details": "朱巴历史地图已标出这片市集区域。朱巴市政会记载现今市集称作孔约孔约，当地巴里语旧称为布尔洛托梅。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:historic-konyo-konyo-market-juba",
+          "countries": [
+            "SS"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Figure 5 identifies the historical market mapped near today’s Konyo Konyo Market.",
+            "id": "auth:ss-public:historic-konyo-konyo-market-juba:ss-juba-era-maps.html",
+            "license": null,
+            "publisher": "Brendan Tuttle / Juba in the Making",
+            "revision": "Historical maps essay, Figure 5. Original SHA-256 233c9de71ad70ba56390965819bab644754d1f9da895202249f600914e740aa9.",
+            "title": "Juba in Maps, 1938–1949",
+            "uri": "https://jubainthemaking.com/juba-in-maps-1938-1949/"
+          }
+        },
+        "id": "auth:ss-public:historic-konyo-konyo-market-juba",
+        "location_precision": null,
+        "names": [
+          "Historic Konyo Konyo Market, Juba",
+          "朱巴孔约孔约历史市场",
+          "Konyo-Konyo Market",
+          "Konyo Konyo open-air market",
+          "Bur Lo Tome"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          31.6108,
+          4.8331
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Figure 5 identifies the historical market mapped near today’s Konyo Konyo Market.",
+            "id": "auth:ss-public:historic-konyo-konyo-market-juba:ss-juba-era-maps.html",
+            "license": null,
+            "publisher": "Brendan Tuttle / Juba in the Making",
+            "revision": "Historical maps essay, Figure 5. Original SHA-256 233c9de71ad70ba56390965819bab644754d1f9da895202249f600914e740aa9.",
+            "title": "Juba in Maps, 1938–1949",
+            "uri": "https://jubainthemaking.com/juba-in-maps-1938-1949/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Lists Konyo Konyo as Juba’s principal open-air market and records the historic Bari name Bur Lo Tome.",
+            "id": "auth:ss-public:historic-konyo-konyo-market-juba:ss-juba-market-council.html",
+            "license": null,
+            "publisher": "Juba City Council",
+            "revision": "Retrieved public source. Original SHA-256 75e44451a186f0ff9b82fe43c299a61baa9840ce78cf779fd0091d223811000b.",
+            "title": "Markets and trade in Juba",
+            "uri": "https://jcc.gov.ss/en/about-juba/economy"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "August 2024 field survey: market approach ANL-10, 4°49.983′ N and 31°36.646′ E.",
+            "id": "auth:ss-public:historic-konyo-konyo-market-juba:ss-juba-market-gov-esia.pdf",
+            "license": null,
+            "publisher": "Ministry of Transport, Republic of South Sudan",
+            "revision": "November 2024 ESIA, physical PDF page 96, Table 4-6. Original SHA-256 b06271a3afa54f84993fc0ffff6bfef9137cf86314525c6a664559a59cf77a64.",
+            "title": "MOT environmental report: Konyo Konyo Market approach",
+            "uri": "https://mofp.gov.ss/wp-content/uploads/2024/12/2051240817-ESIA-Report-MOT-V3-clean.pdf#page=96"
+          }
+        ],
+        "source_uri": "https://jubainthemaking.com/juba-in-maps-1938-1949/",
+        "title": "Historic Konyo Konyo Market, Juba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-juba-era-maps.html",
+          "sha256": "233c9de71ad70ba56390965819bab644754d1f9da895202249f600914e740aa9",
+          "uri": "https://jubainthemaking.com/juba-in-maps-1938-1949/"
+        },
+        {
+          "filename": "ss-juba-market-council.html",
+          "sha256": "75e44451a186f0ff9b82fe43c299a61baa9840ce78cf779fd0091d223811000b",
+          "uri": "https://jcc.gov.ss/en/about-juba/economy"
+        },
+        {
+          "filename": "ss-juba-market-gov-esia.pdf",
+          "sha256": "b06271a3afa54f84993fc0ffff6bfef9137cf86314525c6a664559a59cf77a64",
+          "uri": "https://mofp.gov.ss/wp-content/uploads/2024/12/2051240817-ESIA-Report-MOT-V3-clean.pdf#page=96"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取已公开的恩扎拉镇聚落标记，经纬四舍五入至三位小数。记录范围为承载近现代工业发展的城镇，单独厂房坐标及开放情况未使用。",
+        "point": [
+          28.247,
+          4.641
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/241889949/7.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The CODESRIA research source on page 64 documents the 1946 Nzara agro-industrial scheme; the contemporary UNIDO report confirms its regional cotton industry. The research forum and named node 241889949 v7 independently identify the settlement scale, matching the rounded point. The geographic scope is the historical town.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "代表点取已公开的恩扎拉镇聚落标记，经纬四舍五入至三位小数。记录范围为承载近现代工业发展的城镇，单独厂房坐标及开放情况未使用。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Abraham Matoc Dhal / University of Khartoum, public copy by CODESRIA",
+          "United Nations Industrial Development Organization",
+          "Conflict Sensitivity Resource Facility – South Sudan",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Nzara is associated with a post-war agro-industrial scheme that established cotton processing in Western Equatoria. Contemporary UNIDO reporting describes the town’s historical industrial role.",
+        "description_zh": "恩扎拉是西赤道州一处与战后棉纺工业有关的城镇。联合国工业发展组织的历史报告记载了当地的轧棉、纺纱和织布产业。",
+        "details": "恩扎拉是西赤道州一处与战后棉纺工业有关的城镇。联合国工业发展组织的历史报告记载了当地的轧棉、纺纱和织布产业。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:historic-nzara-industrial-town",
+          "countries": [
+            "SS"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the Nzara agro-industrial complex among the earliest colonial-era industrial projects in the area; installation is recorded from 1946.",
+            "id": "auth:ss-public:historic-nzara-industrial-town:ss-nzara-codesria.pdf",
+            "license": null,
+            "publisher": "Abraham Matoc Dhal / University of Khartoum, public copy by CODESRIA",
+            "revision": "1997 thesis, physical PDF page 64. Original SHA-256 4d78562d4d928676928cc717a9ac48d678eb240e62abec7bf30925117000b671.",
+            "title": "The colonial economy and the underdevelopment of the southern Sudan, 1899–1989",
+            "uri": "https://publication.codesria.org/index.php/pub/catalog/download/1508/3175/8576?inline=1#page=64"
+          }
+        },
+        "id": "auth:ss-public:historic-nzara-industrial-town",
+        "location_precision": null,
+        "names": [
+          "Historic Nzara Industrial Town, Western Equatoria",
+          "西赤道州恩扎拉历史工业城镇",
+          "Nzara",
+          "Nzara historic town"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.247,
+          4.641
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the Nzara agro-industrial complex among the earliest colonial-era industrial projects in the area; installation is recorded from 1946.",
+            "id": "auth:ss-public:historic-nzara-industrial-town:ss-nzara-codesria.pdf",
+            "license": null,
+            "publisher": "Abraham Matoc Dhal / University of Khartoum, public copy by CODESRIA",
+            "revision": "1997 thesis, physical PDF page 64. Original SHA-256 4d78562d4d928676928cc717a9ac48d678eb240e62abec7bf30925117000b671.",
+            "title": "The colonial economy and the underdevelopment of the southern Sudan, 1899–1989",
+            "uri": "https://publication.codesria.org/index.php/pub/catalog/download/1508/3175/8576?inline=1#page=64"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes the cotton-processing works at Nzara, including ginning, spinning and weaving.",
+            "id": "auth:ss-public:historic-nzara-industrial-town:ss-nzara-unido.pdf",
+            "license": null,
+            "publisher": "United Nations Industrial Development Organization",
+            "revision": "UNIDO archival report 08826, physical PDF page 76. Original SHA-256 90e2bcc05750df54f4b34f9290da015b7008d765de740980aa58031c3ad80969.",
+            "title": "Industrial Mission to the Southern Sudan, terminal report",
+            "uri": "https://downloads.unido.org/ot/46/90/4690852/00001-10000_08826.pdf#page=76"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies Nzara town in Nzara Centre Payam and describes the post-war Zande Scheme industrial history in the area.",
+            "id": "auth:ss-public:historic-nzara-industrial-town:ss-nzara-context.html",
+            "license": null,
+            "publisher": "Conflict Sensitivity Resource Facility – South Sudan",
+            "revision": "Retrieved public source. Original SHA-256 335b85d5353cbb60543408d9980b5a9c8a74531eaeaf643eeb415f5ae066b51c.",
+            "title": "Nzara county history and town geography",
+            "uri": "https://archive.csrf-southsudan.org/county_profile/nzara/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map node for the named landmark or access point.",
+            "id": "auth:ss-public:historic-nzara-industrial-town:ss-nzara-town-osm-v7.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 241889949 v7. Original SHA-256 a7f7d88332bc5ad942de8332b28743266dbac287d3a69987087fe964fcb3f4af.",
+            "title": "Public settlement map reference for Nzara",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/241889949/7.json"
+          }
+        ],
+        "source_uri": "https://publication.codesria.org/index.php/pub/catalog/download/1508/3175/8576?inline=1#page=64",
+        "title": "Historic Nzara Industrial Town, Western Equatoria",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-nzara-codesria.pdf",
+          "sha256": "4d78562d4d928676928cc717a9ac48d678eb240e62abec7bf30925117000b671",
+          "uri": "https://publication.codesria.org/index.php/pub/catalog/download/1508/3175/8576?inline=1#page=64"
+        },
+        {
+          "filename": "ss-nzara-unido.pdf",
+          "sha256": "90e2bcc05750df54f4b34f9290da015b7008d765de740980aa58031c3ad80969",
+          "uri": "https://downloads.unido.org/ot/46/90/4690852/00001-10000_08826.pdf#page=76"
+        },
+        {
+          "filename": "ss-nzara-context.html",
+          "sha256": "335b85d5353cbb60543408d9980b5a9c8a74531eaeaf643eeb415f5ae066b51c",
+          "uri": "https://archive.csrf-southsudan.org/county_profile/nzara/"
+        },
+        {
+          "filename": "ss-nzara-town-osm-v7.json",
+          "sha256": "a7f7d88332bc5ad942de8332b28743266dbac287d3a69987087fe964fcb3f4af",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/241889949/7.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "南苏丹具名历史地点"
+}

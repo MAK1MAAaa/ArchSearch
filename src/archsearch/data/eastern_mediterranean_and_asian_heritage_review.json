@@ -1,0 +1,1550 @@
+{
+  "base_count": 7846,
+  "base_ids_sha256": "b442b929ce2db2f956bce8b2b11c7c1c77df008533bd1514b68cb8ea838ac50f",
+  "base_sites_sha256": "e1ae2917b2dad0f7d704e1d1072d8db12a71862fdaa6a046658391ed3e1b193f",
+  "cohort_version": "eastern-mediterranean-and-asian-heritage-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative marker for the public archaeological park. Converted from EPSG:2039 easting and northing to WGS 84 with PROJ 9 / EPSG:9676 and rounded to five decimal places.",
+        "point": [
+          35.50025,
+          32.50058
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://en.parks.org.il/map/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The park describes the mound and lower Roman remains, including the theatre. The authority’s detailed Beit-shean.pdf park guide directly corroborates the Scythopolis name and colonnaded Palladius Street. The park is distinct from the other ancient tells and Tell Balata in the frozen corpus. Independently compared the original evidence and hashes, reproduced the longitude/latitude pair and checked the 7,602-record frozen corpus and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative marker for the public archaeological park. Converted from EPSG:2039 easting and northing to WGS 84 with PROJ 9 / EPSG:9676 and rounded to five decimal places.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Israel Nature and Parks Authority",
+          "IOGP EPSG Geodetic Parameter Dataset"
+        ],
+        "description": "The park contains the ancient mound of Bet She’an and the remains of Roman Scythopolis, including its theatre and colonnaded street.",
+        "description_zh": "贝特谢安考古公园包含古城土丘及下方罗马时期斯基托波利斯城的遗存，其中有剧场和柱廊街道。",
+        "details": "贝特谢安考古公园包含古城土丘及下方罗马时期斯基托波利斯城的遗存，其中有剧场和柱廊街道。",
+        "geography": {
+          "authority_id": "supplement:auth:il-public:bet-shean-scythopolis-archaeological-park",
+          "countries": [
+            "IL"
+          ],
+          "note": "Representative marker for the public archaeological park. Converted from EPSG:2039 easting and northing to WGS 84 with PROJ 9 / EPSG:9676 and rounded to five decimal places.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The park guide distinguishes the ancient mound from the Roman city and lists the theatre and colonnaded streets.",
+            "id": "auth:il-public:bet-shean-scythopolis-archaeological-park:source-1",
+            "license": null,
+            "publisher": "Israel Nature and Parks Authority",
+            "revision": "Published park guide. Original SHA-256 ea71cc1cb96bea2900306c706c759b4cdb4a34ae32a3ba15b5afd1d62880015b.",
+            "title": "Bet She’an National Park",
+            "uri": "https://en.parks.org.il/reserve-park/bet-shean-national-park/"
+          }
+        },
+        "id": "auth:il-public:bet-shean-scythopolis-archaeological-park",
+        "location_precision": null,
+        "names": [
+          "Scythopolis",
+          "Beit She'an Archaeological Park",
+          "贝特谢安考古公园"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          35.50025,
+          32.50058
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The park guide distinguishes the ancient mound from the Roman city and lists the theatre and colonnaded streets.",
+            "id": "auth:il-public:bet-shean-scythopolis-archaeological-park:source-1",
+            "license": null,
+            "publisher": "Israel Nature and Parks Authority",
+            "revision": "Published park guide. Original SHA-256 ea71cc1cb96bea2900306c706c759b4cdb4a34ae32a3ba15b5afd1d62880015b.",
+            "title": "Bet She’an National Park",
+            "uri": "https://en.parks.org.il/reserve-park/bet-shean-national-park/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named park marker. Published easting 247256, northing 711868, in metres.",
+            "id": "auth:il-public:bet-shean-scythopolis-archaeological-park:source-2",
+            "license": null,
+            "publisher": "Israel Nature and Parks Authority",
+            "revision": "Official map snapshot. The website passes the fields to GovMap as x and y. Original SHA-256 e795c54cc0da438bdf5a968bb4d03a61443b2e446c267bfa0b33df4dd6594349.",
+            "title": "National Parks and Nature Reserves map",
+            "uri": "https://en.parks.org.il/map/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "EPSG:2039 uses easting and northing in metres.",
+            "id": "auth:il-public:bet-shean-scythopolis-archaeological-park:source-3",
+            "license": null,
+            "publisher": "IOGP EPSG Geodetic Parameter Dataset",
+            "revision": "EPSG geodetic registry, CRS 2039. Original SHA-256 4d972c30d7c26d376ad6bf1c903320f4f817e93794704e97c0968ddd0412ca1e.",
+            "title": "Israel 1993 / Israeli TM Grid",
+            "uri": "https://epsg.org/crs_2039/Israel-1993-Israeli-TM-Grid.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "EPSG transformation 9676 provides the documented reference frame conversion.",
+            "id": "auth:il-public:bet-shean-scythopolis-archaeological-park:source-4",
+            "license": null,
+            "publisher": "IOGP EPSG Geodetic Parameter Dataset",
+            "revision": "EPSG geodetic registry, coordinate operation 9676. Original SHA-256 c73eec1e69018fb9b46aee28d4fc2464045e34a8d5e497c5b4d1a3b9c938e654.",
+            "title": "Israel 1993 to WGS 84 (2)",
+            "uri": "https://epsg.org/transformation_9676/Israel-1993-to-WGS-84-2.html"
+          }
+        ],
+        "source_uri": "https://en.parks.org.il/reserve-park/bet-shean-national-park/",
+        "title": "Bet She’an National Park",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "il-bet-shean.html",
+          "sha256": "ea71cc1cb96bea2900306c706c759b4cdb4a34ae32a3ba15b5afd1d62880015b",
+          "uri": "https://en.parks.org.il/reserve-park/bet-shean-national-park/"
+        },
+        {
+          "filename": "il-inpa-map.html",
+          "sha256": "e795c54cc0da438bdf5a968bb4d03a61443b2e446c267bfa0b33df4dd6594349",
+          "uri": "https://en.parks.org.il/map/"
+        },
+        {
+          "filename": "il-epsg2039.html",
+          "sha256": "4d972c30d7c26d376ad6bf1c903320f4f817e93794704e97c0968ddd0412ca1e",
+          "uri": "https://epsg.org/crs_2039/Israel-1993-Israeli-TM-Grid.html"
+        },
+        {
+          "filename": "il-epsg9676.html",
+          "sha256": "c73eec1e69018fb9b46aee28d4fc2464045e34a8d5e497c5b4d1a3b9c938e654",
+          "uri": "https://epsg.org/transformation_9676/Israel-1993-to-WGS-84-2.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative marker for the public archaeological park. Converted from EPSG:2039 easting and northing to WGS 84 with PROJ 9 / EPSG:9676 and rounded to five decimal places.",
+        "point": [
+          35.54964,
+          32.76654
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://en.parks.org.il/map/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The park guide describes the hot springs and the Severus synagogue mosaic with zodiac and four seasons. The marker is specifically Hamat Tiberias. Independently compared the original evidence and hashes, reproduced the longitude/latitude pair and checked the 7,602-record frozen corpus and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative marker for the public archaeological park. Converted from EPSG:2039 easting and northing to WGS 84 with PROJ 9 / EPSG:9676 and rounded to five decimal places.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Israel Nature and Parks Authority",
+          "IOGP EPSG Geodetic Parameter Dataset"
+        ],
+        "description": "At Hamat Tiberias, the hot springs flank a heritage precinct with a synagogue mosaic depicting the zodiac and the seasons.",
+        "description_zh": "哈马特提比里亚的温泉旁保存有古代犹太会堂遗迹，马赛克地面表现了黄道十二宫和四季。",
+        "details": "哈马特提比里亚的温泉旁保存有古代犹太会堂遗迹，马赛克地面表现了黄道十二宫和四季。",
+        "geography": {
+          "authority_id": "supplement:auth:il-public:hamat-tiberias-ancient-synagogue-park",
+          "countries": [
+            "IL"
+          ],
+          "note": "Representative marker for the public archaeological park. Converted from EPSG:2039 easting and northing to WGS 84 with PROJ 9 / EPSG:9676 and rounded to five decimal places.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The park guide documents the synagogue floor, zodiac and hot springs.",
+            "id": "auth:il-public:hamat-tiberias-ancient-synagogue-park:source-1",
+            "license": null,
+            "publisher": "Israel Nature and Parks Authority",
+            "revision": "Published park guide. Original SHA-256 10f50f6875de778cdb5186bf6049c6928cae57bf07a83dfada8b3bea32c3e451.",
+            "title": "Hamat Tiberias National Park",
+            "uri": "https://en.parks.org.il/reserve-park/hamat-tiberias-national-park/"
+          }
+        },
+        "id": "auth:il-public:hamat-tiberias-ancient-synagogue-park",
+        "location_precision": null,
+        "names": [
+          "Hammat Tiberias Synagogue",
+          "哈马特提比里亚古会堂遗址公园"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          35.54964,
+          32.76654
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The park guide documents the synagogue floor, zodiac and hot springs.",
+            "id": "auth:il-public:hamat-tiberias-ancient-synagogue-park:source-1",
+            "license": null,
+            "publisher": "Israel Nature and Parks Authority",
+            "revision": "Published park guide. Original SHA-256 10f50f6875de778cdb5186bf6049c6928cae57bf07a83dfada8b3bea32c3e451.",
+            "title": "Hamat Tiberias National Park",
+            "uri": "https://en.parks.org.il/reserve-park/hamat-tiberias-national-park/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named park marker. Published easting 251801, northing 741376, in metres.",
+            "id": "auth:il-public:hamat-tiberias-ancient-synagogue-park:source-2",
+            "license": null,
+            "publisher": "Israel Nature and Parks Authority",
+            "revision": "Official map snapshot. The website passes the fields to GovMap as x and y. Original SHA-256 e795c54cc0da438bdf5a968bb4d03a61443b2e446c267bfa0b33df4dd6594349.",
+            "title": "National Parks and Nature Reserves map",
+            "uri": "https://en.parks.org.il/map/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "EPSG:2039 uses easting and northing in metres.",
+            "id": "auth:il-public:hamat-tiberias-ancient-synagogue-park:source-3",
+            "license": null,
+            "publisher": "IOGP EPSG Geodetic Parameter Dataset",
+            "revision": "EPSG geodetic registry, CRS 2039. Original SHA-256 4d972c30d7c26d376ad6bf1c903320f4f817e93794704e97c0968ddd0412ca1e.",
+            "title": "Israel 1993 / Israeli TM Grid",
+            "uri": "https://epsg.org/crs_2039/Israel-1993-Israeli-TM-Grid.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "EPSG transformation 9676 provides the documented reference frame conversion.",
+            "id": "auth:il-public:hamat-tiberias-ancient-synagogue-park:source-4",
+            "license": null,
+            "publisher": "IOGP EPSG Geodetic Parameter Dataset",
+            "revision": "EPSG geodetic registry, coordinate operation 9676. Original SHA-256 c73eec1e69018fb9b46aee28d4fc2464045e34a8d5e497c5b4d1a3b9c938e654.",
+            "title": "Israel 1993 to WGS 84 (2)",
+            "uri": "https://epsg.org/transformation_9676/Israel-1993-to-WGS-84-2.html"
+          }
+        ],
+        "source_uri": "https://en.parks.org.il/reserve-park/hamat-tiberias-national-park/",
+        "title": "Hamat Tiberias National Park",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "il-hamat.html",
+          "sha256": "10f50f6875de778cdb5186bf6049c6928cae57bf07a83dfada8b3bea32c3e451",
+          "uri": "https://en.parks.org.il/reserve-park/hamat-tiberias-national-park/"
+        },
+        {
+          "filename": "il-inpa-map.html",
+          "sha256": "e795c54cc0da438bdf5a968bb4d03a61443b2e446c267bfa0b33df4dd6594349",
+          "uri": "https://en.parks.org.il/map/"
+        },
+        {
+          "filename": "il-epsg2039.html",
+          "sha256": "4d972c30d7c26d376ad6bf1c903320f4f817e93794704e97c0968ddd0412ca1e",
+          "uri": "https://epsg.org/crs_2039/Israel-1993-Israeli-TM-Grid.html"
+        },
+        {
+          "filename": "il-epsg9676.html",
+          "sha256": "c73eec1e69018fb9b46aee28d4fc2464045e34a8d5e497c5b4d1a3b9c938e654",
+          "uri": "https://epsg.org/transformation_9676/Israel-1993-to-WGS-84-2.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative marker for the public archaeological park. Converted from EPSG:2039 easting and northing to WGS 84 with PROJ 9 / EPSG:9676 and rounded to five decimal places.",
+        "point": [
+          35.56492,
+          32.91235
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://en.parks.org.il/map/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The park guide describes a Galilean village with houses, surrounding streets and the basalt synagogue. The marker is explicitly named for Korazim, distinct from the Tel Hazor component. Independently compared the original evidence and hashes, reproduced the longitude/latitude pair and checked the 7,602-record frozen corpus and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative marker for the public archaeological park. Converted from EPSG:2039 easting and northing to WGS 84 with PROJ 9 / EPSG:9676 and rounded to five decimal places.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Israel Nature and Parks Authority",
+          "IOGP EPSG Geodetic Parameter Dataset"
+        ],
+        "description": "The site preserves streets, houses and the synagogue of a former Galilean village. Much of its standing masonry uses local basalt.",
+        "description_zh": "科拉津遗址保存了加利利旧村的街道、房屋和犹太会堂遗存，多处现存墙体使用当地玄武岩。",
+        "details": "科拉津遗址保存了加利利旧村的街道、房屋和犹太会堂遗存，多处现存墙体使用当地玄武岩。",
+        "geography": {
+          "authority_id": "supplement:auth:il-public:korazim-chorazin-archaeological-park",
+          "countries": [
+            "IL"
+          ],
+          "note": "Representative marker for the public archaeological park. Converted from EPSG:2039 easting and northing to WGS 84 with PROJ 9 / EPSG:9676 and rounded to five decimal places.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The park guide describes the former village and its basalt synagogue.",
+            "id": "auth:il-public:korazim-chorazin-archaeological-park:source-1",
+            "license": null,
+            "publisher": "Israel Nature and Parks Authority",
+            "revision": "Published park guide. Original SHA-256 49f6675b651c03692602462e451c284fe51dc05992c6d37bd45338df178adaed.",
+            "title": "Korazim National Park",
+            "uri": "https://en.parks.org.il/reserve-park/korazim-national-park/"
+          }
+        },
+        "id": "auth:il-public:korazim-chorazin-archaeological-park",
+        "location_precision": null,
+        "names": [
+          "Chorazin",
+          "Khorazin",
+          "科拉津考古公园"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          35.56492,
+          32.91235
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The park guide describes the former village and its basalt synagogue.",
+            "id": "auth:il-public:korazim-chorazin-archaeological-park:source-1",
+            "license": null,
+            "publisher": "Israel Nature and Parks Authority",
+            "revision": "Published park guide. Original SHA-256 49f6675b651c03692602462e451c284fe51dc05992c6d37bd45338df178adaed.",
+            "title": "Korazim National Park",
+            "uri": "https://en.parks.org.il/reserve-park/korazim-national-park/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named park marker. Published easting 253178, northing 757552, in metres.",
+            "id": "auth:il-public:korazim-chorazin-archaeological-park:source-2",
+            "license": null,
+            "publisher": "Israel Nature and Parks Authority",
+            "revision": "Official map snapshot. The website passes the fields to GovMap as x and y. Original SHA-256 e795c54cc0da438bdf5a968bb4d03a61443b2e446c267bfa0b33df4dd6594349.",
+            "title": "National Parks and Nature Reserves map",
+            "uri": "https://en.parks.org.il/map/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "EPSG:2039 uses easting and northing in metres.",
+            "id": "auth:il-public:korazim-chorazin-archaeological-park:source-3",
+            "license": null,
+            "publisher": "IOGP EPSG Geodetic Parameter Dataset",
+            "revision": "EPSG geodetic registry, CRS 2039. Original SHA-256 4d972c30d7c26d376ad6bf1c903320f4f817e93794704e97c0968ddd0412ca1e.",
+            "title": "Israel 1993 / Israeli TM Grid",
+            "uri": "https://epsg.org/crs_2039/Israel-1993-Israeli-TM-Grid.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "EPSG transformation 9676 provides the documented reference frame conversion.",
+            "id": "auth:il-public:korazim-chorazin-archaeological-park:source-4",
+            "license": null,
+            "publisher": "IOGP EPSG Geodetic Parameter Dataset",
+            "revision": "EPSG geodetic registry, coordinate operation 9676. Original SHA-256 c73eec1e69018fb9b46aee28d4fc2464045e34a8d5e497c5b4d1a3b9c938e654.",
+            "title": "Israel 1993 to WGS 84 (2)",
+            "uri": "https://epsg.org/transformation_9676/Israel-1993-to-WGS-84-2.html"
+          }
+        ],
+        "source_uri": "https://en.parks.org.il/reserve-park/korazim-national-park/",
+        "title": "Korazim National Park",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "il-korazim.html",
+          "sha256": "49f6675b651c03692602462e451c284fe51dc05992c6d37bd45338df178adaed",
+          "uri": "https://en.parks.org.il/reserve-park/korazim-national-park/"
+        },
+        {
+          "filename": "il-inpa-map.html",
+          "sha256": "e795c54cc0da438bdf5a968bb4d03a61443b2e446c267bfa0b33df4dd6594349",
+          "uri": "https://en.parks.org.il/map/"
+        },
+        {
+          "filename": "il-epsg2039.html",
+          "sha256": "4d972c30d7c26d376ad6bf1c903320f4f817e93794704e97c0968ddd0412ca1e",
+          "uri": "https://epsg.org/crs_2039/Israel-1993-Israeli-TM-Grid.html"
+        },
+        {
+          "filename": "il-epsg9676.html",
+          "sha256": "c73eec1e69018fb9b46aee28d4fc2464045e34a8d5e497c5b4d1a3b9c938e654",
+          "uri": "https://epsg.org/transformation_9676/Israel-1993-to-WGS-84-2.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative marker for the public archaeological park. Converted from EPSG:2039 easting and northing to WGS 84 with PROJ 9 / EPSG:9676 and rounded to five decimal places.",
+        "point": [
+          35.28431,
+          32.75056
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://en.parks.org.il/map/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The park authority identifies the Tzipori alias, Roman theatre and Byzantine mosaics. The converted marker corresponds to the identified park, distinct from listed Bet She’arim and Tel Megiddo. Independently compared the original evidence and hashes, reproduced the longitude/latitude pair and checked the 7,602-record frozen corpus and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative marker for the public archaeological park. Converted from EPSG:2039 easting and northing to WGS 84 with PROJ 9 / EPSG:9676 and rounded to five decimal places.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Israel Nature and Parks Authority",
+          "IOGP EPSG Geodetic Parameter Dataset"
+        ],
+        "description": "The park preserves an ancient Galilean town with a Roman theatre and Byzantine mosaic floors.",
+        "description_zh": "西佛里斯考古公园保存了加利利的一处古城，其中可见罗马剧场和拜占庭时期的马赛克地面。",
+        "details": "西佛里斯考古公园保存了加利利的一处古城，其中可见罗马剧场和拜占庭时期的马赛克地面。",
+        "geography": {
+          "authority_id": "supplement:auth:il-public:zippori-sepphoris-archaeological-park",
+          "countries": [
+            "IL"
+          ],
+          "note": "Representative marker for the public archaeological park. Converted from EPSG:2039 easting and northing to WGS 84 with PROJ 9 / EPSG:9676 and rounded to five decimal places.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The park guide identifies the Roman theatre and Byzantine mosaics of the historic town.",
+            "id": "auth:il-public:zippori-sepphoris-archaeological-park:source-1",
+            "license": null,
+            "publisher": "Israel Nature and Parks Authority",
+            "revision": "Published park guide. Original SHA-256 d28bf376d39f314ada910545deda30f6f380342badec9a42e1ade581cd91e421.",
+            "title": "Zippori National Park",
+            "uri": "https://en.parks.org.il/reserve-park/tzipori-national-park/"
+          }
+        },
+        "id": "auth:il-public:zippori-sepphoris-archaeological-park",
+        "location_precision": null,
+        "names": [
+          "Sepphoris",
+          "Tzipori",
+          "西佛里斯考古公园"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          35.28431,
+          32.75056
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The park guide identifies the Roman theatre and Byzantine mosaics of the historic town.",
+            "id": "auth:il-public:zippori-sepphoris-archaeological-park:source-1",
+            "license": null,
+            "publisher": "Israel Nature and Parks Authority",
+            "revision": "Published park guide. Original SHA-256 d28bf376d39f314ada910545deda30f6f380342badec9a42e1ade581cd91e421.",
+            "title": "Zippori National Park",
+            "uri": "https://en.parks.org.il/reserve-park/tzipori-national-park/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named park marker. Published easting 226941, northing 739554, in metres.",
+            "id": "auth:il-public:zippori-sepphoris-archaeological-park:source-2",
+            "license": null,
+            "publisher": "Israel Nature and Parks Authority",
+            "revision": "Official map snapshot. The website passes the fields to GovMap as x and y. Original SHA-256 e795c54cc0da438bdf5a968bb4d03a61443b2e446c267bfa0b33df4dd6594349.",
+            "title": "National Parks and Nature Reserves map",
+            "uri": "https://en.parks.org.il/map/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "EPSG:2039 uses easting and northing in metres.",
+            "id": "auth:il-public:zippori-sepphoris-archaeological-park:source-3",
+            "license": null,
+            "publisher": "IOGP EPSG Geodetic Parameter Dataset",
+            "revision": "EPSG geodetic registry, CRS 2039. Original SHA-256 4d972c30d7c26d376ad6bf1c903320f4f817e93794704e97c0968ddd0412ca1e.",
+            "title": "Israel 1993 / Israeli TM Grid",
+            "uri": "https://epsg.org/crs_2039/Israel-1993-Israeli-TM-Grid.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "EPSG transformation 9676 provides the documented reference frame conversion.",
+            "id": "auth:il-public:zippori-sepphoris-archaeological-park:source-4",
+            "license": null,
+            "publisher": "IOGP EPSG Geodetic Parameter Dataset",
+            "revision": "EPSG geodetic registry, coordinate operation 9676. Original SHA-256 c73eec1e69018fb9b46aee28d4fc2464045e34a8d5e497c5b4d1a3b9c938e654.",
+            "title": "Israel 1993 to WGS 84 (2)",
+            "uri": "https://epsg.org/transformation_9676/Israel-1993-to-WGS-84-2.html"
+          }
+        ],
+        "source_uri": "https://en.parks.org.il/reserve-park/tzipori-national-park/",
+        "title": "Zippori National Park",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "il-zippori.html",
+          "sha256": "d28bf376d39f314ada910545deda30f6f380342badec9a42e1ade581cd91e421",
+          "uri": "https://en.parks.org.il/reserve-park/tzipori-national-park/"
+        },
+        {
+          "filename": "il-inpa-map.html",
+          "sha256": "e795c54cc0da438bdf5a968bb4d03a61443b2e446c267bfa0b33df4dd6594349",
+          "uri": "https://en.parks.org.il/map/"
+        },
+        {
+          "filename": "il-epsg2039.html",
+          "sha256": "4d972c30d7c26d376ad6bf1c903320f4f817e93794704e97c0968ddd0412ca1e",
+          "uri": "https://epsg.org/crs_2039/Israel-1993-Israeli-TM-Grid.html"
+        },
+        {
+          "filename": "il-epsg9676.html",
+          "sha256": "c73eec1e69018fb9b46aee28d4fc2464045e34a8d5e497c5b4d1a3b9c938e654",
+          "uri": "https://epsg.org/transformation_9676/Israel-1993-to-WGS-84-2.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Published component-level marker for the tomb group.",
+        "point": [
+          125.825,
+          39.06861
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6964/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The tentative submission lists the botanical garden tomb group separately from Taesongsan Fort and identifies a group-level point. It is distinct from the registered serial property’s nearest component, Homam-ri Sasin. Independently compared the original evidence and hashes, reproduced the longitude/latitude pair and checked the 7,602-record frozen corpus and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Published component-level marker for the tomb group.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Permanent Delegation of DPR Korea to UNESCO"
+        ],
+        "description": "The tentative submission for the historic capital of Koguryo lists a cluster of tombs in the Central Botanical Garden as a separate component.",
+        "description_zh": "高句丽都城遗迹的预备名录把平壤中央植物园内的一组墓葬列为单独组成部分。",
+        "details": "高句丽都城遗迹的预备名录把平壤中央植物园内的一组墓葬列为单独组成部分。",
+        "geography": {
+          "authority_id": "supplement:auth:kp-public:pyongyang-central-botanical-garden-koguryo-tomb-cluster",
+          "countries": [
+            "KP"
+          ],
+          "note": "Published component-level marker for the tomb group.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The component table identifies the tomb cluster in the Central Botanical Garden with its own published coordinates.",
+            "id": "auth:kp-public:pyongyang-central-botanical-garden-koguryo-tomb-cluster:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of DPR Korea to UNESCO",
+            "revision": "Tentative-list submission dated 6 February 2026; component 3. Original SHA-256 f37ee967ae8ae72c4dc007dd9d58db133632ee777168cccdbcf21a1592f55d4e.",
+            "title": "Historic Relics of Koguryo's Capital City in Pyongyang",
+            "uri": "https://whc.unesco.org/en/tentativelists/6964/"
+          }
+        },
+        "id": "auth:kp-public:pyongyang-central-botanical-garden-koguryo-tomb-cluster",
+        "location_precision": null,
+        "names": [
+          "Koguryo Tomb Cluster in the Central Botanical Garden",
+          "平壤中央植物园高句丽墓群"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          125.825,
+          39.06861
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The component table identifies the tomb cluster in the Central Botanical Garden with its own published coordinates.",
+            "id": "auth:kp-public:pyongyang-central-botanical-garden-koguryo-tomb-cluster:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of DPR Korea to UNESCO",
+            "revision": "Tentative-list submission dated 6 February 2026; component 3. Original SHA-256 f37ee967ae8ae72c4dc007dd9d58db133632ee777168cccdbcf21a1592f55d4e.",
+            "title": "Historic Relics of Koguryo's Capital City in Pyongyang",
+            "uri": "https://whc.unesco.org/en/tentativelists/6964/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6964/",
+        "title": "Central Botanical Garden Koguryo Tomb Cluster, Pyongyang",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kp-koguryo-tentative.html",
+          "sha256": "f37ee967ae8ae72c4dc007dd9d58db133632ee777168cccdbcf21a1592f55d4e",
+          "uri": "https://whc.unesco.org/en/tentativelists/6964/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Separate named heritage landmark marker from the tentative submission. The damage assessment describes its status at the time of assessment.",
+        "point": [
+          34.46464,
+          31.50433
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6955/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The historic-centre tentative submission names the Great Omari Mosque as a monument with older basilica fabric and Mamluk and Ottoman rebuilding. Its labelled point is separate from the historic centre’s general marker and from Saint Porphyrius. UNESCO’s separate damage inventory names the mosque. Independently compared the original evidence and hashes, reproduced the longitude/latitude pair and checked the 7,602-record frozen corpus and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Separate named heritage landmark marker from the tentative submission. The damage assessment describes its status at the time of assessment.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Permanent Delegation of the State of Palestine to UNESCO",
+          "UNESCO"
+        ],
+        "description": "The building in Gaza's historic centre incorporates earlier basilica fabric and later Mamluk and Ottoman work. UNESCO subsequently recorded damage to the site.",
+        "description_zh": "加沙大奥马里清真寺包含早期巴西利卡式教堂的建筑遗存，以及马穆鲁克和奥斯曼时期的改建。联合国教科文组织的评估记录了这处遗产的受损情况。",
+        "details": "加沙大奥马里清真寺包含早期巴西利卡式教堂的建筑遗存，以及马穆鲁克和奥斯曼时期的改建。联合国教科文组织的评估记录了这处遗产的受损情况。",
+        "geography": {
+          "authority_id": "supplement:auth:ps-public:gaza-great-omari-mosque",
+          "countries": [
+            "PS"
+          ],
+          "note": "Separate named heritage landmark marker from the tentative submission. The damage assessment describes its status at the time of assessment.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The tentative nomination locates the named mosque and describes earlier basilica fabric and later rebuilding.",
+            "id": "auth:ps-public:gaza-great-omari-mosque:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the State of Palestine to UNESCO",
+            "revision": "Tentative-list submission dated 13 January 2026. Published individual DMS marker. Original SHA-256 3cdcf05070c31f625276eaab3b8325a4ac7e14cca247408aa1cae8d93871bd8d.",
+            "title": "The Historic Centre of Gaza, including Omari Mosque and Porphyrius Church",
+            "uri": "https://whc.unesco.org/en/tentativelists/6955/"
+          }
+        },
+        "id": "auth:ps-public:gaza-great-omari-mosque",
+        "location_precision": null,
+        "names": [
+          "Al-Omari Mosque",
+          "Great Mosque of Gaza",
+          "加沙大奥马里清真寺"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          34.46464,
+          31.50433
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The tentative nomination locates the named mosque and describes earlier basilica fabric and later rebuilding.",
+            "id": "auth:ps-public:gaza-great-omari-mosque:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the State of Palestine to UNESCO",
+            "revision": "Tentative-list submission dated 13 January 2026. Published individual DMS marker. Original SHA-256 3cdcf05070c31f625276eaab3b8325a4ac7e14cca247408aa1cae8d93871bd8d.",
+            "title": "The Historic Centre of Gaza, including Omari Mosque and Porphyrius Church",
+            "uri": "https://whc.unesco.org/en/tentativelists/6955/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "UNESCO includes the named landmark in its documented heritage damage assessment.",
+            "id": "auth:ps-public:gaza-great-omari-mosque:source-2",
+            "license": null,
+            "publisher": "UNESCO",
+            "revision": "UNESCO assessment page updated 25 March 2026. Original SHA-256 6774ab81d478ee15d564b730ae9a31563d33c55d37ae7082e826117c59aafae9.",
+            "title": "Impact on cultural heritage: Gaza assessment",
+            "uri": "https://www.unesco.org/en/gaza/assessment"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6955/",
+        "title": "Great Omari Mosque, Gaza",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ps-gaza-tentative.html",
+          "sha256": "3cdcf05070c31f625276eaab3b8325a4ac7e14cca247408aa1cae8d93871bd8d",
+          "uri": "https://whc.unesco.org/en/tentativelists/6955/"
+        },
+        {
+          "filename": "ps-gaza-damage.html",
+          "sha256": "6774ab81d478ee15d564b730ae9a31563d33c55d37ae7082e826117c59aafae9",
+          "uri": "https://www.unesco.org/en/gaza/assessment"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Separate named heritage landmark marker from the tentative submission. The damage assessment describes its status at the time of assessment.",
+        "point": [
+          34.46222,
+          31.50333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6955/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The tentative submission labels the historic church separately from the centre and from the Great Omari Mosque. UNESCO’s damage inventory identifies the Orthodox complex under a spelling variant. Independently compared the original evidence and hashes, reproduced the longitude/latitude pair and checked the 7,602-record frozen corpus and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Separate named heritage landmark marker from the tentative submission. The damage assessment describes its status at the time of assessment.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Permanent Delegation of the State of Palestine to UNESCO",
+          "UNESCO"
+        ],
+        "description": "The church complex dedicated to Saint Porphyrius is a historic Greek Orthodox site in Gaza's old centre. UNESCO's assessment includes the church complex.",
+        "description_zh": "圣波菲里乌斯东正教堂建筑群位于加沙老城，是一处历史悠久的希腊东正教遗产。联合国教科文组织的评估记录了这处建筑群的受损情况。",
+        "details": "圣波菲里乌斯东正教堂建筑群位于加沙老城，是一处历史悠久的希腊东正教遗产。联合国教科文组织的评估记录了这处建筑群的受损情况。",
+        "geography": {
+          "authority_id": "supplement:auth:ps-public:gaza-saint-porphyrius-church-complex",
+          "countries": [
+            "PS"
+          ],
+          "note": "Separate named heritage landmark marker from the tentative submission. The damage assessment describes its status at the time of assessment.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The tentative nomination gives a separate point for the historic Christian monument in the city centre.",
+            "id": "auth:ps-public:gaza-saint-porphyrius-church-complex:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the State of Palestine to UNESCO",
+            "revision": "Tentative-list submission dated 13 January 2026. Published individual DMS marker. Original SHA-256 3cdcf05070c31f625276eaab3b8325a4ac7e14cca247408aa1cae8d93871bd8d.",
+            "title": "The Historic Centre of Gaza, including Omari Mosque and Porphyrius Church",
+            "uri": "https://whc.unesco.org/en/tentativelists/6955/"
+          }
+        },
+        "id": "auth:ps-public:gaza-saint-porphyrius-church-complex",
+        "location_precision": null,
+        "names": [
+          "Church of Saint Porphyrius",
+          "Saint Porphyrios Church",
+          "加沙圣波菲里乌斯东正教堂建筑群"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          34.46222,
+          31.50333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The tentative nomination gives a separate point for the historic Christian monument in the city centre.",
+            "id": "auth:ps-public:gaza-saint-porphyrius-church-complex:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the State of Palestine to UNESCO",
+            "revision": "Tentative-list submission dated 13 January 2026. Published individual DMS marker. Original SHA-256 3cdcf05070c31f625276eaab3b8325a4ac7e14cca247408aa1cae8d93871bd8d.",
+            "title": "The Historic Centre of Gaza, including Omari Mosque and Porphyrius Church",
+            "uri": "https://whc.unesco.org/en/tentativelists/6955/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "UNESCO includes the named landmark in its documented heritage damage assessment.",
+            "id": "auth:ps-public:gaza-saint-porphyrius-church-complex:source-2",
+            "license": null,
+            "publisher": "UNESCO",
+            "revision": "UNESCO assessment page updated 25 March 2026. Original SHA-256 6774ab81d478ee15d564b730ae9a31563d33c55d37ae7082e826117c59aafae9.",
+            "title": "Impact on cultural heritage: Gaza assessment",
+            "uri": "https://www.unesco.org/en/gaza/assessment"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6955/",
+        "title": "Saint Porphyrius Orthodox Church Complex, Gaza",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ps-gaza-tentative.html",
+          "sha256": "3cdcf05070c31f625276eaab3b8325a4ac7e14cca247408aa1cae8d93871bd8d",
+          "uri": "https://whc.unesco.org/en/tentativelists/6955/"
+        },
+        {
+          "filename": "ps-gaza-damage.html",
+          "sha256": "6774ab81d478ee15d564b730ae9a31563d33c55d37ae7082e826117c59aafae9",
+          "uri": "https://www.unesco.org/en/gaza/assessment"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Published cemetery-level point. The separately documented memorial project has its own location.",
+        "point": [
+          125.58607,
+          -8.56337
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://dili.gov.tl/en/ponto-de-interese/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The official attraction identifies the walled cemetery as the site of the 12 November 1991 massacre. The city list identifies Cemiterio de Santa Cruz as a cemetery-level entry distinct from other Dili heritage sites and the separate proposed memorial project. Independently compared the original evidence and hashes, reproduced the longitude/latitude pair and checked the 7,602-record frozen corpus and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Published cemetery-level point. The separately documented memorial project has its own location.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Timor-Leste Tourism",
+          "Díli Municipal Authority"
+        ],
+        "description": "The walled cemetery in central Díli is a public remembrance site of the 12 November 1991 Santa Cruz massacre.",
+        "description_zh": "帝力圣克鲁斯公墓是一处带围墙的公墓，也是纪念1991年11月12日圣克鲁斯事件的公共场所。",
+        "details": "帝力圣克鲁斯公墓是一处带围墙的公墓，也是纪念1991年11月12日圣克鲁斯事件的公共场所。",
+        "geography": {
+          "authority_id": "supplement:auth:tl-public:dili-santa-cruz-memorial-cemetery",
+          "countries": [
+            "TL"
+          ],
+          "note": "Published cemetery-level point. The separately documented memorial project has its own location.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The official tourism page identifies the site of the 12 November 1991 Santa Cruz massacre.",
+            "id": "auth:tl-public:dili-santa-cruz-memorial-cemetery:source-1",
+            "license": null,
+            "publisher": "Timor-Leste Tourism",
+            "revision": "National tourism portal, public attraction record. Original SHA-256 04548c2fa96742f049560210849c8482583ed66390ae2b63c96098725e8212ca.",
+            "title": "Santa Cruz Cemetery",
+            "uri": "https://timorleste.tl/destinations/attractions/santa-cruz-cemetery"
+          }
+        },
+        "id": "auth:tl-public:dili-santa-cruz-memorial-cemetery",
+        "location_precision": null,
+        "names": [
+          "Cemiterio de Santa Cruz",
+          "Cemitério de Santa Cruz",
+          "帝力圣克鲁斯公墓"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          125.58607,
+          -8.56337
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official tourism page identifies the site of the 12 November 1991 Santa Cruz massacre.",
+            "id": "auth:tl-public:dili-santa-cruz-memorial-cemetery:source-1",
+            "license": null,
+            "publisher": "Timor-Leste Tourism",
+            "revision": "National tourism portal, public attraction record. Original SHA-256 04548c2fa96742f049560210849c8482583ed66390ae2b63c96098725e8212ca.",
+            "title": "Santa Cruz Cemetery",
+            "uri": "https://timorleste.tl/destinations/attractions/santa-cruz-cemetery"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The municipal list gives published WGS 84 coordinates under Cemiterio de Santa Cruz.",
+            "id": "auth:tl-public:dili-santa-cruz-memorial-cemetery:source-2",
+            "license": null,
+            "publisher": "Díli Municipal Authority",
+            "revision": "Published municipal point-of-interest register. Original SHA-256 a6f3c625f2007a5841e5c32c9467030f154248b8e7b0c9943f8dd336198d542d.",
+            "title": "Point of interest",
+            "uri": "https://dili.gov.tl/en/ponto-de-interese/"
+          }
+        ],
+        "source_uri": "https://timorleste.tl/destinations/attractions/santa-cruz-cemetery",
+        "title": "Santa Cruz Cemetery, Díli",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tl-santa-cruz.html",
+          "sha256": "04548c2fa96742f049560210849c8482583ed66390ae2b63c96098725e8212ca",
+          "uri": "https://timorleste.tl/destinations/attractions/santa-cruz-cemetery"
+        },
+        {
+          "filename": "tl-dili-municipal.html",
+          "sha256": "a6f3c625f2007a5841e5c32c9467030f154248b8e7b0c9943f8dd336198d542d",
+          "uri": "https://dili.gov.tl/en/ponto-de-interese/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": "http://www.wikidata.org/entity/Q2",
+        "method": "wikidata",
+        "note": "Representative point for the 2015 monument on the Lifau waterfront. The historical event supplies commemorative context.",
+        "point": [
+          124.32097,
+          -9.20064
+        ],
+        "precision": 1e-06,
+        "rank": "normal",
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q21572992.json?revision=2387204834",
+        "statement_id": "Q21572992$0B3588D0-D2C3-4CC9-87A3-30CB46298BB5"
+      },
+      "independent_review": {
+        "method": "The official 2015 account confirms that the Lifau monument centred on a bronze caravel. The active P625 statement in the exact Wikidata revision identifies the modern memorial rather than asserting an exact location for the underlying historical event. Independently compared the original evidence and hashes, reproduced the longitude/latitude pair and checked the 7,602-record frozen corpus and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point for the 2015 monument on the Lifau waterfront. The historical event supplies commemorative context.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Timor-Leste",
+          "Wikidata contributors"
+        ],
+        "description": "The public monument inaugurated at Lifau in 2015 has a bronze caravel at its centre. It commemorates early contact between Timor-Leste and Portugal.",
+        "description_zh": "利福纪念碑于2015年揭幕，中心为一艘青铜帆船，纪念东帝汶与葡萄牙的早期接触。",
+        "details": "利福纪念碑于2015年揭幕，中心为一艘青铜帆船，纪念东帝汶与葡萄牙的早期接触。",
+        "geography": {
+          "authority_id": "supplement:auth:tl-public:oecusse-lifau-bronze-caravel-monument",
+          "countries": [
+            "TL"
+          ],
+          "note": "Representative point for the 2015 monument on the Lifau waterfront. The historical event supplies commemorative context.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The government documents the 2015 opening at Lifau of the monument centred on a bronze caravel.",
+            "id": "auth:tl-public:oecusse-lifau-bronze-caravel-monument:source-1",
+            "license": null,
+            "publisher": "Government of Timor-Leste",
+            "revision": "Official statement dated 27 November 2015. Original SHA-256 856ef0c6aae9e6402a196fdad28c51693689de9c4799d0b7f8ec1c3f8494fecf.",
+            "title": "Events to commemorate independence and 500 years of interaction with Portugal",
+            "uri": "https://timor-leste.gov.tl/?lang=en&p=14089"
+          }
+        },
+        "id": "auth:tl-public:oecusse-lifau-bronze-caravel-monument",
+        "location_precision": null,
+        "names": [
+          "Monumento de Lifau",
+          "Monumentu Lifau",
+          "欧库西利福纪念碑"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          124.32097,
+          -9.20064
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The government documents the 2015 opening at Lifau of the monument centred on a bronze caravel.",
+            "id": "auth:tl-public:oecusse-lifau-bronze-caravel-monument:source-1",
+            "license": null,
+            "publisher": "Government of Timor-Leste",
+            "revision": "Official statement dated 27 November 2015. Original SHA-256 856ef0c6aae9e6402a196fdad28c51693689de9c4799d0b7f8ec1c3f8494fecf.",
+            "title": "Events to commemorate independence and 500 years of interaction with Portugal",
+            "uri": "https://timor-leste.gov.tl/?lang=en&p=14089"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The active Earth coordinate statement identifies the bronze Lifau monument.",
+            "id": "auth:tl-public:oecusse-lifau-bronze-caravel-monument:source-2",
+            "license": "CC0",
+            "publisher": "Wikidata contributors",
+            "revision": "Snapshot revision 2387204834, P625 coordinate statement selected. Original SHA-256 074c772b219a537539bd6bdaeb3258867b06257b3c599c80fddc676600184c0d.",
+            "title": "Lifau monument (Q21572992)",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q21572992.json?revision=2387204834"
+          }
+        ],
+        "source_uri": "https://timor-leste.gov.tl/?lang=en&p=14089",
+        "title": "Lifau Monument, Oecusse",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tl-lifau-gov-opening.html",
+          "sha256": "856ef0c6aae9e6402a196fdad28c51693689de9c4799d0b7f8ec1c3f8494fecf",
+          "uri": "https://timor-leste.gov.tl/?lang=en&p=14089"
+        },
+        {
+          "filename": "tl-lifau-wikidata.json",
+          "sha256": "074c772b219a537539bd6bdaeb3258867b06257b3c599c80fddc676600184c0d",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q21572992.json?revision=2387204834"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Published site-wide representative position, rounded to four decimal places. No individual excavation locus.",
+        "point": [
+          60.4319,
+          36.8578
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://zenodo.org/api/records/6862013/files/CA2_sites_zenodo_DOI6862012.csv/content",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The published archaeological article describes craft production and the monumental temple complex. The Central Asian catalogue identifies Altyn-Depe separately from Namazga, Abiverd and the existing Ancient Merv components. Independently compared the original evidence and hashes, reproduced the longitude/latitude pair and checked the 7,602-record frozen corpus and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Published site-wide representative position, rounded to four decimal places. No individual excavation locus.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Turkmenistan: Golden Age",
+          "Susanne Rutishauser (University of Bern)"
+        ],
+        "description": "Altyn-Depe preserves a prehistoric settlement in southern Turkmenistan. Its excavated remains include craft areas and a large temple complex.",
+        "description_zh": "阿尔滕德佩是土库曼斯坦南部的一处史前聚落遗址，已发掘遗存包括手工业区及大型祭祀建筑群。",
+        "details": "阿尔滕德佩是土库曼斯坦南部的一处史前聚落遗址，已发掘遗存包括手工业区及大型祭祀建筑群。",
+        "geography": {
+          "authority_id": "supplement:auth:tm-public:altyn-depe-prehistoric-urban-site",
+          "countries": [
+            "TM"
+          ],
+          "note": "Published site-wide representative position, rounded to four decimal places. No individual excavation locus.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The government archaeology account describes craft production areas and a temple complex at the named settlement.",
+            "id": "auth:tm-public:altyn-depe-prehistoric-urban-site:source-1",
+            "license": null,
+            "publisher": "Turkmenistan: Golden Age",
+            "revision": "Original government news article. Original SHA-256 579510b951ca1634c700fbc35a8392314917486c26baf20bf5b5a8d2209d718d.",
+            "title": "Official archaeological account of Altyn-Depe",
+            "uri": "https://turkmenistan.gov.tm/en/post/9796/altyn-depe-the-centre-of-developed-craft-production-and-temple-complex"
+          }
+        },
+        "id": "auth:tm-public:altyn-depe-prehistoric-urban-site",
+        "location_precision": null,
+        "names": [
+          "Altin Tepe",
+          "Altyn Tepe",
+          "阿尔滕德佩遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          60.4319,
+          36.8578
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The government archaeology account describes craft production areas and a temple complex at the named settlement.",
+            "id": "auth:tm-public:altyn-depe-prehistoric-urban-site:source-1",
+            "license": null,
+            "publisher": "Turkmenistan: Golden Age",
+            "revision": "Original government news article. Original SHA-256 579510b951ca1634c700fbc35a8392314917486c26baf20bf5b5a8d2209d718d.",
+            "title": "Official archaeological account of Altyn-Depe",
+            "uri": "https://turkmenistan.gov.tm/en/post/9796/altyn-depe-the-centre-of-developed-craft-production-and-temple-complex"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Exact catalogue row for Altyn-Depe, named archaeological site in Turkmenistan. WGS 84 checked.",
+            "id": "auth:tm-public:altyn-depe-prehistoric-urban-site:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "Susanne Rutishauser (University of Bern)",
+            "revision": "Zenodo version DOI 10.5281/zenodo.6862013. CSV row rounded for this supplement. Original SHA-256 1823bce4873304199e8d2b2dce564d0a527ccaea6f3637e5f3758d9edaba48a3.",
+            "title": "Dataset CA2",
+            "uri": "https://zenodo.org/api/records/6862013/files/CA2_sites_zenodo_DOI6862012.csv/content"
+          }
+        ],
+        "source_uri": "https://turkmenistan.gov.tm/en/post/9796/altyn-depe-the-centre-of-developed-craft-production-and-temple-complex",
+        "title": "Altyn-Depe",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tm-altyn-gov.html",
+          "sha256": "579510b951ca1634c700fbc35a8392314917486c26baf20bf5b5a8d2209d718d",
+          "uri": "https://turkmenistan.gov.tm/en/post/9796/altyn-depe-the-centre-of-developed-craft-production-and-temple-complex"
+        },
+        {
+          "filename": "tm-ca2.csv",
+          "sha256": "1823bce4873304199e8d2b2dce564d0a527ccaea6f3637e5f3758d9edaba48a3",
+          "uri": "https://zenodo.org/api/records/6862013/files/CA2_sites_zenodo_DOI6862012.csv/content"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Published site-wide representative position, rounded to four decimal places. No individual excavation locus.",
+        "point": [
+          59.5562,
+          37.3735
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://zenodo.org/api/records/6862013/files/CA2_sites_zenodo_DOI6862012.csv/content",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The government article names the Kopet Dag foothill mound and describes mud-brick homes and pottery sequences. The separate prehistoric mound is 2.17 km from the existing Abiverd representative. Independently compared the original evidence and hashes, reproduced the longitude/latitude pair and checked the 7,602-record frozen corpus and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Published site-wide representative position, rounded to four decimal places. No individual excavation locus.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Turkmenistan: Golden Age",
+          "Susanne Rutishauser (University of Bern)"
+        ],
+        "description": "Namazga Depe is a large prehistoric settlement mound in the Kopet Dag foothills. Excavations documented mudbrick houses and several traditions of painted ceramics.",
+        "description_zh": "纳马兹加德佩是科佩特山麓的一处大型史前聚落遗址。考古发掘发现了土坯房屋和不同时期的彩绘陶器。",
+        "details": "纳马兹加德佩是科佩特山麓的一处大型史前聚落遗址。考古发掘发现了土坯房屋和不同时期的彩绘陶器。",
+        "geography": {
+          "authority_id": "supplement:auth:tm-public:namazga-depe-prehistoric-mound",
+          "countries": [
+            "TM"
+          ],
+          "note": "Published site-wide representative position, rounded to four decimal places. No individual excavation locus.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The government archaeology account describes the prehistoric mound, mudbrick houses and the ceramics found there.",
+            "id": "auth:tm-public:namazga-depe-prehistoric-mound:source-1",
+            "license": null,
+            "publisher": "Turkmenistan: Golden Age",
+            "revision": "Original government news article. Original SHA-256 74f1689b0d0c68bb86ff5e0d69aeaf48bcf6d18d0ab418490f0e398afd86f1c4.",
+            "title": "Official archaeological account of Namazga Depe",
+            "uri": "https://www.turkmenistan.gov.tm/en/post/57305/great-hill-namazga-depe"
+          }
+        },
+        "id": "auth:tm-public:namazga-depe-prehistoric-mound",
+        "location_precision": null,
+        "names": [
+          "Namazga-Depe",
+          "Namazga Tepe",
+          "纳马兹加德佩史前遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          59.5562,
+          37.3735
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The government archaeology account describes the prehistoric mound, mudbrick houses and the ceramics found there.",
+            "id": "auth:tm-public:namazga-depe-prehistoric-mound:source-1",
+            "license": null,
+            "publisher": "Turkmenistan: Golden Age",
+            "revision": "Original government news article. Original SHA-256 74f1689b0d0c68bb86ff5e0d69aeaf48bcf6d18d0ab418490f0e398afd86f1c4.",
+            "title": "Official archaeological account of Namazga Depe",
+            "uri": "https://www.turkmenistan.gov.tm/en/post/57305/great-hill-namazga-depe"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Exact catalogue row for Namazga Depe, named archaeological site in Turkmenistan. WGS 84 checked.",
+            "id": "auth:tm-public:namazga-depe-prehistoric-mound:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "Susanne Rutishauser (University of Bern)",
+            "revision": "Zenodo version DOI 10.5281/zenodo.6862013. CSV row rounded for this supplement. Original SHA-256 1823bce4873304199e8d2b2dce564d0a527ccaea6f3637e5f3758d9edaba48a3.",
+            "title": "Dataset CA2",
+            "uri": "https://zenodo.org/api/records/6862013/files/CA2_sites_zenodo_DOI6862012.csv/content"
+          }
+        ],
+        "source_uri": "https://www.turkmenistan.gov.tm/en/post/57305/great-hill-namazga-depe",
+        "title": "Namazga Depe",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tm-namazga-gov.html",
+          "sha256": "74f1689b0d0c68bb86ff5e0d69aeaf48bcf6d18d0ab418490f0e398afd86f1c4",
+          "uri": "https://www.turkmenistan.gov.tm/en/post/57305/great-hill-namazga-depe"
+        },
+        {
+          "filename": "tm-ca2.csv",
+          "sha256": "1823bce4873304199e8d2b2dce564d0a527ccaea6f3637e5f3758d9edaba48a3",
+          "uri": "https://zenodo.org/api/records/6862013/files/CA2_sites_zenodo_DOI6862012.csv/content"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Publicly listed representative position converted directly from the coordinates of the proposed property. Status is a tentative-list submission.",
+        "point": [
+          44.80444,
+          16.01833
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6873/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The national tentative submission supplies the Yathill alias, the caravan role and the stone enclosure with square towers. Its position is separate from the Marib serial property and its components. Independently compared the original evidence and hashes, reproduced the longitude/latitude pair and checked the 7,602-record frozen corpus and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Publicly listed representative position converted directly from the coordinates of the proposed property. Status is a tentative-list submission.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Permanent Delegation of the Republic of Yemen to UNESCO"
+        ],
+        "description": "Barāqish was a walled city in the southern Jawf. Its surviving stone enclosure has square towers and belonged to an ancient South Arabian caravan centre.",
+        "description_zh": "巴拉基什是焦夫南部的一处古代围城，保存有带方塔的石砌城墙。古城曾是南阿拉伯商路上的一站。",
+        "details": "巴拉基什是焦夫南部的一处古代围城，保存有带方塔的石砌城墙。古城曾是南阿拉伯商路上的一站。",
+        "geography": {
+          "authority_id": "supplement:auth:ye-public:baraqish-yathill-walled-city",
+          "countries": [
+            "YE"
+          ],
+          "note": "Publicly listed representative position converted directly from the coordinates of the proposed property. Status is a tentative-list submission.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The submission identifies ancient Yathill and documents the surviving stone enclosure and regularly spaced square towers.",
+            "id": "auth:ye-public:baraqish-yathill-walled-city:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the Republic of Yemen to UNESCO",
+            "revision": "State Party tentative-list submission dated 20 June 2025. Parsed published DMS coordinates. Original SHA-256 49950d6014337bffc6328fefa0e53aff2275a19148b9ac65c11536e772ebb41e.",
+            "title": "Barāqish City Archaeological Site",
+            "uri": "https://whc.unesco.org/en/tentativelists/6873/"
+          }
+        },
+        "id": "auth:ye-public:baraqish-yathill-walled-city",
+        "location_precision": null,
+        "names": [
+          "Yathill",
+          "Baraqish",
+          "巴拉基什古城遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          44.80444,
+          16.01833
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The submission identifies ancient Yathill and documents the surviving stone enclosure and regularly spaced square towers.",
+            "id": "auth:ye-public:baraqish-yathill-walled-city:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the Republic of Yemen to UNESCO",
+            "revision": "State Party tentative-list submission dated 20 June 2025. Parsed published DMS coordinates. Original SHA-256 49950d6014337bffc6328fefa0e53aff2275a19148b9ac65c11536e772ebb41e.",
+            "title": "Barāqish City Archaeological Site",
+            "uri": "https://whc.unesco.org/en/tentativelists/6873/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6873/",
+        "title": "Barāqish City Archaeological Site",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ye-baraqish-unesco.html",
+          "sha256": "49950d6014337bffc6328fefa0e53aff2275a19148b9ac65c11536e772ebb41e",
+          "uri": "https://whc.unesco.org/en/tentativelists/6873/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Publicly listed representative position converted directly from the coordinates of the proposed property. Status is a tentative-list submission.",
+        "point": [
+          44.83639,
+          14.41167
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6845/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The national tentative submission documents Tahirid religious and teaching functions and six domes over the upper hall. The coordinate is the single proposed property marker in Rada’. Independently compared the original evidence and hashes, reproduced the longitude/latitude pair and checked the 7,602-record frozen corpus and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Publicly listed representative position converted directly from the coordinates of the proposed property. Status is a tentative-list submission.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Permanent Delegation of the Republic of Yemen to UNESCO"
+        ],
+        "description": "The Tahirid complex at Rada’ combines a mosque and madrasa. The prayer hall is covered by six domes.",
+        "description_zh": "拉达的阿米里亚建筑群由塔希尔王朝兴建，兼有清真寺与经学院的功能，礼拜大厅上方有六座穹顶。",
+        "details": "拉达的阿米里亚建筑群由塔希尔王朝兴建，兼有清真寺与经学院的功能，礼拜大厅上方有六座穹顶。",
+        "geography": {
+          "authority_id": "supplement:auth:ye-public:rada-al-amiriya-mosque-and-madrasa",
+          "countries": [
+            "YE"
+          ],
+          "note": "Publicly listed representative position converted directly from the coordinates of the proposed property. Status is a tentative-list submission.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The nomination submission identifies the Tahirid-period mosque and school, and describes the six domes.",
+            "id": "auth:ye-public:rada-al-amiriya-mosque-and-madrasa:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the Republic of Yemen to UNESCO",
+            "revision": "State Party tentative-list submission dated 20 June 2025. Parsed published DMS coordinates. Original SHA-256 50369d1e3662ec7982623a18025a8faa7ce696190a32a2f74f19e9ac5775331c.",
+            "title": "Al-Amiriya Mosque and Madrasa, Rada’",
+            "uri": "https://whc.unesco.org/en/tentativelists/6845/"
+          }
+        },
+        "id": "auth:ye-public:rada-al-amiriya-mosque-and-madrasa",
+        "location_precision": null,
+        "names": [
+          "Al Madrasah Al Amereyyah",
+          "Amiriya Madrasa",
+          "拉达阿米里亚清真寺与经学院"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          44.83639,
+          14.41167
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The nomination submission identifies the Tahirid-period mosque and school, and describes the six domes.",
+            "id": "auth:ye-public:rada-al-amiriya-mosque-and-madrasa:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the Republic of Yemen to UNESCO",
+            "revision": "State Party tentative-list submission dated 20 June 2025. Parsed published DMS coordinates. Original SHA-256 50369d1e3662ec7982623a18025a8faa7ce696190a32a2f74f19e9ac5775331c.",
+            "title": "Al-Amiriya Mosque and Madrasa, Rada’",
+            "uri": "https://whc.unesco.org/en/tentativelists/6845/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6845/",
+        "title": "Al-Amiriya Mosque and Madrasa, Rada’",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ye-rada-unesco.html",
+          "sha256": "50369d1e3662ec7982623a18025a8faa7ce696190a32a2f74f19e9ac5775331c",
+          "uri": "https://whc.unesco.org/en/tentativelists/6845/"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "东地中海及亚洲低覆盖地区具名遗产地点"
+}

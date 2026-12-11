@@ -69,14 +69,14 @@ def test_public_point_search_catalogue_and_provenance(
         assert spain["total"] == 69
         assert sum(point["id"].startswith("auth:es-dera:") for point in spain["points"]) == 23
         taiwan = client.get("/api/catalogue?country=TW").json()
-        assert taiwan["total"] == len(taiwan["points"]) == 286
-        assert sum(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"]) == 273
+        assert taiwan["total"] == len(taiwan["points"]) == 313
+        assert sum(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"]) == 300
         assert all(
             point["id"].startswith(("auth:tw-moc:", "auth:tw-public:"))
             for point in taiwan["points"]
         )
         countries = client.get("/api/coverage").json()["countries"]
-        assert {"id": "TW", "label": "Taiwan", "count": 286} in countries
+        assert {"id": "TW", "label": "Taiwan", "count": 313} in countries
         detail = client.get("/api/sites/auth:tw-moc:19831228000008").json()
         assert detail["title"] == "赤嵌樓"
         assert detail["chronology"]["phases"] == []
@@ -177,7 +177,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("RO", "auth:ro-public:", 10),
             ("BM", "auth:bm-public:", 13),
             ("KY", "auth:ky-public:", 12),
-            ("NU", "auth:nu-public:", 13),
+            ("NU", "auth:nu-public:", 14),
             ("KR", "auth:kr-khs:", 21),
             ("BG", "auth:bg-public:", 9),
             ("RS", "auth:rs-public:", 10),
@@ -192,15 +192,15 @@ def test_public_point_search_catalogue_and_provenance(
             ("CM", "auth:cm-public:", 12),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 10),
-            ("CN", "auth:cn-public:", 575),
+            ("CN", "auth:cn-public:", 597),
             ("TR", "auth:tr-public:", 13),
             ("MZ", "auth:mz-public:", 15),
             ("AO", "auth:ao-public:", 10),
             ("CZ", "auth:cz-npu:", 28),
             ("SL", "auth:sl-public:", 11),
-            ("LR", "auth:lr-public:", 10),
+            ("LR", "auth:lr-public:", 12),
             ("GM", "auth:gm-public:", 10),
-            ("MR", "auth:mr-public:", 10),
+            ("MR", "auth:mr-public:", 11),
             ("ML", "auth:ml-public:", 8),
             ("MU", "auth:mu-public:", 11),
             ("SC", "auth:sc-public:", 13),
