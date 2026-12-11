@@ -1,0 +1,1341 @@
+{
+  "base_count": 8025,
+  "base_ids_sha256": "532a9fb9c081766fd9039e37d40b79dc42b2ad403763081acf7499e20bf69167",
+  "base_sites_sha256": "49b90de02c6fa0ebd3a7a4978bf85fcd6fc567a81e6a0180717ad6cfbcaaa674",
+  "cohort_version": "africa-additional-low-coverage-historical-sites-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Approximate representative point of the named church and convent site in central Luanda.",
+        "point": [
+          13.2329,
+          -8.8162
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.hoteisangola.com/nao-perder/luanda/igreja-convento-nossa-senhora-carmo.html",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The Luanda provincial government identifies the historic Carmo church, while the academic survey page 35 distinguishes Carmo from the Remédios cathedral and Nazaré church. The named hotel heritage guide identifies the church and the surviving cloister at Ingombotas and gives a corresponding approximate point. GeoNames 10401687 independently corroborates the named locality within approximately 20 m. Reproduced the named Luanda guide’s x/y to four decimals, in concordance with GeoNames at locality level. Checked original source hashes and the full 7,602-record frozen catalogue, prior author cohorts and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Approximate representative point of the named church and convent site in central Luanda.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Governo Provincial de Luanda",
+          "Universidade da Beira Interior",
+          "Hotéis Angola",
+          "GeoNames contributors"
+        ],
+        "description": "A seventeenth-century church and convent site in Luanda’s Ingombotas quarter. The church preserves decorated interiors and the convent retains a cloister.",
+        "description_zh": "罗安达英贡博塔斯区的17世纪教堂与修道院旧址。教堂保有室内装饰，修道院保留回廊。",
+        "details": "罗安达英贡博塔斯区的17世纪教堂与修道院旧址。教堂保有室内装饰，修道院保留回廊。",
+        "geography": {
+          "authority_id": "supplement:auth:ao-public:luanda-carmo-church",
+          "countries": [
+            "AO"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Provincial heritage account describes the longstanding parish as a notable example of religious architecture.",
+            "id": "auth:ao-public:luanda-carmo-church:ao-carmo-government.html",
+            "license": null,
+            "publisher": "Governo Provincial de Luanda",
+            "revision": "Retrieved public source. Original SHA-256 2e1c6a717e629c346904e1f7fb121462bac75200966c10bbdd603ec4dc8ae8d2.",
+            "title": "Public heritage account of Igreja de Nossa Senhora do Carmo",
+            "uri": "https://luanda.gov.ao/web/noticias/visita-de-cortesia-ao-p%C3%A1roco-do-carmo"
+          }
+        },
+        "id": "auth:ao-public:luanda-carmo-church",
+        "location_precision": null,
+        "names": [
+          "Church and Convent of Nossa Senhora do Carmo, Luanda",
+          "罗安达加尔默罗圣母堂及修道院",
+          "Igreja e Convento de Nossa Senhora do Carmo",
+          "Igreja do Carmo"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          13.2329,
+          -8.8162
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provincial heritage account describes the longstanding parish as a notable example of religious architecture.",
+            "id": "auth:ao-public:luanda-carmo-church:ao-carmo-government.html",
+            "license": null,
+            "publisher": "Governo Provincial de Luanda",
+            "revision": "Retrieved public source. Original SHA-256 2e1c6a717e629c346904e1f7fb121462bac75200966c10bbdd603ec4dc8ae8d2.",
+            "title": "Public heritage account of Igreja de Nossa Senhora do Carmo",
+            "uri": "https://luanda.gov.ao/web/noticias/visita-de-cortesia-ao-p%C3%A1roco-do-carmo"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Separately describes the Remédios church and its nineteenth-century rebuilding, the Carmo church and the Nazaré church.",
+            "id": "auth:ao-public:luanda-carmo-church:ao-carmo-religious-research.pdf",
+            "license": null,
+            "publisher": "Universidade da Beira Interior",
+            "revision": "Architectural study, PDF p. 35. Original SHA-256 8f233395fa489ace51d4a1e329e44a09dd5100413b028e3f1192114285105638.",
+            "title": "Academic inventory description of Luanda’s historic religious buildings",
+            "uri": "https://ubibliorum.ubi.pt/server/api/core/bitstreams/fa9d3329-e998-47ae-a006-ab079b93f1e7/content#page=35"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the historic church and convent in Ingombotas, describes its architecture and publishes named site coordinates.",
+            "id": "auth:ao-public:luanda-carmo-church:ao-luanda-carmo-visit.html",
+            "license": null,
+            "publisher": "Hotéis Angola",
+            "revision": "Retrieved public source. Original SHA-256 6f662372ce042d33def81dde867a8776d7cd6c38e32ce5dd18eaa618c806146e.",
+            "title": "Luanda heritage guide: Carmo church and convent",
+            "uri": "https://www.hoteisangola.com/nao-perder/luanda/igreja-convento-nossa-senhora-carmo.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Publishes an independently named geographic reference for the Luanda church.",
+            "id": "auth:ao-public:luanda-carmo-church:ao-luanda-carmo-geo.html",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames contributors",
+            "revision": "GeoNames 10401687. Original SHA-256 939d54bd087c74ac9c8adbe8c30b488a5b7d2c899d3567dd227dc0bd471f3d2a.",
+            "title": "Named Church of Nossa Senhora do Carmo, Luanda",
+            "uri": "https://www.geonames.org/10401687/church-of-nossa-senhora-do-carmo.html"
+          }
+        ],
+        "source_uri": "https://luanda.gov.ao/web/noticias/visita-de-cortesia-ao-p%C3%A1roco-do-carmo",
+        "title": "Church and Convent of Nossa Senhora do Carmo, Luanda",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ao-carmo-government.html",
+          "sha256": "2e1c6a717e629c346904e1f7fb121462bac75200966c10bbdd603ec4dc8ae8d2",
+          "uri": "https://luanda.gov.ao/web/noticias/visita-de-cortesia-ao-p%C3%A1roco-do-carmo"
+        },
+        {
+          "filename": "ao-carmo-religious-research.pdf",
+          "sha256": "8f233395fa489ace51d4a1e329e44a09dd5100413b028e3f1192114285105638",
+          "uri": "https://ubibliorum.ubi.pt/server/api/core/bitstreams/fa9d3329-e998-47ae-a006-ab079b93f1e7/content#page=35"
+        },
+        {
+          "filename": "ao-luanda-carmo-visit.html",
+          "sha256": "6f662372ce042d33def81dde867a8776d7cd6c38e32ce5dd18eaa618c806146e",
+          "uri": "https://www.hoteisangola.com/nao-perder/luanda/igreja-convento-nossa-senhora-carmo.html"
+        },
+        {
+          "filename": "ao-luanda-carmo-geo.html",
+          "sha256": "939d54bd087c74ac9c8adbe8c30b488a5b7d2c899d3567dd227dc0bd471f3d2a",
+          "uri": "https://www.geonames.org/10401687/church-of-nossa-senhora-do-carmo.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative centre of the named cathedral building in lower Luanda.",
+        "point": [
+          13.22973,
+          -8.81374
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/376997812/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The same architectural survey page 35 separately identifies the seventeenth-century lower-city cathedral and expressly records rebuilding in 1897. The named cathedral footprint is about 443 m from the Carmo church and separate from the public Anthropology Museum. Rebuilt named source way 376997812 v6 and confirmed the point is inside its building geometry. Checked original source hashes and the full 7,602-record frozen catalogue, prior author cohorts and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative centre of the named cathedral building in lower Luanda.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Universidade da Beira Interior",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The historic cathedral church in lower Luanda. It originated in the seventeenth century and the surviving building reflects an 1897 reconstruction.",
+        "description_zh": "罗安达下城的历史主教座堂，始建于17世纪，现存建筑体现了1897年的重建。",
+        "details": "罗安达下城的历史主教座堂，始建于17世纪，现存建筑体现了1897年的重建。",
+        "geography": {
+          "authority_id": "supplement:auth:ao-public:luanda-remedios-cathedral",
+          "countries": [
+            "AO"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Separately describes the Remédios church and its nineteenth-century rebuilding, the Carmo church and the Nazaré church.",
+            "id": "auth:ao-public:luanda-remedios-cathedral:ao-carmo-religious-research.pdf",
+            "license": null,
+            "publisher": "Universidade da Beira Interior",
+            "revision": "Architectural study, PDF p. 35. Original SHA-256 8f233395fa489ace51d4a1e329e44a09dd5100413b028e3f1192114285105638.",
+            "title": "Academic inventory description of Luanda’s historic religious buildings",
+            "uri": "https://ubibliorum.ubi.pt/server/api/core/bitstreams/fa9d3329-e998-47ae-a006-ab079b93f1e7/content#page=35"
+          }
+        },
+        "id": "auth:ao-public:luanda-remedios-cathedral",
+        "location_precision": null,
+        "names": [
+          "Luanda Cathedral of Nossa Senhora dos Remédios",
+          "罗安达救助圣母主教座堂",
+          "Sé Catedral de Luanda",
+          "Igreja de Nossa Senhora dos Remédios"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          13.22973,
+          -8.81374
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Separately describes the Remédios church and its nineteenth-century rebuilding, the Carmo church and the Nazaré church.",
+            "id": "auth:ao-public:luanda-remedios-cathedral:ao-carmo-religious-research.pdf",
+            "license": null,
+            "publisher": "Universidade da Beira Interior",
+            "revision": "Architectural study, PDF p. 35. Original SHA-256 8f233395fa489ace51d4a1e329e44a09dd5100413b028e3f1192114285105638.",
+            "title": "Academic inventory description of Luanda’s historic religious buildings",
+            "uri": "https://ubibliorum.ubi.pt/server/api/core/bitstreams/fa9d3329-e998-47ae-a006-ab079b93f1e7/content#page=35"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:ao-public:luanda-remedios-cathedral:ao-luanda-se-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 376997812 v6. Original SHA-256 ca5b83986763da1483bab5198053c90b8433f4478c04e447adeca1a0779d61a8.",
+            "title": "Named historic Luanda Cathedral footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/376997812/full.json"
+          }
+        ],
+        "source_uri": "https://ubibliorum.ubi.pt/server/api/core/bitstreams/fa9d3329-e998-47ae-a006-ab079b93f1e7/content#page=35",
+        "title": "Luanda Cathedral of Nossa Senhora dos Remédios",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ao-carmo-religious-research.pdf",
+          "sha256": "8f233395fa489ace51d4a1e329e44a09dd5100413b028e3f1192114285105638",
+          "uri": "https://ubibliorum.ubi.pt/server/api/core/bitstreams/fa9d3329-e998-47ae-a006-ab079b93f1e7/content#page=35"
+        },
+        {
+          "filename": "ao-luanda-se-osm.json",
+          "sha256": "ca5b83986763da1483bab5198053c90b8433f4478c04e447adeca1a0779d61a8",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/376997812/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Named public museum access-area marker near the entrance in Ouagadougou.",
+        "point": [
+          -1.47322,
+          12.37568
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/6255913873/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "UNESCO's enhanced protection document and the national statistical directory identify the Dassasgho museum and the archaeological and ethnographic collections. The public entrance photograph confirms the approach vicinity within roughly 20 m of the named entrance-area marker. The location is distinct from the music museum and other memorial attractions. Recomputed the public named marker from node 6255913873 v1. Checked original source hashes and the full 7,602-record frozen catalogue, prior author cohorts and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Named public museum access-area marker near the entrance in Ouagadougou.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "UNESCO",
+          "Institut national de la statistique et de la démographie, Burkina Faso",
+          "Wikimedia Commons",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A national museum founded in 1962, preserving archaeology, ethnography and visual arts. The present museum is in the Dassasgho district of Ouagadougou.",
+        "description_zh": "1962年创办的国家博物馆，保存考古、民族志和视觉艺术藏品。现馆址位于瓦加杜古达萨斯戈区。",
+        "details": "1962年创办的国家博物馆，保存考古、民族志和视觉艺术藏品。现馆址位于瓦加杜古达萨斯戈区。",
+        "geography": {
+          "authority_id": "supplement:auth:bf-public:national-museum-ouagadougou",
+          "countries": [
+            "BF"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the museum in Dassasgho, Ouagadougou, its foundations in 1962 and its archaeological and ethnographic collections.",
+            "id": "auth:bf-public:national-museum-ouagadougou:bf-national-museum-protection.pdf",
+            "license": null,
+            "publisher": "UNESCO",
+            "revision": "Enhanced Protection List 2024, PDF p. 40. Original SHA-256 5f767dea72d3b3a10d21b40ae239870b02c9dd8934e397134d9eac9f6d12dbea.",
+            "title": "Enhanced Protection List: National Museum of Burkina Faso",
+            "uri": "https://www.unesco.org/sites/default/files/medias/fichiers/2025/06/Enhanced-Protection-List-2024_Eng_compressed.pdf#page=40"
+          }
+        },
+        "id": "auth:bf-public:national-museum-ouagadougou",
+        "location_precision": null,
+        "names": [
+          "National Museum of Burkina Faso, Ouagadougou",
+          "瓦加杜古布基纳法索国家博物馆",
+          "Musée national du Burkina Faso"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -1.47322,
+          12.37568
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the museum in Dassasgho, Ouagadougou, its foundations in 1962 and its archaeological and ethnographic collections.",
+            "id": "auth:bf-public:national-museum-ouagadougou:bf-national-museum-protection.pdf",
+            "license": null,
+            "publisher": "UNESCO",
+            "revision": "Enhanced Protection List 2024, PDF p. 40. Original SHA-256 5f767dea72d3b3a10d21b40ae239870b02c9dd8934e397134d9eac9f6d12dbea.",
+            "title": "Enhanced Protection List: National Museum of Burkina Faso",
+            "uri": "https://www.unesco.org/sites/default/files/medias/fichiers/2025/06/Enhanced-Protection-List-2024_Eng_compressed.pdf#page=40"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Lists the National Museum in Ouagadougou.",
+            "id": "auth:bf-public:national-museum-ouagadougou:bf-national-museum-governance.pdf",
+            "license": null,
+            "publisher": "Institut national de la statistique et de la démographie, Burkina Faso",
+            "revision": "2024 regional statistical yearbook, PDF p. 84. Original SHA-256 5d26b2f1e0eb388f058d33a6d114f93c4f34ed86dcf5233d01439b6f4aade772.",
+            "title": "Official Central Region statistical yearbook cultural institutions directory",
+            "uri": "https://www.insd.bf/sites/default/files/2026-05/Annuaire%20Statistique%202024%20de%20la%20r%C3%A9gion%20du%20Centre.pdf#page=84"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides an exterior photograph and camera point beside the museum entrance, supporting the public map location.",
+            "id": "auth:bf-public:national-museum-ouagadougou:bf-national-museum-location-entrance-photo.html",
+            "license": null,
+            "publisher": "Wikimedia Commons",
+            "revision": "Retrieved public source. Original SHA-256 581a3cbd25c16a5a41c923d987a10c49aaad7ce458a8187eec1a4a9597c63de0.",
+            "title": "Georeferenced photograph of the National Museum main entrance",
+            "uri": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_National_du_Burkina_Faso.jpg"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map node for the named landmark or access point.",
+            "id": "auth:bf-public:national-museum-ouagadougou:bf-national-museum-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 6255913873 v1. Original SHA-256 ad79ad764d6039fa9d499252815e860f45bc74b26d689ff905acf929460d25e7.",
+            "title": "Named public museum entrance area in Ouagadougou",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/6255913873/1.json"
+          }
+        ],
+        "source_uri": "https://www.unesco.org/sites/default/files/medias/fichiers/2025/06/Enhanced-Protection-List-2024_Eng_compressed.pdf#page=40",
+        "title": "National Museum of Burkina Faso, Ouagadougou",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bf-national-museum-protection.pdf",
+          "sha256": "5f767dea72d3b3a10d21b40ae239870b02c9dd8934e397134d9eac9f6d12dbea",
+          "uri": "https://www.unesco.org/sites/default/files/medias/fichiers/2025/06/Enhanced-Protection-List-2024_Eng_compressed.pdf#page=40"
+        },
+        {
+          "filename": "bf-national-museum-governance.pdf",
+          "sha256": "5d26b2f1e0eb388f058d33a6d114f93c4f34ed86dcf5233d01439b6f4aade772",
+          "uri": "https://www.insd.bf/sites/default/files/2026-05/Annuaire%20Statistique%202024%20de%20la%20r%C3%A9gion%20du%20Centre.pdf#page=84"
+        },
+        {
+          "filename": "bf-national-museum-location-entrance-photo.html",
+          "sha256": "581a3cbd25c16a5a41c923d987a10c49aaad7ce458a8187eec1a4a9597c63de0",
+          "uri": "https://commons.wikimedia.org/wiki/File:Mus%C3%A9e_National_du_Burkina_Faso.jpg"
+        },
+        {
+          "filename": "bf-national-museum-osm.json",
+          "sha256": "ad79ad764d6039fa9d499252815e860f45bc74b26d689ff905acf929460d25e7",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/6255913873/1.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Approximate town representative point within the public mapped settlement.",
+        "point": [
+          2.39,
+          6.4681
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2508223246/9.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Benin's signed decree 2026-057 identifies the lake town as national cultural patrimony. The UNESCO-associated heritage study describes the stilt-settlement setting. The map node is the named lake settlement at town scale, and the entry does not force one foundation date from conflicting accounts. Recomputed the public named marker from node 2508223246 v9. Checked original source hashes and the full 7,602-record frozen catalogue, prior author cohorts and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Approximate town representative point within the public mapped settlement.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ministère de la Justice et de la Législation, Bénin",
+          "Souayibou Varissou / École du Patrimoine Africain / UNESCO",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A historic settlement of stilt-built homes on Lake Nokoué, recognised as Benin’s national cultural heritage. The precise foundation date varies among accounts.",
+        "description_zh": "诺奎湖上的历史高脚屋聚落，已列入贝宁国家文化遗产。各来源对聚落的具体建立年代有不同记载。",
+        "details": "诺奎湖上的历史高脚屋聚落，已列入贝宁国家文化遗产。各来源对聚落的具体建立年代有不同记载。",
+        "geography": {
+          "authority_id": "supplement:auth:bj-public:ganvie-stilt-town",
+          "countries": [
+            "BJ"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Names Ganvié as the lake settlement covered by the National Cultural Heritage designation.",
+            "id": "auth:bj-public:ganvie-stilt-town:bj-ganvie-decree.html",
+            "license": null,
+            "publisher": "Ministère de la Justice et de la Législation, Bénin",
+            "revision": "Décret n° 2026-057, 4 March 2026. Original SHA-256 d7221e15b2e94479eaaf9dea349be737c82132ed822307e973e969d5c10716a3.",
+            "title": "Official publication page for Ganvié national cultural heritage decree",
+            "uri": "https://textes.justice.bj/document/view/decret-n-2026-057-portant-classement-du-bien-culturel-denomme-cite-lacustre-de-ganvie-au-patrimoine-culturel-national-du-04-mars-2026-de-la-republique-du-benin"
+          }
+        },
+        "id": "auth:bj-public:ganvie-stilt-town",
+        "location_precision": null,
+        "names": [
+          "Historic Ganvié Lake Town",
+          "冈维耶历史水上聚落",
+          "Cité lacustre de Ganvié",
+          "Ganvié"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          2.39,
+          6.4681
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Names Ganvié as the lake settlement covered by the National Cultural Heritage designation.",
+            "id": "auth:bj-public:ganvie-stilt-town:bj-ganvie-decree.html",
+            "license": null,
+            "publisher": "Ministère de la Justice et de la Législation, Bénin",
+            "revision": "Décret n° 2026-057, 4 March 2026. Original SHA-256 d7221e15b2e94479eaaf9dea349be737c82132ed822307e973e969d5c10716a3.",
+            "title": "Official publication page for Ganvié national cultural heritage decree",
+            "uri": "https://textes.justice.bj/document/view/decret-n-2026-057-portant-classement-du-bien-culturel-denomme-cite-lacustre-de-ganvie-au-patrimoine-culturel-national-du-04-mars-2026-de-la-republique-du-benin"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Classifies the Cité lacustre de Ganvié as national cultural heritage.",
+            "id": "auth:bj-public:ganvie-stilt-town:bj-ganvie-decree-signed.pdf",
+            "license": null,
+            "publisher": "Ministère de la Justice et de la Législation, Bénin",
+            "revision": "Décret n° 2026-057, 4 March 2026, signed official document. Original SHA-256 7df9bb9b732979bc27b021b75cc8063b1bb460fa34a9b3af8589da87a2e190f0.",
+            "title": "National cultural heritage decree for the lake town of Ganvié",
+            "uri": "https://textes.justice.bj/documents/decret-n-2026-057-portant-classement-du-bien-culturel-denomme-cite-lacustre-de-ganvie-au-patrimoine-culturel-national-du-04-mars-2026-de-la-republique-du-benin/download?download_link=documents/September2026/bqVJk803Kj7GUNyGbKOk.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes Ganvié’s stilt architecture and the surrounding lower Ouémé valley context.",
+            "id": "auth:bj-public:ganvie-stilt-town:bj-ganvie-unesco-academic.pdf",
+            "license": null,
+            "publisher": "Souayibou Varissou / École du Patrimoine Africain / UNESCO",
+            "revision": "Authenticity and integrity conference abstract book, PDF p. 36. Original SHA-256 2ed65c43b1a38ef293664a3fbe84db9a56cc4dd65058b799ae5f441330a1e4bf.",
+            "title": "Heritage research description of the lakeside town of Ganvié",
+            "uri": "https://articles.unesco.org/sites/default/files/medias/fichiers/2025/07/Abstract%20Book%20V5%20Amended.pdf#page=36"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map node for the named landmark or access point.",
+            "id": "auth:bj-public:ganvie-stilt-town:bj-ganvie-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 2508223246 v9. Original SHA-256 1dcb4cd2c7188f4453ccb2727e070e8240a55703ab78b9b2ac0b77f7aca45da6.",
+            "title": "Published town representative point for Ganvié",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2508223246/9.json"
+          }
+        ],
+        "source_uri": "https://textes.justice.bj/document/view/decret-n-2026-057-portant-classement-du-bien-culturel-denomme-cite-lacustre-de-ganvie-au-patrimoine-culturel-national-du-04-mars-2026-de-la-republique-du-benin",
+        "title": "Historic Ganvié Lake Town",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bj-ganvie-decree.html",
+          "sha256": "d7221e15b2e94479eaaf9dea349be737c82132ed822307e973e969d5c10716a3",
+          "uri": "https://textes.justice.bj/document/view/decret-n-2026-057-portant-classement-du-bien-culturel-denomme-cite-lacustre-de-ganvie-au-patrimoine-culturel-national-du-04-mars-2026-de-la-republique-du-benin"
+        },
+        {
+          "filename": "bj-ganvie-decree-signed.pdf",
+          "sha256": "7df9bb9b732979bc27b021b75cc8063b1bb460fa34a9b3af8589da87a2e190f0",
+          "uri": "https://textes.justice.bj/documents/decret-n-2026-057-portant-classement-du-bien-culturel-denomme-cite-lacustre-de-ganvie-au-patrimoine-culturel-national-du-04-mars-2026-de-la-republique-du-benin/download?download_link=documents/September2026/bqVJk803Kj7GUNyGbKOk.pdf"
+        },
+        {
+          "filename": "bj-ganvie-unesco-academic.pdf",
+          "sha256": "2ed65c43b1a38ef293664a3fbe84db9a56cc4dd65058b799ae5f441330a1e4bf",
+          "uri": "https://articles.unesco.org/sites/default/files/medias/fichiers/2025/07/Abstract%20Book%20V5%20Amended.pdf#page=36"
+        },
+        {
+          "filename": "bj-ganvie-osm.json",
+          "sha256": "1dcb4cd2c7188f4453ccb2727e070e8240a55703ab78b9b2ac0b77f7aca45da6",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2508223246/9.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative centre of the historic terminal building, separately mapped from the present light rail and bus stops.",
+        "point": [
+          38.75322,
+          9.00945
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/27436703/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The Addis Ababa Structure Plan page 9 lists the surviving La Gare public station. The historical reporting identifies the exact terminal building inaugurated in 1929, distinguishes it from subsequent light rail and separates inauguration from the opening history of the railway itself. Rebuilt named source way 27436703 v5 and confirmed the point is inside its building geometry. Checked original source hashes and the full 7,602-record frozen catalogue, prior author cohorts and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative centre of the historic terminal building, separately mapped from the present light rail and bus stops.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Addis Ababa City Government (public mirror)",
+          "The Reporter Ethiopia",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The historic terminus building of the old railway connecting Addis Ababa with Djibouti. This station building was inaugurated in 1929.",
+        "description_zh": "亚的斯亚贝巴至吉布提旧铁路的终点站建筑，于1929年启用。",
+        "details": "亚的斯亚贝巴至吉布提旧铁路的终点站建筑，于1929年启用。",
+        "geography": {
+          "authority_id": "supplement:auth:et-public:addis-ababa-la-gare",
+          "countries": [
+            "ET"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Includes La Gare among historic public buildings surviving in Addis Ababa.",
+            "id": "auth:et-public:addis-ababa-la-gare:et-addis-la-gare-cultural-plan.pdf",
+            "license": null,
+            "publisher": "Addis Ababa City Government (public mirror)",
+            "revision": "Addis Ababa City Structure Plan 2017–2027, PDF p. 9. Original SHA-256 de1e3ced1a91d1213c751f14fa9de9d43c8c98dc2885758baa45a6e85c378055.",
+            "title": "Addis Ababa City Structure Plan: La Gare railway station",
+            "uri": "https://www.lawethiopia.com/images/addis%20ababa/Addis-Ababa-City-Structure-Plan-Summary-Report-%282017-2027%29.pdf#page=9"
+          }
+        },
+        "id": "auth:et-public:addis-ababa-la-gare",
+        "location_precision": null,
+        "names": [
+          "Historic La Gare Railway Station, Addis Ababa",
+          "亚的斯亚贝巴勒格哈尔旧站",
+          "Legehar train station",
+          "Gare historique d’Addis-Abeba",
+          "La Gare d’Addis-Abeba"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          38.75322,
+          9.00945
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Includes La Gare among historic public buildings surviving in Addis Ababa.",
+            "id": "auth:et-public:addis-ababa-la-gare:et-addis-la-gare-cultural-plan.pdf",
+            "license": null,
+            "publisher": "Addis Ababa City Government (public mirror)",
+            "revision": "Addis Ababa City Structure Plan 2017–2027, PDF p. 9. Original SHA-256 de1e3ced1a91d1213c751f14fa9de9d43c8c98dc2885758baa45a6e85c378055.",
+            "title": "Addis Ababa City Structure Plan: La Gare railway station",
+            "uri": "https://www.lawethiopia.com/images/addis%20ababa/Addis-Ababa-City-Structure-Plan-Summary-Report-%282017-2027%29.pdf#page=9"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the 1929 terminal building and distinguishes it from active rail transport.",
+            "id": "auth:et-public:addis-ababa-la-gare:et-addis-la-gare-historical.html",
+            "license": null,
+            "publisher": "The Reporter Ethiopia",
+            "revision": "Retrieved public source. Original SHA-256 7a50181465cf017431b38ed042bae4eaf22c2afc3855867f0eb441135258511a.",
+            "title": "History of the old La Gare terminus",
+            "uri": "https://www.thereporterethiopia.com/3034/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:et-public:addis-ababa-la-gare:et-addis-la-gare-shape.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 27436703 v5. Original SHA-256 78e24a967f2dcb95f6459a983bbc0267937ec06143ebc752d7075748e9207124.",
+            "title": "Former La Gare terminal building footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/27436703/full.json"
+          }
+        ],
+        "source_uri": "https://www.lawethiopia.com/images/addis%20ababa/Addis-Ababa-City-Structure-Plan-Summary-Report-%282017-2027%29.pdf#page=9",
+        "title": "Historic La Gare Railway Station, Addis Ababa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "et-addis-la-gare-cultural-plan.pdf",
+          "sha256": "de1e3ced1a91d1213c751f14fa9de9d43c8c98dc2885758baa45a6e85c378055",
+          "uri": "https://www.lawethiopia.com/images/addis%20ababa/Addis-Ababa-City-Structure-Plan-Summary-Report-%282017-2027%29.pdf#page=9"
+        },
+        {
+          "filename": "et-addis-la-gare-historical.html",
+          "sha256": "7a50181465cf017431b38ed042bae4eaf22c2afc3855867f0eb441135258511a",
+          "uri": "https://www.thereporterethiopia.com/3034/"
+        },
+        {
+          "filename": "et-addis-la-gare-shape.json",
+          "sha256": "78e24a967f2dcb95f6459a983bbc0267937ec06143ebc752d7075748e9207124",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/27436703/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative centre of the named university palace and museum building.",
+        "point": [
+          38.75764,
+          9.04672
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/200657423/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The city's immovable heritage register page 208 identifies Guenete Le’ul at Addis Ababa University separately from the National or Jubilee Palace and identifies the Institute museum. The named public museum footprint and the photographic record support the former palace and museum identity. Rebuilt named source way 200657423 v8 and confirmed the point is inside its building geometry. Checked original source hashes and the full 7,602-record frozen catalogue, prior author cohorts and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative centre of the named university palace and museum building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Addis Ababa City Government (public mirror)",
+          "Wikimedia Commons",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A former imperial palace within Addis Ababa University used for the Institute of Ethiopian Studies’ Ethnographic Museum.",
+        "description_zh": "亚的斯亚贝巴大学校园里的昔日宫殿，是埃塞俄比亚研究所民族志博物馆的馆址。",
+        "details": "亚的斯亚贝巴大学校园里的昔日宫殿，是埃塞俄比亚研究所民族志博物馆的馆址。",
+        "geography": {
+          "authority_id": "supplement:auth:et-public:guenete-leul-palace-ethnographic-museum",
+          "countries": [
+            "ET"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Lists the Guenete Le’ul Palace and Institute of Ethiopian Studies museum separately from the National or Jubilee Palace.",
+            "id": "auth:et-public:guenete-leul-palace-ethnographic-museum:et-addis-la-gare-cultural-plan.pdf",
+            "license": null,
+            "publisher": "Addis Ababa City Government (public mirror)",
+            "revision": "Addis Ababa City Structure Plan 2017–2027, PDF p. 208. Original SHA-256 de1e3ced1a91d1213c751f14fa9de9d43c8c98dc2885758baa45a6e85c378055.",
+            "title": "Addis Ababa immovable heritage register: Guenete Le’ul Palace and Ethnographic Museum",
+            "uri": "https://www.lawethiopia.com/images/addis%20ababa/Addis-Ababa-City-Structure-Plan-Summary-Report-%282017-2027%29.pdf#page=208"
+          }
+        },
+        "id": "auth:et-public:guenete-leul-palace-ethnographic-museum",
+        "location_precision": null,
+        "names": [
+          "Guenete Le’ul Palace and Ethnographic Museum, Addis Ababa",
+          "亚的斯亚贝巴格内特莱乌尔旧宫与民族志博物馆",
+          "Institute of Ethiopian Studies Museum",
+          "Ethnographic Museum of Addis Ababa",
+          "Guenete Le’ul Palace"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          38.75764,
+          9.04672
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Lists the Guenete Le’ul Palace and Institute of Ethiopian Studies museum separately from the National or Jubilee Palace.",
+            "id": "auth:et-public:guenete-leul-palace-ethnographic-museum:et-addis-la-gare-cultural-plan.pdf",
+            "license": null,
+            "publisher": "Addis Ababa City Government (public mirror)",
+            "revision": "Addis Ababa City Structure Plan 2017–2027, PDF p. 208. Original SHA-256 de1e3ced1a91d1213c751f14fa9de9d43c8c98dc2885758baa45a6e85c378055.",
+            "title": "Addis Ababa immovable heritage register: Guenete Le’ul Palace and Ethnographic Museum",
+            "uri": "https://www.lawethiopia.com/images/addis%20ababa/Addis-Ababa-City-Structure-Plan-Summary-Report-%282017-2027%29.pdf#page=208"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The georeferenced photograph shows the former palace occupied by the university’s ethnographic museum.",
+            "id": "auth:et-public:guenete-leul-palace-ethnographic-museum:et-addis-ethnological-commons.html",
+            "license": null,
+            "publisher": "Wikimedia Commons",
+            "revision": "Retrieved public source. Original SHA-256 5775d64e1cfaa74624f1d3af8710c4ad9fa48b18eb5bb37b1830ff6bd2f4e501.",
+            "title": "Public photograph of the Ethnographic Museum at the former palace",
+            "uri": "https://commons.wikimedia.org/wiki/File:Ethnographic_Museum,_Addis_Ababa.jpg"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:et-public:guenete-leul-palace-ethnographic-museum:et-addis-ethnological-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 200657423 v8. Original SHA-256 90112eb5956198c56bbaaa00760be865f838e14436891d58e4b74ae91aaae047.",
+            "title": "Named Institute of Ethiopian Studies ethnographic museum building",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/200657423/full.json"
+          }
+        ],
+        "source_uri": "https://www.lawethiopia.com/images/addis%20ababa/Addis-Ababa-City-Structure-Plan-Summary-Report-%282017-2027%29.pdf#page=208",
+        "title": "Guenete Le’ul Palace and Ethnographic Museum, Addis Ababa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "et-addis-la-gare-cultural-plan.pdf",
+          "sha256": "de1e3ced1a91d1213c751f14fa9de9d43c8c98dc2885758baa45a6e85c378055",
+          "uri": "https://www.lawethiopia.com/images/addis%20ababa/Addis-Ababa-City-Structure-Plan-Summary-Report-%282017-2027%29.pdf#page=208"
+        },
+        {
+          "filename": "et-addis-ethnological-commons.html",
+          "sha256": "5775d64e1cfaa74624f1d3af8710c4ad9fa48b18eb5bb37b1830ff6bd2f4e501",
+          "uri": "https://commons.wikimedia.org/wiki/File:Ethnographic_Museum,_Addis_Ababa.jpg"
+        },
+        {
+          "filename": "et-addis-ethnological-osm.json",
+          "sha256": "90112eb5956198c56bbaaa00760be865f838e14436891d58e4b74ae91aaae047",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/200657423/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point of the public site museum building, rather than a prehistoric findspot.",
+        "point": [
+          36.2839,
+          -0.4514
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/295491016/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The National Museums of Kenya identify the Lower Pleistocene and Acheulean research context and public site museum. The map shape is scoped to the managed interpretation building, distinct from any archaeological findspot and from the existing Hyrax Hill and Olorgesailie sites. Rebuilt named source way 295491016 v2 and confirmed the point is inside its building geometry. Checked original source hashes and the full 7,602-record frozen catalogue, prior author cohorts and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point of the public site museum building, rather than a prehistoric findspot.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Museums of Kenya",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A Pleistocene archaeological site in the Kenyan Rift Valley known for Acheulean stone tools. The managed site includes a public museum.",
+        "description_zh": "肯尼亚裂谷的更新世考古遗址，以阿舍利石器著称。遗址设有对公众开放的博物馆。",
+        "details": "肯尼亚裂谷的更新世考古遗址，以阿舍利石器著称。遗址设有对公众开放的博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:ke-public:kariandusi-prehistoric-site",
+          "countries": [
+            "KE"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes the Pleistocene archaeological site and Acheulean stone tools from Kariandusi.",
+            "id": "auth:ke-public:kariandusi-prehistoric-site:ke-kariandusi-heritage.html",
+            "license": null,
+            "publisher": "National Museums of Kenya",
+            "revision": "Retrieved public source. Original SHA-256 3f0b89cd19d8a909ab75bef7ef2bd1e8606c7e8a42e3a61beadbb1ab25bcbc88.",
+            "title": "Kariandusi archaeological site and public museum",
+            "uri": "https://museums.or.ke/kariandusi-museum/"
+          }
+        },
+        "id": "auth:ke-public:kariandusi-prehistoric-site",
+        "location_precision": null,
+        "names": [
+          "Kariandusi Prehistoric Site",
+          "卡里安杜西史前遗址",
+          "Kariandusi Pre-Historic Site",
+          "Kariandusi Museum"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          36.2839,
+          -0.4514
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes the Pleistocene archaeological site and Acheulean stone tools from Kariandusi.",
+            "id": "auth:ke-public:kariandusi-prehistoric-site:ke-kariandusi-heritage.html",
+            "license": null,
+            "publisher": "National Museums of Kenya",
+            "revision": "Retrieved public source. Original SHA-256 3f0b89cd19d8a909ab75bef7ef2bd1e8606c7e8a42e3a61beadbb1ab25bcbc88.",
+            "title": "Kariandusi archaeological site and public museum",
+            "uri": "https://museums.or.ke/kariandusi-museum/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies Kariandusi as a managed public museum and archaeological visitor site.",
+            "id": "auth:ke-public:kariandusi-prehistoric-site:ke-kariandusi-heritage-visits.html",
+            "license": null,
+            "publisher": "National Museums of Kenya",
+            "revision": "Retrieved public source. Original SHA-256 a363b1c2e58eb329656283b564d6ddba91eb1177525f9164e6f73a6a34ad2221.",
+            "title": "Kariandusi Prehistoric Site public admission page",
+            "uri": "https://nmkpay.ecitizen.go.ke/museum-entry/kariandusi-prehistoric-site/guests"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:ke-public:kariandusi-prehistoric-site:ke-kariandusi-site-museum-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 295491016 v2. Original SHA-256 a9df34a59a9b48973bb69f92552dee64e59f13674100b18b298eb31ab5f8a8f5.",
+            "title": "Public named Kariandusi interpretation museum building footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/295491016/full.json"
+          }
+        ],
+        "source_uri": "https://museums.or.ke/kariandusi-museum/",
+        "title": "Kariandusi Prehistoric Site",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ke-kariandusi-heritage.html",
+          "sha256": "3f0b89cd19d8a909ab75bef7ef2bd1e8606c7e8a42e3a61beadbb1ab25bcbc88",
+          "uri": "https://museums.or.ke/kariandusi-museum/"
+        },
+        {
+          "filename": "ke-kariandusi-heritage-visits.html",
+          "sha256": "a363b1c2e58eb329656283b564d6ddba91eb1177525f9164e6f73a6a34ad2221",
+          "uri": "https://nmkpay.ecitizen.go.ke/museum-entry/kariandusi-prehistoric-site/guests"
+        },
+        {
+          "filename": "ke-kariandusi-site-museum-osm.json",
+          "sha256": "a9df34a59a9b48973bb69f92552dee64e59f13674100b18b298eb31ab5f8a8f5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/295491016/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative centre of the named historic house, distinct from the heritage museum and barracoon.",
+        "point": [
+          2.88659,
+          6.41213
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/658029407/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The Badagry government and National Open University identify the 1845 CMS vicarage and its waterfront site. The federal proposal listing names it separately from the Barracoon. The named footprint is roughly 276 m from the already plotted Barracoon and about 294 m from the separate heritage museum. Rebuilt named source way 658029407 v2 and confirmed the point is inside its building geometry. Checked original source hashes and the full 7,602-record frozen catalogue, prior author cohorts and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative centre of the named historic house, distinct from the heritage museum and barracoon.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Badagry Local Government",
+          "National Commission for Museums and Monuments, Nigeria",
+          "National Open University of Nigeria",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A former nineteenth-century mission residence on the waterfront in Badagry, completed in 1845. It is commonly known as the First Storey Building.",
+        "description_zh": "巴达格里滨水地带的19世纪传教士旧居，1845年建成，通常称为第一座楼房。",
+        "details": "巴达格里滨水地带的19世纪传教士旧居，1845年建成，通常称为第一座楼房。",
+        "geography": {
+          "authority_id": "supplement:auth:ng-public:badagry-first-storey-building",
+          "countries": [
+            "NG"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the building in Boekoh quarters as a former CMS residence dating to 1845.",
+            "id": "auth:ng-public:badagry-first-storey-building:ng-badagry-public-heritage.html",
+            "license": null,
+            "publisher": "Badagry Local Government",
+            "revision": "Retrieved public source. Original SHA-256 164ba6ef4df756149e9fa5320ef87428a561648549671f02904de0ed079ecc5c.",
+            "title": "Historic monuments of Badagry: First Storey Building",
+            "uri": "https://badagry.lg.gov.ng/historical-monuments/"
+          }
+        },
+        "id": "auth:ng-public:badagry-first-storey-building",
+        "location_precision": null,
+        "names": [
+          "Historic First Storey Building, Badagry",
+          "巴达格里第一座楼房历史建筑",
+          "First Storey Building in Nigeria",
+          "Badagry CMS Vicarage"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          2.88659,
+          6.41213
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the building in Boekoh quarters as a former CMS residence dating to 1845.",
+            "id": "auth:ng-public:badagry-first-storey-building:ng-badagry-public-heritage.html",
+            "license": null,
+            "publisher": "Badagry Local Government",
+            "revision": "Retrieved public source. Original SHA-256 164ba6ef4df756149e9fa5320ef87428a561648549671f02904de0ed079ecc5c.",
+            "title": "Historic monuments of Badagry: First Storey Building",
+            "uri": "https://badagry.lg.gov.ng/historical-monuments/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Lists the property as a proposed monument, separate from the Brazilian Barracoon.",
+            "id": "auth:ng-public:badagry-first-storey-building:ng-federal-cultural-sites.html",
+            "license": null,
+            "publisher": "National Commission for Museums and Monuments, Nigeria",
+            "revision": "Retrieved public source. Original SHA-256 cd1a608f8a64efb7c35eb3ff9820bdb283951cefceeada60883b065e312d16b5.",
+            "title": "National proposals register: First Storey Building in Badagry",
+            "uri": "https://museum.ng/national-monuments-in-nigeria/proposed-national-monuments/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Places the surviving 1845 building on the Badagry marina.",
+            "id": "auth:ng-public:badagry-first-storey-building:ng-badagry-historical-guide.pdf",
+            "license": null,
+            "publisher": "National Open University of Nigeria",
+            "revision": "Course HCM 243, PDF p. 100. Original SHA-256 fdce50db2d007ee92a05bf7b3950ca36982f4e6fb633c8c860b6a6c9b9238948.",
+            "title": "Tourist site course guide: First Storey Building",
+            "uri": "https://nou.edu.ng/coursewarecontent/HCM243.pdf#page=100"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:ng-public:badagry-first-storey-building:ng-badagry-missionary-house-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 658029407 v2. Original SHA-256 32605f69f56979e56448e9a431cd7a6ccf7f5fbbc871c71f7e913afd1ba179fb.",
+            "title": "Named footprint of Nigeria’s historic First Storey Building",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/658029407/full.json"
+          }
+        ],
+        "source_uri": "https://badagry.lg.gov.ng/historical-monuments/",
+        "title": "Historic First Storey Building, Badagry",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ng-badagry-public-heritage.html",
+          "sha256": "164ba6ef4df756149e9fa5320ef87428a561648549671f02904de0ed079ecc5c",
+          "uri": "https://badagry.lg.gov.ng/historical-monuments/"
+        },
+        {
+          "filename": "ng-federal-cultural-sites.html",
+          "sha256": "cd1a608f8a64efb7c35eb3ff9820bdb283951cefceeada60883b065e312d16b5",
+          "uri": "https://museum.ng/national-monuments-in-nigeria/proposed-national-monuments/"
+        },
+        {
+          "filename": "ng-badagry-historical-guide.pdf",
+          "sha256": "fdce50db2d007ee92a05bf7b3950ca36982f4e6fb633c8c860b6a6c9b9238948",
+          "uri": "https://nou.edu.ng/coursewarecontent/HCM243.pdf#page=100"
+        },
+        {
+          "filename": "ng-badagry-missionary-house-osm.json",
+          "sha256": "32605f69f56979e56448e9a431cd7a6ccf7f5fbbc871c71f7e913afd1ba179fb",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/658029407/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point of the named public museum in Butiama.",
+        "point": [
+          33.96013,
+          -1.76256
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/3369644037/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The National Museum of Tanzania describes the exhibits about Julius Nyerere and the independence movement and identifies Butiama separately from other Nyerere history sites. The versioned named node represents the public museum in Butiama rather than the adjacent memorial or house. Recomputed the public named marker from node 3369644037 v1. Checked original source hashes and the full 7,602-record frozen catalogue, prior author cohorts and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point of the named public museum in Butiama.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Museum of Tanzania",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A museum in Butiama that presents the life of Julius Nyerere and Tanzania’s independence and state-building history.",
+        "description_zh": "布蒂亚马的纪念博物馆，展示朱利叶斯·尼雷尔的生平及坦桑尼亚独立和国家建设史。",
+        "details": "布蒂亚马的纪念博物馆，展示朱利叶斯·尼雷尔的生平及坦桑尼亚独立和国家建设史。",
+        "geography": {
+          "authority_id": "supplement:auth:tz-public:butiama-nyerere-museum",
+          "countries": [
+            "TZ"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes exhibitions, historic material and public education about Julius Nyerere.",
+            "id": "auth:tz-public:butiama-nyerere-museum:tz-butiama-museum-true-operator.html",
+            "license": null,
+            "publisher": "National Museum of Tanzania",
+            "revision": "National Museum of Tanzania, Butiama museum entry. Original SHA-256 92bd838209cc4e4bf8f95aaaed41a37ba44feb95fbd7d7a6eedc001f3b7bcc5c.",
+            "title": "Mwalimu Julius K. Nyerere Museum public visitor site",
+            "uri": "https://www.nmt.go.tz/pages/memorial-of-mwl-j-k-nyerere"
+          }
+        },
+        "id": "auth:tz-public:butiama-nyerere-museum",
+        "location_precision": null,
+        "names": [
+          "Mwalimu Julius K. Nyerere Museum, Butiama",
+          "布蒂亚马朱利叶斯·尼雷尔纪念博物馆",
+          "Makumbusho ya Mwalimu Julius Nyerere",
+          "Mwalimu Julius Nyerere Museum"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          33.96013,
+          -1.76256
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes exhibitions, historic material and public education about Julius Nyerere.",
+            "id": "auth:tz-public:butiama-nyerere-museum:tz-butiama-museum-true-operator.html",
+            "license": null,
+            "publisher": "National Museum of Tanzania",
+            "revision": "National Museum of Tanzania, Butiama museum entry. Original SHA-256 92bd838209cc4e4bf8f95aaaed41a37ba44feb95fbd7d7a6eedc001f3b7bcc5c.",
+            "title": "Mwalimu Julius K. Nyerere Museum public visitor site",
+            "uri": "https://www.nmt.go.tz/pages/memorial-of-mwl-j-k-nyerere"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the memorial museum in Butiama, Mara Region.",
+            "id": "auth:tz-public:butiama-nyerere-museum:tz-national-museum-memorial-locations.html",
+            "license": null,
+            "publisher": "National Museum of Tanzania",
+            "revision": "Retrieved public source. Original SHA-256 f9778ebb5e2e5bfc0770fde3926b22d061e2bb8d00edc3d85cb30e232ab00088.",
+            "title": "National museums catalogue: Mwalimu Julius K. Nyerere Museum, Butiama",
+            "uri": "https://www.nmt.go.tz/historical-centers/all-museum-centers"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map node for the named landmark or access point.",
+            "id": "auth:tz-public:butiama-nyerere-museum:tz-butiama-site-point.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 3369644037 v1. Original SHA-256 0774885c6b6050581d32ad201bb4a0c6cdd9bca03158a388dc23703e2cc8c9ea.",
+            "title": "Named museum point in Butiama",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/3369644037/1.json"
+          }
+        ],
+        "source_uri": "https://www.nmt.go.tz/pages/memorial-of-mwl-j-k-nyerere",
+        "title": "Mwalimu Julius K. Nyerere Museum, Butiama",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tz-butiama-museum-true-operator.html",
+          "sha256": "92bd838209cc4e4bf8f95aaaed41a37ba44feb95fbd7d7a6eedc001f3b7bcc5c",
+          "uri": "https://www.nmt.go.tz/pages/memorial-of-mwl-j-k-nyerere"
+        },
+        {
+          "filename": "tz-national-museum-memorial-locations.html",
+          "sha256": "f9778ebb5e2e5bfc0770fde3926b22d061e2bb8d00edc3d85cb30e232ab00088",
+          "uri": "https://www.nmt.go.tz/historical-centers/all-museum-centers"
+        },
+        {
+          "filename": "tz-butiama-site-point.json",
+          "sha256": "0774885c6b6050581d32ad201bb4a0c6cdd9bca03158a388dc23703e2cc8c9ea",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/3369644037/1.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Site representative anchor at the publicly identified Old Boma within Mikindani’s conservation area.",
+        "point": [
+          40.118611,
+          -10.281944
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.tanroads.go.tz/common/attachments/disclosure/q7d90b5388a8ea81e152ff922771b8cc.pdf#page=17",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The National Museum of Tanzania identifies the historical port settlement and its built heritage. TANROADS Table 2-3 page 17 separately names and surveys the Old Boma anchor within the conservation area. The representative point describes the broader port town, excluding the separate Nyerere house in the same source table. Recomputed the table’s named Old Boma reference from WGS84 sexagesimal latitude and longitude. Checked original source hashes and the full 7,602-record frozen catalogue, prior author cohorts and 5,851 mapped components.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Site representative anchor at the publicly identified Old Boma within Mikindani’s conservation area.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Museum of Tanzania",
+          "Tanzania National Roads Agency"
+        ],
+        "description": "The historic port town of Mikindani in southern Tanzania, with an ensemble of early masonry houses, public buildings and trading heritage.",
+        "description_zh": "坦桑尼亚南部的历史港镇，保留成组石砌住宅、公共历史建筑及海上贸易遗产。",
+        "details": "坦桑尼亚南部的历史港镇，保留成组石砌住宅、公共历史建筑及海上贸易遗产。",
+        "geography": {
+          "authority_id": "supplement:auth:tz-public:mikindani-historic-town",
+          "countries": [
+            "TZ"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes Mikindani as a historic port, gives its built heritage and identifies public heritage tours.",
+            "id": "auth:tz-public:mikindani-historic-town:tz-mikindani-town-operator.html",
+            "license": null,
+            "publisher": "National Museum of Tanzania",
+            "revision": "Retrieved public source. Original SHA-256 d24e174a779db65a342ae7cec66a8114561554cc83247bc06bb62a54ea5242cd.",
+            "title": "Historical centre of Mikindani Old Town",
+            "uri": "https://www.nmt.go.tz/pages/mikindani-old-town-2"
+          }
+        },
+        "id": "auth:tz-public:mikindani-historic-town",
+        "location_precision": null,
+        "names": [
+          "Mikindani Historic Town",
+          "米金达尼历史港镇",
+          "Mji Mkongwe Mikindani",
+          "Mikindani Old Town"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          40.118611,
+          -10.281944
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes Mikindani as a historic port, gives its built heritage and identifies public heritage tours.",
+            "id": "auth:tz-public:mikindani-historic-town:tz-mikindani-town-operator.html",
+            "license": null,
+            "publisher": "National Museum of Tanzania",
+            "revision": "Retrieved public source. Original SHA-256 d24e174a779db65a342ae7cec66a8114561554cc83247bc06bb62a54ea5242cd.",
+            "title": "Historical centre of Mikindani Old Town",
+            "uri": "https://www.nmt.go.tz/pages/mikindani-old-town-2"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Maps the historic town and supplies the coordinates of the Old Boma within the defined conservation area.",
+            "id": "auth:tz-public:mikindani-historic-town:tz-mikindani-town-government.pdf",
+            "license": null,
+            "publisher": "Tanzania National Roads Agency",
+            "revision": "Cultural Heritage Management Plan, Table 2-3, PDF pp. 14–17. Original SHA-256 a4765600b58794fab89bef42ab6801de386afb2337d4203d932a2d7d35ce86b1.",
+            "title": "Mikindani Historic Town: conservation scope and surveyed landmarks",
+            "uri": "https://www.tanroads.go.tz/common/attachments/disclosure/q7d90b5388a8ea81e152ff922771b8cc.pdf#page=17"
+          }
+        ],
+        "source_uri": "https://www.nmt.go.tz/pages/mikindani-old-town-2",
+        "title": "Mikindani Historic Town",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tz-mikindani-town-operator.html",
+          "sha256": "d24e174a779db65a342ae7cec66a8114561554cc83247bc06bb62a54ea5242cd",
+          "uri": "https://www.nmt.go.tz/pages/mikindani-old-town-2"
+        },
+        {
+          "filename": "tz-mikindani-town-government.pdf",
+          "sha256": "a4765600b58794fab89bef42ab6801de386afb2337d4203d932a2d7d35ce86b1",
+          "uri": "https://www.tanroads.go.tz/common/attachments/disclosure/q7d90b5388a8ea81e152ff922771b8cc.pdf#page=17"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "非洲低覆盖地区具名公共遗产地点"
+}

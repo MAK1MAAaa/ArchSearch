@@ -104,7 +104,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("VI", "auth:nps-caribbean:", 4),
             ("PE", "auth:pe-mincul:", 9),
             ("IN", "auth:in-public:", 51),
-            ("LK", "auth:lk-public:", 6),
+            ("LK", "auth:lk-public:", 7),
             ("BD", "auth:bd-public:", 14),
             ("NP", "auth:np-public:", 10),
             ("PK", "auth:pk-public:", 7),
@@ -129,9 +129,9 @@ def test_public_point_search_catalogue_and_provenance(
             ("WS", "auth:ws-public:", 11),
             ("FJ", "auth:fj-public:", 11),
             ("VU", "auth:vu-public:", 11),
-            ("TZ", "auth:tz-public:", 8),
+            ("TZ", "auth:tz-public:", 10),
             ("UG", "auth:ug-public:", 12),
-            ("KE", "auth:ke-public:", 6),
+            ("KE", "auth:ke-public:", 7),
             ("UY", "auth:uy-public:", 11),
             ("PY", "auth:py-public:", 12),
             ("KZ", "auth:kz-public:", 9),
@@ -150,22 +150,22 @@ def test_public_point_search_catalogue_and_provenance(
             ("ZW", "auth:zw-public:", 11),
             ("ZM", "auth:zm-public:", 13),
             ("ID", "auth:id-public:", 19),
-            ("KG", "auth:kg-public:", 10),
+            ("KG", "auth:kg-public:", 12),
             ("TJ", "auth:tj-public:", 10),
             ("GB", "auth:gb-dfc-hed:", 60),
             ("SN", "auth:sn-public:", 8),
-            ("BJ", "auth:bj-public:", 10),
+            ("BJ", "auth:bj-public:", 11),
             ("TG", "auth:tg-public:", 12),
             ("GH", "auth:gh-public:", 13),
-            ("NG", "auth:ng-public:", 10),
+            ("NG", "auth:ng-public:", 11),
             ("PH", "auth:ph-public:", 10),
             ("MY", "auth:my-public:", 11),
             ("EE", "auth:ee-kpois:", 11),
             ("LV", "auth:lv-public:", 14),
             ("AL", "auth:al-public:", 12),
             ("MK", "auth:mk-public:", 12),
-            ("OM", "auth:om-public:", 7),
-            ("BH", "auth:bh-public:", 9),
+            ("OM", "auth:om-public:", 11),
+            ("BH", "auth:bh-public:", 12),
             ("QA", "auth:qa-public:", 13),
             ("GE", "auth:ge-public:", 10),
             ("AM", "auth:am-public:", 10),
@@ -176,14 +176,14 @@ def test_public_point_search_catalogue_and_provenance(
             ("MD", "auth:md-public:", 14),
             ("RO", "auth:ro-public:", 10),
             ("BM", "auth:bm-public:", 13),
-            ("KY", "auth:ky-public:", 12),
+            ("KY", "auth:ky-public:", 13),
             ("NU", "auth:nu-public:", 14),
             ("KR", "auth:kr-khs:", 21),
             ("BG", "auth:bg-public:", 9),
             ("RS", "auth:rs-public:", 10),
             ("RW", "auth:rw-public:", 14),
-            ("LA", "auth:la-public:", 10),
-            ("BT", "auth:bt-public:", 12),
+            ("LA", "auth:la-public:", 11),
+            ("BT", "auth:bt-public:", 15),
             ("DZ", "auth:dz-public:", 5),
             ("SE", "auth:se-public:", 26),
             ("SE", "auth:se-raa:", 2),
@@ -192,10 +192,10 @@ def test_public_point_search_catalogue_and_provenance(
             ("CM", "auth:cm-public:", 12),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 10),
-            ("CN", "auth:cn-public:", 613),
+            ("CN", "auth:cn-public:", 649),
             ("TR", "auth:tr-public:", 13),
             ("MZ", "auth:mz-public:", 15),
-            ("AO", "auth:ao-public:", 10),
+            ("AO", "auth:ao-public:", 12),
             ("CZ", "auth:cz-npu:", 28),
             ("SL", "auth:sl-public:", 11),
             ("LR", "auth:lr-public:", 12),
@@ -211,8 +211,8 @@ def test_public_point_search_catalogue_and_provenance(
             ("AU", "auth:au-sa-shr:", 8),
             ("AU", "auth:au-nsw-shr:", 5),
             ("US", "auth:us-southwest:", 14),
-            ("AZ", "auth:az-public:", 8),
-            ("AW", "auth:aw-public:", 12),
+            ("AZ", "auth:az-public:", 13),
+            ("AW", "auth:aw-public:", 13),
             ("CW", "auth:cw-public:", 12),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
@@ -247,7 +247,7 @@ def test_public_point_search_catalogue_and_provenance(
             source["license"] == "CC BY 4.0" and "New South Wales" in source["publisher"]
             for source in elizabeth_farm["source_refs"]
         )
-        assert {"id": "AW", "label": "Aruba", "count": 12} in countries
+        assert {"id": "AW", "label": "Aruba", "count": 13} in countries
         assert {"id": "CW", "label": "Curaçao", "count": 12} in countries
         bushiribana = client.get("/api/sites/auth:aw-public:geonames-10280574").json()
         assert bushiribana["repr_point"] == [-69.97677, 12.55355]
@@ -490,7 +490,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert "its own ticketed route" in pelisor["details"]
 
         assert {"id": "BM", "label": "Bermuda", "count": 13} in countries
-        assert {"id": "KY", "label": "Cayman Islands", "count": 12} in countries
+        assert {"id": "KY", "label": "Cayman Islands", "count": 13} in countries
         talava = client.get("/api/sites/auth:nu-public:talava-arches").json()
         assert talava["repr_point"] == [-169.87741666666668, -18.95925]
         assert any(

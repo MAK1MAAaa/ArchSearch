@@ -1,0 +1,924 @@
+{
+  "base_count": 8019,
+  "base_ids_sha256": "0332184a63d1b179ed21c88e6f47a8fbca6fb43c5eab0888aed70f7a967a41ef",
+  "base_sites_sha256": "45bc1dc9905afcccbf8cb8cdfae3ed1f75c8204d0c67dea3a52442661f2090a6",
+  "cohort_version": "eastern-caribbean-archaeological-and-historic-places-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative gazetteer point for the protected hill landscape at locality scale.",
+        "point": [
+          -61.8493,
+          17.0739
+        ],
+        "precision": 0.0001,
+        "rank": null,
+        "source_uri": "https://download.geonames.org/export/dump/AG.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the scanned National Parks Order 2008 No. 62 schedule on PDF page 5 and the archaeological conference description of MA-15. It records pottery and stone material on the slopes without establishing a human origin for the standing rock formations. Independently matched GeoNames row 11881381 to the representative hill point and checked that no exact site, name or surveyed point is already registered.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative gazetteer point for the protected hill landscape at locality scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Archaeological Congress of the Caribbean, proceedings preserved by University of Florida",
+          "Government of Antigua and Barbuda",
+          "Archaeology Antigua",
+          "GeoNames"
+        ],
+        "description": "Archaeologists have documented pre-Columbian pottery and stone artefacts at this protected hill locality. Unusual standing rocks occur across its volcanic summit and slopes.",
+        "description_zh": "考古调查在这片受保护的山地记录了前哥伦布时期的陶片和石质遗物。山顶与坡地还分布着形态特殊的直立岩石。",
+        "details": "考古调查在这片受保护的山地记录了前哥伦布时期的陶片和石质遗物。山顶与坡地还分布着形态特殊的直立岩石。",
+        "geography": {
+          "authority_id": "supplement:auth:ag-public:green-castle-hill-archaeological-landscape",
+          "countries": [
+            "AG"
+          ],
+          "note": "Representative gazetteer point for the protected hill landscape at locality scale.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Distinguishes named site MA-15 on Green Castle Hill from neighbouring territories and reports pre-Columbian archaeological material.",
+            "id": "auth:ag-public:green-castle-hill-archaeological-landscape:source-1",
+            "license": null,
+            "publisher": "Archaeological Congress of the Caribbean, proceedings preserved by University of Florida",
+            "revision": "Congress proceedings, site location and setting, physical page 2. Original SHA-256 d7630824d95fa3152da1001a69a959522b65f93cdd17c0f927c533e92ce2e031.",
+            "title": "Archaeological Site Survey — Green Castle Hill",
+            "uri": "https://ufdcimages.uflib.ufl.edu/AA/00/06/19/61/00716/18-A10.pdf#page=2"
+          }
+        },
+        "id": "auth:ag-public:green-castle-hill-archaeological-landscape",
+        "location_precision": null,
+        "names": [
+          "安提瓜绿堡山考古地段",
+          "Greencastle Hill, Antigua",
+          "Green Castle Hill archaeological site MA-15"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.8493,
+          17.0739
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Distinguishes named site MA-15 on Green Castle Hill from neighbouring territories and reports pre-Columbian archaeological material.",
+            "id": "auth:ag-public:green-castle-hill-archaeological-landscape:source-1",
+            "license": null,
+            "publisher": "Archaeological Congress of the Caribbean, proceedings preserved by University of Florida",
+            "revision": "Congress proceedings, site location and setting, physical page 2. Original SHA-256 d7630824d95fa3152da1001a69a959522b65f93cdd17c0f927c533e92ce2e031.",
+            "title": "Archaeological Site Survey — Green Castle Hill",
+            "uri": "https://ufdcimages.uflib.ufl.edu/AA/00/06/19/61/00716/18-A10.pdf#page=2"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies Green Castle Hill National Park and its protected area under the National Parks Act.",
+            "id": "auth:ag-public:green-castle-hill-archaeological-landscape:source-2",
+            "license": null,
+            "publisher": "Government of Antigua and Barbuda",
+            "revision": "Statutory Instrument 2008 No. 62, Schedule, PDF p. 5. Original SHA-256 3da93b7450ec61cc4ac1f54f3632504b42308ba39b085cc211c226aae93622de.",
+            "title": "National Parks (Green Castle Hill) Order, 2008",
+            "uri": "https://laws.gov.ag/wp-content/uploads/2022/12/No.-62-of-2008-National-Parks-Green-Castle-Hill-Order-2008.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Reports archaeological material in the protected volcanic landscape and describes unresolved interpretations of the origin of the standing rocks.",
+            "id": "auth:ag-public:green-castle-hill-archaeological-landscape:source-3",
+            "license": null,
+            "publisher": "Archaeology Antigua",
+            "revision": "Public archaeological survey project profile. Original SHA-256 0670eeba29eff987e49e5a4153135a7247054ee3ae16b5c860d2f1e05bceba78.",
+            "title": "Green Castle Hill",
+            "uri": "https://www.archaeologyantigua.org/index.php/green-castle-hill"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The gazetteer identifies the named hill as feature 11881381 with WGS84 coordinates.",
+            "id": "auth:ag-public:green-castle-hill-archaeological-landscape:source-4",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "AG dataset, feature 11881381, row modified 11 June 2018. Original SHA-256 d77d6a4bc09bbeb273819c1b4282dd704c3749e5b3f20f50b3a6036f041571d5.",
+            "title": "Antigua and Barbuda place-name data — Green Castle Hill",
+            "uri": "https://download.geonames.org/export/dump/AG.zip"
+          }
+        ],
+        "source_uri": "https://ufdcimages.uflib.ufl.edu/AA/00/06/19/61/00716/18-A10.pdf#page=2",
+        "title": "Green Castle Hill Archaeological Landscape, Antigua",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ag-archaeol-assoc-green-castle.pdf",
+          "sha256": "d7630824d95fa3152da1001a69a959522b65f93cdd17c0f927c533e92ce2e031",
+          "uri": "https://ufdcimages.uflib.ufl.edu/AA/00/06/19/61/00716/18-A10.pdf#page=2"
+        },
+        {
+          "filename": "ag-green-castle-statutory.pdf",
+          "sha256": "3da93b7450ec61cc4ac1f54f3632504b42308ba39b085cc211c226aae93622de",
+          "uri": "https://laws.gov.ag/wp-content/uploads/2022/12/No.-62-of-2008-National-Parks-Green-Castle-Hill-Order-2008.pdf#page=5"
+        },
+        {
+          "filename": "ag-green-castle-archaeol-assoc.html",
+          "sha256": "0670eeba29eff987e49e5a4153135a7247054ee3ae16b5c860d2f1e05bceba78",
+          "uri": "https://www.archaeologyantigua.org/index.php/green-castle-hill"
+        },
+        {
+          "filename": "ag-geonames-country.zip",
+          "sha256": "d77d6a4bc09bbeb273819c1b4282dd704c3749e5b3f20f50b3a6036f041571d5",
+          "uri": "https://download.geonames.org/export/dump/AG.zip"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point in the named pedestrian courtyard area of Redcliffe Quay.",
+        "point": [
+          -61.84548,
+          17.12009
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/relation/12751398/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the government's cultural account and the historical association's narrative identifying the older Piggot’s Wharf redeveloped as Redcliffe Quay. Independently polygonized relation 12751398 v2, finding a single outer extent with eight inner rings. The point is inside the outer extent and outside every mapped inner building ring.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point in the named pedestrian courtyard area of Redcliffe Quay.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Antigua and Barbuda — Cultural Preservation Online Inventory, Safeguarding and Education",
+          "Historical and Archaeological Society of Antigua and Barbuda",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Redcliffe Quay is a historic waterfront precinct in St John’s, formerly known as Piggot’s Wharf. The surviving and recreated buildings reflect traditional Antiguan architecture.",
+        "description_zh": "雷德克利夫码头是圣约翰斯的历史滨水街区，旧称皮戈特码头。保留和重建的建筑体现了安提瓜传统建筑风格。",
+        "details": "雷德克利夫码头是圣约翰斯的历史滨水街区，旧称皮戈特码头。保留和重建的建筑体现了安提瓜传统建筑风格。",
+        "geography": {
+          "authority_id": "supplement:auth:ag-public:st-johns-historic-redcliffe-quay",
+          "countries": [
+            "AG"
+          ],
+          "note": "Representative point in the named pedestrian courtyard area of Redcliffe Quay.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the historic St John’s quay and describes restoration and reconstruction of the traditional waterfront buildings.",
+            "id": "auth:ag-public:st-johns-historic-redcliffe-quay:source-1",
+            "license": null,
+            "publisher": "Government of Antigua and Barbuda — Cultural Preservation Online Inventory, Safeguarding and Education",
+            "revision": "Government cultural inventory article, published 26 June 2023. Original SHA-256 d06f0c6616f96efe973db173cfed270d1cc58d48a5c38139e3dd31930d2b895e.",
+            "title": "Sites of Memory — Historic Redcliffe Quay",
+            "uri": "https://cpoise.gov.ag/2023/06/26/sites-of-memory/"
+          }
+        },
+        "id": "auth:ag-public:st-johns-historic-redcliffe-quay",
+        "location_precision": null,
+        "names": [
+          "圣约翰斯雷德克利夫历史码头",
+          "Historic Piggot’s Wharf, St John’s",
+          "Redcliffe Quay"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.84548,
+          17.12009
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the historic St John’s quay and describes restoration and reconstruction of the traditional waterfront buildings.",
+            "id": "auth:ag-public:st-johns-historic-redcliffe-quay:source-1",
+            "license": null,
+            "publisher": "Government of Antigua and Barbuda — Cultural Preservation Online Inventory, Safeguarding and Education",
+            "revision": "Government cultural inventory article, published 26 June 2023. Original SHA-256 d06f0c6616f96efe973db173cfed270d1cc58d48a5c38139e3dd31930d2b895e.",
+            "title": "Sites of Memory — Historic Redcliffe Quay",
+            "uri": "https://cpoise.gov.ag/2023/06/26/sites-of-memory/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the former Piggot’s Wharf as the site redeveloped and renamed Redcliffe Quay.",
+            "id": "auth:ag-public:st-johns-historic-redcliffe-quay:source-2",
+            "license": null,
+            "publisher": "Historical and Archaeological Society of Antigua and Barbuda",
+            "revision": "Newsletter 153, April–June 2021, physical page 12. Original SHA-256 10a27aacb4ba4c22c6929ccfe22f5e9e625efa208dc69de61a73fd6dd79d119d.",
+            "title": "The Fibrey — Piggot’s Wharf",
+            "uri": "https://www.antiguamuseums.net/wp-content/uploads/2013/03/HAS-newsletter-2nd-Quarter-2021.pdf#page=12"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The named mapped extent and its original member coordinates.",
+            "id": "auth:ag-public:st-johns-historic-redcliffe-quay:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Relation 12751398 version 2, with member geometry in captured XML. Original SHA-256 aea5e6df5795c1433bae8eb9bb6f05d18458d6060a029e531f5598a9b553cb72.",
+            "title": "OpenStreetMap: Redcliffe Quay Retail Area",
+            "uri": "https://api.openstreetmap.org/api/0.6/relation/12751398/full"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fixed map revision naming the place and defining its ways.",
+            "id": "auth:ag-public:st-johns-historic-redcliffe-quay:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Relation 12751398 version 2. Original SHA-256 914e284767b0957edf4cdfd0213381fb8ca0a5fa1f90144db642a545e7c66e55.",
+            "title": "OpenStreetMap: Redcliffe Quay Retail Area, version 2",
+            "uri": "https://api.openstreetmap.org/api/0.6/relation/12751398/2"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents contributor attribution and the ODbL.",
+            "id": "auth:ag-public:st-johns-historic-redcliffe-quay:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence and attribution statement. Original SHA-256 d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://cpoise.gov.ag/2023/06/26/sites-of-memory/",
+        "title": "Historic Redcliffe Quay, St John’s",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ag-redcliffe-government-memory.html",
+          "sha256": "d06f0c6616f96efe973db173cfed270d1cc58d48a5c38139e3dd31930d2b895e",
+          "uri": "https://cpoise.gov.ag/2023/06/26/sites-of-memory/"
+        },
+        {
+          "filename": "ag-redcliffe-assoc.pdf",
+          "sha256": "10a27aacb4ba4c22c6929ccfe22f5e9e625efa208dc69de61a73fd6dd79d119d",
+          "uri": "https://www.antiguamuseums.net/wp-content/uploads/2013/03/HAS-newsletter-2nd-Quarter-2021.pdf#page=12"
+        },
+        {
+          "filename": "ag-redcliffe-relation-full-v2.xml",
+          "sha256": "aea5e6df5795c1433bae8eb9bb6f05d18458d6060a029e531f5598a9b553cb72",
+          "uri": "https://api.openstreetmap.org/api/0.6/relation/12751398/full"
+        },
+        {
+          "filename": "ag-redcliffe-relation-v2.xml",
+          "sha256": "914e284767b0957edf4cdfd0213381fb8ca0a5fa1f90144db642a545e7c66e55",
+          "uri": "https://api.openstreetmap.org/api/0.6/relation/12751398/2"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point within the mapped footprint of the small 1840s church on Wilhelminastraat.",
+        "point": [
+          -70.03649,
+          12.51945
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/relation/6251083/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Compared the Aruba heritage account of the 1845–1846 church with the tourism streetscape account distinguishing the newer church. Independently polygonized the two outer lines of OSM relation 6251083 v3 and confirmed a single closed building covering the candidate. Compared Cas Veneranda about 70 m away and the other Oranjestad cohort records.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point within the mapped footprint of the small 1840s church on Wilhelminastraat.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Monumentenbureau Aruba via Historia di Aruba",
+          "Aruba Tourism Authority",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "This church was built in 1845–1846 with cut stone and coral masonry for Oranjestad’s Protestant congregation. It is now used as a venue for cultural presentations.",
+        "description_zh": "这座旧教堂于1845至1846年间以石料和珊瑚石砌成，原供奥拉涅斯塔德新教会众使用，后来用于举办文化活动。",
+        "details": "这座旧教堂于1845至1846年间以石料和珊瑚石砌成，原供奥拉涅斯塔德新教会众使用，后来用于举办文化活动。",
+        "geography": {
+          "authority_id": "supplement:auth:aw-public:oranjestad-small-old-protestant-church",
+          "countries": [
+            "AW"
+          ],
+          "note": "Representative point within the mapped footprint of the small 1840s church on Wilhelminastraat.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the circa 1845–1846 building at Wilhelminastraat 1 and records its cut stone and coral masonry.",
+            "id": "auth:aw-public:oranjestad-small-old-protestant-church:source-1",
+            "license": null,
+            "publisher": "Monumentenbureau Aruba via Historia di Aruba",
+            "revision": "Heritage building profile of the former small church. Original SHA-256 ba8eb7eb174121592eff2bb2e75f9099bad12521eebdb29d84bd4512c7029545.",
+            "title": "Small Protestant Church",
+            "uri": "https://www.historiadiaruba.aw/index.php?Itemid=52&id=36&lang=en&option=com_content&task=view"
+          }
+        },
+        "id": "auth:aw-public:oranjestad-small-old-protestant-church",
+        "location_precision": null,
+        "names": [
+          "奥拉涅斯塔德旧新教堂",
+          "Kerki 1846",
+          "Kleine Protestantse Kerk, Aruba"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -70.03649,
+          12.51945
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the circa 1845–1846 building at Wilhelminastraat 1 and records its cut stone and coral masonry.",
+            "id": "auth:aw-public:oranjestad-small-old-protestant-church:source-1",
+            "license": null,
+            "publisher": "Monumentenbureau Aruba via Historia di Aruba",
+            "revision": "Heritage building profile of the former small church. Original SHA-256 ba8eb7eb174121592eff2bb2e75f9099bad12521eebdb29d84bd4512c7029545.",
+            "title": "Small Protestant Church",
+            "uri": "https://www.historiadiaruba.aw/index.php?Itemid=52&id=36&lang=en&option=com_content&task=view"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Distinguishes the old Protestant church from the neighbouring newer Protestant church.",
+            "id": "auth:aw-public:oranjestad-small-old-protestant-church:source-2",
+            "license": null,
+            "publisher": "Aruba Tourism Authority",
+            "revision": "Historical streetscape visitor guide. Original SHA-256 d6ce03ab6c73b15de2285846dd9ef1829a3334cfdbfc82c86fc2eac46a323356.",
+            "title": "A journey through Oranjestad’s historic buildings, part 2",
+            "uri": "https://www.aruba.com/us/blog/200-years-in-stone-a-journey-through-oranjestads-historic-buildings---part-2"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The named mapped extent and its original member coordinates.",
+            "id": "auth:aw-public:oranjestad-small-old-protestant-church:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Relation 6251083 version 3, with member geometry in captured XML. Original SHA-256 b644d63721ae1af1e617901eb38550503a6ac9e390da6f532c5f5978b719a18b.",
+            "title": "OpenStreetMap: Old Protestant Church",
+            "uri": "https://api.openstreetmap.org/api/0.6/relation/6251083/full"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fixed map revision naming the place and defining its ways.",
+            "id": "auth:aw-public:oranjestad-small-old-protestant-church:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Relation 6251083 version 3. Original SHA-256 d7b2f170529d6e409bf7d25a9a41b75addc604aa7c3c7c27c70b021b4c71e589.",
+            "title": "OpenStreetMap: Old Protestant Church, version 3",
+            "uri": "https://api.openstreetmap.org/api/0.6/relation/6251083/3"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents contributor attribution and the ODbL.",
+            "id": "auth:aw-public:oranjestad-small-old-protestant-church:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence and attribution statement. Original SHA-256 d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.historiadiaruba.aw/index.php?Itemid=52&id=36&lang=en&option=com_content&task=view",
+        "title": "Old Protestant Church, Oranjestad",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aw-kerki-historia.html",
+          "sha256": "ba8eb7eb174121592eff2bb2e75f9099bad12521eebdb29d84bd4512c7029545",
+          "uri": "https://www.historiadiaruba.aw/index.php?Itemid=52&id=36&lang=en&option=com_content&task=view"
+        },
+        {
+          "filename": "aw-oranjestad-department-tour.html",
+          "sha256": "d6ce03ab6c73b15de2285846dd9ef1829a3334cfdbfc82c86fc2eac46a323356",
+          "uri": "https://www.aruba.com/us/blog/200-years-in-stone-a-journey-through-oranjestads-historic-buildings---part-2"
+        },
+        {
+          "filename": "aw-kerki-relation-full-v3.xml",
+          "sha256": "b644d63721ae1af1e617901eb38550503a6ac9e390da6f532c5f5978b719a18b",
+          "uri": "https://api.openstreetmap.org/api/0.6/relation/6251083/full"
+        },
+        {
+          "filename": "aw-kerki-relation-v3.xml",
+          "sha256": "d7b2f170529d6e409bf7d25a9a41b75addc604aa7c3c7c27c70b021b4c71e589",
+          "uri": "https://api.openstreetmap.org/api/0.6/relation/6251083/3"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point within the former Post Office building on the Roseau waterfront.",
+        "point": [
+          -61.38755,
+          15.29649
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/361451963/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the national tourism account, which separately identifies Old Market Square, the Old Post Office now housing the Dominica Museum and the cruise berth. Independently verified that way 361451963 v2 contains the rounded point. The existing market record is 40 m from this point and has its own named civic scope.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point within the former Post Office building on the Roseau waterfront.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Discover Dominica Authority",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "Roseau’s former waterfront post office houses the Dominica Museum. The museum displays artefacts documenting the island’s history.",
+        "description_zh": "罗索滨水区的旧邮局现为多米尼克博物馆，馆内展出反映岛屿历史的文物。",
+        "details": "罗索滨水区的旧邮局现为多米尼克博物馆，馆内展出反映岛屿历史的文物。",
+        "geography": {
+          "authority_id": "supplement:auth:dm-public:roseau-old-post-office-dominica-museum",
+          "countries": [
+            "DM"
+          ],
+          "note": "Representative point within the former Post Office building on the Roseau waterfront.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Distinguishes the former Post Office, presently the Dominica Museum and Visitor Information Centre, from the neighbouring Old Market plaza.",
+            "id": "auth:dm-public:roseau-old-post-office-dominica-museum:source-1",
+            "license": null,
+            "publisher": "Discover Dominica Authority",
+            "revision": "Public heritage and tourism profile of Roseau. Original SHA-256 cc7e789cac5f7d67fb46037c045ccbd52309bddfeb704bc3dd01b1ea8810e5da.",
+            "title": "Historic Roseau",
+            "uri": "https://legacy.discoverdominica.com/en/places/77/roseau"
+          }
+        },
+        "id": "auth:dm-public:roseau-old-post-office-dominica-museum",
+        "location_precision": null,
+        "names": [
+          "罗索旧邮局与多米尼克博物馆",
+          "The Dominica Museum, Roseau",
+          "Roseau Old Post Office"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.38755,
+          15.29649
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Distinguishes the former Post Office, presently the Dominica Museum and Visitor Information Centre, from the neighbouring Old Market plaza.",
+            "id": "auth:dm-public:roseau-old-post-office-dominica-museum:source-1",
+            "license": null,
+            "publisher": "Discover Dominica Authority",
+            "revision": "Public heritage and tourism profile of Roseau. Original SHA-256 cc7e789cac5f7d67fb46037c045ccbd52309bddfeb704bc3dd01b1ea8810e5da.",
+            "title": "Historic Roseau",
+            "uri": "https://legacy.discoverdominica.com/en/places/77/roseau"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named mapped polygon and its member coordinates.",
+            "id": "auth:dm-public:roseau-old-post-office-dominica-museum:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 361451963 version 2 and its nodes in original XML. Original SHA-256 84f43c3c111477596611ed8855f4f3585a1039f68cd328db7fadebc1324067b6.",
+            "title": "OpenStreetMap: Dominica Museum",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/361451963/full"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fixed revision confirms the feature identity and member list.",
+            "id": "auth:dm-public:roseau-old-post-office-dominica-museum:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 361451963 version 2. Original SHA-256 5426b95f2cf8c9b32e97d089d1838aa731084fbb144573dafe688d90f677dc07.",
+            "title": "OpenStreetMap: Dominica Museum, version 2",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/361451963/2"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents contributor attribution and the ODbL.",
+            "id": "auth:dm-public:roseau-old-post-office-dominica-museum:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence and attribution statement. Original SHA-256 d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://legacy.discoverdominica.com/en/places/77/roseau",
+        "title": "Old Post Office and Dominica Museum, Roseau",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "dm-old-post-tourism.html",
+          "sha256": "cc7e789cac5f7d67fb46037c045ccbd52309bddfeb704bc3dd01b1ea8810e5da",
+          "uri": "https://legacy.discoverdominica.com/en/places/77/roseau"
+        },
+        {
+          "filename": "dm-museum-way-full-v2.xml",
+          "sha256": "84f43c3c111477596611ed8855f4f3585a1039f68cd328db7fadebc1324067b6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/361451963/full"
+        },
+        {
+          "filename": "dm-museum-way-v2.xml",
+          "sha256": "5426b95f2cf8c9b32e97d089d1838aa731084fbb144573dafe688d90f677dc07",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/361451963/2"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the named Victorian-era church and tower building extent.",
+        "point": [
+          -61.36167,
+          15.2332
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/277752287/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Cross-checked the diocesan historical article and its 1900 newspaper image, distinguishing the 1895 tower foundation from the church as a whole. Independently rebuilt named Church of St Mark way 277752287 v3 and verified its rounded interior point. The nearest earlier national property is about 2.4 km away.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the named Victorian-era church and tower building extent.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Bernard Lauwyck, Diocese of Roseau church heritage account",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The historic Catholic parish church at Soufrière is known for its bell tower. Its tower foundation was laid in 1895, and the three bells were blessed after tower completion in 1900.",
+        "description_zh": "苏弗里耶尔的圣马可天主教堂保留一座钟塔。钟塔于1895年奠基，1900年完工后，三口钟举行了祝福仪式。",
+        "details": "苏弗里耶尔的圣马可天主教堂保留一座钟塔。钟塔于1895年奠基，1900年完工后，三口钟举行了祝福仪式。",
+        "geography": {
+          "authority_id": "supplement:auth:dm-public:soufriere-historic-saint-mark-parish-church",
+          "countries": [
+            "DM"
+          ],
+          "note": "Representative point inside the named Victorian-era church and tower building extent.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Records the history of St Mark’s church, the tower foundation in 1895 and the blessing of its three bells after completion in 1900.",
+            "id": "auth:dm-public:soufriere-historic-saint-mark-parish-church:source-1",
+            "license": null,
+            "publisher": "Bernard Lauwyck, Diocese of Roseau church heritage account",
+            "revision": "Church history account published 21 August 2025. Original SHA-256 4a270eb44cb03bc9e93b5c5e6455e92832b806cf009258d0830e342227d2a57c.",
+            "title": "The Roman Catholic church in Soufriere, a national treasure",
+            "uri": "https://dioceser.wordpress.com/2025/08/21/the-roman-catholic-church-in-soufriere-a-national-treasure/"
+          }
+        },
+        "id": "auth:dm-public:soufriere-historic-saint-mark-parish-church",
+        "location_precision": null,
+        "names": [
+          "苏弗里耶尔圣马可历史教堂",
+          "Church of St Mark, Soufriere",
+          "St. Mark’s Catholic Church, Dominica"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -61.36167,
+          15.2332
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Records the history of St Mark’s church, the tower foundation in 1895 and the blessing of its three bells after completion in 1900.",
+            "id": "auth:dm-public:soufriere-historic-saint-mark-parish-church:source-1",
+            "license": null,
+            "publisher": "Bernard Lauwyck, Diocese of Roseau church heritage account",
+            "revision": "Church history account published 21 August 2025. Original SHA-256 4a270eb44cb03bc9e93b5c5e6455e92832b806cf009258d0830e342227d2a57c.",
+            "title": "The Roman Catholic church in Soufriere, a national treasure",
+            "uri": "https://dioceser.wordpress.com/2025/08/21/the-roman-catholic-church-in-soufriere-a-national-treasure/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named mapped polygon and its member coordinates.",
+            "id": "auth:dm-public:soufriere-historic-saint-mark-parish-church:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 277752287 version 3 and its nodes in original XML. Original SHA-256 529107adb44aa864d41464ccf7049bacfd9550fe8e0b888a8e4004c24e2c8589.",
+            "title": "OpenStreetMap: Church of. St. Mark",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/277752287/full"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fixed revision confirms the feature identity and member list.",
+            "id": "auth:dm-public:soufriere-historic-saint-mark-parish-church:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 277752287 version 3. Original SHA-256 87c73e631a3bac2342ef52b17a87fa5950ae37ac54496c773e9a9089bf362d97.",
+            "title": "OpenStreetMap: Church of. St. Mark, version 3",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/277752287/3"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents contributor attribution and the ODbL.",
+            "id": "auth:dm-public:soufriere-historic-saint-mark-parish-church:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence and attribution statement. Original SHA-256 d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://dioceser.wordpress.com/2025/08/21/the-roman-catholic-church-in-soufriere-a-national-treasure/",
+        "title": "Historic St Mark Parish Church, Soufrière",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "dm-soufriere-church-diocese.html",
+          "sha256": "4a270eb44cb03bc9e93b5c5e6455e92832b806cf009258d0830e342227d2a57c",
+          "uri": "https://dioceser.wordpress.com/2025/08/21/the-roman-catholic-church-in-soufriere-a-national-treasure/"
+        },
+        {
+          "filename": "dm-st-mark-way-full-v3.xml",
+          "sha256": "529107adb44aa864d41464ccf7049bacfd9550fe8e0b888a8e4004c24e2c8589",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/277752287/full"
+        },
+        {
+          "filename": "dm-st-mark-way-v3.xml",
+          "sha256": "87c73e631a3bac2342ef52b17a87fa5950ae37ac54496c773e9a9089bf362d97",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/277752287/3"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the mapped overall cemetery precinct at Old Prospect Road.",
+        "point": [
+          -81.33427,
+          19.27407
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/374472234/full",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the Cayman National Trust account of the 1991 donation and the coral-and-lime faced house monuments, and cross-checked the Old Prospect Road entry. Independently reconstructed way 374472234 v2 and verified that the rounded point is inside the cemetery. Compared the previous coordinates and names against the national records and sidecar catalogue.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the mapped overall cemetery precinct at Old Prospect Road.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Trust for the Cayman Islands",
+          "Cayman Islands Government",
+          "© OpenStreetMap contributors",
+          "OpenStreetMap Foundation"
+        ],
+        "description": "The Watler family cemetery at Prospect is known for its house-shaped grave monuments with a traditional crushed-coral and lime finish. The site passed to the National Trust in 1991.",
+        "description_zh": "普罗斯佩克特的沃特勒家族墓园保留屋形墓碑，表面使用碎珊瑚和石灰等传统材料。墓园于1991年交由开曼群岛国民信托管理。",
+        "details": "普罗斯佩克特的沃特勒家族墓园保留屋形墓碑，表面使用碎珊瑚和石灰等传统材料。墓园于1991年交由开曼群岛国民信托管理。",
+        "geography": {
+          "authority_id": "supplement:auth:ky-public:watler-cemetery-historic-precinct",
+          "countries": [
+            "KY"
+          ],
+          "note": "Representative point inside the mapped overall cemetery precinct at Old Prospect Road.",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes the Prospect site, donated in 1991, and its house-shaped tomb monuments finished with local crushed coral and lime daub.",
+            "id": "auth:ky-public:watler-cemetery-historic-precinct:source-1",
+            "license": null,
+            "publisher": "National Trust for the Cayman Islands",
+            "revision": "National Trust historic properties directory. Original SHA-256 2b59e2445cbb985ddadcb8327cd0d68e37dbb235f494475abe76542e3e6191e2.",
+            "title": "Watlers Cemetery",
+            "uri": "https://nationaltrust.org.ky/our-work/historic/watlers-cemetery/"
+          }
+        },
+        "id": "auth:ky-public:watler-cemetery-historic-precinct",
+        "location_precision": null,
+        "names": [
+          "大开曼岛沃特勒历史墓园",
+          "Watlers Cemetery",
+          "Watler’s Cemetery, Prospect"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -81.33427,
+          19.27407
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes the Prospect site, donated in 1991, and its house-shaped tomb monuments finished with local crushed coral and lime daub.",
+            "id": "auth:ky-public:watler-cemetery-historic-precinct:source-1",
+            "license": null,
+            "publisher": "National Trust for the Cayman Islands",
+            "revision": "National Trust historic properties directory. Original SHA-256 2b59e2445cbb985ddadcb8327cd0d68e37dbb235f494475abe76542e3e6191e2.",
+            "title": "Watlers Cemetery",
+            "uri": "https://nationaltrust.org.ky/our-work/historic/watlers-cemetery/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Names Watler's Cemetery on Old Prospect Road as a historic place.",
+            "id": "auth:ky-public:watler-cemetery-historic-precinct:source-2",
+            "license": null,
+            "publisher": "Cayman Islands Government",
+            "revision": "Government culture directory snapshot. Original SHA-256 0755acfda25428ad376482deff16d423d073320c3c0d784a8a0034deed9b9ece.",
+            "title": "Arts & Culture — Built Heritage",
+            "uri": "https://gov.ky/artsandculture"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named mapped polygon and its member coordinates.",
+            "id": "auth:ky-public:watler-cemetery-historic-precinct:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 374472234 version 2 and its nodes in original XML. Original SHA-256 6d6ae810b5e9493c182c9cb5edb9cf279a9de2274a26c988581366b6d8303706.",
+            "title": "OpenStreetMap: Watler Cemetery",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/374472234/full"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fixed revision confirms the feature identity and member list.",
+            "id": "auth:ky-public:watler-cemetery-historic-precinct:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 374472234 version 2. Original SHA-256 b21fc8ccf7f3c0347f223fe04b656eda279f7067582315028b908714130d563c.",
+            "title": "OpenStreetMap: Watler Cemetery, version 2",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/374472234/2"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents contributor attribution and the ODbL.",
+            "id": "auth:ky-public:watler-cemetery-historic-precinct:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap Foundation",
+            "revision": "Public licence and attribution statement. Original SHA-256 d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7.",
+            "title": "OpenStreetMap copyright and licence",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://nationaltrust.org.ky/our-work/historic/watlers-cemetery/",
+        "title": "Watler Historic Cemetery, Grand Cayman",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ky-watler-trust.html",
+          "sha256": "2b59e2445cbb985ddadcb8327cd0d68e37dbb235f494475abe76542e3e6191e2",
+          "uri": "https://nationaltrust.org.ky/our-work/historic/watlers-cemetery/"
+        },
+        {
+          "filename": "ky-arts-government.html",
+          "sha256": "0755acfda25428ad376482deff16d423d073320c3c0d784a8a0034deed9b9ece",
+          "uri": "https://gov.ky/artsandculture"
+        },
+        {
+          "filename": "ky-watler-way-full-v2.xml",
+          "sha256": "6d6ae810b5e9493c182c9cb5edb9cf279a9de2274a26c988581366b6d8303706",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/374472234/full"
+        },
+        {
+          "filename": "ky-watler-way-v2.xml",
+          "sha256": "b21fc8ccf7f3c0347f223fe04b656eda279f7067582315028b908714130d563c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/374472234/2"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "d2b2dbafe93215b3ed8fe84a97a859104139e7111876a6e159cd417825df08a7",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "安提瓜、多米尼克、开曼和阿鲁巴具名历史地点"
+}

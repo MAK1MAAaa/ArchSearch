@@ -2253,6 +2253,62 @@ BANGLADESH_LAOS_BHUTAN_PUBLIC_HERITAGE_SITES = NamedPlaceCohort(
     "b5223fbd30168d79492c14ee35624ba7ad8dfcbde083455630d7fe90674d57d4",
 )
 
+CHINA_FUJIAN_GUANGDONG_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "china-fujian-guangdong-public-heritage-v1",
+    "global-v26",
+    "china_fujian_guangdong_public_heritage",
+    "2a91c24c3896284f6e3a0b5ab582f09aaa980b7ab5f3c7e54ca62ff904630a9c",
+    "737215ed7ff501a5be45b4fd0e1671bc756b3d8f3f80b1b719dd953e1ede8f86",
+)
+
+CHINA_TIANJIN_JIANGSU_ZHEJIANG_SHANGHAI_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "china-tianjin-jiangsu-zhejiang-shanghai-public-heritage-v1",
+    "global-v26",
+    "china_tianjin_jiangsu_zhejiang_shanghai_public_heritage",
+    "4c116205c8c4759e9619986c844dea0f2c3d8fbbf67fac074de0eed19468d0e4",
+    "9285c09ebdd933abbda9513fa0ccd99c7b72681522137ee56e3588622752a2a0",
+)
+
+GULF_CAUCASUS_CENTRAL_ASIA_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "gulf-caucasus-central-asia-public-heritage-v1",
+    "global-v26",
+    "gulf_caucasus_central_asia_public_heritage",
+    "bd7960aa4b6884cc50c274ba4465254552a2efb13b5f9f2ea61f670b85a6b507",
+    "f240baa3f71db969241b934f9c7532d0133822e70344cd71c64b7d7ee889ed1e",
+)
+
+BHUTAN_SRILANKA_PUBLIC_FORTIFICATIONS = NamedPlaceCohort(
+    "bhutan-srilanka-public-fortifications-v1",
+    "global-v26",
+    "bhutan_srilanka_public_fortifications",
+    "3aa940d80579db55c289d3c0d57d2e32937ee8a422e1e452ac640bbdbc52e7fb",
+    "9ff0f0f8a5aaf3e1af7e803fc30d3d49556913c5339176cc796e429712c77abd",
+)
+
+LAOS_HEUAN_HIN_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "laos-heuan-hin-public-heritage-v1",
+    "global-v26",
+    "laos_heuan_hin_public_heritage",
+    "25c7b5c1c5733c07aad19a3ecd2f2402d243f1e8e95a32ee9e81f6ffc3e4d091",
+    "bad1e77d0648f608ee8f24fce0bd03744a2f2bdf41e30310acaca352c6158ef4",
+)
+
+EASTERN_CARIBBEAN_ARCHAEOLOGICAL_AND_HISTORIC_PLACES = NamedPlaceCohort(
+    "eastern-caribbean-archaeological-and-historic-places-v1",
+    "global-v26",
+    "eastern_caribbean_archaeological_and_historic_places",
+    "8da7536f3fed6883396d362530c1c9d1a143c0acf06c577f937fc428e3f3af77",
+    "ad01b4472ae529c47940ca4f9fa0238356b88c4e10efc32097839210e955be92",
+)
+
+AFRICA_ADDITIONAL_LOW_COVERAGE_HISTORICAL_SITES = NamedPlaceCohort(
+    "africa-additional-low-coverage-historical-sites-v1",
+    "global-v26",
+    "africa_additional_low_coverage_historical_sites",
+    "08826710b0e726906ca3e37c82067ea17f3f7aa37991f2ca8e8ef3dc5179cb2e",
+    "bc0a96d8ed462b89373c058c78bc4a78460b4a7c16f3db029803a01f18a3456b",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2494,6 +2550,13 @@ POINT_COHORTS = (
     SOUTHERN_AND_WEST_AFRICA_PUBLIC_HERITAGE_PLACES,
     DJIBOUTI_CHAD_AND_COMOROS_HISTORICAL_PLACES,
     BANGLADESH_LAOS_BHUTAN_PUBLIC_HERITAGE_SITES,
+    CHINA_FUJIAN_GUANGDONG_PUBLIC_HERITAGE,
+    CHINA_TIANJIN_JIANGSU_ZHEJIANG_SHANGHAI_PUBLIC_HERITAGE,
+    GULF_CAUCASUS_CENTRAL_ASIA_PUBLIC_HERITAGE,
+    BHUTAN_SRILANKA_PUBLIC_FORTIFICATIONS,
+    LAOS_HEUAN_HIN_PUBLIC_HERITAGE,
+    EASTERN_CARIBBEAN_ARCHAEOLOGICAL_AND_HISTORIC_PLACES,
+    AFRICA_ADDITIONAL_LOW_COVERAGE_HISTORICAL_SITES,
 )
 
 
