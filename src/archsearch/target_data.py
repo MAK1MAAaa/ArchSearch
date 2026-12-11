@@ -2957,6 +2957,70 @@ MOLDOVA_PUBLIC_HISTORICAL_PLACES = NamedPlaceCohort(
     "1dee583cbf587d46ecf6cee067901579ea1175b5f1702fa49b4cd6be955aecd2",
 )
 
+URUGUAY_REGISTERED_HISTORIC_PROPERTIES = NamedPlaceCohort(
+    "uruguay-registered-historic-properties-v1",
+    "global-v26",
+    "uruguay_registered_historic_properties",
+    "4026296835cc8b9cef3fa3632bdd6f989aa9f1da9edf7f01fc9543466c75dfa0",
+    "38b7fee464b23613a5fc3e939a372512760565df32907ac5d8153b69d2a7bf08",
+)
+
+BOLIVIA_ARCHAEOLOGICAL_LANDSCAPES_AND_HISTORIC_BUILDINGS = NamedPlaceCohort(
+    "bolivia-archaeological-landscapes-and-historic-buildings-v1",
+    "global-v26",
+    "bolivia_archaeological_landscapes_and_historic_buildings",
+    "ac2af65dc67f96be76e24dfd5f00d3a8361ff61d0cf86dc77797bb2049719810",
+    "b61372a7c10f12162f079dd95c203e39276a7e542301e0d44b8a0a0d63900317",
+)
+
+CHINA_INNER_MONGOLIA_DUOLUN_REGISTERED_SITES = NamedPlaceCohort(
+    "china-inner-mongolia-duolun-registered-sites-v1",
+    "global-v26",
+    "china_inner_mongolia_duolun_registered_sites",
+    "db875b3a68a4e04cd9bf4b973bc77a42ba5d881b57e20b7ec92016c4693aa385",
+    "dbd7914b919338e75015f1803aac2d43719c8088cb5a1e051b467f3a634b0b35",
+)
+
+TOGO_UGANDA_PUBLIC_HISTORICAL_SITES = NamedPlaceCohort(
+    "togo-uganda-public-historical-sites-v1",
+    "global-v26",
+    "togo_uganda_public_historical_sites",
+    "53de20cb10e30574552be01922f4c3277eac05ed8d1220045cf48f6e221cb152",
+    "1bc123464c5461ea7d17f0747bb01defe58828b1354e4563ca389419f9bda7d8",
+)
+
+CHINA_INNER_MONGOLIA_DENGKOU_WUHAI_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "china-inner-mongolia-dengkou-wuhai-public-heritage-v1",
+    "global-v26",
+    "china_inner_mongolia_dengkou_wuhai_public_heritage",
+    "0c4457de8ce8aa65ac097c53d8b945527861255b6ab3c735f09778c421209f76",
+    "266bd613b6ca41cafeb3f7669b910cf198442e4031388030229d4c34e9493b03",
+)
+
+MALAYSIA_PUBLIC_FORTS_ARCHAEOLOGICAL_PARKS = NamedPlaceCohort(
+    "malaysia-public-forts-archaeological-parks-v1",
+    "global-v26",
+    "malaysia_public_forts_archaeological_parks",
+    "4d02cc54196433ab7931a4aebba5d050e75d4ed6a8fe076382107d5de6c4ec35",
+    "efd98b31d5ec292614f8d9cb8e221a893c67c51cc969a35f548f701244b2194f",
+)
+
+ALBANIA_FINIQ_HADRIANOPOLIS_ARCHAEOLOGICAL_SITES = NamedPlaceCohort(
+    "albania-finiq-hadrianopolis-archaeological-sites-v1",
+    "global-v26",
+    "albania_finiq_hadrianopolis_archaeological_sites",
+    "8bb24115fcf5ad69a3f41d1beeed1f56c687b53b4646026750e23f387bb1638a",
+    "c7f4c6a8be37e90d8cbea647f8d7c17316fac26281dc0174cadee08de44d28e3",
+)
+
+ARGENTINA_BUENOS_AIRES_PROTECTED_HISTORICAL_SITES = NamedPlaceCohort(
+    "argentina-buenos-aires-protected-historical-sites-v1",
+    "global-v26",
+    "argentina_buenos_aires_protected_historical_sites",
+    "1ade9bde35c5cb2a80f28d1de8683574113f63a2f69b3a0767172e5e4e2f485b",
+    "4be35922278fbe9f67df3c3b78cdaa1eedbfbdc2144cfaa6bdc32b1e53e827ff",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -3286,6 +3350,14 @@ POINT_COHORTS = (
     COOK_ISLANDS_HISTORIC_TOWN_AND_AVIATION_SITES,
     CHINA_TIBET_REGISTERED_PUBLIC_HISTORICAL_SITES,
     MOLDOVA_PUBLIC_HISTORICAL_PLACES,
+    URUGUAY_REGISTERED_HISTORIC_PROPERTIES,
+    BOLIVIA_ARCHAEOLOGICAL_LANDSCAPES_AND_HISTORIC_BUILDINGS,
+    CHINA_INNER_MONGOLIA_DUOLUN_REGISTERED_SITES,
+    TOGO_UGANDA_PUBLIC_HISTORICAL_SITES,
+    CHINA_INNER_MONGOLIA_DENGKOU_WUHAI_PUBLIC_HERITAGE,
+    MALAYSIA_PUBLIC_FORTS_ARCHAEOLOGICAL_PARKS,
+    ALBANIA_FINIQ_HADRIANOPOLIS_ARCHAEOLOGICAL_SITES,
+    ARGENTINA_BUENOS_AIRES_PROTECTED_HISTORICAL_SITES,
 )
 
 
