@@ -2349,6 +2349,62 @@ CENTRAL_EUROPE_ADDITIONAL_ARCHAEOLOGICAL_AND_HISTORIC_PLACES = NamedPlaceCohort(
     "efd53c82d80d56394a428477b4dd4e3aa4dd5709e301baf4989bbc2fcf48cf0c",
 )
 
+CHINA_LIAONING_JILIN_HEILONGJIANG_ARCHAEOLOGICAL_SITES = NamedPlaceCohort(
+    "china-liaoning-jilin-heilongjiang-archaeological-sites-v1",
+    "global-v26",
+    "china_liaoning_jilin_heilongjiang_archaeological_sites",
+    "1b9db1305f2a70695a05810ed1899a08b0eb0ac7336b9216e160f0b316c8ba5d",
+    "82c98832185ff2239d3ccd1958269221a4a377a4c51d51e948ac61359fc4b805",
+)
+
+TAIWAN_PUBLIC_REGISTERED_HERITAGE_THIRD = NamedPlaceCohort(
+    "taiwan-public-registered-heritage-third-v1",
+    "global-v26",
+    "taiwan_public_registered_heritage_third",
+    "e0d8b9ae32a8a6070862a2683c326e167b9f9c1999496652d6155a9812a87941",
+    "b03ca626c4a0398bdc4d68c3665a2c3eed6fc1dd2e8b5645350a3d9f22f4d408",
+)
+
+AFRICA_KENYA_BURKINA_ALGERIA_LIBYA_TANZANIA_HERITAGE = NamedPlaceCohort(
+    "africa-kenya-burkina-algeria-libya-tanzania-heritage-v1",
+    "global-v26",
+    "africa_kenya_burkina_algeria_libya_tanzania_heritage",
+    "a63310316b369a04719c90f63f8ba7e8038cb2a27a539340193a18be4d72c7d7",
+    "8449713591fca531af231376ddd7d2cc39d69cfff5fa2c2ff74068577e3899ce",
+)
+
+LOW_COVERAGE_AFRICAN_BUILT_AND_CULTURAL_HERITAGE = NamedPlaceCohort(
+    "low-coverage-african-built-and-cultural-heritage-v1",
+    "global-v26",
+    "low_coverage_african_built_and_cultural_heritage",
+    "4063f1568070c005de69ac630a382f8457ebc5eb38b5ccb437bd490bbad1fc08",
+    "c2a46b31f4a08e4f32145c0ee1d862da164019c924b94feb7c47e6e38b1766dd",
+)
+
+SLOVENIA_ARCHAEOLOGICAL_PARKS_AND_FIJI_CULTURAL_PLACES = NamedPlaceCohort(
+    "slovenia-archaeological-parks-and-fiji-cultural-places-v1",
+    "global-v26",
+    "slovenia_archaeological_parks_and_fiji_cultural_places",
+    "859f6501883baa7ce13df6b29c7948d3ab3a155f4c4dfe9395563f27b4801439",
+    "b098dfdb921373a769c1f9c9569daa291a4850d8b56a45a18813d6c00b2cbd54",
+)
+
+NEPAL_JANAKI_AND_MALE_EID_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "nepal-janaki-and-male-eid-public-heritage-v1",
+    "global-v26",
+    "nepal_janaki_and_male_eid_public_heritage",
+    "ad2d3f6425f2b9e712ffcd0dedb40e07d5edb674f5826e21b3fd04a439e5ae27",
+    "0baaf3e422796c995b2d531990d4b3a2055367a95d87315e85df50352ee4c940",
+)
+
+SOUTH_ATLANTIC_AND_PACIFIC_HISTORICAL_LANDMARKS = NamedPlaceCohort(
+    "south-atlantic-and-pacific-historical-landmarks-v1",
+    "global-v26",
+    "south_atlantic_and_pacific_historical_landmarks",
+    "3d6bf8ac0a597a3f3a56b5b4751f069d348c1aab4101b5258e3cbaa650a96f08",
+    "f8bf36f6389996c70d882652d40e4e69fcf28123f025c37ef3b4d657eabc9411",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2602,6 +2658,13 @@ POINT_COHORTS = (
     CHINA_HENAN_SHANDONG_HEBEI_PUBLIC_ARCHAEOLOGICAL_SITES,
     GREENLAND_FAROE_SOUTH_ATLANTIC_PACIFIC_HERITAGE,
     CENTRAL_EUROPE_ADDITIONAL_ARCHAEOLOGICAL_AND_HISTORIC_PLACES,
+    CHINA_LIAONING_JILIN_HEILONGJIANG_ARCHAEOLOGICAL_SITES,
+    TAIWAN_PUBLIC_REGISTERED_HERITAGE_THIRD,
+    AFRICA_KENYA_BURKINA_ALGERIA_LIBYA_TANZANIA_HERITAGE,
+    LOW_COVERAGE_AFRICAN_BUILT_AND_CULTURAL_HERITAGE,
+    SLOVENIA_ARCHAEOLOGICAL_PARKS_AND_FIJI_CULTURAL_PLACES,
+    NEPAL_JANAKI_AND_MALE_EID_PUBLIC_HERITAGE,
+    SOUTH_ATLANTIC_AND_PACIFIC_HISTORICAL_LANDMARKS,
 )
 
 
