@@ -1,0 +1,1673 @@
+{
+  "base_count": 8284,
+  "base_ids_sha256": "19c8b9076758c2136b416853f00b327aa80903963865572c56a496a78b2d019c",
+  "base_sites_sha256": "c7afb09b70451dd32d3336f4ee424f953debf4b271e851001ab85fa82188cf6a",
+  "cohort_version": "hong-kong-lantau-sai-kung-graded-heritage-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 point derived within the corresponding published CSDI graded footprint. The mapped outline marks the historic storage building at No. 99C Kat Hing Back Street.",
+        "point": [
+          113.862306,
+          22.257442
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "编号1129明确99C号为1941年前大澳煤油仓，门店安发号另设于吉庆街。原评估把同街合成隆煤油仓分列，展示位置仅为永庆仓建筑轮廓。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 point derived within the corresponding published CSDI graded footprint. The mapped outline marks the historic storage building at No. 99C Kat Hing Back Street.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the public grading and geometry sources.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hong Kong SAR Government, Antiquities Advisory Board",
+          "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal"
+        ],
+        "description": "The historic Wing Hing store at No. 99C Kat Hing Back Street was built before 1941 to store kerosene. The appraisal identifies its retail outlet at a separate address.",
+        "description_zh": "大澳吉庆后街99C号永庆火油仓在1941年前已建成，用于储存煤油。评估另记其零售门店位于吉庆街。",
+        "details": "大澳吉庆后街99C号永庆火油仓在1941年前已建成，用于储存煤油。评估另记其零售门店位于吉庆街。",
+        "geography": {
+          "authority_id": "supplement:auth:hk-public:am04-1904",
+          "countries": [
+            "HK"
+          ],
+          "note": "Modern AAB location in Islands. The mapped outline marks the historic storage building at No. 99C Kat Hing Back Street.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 1129, confirmed grade 3 in Islands.",
+            "id": "auth:hk-public:am04-1904:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          }
+        },
+        "id": "auth:hk-public:am04-1904",
+        "location_precision": null,
+        "names": [
+          "大澳永庆火油仓",
+          "永慶火油倉",
+          "Wing Hing Petrol Station"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.862306,
+          22.257442
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The appraisal records kerosene storage before 1941 and the Tai O commercial context.",
+            "id": "auth:hk-public:am04-1904:aab-1129.pdf",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Individually published appraisal, serial 1129. SHA-256 0c050e3d9ccd3e592585531ca7353faaebad573ee53e630922d2ee11ac4163f8.",
+            "title": "Historic Building Appraisal 1129, Former Wing Hing Kerosene Store, Tai O",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1129_Appraisal_En.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 1129, confirmed grade 3 in Islands.",
+            "id": "auth:hk-public:am04-1904:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grade 3 footprint for file AM04-1904, OBJECTID 354.",
+            "id": "auth:hk-public:am04-1904:hk-graded-snapshot.json",
+            "license": "CSDI Portal Terms and Conditions of Use",
+            "publisher": "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal",
+            "revision": "Pinned WGS84 geometry snapshot HBG_20260824_084515. SHA-256 c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532.",
+            "title": "Graded Historic Buildings with Image and Grading, HBG_20260824_084515",
+            "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+          }
+        ],
+        "source_uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1129_Appraisal_En.pdf",
+        "title": "Former Wing Hing Kerosene Store, Tai O",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aab-1129.pdf",
+          "sha256": "0c050e3d9ccd3e592585531ca7353faaebad573ee53e630922d2ee11ac4163f8",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1129_Appraisal_En.pdf"
+        },
+        {
+          "filename": "aab-search-data.js",
+          "sha256": "9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+        },
+        {
+          "filename": "hk-graded-snapshot.json",
+          "sha256": "c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532",
+          "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 point derived within the corresponding published CSDI graded footprint. The representative point uses the named Cheung Ancestral Hall footprint in Pui O Lo Wai Tsuen.",
+        "point": [
+          113.978707,
+          22.245096
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "编号1128评估明列贝澳老围村张氏第一支的家祠和裕德堂异名。官方图斑只用于有该名称的家祠，不含周围村居，也未推定创建年代。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 point derived within the corresponding published CSDI graded footprint. The representative point uses the named Cheung Ancestral Hall footprint in Pui O Lo Wai Tsuen.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the public grading and geometry sources.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hong Kong SAR Government, Antiquities Advisory Board",
+          "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal"
+        ],
+        "description": "The Cheung Ancestral Hall in Pui O, also called Yue Tak Tong, is a historic hall for a branch of the Cheung clan in this Hakka village.",
+        "description_zh": "贝澳老围村张氏家祠又称裕德堂，是当地客家张氏一支的历史祠堂。",
+        "details": "贝澳老围村张氏家祠又称裕德堂，是当地客家张氏一支的历史祠堂。",
+        "geography": {
+          "authority_id": "supplement:auth:hk-public:am04-1912",
+          "countries": [
+            "HK"
+          ],
+          "note": "Modern AAB location in Islands. The representative point uses the named Cheung Ancestral Hall footprint in Pui O Lo Wai Tsuen.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 1128, confirmed grade 3 in Islands.",
+            "id": "auth:hk-public:am04-1912:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          }
+        },
+        "id": "auth:hk-public:am04-1912",
+        "location_precision": null,
+        "names": [
+          "贝澳张氏家祠",
+          "張氏祠堂(貝澳)",
+          "Cheung Ancestral Hall (Pui O)"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.978707,
+          22.245096
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The appraisal distinguishes the historic Cheung clan hall and its Yue Tak Tong name.",
+            "id": "auth:hk-public:am04-1912:aab-1128.pdf",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Individually published appraisal, serial 1128. SHA-256 b71b39bb9fce2fb215315b79dae919d1b38686754bfc40c72b2397cc1f36367e.",
+            "title": "Historic Building Appraisal 1128, Cheung Ancestral Hall, Pui O Lo Wai Tsuen",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1128_Appraisal_En.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 1128, confirmed grade 3 in Islands.",
+            "id": "auth:hk-public:am04-1912:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grade 3 footprint for file AM04-1912, OBJECTID 539.",
+            "id": "auth:hk-public:am04-1912:hk-graded-snapshot.json",
+            "license": "CSDI Portal Terms and Conditions of Use",
+            "publisher": "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal",
+            "revision": "Pinned WGS84 geometry snapshot HBG_20260824_084515. SHA-256 c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532.",
+            "title": "Graded Historic Buildings with Image and Grading, HBG_20260824_084515",
+            "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+          }
+        ],
+        "source_uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1128_Appraisal_En.pdf",
+        "title": "Cheung Ancestral Hall, Pui O Lo Wai Tsuen",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aab-1128.pdf",
+          "sha256": "b71b39bb9fce2fb215315b79dae919d1b38686754bfc40c72b2397cc1f36367e",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1128_Appraisal_En.pdf"
+        },
+        {
+          "filename": "aab-search-data.js",
+          "sha256": "9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+        },
+        {
+          "filename": "hk-graded-snapshot.json",
+          "sha256": "c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532",
+          "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 point derived within the corresponding published CSDI graded footprint. The marker represents the registered Chi Chi Pavilion in the larger nunnery landscape.",
+        "point": [
+          113.878643,
+          22.247526
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "编号733的原评估把1913年建至止亭的位置写在紫竹林主楼对面。代表点只落官图独立凉亭，没有扩大至整座尼庵。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 point derived within the corresponding published CSDI graded footprint. The marker represents the registered Chi Chi Pavilion in the larger nunnery landscape.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the public grading and geometry sources.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hong Kong SAR Government, Antiquities Advisory Board",
+          "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal"
+        ],
+        "description": "The pavilion in Lower Keung Shan was built in 1913. The appraisal records its relationship to the historic Buddhist nunnery at Chi Chuk Lam.",
+        "description_zh": "下羌山至止亭建于1913年，与紫竹林佛教尼庵的历史相连。",
+        "details": "下羌山至止亭建于1913年，与紫竹林佛教尼庵的历史相连。",
+        "geography": {
+          "authority_id": "supplement:auth:hk-public:am04-2082-02",
+          "countries": [
+            "HK"
+          ],
+          "note": "Modern AAB location in Islands. The marker represents the registered Chi Chi Pavilion in the larger nunnery landscape.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 733, confirmed grade 3 in Islands.",
+            "id": "auth:hk-public:am04-2082-02:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          }
+        },
+        "id": "auth:hk-public:am04-2082-02",
+        "location_precision": null,
+        "names": [
+          "紫竹林至止亭",
+          "紫竹林涼亭",
+          "Chi Chuk Lam, Pavilion"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.878643,
+          22.247526
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The appraisal identifies the 1913 Chi Chi Pavilion beside the historic nunnery compound.",
+            "id": "auth:hk-public:am04-2082-02:aab-733.pdf",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Individually published appraisal, serial 733. SHA-256 a9306915ebcfdeabd31c3a471b86ee7ae8a7e0b2a5bc27a62340922850aaec08.",
+            "title": "Historic Building Appraisal 733, Chi Chi Pavilion, Chi Chuk Lam, Lantau",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/733_Appraisal_En.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 733, confirmed grade 3 in Islands.",
+            "id": "auth:hk-public:am04-2082-02:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grade 3 footprint for file AM04-2082(02), OBJECTID 281.",
+            "id": "auth:hk-public:am04-2082-02:hk-graded-snapshot.json",
+            "license": "CSDI Portal Terms and Conditions of Use",
+            "publisher": "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal",
+            "revision": "Pinned WGS84 geometry snapshot HBG_20260824_084515. SHA-256 c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532.",
+            "title": "Graded Historic Buildings with Image and Grading, HBG_20260824_084515",
+            "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+          }
+        ],
+        "source_uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/733_Appraisal_En.pdf",
+        "title": "Chi Chi Pavilion, Chi Chuk Lam, Lantau",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aab-733.pdf",
+          "sha256": "a9306915ebcfdeabd31c3a471b86ee7ae8a7e0b2a5bc27a62340922850aaec08",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/733_Appraisal_En.pdf"
+        },
+        {
+          "filename": "aab-search-data.js",
+          "sha256": "9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+        },
+        {
+          "filename": "hk-graded-snapshot.json",
+          "sha256": "c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532",
+          "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 point derived within the corresponding published CSDI graded footprint. The point represents the independently graded ancestral hall on the west side of Fan Lau village.",
+        "point": [
+          113.849581,
+          22.203364
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "编号958载分流西湾渔农聚落唯一的梁氏家祠和纪念人物；地理图中与627.61米外分流庙湾天后庙分离，采用官方宗祠名称。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 point derived within the corresponding published CSDI graded footprint. The point represents the independently graded ancestral hall on the west side of Fan Lau village.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the public grading and geometry sources.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hong Kong SAR Government, Antiquities Advisory Board",
+          "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal"
+        ],
+        "description": "The Fan Lau ancestral hall commemorates Leung Ying-kong, a senior ancestor in the historic agricultural and fishing village.",
+        "description_zh": "分流应纲梁宗祠纪念梁氏先祖梁应纲，见证分流村的渔农聚落历史。",
+        "details": "分流应纲梁宗祠纪念梁氏先祖梁应纲，见证分流村的渔农聚落历史。",
+        "geography": {
+          "authority_id": "supplement:auth:hk-public:am04-2090",
+          "countries": [
+            "HK"
+          ],
+          "note": "Modern AAB location in Islands. The point represents the independently graded ancestral hall on the west side of Fan Lau village.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 958, confirmed grade 3 in Islands.",
+            "id": "auth:hk-public:am04-2090:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          }
+        },
+        "id": "auth:hk-public:am04-2090",
+        "location_precision": null,
+        "names": [
+          "分流应纲梁宗祠",
+          "應綱梁宗祠",
+          "Leung Ying Kong Ancestral Hall"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.849581,
+          22.203364
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The appraisal identifies the hall in the historic Fan Lau farming and fishing settlement.",
+            "id": "auth:hk-public:am04-2090:aab-958.pdf",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Individually published appraisal, serial 958. SHA-256 28198510b05919598d5d361113d3d80d4c1c6b3cf0f2627ccbbb10912013113b.",
+            "title": "Historic Building Appraisal 958, Leung Ying Kong Ancestral Hall, Fan Lau",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/958_Appraisal_En.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 958, confirmed grade 3 in Islands.",
+            "id": "auth:hk-public:am04-2090:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grade 3 footprint for file AM04-2090, OBJECTID 549.",
+            "id": "auth:hk-public:am04-2090:hk-graded-snapshot.json",
+            "license": "CSDI Portal Terms and Conditions of Use",
+            "publisher": "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal",
+            "revision": "Pinned WGS84 geometry snapshot HBG_20260824_084515. SHA-256 c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532.",
+            "title": "Graded Historic Buildings with Image and Grading, HBG_20260824_084515",
+            "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+          }
+        ],
+        "source_uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/958_Appraisal_En.pdf",
+        "title": "Leung Ying Kong Ancestral Hall, Fan Lau",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aab-958.pdf",
+          "sha256": "28198510b05919598d5d361113d3d80d4c1c6b3cf0f2627ccbbb10912013113b",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/958_Appraisal_En.pdf"
+        },
+        {
+          "filename": "aab-search-data.js",
+          "sha256": "9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+        },
+        {
+          "filename": "hk-graded-snapshot.json",
+          "sha256": "c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532",
+          "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 point derived within the corresponding published CSDI graded footprint. The point marks the independently assessed hall at No. 25 Ho Chung First Lane.",
+        "point": [
+          114.246584,
+          22.355187
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "编号645和蚝涌第一里25号同盛堂图斑匹配，绘画及灰塑见原件。约414米外车公庙在档案中是独立地名、实体和祭祀建筑。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 point derived within the corresponding published CSDI graded footprint. The point marks the independently assessed hall at No. 25 Ho Chung First Lane.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the public grading and geometry sources.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hong Kong SAR Government, Antiquities Advisory Board",
+          "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal"
+        ],
+        "description": "The Chan Ancestral Hall, also called Tung Shing Tong, is associated with Ho Chung’s historic multi-clan settlement and retains painted and moulded decorations.",
+        "description_zh": "蚝涌陈氏家祠又称同盛堂，与当地多姓村落历史有关，保留彩绘及灰塑装饰。",
+        "details": "蚝涌陈氏家祠又称同盛堂，与当地多姓村落历史有关，保留彩绘及灰塑装饰。",
+        "geography": {
+          "authority_id": "supplement:auth:hk-public:am05-2151",
+          "countries": [
+            "HK"
+          ],
+          "note": "Modern AAB location in Sai Kung. The point marks the independently assessed hall at No. 25 Ho Chung First Lane.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 645, confirmed grade 3 in Sai Kung.",
+            "id": "auth:hk-public:am05-2151:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          }
+        },
+        "id": "auth:hk-public:am05-2151",
+        "location_precision": null,
+        "names": [
+          "蚝涌陈氏家祠",
+          "陳氏家祠(西貢)",
+          "Chan Ancestral Hall (Sai Kung)"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          114.246584,
+          22.355187
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historic assessment identifies the Chan hall and its surviving wall painting and moulding.",
+            "id": "auth:hk-public:am05-2151:aab-645.pdf",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Individually published appraisal, serial 645. SHA-256 b32e5e53280924b43a92439b31109204963fb798acb72f9f4e236b212474d528.",
+            "title": "Historic Building Appraisal 645, Chan Ancestral Hall, Ho Chung, Sai Kung",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/645_Appraisal_En.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 645, confirmed grade 3 in Sai Kung.",
+            "id": "auth:hk-public:am05-2151:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grade 3 footprint for file AM05-2151, OBJECTID 292.",
+            "id": "auth:hk-public:am05-2151:hk-graded-snapshot.json",
+            "license": "CSDI Portal Terms and Conditions of Use",
+            "publisher": "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal",
+            "revision": "Pinned WGS84 geometry snapshot HBG_20260824_084515. SHA-256 c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532.",
+            "title": "Graded Historic Buildings with Image and Grading, HBG_20260824_084515",
+            "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+          }
+        ],
+        "source_uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/645_Appraisal_En.pdf",
+        "title": "Chan Ancestral Hall, Ho Chung, Sai Kung",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aab-645.pdf",
+          "sha256": "b32e5e53280924b43a92439b31109204963fb798acb72f9f4e236b212474d528",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/645_Appraisal_En.pdf"
+        },
+        {
+          "filename": "aab-search-data.js",
+          "sha256": "9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+        },
+        {
+          "filename": "hk-graded-snapshot.json",
+          "sha256": "c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532",
+          "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 point derived within the corresponding published CSDI graded footprint. The footprint is the separate graded No. 5 study hall in Yu Uk Village.",
+        "point": [
+          114.275679,
+          22.313961
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "古物咨询委员会编号1098和清水湾俞屋村5号官图吻合。1936年为现存建筑重建，用作祭祖和教导本族子弟，最早家塾年代有别。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 point derived within the corresponding published CSDI graded footprint. The footprint is the separate graded No. 5 study hall in Yu Uk Village.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the public grading and geometry sources.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hong Kong SAR Government, Antiquities Advisory Board",
+          "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal"
+        ],
+        "description": "The study hall standing at Yu Uk Village was rebuilt in 1936. The appraisal records its use for teaching children of the Shing clan and for ancestral worship.",
+        "description_zh": "西贡俞屋村成氏家塾的现存建筑重建于1936年，曾用来教导成氏子弟和祭祖。",
+        "details": "西贡俞屋村成氏家塾的现存建筑重建于1936年，曾用来教导成氏子弟和祭祖。",
+        "geography": {
+          "authority_id": "supplement:auth:hk-public:am05-2176",
+          "countries": [
+            "HK"
+          ],
+          "note": "Modern AAB location in Sai Kung. The footprint is the separate graded No. 5 study hall in Yu Uk Village.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 1098, confirmed grade 3 in Sai Kung.",
+            "id": "auth:hk-public:am05-2176:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          }
+        },
+        "id": "auth:hk-public:am05-2176",
+        "location_precision": null,
+        "names": [
+          "成氏家塾",
+          "Shing Study Hall"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          114.275679,
+          22.313961
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The appraisal documents the rebuilt 1936 hall and its educational and ancestral purposes.",
+            "id": "auth:hk-public:am05-2176:aab-1098.pdf",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Individually published appraisal, serial 1098. SHA-256 42947a830e771cab8b9be8df34c24ce49531b7e3e7820f29e919f546aa604b34.",
+            "title": "Historic Building Appraisal 1098, Shing Study Hall, Yu Uk Village",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1098_Appraisal_En.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 1098, confirmed grade 3 in Sai Kung.",
+            "id": "auth:hk-public:am05-2176:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grade 3 footprint for file AM05-2176, OBJECTID 221.",
+            "id": "auth:hk-public:am05-2176:hk-graded-snapshot.json",
+            "license": "CSDI Portal Terms and Conditions of Use",
+            "publisher": "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal",
+            "revision": "Pinned WGS84 geometry snapshot HBG_20260824_084515. SHA-256 c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532.",
+            "title": "Graded Historic Buildings with Image and Grading, HBG_20260824_084515",
+            "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+          }
+        ],
+        "source_uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1098_Appraisal_En.pdf",
+        "title": "Shing Study Hall, Yu Uk Village",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aab-1098.pdf",
+          "sha256": "42947a830e771cab8b9be8df34c24ce49531b7e3e7820f29e919f546aa604b34",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1098_Appraisal_En.pdf"
+        },
+        {
+          "filename": "aab-search-data.js",
+          "sha256": "9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+        },
+        {
+          "filename": "hk-graded-snapshot.json",
+          "sha256": "c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532",
+          "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 point derived within the corresponding published CSDI graded footprint. Street-facing representative point for one graded group of four shop buildings.",
+        "point": [
+          113.862009,
+          22.254238
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "编号N61将大澳街市街7、9、11、13号四幢店屋同列一项；另有独立相邻编号。官图唯一合并图斑只输出一个代表点，约59.51米外天后庙是另一组登记。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 point derived within the corresponding published CSDI graded footprint. Street-facing representative point for one graded group of four shop buildings.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the public grading and geometry sources.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hong Kong SAR Government, Antiquities Advisory Board",
+          "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal"
+        ],
+        "description": "Four adjoining shop buildings on Tai O Market Street are assessed together as a historic market group.",
+        "description_zh": "大澳街市街7、9、11及13号是相邻的四幢店屋，作为一组历史商业建筑评估。",
+        "details": "大澳街市街7、9、11及13号是相邻的四幢店屋，作为一组历史商业建筑评估。",
+        "geography": {
+          "authority_id": "supplement:auth:hk-public:am13-0003-b",
+          "countries": [
+            "HK"
+          ],
+          "note": "Modern AAB location in Islands. Street-facing representative point for one graded group of four shop buildings.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Item N61, confirmed grade 2 in Islands.",
+            "id": "auth:hk-public:am13-0003-b:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          }
+        },
+        "id": "auth:hk-public:am13-0003-b",
+        "location_precision": null,
+        "names": [
+          "大澳街市街7至13号历史店屋",
+          "大澳街市街7號、9號、11號及13號",
+          "Nos. 7, 9, 11 & 13 Tai O Market Street"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.862009,
+          22.254238
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Appraisal N61 groups four adjoining historic commercial buildings on Tai O Market Street.",
+            "id": "auth:hk-public:am13-0003-b:aab-N61.pdf",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Individually published appraisal, serial N61. SHA-256 ebb1819314837f0f76a43b6f1a26f428aba71b98cdbbc5d2a84d0d6bcb68d7cb.",
+            "title": "Historic Building Appraisal N61, Historic Shops at Nos. 7, 9, 11 and 13 Tai O Market Street",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/N61_Appraisal_En.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Item N61, confirmed grade 2 in Islands.",
+            "id": "auth:hk-public:am13-0003-b:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grade 2 footprint for file AM13-0003/B, OBJECTID 627.",
+            "id": "auth:hk-public:am13-0003-b:hk-graded-snapshot.json",
+            "license": "CSDI Portal Terms and Conditions of Use",
+            "publisher": "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal",
+            "revision": "Pinned WGS84 geometry snapshot HBG_20260824_084515. SHA-256 c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532.",
+            "title": "Graded Historic Buildings with Image and Grading, HBG_20260824_084515",
+            "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+          }
+        ],
+        "source_uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/N61_Appraisal_En.pdf",
+        "title": "Historic Shops at Nos. 7, 9, 11 and 13 Tai O Market Street",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aab-N61.pdf",
+          "sha256": "ebb1819314837f0f76a43b6f1a26f428aba71b98cdbbc5d2a84d0d6bcb68d7cb",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/N61_Appraisal_En.pdf"
+        },
+        {
+          "filename": "aab-search-data.js",
+          "sha256": "9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+        },
+        {
+          "filename": "hk-graded-snapshot.json",
+          "sha256": "c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532",
+          "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 point derived within the corresponding published CSDI graded footprint. Representative point for the publicly documented roadside stone dog altar beside the northern wall of the former temporary No. 75.",
+        "point": [
+          113.8632,
+          22.255937
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "编号N67评估将神坛写在吉庆后街临时75号北墙旁，用作邻里在街边祭祀的土地神坛，原来始建日未确知。具名官图与街市店屋和古庙的文件号均分开。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 point derived within the corresponding published CSDI graded footprint. Representative point for the publicly documented roadside stone dog altar beside the northern wall of the former temporary No. 75.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the public grading and geometry sources.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hong Kong SAR Government, Antiquities Advisory Board",
+          "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal"
+        ],
+        "description": "The roadside shrine on Kat Hing Back Street served as a place of Earth God worship for neighbours. The appraisal describes the granite dog and leaves the original establishment date uncertain.",
+        "description_zh": "大澳吉庆后街的石狗神坛供附近居民祭祀土地神。评估记载坛上的花岗岩石狗，始设年代尚未确定。",
+        "details": "大澳吉庆后街的石狗神坛供附近居民祭祀土地神。评估记载坛上的花岗岩石狗，始设年代尚未确定。",
+        "geography": {
+          "authority_id": "supplement:auth:hk-public:am13-0007-b",
+          "countries": [
+            "HK"
+          ],
+          "note": "Modern AAB location in Islands. Representative point for the publicly documented roadside stone dog altar beside the northern wall of the former temporary No. 75.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Item N67, confirmed grade 3 in Islands.",
+            "id": "auth:hk-public:am13-0007-b:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          }
+        },
+        "id": "auth:hk-public:am13-0007-b",
+        "location_precision": null,
+        "names": [
+          "大澳吉庆后街石狗神坛",
+          "吉慶後街石狗神壇",
+          "Shrine with Stone Dog, Kat Hing Back Street"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          113.8632,
+          22.255937
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The appraisal identifies the granite stone dog, shrine and their location on Kat Hing Back Street.",
+            "id": "auth:hk-public:am13-0007-b:aab-N67.pdf",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Individually published appraisal, serial N67. SHA-256 fad5b8f37589b9fba31742eacc7a1e55ec8888aae34f64de7d583841f8b3c3a7.",
+            "title": "Historic Building Appraisal N67, Shrine with Stone Dog, Tai O",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/N67_Appraisal_En.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Item N67, confirmed grade 3 in Islands.",
+            "id": "auth:hk-public:am13-0007-b:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grade 3 footprint for file AM13-0007/B, OBJECTID 631.",
+            "id": "auth:hk-public:am13-0007-b:hk-graded-snapshot.json",
+            "license": "CSDI Portal Terms and Conditions of Use",
+            "publisher": "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal",
+            "revision": "Pinned WGS84 geometry snapshot HBG_20260824_084515. SHA-256 c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532.",
+            "title": "Graded Historic Buildings with Image and Grading, HBG_20260824_084515",
+            "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+          }
+        ],
+        "source_uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/N67_Appraisal_En.pdf",
+        "title": "Shrine with Stone Dog, Tai O",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aab-N67.pdf",
+          "sha256": "fad5b8f37589b9fba31742eacc7a1e55ec8888aae34f64de7d583841f8b3c3a7",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/N67_Appraisal_En.pdf"
+        },
+        {
+          "filename": "aab-search-data.js",
+          "sha256": "9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+        },
+        {
+          "filename": "hk-graded-snapshot.json",
+          "sha256": "c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532",
+          "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 point derived within the corresponding published CSDI graded footprint. The named study hall footprint is the one at No. 1A Sha Kok Mei Second Lane.",
+        "point": [
+          114.268857,
+          22.388105
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "编号N97明载沙角尾村民于1928年创办育贤书室，曾有旅外村民捐资。官图第二里1A号学舍与后来的学校不作同址推断。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 point derived within the corresponding published CSDI graded footprint. The named study hall footprint is the one at No. 1A Sha Kok Mei Second Lane.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the public grading and geometry sources.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hong Kong SAR Government, Antiquities Advisory Board",
+          "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal"
+        ],
+        "description": "Villagers established the Yuk Yin Study Hall at Sha Kok Mei in 1928. Its official appraisal records support from emigrants originally from the village.",
+        "description_zh": "沙角尾村民于1928年兴办育贤书室，获旅居外地的同乡资助。",
+        "details": "沙角尾村民于1928年兴办育贤书室，获旅居外地的同乡资助。",
+        "geography": {
+          "authority_id": "supplement:auth:hk-public:am14-0021-b",
+          "countries": [
+            "HK"
+          ],
+          "note": "Modern AAB location in Sai Kung. The named study hall footprint is the one at No. 1A Sha Kok Mei Second Lane.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Item N97, confirmed grade 3 in Sai Kung.",
+            "id": "auth:hk-public:am14-0021-b:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          }
+        },
+        "id": "auth:hk-public:am14-0021-b",
+        "location_precision": null,
+        "names": [
+          "西贡育贤书室",
+          "育賢書室",
+          "Yuk Yin Study Hall"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          114.268857,
+          22.388105
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The appraisal records establishment in 1928 through subscriptions including support from emigrants.",
+            "id": "auth:hk-public:am14-0021-b:aab-N97.pdf",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Individually published appraisal, serial N97. SHA-256 70d98694182e78a6cb7831364c8aeeca33ba95b5a840e426c7de34e80cc02a95.",
+            "title": "Historic Building Appraisal N97, Yuk Yin Study Hall, Sha Kok Mei",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/N97_Appraisal_En.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Item N97, confirmed grade 3 in Sai Kung.",
+            "id": "auth:hk-public:am14-0021-b:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grade 3 footprint for file AM14-0021/B, OBJECTID 665.",
+            "id": "auth:hk-public:am14-0021-b:hk-graded-snapshot.json",
+            "license": "CSDI Portal Terms and Conditions of Use",
+            "publisher": "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal",
+            "revision": "Pinned WGS84 geometry snapshot HBG_20260824_084515. SHA-256 c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532.",
+            "title": "Graded Historic Buildings with Image and Grading, HBG_20260824_084515",
+            "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+          }
+        ],
+        "source_uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/N97_Appraisal_En.pdf",
+        "title": "Yuk Yin Study Hall, Sha Kok Mei",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aab-N97.pdf",
+          "sha256": "70d98694182e78a6cb7831364c8aeeca33ba95b5a840e426c7de34e80cc02a95",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/N97_Appraisal_En.pdf"
+        },
+        {
+          "filename": "aab-search-data.js",
+          "sha256": "9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+        },
+        {
+          "filename": "hk-graded-snapshot.json",
+          "sha256": "c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532",
+          "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 point derived within the corresponding published CSDI graded footprint. Representative point for one of 19 mapped parts of the graded bridge and pier group along the wider conduit.",
+        "point": [
+          114.130457,
+          22.275965
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "编号N372原评估明确1877年供水工程现存17座输水道桥和两组倒虹吸管墩，官图19个部分均属同一登记。代表点只落第15个图斑，不把整条输水线或水塘当作该点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 point derived within the corresponding published CSDI graded footprint. Representative point for one of 19 mapped parts of the graded bridge and pier group along the wider conduit.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the public grading and geometry sources.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hong Kong SAR Government, Antiquities Advisory Board",
+          "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal"
+        ],
+        "description": "The masonry and brick conduit built in 1877 supplied water from Pok Fu Lam Reservoir to the growing city. Seventeen surviving conduit bridges and two sets of inverted siphon piers are graded as one property.",
+        "description_zh": "1877年建成的薄扶林砖石输水道曾把水塘蓄水引入城区。现存的17座输水道桥和两组倒虹吸管桥墩共同列入评级。",
+        "details": "1877年建成的薄扶林砖石输水道曾把水塘蓄水引入城区。现存的17座输水道桥和两组倒虹吸管桥墩共同列入评级。",
+        "geography": {
+          "authority_id": "supplement:auth:hk-public:am26-0003-b",
+          "countries": [
+            "HK"
+          ],
+          "note": "Modern AAB location in Southern. Representative point for one of 19 mapped parts of the graded bridge and pier group along the wider conduit.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Item N372, confirmed grade 2 in Southern.",
+            "id": "auth:hk-public:am26-0003-b:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          }
+        },
+        "id": "auth:hk-public:am26-0003-b",
+        "location_precision": null,
+        "names": [
+          "薄扶林输水道桥梁与虹吸管桥墩",
+          "薄扶林輸水道(輸水道橋樑及倒虹吸管橋墩)",
+          "Pok Fu Lam Conduit (Conduit Bridges and Inverted Syphon Piers)"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          114.130457,
+          22.275965
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The appraisal records the 1877 construction and the bridge and inverted siphon piers covered by its grading.",
+            "id": "auth:hk-public:am26-0003-b:aab-N372.pdf",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Individually published appraisal, serial N372. SHA-256 341388b768572f1ee8e22b5d7e9a06b6f31d3f715beddc857278cc01aa610e57.",
+            "title": "Historic Building Appraisal N372, Historic Pok Fu Lam Conduit Bridges and Siphon Piers",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/N372_Appraisal_En.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Item N372, confirmed grade 2 in Southern.",
+            "id": "auth:hk-public:am26-0003-b:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grade 2 footprint for file AM26-0003/B, OBJECTID 1174.",
+            "id": "auth:hk-public:am26-0003-b:hk-graded-snapshot.json",
+            "license": "CSDI Portal Terms and Conditions of Use",
+            "publisher": "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal",
+            "revision": "Pinned WGS84 geometry snapshot HBG_20260824_084515. SHA-256 c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532.",
+            "title": "Graded Historic Buildings with Image and Grading, HBG_20260824_084515",
+            "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+          }
+        ],
+        "source_uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/N372_Appraisal_En.pdf",
+        "title": "Historic Pok Fu Lam Conduit Bridges and Siphon Piers",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aab-N372.pdf",
+          "sha256": "341388b768572f1ee8e22b5d7e9a06b6f31d3f715beddc857278cc01aa610e57",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/N372_Appraisal_En.pdf"
+        },
+        {
+          "filename": "aab-search-data.js",
+          "sha256": "9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+        },
+        {
+          "filename": "hk-graded-snapshot.json",
+          "sha256": "c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532",
+          "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 point derived within the corresponding published CSDI graded footprint. The point uses the specifically graded historic temple footprint in Hang Hau, Sai Kung.",
+        "point": [
+          114.269214,
+          22.314326
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "编号1111根据旧钟纪年说明1840年的创建归属，另据庙内碑文记1870年重建，仅将这两项作为评估叙述。官图使用坑口具名庙，与大澳各庙无重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 point derived within the corresponding published CSDI graded footprint. The point uses the specifically graded historic temple footprint in Hang Hau, Sai Kung.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the public grading and geometry sources.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hong Kong SAR Government, Antiquities Advisory Board",
+          "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal"
+        ],
+        "description": "The appraisal uses a dated bell to attribute the temple’s founding to Hang Hau fishermen in 1840. A stone tablet records rebuilding in 1870.",
+        "description_zh": "评估依据旧钟纪年，将坑口天后古庙的创建追溯至1840年的当地渔民。庙内石碑记载1870年重建。",
+        "details": "评估依据旧钟纪年，将坑口天后古庙的创建追溯至1840年的当地渔民。庙内石碑记载1870年重建。",
+        "geography": {
+          "authority_id": "supplement:auth:hk-public:am79-0254",
+          "countries": [
+            "HK"
+          ],
+          "note": "Modern AAB location in Sai Kung. The point uses the specifically graded historic temple footprint in Hang Hau, Sai Kung.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 1111, confirmed grade 3 in Sai Kung.",
+            "id": "auth:hk-public:am79-0254:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          }
+        },
+        "id": "auth:hk-public:am79-0254",
+        "location_precision": null,
+        "names": [
+          "坑口天后古庙",
+          "天后古廟(西貢)",
+          "Tin Hau Temple (Sai Kung)"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          114.269214,
+          22.314326
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The appraisal uses a bell and a tablet to distinguish nineteenth-century foundation and rebuilding.",
+            "id": "auth:hk-public:am79-0254:aab-1111.pdf",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Individually published appraisal, serial 1111. SHA-256 47fee6caed33b32a74e74d03c4a6266a017145b8ddbc09d8f596ee0d617f07cb.",
+            "title": "Historic Building Appraisal 1111, Tin Hau Temple, Hang Hau",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1111_Appraisal_En.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 1111, confirmed grade 3 in Sai Kung.",
+            "id": "auth:hk-public:am79-0254:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grade 3 footprint for file AM79-0254, OBJECTID 777.",
+            "id": "auth:hk-public:am79-0254:hk-graded-snapshot.json",
+            "license": "CSDI Portal Terms and Conditions of Use",
+            "publisher": "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal",
+            "revision": "Pinned WGS84 geometry snapshot HBG_20260824_084515. SHA-256 c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532.",
+            "title": "Graded Historic Buildings with Image and Grading, HBG_20260824_084515",
+            "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+          }
+        ],
+        "source_uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1111_Appraisal_En.pdf",
+        "title": "Tin Hau Temple, Hang Hau",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aab-1111.pdf",
+          "sha256": "47fee6caed33b32a74e74d03c4a6266a017145b8ddbc09d8f596ee0d617f07cb",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/1111_Appraisal_En.pdf"
+        },
+        {
+          "filename": "aab-search-data.js",
+          "sha256": "9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+        },
+        {
+          "filename": "hk-graded-snapshot.json",
+          "sha256": "c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532",
+          "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 point derived within the corresponding published CSDI graded footprint. The point indicates the separate historic police station building, about 43 m from the graded Liu Ying Lung Study Hall.",
+        "point": [
+          114.125211,
+          22.508331
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "编号424及官图确认1902年旧上水警署，原报告对接替虎地坳警署的关系明确保留语气。距43.27米应龙廖公家塾有独立文件编号及不同建筑，无交集。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 point derived within the corresponding published CSDI graded footprint. The point indicates the separate historic police station building, about 43 m from the graded Liu Ying Lung Study Hall.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the public grading and geometry sources.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hong Kong SAR Government, Antiquities Advisory Board",
+          "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal"
+        ],
+        "description": "The Old Sheung Shui Police Station was built in 1902 in Sheung Shui Heung. The official appraisal suggests that it succeeded an earlier station at Fu Ti Au.",
+        "description_zh": "旧上水警署于1902年建成，位于上水乡。官方评估认为它可能接替了早先设在虎地坳的警署。",
+        "details": "旧上水警署于1902年建成，位于上水乡。官方评估认为它可能接替了早先设在虎地坳的警署。",
+        "geography": {
+          "authority_id": "supplement:auth:hk-public:am85-0352",
+          "countries": [
+            "HK"
+          ],
+          "note": "Modern AAB location in North. The point indicates the separate historic police station building, about 43 m from the graded Liu Ying Lung Study Hall.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 424, confirmed grade 2 in North.",
+            "id": "auth:hk-public:am85-0352:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          }
+        },
+        "id": "auth:hk-public:am85-0352",
+        "location_precision": null,
+        "names": [
+          "旧上水警署",
+          "舊上水警署"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          114.125211,
+          22.508331
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The appraisal identifies the 1902 station and distinguishes the prior Fu Ti Au location.",
+            "id": "auth:hk-public:am85-0352:aab-424.pdf",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Individually published appraisal, serial 424. SHA-256 463041ec0e08492f0f097e541ae6ed0978b55a1212567e659e441bc50b1b07e6.",
+            "title": "Historic Building Appraisal 424, Old Sheung Shui Police Station",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/424_Appraisal_En.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 424, confirmed grade 2 in North.",
+            "id": "auth:hk-public:am85-0352:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grade 2 footprint for file AM85-0352, OBJECTID 956.",
+            "id": "auth:hk-public:am85-0352:hk-graded-snapshot.json",
+            "license": "CSDI Portal Terms and Conditions of Use",
+            "publisher": "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal",
+            "revision": "Pinned WGS84 geometry snapshot HBG_20260824_084515. SHA-256 c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532.",
+            "title": "Graded Historic Buildings with Image and Grading, HBG_20260824_084515",
+            "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+          }
+        ],
+        "source_uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/424_Appraisal_En.pdf",
+        "title": "Old Sheung Shui Police Station",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aab-424.pdf",
+          "sha256": "463041ec0e08492f0f097e541ae6ed0978b55a1212567e659e441bc50b1b07e6",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/424_Appraisal_En.pdf"
+        },
+        {
+          "filename": "aab-search-data.js",
+          "sha256": "9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+        },
+        {
+          "filename": "hk-graded-snapshot.json",
+          "sha256": "c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532",
+          "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "WGS84 point derived within the corresponding published CSDI graded footprint. The point marks the documented lighthouse building encompassing the visible historic fabric.",
+        "point": [
+          114.256911,
+          22.261577
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "编号964分别记录十九世纪旧灯塔和1966年在原处叠建的现构，后者含早期遗存。官图为单一灯塔建筑，不向外扩张为整个岬角。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "WGS84 point derived within the corresponding published CSDI graded footprint. The point marks the documented lighthouse building encompassing the visible historic fabric.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the public grading and geometry sources.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hong Kong SAR Government, Antiquities Advisory Board",
+          "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal"
+        ],
+        "description": "The modern lighthouse was built in 1966 over the nineteenth-century light. The appraisal documents remains of the earlier structure incorporated into the existing building.",
+        "description_zh": "歌连臣角现存灯塔建于1966年，叠建在19世纪旧灯塔之上，后者部分结构仍保留在现建筑中。",
+        "details": "歌连臣角现存灯塔建于1966年，叠建在19世纪旧灯塔之上，后者部分结构仍保留在现建筑中。",
+        "geography": {
+          "authority_id": "supplement:auth:hk-public:am92-0490",
+          "countries": [
+            "HK"
+          ],
+          "note": "Modern AAB location in Eastern. The point marks the documented lighthouse building encompassing the visible historic fabric.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 964, confirmed grade 3 in Eastern.",
+            "id": "auth:hk-public:am92-0490:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          }
+        },
+        "id": "auth:hk-public:am92-0490",
+        "location_precision": null,
+        "names": [
+          "歌连臣角灯塔",
+          "歌連臣角燈塔",
+          "Cape Collinson Lighthouse"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          114.256911,
+          22.261577
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The appraisal dates the earlier light and records incorporation of its fabric into the standing lighthouse.",
+            "id": "auth:hk-public:am92-0490:aab-964.pdf",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Individually published appraisal, serial 964. SHA-256 b660c35a43e0134b6af62b9cacb2df5204aecfd7cb3d6158c5aee769a94013c5.",
+            "title": "Historic Building Appraisal 964, Cape Collinson Historic Lighthouse",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/964_Appraisal_En.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Item 964, confirmed grade 3 in Eastern.",
+            "id": "auth:hk-public:am92-0490:aab-search-data.js",
+            "license": null,
+            "publisher": "Hong Kong SAR Government, Antiquities Advisory Board",
+            "revision": "Public AAB inventory snapshot retrieved 11 December 2026. SHA-256 9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737.",
+            "title": "AAB register for historic buildings and new items",
+            "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grade 3 footprint for file AM92-0490, OBJECTID 805.",
+            "id": "auth:hk-public:am92-0490:hk-graded-snapshot.json",
+            "license": "CSDI Portal Terms and Conditions of Use",
+            "publisher": "Hong Kong SAR Government, Antiquities and Monuments Office / Common Spatial Data Infrastructure (CSDI) Portal",
+            "revision": "Pinned WGS84 geometry snapshot HBG_20260824_084515. SHA-256 c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532.",
+            "title": "Graded Historic Buildings with Image and Grading, HBG_20260824_084515",
+            "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+          }
+        ],
+        "source_uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/964_Appraisal_En.pdf",
+        "title": "Cape Collinson Historic Lighthouse",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "aab-964.pdf",
+          "sha256": "b660c35a43e0134b6af62b9cacb2df5204aecfd7cb3d6158c5aee769a94013c5",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/common/historicbuilding/en/964_Appraisal_En.pdf"
+        },
+        {
+          "filename": "aab-search-data.js",
+          "sha256": "9e0c101b59611d34a98d786ef849e7d113262e98473cd2c2f01ac0bfda61f737",
+          "uri": "https://www.aab.gov.hk/filemanager/aab/building/list_building_3.js"
+        },
+        {
+          "filename": "hk-graded-snapshot.json",
+          "sha256": "c17b975acc0c4123c7ef98965da93f0ad00c6c879caa77449b54a45abf083532",
+          "uri": "https://portal.csdi.gov.hk/server/rest/services/common/devb_wb_rcd_1639040388709_10687/FeatureServer/0/query?where=1%3D1&outFields=FILE_REF%2CGRADE%2CNAME%2CNAME_TC%2CADDRESS%2CDATA_OWNER%2COBJECTID&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=2000&returnGeometry=true&outSR=4326&returnZ=false&returnM=false&f=json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "香港大屿山、西贡及周边评级历史建筑第三批"
+}

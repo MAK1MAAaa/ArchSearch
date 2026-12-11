@@ -69,14 +69,14 @@ def test_public_point_search_catalogue_and_provenance(
         assert spain["total"] == 69
         assert sum(point["id"].startswith("auth:es-dera:") for point in spain["points"]) == 23
         taiwan = client.get("/api/catalogue?country=TW").json()
-        assert taiwan["total"] == len(taiwan["points"]) == 344
-        assert sum(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"]) == 331
+        assert taiwan["total"] == len(taiwan["points"]) == 358
+        assert sum(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"]) == 345
         assert all(
             point["id"].startswith(("auth:tw-moc:", "auth:tw-public:"))
             for point in taiwan["points"]
         )
         countries = client.get("/api/coverage").json()["countries"]
-        assert {"id": "TW", "label": "Taiwan", "count": 344} in countries
+        assert {"id": "TW", "label": "Taiwan", "count": 358} in countries
         detail = client.get("/api/sites/auth:tw-moc:19831228000008").json()
         assert detail["title"] == "赤嵌樓"
         assert detail["chronology"]["phases"] == []
@@ -134,7 +134,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("KE", "auth:ke-public:", 8),
             ("UY", "auth:uy-public:", 11),
             ("PY", "auth:py-public:", 12),
-            ("KZ", "auth:kz-public:", 9),
+            ("KZ", "auth:kz-public:", 13),
             ("UZ", "auth:uz-public:", 8),
             ("GB", "auth:gb-nhle:", 29),
             ("EC", "auth:ec-public:", 13),
@@ -167,8 +167,8 @@ def test_public_point_search_catalogue_and_provenance(
             ("OM", "auth:om-public:", 11),
             ("BH", "auth:bh-public:", 12),
             ("QA", "auth:qa-public:", 13),
-            ("GE", "auth:ge-public:", 10),
-            ("AM", "auth:am-public:", 10),
+            ("GE", "auth:ge-public:", 16),
+            ("AM", "auth:am-public:", 15),
             ("LT", "auth:lt-kvr:", 12),
             ("DK", "auth:dk-public:", 14),
             ("MN", "auth:mn-public:", 8),

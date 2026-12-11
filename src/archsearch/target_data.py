@@ -2465,7 +2465,7 @@ CHINA_SHANXI_REGISTERED_ARCHAEOLOGICAL_HERITAGE = NamedPlaceCohort(
     "china-shanxi-registered-archaeological-heritage-v1",
     "global-v26",
     "china_shanxi_registered_archaeological_heritage",
-    "a19580ac0e26872ba2d0a22bb3f0f4eef8f12fbac5b59dc459fc173a83a92f3f",
+    "53869d7106f6b70578f433d670ea68fafe4852c64a0034364a265995385abe0c",
     "59040fa9589dfd8a2abe95118ac67366ecbbd01aef3024efec74ddb5dd35338b",
 )
 
@@ -2499,6 +2499,54 @@ CARIBBEAN_HAITI_TRINIDAD_VIRGIN_ISLANDS_CURACAO_PUBLIC_HERITAGE = NamedPlaceCoho
     "caribbean_haiti_trinidad_virgin_islands_curacao_public_heritage",
     "71dcc0efdf102e053d075fc0a7b66a80837a7310a9224b3b0760b151e84b60b0",
     "8e96799db445a745359cc2935987c325ff2000252561a9616d1486b2ede435dc",
+)
+
+TAIWAN_MIAOLI_HUALIEN_NANTOU_PENGHU_PUBLIC_MONUMENTS = NamedPlaceCohort(
+    "taiwan-miaoli-hualien-nantou-penghu-public-monuments-v1",
+    "global-v26",
+    "taiwan_miaoli_hualien_nantou_penghu_public_monuments",
+    "aaa3eb83c96a0316760542f97e53924c90968ec0a67869bfcc6108dbf889d780",
+    "2dcfeec5da9bbe2ca1a7081234139046933fbfe1296df4597a5a81b27bd97a63",
+)
+
+HONG_KONG_LANTAU_SAI_KUNG_GRADED_HERITAGE = NamedPlaceCohort(
+    "hong-kong-lantau-sai-kung-graded-heritage-v1",
+    "global-v26",
+    "hong_kong_lantau_sai_kung_graded_heritage",
+    "7488bf3cbddae9d41dd589f2fd46f5ffecb073fec8d9e3df7b34723a61ff7bc4",
+    "2b490f358648e2f65b625202cbebd2b96317949e05fba1987073a7a136fcdd48",
+)
+
+COCOS_WEST_ISLAND_FORMER_QANTAS_HUTS = NamedPlaceCohort(
+    "cocos-west-island-former-qantas-huts-v1",
+    "global-v26",
+    "cocos_west_island_former_qantas_huts",
+    "2d1c0c83b0a75830395deb10340dcda6c1f57fbb8663f7fc197b4e9f90185bfa",
+    "b3d2a62c27bd8037e7818d876f5b8abbcdc2f4d87d40e83fbccf65541c3599d1",
+)
+
+TAAF_KERGUELEN_CHAPEL_AND_CEMETERY_LANDSCAPE = NamedPlaceCohort(
+    "taaf-kerguelen-chapel-and-cemetery-landscape-v1",
+    "global-v26",
+    "taaf_kerguelen_chapel_and_cemetery_landscape",
+    "00dc0711cdd8700af9a764c7bf01e80cc654ae593898f4a41627b3fd87bcfccd",
+    "5d3855f0818308fed5fadf5cb428adfb8e029d8afed0426a1be8f0c635f439a9",
+)
+
+CARIBBEAN_CUBA_DOMINICAN_REPUBLIC_BRITISH_VIRGIN_HERITAGE = NamedPlaceCohort(
+    "caribbean-cuba-dominican-republic-british-virgin-heritage-v1",
+    "global-v26",
+    "caribbean_cuba_dominican_republic_british_virgin_heritage",
+    "189df605707b3ecc8fb5553f6efe736f1f32cb1e5c70f84f400f19004523fb8c",
+    "664aff77c8aceb1043a62a6458d5deac5eaf867715a32f73be47a983330c11e7",
+)
+
+ARMENIA_GEORGIA_KAZAKHSTAN_PUBLIC_ARCHAEOLOGICAL_HERITAGE = NamedPlaceCohort(
+    "armenia-georgia-kazakhstan-public-archaeological-heritage-v1",
+    "global-v26",
+    "armenia_georgia_kazakhstan_public_archaeological_heritage",
+    "a783b1f6a9d99d5fcda9aa60dbf4a9ee6ef75950a337c9f8dfaf197e1ceaaf04",
+    "d53d693a852970b75704b96ff102162e9481ab09e71c70fb7301eef0ba717c5d",
 )
 
 POINT_COHORTS = (
@@ -2773,6 +2821,12 @@ POINT_COHORTS = (
     BOSNIA_CYPRUS_PUBLIC_ARCHITECTURE_AND_ARCHAEOLOGY,
     CONTINENTAL_EUROPE_PUBLIC_CASTLE_PROPERTIES,
     CARIBBEAN_HAITI_TRINIDAD_VIRGIN_ISLANDS_CURACAO_PUBLIC_HERITAGE,
+    TAIWAN_MIAOLI_HUALIEN_NANTOU_PENGHU_PUBLIC_MONUMENTS,
+    HONG_KONG_LANTAU_SAI_KUNG_GRADED_HERITAGE,
+    COCOS_WEST_ISLAND_FORMER_QANTAS_HUTS,
+    TAAF_KERGUELEN_CHAPEL_AND_CEMETERY_LANDSCAPE,
+    CARIBBEAN_CUBA_DOMINICAN_REPUBLIC_BRITISH_VIRGIN_HERITAGE,
+    ARMENIA_GEORGIA_KAZAKHSTAN_PUBLIC_ARCHAEOLOGICAL_HERITAGE,
 )
 
 
