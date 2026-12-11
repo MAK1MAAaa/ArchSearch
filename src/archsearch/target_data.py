@@ -2197,6 +2197,62 @@ TAIWAN_REGISTERED_PUBLIC_HERITAGE_SECOND_EXTENSION = NamedPlaceCohort(
     "abf7537c15ccf1fb59c6da709c4ff5d119f4e433f91232e948d33caac100ec43",
 )
 
+CHINA_XINJIANG_GUANGXI_HAINAN_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "china-xinjiang-guangxi-hainan-registered-heritage-v1",
+    "global-v26",
+    "china_xinjiang_guangxi_hainan_registered_heritage",
+    "614a8209b4a2d92c37fb432de8b3da089284924886d19d757f4b7033cca8ded0",
+    "71d49b1a68c3f662f3b7104f468de8b3a552d704aa558a7cc74fe899044cd4ae",
+)
+
+MACAO_MARITIME_SILK_ROAD_ROUTE_SITES = NamedPlaceCohort(
+    "macao-maritime-silk-road-route-sites-v1",
+    "global-v26",
+    "macao_maritime_silk_road_route_sites",
+    "be8a09430a57a74d7341da48cd55cb21085c711ae9b85e66ebdbbd382972ddab",
+    "5f33d0f49b46167d26f91e244c79847cf1971e40cc0b963cb863d245c9b1f9a5",
+)
+
+CARIBBEAN_AND_TIMOR_LESTE_HISTORICAL_PLACES = NamedPlaceCohort(
+    "caribbean-and-timor-leste-historical-places-v1",
+    "global-v26",
+    "caribbean_and_timor_leste_historical_places",
+    "8fddb8987fad343908abd1ebdc2bf361ff095c9766f6248d58f13d95b67b28fc",
+    "741b6b0fd9235279a0aabe7b9b4bd37298fdce1e1392563bec0f400a37692622",
+)
+
+ANDORRA_CHANNEL_ISLANDS_AND_ANGUILLA_HISTORICAL_PLACES = NamedPlaceCohort(
+    "andorra-channel-islands-and-anguilla-historical-places-v1",
+    "global-v26",
+    "andorra_channel_islands_and_anguilla_historical_places",
+    "8fe93a1327494f03317b6d63b39a68a979336658e5cc81cdc00c30c495999603",
+    "b323b5e9ffafcf16c538bbffd742fdaef4f5d75999618a4cfd2b2459ca231ba7",
+)
+
+SOUTHERN_AND_WEST_AFRICA_PUBLIC_HERITAGE_PLACES = NamedPlaceCohort(
+    "southern-and-west-africa-public-heritage-places-v1",
+    "global-v26",
+    "southern_and_west_africa_public_heritage_places",
+    "481f1ca565a6be27a66ef1893334feca58331441ab0792065571438f01087ff7",
+    "0f6765898db1db51bb55eb93398b9371680856925a48f052e1d04ce70326e46a",
+)
+
+DJIBOUTI_CHAD_AND_COMOROS_HISTORICAL_PLACES = NamedPlaceCohort(
+    "djibouti-chad-and-comoros-historical-places-v1",
+    "global-v26",
+    "djibouti_chad_and_comoros_historical_places",
+    "b50c29c985f795af8a3ea047723910bb5f3783feab9eb0b66a9968ba0a906396",
+    "6d4ff01d361e680b348e10ec80350e3885fefa6e3ee7ac63dab1a3e0e99b1a01",
+)
+
+BANGLADESH_LAOS_BHUTAN_PUBLIC_HERITAGE_SITES = NamedPlaceCohort(
+    "bangladesh-laos-bhutan-public-heritage-sites-v1",
+    "global-v26",
+    "bangladesh_laos_bhutan_public_heritage_sites",
+    "e06fc312e976d10f1a2c982c787bc183efd00f52522f3e19faef9849649d572e",
+    "b5223fbd30168d79492c14ee35624ba7ad8dfcbde083455630d7fe90674d57d4",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2431,6 +2487,13 @@ POINT_COHORTS = (
     WEST_AND_CENTRAL_AFRICA_LOW_COVERAGE_HISTORICAL_PLACES,
     SOUTH_SUDAN_PUBLIC_HISTORICAL_PLACES,
     TAIWAN_REGISTERED_PUBLIC_HERITAGE_SECOND_EXTENSION,
+    CHINA_XINJIANG_GUANGXI_HAINAN_REGISTERED_HERITAGE,
+    MACAO_MARITIME_SILK_ROAD_ROUTE_SITES,
+    CARIBBEAN_AND_TIMOR_LESTE_HISTORICAL_PLACES,
+    ANDORRA_CHANNEL_ISLANDS_AND_ANGUILLA_HISTORICAL_PLACES,
+    SOUTHERN_AND_WEST_AFRICA_PUBLIC_HERITAGE_PLACES,
+    DJIBOUTI_CHAD_AND_COMOROS_HISTORICAL_PLACES,
+    BANGLADESH_LAOS_BHUTAN_PUBLIC_HERITAGE_SITES,
 )
 
 
