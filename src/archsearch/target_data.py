@@ -2861,6 +2861,54 @@ CHRISTMAS_ISLAND_MALTA_PUBLIC_HISTORICAL_SITES = NamedPlaceCohort(
     "7db4e4eeabd5ac01e5d7b8c4e0681502cab75fe72a37efac24d7a8cd76c57f2b",
 )
 
+CHINA_JILIN_CHANGCHUN_LONGJING_HISTORICAL_SITES = NamedPlaceCohort(
+    "china-jilin-changchun-longjing-historical-sites-v1",
+    "global-v26",
+    "china_jilin_changchun_longjing_historical_sites",
+    "45223a4cad25784b85bae47facb5d3072a34370677281f56a8d4e0560d38b70d",
+    "5c98dbbaa41e4f4ddb53ba746e1578064cd73853ad209958b2bfd7895f42a83e",
+)
+
+MACAO_PROTECTED_GARDENS_AND_TEMPLES = NamedPlaceCohort(
+    "macao-protected-gardens-and-temples-v1",
+    "global-v26",
+    "macao_protected_gardens_and_temples",
+    "c7f384660010a5dd693d000fa40a61084a026ceb9984359041800b0fcadf21e5",
+    "6b908e138c29edb061aeb7408210b5447233e91332113e789fe4bee4c6c6fadd",
+)
+
+FALKLAND_PUBLIC_STANLEY_AND_MARITIME_HERITAGE = NamedPlaceCohort(
+    "falkland-public-stanley-and-maritime-heritage-v1",
+    "global-v26",
+    "falkland_public_stanley_and_maritime_heritage",
+    "f6ed2230ee23259d2a6e3ee4f948f7f5d2ba21a0eb65dcc09cb08875493d7a42",
+    "401f43ef45c029633252e38afa42df13e4471cc206a424dac1a76ea8e1331663",
+)
+
+MALI_BAMAKO_REGISTERED_PUBLIC_MEMORIALS = NamedPlaceCohort(
+    "mali-bamako-registered-public-memorials-v1",
+    "global-v26",
+    "mali_bamako_registered_public_memorials",
+    "a319c16503610b6e3e6837d8bf121d82e172587aa7e44afec7233df362317811",
+    "9dfd92192273ff8d0e0890350f88ba41c4a7c6714fed9e6cb5707dcf2a38fb54",
+)
+
+BRITISH_VIRGIN_ISLANDS_VANUATU_HISTORIC_LANDSCAPES = NamedPlaceCohort(
+    "british-virgin-islands-vanuatu-historic-landscapes-v1",
+    "global-v26",
+    "british_virgin_islands_vanuatu_historic_landscapes",
+    "e0be29b067d3c0eca14d6f599d5c2fbcfdc71dc17f55e91a2181f7c247b61b14",
+    "b1f2f3c1398a56f3689ed26bc560d04f79a8b9a24ffd6fab4fede2e6f94645be",
+)
+
+BELGIUM_FLEMISH_HISTORIC_PROPERTIES = NamedPlaceCohort(
+    "belgium-flemish-historic-properties-v1",
+    "global-v26",
+    "belgium_flemish_historic_properties",
+    "9fd19f855e431fbec453002db91698189da9e6fcff34f3f76bd1aa3ffc622d91",
+    "698844352ed55c1657cf1de36f52055dfb3f3eb32a07356a74ba9708de4abb61",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -3178,6 +3226,12 @@ POINT_COHORTS = (
     ARUBA_PUBLIC_HISTORICAL_CIVIC_SITES,
     COTE_DIVOIRE_GAMBIA_KUWAIT_PUBLIC_HISTORICAL_SITES,
     CHRISTMAS_ISLAND_MALTA_PUBLIC_HISTORICAL_SITES,
+    CHINA_JILIN_CHANGCHUN_LONGJING_HISTORICAL_SITES,
+    MACAO_PROTECTED_GARDENS_AND_TEMPLES,
+    FALKLAND_PUBLIC_STANLEY_AND_MARITIME_HERITAGE,
+    MALI_BAMAKO_REGISTERED_PUBLIC_MEMORIALS,
+    BRITISH_VIRGIN_ISLANDS_VANUATU_HISTORIC_LANDSCAPES,
+    BELGIUM_FLEMISH_HISTORIC_PROPERTIES,
 )
 
 
