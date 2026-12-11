@@ -2597,6 +2597,46 @@ KUWAIT_NIGER_PUBLIC_HISTORIC_LANDMARKS = NamedPlaceCohort(
     "63df7c884237a2e0bf1a3fd29f3ee59ce5a4d8b9d6dea19b33dbb604d7d4b753",
 )
 
+CHINA_JIANGXI_JIUJIANG_GANZHOU_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "china-jiangxi-jiujiang-ganzhou-public-heritage-v1",
+    "global-v26",
+    "china_jiangxi_jiujiang_ganzhou_public_heritage",
+    "2dbb18c6d55044d479b5ac33bbc02f03d848f8b2770e91544d0718e933170a0b",
+    "0df90ddfc66e2c603d619cb636adf164f060078fcf3278dfc075941f0f09c57f",
+)
+
+CARIBBEAN_NORFOLK_COCOS_PUBLIC_HISTORIC_PLACES = NamedPlaceCohort(
+    "caribbean-norfolk-cocos-public-historic-places-v1",
+    "global-v26",
+    "caribbean_norfolk_cocos_public_historic_places",
+    "96cb97ab74385a006ffca643b6345f3135105b9f3952e0ecf1300bacc080b567",
+    "9640337e01905b8d0a68375d801cc28064f2d86f29a494bb4be516286c9cf475",
+)
+
+SRI_LANKA_PUBLIC_ARCHAEOLOGICAL_PLACES = NamedPlaceCohort(
+    "sri-lanka-public-archaeological-places-v1",
+    "global-v26",
+    "sri_lanka_public_archaeological_places",
+    "3f0940142b25f13ecb9caa9c98faeeeb54d837a93a148acbdc393bf2d46050d4",
+    "8d1129f8f02045f0b6d5f05edcbda687c0b5527cbf13876d31dc63f4e2822aef",
+)
+
+CHINA_BEIJING_PUBLIC_ARCHAEOLOGY_AND_HISTORIC_PLACES = NamedPlaceCohort(
+    "china-beijing-public-archaeology-and-historic-places-v1",
+    "global-v26",
+    "china_beijing_public_archaeology_and_historic_places",
+    "6b97938c49523974fcada3c147aeb10a99bad68a29139fc1d3ae18b246384f49",
+    "cb507c38953cccb54f6ea02cee99f1cca21acf8034302bc6515cb8ba735c9fe1",
+)
+
+TUVALU_KIRIBATI_LOW_COVERAGE_HISTORIC_LOCALITIES = NamedPlaceCohort(
+    "tuvalu-kiribati-low-coverage-historic-localities-v1",
+    "global-v26",
+    "tuvalu_kiribati_low_coverage_historic_localities",
+    "93ae29469dbbb00fec6b97b0d54c4d257e597e988320f51125c199dbc30e0d0e",
+    "e04f0e181ffa195abb37a84342ca01221d24d8d88f838fee476aef2622c6058b",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2881,6 +2921,11 @@ POINT_COHORTS = (
     SOUTH_GEORGIA_HISTORIC_WHALING_SHORE_STATIONS,
     BRUNEI_NAMED_HISTORIC_MAUSOLEUM_PLACES,
     KUWAIT_NIGER_PUBLIC_HISTORIC_LANDMARKS,
+    CHINA_JIANGXI_JIUJIANG_GANZHOU_PUBLIC_HERITAGE,
+    CARIBBEAN_NORFOLK_COCOS_PUBLIC_HISTORIC_PLACES,
+    SRI_LANKA_PUBLIC_ARCHAEOLOGICAL_PLACES,
+    CHINA_BEIJING_PUBLIC_ARCHAEOLOGY_AND_HISTORIC_PLACES,
+    TUVALU_KIRIBATI_LOW_COVERAGE_HISTORIC_LOCALITIES,
 )
 
 

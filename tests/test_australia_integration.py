@@ -56,10 +56,10 @@ def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(
 ) -> None:
     with TestClient(create_app(home=tmp_path, sites=shipped_corpus)) as client:
         coverage = client.get("/api/coverage").json()
-        assert coverage["total"] == 8355 and coverage["corpus_version"] == "global-v26"
+        assert coverage["total"] == 8399 and coverage["corpus_version"] == "global-v26"
         assert len(coverage["countries"]) == 248 and len(coverage["regions"]) == 7
         countries = {row["id"]: row["count"] for row in coverage["countries"]}
-        assert countries["AU"] == 113 and countries["NF"] == 13
+        assert countries["AU"] == 113 and countries["NF"] == 15
         nf = client.get("/api/sites", params={"country": "NF"}).json()
         mapped_ids = {
             "auth:nf-public:Q103403723", "auth:nf-public:Q85806395",
@@ -72,8 +72,10 @@ def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(
             "auth:nf-public:emily-bay-polynesian-coastal-landscape",
             "auth:nf-public:kingston-bloody-bridge",
             "auth:nf-public:kingston-salt-house-ruins",
+            "auth:nf-public:anson-bay-historic-pacific-cable-landing-locality",
+            "auth:nf-public:bailey-family-historic-homestead-pitcairn-settlers-village",
         }
-        assert nf["total"] == 13 and {row["id"] for row in nf["sites"]} == {
+        assert nf["total"] == 15 and {row["id"] for row in nf["sites"]} == {
             *mapped_ids, "auth:au-nhl:106167",
         }
         sirius = client.get("/api/sites/auth:au-nhl:106167").json()
@@ -82,7 +84,7 @@ def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(
         mapped = client.get("/api/sites", params={
             "country": "NF", "bbox": "-180,-90,180,90",
         }).json()
-        assert mapped["total"] == 12 and {row["id"] for row in mapped["sites"]} == mapped_ids
+        assert mapped["total"] == 14 and {row["id"] for row in mapped["sites"]} == mapped_ids
         areas = client.get("/api/sites/auth:au-nhl:106167/areas").json()
         assert areas["ready"] and areas["features"] and areas["label"] == "现代遗产登记范围"
         assert "不是古代遗址轮廓" in areas["note"]
