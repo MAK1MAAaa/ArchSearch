@@ -2453,6 +2453,54 @@ IRAQ_AFGHANISTAN_PUBLIC_HERITAGE = NamedPlaceCohort(
     "edac504f9f17954a3477554d1c9313a760ab10d747a4c2699182da91f6db69e8",
 )
 
+CHINA_HUBEI_CHONGQING_SICHUAN_PUBLIC_ARCHAEOLOGICAL_HERITAGE = NamedPlaceCohort(
+    "china-hubei-chongqing-sichuan-public-archaeological-heritage-v1",
+    "global-v26",
+    "china_hubei_chongqing_sichuan_public_archaeological_heritage",
+    "6d3eb26086b08e3a95b4eff1e9363b70334533cf8545c0e3c43801ef0b1fe0d0",
+    "66b902167f3490016eca6d16f29f91025151695bda3a6019d3ee34798a072210",
+)
+
+CHINA_SHANXI_REGISTERED_ARCHAEOLOGICAL_HERITAGE = NamedPlaceCohort(
+    "china-shanxi-registered-archaeological-heritage-v1",
+    "global-v26",
+    "china_shanxi_registered_archaeological_heritage",
+    "a19580ac0e26872ba2d0a22bb3f0f4eef8f12fbac5b59dc459fc173a83a92f3f",
+    "59040fa9589dfd8a2abe95118ac67366ecbbd01aef3024efec74ddb5dd35338b",
+)
+
+PACIFIC_NEW_CALEDONIA_POLYNESIA_VANUATU_WALLIS_FUTUNA = NamedPlaceCohort(
+    "pacific-new-caledonia-polynesia-vanuatu-wallis-futuna-v1",
+    "global-v26",
+    "pacific_new_caledonia_polynesia_vanuatu_wallis_futuna",
+    "90cd03f358df69621866fcd755dbc45b0cbc25e93c776a3502bc4741f9fa4df9",
+    "77e049c5a207b0b700497e97e77d65501c4b90c6f4dddee0dc4cc2e5c135c0a8",
+)
+
+BOSNIA_CYPRUS_PUBLIC_ARCHITECTURE_AND_ARCHAEOLOGY = NamedPlaceCohort(
+    "bosnia-cyprus-public-architecture-and-archaeology-v1",
+    "global-v26",
+    "bosnia_cyprus_public_architecture_and_archaeology",
+    "c697c710722be4ffd27ea6cc0589d5f1df9127c838959d67d576cf3554f30054",
+    "4d448e01e89a963c2773de2bd69b40bc8c01d2a2a831b9f4377b221b36a7d22e",
+)
+
+CONTINENTAL_EUROPE_PUBLIC_CASTLE_PROPERTIES = NamedPlaceCohort(
+    "continental-europe-public-castle-properties-v1",
+    "global-v26",
+    "continental_europe_public_castle_properties",
+    "0c5f11252935c791c07deed2f0eac74d6385e196e61cdfdb6b809679cf5d18ae",
+    "8dcd5e1b0e920cfa38e7497037849ca44d541be106c40c4aa61cda16b9121fb7",
+)
+
+CARIBBEAN_HAITI_TRINIDAD_VIRGIN_ISLANDS_CURACAO_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "caribbean-haiti-trinidad-virgin-islands-curacao-public-heritage-v1",
+    "global-v26",
+    "caribbean_haiti_trinidad_virgin_islands_curacao_public_heritage",
+    "71dcc0efdf102e053d075fc0a7b66a80837a7310a9224b3b0760b151e84b60b0",
+    "8e96799db445a745359cc2935987c325ff2000252561a9616d1486b2ede435dc",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2719,6 +2767,12 @@ POINT_COHORTS = (
     CARIBBEAN_BARBADOS_NEVIS_GRENADA_SAINT_VINCENT_PUBLIC_HERITAGE,
     NETHERLANDS_RCE_MUIDERSLOT_AND_LOEVESTEIN,
     IRAQ_AFGHANISTAN_PUBLIC_HERITAGE,
+    CHINA_HUBEI_CHONGQING_SICHUAN_PUBLIC_ARCHAEOLOGICAL_HERITAGE,
+    CHINA_SHANXI_REGISTERED_ARCHAEOLOGICAL_HERITAGE,
+    PACIFIC_NEW_CALEDONIA_POLYNESIA_VANUATU_WALLIS_FUTUNA,
+    BOSNIA_CYPRUS_PUBLIC_ARCHITECTURE_AND_ARCHAEOLOGY,
+    CONTINENTAL_EUROPE_PUBLIC_CASTLE_PROPERTIES,
+    CARIBBEAN_HAITI_TRINIDAD_VIRGIN_ISLANDS_CURACAO_PUBLIC_HERITAGE,
 )
 
 

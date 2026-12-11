@@ -117,7 +117,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("EG", "auth:eg-public:", 19),
             ("VN", "auth:vn-public:", 19),
             ("KH", "auth:kh-public:", 9),
-            ("TT", "auth:tt-public:", 11),
+            ("TT", "auth:tt-public:", 12),
             ("KN", "auth:kn-public:", 14),
             ("TN", "auth:tn-public:", 8),
             ("MA", "auth:ma-public:", 8),
@@ -128,7 +128,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("TO", "auth:to-public:", 14),
             ("WS", "auth:ws-public:", 12),
             ("FJ", "auth:fj-public:", 12),
-            ("VU", "auth:vu-public:", 11),
+            ("VU", "auth:vu-public:", 12),
             ("TZ", "auth:tz-public:", 11),
             ("UG", "auth:ug-public:", 12),
             ("KE", "auth:ke-public:", 8),
@@ -192,7 +192,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("CM", "auth:cm-public:", 12),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 10),
-            ("CN", "auth:cn-public:", 675),
+            ("CN", "auth:cn-public:", 705),
             ("TR", "auth:tr-public:", 13),
             ("MZ", "auth:mz-public:", 15),
             ("AO", "auth:ao-public:", 12),
@@ -213,7 +213,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("US", "auth:us-southwest:", 14),
             ("AZ", "auth:az-public:", 13),
             ("AW", "auth:aw-public:", 13),
-            ("CW", "auth:cw-public:", 12),
+            ("CW", "auth:cw-public:", 14),
             ("SK", "auth:sk-public:", 9),
             ("AT", "auth:at-public:", 5),
             ("FO", "auth:fo-public:", 14),
@@ -248,7 +248,7 @@ def test_public_point_search_catalogue_and_provenance(
             for source in elizabeth_farm["source_refs"]
         )
         assert {"id": "AW", "label": "Aruba", "count": 13} in countries
-        assert {"id": "CW", "label": "Curaçao", "count": 12} in countries
+        assert {"id": "CW", "label": "Curaçao", "count": 14} in countries
         bushiribana = client.get("/api/sites/auth:aw-public:geonames-10280574").json()
         assert bushiribana["repr_point"] == [-69.97677, 12.55355]
         assert any(
@@ -287,7 +287,7 @@ def test_public_point_search_catalogue_and_provenance(
         assert malindi["geography"]["countries"] == ["KE"]
         assert malindi["chronology"]["status"] == "insufficient"
         assert {"id": "PR", "label": "Puerto Rico", "count": 14} in countries
-        assert {"id": "VI", "label": "United States Virgin Islands", "count": 12} in countries
+        assert {"id": "VI", "label": "United States Virgin Islands", "count": 14} in countries
         lighthouse = client.get("/api/sites/auth:nps-caribbean:81000560").json()
         assert lighthouse["repr_point"] == [-67.270805, 18.361977777777778]
         assert client.get("/api/sites/auth:nps-caribbean:97001269").status_code == 404
