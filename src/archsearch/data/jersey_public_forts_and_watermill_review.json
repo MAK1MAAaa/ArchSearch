@@ -1,0 +1,508 @@
+{
+  "base_count": 8422,
+  "base_ids_sha256": "abfebd1d62a0acf70af58b2259631c649a1ecfeeb1de104d42fd8638c6f481ab",
+  "base_sites_sha256": "555f7f2a2ae0b4e3d118f5b7112bbdf17e53f700d1baad31c286807417b3e4bd",
+  "cohort_version": "jersey-public-forts-and-watermill-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point within the mapped named historic building.",
+        "point": [
+          -2.11185,
+          49.25155
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://download.geofabrik.de/europe/guernsey-jersey-261210-free.gpkg.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "逐读Jersey Heritage历史页和保护声明，区分早期防御设施、1834年堡垒建设及二战占领期间改造。固定GeoPackage具名建筑193042077内的代表点只覆盖堡垒。官网租赁地图默认视野中心存在偏移，未参与定位。 引用原件SHA-256匹配。按当前8355条主库及组件排重，最近已录地点Historic Hamptonne Farm, Jersey约3481米。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Representative point within the mapped named historic building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Jersey Heritage",
+          "© OpenStreetMap contributors; Geofabrik"
+        ],
+        "description": "La Crête Point had defensive works before the present fort was built in 1834. Later changes included work during the Second World War.",
+        "description_zh": "拉克雷特点在现有堡垒于1834年建成前就曾设有防御工事，二战期间又有改动。",
+        "details": "拉克雷特点在现有堡垒于1834年建成前就曾设有防御工事，二战期间又有改动。",
+        "geography": {
+          "authority_id": "supplement:auth:je-public:la-crete-historic-fort",
+          "countries": [
+            "JE"
+          ],
+          "note": "Representative point within the mapped named historic building.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The heritage operator distinguishes the 1834 fort from earlier defences and wartime alterations.",
+            "id": "auth:je-public:la-crete-historic-fort:source-1",
+            "license": null,
+            "publisher": "Jersey Heritage",
+            "revision": "Public heritage site history. Original SHA-256 8c592d370af53d1ce3038dda9930f59d797a72b79781b74db0addcc453232688.",
+            "title": "History of La Crête Fort",
+            "uri": "https://www.jerseyheritage.org/stay/heritage-lets/history-la-crete-fort/"
+          }
+        },
+        "id": "auth:je-public:la-crete-historic-fort",
+        "location_precision": null,
+        "names": [
+          "拉克雷特历史堡垒",
+          "La Crête Fort",
+          "La Crête Point Fort"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.11185,
+          49.25155
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The heritage operator distinguishes the 1834 fort from earlier defences and wartime alterations.",
+            "id": "auth:je-public:la-crete-historic-fort:source-1",
+            "license": null,
+            "publisher": "Jersey Heritage",
+            "revision": "Public heritage site history. Original SHA-256 8c592d370af53d1ce3038dda9930f59d797a72b79781b74db0addcc453232688.",
+            "title": "History of La Crête Fort",
+            "uri": "https://www.jerseyheritage.org/stay/heritage-lets/history-la-crete-fort/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The report documents the fort, associated structures and their documented development.",
+            "id": "auth:je-public:la-crete-historic-fort:source-2",
+            "license": null,
+            "publisher": "Jersey Heritage",
+            "revision": "Site 0500138, 2006. Original SHA-256 08510b301312a959e6b200efce1fd6d1a2aba2458bd6c15db4b1cea14a19ba95.",
+            "title": "La Crête Fort Conservation Statement",
+            "uri": "https://www.jerseyheritage.org/wp-content/uploads/2022/11/0500138-La-Crete-Fort-Conservation-Statement-2006.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Publicly licensed map record for the named heritage feature.",
+            "id": "auth:je-public:la-crete-historic-fort:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors; Geofabrik",
+            "revision": "Geofabrik Guernsey and Jersey 2026-12-10T21:21:06Z, layer gis_osm_buildings_a_free, OSM feature 193042077, OGC CRS84 longitude then latitude. Original SHA-256 43227aae5f737ca1eccc1c36dfe0e270527190cf3fbdaa33d7572958fee88f2b.",
+            "title": "Geofabrik Jersey snapshot: La Crête Fort",
+            "uri": "https://download.geofabrik.de/europe/guernsey-jersey-261210-free.gpkg.zip"
+          }
+        ],
+        "source_uri": "https://www.jerseyheritage.org/stay/heritage-lets/history-la-crete-fort/",
+        "title": "La Crête Historic Fort",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "je-cretes-moheritage-history.html",
+          "sha256": "8c592d370af53d1ce3038dda9930f59d797a72b79781b74db0addcc453232688",
+          "uri": "https://www.jerseyheritage.org/stay/heritage-lets/history-la-crete-fort/"
+        },
+        {
+          "filename": "je-cretes-conservation.pdf",
+          "sha256": "08510b301312a959e6b200efce1fd6d1a2aba2458bd6c15db4b1cea14a19ba95",
+          "uri": "https://www.jerseyheritage.org/wp-content/uploads/2022/11/0500138-La-Crete-Fort-Conservation-Statement-2006.pdf"
+        },
+        {
+          "filename": "je-guernsey-jersey-geofabrik-geopackage-261210.zip",
+          "sha256": "43227aae5f737ca1eccc1c36dfe0e270527190cf3fbdaa33d7572958fee88f2b",
+          "uri": "https://download.geofabrik.de/europe/guernsey-jersey-261210-free.gpkg.zip"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point within the mapped named historic building.",
+        "point": [
+          -2.06185,
+          49.16681
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://download.geofabrik.de/europe/guernsey-jersey-261210-free.gpkg.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "逐读Jersey Heritage塔史、公开展陈页与2007保护声明，确定为勒奥克历史圆形海岸塔。固定2026-12-10原ZIP中CRS84地图166635713是具名塔身面对象，按经纬序复算，五位小数代表点落在内部。塔内设有历史展陈，未保证所有楼层均可参观。 引用原件SHA-256匹配。按当前8355条主库及组件排重，最近已录地点Historic Merchant’s House and Early Museum, 9 Pier Road, Jersey约3715米。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Representative point within the mapped named historic building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Jersey Heritage",
+          "© OpenStreetMap contributors; Geofabrik"
+        ],
+        "description": "Le Hocq Tower is one of Jersey’s historic round coastal towers. Jersey Heritage documents the tower and provides an exhibition inside.",
+        "description_zh": "勒奥克塔是泽西的历史圆形海岸塔之一。泽西遗产机构保存了塔的历史记录，塔内设有展陈。",
+        "details": "勒奥克塔是泽西的历史圆形海岸塔之一。泽西遗产机构保存了塔的历史记录，塔内设有展陈。",
+        "geography": {
+          "authority_id": "supplement:auth:je-public:le-hocq-historic-coastal-tower",
+          "countries": [
+            "JE"
+          ],
+          "note": "Representative point within the mapped named historic building.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The operator identifies the coastal tower and its interpretation exhibit.",
+            "id": "auth:je-public:le-hocq-historic-coastal-tower:source-1",
+            "license": null,
+            "publisher": "Jersey Heritage",
+            "revision": "Official public report and map. Original SHA-256 8ff85f1d77544a8bea643bc9b795ea1fed9c6b225941a8d8549cbf5250bbc167.",
+            "title": "Le Hocq Tower",
+            "uri": "https://www.jerseyheritage.org/visit/places-to-visit/le-hocq-tower/"
+          }
+        },
+        "id": "auth:je-public:le-hocq-historic-coastal-tower",
+        "location_precision": null,
+        "names": [
+          "勒奥克历史海岸塔",
+          "Le Hocq Tower"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.06185,
+          49.16681
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The operator identifies the coastal tower and its interpretation exhibit.",
+            "id": "auth:je-public:le-hocq-historic-coastal-tower:source-1",
+            "license": null,
+            "publisher": "Jersey Heritage",
+            "revision": "Official public report and map. Original SHA-256 8ff85f1d77544a8bea643bc9b795ea1fed9c6b225941a8d8549cbf5250bbc167.",
+            "title": "Le Hocq Tower",
+            "uri": "https://www.jerseyheritage.org/visit/places-to-visit/le-hocq-tower/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The conservation statement describes the named tower and earlier shore defences separately.",
+            "id": "auth:je-public:le-hocq-historic-coastal-tower:source-2",
+            "license": null,
+            "publisher": "Jersey Heritage",
+            "revision": "Site 0200060, 2007. Original SHA-256 e4983789fc9b7107fe14dee0cc45bd6eabf701f974c7c9d983286a5499febb42.",
+            "title": "Le Hocq Tower Conservation Statement",
+            "uri": "https://www.jerseyheritage.org/wp-content/uploads/2022/11/0200060-Le-Hocq-Tower-Conservation-Statement-2007.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Publicly licensed map record for the named heritage feature.",
+            "id": "auth:je-public:le-hocq-historic-coastal-tower:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors; Geofabrik",
+            "revision": "Geofabrik Guernsey and Jersey 2026-12-10T21:21:06Z, layer gis_osm_buildings_a_free, OSM feature 166635713, OGC CRS84 longitude then latitude. Original SHA-256 43227aae5f737ca1eccc1c36dfe0e270527190cf3fbdaa33d7572958fee88f2b.",
+            "title": "Geofabrik Jersey snapshot: Le Hocq Tower",
+            "uri": "https://download.geofabrik.de/europe/guernsey-jersey-261210-free.gpkg.zip"
+          }
+        ],
+        "source_uri": "https://www.jerseyheritage.org/visit/places-to-visit/le-hocq-tower/",
+        "title": "Le Hocq Historic Tower",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "je-hocq-moheritage-public.html",
+          "sha256": "8ff85f1d77544a8bea643bc9b795ea1fed9c6b225941a8d8549cbf5250bbc167",
+          "uri": "https://www.jerseyheritage.org/visit/places-to-visit/le-hocq-tower/"
+        },
+        {
+          "filename": "je-hocq-conservation.pdf",
+          "sha256": "e4983789fc9b7107fe14dee0cc45bd6eabf701f974c7c9d983286a5499febb42",
+          "uri": "https://www.jerseyheritage.org/wp-content/uploads/2022/11/0200060-Le-Hocq-Tower-Conservation-Statement-2007.pdf"
+        },
+        {
+          "filename": "je-guernsey-jersey-geofabrik-geopackage-261210.zip",
+          "sha256": "43227aae5f737ca1eccc1c36dfe0e270527190cf3fbdaa33d7572958fee88f2b",
+          "uri": "https://download.geofabrik.de/europe/guernsey-jersey-261210-free.gpkg.zip"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Published named point for the historic fort as a whole.",
+        "point": [
+          -2.1612352,
+          49.1842769
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://download.geofabrik.de/europe/guernsey-jersey-261210-free.gpkg.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "泽西政府正式确认圣欧班湾离岸堡垒为特别保护地点，Gatehouse Gazetteer独立叙述岩岛和建筑演变。固定GeoPackage地图343311371为原生具名点，闭合审核匹配，代表整个堡址。跨湾堤道另列为线对象，未纳入建筑点。 引用原件SHA-256匹配。按当前8355条主库及组件排重，最近已录地点Le Moulin de Quétivel Historic Watermill约2712米。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Published named point for the historic fort as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Jersey",
+          "The Gatehouse Gazetteer",
+          "© OpenStreetMap contributors; Geofabrik"
+        ],
+        "description": "St Aubin’s Fort occupies a small offshore site in the bay. The Jersey government’s heritage decision records its historic defensive architecture.",
+        "description_zh": "圣欧班堡位于海湾离岸的小块陆地上。泽西政府的文保决定记录了这处历史防御建筑。",
+        "details": "圣欧班堡位于海湾离岸的小块陆地上。泽西政府的文保决定记录了这处历史防御建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:je-public:st-aubin-historic-fort",
+          "countries": [
+            "JE"
+          ],
+          "note": "Published named point for the historic fort as a whole.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The ministerial decision lists the separately named fort on archaeological, architectural and historical grounds.",
+            "id": "auth:je-public:st-aubin-historic-fort:source-1",
+            "license": null,
+            "publisher": "Government of Jersey",
+            "revision": "Decision dated 26 June 2007. Original SHA-256 d53d4e3216ad845e5b7ee0ae758c2b3f2427497f3325a823d1ee7ee3a7e39dc4.",
+            "title": "St Aubin’s Fort Site of Special Interest",
+            "uri": "https://www.gov.je/Government/PlanningPerformance/Pages/MinisterialDecisions.aspx?docid=A920DC2A-3AA8-4573-96F0-852A5166129D&showreport=yes"
+          }
+        },
+        "id": "auth:je-public:st-aubin-historic-fort",
+        "location_precision": null,
+        "names": [
+          "圣欧班历史堡垒",
+          "Saint Aubin's Fort",
+          "Fort Saint-Aubin"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.1612352,
+          49.1842769
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The ministerial decision lists the separately named fort on archaeological, architectural and historical grounds.",
+            "id": "auth:je-public:st-aubin-historic-fort:source-1",
+            "license": null,
+            "publisher": "Government of Jersey",
+            "revision": "Decision dated 26 June 2007. Original SHA-256 d53d4e3216ad845e5b7ee0ae758c2b3f2427497f3325a823d1ee7ee3a7e39dc4.",
+            "title": "St Aubin’s Fort Site of Special Interest",
+            "uri": "https://www.gov.je/Government/PlanningPerformance/Pages/MinisterialDecisions.aspx?docid=A920DC2A-3AA8-4573-96F0-852A5166129D&showreport=yes"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical gazetteer supplies an independent fort-locality coordinate and details of the recorded monument.",
+            "id": "auth:je-public:st-aubin-historic-fort:source-2",
+            "license": null,
+            "publisher": "The Gatehouse Gazetteer",
+            "revision": "Public historical gazetteer entry. Original SHA-256 5246c12eafdff61a13f7de4ed5ce4838f6b8929b24c54207a2dc8eec9737adcd.",
+            "title": "St Aubins Fort, Isle of Jersey",
+            "uri": "https://www.gatehouse-gazetteer.info/Island%20sites/StAubinsFort.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Publicly licensed map record for the named heritage feature.",
+            "id": "auth:je-public:st-aubin-historic-fort:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors; Geofabrik",
+            "revision": "Geofabrik Guernsey and Jersey 2026-12-10T21:21:06Z, layer gis_osm_pois_free, OSM feature 343311371, OGC CRS84 longitude then latitude. Original SHA-256 43227aae5f737ca1eccc1c36dfe0e270527190cf3fbdaa33d7572958fee88f2b.",
+            "title": "Geofabrik Jersey snapshot: Saint Aubin's Fort",
+            "uri": "https://download.geofabrik.de/europe/guernsey-jersey-261210-free.gpkg.zip"
+          }
+        ],
+        "source_uri": "https://www.gov.je/Government/PlanningPerformance/Pages/MinisterialDecisions.aspx?docid=A920DC2A-3AA8-4573-96F0-852A5166129D&showreport=yes",
+        "title": "St Aubin Historic Fort",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "je-st-aubin-gov-decision.html",
+          "sha256": "d53d4e3216ad845e5b7ee0ae758c2b3f2427497f3325a823d1ee7ee3a7e39dc4",
+          "uri": "https://www.gov.je/Government/PlanningPerformance/Pages/MinisterialDecisions.aspx?docid=A920DC2A-3AA8-4573-96F0-852A5166129D&showreport=yes"
+        },
+        {
+          "filename": "je-st-aubin-gatehouse-heritage.html",
+          "sha256": "5246c12eafdff61a13f7de4ed5ce4838f6b8929b24c54207a2dc8eec9737adcd",
+          "uri": "https://www.gatehouse-gazetteer.info/Island%20sites/StAubinsFort.html"
+        },
+        {
+          "filename": "je-guernsey-jersey-geofabrik-geopackage-261210.zip",
+          "sha256": "43227aae5f737ca1eccc1c36dfe0e270527190cf3fbdaa33d7572958fee88f2b",
+          "uri": "https://download.geofabrik.de/europe/guernsey-jersey-261210-free.gpkg.zip"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point within the mapped named historic building.",
+        "point": [
+          -2.15604,
+          49.20475
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://download.geofabrik.de/europe/guernsey-jersey-261210-free.gpkg.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "泽西国民信托就在同一页将Tesson Mill与Le Moulin de Quétivel分为圣彼得谷两座历史水磨坊。固定GeoPackage具名建筑217846162内部复算通过，地图默认视野中心不作为点源。该记录解释历史建筑名称与整体位置，不作对外开放承诺。 引用原件SHA-256匹配。按当前8355条主库及组件排重，最近已录地点Le Moulin de Quétivel Historic Watermill约585米。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Representative point within the mapped named historic building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Trust for Jersey",
+          "© OpenStreetMap contributors; Geofabrik"
+        ],
+        "description": "Tesson Mill is a historic watermill in St Peter’s Valley. It is one of two distinct mills in the valley cared for by the National Trust for Jersey.",
+        "description_zh": "特松磨坊位于圣彼得谷，是泽西国民信托管理的两座独立历史水磨坊之一。",
+        "details": "特松磨坊位于圣彼得谷，是泽西国民信托管理的两座独立历史水磨坊之一。",
+        "geography": {
+          "authority_id": "supplement:auth:je-public:tesson-historic-watermill",
+          "countries": [
+            "JE"
+          ],
+          "note": "Representative point within the mapped named historic building.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Trust identifies Tesson Mill separately from Le Moulin de Quétivel.",
+            "id": "auth:je-public:tesson-historic-watermill:source-1",
+            "license": null,
+            "publisher": "National Trust for Jersey",
+            "revision": "Official landscape heritage entry. Original SHA-256 7cc03ee1222e6624d9d4b58df526deb809bf872596e49f8fb2615e13eb39fdda.",
+            "title": "St Peter’s Valley: Tesson Mill",
+            "uri": "https://www.nationaltrust.je/our-work/landscapes/st-peters-valley/"
+          }
+        },
+        "id": "auth:je-public:tesson-historic-watermill",
+        "location_precision": null,
+        "names": [
+          "特松历史水磨坊",
+          "Tesson Mill",
+          "Le Moulin de Tesson"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.15604,
+          49.20475
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Trust identifies Tesson Mill separately from Le Moulin de Quétivel.",
+            "id": "auth:je-public:tesson-historic-watermill:source-1",
+            "license": null,
+            "publisher": "National Trust for Jersey",
+            "revision": "Official landscape heritage entry. Original SHA-256 7cc03ee1222e6624d9d4b58df526deb809bf872596e49f8fb2615e13eb39fdda.",
+            "title": "St Peter’s Valley: Tesson Mill",
+            "uri": "https://www.nationaltrust.je/our-work/landscapes/st-peters-valley/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Publicly licensed map record for the named heritage feature.",
+            "id": "auth:je-public:tesson-historic-watermill:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors; Geofabrik",
+            "revision": "Geofabrik Guernsey and Jersey 2026-12-10T21:21:06Z, layer gis_osm_buildings_a_free, OSM feature 217846162, OGC CRS84 longitude then latitude. Original SHA-256 43227aae5f737ca1eccc1c36dfe0e270527190cf3fbdaa33d7572958fee88f2b.",
+            "title": "Geofabrik Jersey snapshot: Tesson Mill",
+            "uri": "https://download.geofabrik.de/europe/guernsey-jersey-261210-free.gpkg.zip"
+          }
+        ],
+        "source_uri": "https://www.nationaltrust.je/our-work/landscapes/st-peters-valley/",
+        "title": "Tesson Historic Watermill",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "je-tesson-trust.html",
+          "sha256": "7cc03ee1222e6624d9d4b58df526deb809bf872596e49f8fb2615e13eb39fdda",
+          "uri": "https://www.nationaltrust.je/our-work/landscapes/st-peters-valley/"
+        },
+        {
+          "filename": "je-guernsey-jersey-geofabrik-geopackage-261210.zip",
+          "sha256": "43227aae5f737ca1eccc1c36dfe0e270527190cf3fbdaa33d7572958fee88f2b",
+          "uri": "https://download.geofabrik.de/europe/guernsey-jersey-261210-free.gpkg.zip"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "泽西历史防御建筑及水磨坊"
+}

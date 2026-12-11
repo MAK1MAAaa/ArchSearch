@@ -56,7 +56,7 @@ def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(
 ) -> None:
     with TestClient(create_app(home=tmp_path, sites=shipped_corpus)) as client:
         coverage = client.get("/api/coverage").json()
-        assert coverage["total"] == 8399 and coverage["corpus_version"] == "global-v26"
+        assert coverage["total"] == 8435 and coverage["corpus_version"] == "global-v26"
         assert len(coverage["countries"]) == 248 and len(coverage["regions"]) == 7
         countries = {row["id"]: row["count"] for row in coverage["countries"]}
         assert countries["AU"] == 113 and countries["NF"] == 15

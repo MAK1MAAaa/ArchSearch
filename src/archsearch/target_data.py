@@ -2637,6 +2637,46 @@ TUVALU_KIRIBATI_LOW_COVERAGE_HISTORIC_LOCALITIES = NamedPlaceCohort(
     "e04f0e181ffa195abb37a84342ca01221d24d8d88f838fee476aef2622c6058b",
 )
 
+CHINA_HAINAN_PUBLIC_HISTORIC_PLACES = NamedPlaceCohort(
+    "china-hainan-public-historic-places-v1",
+    "global-v26",
+    "china_hainan_public_historic_places",
+    "9fadde719fc08f5a2558d46ba924fa92e5bdf7eb769a98e251d6f1b6bc1b44e7",
+    "c419eefc3cf5661febf1284305f4299c7def27f98103ea5029cff5ed76af24db",
+)
+
+LIECHTENSTEIN_MONACO_SAN_MARINO_HISTORIC_PLACES = NamedPlaceCohort(
+    "liechtenstein-monaco-san-marino-historic-places-v1",
+    "global-v26",
+    "liechtenstein_monaco_san_marino_historic_places",
+    "27066dab41dd03fa926b8f2cb7ceb1a790ec37d5985c50d4076ccdebcd74ef88",
+    "12e25169f2b7fdb33c7e3e2edba8f80aa17e3b301285df985d43770cb563a024",
+)
+
+MAURITIUS_SENEGAL_CONGO_PUBLIC_HISTORIC_PLACES = NamedPlaceCohort(
+    "mauritius-senegal-congo-public-historic-places-v1",
+    "global-v26",
+    "mauritius_senegal_congo_public_historic_places",
+    "24ae8a94e272ea8a382c38729e51914d39a8ce13f060412b2e460fb02fbf428f",
+    "58dfeacb610f412839e93518a0ce7af1fddca8c2cdbd4f5a667049951afcff0b",
+)
+
+JERSEY_PUBLIC_FORTS_AND_WATERMILL = NamedPlaceCohort(
+    "jersey-public-forts-and-watermill-v1",
+    "global-v26",
+    "jersey_public_forts_and_watermill",
+    "d16ecd5adea4c21212f0b72f192cc84f65b77b94bc7f2637d7ed619c89493b13",
+    "4285afe395c9b9d4fbca325cd74eb70fcb8282280691c7dd0386c5bc13dbf2a5",
+)
+
+ESTONIA_PUBLIC_HISTORIC_REGISTER = NamedPlaceCohort(
+    "estonia-public-historic-register-v1",
+    "global-v26",
+    "estonia_public_historic_register",
+    "7e2e57ee2abb4de2aed88e0a3bce4eb50f08838678bc09b0435865fcb86d9365",
+    "2440318e89211a6ee6b9312f309a711253fa94ab0313d912dbb4130faffe2f9f",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2926,6 +2966,11 @@ POINT_COHORTS = (
     SRI_LANKA_PUBLIC_ARCHAEOLOGICAL_PLACES,
     CHINA_BEIJING_PUBLIC_ARCHAEOLOGY_AND_HISTORIC_PLACES,
     TUVALU_KIRIBATI_LOW_COVERAGE_HISTORIC_LOCALITIES,
+    CHINA_HAINAN_PUBLIC_HISTORIC_PLACES,
+    LIECHTENSTEIN_MONACO_SAN_MARINO_HISTORIC_PLACES,
+    MAURITIUS_SENEGAL_CONGO_PUBLIC_HISTORIC_PLACES,
+    JERSEY_PUBLIC_FORTS_AND_WATERMILL,
+    ESTONIA_PUBLIC_HISTORIC_REGISTER,
 )
 
 
