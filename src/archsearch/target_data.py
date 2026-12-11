@@ -2549,6 +2549,54 @@ ARMENIA_GEORGIA_KAZAKHSTAN_PUBLIC_ARCHAEOLOGICAL_HERITAGE = NamedPlaceCohort(
     "d53d693a852970b75704b96ff102162e9481ab09e71c70fb7301eef0ba717c5d",
 )
 
+CHINA_SICHUAN_LANGZHONG_AND_QUXIAN_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "china-sichuan-langzhong-and-quxian-public-heritage-v1",
+    "global-v26",
+    "china_sichuan_langzhong_and_quxian_public_heritage",
+    "26c6ed994f411f5d4ea70350c14caa7394b977f55b1fb5d7fb775546c0cc6b5f",
+    "0f0dee9869db6bd11578cfad37476baf368dbef25138040d3c13d4fad4458e75",
+)
+
+AMERICAS_HONDURAS_GUYANA_VENEZUELA_MONTSERRAT_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "americas-honduras-guyana-venezuela-montserrat-public-heritage-v1",
+    "global-v26",
+    "americas_honduras_guyana_venezuela_montserrat_public_heritage",
+    "83bb27f629f95cc69f06376edb1a71092bd7deaa16578cdfbc8b8758c788b15c",
+    "6e30dcd375b00c66d2ab91a5aa4cc54623ab4bdf36d6ed9afc980f61d51ed7e2",
+)
+
+NAURU_PALAU_PUBLIC_HISTORIC_LANDMARKS = NamedPlaceCohort(
+    "nauru-palau-public-historic-landmarks-v1",
+    "global-v26",
+    "nauru_palau_public_historic_landmarks",
+    "c870abacc05975a863f01d2f14ef08613464b699690b60cb569e9a03a9519a45",
+    "d4a8b66e67b3a58c5626f7598a81e6b4e5b782bc9d69a1a430e83e74f1eea292",
+)
+
+SOUTH_GEORGIA_HISTORIC_WHALING_SHORE_STATIONS = NamedPlaceCohort(
+    "south-georgia-historic-whaling-shore-stations-v1",
+    "global-v26",
+    "south_georgia_historic_whaling_shore_stations",
+    "79cc76d03555a034ba7b3ab8d18415102136e35c4b47fbd664d09948194556ba",
+    "4e1260a998770b0f8fe18ba39d4b6bb697be740e93d809850221b49606b479ed",
+)
+
+BRUNEI_NAMED_HISTORIC_MAUSOLEUM_PLACES = NamedPlaceCohort(
+    "brunei-named-historic-mausoleum-places-v1",
+    "global-v26",
+    "brunei_named_historic_mausoleum_places",
+    "fcf1990c1308e5c606238c1d52f7a3e20adb8ddd8c53342f2c9d127676d7bbcc",
+    "f3d85bfd84b239f8e6e3701e4a7543acce50ec17369f387f2f72f8320727e1bd",
+)
+
+KUWAIT_NIGER_PUBLIC_HISTORIC_LANDMARKS = NamedPlaceCohort(
+    "kuwait-niger-public-historic-landmarks-v1",
+    "global-v26",
+    "kuwait_niger_public_historic_landmarks",
+    "c4491e26264b6af899c34470532ca690f7c37a73f0514da9bb176f07571429b7",
+    "63df7c884237a2e0bf1a3fd29f3ee59ce5a4d8b9d6dea19b33dbb604d7d4b753",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2827,6 +2875,12 @@ POINT_COHORTS = (
     TAAF_KERGUELEN_CHAPEL_AND_CEMETERY_LANDSCAPE,
     CARIBBEAN_CUBA_DOMINICAN_REPUBLIC_BRITISH_VIRGIN_HERITAGE,
     ARMENIA_GEORGIA_KAZAKHSTAN_PUBLIC_ARCHAEOLOGICAL_HERITAGE,
+    CHINA_SICHUAN_LANGZHONG_AND_QUXIAN_PUBLIC_HERITAGE,
+    AMERICAS_HONDURAS_GUYANA_VENEZUELA_MONTSERRAT_PUBLIC_HERITAGE,
+    NAURU_PALAU_PUBLIC_HISTORIC_LANDMARKS,
+    SOUTH_GEORGIA_HISTORIC_WHALING_SHORE_STATIONS,
+    BRUNEI_NAMED_HISTORIC_MAUSOLEUM_PLACES,
+    KUWAIT_NIGER_PUBLIC_HISTORIC_LANDMARKS,
 )
 
 

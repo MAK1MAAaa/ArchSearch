@@ -163,7 +163,7 @@ def test_guyana_batch_rebuilds_with_original_corpus_unchanged(
 def test_guyana_catalogue_keeps_source_scopes_and_distinct_event_precision(
     current: list[Site], tmp_path: Path,
 ) -> None:
-    expected_total = 15
+    expected_total = 18
     with TestClient(create_app(home=tmp_path, sites=current)) as client:
         page = client.get("/api/sites", params={
             "country": "GY", "region": "latin-america-caribbean", "limit": 50,
