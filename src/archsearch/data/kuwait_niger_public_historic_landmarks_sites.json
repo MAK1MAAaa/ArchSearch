@@ -12,7 +12,9 @@
       "Center for Research and Studies on Kuwait",
       "Yousef Al-Haroun, University of Sheffield",
       "Maha Alessa, Architecture in Mind",
-      "Wanderlog, named public place directory"
+      "Al-Otaibi, Arab Journal for Scientific Publishing",
+      "LOQAH",
+      "© OpenStreetMap contributors"
     ],
     "description": "A nineteenth-century traditional courtyard house in the old Qibla district. The house briefly served as premises of the Kuwait National Museum.",
     "description_zh": "盖卜拉老城区的一座19世纪传统院落民居，曾作为科威特国家博物馆的临时馆舍。",
@@ -22,7 +24,7 @@
       "countries": [
         "KW"
       ],
-      "note": "Modern catalogue geography for the named place.",
+      "note": "Approximate representative point for the Bait Al-Bader side of the historic courtyard complex. The National Council plan distinguishes adjacent AlSadu House within the shared modern mapping outline.",
       "point_count": 1,
       "regions": [
         "arab-states"
@@ -51,8 +53,8 @@
     "period_evidence": [],
     "periods": [],
     "repr_point": [
-      47.966878,
-      29.374417
+      47.96739,
+      29.3745
     ],
     "source_kind": "supplement",
     "source_refs": [
@@ -88,13 +90,43 @@
       },
       {
         "accessed": "2026-12-12",
-        "excerpt": "The named visitor listing locates the historic house on Arabian Gulf Street west of the adjacent Sadu House marker.",
-        "id": "auth:kw-public:kuwait-city-bait-al-bader-historic-house:kw-bader-wanderlog.html",
+        "excerpt": "Figure 1 marks Bayt Al-Badr on aerial imagery within the old Qibla courtyard group.",
+        "id": "auth:kw-public:kuwait-city-bait-al-bader-historic-house:kw-bader-architecture-field-survey.pdf",
         "license": null,
-        "publisher": "Wanderlog, named public place directory",
-        "revision": "Retrieved public source. Original SHA-256 fa34bef74d2682f04d1658c38b04a6412fb1eaafe76b91fb20ac8774441c36a4.",
-        "title": "Al Bader House representative visitor marker",
-        "uri": "https://wanderlog.com/place/details/9837346"
+        "publisher": "Al-Otaibi, Arab Journal for Scientific Publishing",
+        "revision": "April 2025, issue 78, Figure 1 on physical PDF page 7 (printed page 806). Original SHA-256 c3338a886d3082f580129982bbcb0c44b9ca8fb8a593887c21c1e44f57eb5c2d.",
+        "title": "Architectural Sustainability in Kuwait: Al-Bader House location",
+        "uri": "https://www.ajsp.net/research/Architectural%20Sustainability%20in%20Kuwait_35.pdf#page=7"
+      },
+      {
+        "accessed": "2026-12-12",
+        "excerpt": "Publishes a named visitor marker consistent with the Bayt Al-Badr position shown in Figure 1.",
+        "id": "auth:kw-public:kuwait-city-bait-al-bader-historic-house:kw-bader-loqah-location.html",
+        "license": null,
+        "publisher": "LOQAH",
+        "revision": "Public structured location record: longitude 47.96739, latitude 29.3745. Original SHA-256 fc8ea8b89454bf89ce3ad0c89e00e67cac18941daf903a2e73c2de545b715126.",
+        "title": "Bayt Al-Badr published visitor location",
+        "uri": "https://loqah.com/stamps/kuwait/capital/bayt-al-badr/"
+      },
+      {
+        "accessed": "2026-12-12",
+        "excerpt": "The single unlabelled building area encloses both historic properties at the public map scale.",
+        "id": "auth:kw-public:kuwait-city-bait-al-bader-historic-house:kw-bader-sadu-shared-building-full.json",
+        "license": "ODbL 1.0",
+        "publisher": "© OpenStreetMap contributors",
+        "revision": "OpenStreetMap way 1470396078 v1 and corner nodes, included for extent context. Original SHA-256 66b12fe67b0c3772bc06ba102e23705157a510b177e20907c5970c2fa2009933.",
+        "title": "Unlabelled shared outline for the adjacent properties",
+        "uri": "https://api.openstreetmap.org/api/0.6/way/1470396078/full.json"
+      },
+      {
+        "accessed": "2026-12-12",
+        "excerpt": "Separately named Sadu House survey marker on the other side of the courtyard complex.",
+        "id": "auth:kw-public:kuwait-city-bait-al-bader-historic-house:kw-sadu-named-osm-node.json",
+        "license": "ODbL 1.0",
+        "publisher": "© OpenStreetMap contributors",
+        "revision": "OpenStreetMap node 4492814913 v5, KG Ground Survey 2016. Original SHA-256 2e0e8e2df7798416585cca6405c22203e56e159833e1a7b323afa7705671b005.",
+        "title": "Named Sadu House field-survey point",
+        "uri": "https://api.openstreetmap.org/api/0.6/node/4492814913/5.json"
       }
     ],
     "source_uri": "https://www.crsk.edu.kw/uploads/2026/09/%D8%A7%D9%84%D8%AC%D8%B2%D8%A1-%D8%A7%D9%84%D8%AB%D8%A7%D9%85%D9%86.pdf#page=121",

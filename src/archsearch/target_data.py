@@ -2105,15 +2105,15 @@ WEST_AFRICA_AND_MADAGASCAR_HISTORICAL_SITES = NamedPlaceCohort(
     "west-africa-and-madagascar-historical-sites-v1",
     "global-v26",
     "west_africa_and_madagascar_historical_sites",
-    "aaf84d0c55adece25b59665ddc74e45633190f6fd2134ac14bc7e32fdd98c0b9",
-    "09f058640a8faaefffd928953f6f9798c632d1d2495a34861bd45944d142ed83",
+    "23303728bf2cf29b47e2211e9df0586a6870e733319842186077633f2325b4b5",
+    "3714c8efb325fa155c115748bdf0d2da0724f948c2a727641f247ab411d7179b",
 )
 
 TAIWAN_REGISTERED_PUBLIC_HERITAGE_EXTENSION = NamedPlaceCohort(
     "taiwan-registered-public-heritage-extension-v1",
     "global-v26",
     "taiwan_registered_public_heritage_extension",
-    "6db27d3d026df8553fc7d369330f3e3ad31dbb16aa2e5f44017943a1f3cf3d6b",
+    "2320c90cfc092c09f26b9c7254139149154917c892ad828a127220dace7b9a94",
     "9e5910f296d0c0cb454bbb55b7f9cff57ece7e7c1caced35c93afae4a23456f5",
 )
 
@@ -2121,7 +2121,7 @@ CHINA_NORTHWEST_AND_NORTHERN_REGISTERED_HERITAGE = NamedPlaceCohort(
     "china-northwest-and-northern-registered-heritage-v1",
     "global-v26",
     "china_northwest_and_northern_registered_heritage",
-    "e999aa1e2ce01a6abc89e1e8f6e80495a95bc4749d22d2868a7fa19034b1af31",
+    "3935c194a974e51b75a8a631eda0aef7d25fb66b36468f95145d59a30e665e67",
     "d41786c529b41e6a8f1e64b459ab39e20acf293fa00591112c612e7ba850847f",
 )
 
@@ -2129,7 +2129,7 @@ BOTSWANA_FRANCISTOWN_PUBLIC_HISTORICAL_SITES = NamedPlaceCohort(
     "botswana-francistown-public-historical-sites-v1",
     "global-v26",
     "botswana_francistown_public_historical_sites",
-    "1c1dd1cb9d8c23e7004259c677c515c4ab81a88ac1db6c9d3eb7d5cea8c2ab6d",
+    "0f440f04fbdf1e2a15c16909c857f7e65a048aaf65263179e662c3ff12012cb6",
     "fefebffe0841c76cb9c7e78dafb015c20fcb5c45faf521255c358981a6a2e223",
 )
 
@@ -2137,7 +2137,7 @@ LOW_COVERAGE_AMERICAN_AND_PACIFIC_LANDMARKS = NamedPlaceCohort(
     "low-coverage-american-and-pacific-landmarks-v1",
     "global-v26",
     "low_coverage_american_and_pacific_landmarks",
-    "867515fa30b9191d0c142d93eedb686355d9d168103e12e36a28b4b14dbde7c3",
+    "0eebd632c9c120a595b8742e0b251db741eaaa28c272d1b1c5fd0c1a53ee2235",
     "d6d54ac0772774302ef5edca669b5ac71a7252093a30a5246a4c493b9de49a40",
 )
 
@@ -2145,7 +2145,7 @@ SEYCHELLES_CENTRAL_AND_EASTERN_AFRICAN_HISTORICAL_SITES = NamedPlaceCohort(
     "seychelles-central-and-eastern-african-historical-sites-v1",
     "global-v26",
     "seychelles_central_and_eastern_african_historical_sites",
-    "cfd761ab423e000a8b4066a78b10bdc05b4739ecb10d73c1d8b9dd14d20a15a1",
+    "3fdb8b885067b66fd978221588be0ba58955c6c4632e67a3c3dfebe509ddf99a",
     "e747f47ee8eb45dcfd433b19b757f98734664ff45042fe79df005b37ce72cec2",
 )
 
@@ -2153,7 +2153,7 @@ CHINA_SOUTHWEST_AND_GANSU_REGISTERED_HERITAGE = NamedPlaceCohort(
     "china-southwest-and-gansu-registered-heritage-v1",
     "global-v26",
     "china_southwest_and_gansu_registered_heritage",
-    "a94bb4c8546251506504b4df873874625c8db4ce17748f72a8424a512201cb08",
+    "56b230542de6db1368ebae1aadccb98dfe28d6c6e8717f470860c2208b3a5f9a",
     "a71371c8ca465ea303751d16522283423c3997d861750178e87d4aaa45635ca2",
 )
 
@@ -2161,7 +2161,7 @@ PACIFIC_AND_INDIAN_OCEAN_PUBLIC_HISTORIC_LOCALITIES = NamedPlaceCohort(
     "pacific-and-indian-ocean-public-historic-localities-v1",
     "global-v26",
     "pacific_and_indian_ocean_public_historic_localities",
-    "ca448eaa6cdc0ecc324c8bdc3f3281c94de9d987a494ce4780386a715cc5baa7",
+    "53018c800a0ccab7bdc0bd84a13939f0577ea648990cc3ca308614d5e97abf8f",
     "3fd5067911af3f0d4dd36be7a2d9710cb8f3f78a2116b77e2a927468493994eb",
 )
 
@@ -2169,7 +2169,7 @@ EASTERN_MEDITERRANEAN_AND_ASIAN_HERITAGE = NamedPlaceCohort(
     "eastern-mediterranean-and-asian-heritage-v1",
     "global-v26",
     "eastern_mediterranean_and_asian_heritage",
-    "9bdada04b7fb7066e8701fdd5af42d734b4f805c5de5edd76803949adb795b6c",
+    "7d574b92935e786f19b8c604036415a123665b3c19de26e048d1aa4cfd836d45",
     "bd52b8e82e9ed0e4c11b3835282be45a57579935fedaa3708af93c495bfc4994",
 )
 
@@ -2177,7 +2177,7 @@ WEST_AND_CENTRAL_AFRICA_LOW_COVERAGE_HISTORICAL_PLACES = NamedPlaceCohort(
     "west-and-central-africa-low-coverage-historical-places-v1",
     "global-v26",
     "west_and_central_africa_low_coverage_historical_places",
-    "1959b808017ce42605ccb1760b25b5e1a2695d5bf62ebcc17810fb840bc003b7",
+    "ca00fe7667063871e604b0d75c370303f948073630708852010aa795605b072b",
     "164e0ee115aa8f836b6b0b76a6446b6700755d0ab9727d018dda1227f964f719",
 )
 
@@ -2185,7 +2185,7 @@ SOUTH_SUDAN_PUBLIC_HISTORICAL_PLACES = NamedPlaceCohort(
     "south-sudan-public-historical-places-v1",
     "global-v26",
     "south_sudan_public_historical_places",
-    "e192634c31208a0fa1b418837c0e0ca285855ed8847fa6890dd7be6872d866f3",
+    "b0be8cb16a2fe4bea39b240f263d529ab68442eb065bb376f805af9cf81fd42a",
     "074b4d13021ef3c4f3290954af8e8c0a1592b077f9832bad5be7ab7f20bc1aeb",
 )
 
@@ -2193,7 +2193,7 @@ TAIWAN_REGISTERED_PUBLIC_HERITAGE_SECOND_EXTENSION = NamedPlaceCohort(
     "taiwan-registered-public-heritage-second-extension-v1",
     "global-v26",
     "taiwan_registered_public_heritage_second_extension",
-    "5558d324e9f68fb0cdd4555e5ec4d8f20d34edb43307e2f15342d3e8dbeff769",
+    "27ac4ceaa946e770394ac490dd0fd9ea121b2c27e31282675130edd0d0f2cc7a",
     "abf7537c15ccf1fb59c6da709c4ff5d119f4e433f91232e948d33caac100ec43",
 )
 
@@ -2201,7 +2201,7 @@ CHINA_XINJIANG_GUANGXI_HAINAN_REGISTERED_HERITAGE = NamedPlaceCohort(
     "china-xinjiang-guangxi-hainan-registered-heritage-v1",
     "global-v26",
     "china_xinjiang_guangxi_hainan_registered_heritage",
-    "614a8209b4a2d92c37fb432de8b3da089284924886d19d757f4b7033cca8ded0",
+    "6b9e62f62e9e0118774dd4ca24846576fee270dc286687f20d175fa88981969d",
     "71d49b1a68c3f662f3b7104f468de8b3a552d704aa558a7cc74fe899044cd4ae",
 )
 
@@ -2209,7 +2209,7 @@ MACAO_MARITIME_SILK_ROAD_ROUTE_SITES = NamedPlaceCohort(
     "macao-maritime-silk-road-route-sites-v1",
     "global-v26",
     "macao_maritime_silk_road_route_sites",
-    "be8a09430a57a74d7341da48cd55cb21085c711ae9b85e66ebdbbd382972ddab",
+    "de93852d4d3c059aacc8b9b4d41c59ece545484bb1bf9a5067bbc5d972af2ece",
     "5f33d0f49b46167d26f91e244c79847cf1971e40cc0b963cb863d245c9b1f9a5",
 )
 
@@ -2217,7 +2217,7 @@ CARIBBEAN_AND_TIMOR_LESTE_HISTORICAL_PLACES = NamedPlaceCohort(
     "caribbean-and-timor-leste-historical-places-v1",
     "global-v26",
     "caribbean_and_timor_leste_historical_places",
-    "8fddb8987fad343908abd1ebdc2bf361ff095c9766f6248d58f13d95b67b28fc",
+    "2614a4d6b35215c900e69f5a4003250c8e2a88511ca580ca1cae57632fecef4f",
     "741b6b0fd9235279a0aabe7b9b4bd37298fdce1e1392563bec0f400a37692622",
 )
 
@@ -2225,7 +2225,7 @@ ANDORRA_CHANNEL_ISLANDS_AND_ANGUILLA_HISTORICAL_PLACES = NamedPlaceCohort(
     "andorra-channel-islands-and-anguilla-historical-places-v1",
     "global-v26",
     "andorra_channel_islands_and_anguilla_historical_places",
-    "8fe93a1327494f03317b6d63b39a68a979336658e5cc81cdc00c30c495999603",
+    "b15c95838a9fe8714faa467aa7523d10121be84fdfdbdea1278526eb38a6a337",
     "b323b5e9ffafcf16c538bbffd742fdaef4f5d75999618a4cfd2b2459ca231ba7",
 )
 
@@ -2233,7 +2233,7 @@ SOUTHERN_AND_WEST_AFRICA_PUBLIC_HERITAGE_PLACES = NamedPlaceCohort(
     "southern-and-west-africa-public-heritage-places-v1",
     "global-v26",
     "southern_and_west_africa_public_heritage_places",
-    "481f1ca565a6be27a66ef1893334feca58331441ab0792065571438f01087ff7",
+    "2c34d9b60f8d6af34bb25076de9b8f2ba7dd5035849090e1fcc8ef960fe13624",
     "0f6765898db1db51bb55eb93398b9371680856925a48f052e1d04ce70326e46a",
 )
 
@@ -2241,7 +2241,7 @@ DJIBOUTI_CHAD_AND_COMOROS_HISTORICAL_PLACES = NamedPlaceCohort(
     "djibouti-chad-and-comoros-historical-places-v1",
     "global-v26",
     "djibouti_chad_and_comoros_historical_places",
-    "b50c29c985f795af8a3ea047723910bb5f3783feab9eb0b66a9968ba0a906396",
+    "faf05ba09200085006111617e6f0bbcdfa8483994cdadd478ba9be5fa54d2d5c",
     "6d4ff01d361e680b348e10ec80350e3885fefa6e3ee7ac63dab1a3e0e99b1a01",
 )
 
@@ -2249,7 +2249,7 @@ BANGLADESH_LAOS_BHUTAN_PUBLIC_HERITAGE_SITES = NamedPlaceCohort(
     "bangladesh-laos-bhutan-public-heritage-sites-v1",
     "global-v26",
     "bangladesh_laos_bhutan_public_heritage_sites",
-    "e06fc312e976d10f1a2c982c787bc183efd00f52522f3e19faef9849649d572e",
+    "7438e47119268af751475b7ad76d8a1b3d82e9794a8891682a96ffc0366f7cd0",
     "b5223fbd30168d79492c14ee35624ba7ad8dfcbde083455630d7fe90674d57d4",
 )
 
@@ -2257,7 +2257,7 @@ CHINA_FUJIAN_GUANGDONG_PUBLIC_HERITAGE = NamedPlaceCohort(
     "china-fujian-guangdong-public-heritage-v1",
     "global-v26",
     "china_fujian_guangdong_public_heritage",
-    "2a91c24c3896284f6e3a0b5ab582f09aaa980b7ab5f3c7e54ca62ff904630a9c",
+    "6236ac9fc5d3ef1ac0bf413fefad31d28ec98b3524aba6ddd9249d6363329280",
     "737215ed7ff501a5be45b4fd0e1671bc756b3d8f3f80b1b719dd953e1ede8f86",
 )
 
@@ -2265,7 +2265,7 @@ CHINA_TIANJIN_JIANGSU_ZHEJIANG_SHANGHAI_PUBLIC_HERITAGE = NamedPlaceCohort(
     "china-tianjin-jiangsu-zhejiang-shanghai-public-heritage-v1",
     "global-v26",
     "china_tianjin_jiangsu_zhejiang_shanghai_public_heritage",
-    "4c116205c8c4759e9619986c844dea0f2c3d8fbbf67fac074de0eed19468d0e4",
+    "c09f65994405e4b43059c42b429c2264ebaa334bf8049518fce6d9689ecf8076",
     "9285c09ebdd933abbda9513fa0ccd99c7b72681522137ee56e3588622752a2a0",
 )
 
@@ -2273,7 +2273,7 @@ GULF_CAUCASUS_CENTRAL_ASIA_PUBLIC_HERITAGE = NamedPlaceCohort(
     "gulf-caucasus-central-asia-public-heritage-v1",
     "global-v26",
     "gulf_caucasus_central_asia_public_heritage",
-    "bd7960aa4b6884cc50c274ba4465254552a2efb13b5f9f2ea61f670b85a6b507",
+    "6123f7949b746c986474ee73d0b25a8afe2a9e88690a00056ec4de225e739368",
     "f240baa3f71db969241b934f9c7532d0133822e70344cd71c64b7d7ee889ed1e",
 )
 
@@ -2281,7 +2281,7 @@ BHUTAN_SRILANKA_PUBLIC_FORTIFICATIONS = NamedPlaceCohort(
     "bhutan-srilanka-public-fortifications-v1",
     "global-v26",
     "bhutan_srilanka_public_fortifications",
-    "3aa940d80579db55c289d3c0d57d2e32937ee8a422e1e452ac640bbdbc52e7fb",
+    "92a221e1ff017a3da5658392a8b0bfa1665f38023330bc7e24c0ea83cb870fb3",
     "9ff0f0f8a5aaf3e1af7e803fc30d3d49556913c5339176cc796e429712c77abd",
 )
 
@@ -2289,7 +2289,7 @@ LAOS_HEUAN_HIN_PUBLIC_HERITAGE = NamedPlaceCohort(
     "laos-heuan-hin-public-heritage-v1",
     "global-v26",
     "laos_heuan_hin_public_heritage",
-    "25c7b5c1c5733c07aad19a3ecd2f2402d243f1e8e95a32ee9e81f6ffc3e4d091",
+    "f8dca3a1fe028306c9d19a6f9502d35972ab965e296e0476db3c97dc2a84fec4",
     "bad1e77d0648f608ee8f24fce0bd03744a2f2bdf41e30310acaca352c6158ef4",
 )
 
@@ -2297,7 +2297,7 @@ EASTERN_CARIBBEAN_ARCHAEOLOGICAL_AND_HISTORIC_PLACES = NamedPlaceCohort(
     "eastern-caribbean-archaeological-and-historic-places-v1",
     "global-v26",
     "eastern_caribbean_archaeological_and_historic_places",
-    "8da7536f3fed6883396d362530c1c9d1a143c0acf06c577f937fc428e3f3af77",
+    "0494ff4cb8c3057bc3bed027d6c7e724a5ab1bedca65f372f1fad65c87c9557a",
     "ad01b4472ae529c47940ca4f9fa0238356b88c4e10efc32097839210e955be92",
 )
 
@@ -2305,7 +2305,7 @@ AFRICA_ADDITIONAL_LOW_COVERAGE_HISTORICAL_SITES = NamedPlaceCohort(
     "africa-additional-low-coverage-historical-sites-v1",
     "global-v26",
     "africa_additional_low_coverage_historical_sites",
-    "08826710b0e726906ca3e37c82067ea17f3f7aa37991f2ca8e8ef3dc5179cb2e",
+    "87c6b97cf0dca268d12c64eba90602dc0ae3e323153d1b88a5835af120cf3ac4",
     "bc0a96d8ed462b89373c058c78bc4a78460b4a7c16f3db029803a01f18a3456b",
 )
 
@@ -2313,7 +2313,7 @@ MACAO_HISTORIC_EDUCATION_ROUTE_SITES = NamedPlaceCohort(
     "macao-historic-education-route-sites-v1",
     "global-v26",
     "macao_historic_education_route_sites",
-    "08db7f012a65a869c7a0e4873c28f441a3b3f9061696dc5d001cca6c6210d251",
+    "c387410323d877f48f2f0896cee9a7c86c3de3b9c2cf80bdc37b497c4ec950ab",
     "c3ca4567bcf47bbcd8ca8065c19e898d3fde0632f899dff5dcdd1ebfcfcd0f7e",
 )
 
@@ -2321,7 +2321,7 @@ HONG_KONG_GRADED_HERITAGE_PUBLIC_SITES_SECOND = NamedPlaceCohort(
     "hong-kong-graded-heritage-public-sites-second-v1",
     "global-v26",
     "hong_kong_graded_heritage_public_sites_second",
-    "f18915c5da8afdd9613e39ea1f8a7f07b6e5deff900f4004c4dbf5aa00f2a061",
+    "9e25ee5070782d6b71297487e76770512477f081a3e5d0b797a800abd8ef1eb3",
     "c1345ae9068db024ecc313342a6476dbe677d973ce4a3ada49d19afdb82ced57",
 )
 
@@ -2329,7 +2329,7 @@ CHINA_HENAN_SHANDONG_HEBEI_PUBLIC_ARCHAEOLOGICAL_SITES = NamedPlaceCohort(
     "china-henan-shandong-hebei-public-archaeological-sites-v1",
     "global-v26",
     "china_henan_shandong_hebei_public_archaeological_sites",
-    "e26bf2b8b4dc148ac20570ba1b3306d14c03b27024969923bebe88fcf5ec1ceb",
+    "b96ff1a396c584629f5691bd343638696cf147534a807438ba1022e81ee801ee",
     "e2e8570c166ea3219f5e79a68ebcdceb5f0515604911cc33cc5d1f853d275a24",
 )
 
@@ -2337,7 +2337,7 @@ GREENLAND_FAROE_SOUTH_ATLANTIC_PACIFIC_HERITAGE = NamedPlaceCohort(
     "greenland-faroe-south-atlantic-pacific-heritage-v1",
     "global-v26",
     "greenland_faroe_south_atlantic_pacific_heritage",
-    "158d29176a47eb61a501704b39f2d961ee2c11bb00add6ce3a2bda3a8f22aa0d",
+    "5c9b6f2445e34b47f4791cc5e2878e1bab7a2ed77793f5addbbe4b0c158e9162",
     "0995d222e08520f4b47d0b262ad8d7d44fdd45f762faf4d9679e1c343937ec48",
 )
 
@@ -2345,7 +2345,7 @@ CENTRAL_EUROPE_ADDITIONAL_ARCHAEOLOGICAL_AND_HISTORIC_PLACES = NamedPlaceCohort(
     "central-europe-additional-archaeological-and-historic-places-v1",
     "global-v26",
     "central_europe_additional_archaeological_and_historic_places",
-    "018f50843517d8b8ea1844b0d5f19edd9204932f517cd1b99bb84f9cc2ffa5f5",
+    "4abbe75b051e86ee6ef45230575580dc4a620adcae704cca8f06ef86eb213255",
     "efd53c82d80d56394a428477b4dd4e3aa4dd5709e301baf4989bbc2fcf48cf0c",
 )
 
@@ -2353,7 +2353,7 @@ CHINA_LIAONING_JILIN_HEILONGJIANG_ARCHAEOLOGICAL_SITES = NamedPlaceCohort(
     "china-liaoning-jilin-heilongjiang-archaeological-sites-v1",
     "global-v26",
     "china_liaoning_jilin_heilongjiang_archaeological_sites",
-    "1b9db1305f2a70695a05810ed1899a08b0eb0ac7336b9216e160f0b316c8ba5d",
+    "c0ee7c92a3f9a448d443f507b5f8bdf76ad0344214aee3114f909c4e0397ecf0",
     "82c98832185ff2239d3ccd1958269221a4a377a4c51d51e948ac61359fc4b805",
 )
 
@@ -2361,7 +2361,7 @@ TAIWAN_PUBLIC_REGISTERED_HERITAGE_THIRD = NamedPlaceCohort(
     "taiwan-public-registered-heritage-third-v1",
     "global-v26",
     "taiwan_public_registered_heritage_third",
-    "e0d8b9ae32a8a6070862a2683c326e167b9f9c1999496652d6155a9812a87941",
+    "7e6b52e3a09eb1c985213c47eea077e0145add203e98bea7636e26d463de07da",
     "b03ca626c4a0398bdc4d68c3665a2c3eed6fc1dd2e8b5645350a3d9f22f4d408",
 )
 
@@ -2369,7 +2369,7 @@ AFRICA_KENYA_BURKINA_ALGERIA_LIBYA_TANZANIA_HERITAGE = NamedPlaceCohort(
     "africa-kenya-burkina-algeria-libya-tanzania-heritage-v1",
     "global-v26",
     "africa_kenya_burkina_algeria_libya_tanzania_heritage",
-    "a63310316b369a04719c90f63f8ba7e8038cb2a27a539340193a18be4d72c7d7",
+    "e57a1156435e622ab631ffab9d49e5ef9b8d072a592416ae2ffef5e652166146",
     "8449713591fca531af231376ddd7d2cc39d69cfff5fa2c2ff74068577e3899ce",
 )
 
@@ -2377,7 +2377,7 @@ LOW_COVERAGE_AFRICAN_BUILT_AND_CULTURAL_HERITAGE = NamedPlaceCohort(
     "low-coverage-african-built-and-cultural-heritage-v1",
     "global-v26",
     "low_coverage_african_built_and_cultural_heritage",
-    "4063f1568070c005de69ac630a382f8457ebc5eb38b5ccb437bd490bbad1fc08",
+    "11949a88d225c55134092936372ce4fb2453e896c62f88bff6d28f223306b707",
     "c2a46b31f4a08e4f32145c0ee1d862da164019c924b94feb7c47e6e38b1766dd",
 )
 
@@ -2385,7 +2385,7 @@ SLOVENIA_ARCHAEOLOGICAL_PARKS_AND_FIJI_CULTURAL_PLACES = NamedPlaceCohort(
     "slovenia-archaeological-parks-and-fiji-cultural-places-v1",
     "global-v26",
     "slovenia_archaeological_parks_and_fiji_cultural_places",
-    "859f6501883baa7ce13df6b29c7948d3ab3a155f4c4dfe9395563f27b4801439",
+    "4303aa4c200ce5f2a08528847f4ec9aa0686fdfb9ab64df877eb9efdc87b215f",
     "b098dfdb921373a769c1f9c9569daa291a4850d8b56a45a18813d6c00b2cbd54",
 )
 
@@ -2393,7 +2393,7 @@ NEPAL_JANAKI_AND_MALE_EID_PUBLIC_HERITAGE = NamedPlaceCohort(
     "nepal-janaki-and-male-eid-public-heritage-v1",
     "global-v26",
     "nepal_janaki_and_male_eid_public_heritage",
-    "ad2d3f6425f2b9e712ffcd0dedb40e07d5edb674f5826e21b3fd04a439e5ae27",
+    "3d2610862d0e3cd018a123267f013d7170fbd63c56c1271e769fd1830c04a61b",
     "0baaf3e422796c995b2d531990d4b3a2055367a95d87315e85df50352ee4c940",
 )
 
@@ -2401,7 +2401,7 @@ SOUTH_ATLANTIC_AND_PACIFIC_HISTORICAL_LANDMARKS = NamedPlaceCohort(
     "south-atlantic-and-pacific-historical-landmarks-v1",
     "global-v26",
     "south_atlantic_and_pacific_historical_landmarks",
-    "3d6bf8ac0a597a3f3a56b5b4751f069d348c1aab4101b5258e3cbaa650a96f08",
+    "4c7c6af2d0054f964928aca6e4627cad09372e94b604b2de3e13555ca7ac76be",
     "f8bf36f6389996c70d882652d40e4e69fcf28123f025c37ef3b4d657eabc9411",
 )
 
@@ -2409,7 +2409,7 @@ CHINA_GANSU_NINGXIA_QINGHAI_TIBET_PUBLIC_ARCHAEOLOGICAL_HERITAGE = NamedPlaceCoh
     "china-gansu-ningxia-qinghai-tibet-public-archaeological-heritage-v1",
     "global-v26",
     "china_gansu_ningxia_qinghai_tibet_public_archaeological_heritage",
-    "a9cf5097f3b2bb576bf02fc73edc7f76a6792805b2c8f44ae9bcf4d70cbdeb30",
+    "5696a8947bb126fcf9bb59fb851e5a0eb9e6d15da4e47f126795d51574750336",
     "434fb7eba8a46102f3859580b2612aa7a5094cffa00c92fd8c25ea1716d55747",
 )
 
@@ -2417,7 +2417,7 @@ AFRICA_GABON_CENTRAL_AFRICAN_REPUBLIC_LESOTHO_PUBLIC_HERITAGE = NamedPlaceCohort
     "africa-gabon-central-african-republic-lesotho-public-heritage-v1",
     "global-v26",
     "africa_gabon_central_african_republic_lesotho_public_heritage",
-    "824c0313098bf4811fd7be5ebe96c2a7671078953cfe52c7647d938ae7ad898c",
+    "62590c58000b9f3a0b02e4f4f3ed5976ece777c7f6bbe375e54384cf040cfb36",
     "e403bb74109f51fa9781ac402da6cc0c38de7ac95cfd2a14f7b56232b3c6a9f1",
 )
 
@@ -2425,7 +2425,7 @@ MYANMAR_INWA_BAGO_PUBLIC_HERITAGE = NamedPlaceCohort(
     "myanmar-inwa-bago-public-heritage-v1",
     "global-v26",
     "myanmar_inwa_bago_public_heritage",
-    "8b7527b7fafdec522f5d980748154bc533cfab1fad0dba86d3ab4911aa8b2161",
+    "5438427027c625090bcd946c4c26bf8bfc356c69b43b3b387b29e01e71173e2f",
     "ad0a581428536f0ede79aea68bfa36bdf719bee4d62299621cd91ec007418c4e",
 )
 
@@ -2433,7 +2433,7 @@ CARIBBEAN_BARBADOS_NEVIS_GRENADA_SAINT_VINCENT_PUBLIC_HERITAGE = NamedPlaceCohor
     "caribbean-barbados-nevis-grenada-saint-vincent-public-heritage-v1",
     "global-v26",
     "caribbean_barbados_nevis_grenada_saint_vincent_public_heritage",
-    "cbeb304b2ff8bcc08a8e6a9c3efc5198b9fe013d0dfad9acb346e3e25150a57e",
+    "7312753249bec1c5ec73c2a904879bb094454eb1d9cdb0c008831aae1fdf5df0",
     "2bb7ba52585a98e3414ef612d8490a8add5418f46086057dbda262d21c8f186d",
 )
 
@@ -2441,7 +2441,7 @@ NETHERLANDS_RCE_MUIDERSLOT_AND_LOEVESTEIN = NamedPlaceCohort(
     "netherlands-rce-muiderslot-and-loevestein-v1",
     "global-v26",
     "netherlands_rce_muiderslot_and_loevestein",
-    "ecbb7e2f908264d2cd0394a0e44877e33420399f5bc8ec65bbff5606570f893c",
+    "6f6031f4bf69520b274183e8c14802114abc7748455e5709d49a7ce35e1dc569",
     "1c9578227fade31adbaae84893046143959ab36ebea957a639de866259cbdc64",
 )
 
@@ -2449,7 +2449,7 @@ IRAQ_AFGHANISTAN_PUBLIC_HERITAGE = NamedPlaceCohort(
     "iraq-afghanistan-public-heritage-v1",
     "global-v26",
     "iraq_afghanistan_public_heritage",
-    "4c47fd93157190d903a32901cdbfa640bbc4c955fa62f727ca8398d11b80dcaf",
+    "408b0d15f5c3bed35fc8faf9294e3112872d3817242da5be6ef369c61a2b4727",
     "edac504f9f17954a3477554d1c9313a760ab10d747a4c2699182da91f6db69e8",
 )
 
@@ -2457,7 +2457,7 @@ CHINA_HUBEI_CHONGQING_SICHUAN_PUBLIC_ARCHAEOLOGICAL_HERITAGE = NamedPlaceCohort(
     "china-hubei-chongqing-sichuan-public-archaeological-heritage-v1",
     "global-v26",
     "china_hubei_chongqing_sichuan_public_archaeological_heritage",
-    "6d3eb26086b08e3a95b4eff1e9363b70334533cf8545c0e3c43801ef0b1fe0d0",
+    "6ca85139f1cadec18483a93e564979d95498280e0cba81f8607c1b60044272b5",
     "66b902167f3490016eca6d16f29f91025151695bda3a6019d3ee34798a072210",
 )
 
@@ -2465,7 +2465,7 @@ CHINA_SHANXI_REGISTERED_ARCHAEOLOGICAL_HERITAGE = NamedPlaceCohort(
     "china-shanxi-registered-archaeological-heritage-v1",
     "global-v26",
     "china_shanxi_registered_archaeological_heritage",
-    "53869d7106f6b70578f433d670ea68fafe4852c64a0034364a265995385abe0c",
+    "023c77ae21dfcaabdb0e6376ee002c01023d582406acd4c2ce11d33b0b27e965",
     "59040fa9589dfd8a2abe95118ac67366ecbbd01aef3024efec74ddb5dd35338b",
 )
 
@@ -2473,7 +2473,7 @@ PACIFIC_NEW_CALEDONIA_POLYNESIA_VANUATU_WALLIS_FUTUNA = NamedPlaceCohort(
     "pacific-new-caledonia-polynesia-vanuatu-wallis-futuna-v1",
     "global-v26",
     "pacific_new_caledonia_polynesia_vanuatu_wallis_futuna",
-    "90cd03f358df69621866fcd755dbc45b0cbc25e93c776a3502bc4741f9fa4df9",
+    "42af8db956675edaca0a346e0e6d636e540b31a897df03dc410936c1dc989f6a",
     "77e049c5a207b0b700497e97e77d65501c4b90c6f4dddee0dc4cc2e5c135c0a8",
 )
 
@@ -2481,7 +2481,7 @@ BOSNIA_CYPRUS_PUBLIC_ARCHITECTURE_AND_ARCHAEOLOGY = NamedPlaceCohort(
     "bosnia-cyprus-public-architecture-and-archaeology-v1",
     "global-v26",
     "bosnia_cyprus_public_architecture_and_archaeology",
-    "c697c710722be4ffd27ea6cc0589d5f1df9127c838959d67d576cf3554f30054",
+    "cde577965a55446185a7cbda1b04601e03c07ff9c5794d646421b39907378f0f",
     "4d448e01e89a963c2773de2bd69b40bc8c01d2a2a831b9f4377b221b36a7d22e",
 )
 
@@ -2489,7 +2489,7 @@ CONTINENTAL_EUROPE_PUBLIC_CASTLE_PROPERTIES = NamedPlaceCohort(
     "continental-europe-public-castle-properties-v1",
     "global-v26",
     "continental_europe_public_castle_properties",
-    "0c5f11252935c791c07deed2f0eac74d6385e196e61cdfdb6b809679cf5d18ae",
+    "b5340f27049249f75d7ec6353780c43221c55193ff26bd940d1f19f412edea5a",
     "8dcd5e1b0e920cfa38e7497037849ca44d541be106c40c4aa61cda16b9121fb7",
 )
 
@@ -2497,7 +2497,7 @@ CARIBBEAN_HAITI_TRINIDAD_VIRGIN_ISLANDS_CURACAO_PUBLIC_HERITAGE = NamedPlaceCoho
     "caribbean-haiti-trinidad-virgin-islands-curacao-public-heritage-v1",
     "global-v26",
     "caribbean_haiti_trinidad_virgin_islands_curacao_public_heritage",
-    "71dcc0efdf102e053d075fc0a7b66a80837a7310a9224b3b0760b151e84b60b0",
+    "e0442811dc5653b26ee63531eaab5026ea50acbfc2c1d5f5f8fb7e4dcdd06e76",
     "8e96799db445a745359cc2935987c325ff2000252561a9616d1486b2ede435dc",
 )
 
@@ -2505,7 +2505,7 @@ TAIWAN_MIAOLI_HUALIEN_NANTOU_PENGHU_PUBLIC_MONUMENTS = NamedPlaceCohort(
     "taiwan-miaoli-hualien-nantou-penghu-public-monuments-v1",
     "global-v26",
     "taiwan_miaoli_hualien_nantou_penghu_public_monuments",
-    "aaa3eb83c96a0316760542f97e53924c90968ec0a67869bfcc6108dbf889d780",
+    "b4330cc1062ce3400c0777779aa7d829597cfaf99f20accc507b916a203da8b2",
     "2dcfeec5da9bbe2ca1a7081234139046933fbfe1296df4597a5a81b27bd97a63",
 )
 
@@ -2513,7 +2513,7 @@ HONG_KONG_LANTAU_SAI_KUNG_GRADED_HERITAGE = NamedPlaceCohort(
     "hong-kong-lantau-sai-kung-graded-heritage-v1",
     "global-v26",
     "hong_kong_lantau_sai_kung_graded_heritage",
-    "7488bf3cbddae9d41dd589f2fd46f5ffecb073fec8d9e3df7b34723a61ff7bc4",
+    "7095b4308ec83257bfa5975778880c8c23d8f4476070d1874e8a2043ec12ba1b",
     "2b490f358648e2f65b625202cbebd2b96317949e05fba1987073a7a136fcdd48",
 )
 
@@ -2521,7 +2521,7 @@ COCOS_WEST_ISLAND_FORMER_QANTAS_HUTS = NamedPlaceCohort(
     "cocos-west-island-former-qantas-huts-v1",
     "global-v26",
     "cocos_west_island_former_qantas_huts",
-    "2d1c0c83b0a75830395deb10340dcda6c1f57fbb8663f7fc197b4e9f90185bfa",
+    "1d989d653a949a19a5169f088e5ae13691e198a06505cb878b3b252e5b1fee9a",
     "b3d2a62c27bd8037e7818d876f5b8abbcdc2f4d87d40e83fbccf65541c3599d1",
 )
 
@@ -2529,7 +2529,7 @@ TAAF_KERGUELEN_CHAPEL_AND_CEMETERY_LANDSCAPE = NamedPlaceCohort(
     "taaf-kerguelen-chapel-and-cemetery-landscape-v1",
     "global-v26",
     "taaf_kerguelen_chapel_and_cemetery_landscape",
-    "00dc0711cdd8700af9a764c7bf01e80cc654ae593898f4a41627b3fd87bcfccd",
+    "79561d8a59cdb26a0ac4ccdb56e12e82688f43d07127e25d80bd3eb0625af6a6",
     "5d3855f0818308fed5fadf5cb428adfb8e029d8afed0426a1be8f0c635f439a9",
 )
 
@@ -2537,7 +2537,7 @@ CARIBBEAN_CUBA_DOMINICAN_REPUBLIC_BRITISH_VIRGIN_HERITAGE = NamedPlaceCohort(
     "caribbean-cuba-dominican-republic-british-virgin-heritage-v1",
     "global-v26",
     "caribbean_cuba_dominican_republic_british_virgin_heritage",
-    "189df605707b3ecc8fb5553f6efe736f1f32cb1e5c70f84f400f19004523fb8c",
+    "a8e473af23a6ccbc9bbf6cd05a4e499a0db6750a9838993c280376edb7856720",
     "664aff77c8aceb1043a62a6458d5deac5eaf867715a32f73be47a983330c11e7",
 )
 
@@ -2545,7 +2545,7 @@ ARMENIA_GEORGIA_KAZAKHSTAN_PUBLIC_ARCHAEOLOGICAL_HERITAGE = NamedPlaceCohort(
     "armenia-georgia-kazakhstan-public-archaeological-heritage-v1",
     "global-v26",
     "armenia_georgia_kazakhstan_public_archaeological_heritage",
-    "a783b1f6a9d99d5fcda9aa60dbf4a9ee6ef75950a337c9f8dfaf197e1ceaaf04",
+    "3c875c40ecbf997174aa2be7c7b50335af1b41f1d4e6b497f14a05a9737c0d79",
     "d53d693a852970b75704b96ff102162e9481ab09e71c70fb7301eef0ba717c5d",
 )
 
@@ -2553,7 +2553,7 @@ CHINA_SICHUAN_LANGZHONG_AND_QUXIAN_PUBLIC_HERITAGE = NamedPlaceCohort(
     "china-sichuan-langzhong-and-quxian-public-heritage-v1",
     "global-v26",
     "china_sichuan_langzhong_and_quxian_public_heritage",
-    "26c6ed994f411f5d4ea70350c14caa7394b977f55b1fb5d7fb775546c0cc6b5f",
+    "13baa03e76d4b774880ec8ad877d79ffc6a3fa4fffdc460a5ca6560e2354cb2d",
     "0f0dee9869db6bd11578cfad37476baf368dbef25138040d3c13d4fad4458e75",
 )
 
@@ -2561,7 +2561,7 @@ AMERICAS_HONDURAS_GUYANA_VENEZUELA_MONTSERRAT_PUBLIC_HERITAGE = NamedPlaceCohort
     "americas-honduras-guyana-venezuela-montserrat-public-heritage-v1",
     "global-v26",
     "americas_honduras_guyana_venezuela_montserrat_public_heritage",
-    "83bb27f629f95cc69f06376edb1a71092bd7deaa16578cdfbc8b8758c788b15c",
+    "0891d64a9991bb6e3f1d7c360b76b22a8b56d08b61542f69124e0b6b1551c51f",
     "6e30dcd375b00c66d2ab91a5aa4cc54623ab4bdf36d6ed9afc980f61d51ed7e2",
 )
 
@@ -2569,7 +2569,7 @@ NAURU_PALAU_PUBLIC_HISTORIC_LANDMARKS = NamedPlaceCohort(
     "nauru-palau-public-historic-landmarks-v1",
     "global-v26",
     "nauru_palau_public_historic_landmarks",
-    "c870abacc05975a863f01d2f14ef08613464b699690b60cb569e9a03a9519a45",
+    "55dbe3b5299d548682932cc74e1b27df874c852e618ba156d4563608c72b9e86",
     "d4a8b66e67b3a58c5626f7598a81e6b4e5b782bc9d69a1a430e83e74f1eea292",
 )
 
@@ -2577,7 +2577,7 @@ SOUTH_GEORGIA_HISTORIC_WHALING_SHORE_STATIONS = NamedPlaceCohort(
     "south-georgia-historic-whaling-shore-stations-v1",
     "global-v26",
     "south_georgia_historic_whaling_shore_stations",
-    "79cc76d03555a034ba7b3ab8d18415102136e35c4b47fbd664d09948194556ba",
+    "fe79a6823f2ec09163d7842a1abc4d11fe5ca2bf34c33e932dcf9ed348b1175d",
     "4e1260a998770b0f8fe18ba39d4b6bb697be740e93d809850221b49606b479ed",
 )
 
@@ -2585,7 +2585,7 @@ BRUNEI_NAMED_HISTORIC_MAUSOLEUM_PLACES = NamedPlaceCohort(
     "brunei-named-historic-mausoleum-places-v1",
     "global-v26",
     "brunei_named_historic_mausoleum_places",
-    "fcf1990c1308e5c606238c1d52f7a3e20adb8ddd8c53342f2c9d127676d7bbcc",
+    "e5149363895bd0605175e66d2816801853a288790f382783010dd450ad0180b2",
     "f3d85bfd84b239f8e6e3701e4a7543acce50ec17369f387f2f72f8320727e1bd",
 )
 
@@ -2593,15 +2593,15 @@ KUWAIT_NIGER_PUBLIC_HISTORIC_LANDMARKS = NamedPlaceCohort(
     "kuwait-niger-public-historic-landmarks-v1",
     "global-v26",
     "kuwait_niger_public_historic_landmarks",
-    "c4491e26264b6af899c34470532ca690f7c37a73f0514da9bb176f07571429b7",
-    "63df7c884237a2e0bf1a3fd29f3ee59ce5a4d8b9d6dea19b33dbb604d7d4b753",
+    "1ff2fac7c68ead0c7c1fdc678174226b1a740711bd0663f06ad0c82b780f47d4",
+    "ffa037c3a3ad66c314aceded304aa8ee056b89c7d4404f14e0f30d4a0d0eb648",
 )
 
 CHINA_JIANGXI_JIUJIANG_GANZHOU_PUBLIC_HERITAGE = NamedPlaceCohort(
     "china-jiangxi-jiujiang-ganzhou-public-heritage-v1",
     "global-v26",
     "china_jiangxi_jiujiang_ganzhou_public_heritage",
-    "2dbb18c6d55044d479b5ac33bbc02f03d848f8b2770e91544d0718e933170a0b",
+    "170af31a7bf5335ba05a87fcf7730c2466a9503b4376826ff711f700fcff4b6c",
     "0df90ddfc66e2c603d619cb636adf164f060078fcf3278dfc075941f0f09c57f",
 )
 
@@ -2609,7 +2609,7 @@ CARIBBEAN_NORFOLK_COCOS_PUBLIC_HISTORIC_PLACES = NamedPlaceCohort(
     "caribbean-norfolk-cocos-public-historic-places-v1",
     "global-v26",
     "caribbean_norfolk_cocos_public_historic_places",
-    "96cb97ab74385a006ffca643b6345f3135105b9f3952e0ecf1300bacc080b567",
+    "f034f51e6acb1cd3e293aa72beaa55269f43cbc0be6d5d383bc6d05760a2b31f",
     "9640337e01905b8d0a68375d801cc28064f2d86f29a494bb4be516286c9cf475",
 )
 
@@ -2617,7 +2617,7 @@ SRI_LANKA_PUBLIC_ARCHAEOLOGICAL_PLACES = NamedPlaceCohort(
     "sri-lanka-public-archaeological-places-v1",
     "global-v26",
     "sri_lanka_public_archaeological_places",
-    "3f0940142b25f13ecb9caa9c98faeeeb54d837a93a148acbdc393bf2d46050d4",
+    "e8f9601b2385aca0955d861e6e2c0cc32e82e83d092484a2d7e0d89f61b51b89",
     "8d1129f8f02045f0b6d5f05edcbda687c0b5527cbf13876d31dc63f4e2822aef",
 )
 
@@ -2625,7 +2625,7 @@ CHINA_BEIJING_PUBLIC_ARCHAEOLOGY_AND_HISTORIC_PLACES = NamedPlaceCohort(
     "china-beijing-public-archaeology-and-historic-places-v1",
     "global-v26",
     "china_beijing_public_archaeology_and_historic_places",
-    "6b97938c49523974fcada3c147aeb10a99bad68a29139fc1d3ae18b246384f49",
+    "a3ff815567fe9fa725a5a5b4f99e2ffc67d3edda2a65960ec10d5b1bedc7244f",
     "cb507c38953cccb54f6ea02cee99f1cca21acf8034302bc6515cb8ba735c9fe1",
 )
 
@@ -2633,7 +2633,7 @@ TUVALU_KIRIBATI_LOW_COVERAGE_HISTORIC_LOCALITIES = NamedPlaceCohort(
     "tuvalu-kiribati-low-coverage-historic-localities-v1",
     "global-v26",
     "tuvalu_kiribati_low_coverage_historic_localities",
-    "93ae29469dbbb00fec6b97b0d54c4d257e597e988320f51125c199dbc30e0d0e",
+    "f234cfb9864f6d7ed21860f6a0993413e3965a493bcf57134cce81e54a730996",
     "e04f0e181ffa195abb37a84342ca01221d24d8d88f838fee476aef2622c6058b",
 )
 
@@ -2641,7 +2641,7 @@ CHINA_HAINAN_PUBLIC_HISTORIC_PLACES = NamedPlaceCohort(
     "china-hainan-public-historic-places-v1",
     "global-v26",
     "china_hainan_public_historic_places",
-    "9fadde719fc08f5a2558d46ba924fa92e5bdf7eb769a98e251d6f1b6bc1b44e7",
+    "b56b27e300051bd0826a75cf0ee1ad86b532293af6c496bc2eed7bc7ed5d4e3d",
     "c419eefc3cf5661febf1284305f4299c7def27f98103ea5029cff5ed76af24db",
 )
 
@@ -2649,7 +2649,7 @@ LIECHTENSTEIN_MONACO_SAN_MARINO_HISTORIC_PLACES = NamedPlaceCohort(
     "liechtenstein-monaco-san-marino-historic-places-v1",
     "global-v26",
     "liechtenstein_monaco_san_marino_historic_places",
-    "27066dab41dd03fa926b8f2cb7ceb1a790ec37d5985c50d4076ccdebcd74ef88",
+    "9d60dfacb4b6afed07954a8425b2f1c83a8c2a359681f3c7e0be897466b660e6",
     "12e25169f2b7fdb33c7e3e2edba8f80aa17e3b301285df985d43770cb563a024",
 )
 
@@ -2657,7 +2657,7 @@ MAURITIUS_SENEGAL_CONGO_PUBLIC_HISTORIC_PLACES = NamedPlaceCohort(
     "mauritius-senegal-congo-public-historic-places-v1",
     "global-v26",
     "mauritius_senegal_congo_public_historic_places",
-    "24ae8a94e272ea8a382c38729e51914d39a8ce13f060412b2e460fb02fbf428f",
+    "bda597e05a59af3db12d7f5cd5562c6781ea05132497f81885a9e3874b0c156f",
     "58dfeacb610f412839e93518a0ce7af1fddca8c2cdbd4f5a667049951afcff0b",
 )
 
@@ -2665,7 +2665,7 @@ JERSEY_PUBLIC_FORTS_AND_WATERMILL = NamedPlaceCohort(
     "jersey-public-forts-and-watermill-v1",
     "global-v26",
     "jersey_public_forts_and_watermill",
-    "d16ecd5adea4c21212f0b72f192cc84f65b77b94bc7f2637d7ed619c89493b13",
+    "67634c85710781cfc3bce949b4c76e5abbb757ff961906e19f2f9e5d72f68dbe",
     "4285afe395c9b9d4fbca325cd74eb70fcb8282280691c7dd0386c5bc13dbf2a5",
 )
 
@@ -2673,7 +2673,7 @@ ESTONIA_PUBLIC_HISTORIC_REGISTER = NamedPlaceCohort(
     "estonia-public-historic-register-v1",
     "global-v26",
     "estonia_public_historic_register",
-    "7e2e57ee2abb4de2aed88e0a3bce4eb50f08838678bc09b0435865fcb86d9365",
+    "a6c5a29ade33c0a4b72a43060f244df31b36ef337255019a95c2012dd57280ee",
     "2440318e89211a6ee6b9312f309a711253fa94ab0313d912dbb4130faffe2f9f",
 )
 
@@ -2681,7 +2681,7 @@ BAHAMAS_BERMUDA_PUBLIC_HISTORIC_PLACES = NamedPlaceCohort(
     "bahamas-bermuda-public-historic-places-v1",
     "global-v26",
     "bahamas_bermuda_public_historic_places",
-    "28915d2eb09eac67daa20293d410401a05749b58142af593823558955c2d8818",
+    "f6b49a3e1ed7d6474fed3b1ffa589f112a20ae8fdc928860b5dbc077805fc255",
     "b3d3f525887529da23de790a3917be200bb2bc760ec9f7d434d5f263cb598440",
 )
 
@@ -2689,7 +2689,7 @@ BURUNDI_ERITREA_JORDAN_PUBLIC_HISTORIC_PLACES = NamedPlaceCohort(
     "burundi-eritrea-jordan-public-historic-places-v1",
     "global-v26",
     "burundi_eritrea_jordan_public_historic_places",
-    "0553dace7610914766fdae3ef5bfe0ce1bc7d565e91fa8248fc24753af0f2fd7",
+    "7b0a161571018df5d5590f0f3a9f88b6ad98207c06ae8530d689a954e7f33dd0",
     "29d78b4d311eed7f4c11a60c05a31b9ef7e22a5bede2017093ffac3c8bc7aa54",
 )
 
@@ -2697,7 +2697,7 @@ CHINA_ANHUI_XUANCHENG_ANQING_BOZHOU_HERITAGE = NamedPlaceCohort(
     "china-anhui-xuancheng-anqing-bozhou-heritage-v1",
     "global-v26",
     "china_anhui_xuancheng_anqing_bozhou_heritage",
-    "c6627319a35d34ccd74db90674de6fa22e418a1456a47d03d8200e42cdb68fad",
+    "957941bda96d900c661d0024a2798a7a6c30b237a168fe5fde17e88223833d54",
     "17fe3c85fe71d8c41666de18226dc9f0c69ebf75f1d5ac97587edb8b5dfb3cae",
 )
 
@@ -2705,7 +2705,7 @@ JAMAICA_GUATEMALA_PUBLIC_HISTORIC_AND_MAYA_SITES = NamedPlaceCohort(
     "jamaica-guatemala-public-historic-and-maya-sites-v1",
     "global-v26",
     "jamaica_guatemala_public_historic_and_maya_sites",
-    "589048cae8da2bbf5cd416bed073ce835d31a1f402da8d82f33e5b7b076f1616",
+    "90a43ed924e9f4b6184f4678ff0dd7d15fc53edb06883eea8b419b093bfbac2b",
     "f6076cc2da49e779d29b44ef187ea7c1dc4bb99990f593f89e17aa2cb6ef40ad",
 )
 
@@ -2713,7 +2713,7 @@ SVALBARD_JAN_MAYEN_PUBLIC_HERITAGE = NamedPlaceCohort(
     "svalbard-jan-mayen-public-heritage-v1",
     "global-v26",
     "svalbard_jan_mayen_public_heritage",
-    "e718ad7910a5abde0d096e6b5dd0376b8ded35dcc78502df990c33c08efb3fa0",
+    "7fbc5e60d68ba00ac360438fc55b43339b71abf7761e1a837173874d6c953876",
     "d1e0dc353eaa991021b6d26e3c2b63f9ad5ce4b1707c740f11434933075e921d",
 )
 
@@ -2721,7 +2721,7 @@ MONGOLIA_PAKISTAN_PHILIPPINES_PUBLIC_HERITAGE = NamedPlaceCohort(
     "mongolia-pakistan-philippines-public-heritage-v1",
     "global-v26",
     "mongolia_pakistan_philippines_public_heritage",
-    "0fd25831877127a29b96ed79710812cfc720e3e5c2bd021489eeee4398e88e10",
+    "ef56f154b2663bfa25f4affa12fbd7fdeef7becf35be6df6d9e1d690a4abb6ea",
     "6095e94156a8705c3e87705c797d9745c83aef9f90c5e67e8459e591b027feb5",
 )
 
@@ -2729,7 +2729,7 @@ PARAGUAY_PUBLIC_RAILWAY_AND_TOWN_HERITAGE = NamedPlaceCohort(
     "paraguay-public-railway-and-town-heritage-v1",
     "global-v26",
     "paraguay_public_railway_and_town_heritage",
-    "fbd601750706e991bff45cd1730a3089888fe8912dad920a23e81f868a8e3f78",
+    "d913a3e5eea3fbecca9d93a6428d93e49cbec5ff1ef0f7121109b9e8a77835a6",
     "d41f19663e65a1ef0998386d8c3dac3ef50f75fd814be656b80a3b6a9876d29c",
 )
 
@@ -2737,7 +2737,7 @@ CHINA_HUNAN_YONGZHOU_HUAIHUA_SHAOYANG_HERITAGE = NamedPlaceCohort(
     "china-hunan-yongzhou-huaihua-shaoyang-heritage-v1",
     "global-v26",
     "china_hunan_yongzhou_huaihua_shaoyang_heritage",
-    "cb399f39b93536de28ca64a4c385831d4694ffd88e82fcbf6a7fc5bdb190ad5f",
+    "5b3549033fa8e2b42d95aa79e28ca7e1375d706fefe55f43310cfc7e7050bd7b",
     "491c9df7865d06300859ecb64939caf9f2784d6834f4763e392f9d8357486663",
 )
 
@@ -2745,7 +2745,7 @@ HEARD_ISLAND_GUINEA_BISSAU_LOW_COVERAGE = NamedPlaceCohort(
     "heard-island-guinea-bissau-low-coverage-v1",
     "global-v26",
     "heard_island_guinea_bissau_low_coverage",
-    "0c33263f8c02ef18e3d6b42539ae8824fadfb26e430b16d1e7602a59a13d2a54",
+    "06f227b51527184815977029a0ef2a788e28d84bc914da53cc3f80c36323e705",
     "90204b5ab76485e8812484c6acedb8c1a9134c36f7a1da128ef410801eecd5c5",
 )
 
@@ -2753,7 +2753,7 @@ CAYMAN_GRENADA_SAINT_VINCENT_ISLANDS_HERITAGE = NamedPlaceCohort(
     "cayman-grenada-saint-vincent-islands-heritage-v1",
     "global-v26",
     "cayman_grenada_saint_vincent_islands_heritage",
-    "0df2d24c8fdfffdcfd5645a371f4be846b7d89b5283b9cfe4c55368455204bf5",
+    "5fa01dfc1f431ff5b76bf91394423f38b73fc37ca1edc82eead73d750c5ad03a",
     "a8854cf310cb3b7f779f729f00832fd7bd71b031a3ec1db5da612d9df0060993",
 )
 
@@ -2761,7 +2761,7 @@ UZBEKISTAN_SYRIA_PUBLIC_ARCHAEOLOGY = NamedPlaceCohort(
     "uzbekistan-syria-public-archaeology-v1",
     "global-v26",
     "uzbekistan_syria_public_archaeology",
-    "9e31a51f912dc4aeac6640e49ce7f3b4c7690a95b0e3bbc238ae151a64ce17b5",
+    "9512ac46d2b573f3c3c760e0243a98929b8b80ee79d9ca430bbcdaff790d7e3b",
     "e51fca37f01d5191bb984aceab8977da5caeac6cd92b704d02f506227bcb4bd8",
 )
 
@@ -2769,7 +2769,7 @@ EQUATORIAL_GUINEA_BISSAU_ESWATINI_SAO_TOME_CAMBODIA_HERITAGE = NamedPlaceCohort(
     "equatorial-guinea-bissau-eswatini-sao-tome-cambodia-heritage-v1",
     "global-v26",
     "equatorial_guinea_bissau_eswatini_sao_tome_cambodia_heritage",
-    "2d639b53fc300af58e6a14dc5c8a512a903c838da839e67505251948fd38b115",
+    "defdf733f476df4fe335131da04f2055d3b6f0b4cfd4e3249a0efba14e668761",
     "cfa291d8be6fb9db14e1a47095f14add26acc34239a929a9b098b0917ab76211",
 )
 
@@ -2777,7 +2777,7 @@ WESTERN_SAHARA_PUBLIC_ARCHITECTURAL_HERITAGE = NamedPlaceCohort(
     "western-sahara-public-architectural-heritage-v1",
     "global-v26",
     "western_sahara_public_architectural_heritage",
-    "baed2ad609b574f1df7b50a2e84781629d464c979d1addb3ac8028dd36558d18",
+    "2fed38a45fa6155dff82e0542f82d3724b1bb435da9e8a3518ea3452c35f1cb1",
     "f66e49d335b27491c8f08777aa4c24fb9a5228c122a01fa8fbfa3b865529b34d",
 )
 
@@ -2785,7 +2785,7 @@ CHINA_CHONGQING_QIANJIANG_SHIZHU_FENGDU_HERITAGE = NamedPlaceCohort(
     "china-chongqing-qianjiang-shizhu-fengdu-heritage-v1",
     "global-v26",
     "china_chongqing_qianjiang_shizhu_fengdu_heritage",
-    "9169ee49b325011eb06284d9ffdde20845f2c8ac2f9ba96048607d4143491b72",
+    "a647c22bea3d6c7f76f392ea895270cae6dbca9cacde9017b01f0f97df017cc0",
     "439fd5ae9a17a94846f75e18afc614178140ccd33309ef0b4e8d230a5679624d",
 )
 
@@ -2793,7 +2793,7 @@ SURINAME_EL_SALVADOR_HISTORIC_PUBLIC_BUILDINGS = NamedPlaceCohort(
     "suriname-el-salvador-historic-public-buildings-v1",
     "global-v26",
     "suriname_el_salvador_historic_public_buildings",
-    "4b10cf30259e07acfcc52f13ae48472b8526663dacf329a6077b52ee48292f2c",
+    "fb93e67fa259bf1264cf84edd9753e6680e636f76bada29ef6a2cce3a9abd5c3",
     "879c5a5a6744951c63f284f28059865441d0400b59943fede8207b40e22072b2",
 )
 
@@ -2801,7 +2801,7 @@ VATICAN_PUBLIC_ARCHAEOLOGY_AND_SQUARE = NamedPlaceCohort(
     "vatican-public-archaeology-and-square-v1",
     "global-v26",
     "vatican_public_archaeology_and_square",
-    "3d001eca9acac69d6efe457c99967ea53860e157cb4c1e559244b74f3000afa6",
+    "eef3e33b272e6ef89c1f44fa2352f5e3c8dd43e9f614fbd1e435446d6784a74d",
     "af69231d8ee8c82bcf552703e98e4c4c07d1347efed259158340be83c9769f66",
 )
 
@@ -2809,7 +2809,7 @@ UZBEKISTAN_SYRIA_DOCUMENTED_HISTORICAL_LANDMARKS = NamedPlaceCohort(
     "uzbekistan-syria-documented-historical-landmarks-v1",
     "global-v26",
     "uzbekistan_syria_documented_historical_landmarks",
-    "caaf87ebdbc8ee3d83e68e5e6ce19c9d99d17770be45b3e984e6531b612179eb",
+    "6b1419fd69a8e86502798410d0d86800a44c2036e0dbe25ae978320f4ac836d6",
     "510669baa8779ad8758d35b0c15fa62ff36b84ddff07eb473c505dc361cf4fae",
 )
 
@@ -2817,7 +2817,7 @@ PITCAIRN_MARSHALL_PUBLIC_HISTORIC_PLACES = NamedPlaceCohort(
     "pitcairn-marshall-public-historic-places-v1",
     "global-v26",
     "pitcairn_marshall_public_historic_places",
-    "7320cff044ad8a4b25a0e0b26b1c57c89a03496d827789282ae4e7df7e8416f9",
+    "e4349454efb7c7a58b50d4f1797528e5641d2825fb23f53371582aca9d02b3e7",
     "3fd1408c02e6e64c20a1813cc9f59f5df01d9a2d7cd7fe5e2fab9755884dcd2a",
 )
 
@@ -2825,7 +2825,7 @@ CHINA_HEILONGJIANG_QIQIHAR_YILAN_SUIFENHE_HERITAGE = NamedPlaceCohort(
     "china-heilongjiang-qiqihar-yilan-suifenhe-heritage-v1",
     "global-v26",
     "china_heilongjiang_qiqihar_yilan_suifenhe_heritage",
-    "b7e5a33a1d1103d6505660776d1890fce5eab65b613087be8e79dd9aba0440e7",
+    "97a67cacf3ef59b5ac46dbe1c58288487bbf49bbbe3353a07986645eb9a9e889",
     "119b4c86f93a831ea4f20edf6eaa920f2b5f71952cf56700d749981821659ed9",
 )
 
@@ -2833,7 +2833,7 @@ CHRISTMAS_ISLAND_PHYONGSONG_PUBLIC_HISTORY = NamedPlaceCohort(
     "christmas-island-phyongsong-public-history-v1",
     "global-v26",
     "christmas_island_phyongsong_public_history",
-    "dd4ba39e21bd56824f5e1a000aa8ff2c659e27aa6555c8853ad65a85894eaf25",
+    "5213bb79321ea61d5823ffd3582ad3eb35999831826a5aca03fa2e17d2b13240",
     "eec45871d8e69889551e238d5638309a493b6a4f731edad61e60f0b99659aa58",
 )
 
@@ -2841,7 +2841,7 @@ ARUBA_PUBLIC_HISTORICAL_CIVIC_SITES = NamedPlaceCohort(
     "aruba-public-historical-civic-sites-v1",
     "global-v26",
     "aruba_public_historical_civic_sites",
-    "6cb41de22a6d70714a47b5f25cab1dc6d97d4586b2c88abfb03c645354487d95",
+    "a52f679be34558092b489cf6a7e38c8602f7857295b7c83703aba5679c4a22d8",
     "673664b5cdafff20f79b03eea40f190f171fb87a4159f83b8631470e54b91933",
 )
 
@@ -2849,7 +2849,7 @@ COTE_DIVOIRE_GAMBIA_KUWAIT_PUBLIC_HISTORICAL_SITES = NamedPlaceCohort(
     "cote-divoire-gambia-kuwait-public-historical-sites-v1",
     "global-v26",
     "cote_divoire_gambia_kuwait_public_historical_sites",
-    "4a80e3c3a8f5cb0871be03e55626d9b16a8e42f3bfccd521e56e0864fb25ff78",
+    "62608a6c7c66d7e0d9968da679973e9b74650658fdf6d2144503fb509759b65c",
     "0e11ffed5037fef0cfa28b45f4dea355b2f72eca6ac0129f5cf95b94fe476aa1",
 )
 
@@ -2857,15 +2857,15 @@ CHRISTMAS_ISLAND_MALTA_PUBLIC_HISTORICAL_SITES = NamedPlaceCohort(
     "christmas-island-malta-public-historical-sites-v1",
     "global-v26",
     "christmas_island_malta_public_historical_sites",
-    "1e7290698562923e74dd3db636353e07aaa9c714d6983a89bedf8afd5f48690f",
-    "7db4e4eeabd5ac01e5d7b8c4e0681502cab75fe72a37efac24d7a8cd76c57f2b",
+    "159f2b0367cf3cf12766306016a964a7c7f7df70d7843d17be4e6ac3ed160585",
+    "2159ab2ed0f47a68047dfde28d59756ab662fca1ad81963b445dbfba8b67d1d9",
 )
 
 CHINA_JILIN_CHANGCHUN_LONGJING_HISTORICAL_SITES = NamedPlaceCohort(
     "china-jilin-changchun-longjing-historical-sites-v1",
     "global-v26",
     "china_jilin_changchun_longjing_historical_sites",
-    "45223a4cad25784b85bae47facb5d3072a34370677281f56a8d4e0560d38b70d",
+    "03ad4bbd8e70559ab2c891e73c17c4be6da20ada10021507aaff700868575f52",
     "5c98dbbaa41e4f4ddb53ba746e1578064cd73853ad209958b2bfd7895f42a83e",
 )
 
@@ -2873,7 +2873,7 @@ MACAO_PROTECTED_GARDENS_AND_TEMPLES = NamedPlaceCohort(
     "macao-protected-gardens-and-temples-v1",
     "global-v26",
     "macao_protected_gardens_and_temples",
-    "c7f384660010a5dd693d000fa40a61084a026ceb9984359041800b0fcadf21e5",
+    "dc11be550049b982cfc52242351b03a4faef2f6fd8f351842e4d2a309ad1e582",
     "6b908e138c29edb061aeb7408210b5447233e91332113e789fe4bee4c6c6fadd",
 )
 
@@ -2881,7 +2881,7 @@ FALKLAND_PUBLIC_STANLEY_AND_MARITIME_HERITAGE = NamedPlaceCohort(
     "falkland-public-stanley-and-maritime-heritage-v1",
     "global-v26",
     "falkland_public_stanley_and_maritime_heritage",
-    "f6ed2230ee23259d2a6e3ee4f948f7f5d2ba21a0eb65dcc09cb08875493d7a42",
+    "ef7e70f69b48d9b4159ce32e280b3b8dfd16d334441fef6637009e084e0f6b0f",
     "401f43ef45c029633252e38afa42df13e4471cc206a424dac1a76ea8e1331663",
 )
 
@@ -2889,7 +2889,7 @@ MALI_BAMAKO_REGISTERED_PUBLIC_MEMORIALS = NamedPlaceCohort(
     "mali-bamako-registered-public-memorials-v1",
     "global-v26",
     "mali_bamako_registered_public_memorials",
-    "a319c16503610b6e3e6837d8bf121d82e172587aa7e44afec7233df362317811",
+    "ebc8adedec3cd855cf7274c70f748be5b699bef48c3a5dc4a935efdbc8de4401",
     "9dfd92192273ff8d0e0890350f88ba41c4a7c6714fed9e6cb5707dcf2a38fb54",
 )
 
@@ -2897,7 +2897,7 @@ BRITISH_VIRGIN_ISLANDS_VANUATU_HISTORIC_LANDSCAPES = NamedPlaceCohort(
     "british-virgin-islands-vanuatu-historic-landscapes-v1",
     "global-v26",
     "british_virgin_islands_vanuatu_historic_landscapes",
-    "e0be29b067d3c0eca14d6f599d5c2fbcfdc71dc17f55e91a2181f7c247b61b14",
+    "6766020ae0f6078c73aa34fcaf6014d8c48ea6343e61f1cc0c3a7ce0ffd84593",
     "b1f2f3c1398a56f3689ed26bc560d04f79a8b9a24ffd6fab4fede2e6f94645be",
 )
 
@@ -2905,8 +2905,56 @@ BELGIUM_FLEMISH_HISTORIC_PROPERTIES = NamedPlaceCohort(
     "belgium-flemish-historic-properties-v1",
     "global-v26",
     "belgium_flemish_historic_properties",
-    "9fd19f855e431fbec453002db91698189da9e6fcff34f3f76bd1aa3ffc622d91",
+    "2ad82f52db71d8a5e9fb54bb6fadc8c01422f88e64578cd4cf4557a0e891101f",
     "698844352ed55c1657cf1de36f52055dfb3f3eb32a07356a74ba9708de4abb61",
+)
+
+CHINA_NINGXIA_QINGHAI_PUBLIC_HISTORICAL_PLACES = NamedPlaceCohort(
+    "china-ningxia-qinghai-public-historical-places-v1",
+    "global-v26",
+    "china_ningxia_qinghai_public_historical_places",
+    "716c13ba9f8798bd3d2ab6cc5e11b734b14c5310ba352ca318347bc85e410a37",
+    "75e187245325ccd175c9109a535bd50377a88522bc08d57461558c9de5fa1eba",
+)
+
+SAN_MARINO_MONACO_MONTENEGRO_PUBLIC_HISTORICAL_SITES = NamedPlaceCohort(
+    "san-marino-monaco-montenegro-public-historical-sites-v1",
+    "global-v26",
+    "san_marino_monaco_montenegro_public_historical_sites",
+    "68a6de96dc80ae20448fb0a1db3b5e9e65cfbb387231fc298552a721bbb826a2",
+    "b2d0eef78c62d1c053a4828f60c6ea2cfc425afddb99e0c3d908e765cf6fcb61",
+)
+
+NORTH_MACEDONIA_SIERRA_LEONE_PUBLIC_HISTORICAL_SITES = NamedPlaceCohort(
+    "north-macedonia-sierra-leone-public-historical-sites-v1",
+    "global-v26",
+    "north_macedonia_sierra_leone_public_historical_sites",
+    "650d38d0f004845c7d883435efde72c1c64a7954cf6133654da9cdc87e314d51",
+    "1fba4d7c66cf859ba12071970d4ec248ef34c0a23a94879f198705950a83194c",
+)
+
+COOK_ISLANDS_HISTORIC_TOWN_AND_AVIATION_SITES = NamedPlaceCohort(
+    "cook-islands-historic-town-and-aviation-sites-v1",
+    "global-v26",
+    "cook_islands_historic_town_and_aviation_sites",
+    "18932de8bd2d017828d2c3120dcb6c2cf9c8be3bc33deafb0ad7862b7828f7b5",
+    "96ede89a2d8354614d7c6acc2bcd1e414ad3c97a3442e5f11e670ab376f373d0",
+)
+
+CHINA_TIBET_REGISTERED_PUBLIC_HISTORICAL_SITES = NamedPlaceCohort(
+    "china-tibet-registered-public-historical-sites-v1",
+    "global-v26",
+    "china_tibet_registered_public_historical_sites",
+    "ee3e54a74e95876416953c2fc56c59d8b8eb9a92652969ec92f6cbfda838dfbf",
+    "e39c974d837fb2de222d69cebbf8b5ccdc7d9138d4c5327200b9e3364ea1bd87",
+)
+
+MOLDOVA_PUBLIC_HISTORICAL_PLACES = NamedPlaceCohort(
+    "moldova-public-historical-places-v1",
+    "global-v26",
+    "moldova_public_historical_places",
+    "755662462aab80e35cdcf9d287e765abcde2684a2b9113f65bbfc5ed7eb77117",
+    "1dee583cbf587d46ecf6cee067901579ea1175b5f1702fa49b4cd6be955aecd2",
 )
 
 POINT_COHORTS = (
@@ -3232,6 +3280,12 @@ POINT_COHORTS = (
     MALI_BAMAKO_REGISTERED_PUBLIC_MEMORIALS,
     BRITISH_VIRGIN_ISLANDS_VANUATU_HISTORIC_LANDSCAPES,
     BELGIUM_FLEMISH_HISTORIC_PROPERTIES,
+    CHINA_NINGXIA_QINGHAI_PUBLIC_HISTORICAL_PLACES,
+    SAN_MARINO_MONACO_MONTENEGRO_PUBLIC_HISTORICAL_SITES,
+    NORTH_MACEDONIA_SIERRA_LEONE_PUBLIC_HISTORICAL_SITES,
+    COOK_ISLANDS_HISTORIC_TOWN_AND_AVIATION_SITES,
+    CHINA_TIBET_REGISTERED_PUBLIC_HISTORICAL_SITES,
+    MOLDOVA_PUBLIC_HISTORICAL_PLACES,
 )
 
 
