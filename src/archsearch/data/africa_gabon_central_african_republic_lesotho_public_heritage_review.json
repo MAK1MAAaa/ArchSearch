@@ -1,0 +1,596 @@
+{
+  "base_count": 8174,
+  "base_ids_sha256": "2294ca8c95b64508f638b879197061f07225540079cc76a3028e51ce24ccf370",
+  "base_sites_sha256": "db24d1bfff4b7c9bdae7420c4357163d492487f58f4b5a0510e298790188682d",
+  "cohort_version": "africa-gabon-central-african-republic-lesotho-public-heritage-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Public building representative centred on the mapped civic architectural footprint.",
+        "point": [
+          18.58352,
+          4.36359
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/102214209/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently read the Bangui Art Deco architecture discussion and photographs in the association publication and the university catalogue. Reconstructed the Hôtel de Ville OSM way 102214209 v7 and checked point containment in the civic building's footprint. Its identity and site differ from the historical Republic Square and previous older buildings.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Public building representative centred on the mapped civic architectural footprint.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Université Senghor, architectural conservation dissertation",
+          "Sangonet architectural archive",
+          "© OpenStreetMap contributors",
+          "Wikidata contributors"
+        ],
+        "description": "The historic city hall is a surviving example of Art Deco civic architecture in central Bangui.",
+        "description_zh": "班吉历史市政厅位于市中心，是当地保存下来的装饰艺术风格公共建筑。",
+        "details": "班吉历史市政厅位于市中心，是当地保存下来的装饰艺术风格公共建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:cf-public:bangui-historic-hotel-de-ville",
+          "countries": [
+            "CF"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Figure 6 documents the historic architecture of Bangui City Hall and identifies the building by name.",
+            "id": "auth:cf-public:bangui-historic-hotel-de-ville:cf-bangui-cityhall-grad.pdf",
+            "license": null,
+            "publisher": "Université Senghor, architectural conservation dissertation",
+            "revision": "Retrieved public source. Original SHA-256 35cf6b3f886565a6bfdb9d75e4a46c2e4d047d592eb32ddecf8a2898046ad2d6.",
+            "title": "Conservation and public heritage in the historic city of Bangui",
+            "uri": "https://portail.usenghor-francophonie.org/memoires/cul/1921/RoxinFeiganazoui.pdf#page=35"
+          }
+        },
+        "id": "auth:cf-public:bangui-historic-hotel-de-ville",
+        "location_precision": null,
+        "names": [
+          "Historic Bangui City Hall",
+          "班吉历史市政厅",
+          "Hôtel de Ville de Bangui",
+          "Bangui Town Hall"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          18.58352,
+          4.36359
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Figure 6 documents the historic architecture of Bangui City Hall and identifies the building by name.",
+            "id": "auth:cf-public:bangui-historic-hotel-de-ville:cf-bangui-cityhall-grad.pdf",
+            "license": null,
+            "publisher": "Université Senghor, architectural conservation dissertation",
+            "revision": "Retrieved public source. Original SHA-256 35cf6b3f886565a6bfdb9d75e4a46c2e4d047d592eb32ddecf8a2898046ad2d6.",
+            "title": "Conservation and public heritage in the historic city of Bangui",
+            "uri": "https://portail.usenghor-francophonie.org/memoires/cul/1921/RoxinFeiganazoui.pdf#page=35"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Documents the existing Art Deco central city hall building with a public exterior photograph.",
+            "id": "auth:cf-public:bangui-historic-hotel-de-ville:cf-bangui-cityhall-association.pdf",
+            "license": null,
+            "publisher": "Sangonet architectural archive",
+            "revision": "Retrieved public source. Original SHA-256 dfa8d3cd01f37243186f5d005539eafcf5ab02820dcb7dd0d36b8902a958a6ce.",
+            "title": "L’architecture coloniale du centre-ville de Bangui",
+            "uri": "https://www.sangonet.com/san1/BA/Dic/formC/Architecture_centre-ville-de-Bangui.pdf#page=6"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:cf-public:bangui-historic-hotel-de-ville:cf-bangui-cityhall-footprint-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 102214209 v7. Original SHA-256 9f6b46412382641a94dc6b5707f746add7267e09167c0ee4394d54988d0d34c6.",
+            "title": "Hôtel de Ville mapped building, Bangui",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/102214209/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fixed record for the named public architecture subject. Its marker is close to the mapped building.",
+            "id": "auth:cf-public:bangui-historic-hotel-de-ville:cf-bangui-cityhall-wd-fixed.json",
+            "license": "CC0",
+            "publisher": "Wikidata contributors",
+            "revision": "Q131416919 revision 2307109515. Original SHA-256 8d1e58bfde75d6e7c04c8eb2f3b8d145e4f84cdc6d6f138766dd1f7be5af22ed.",
+            "title": "Bangui City Hall named standing building",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q131416919.json?revision=2307109515"
+          }
+        ],
+        "source_uri": "https://portail.usenghor-francophonie.org/memoires/cul/1921/RoxinFeiganazoui.pdf#page=35",
+        "title": "Historic Bangui City Hall",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cf-bangui-cityhall-grad.pdf",
+          "sha256": "35cf6b3f886565a6bfdb9d75e4a46c2e4d047d592eb32ddecf8a2898046ad2d6",
+          "uri": "https://portail.usenghor-francophonie.org/memoires/cul/1921/RoxinFeiganazoui.pdf#page=35"
+        },
+        {
+          "filename": "cf-bangui-cityhall-association.pdf",
+          "sha256": "dfa8d3cd01f37243186f5d005539eafcf5ab02820dcb7dd0d36b8902a958a6ce",
+          "uri": "https://www.sangonet.com/san1/BA/Dic/formC/Architecture_centre-ville-de-Bangui.pdf#page=6"
+        },
+        {
+          "filename": "cf-bangui-cityhall-footprint-osm.json",
+          "sha256": "9f6b46412382641a94dc6b5707f746add7267e09167c0ee4394d54988d0d34c6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/102214209/full.json"
+        },
+        {
+          "filename": "cf-bangui-cityhall-wd-fixed.json",
+          "sha256": "8d1e58bfde75d6e7c04c8eb2f3b8d145e4f84cdc6d6f138766dd1f7be5af22ed",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q131416919.json?revision=2307109515"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Modern representative location at the public kilometre-zero roundabout within the area of the historical square.",
+        "point": [
+          18.58295,
+          4.36198
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/102214104/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The 1930 city plan reproduced in the public planning report identifies Place de la République as an origin of the street layout. Cross-checked the published PK0 placement and reconstructed OSM way 102214104 v15 for the public roundabout's current representative point. The civic square is separate from the municipal building about 190 m away.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Modern representative location at the public kilometre-zero roundabout within the area of the historical square.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Les Ateliers with Direction Générale des Travaux Municipaux, Bangui",
+          "Les Ateliers de Cergy, Grand Bangui historic urban workshop",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The public square at kilometre zero is used as a reference point in accounts of how the central streets of historic Bangui developed.",
+        "description_zh": "班吉共和国广场又称零公里点，是描述班吉历史中心街道格局时使用的公共地标。",
+        "details": "班吉共和国广场又称零公里点，是描述班吉历史中心街道格局时使用的公共地标。",
+        "geography": {
+          "authority_id": "supplement:auth:cf-public:bangui-place-republique-historic-kilometre-zero",
+          "countries": [
+            "CF"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The public urban plan based on municipal road data identifies Place de la République as the historic central district’s PK0.",
+            "id": "auth:cf-public:bangui-place-republique-historic-kilometre-zero:cf-bangui-urban-map.pdf",
+            "license": null,
+            "publisher": "Les Ateliers with Direction Générale des Travaux Municipaux, Bangui",
+            "revision": "Retrieved public source. Original SHA-256 7e01e3b2b7673a3da5390cd23c2b53413adb660dacb70e0af42b77d0e1336940.",
+            "title": "Carte de synthèse du Grand Bangui",
+            "uri": "https://www.ateliers.org/media/workshop/documents/bangui_web.pdf#page=19"
+          }
+        },
+        "id": "auth:cf-public:bangui-place-republique-historic-kilometre-zero",
+        "location_precision": null,
+        "names": [
+          "Historic Place de la République, Bangui",
+          "班吉共和国广场",
+          "班吉零公里点",
+          "Point Kilomètre 0",
+          "Place de la République",
+          "PK0 Bangui"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          18.58295,
+          4.36198
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The public urban plan based on municipal road data identifies Place de la République as the historic central district’s PK0.",
+            "id": "auth:cf-public:bangui-place-republique-historic-kilometre-zero:cf-bangui-urban-map.pdf",
+            "license": null,
+            "publisher": "Les Ateliers with Direction Générale des Travaux Municipaux, Bangui",
+            "revision": "Retrieved public source. Original SHA-256 7e01e3b2b7673a3da5390cd23c2b53413adb660dacb70e0af42b77d0e1336940.",
+            "title": "Carte de synthèse du Grand Bangui",
+            "uri": "https://www.ateliers.org/media/workshop/documents/bangui_web.pdf#page=19"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The study places the historic linear urban plan in relation to the public Place de la République.",
+            "id": "auth:cf-public:bangui-place-republique-historic-kilometre-zero:cf-bangui-social-map.pdf",
+            "license": null,
+            "publisher": "Les Ateliers de Cergy, Grand Bangui historic urban workshop",
+            "revision": "Retrieved public source. Original SHA-256 3cf78af633cca0dd3a2dadfdb46f9e6d03abde0c20228c9e7ee7af3117a9e42c.",
+            "title": "Grand Bangui: physical and historical context",
+            "uri": "https://www.ateliers.org/media/workshop/documents/doc_context_v2_light.pdf#page=8"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:cf-public:bangui-place-republique-historic-kilometre-zero:cf-bangui-pk0-roundabout-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 102214104 v15. Original SHA-256 5938ff56b470aba138a9a3cf0b7c48eecaa13076d8480de6f3a618eacaeb219b.",
+            "title": "Public roundabout at Point Kilomètre 0, Bangui",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/102214104/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:cf-public:bangui-place-republique-historic-kilometre-zero:cf-bangui-republique-street-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 102214284 v5. Original SHA-256 f5c10a3568257fd205991bafc01f81eb15c27d75ef72ac9dfc5bef598dc0f628.",
+            "title": "Public street alignment and Place de la République name",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/102214284/full.json"
+          }
+        ],
+        "source_uri": "https://www.ateliers.org/media/workshop/documents/bangui_web.pdf#page=19",
+        "title": "Historic Place de la République, Bangui",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cf-bangui-urban-map.pdf",
+          "sha256": "7e01e3b2b7673a3da5390cd23c2b53413adb660dacb70e0af42b77d0e1336940",
+          "uri": "https://www.ateliers.org/media/workshop/documents/bangui_web.pdf#page=19"
+        },
+        {
+          "filename": "cf-bangui-social-map.pdf",
+          "sha256": "3cf78af633cca0dd3a2dadfdb46f9e6d03abde0c20228c9e7ee7af3117a9e42c",
+          "uri": "https://www.ateliers.org/media/workshop/documents/doc_context_v2_light.pdf#page=8"
+        },
+        {
+          "filename": "cf-bangui-pk0-roundabout-osm.json",
+          "sha256": "5938ff56b470aba138a9a3cf0b7c48eecaa13076d8480de6f3a618eacaeb219b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/102214104/full.json"
+        },
+        {
+          "filename": "cf-bangui-republique-street-osm.json",
+          "sha256": "f5c10a3568257fd205991bafc01f81eb15c27d75ef72ac9dfc5bef598dc0f628",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/102214284/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Published landmark point representing the historic mission compound. It lies beside the mapped church building approximately 17 metres from the outline.",
+        "point": [
+          10.22868,
+          -0.68906
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/10689997217/3.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Cross-checked the diocese's named historic mission, the archival photograph and article about the parish, and the printed page 722 of the 1947 gazette that registers the mission property. Rechecked the point roughly 17 m beside the mapped church wall. The amended record uses the named published landmark point for the historic mission group at compound scale. The Albert Schweitzer museum is a separate site more than one kilometre away.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Published landmark point representing the historic mission compound. It lies beside the mapped church building approximately 17 metres from the outline.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Archidiocese of Libreville",
+          "L’Union (Gabon newspaper archive)",
+          "Journal officiel de l’Afrique équatoriale française, official archive",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The historic Saint-François-Xavier mission at Lambaréné is a surviving architectural group facing the Ogooué River. It includes the brick parish church shown in the local archive.",
+        "description_zh": "圣方济各·沙勿略历史传教站位于兰巴雷内面向奥果韦河的坡地上。当地档案记录了这组建筑及其中的砖砌堂区教堂。",
+        "details": "圣方济各·沙勿略历史传教站位于兰巴雷内面向奥果韦河的坡地上。当地档案记录了这组建筑及其中的砖砌堂区教堂。",
+        "geography": {
+          "authority_id": "supplement:auth:ga-public:lambarene-saint-francois-xavier-historic-mission-church",
+          "countries": [
+            "GA"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The operator’s diocesan directory names the public church parish in Lambaréné.",
+            "id": "auth:ga-public:lambarene-saint-francois-xavier-historic-mission-church:ga-lambarene-sfx-diocese.html",
+            "license": null,
+            "publisher": "Archidiocese of Libreville",
+            "revision": "Retrieved public source. Original SHA-256 f9782f0b7904a0c6dde8cb9bfbca6a88fdef4c9198e79398bfa22682e1cb321d.",
+            "title": "Paroisse Saint François Xavier de Lambaréné",
+            "uri": "https://archidiocesedelibreville.wordpress.com/7720-2/"
+          }
+        },
+        "id": "auth:ga-public:lambarene-saint-francois-xavier-historic-mission-church",
+        "location_precision": null,
+        "names": [
+          "Historic Saint-François-Xavier Mission, Lambaréné",
+          "兰巴雷内圣方济各·沙勿略历史传教站",
+          "Mission Saint-François-Xavier de Lambaréné",
+          "Paroisse Saint François Xavier de Lambaréné"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          10.22868,
+          -0.68906
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The operator’s diocesan directory names the public church parish in Lambaréné.",
+            "id": "auth:ga-public:lambarene-saint-francois-xavier-historic-mission-church:ga-lambarene-sfx-diocese.html",
+            "license": null,
+            "publisher": "Archidiocese of Libreville",
+            "revision": "Retrieved public source. Original SHA-256 f9782f0b7904a0c6dde8cb9bfbca6a88fdef4c9198e79398bfa22682e1cb321d.",
+            "title": "Paroisse Saint François Xavier de Lambaréné",
+            "uri": "https://archidiocesedelibreville.wordpress.com/7720-2/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical feature documents the mission as an early surviving built complex facing the Ogooué and illustrates its main church.",
+            "id": "auth:ga-public:lambarene-saint-francois-xavier-historic-mission-church:ga-lambarene-sfx-archival.pdf",
+            "license": null,
+            "publisher": "L’Union (Gabon newspaper archive)",
+            "revision": "Retrieved public source. Original SHA-256 805f47708fc9da93adac02af6754eaa1a006be27fd14c8043b68e58220d3ca7a.",
+            "title": "Saint-François-Xavier mission site in Lambaréné",
+            "uri": "https://lunion-archives.org/web.11/dmdocuments/N11972-05-11-2015-006.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The 1947 cadastral notice records the historical Saint François-Xavier mission as a named estate in Lambaréné.",
+            "id": "auth:ga-public:lambarene-saint-francois-xavier-historic-mission-church:ga-lambarene-mission-cadastre-1947.pdf",
+            "license": null,
+            "publisher": "Journal officiel de l’Afrique équatoriale française, official archive",
+            "revision": "Retrieved public source. Original SHA-256 d7dd410b9440d6fd0333352759a6a22b30bb71cadd59e77832815f6ad91f6144.",
+            "title": "Lambaréné Mission Saint François-Xavier cadastral registration notice",
+            "uri": "https://sgg.cg/JO/1947/aef-jo-1947-12.pdf#page=46"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map node for the named landmark or access point.",
+            "id": "auth:ga-public:lambarene-saint-francois-xavier-historic-mission-church:ga-lambarene-sfx-node-fixed.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 10689997217 v3. Original SHA-256 f4ffd52b3974f7ac0f6d71712f8be2268bbcd60de7627ec0c6865b68f386bcda.",
+            "title": "Saint-François-Xavier named church point, Lambaréné",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/10689997217/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:ga-public:lambarene-saint-francois-xavier-historic-mission-church:ga-lambarene-church-footprint.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1146149421 v3. Original SHA-256 bd9f5d4636bd20f314d0ef16632bc446d6dddc37fd6a5e49d9dc16c9c6b0bff7.",
+            "title": "Mapped church building near the named mission point",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1146149421/full.json"
+          }
+        ],
+        "source_uri": "https://archidiocesedelibreville.wordpress.com/7720-2/",
+        "title": "Historic Saint-François-Xavier Mission, Lambaréné",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ga-lambarene-sfx-diocese.html",
+          "sha256": "f9782f0b7904a0c6dde8cb9bfbca6a88fdef4c9198e79398bfa22682e1cb321d",
+          "uri": "https://archidiocesedelibreville.wordpress.com/7720-2/"
+        },
+        {
+          "filename": "ga-lambarene-sfx-archival.pdf",
+          "sha256": "805f47708fc9da93adac02af6754eaa1a006be27fd14c8043b68e58220d3ca7a",
+          "uri": "https://lunion-archives.org/web.11/dmdocuments/N11972-05-11-2015-006.pdf#page=1"
+        },
+        {
+          "filename": "ga-lambarene-mission-cadastre-1947.pdf",
+          "sha256": "d7dd410b9440d6fd0333352759a6a22b30bb71cadd59e77832815f6ad91f6144",
+          "uri": "https://sgg.cg/JO/1947/aef-jo-1947-12.pdf#page=46"
+        },
+        {
+          "filename": "ga-lambarene-sfx-node-fixed.json",
+          "sha256": "f4ffd52b3974f7ac0f6d71712f8be2268bbcd60de7627ec0c6865b68f386bcda",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/10689997217/3.json"
+        },
+        {
+          "filename": "ga-lambarene-church-footprint.json",
+          "sha256": "bd9f5d4636bd20f314d0ef16632bc446d6dddc37fd6a5e49d9dc16c9c6b0bff7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1146149421/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Published representative point for the Menkhoaneng landscape in Lesotho’s tentative-list submission, converted from degrees and decimal minutes.",
+        "point": [
+          28.222017,
+          -28.890083
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6920/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently parsed the named Menkhoaneng Heritage Site row S28 53.405 E028 13.321 in Lesotho's official tentative nomination and recomputed [28.222017,-28.890083]. Checked the main public landscape and commemorative walk rather than selecting the nearby Pitseng Cave component. The existing Botha-Bothe entry is over 14 km away.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Published representative point for the Menkhoaneng landscape in Lesotho’s tentative-list submission, converted from degrees and decimal minutes.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ministry of Tourism, Sport, Art and Culture, Lesotho",
+          "Government of Lesotho",
+          "Lesotho News Agency"
+        ],
+        "description": "The historical landscape in Leribe is associated with the youth of Moshoeshoe I, the founder of the Basotho nation. It is the locality where the public commemorative walk to Thaba Bosiu begins.",
+        "description_zh": "这处位于莱里贝的历史景观与巴索托国家奠基者莫舒舒一世的早年经历有关，也是前往塔巴博休的公共纪念徒步路线起点所在地。",
+        "details": "这处位于莱里贝的历史景观与巴索托国家奠基者莫舒舒一世的早年经历有关，也是前往塔巴博休的公共纪念徒步路线起点所在地。",
+        "geography": {
+          "authority_id": "supplement:auth:ls-public:menkhoaneng-basotho-heritage-landscape",
+          "countries": [
+            "LS"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The national submission identifies this historically significant public landscape and publishes its own representative position in degrees and decimal minutes.",
+            "id": "auth:ls-public:menkhoaneng-basotho-heritage-landscape:ls-menkhoaneng-unesco.html",
+            "license": null,
+            "publisher": "Ministry of Tourism, Sport, Art and Culture, Lesotho",
+            "revision": "Retrieved public source. Original SHA-256 8aace9c6f64fa6e993b75b5b46281721667ab850d7e85026bb5012c6815e003e.",
+            "title": "Menkhoaneng Heritage Site in the Basotho Nation-building Cluster",
+            "uri": "https://whc.unesco.org/en/tentativelists/6920/"
+          }
+        },
+        "id": "auth:ls-public:menkhoaneng-basotho-heritage-landscape",
+        "location_precision": null,
+        "names": [
+          "Menkhoaneng Heritage Site",
+          "门科阿嫩遗产地",
+          "门科阿嫩巴索托历史景观",
+          "Menkhoaneng",
+          "Menkhoaneng heritage landscape"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.222017,
+          -28.890083
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The national submission identifies this historically significant public landscape and publishes its own representative position in degrees and decimal minutes.",
+            "id": "auth:ls-public:menkhoaneng-basotho-heritage-landscape:ls-menkhoaneng-unesco.html",
+            "license": null,
+            "publisher": "Ministry of Tourism, Sport, Art and Culture, Lesotho",
+            "revision": "Retrieved public source. Original SHA-256 8aace9c6f64fa6e993b75b5b46281721667ab850d7e85026bb5012c6815e003e.",
+            "title": "Menkhoaneng Heritage Site in the Basotho Nation-building Cluster",
+            "uri": "https://whc.unesco.org/en/tentativelists/6920/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The government describes Menkhoaneng as the starting locality of the public route commemorating Moshoeshoe I’s historic journey.",
+            "id": "auth:ls-public:menkhoaneng-basotho-heritage-landscape:ls-menkhoaneng-gov.html",
+            "license": null,
+            "publisher": "Government of Lesotho",
+            "revision": "Retrieved public source. Original SHA-256 919fe32b0e667e890a030fa4a53529a48a7cdd0d4c45b600246feb013fee88af.",
+            "title": "Moshoeshoe’s Walk Marks 200 Years",
+            "uri": "https://www.gov.ls/tourism/moshoeshoes-walk-marks-200-years/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official news agency documents the starting point at Menkhoaneng in the Leribe district.",
+            "id": "auth:ls-public:menkhoaneng-basotho-heritage-landscape:ls-menkhoaneng-national-news.html",
+            "license": null,
+            "publisher": "Lesotho News Agency",
+            "revision": "Retrieved public source. Original SHA-256 d8411e10a19a1b1667fb5e5b0eda95c214832c780fd4ac2ab5645f234b4ee267.",
+            "title": "King officiates Moshoeshoe’s Walk 2025",
+            "uri": "https://www.lena.gov.ls/king-officiates-moshoeshoes-walk-2025/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6920/",
+        "title": "Menkhoaneng Heritage Site",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ls-menkhoaneng-unesco.html",
+          "sha256": "8aace9c6f64fa6e993b75b5b46281721667ab850d7e85026bb5012c6815e003e",
+          "uri": "https://whc.unesco.org/en/tentativelists/6920/"
+        },
+        {
+          "filename": "ls-menkhoaneng-gov.html",
+          "sha256": "919fe32b0e667e890a030fa4a53529a48a7cdd0d4c45b600246feb013fee88af",
+          "uri": "https://www.gov.ls/tourism/moshoeshoes-walk-marks-200-years/"
+        },
+        {
+          "filename": "ls-menkhoaneng-national-news.html",
+          "sha256": "d8411e10a19a1b1667fb5e5b0eda95c214832c780fd4ac2ab5645f234b4ee267",
+          "uri": "https://www.lena.gov.ls/king-officiates-moshoeshoes-walk-2025/"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "加蓬、中非共和国与莱索托公共遗产地点"
+}

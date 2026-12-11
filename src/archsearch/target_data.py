@@ -2405,6 +2405,54 @@ SOUTH_ATLANTIC_AND_PACIFIC_HISTORICAL_LANDMARKS = NamedPlaceCohort(
     "f8bf36f6389996c70d882652d40e4e69fcf28123f025c37ef3b4d657eabc9411",
 )
 
+CHINA_GANSU_NINGXIA_QINGHAI_TIBET_PUBLIC_ARCHAEOLOGICAL_HERITAGE = NamedPlaceCohort(
+    "china-gansu-ningxia-qinghai-tibet-public-archaeological-heritage-v1",
+    "global-v26",
+    "china_gansu_ningxia_qinghai_tibet_public_archaeological_heritage",
+    "a9cf5097f3b2bb576bf02fc73edc7f76a6792805b2c8f44ae9bcf4d70cbdeb30",
+    "434fb7eba8a46102f3859580b2612aa7a5094cffa00c92fd8c25ea1716d55747",
+)
+
+AFRICA_GABON_CENTRAL_AFRICAN_REPUBLIC_LESOTHO_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "africa-gabon-central-african-republic-lesotho-public-heritage-v1",
+    "global-v26",
+    "africa_gabon_central_african_republic_lesotho_public_heritage",
+    "824c0313098bf4811fd7be5ebe96c2a7671078953cfe52c7647d938ae7ad898c",
+    "e403bb74109f51fa9781ac402da6cc0c38de7ac95cfd2a14f7b56232b3c6a9f1",
+)
+
+MYANMAR_INWA_BAGO_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "myanmar-inwa-bago-public-heritage-v1",
+    "global-v26",
+    "myanmar_inwa_bago_public_heritage",
+    "8b7527b7fafdec522f5d980748154bc533cfab1fad0dba86d3ab4911aa8b2161",
+    "ad0a581428536f0ede79aea68bfa36bdf719bee4d62299621cd91ec007418c4e",
+)
+
+CARIBBEAN_BARBADOS_NEVIS_GRENADA_SAINT_VINCENT_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "caribbean-barbados-nevis-grenada-saint-vincent-public-heritage-v1",
+    "global-v26",
+    "caribbean_barbados_nevis_grenada_saint_vincent_public_heritage",
+    "cbeb304b2ff8bcc08a8e6a9c3efc5198b9fe013d0dfad9acb346e3e25150a57e",
+    "2bb7ba52585a98e3414ef612d8490a8add5418f46086057dbda262d21c8f186d",
+)
+
+NETHERLANDS_RCE_MUIDERSLOT_AND_LOEVESTEIN = NamedPlaceCohort(
+    "netherlands-rce-muiderslot-and-loevestein-v1",
+    "global-v26",
+    "netherlands_rce_muiderslot_and_loevestein",
+    "ecbb7e2f908264d2cd0394a0e44877e33420399f5bc8ec65bbff5606570f893c",
+    "1c9578227fade31adbaae84893046143959ab36ebea957a639de866259cbdc64",
+)
+
+IRAQ_AFGHANISTAN_PUBLIC_HERITAGE = NamedPlaceCohort(
+    "iraq-afghanistan-public-heritage-v1",
+    "global-v26",
+    "iraq_afghanistan_public_heritage",
+    "4c47fd93157190d903a32901cdbfa640bbc4c955fa62f727ca8398d11b80dcaf",
+    "edac504f9f17954a3477554d1c9313a760ab10d747a4c2699182da91f6db69e8",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2665,6 +2713,12 @@ POINT_COHORTS = (
     SLOVENIA_ARCHAEOLOGICAL_PARKS_AND_FIJI_CULTURAL_PLACES,
     NEPAL_JANAKI_AND_MALE_EID_PUBLIC_HERITAGE,
     SOUTH_ATLANTIC_AND_PACIFIC_HISTORICAL_LANDMARKS,
+    CHINA_GANSU_NINGXIA_QINGHAI_TIBET_PUBLIC_ARCHAEOLOGICAL_HERITAGE,
+    AFRICA_GABON_CENTRAL_AFRICAN_REPUBLIC_LESOTHO_PUBLIC_HERITAGE,
+    MYANMAR_INWA_BAGO_PUBLIC_HERITAGE,
+    CARIBBEAN_BARBADOS_NEVIS_GRENADA_SAINT_VINCENT_PUBLIC_HERITAGE,
+    NETHERLANDS_RCE_MUIDERSLOT_AND_LOEVESTEIN,
+    IRAQ_AFGHANISTAN_PUBLIC_HERITAGE,
 )
 
 
