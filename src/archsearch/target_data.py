@@ -2117,6 +2117,38 @@ TAIWAN_REGISTERED_PUBLIC_HERITAGE_EXTENSION = NamedPlaceCohort(
     "9e5910f296d0c0cb454bbb55b7f9cff57ece7e7c1caced35c93afae4a23456f5",
 )
 
+CHINA_NORTHWEST_AND_NORTHERN_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "china-northwest-and-northern-registered-heritage-v1",
+    "global-v26",
+    "china_northwest_and_northern_registered_heritage",
+    "e999aa1e2ce01a6abc89e1e8f6e80495a95bc4749d22d2868a7fa19034b1af31",
+    "d41786c529b41e6a8f1e64b459ab39e20acf293fa00591112c612e7ba850847f",
+)
+
+BOTSWANA_FRANCISTOWN_PUBLIC_HISTORICAL_SITES = NamedPlaceCohort(
+    "botswana-francistown-public-historical-sites-v1",
+    "global-v26",
+    "botswana_francistown_public_historical_sites",
+    "1c1dd1cb9d8c23e7004259c677c515c4ab81a88ac1db6c9d3eb7d5cea8c2ab6d",
+    "fefebffe0841c76cb9c7e78dafb015c20fcb5c45faf521255c358981a6a2e223",
+)
+
+LOW_COVERAGE_AMERICAN_AND_PACIFIC_LANDMARKS = NamedPlaceCohort(
+    "low-coverage-american-and-pacific-landmarks-v1",
+    "global-v26",
+    "low_coverage_american_and_pacific_landmarks",
+    "867515fa30b9191d0c142d93eedb686355d9d168103e12e36a28b4b14dbde7c3",
+    "d6d54ac0772774302ef5edca669b5ac71a7252093a30a5246a4c493b9de49a40",
+)
+
+SEYCHELLES_CENTRAL_AND_EASTERN_AFRICAN_HISTORICAL_SITES = NamedPlaceCohort(
+    "seychelles-central-and-eastern-african-historical-sites-v1",
+    "global-v26",
+    "seychelles_central_and_eastern_african_historical_sites",
+    "cfd761ab423e000a8b4066a78b10bdc05b4739ecb10d73c1d8b9dd14d20a15a1",
+    "e747f47ee8eb45dcfd433b19b757f98734664ff45042fe79df005b37ce72cec2",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2341,6 +2373,10 @@ POINT_COHORTS = (
     TOGO_UGANDA_LESOTHO_TAJIKISTAN_HISTORICAL_SITES,
     WEST_AFRICA_AND_MADAGASCAR_HISTORICAL_SITES,
     TAIWAN_REGISTERED_PUBLIC_HERITAGE_EXTENSION,
+    CHINA_NORTHWEST_AND_NORTHERN_REGISTERED_HERITAGE,
+    BOTSWANA_FRANCISTOWN_PUBLIC_HISTORICAL_SITES,
+    LOW_COVERAGE_AMERICAN_AND_PACIFIC_LANDMARKS,
+    SEYCHELLES_CENTRAL_AND_EASTERN_AFRICAN_HISTORICAL_SITES,
 )
 
 

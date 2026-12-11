@@ -562,7 +562,7 @@ def test_real_api_preserves_source_country_labels_and_independent_supplement_cou
     response = bundled_client.get("/api/coverage")
     assert response.status_code == 200
     coverage = response.json()
-    assert coverage["corpus_version"] == "global-v26" and coverage["total"] == 7784
+    assert coverage["corpus_version"] == "global-v26" and coverage["total"] == 7815
     countries = {row["id"]: row for row in coverage["countries"]}
     assert len(countries) == 248
     labels = supplement.country_labels()
@@ -579,23 +579,23 @@ def test_real_api_preserves_source_country_labels_and_independent_supplement_cou
     assert len(previous["countries"]) == 159
     assert all(countries[row["id"]]["label"] == row["label"] for row in previous["countries"])
     assert {row["id"]: row["count"] for row in coverage["sources"]} == {
-        "pleiades": 500, "global": 100, "unesco": 934, "ats": 91, "supplement": 6159,
+        "pleiades": 500, "global": 100, "unesco": 934, "ats": 91, "supplement": 6190,
     }
-    assert coverage["locations"] == {"mapped": 7388, "polar": 3, "unknown": 393}
+    assert coverage["locations"] == {"mapped": 7419, "polar": 3, "unknown": 393}
     assert coverage["authority"]["covered"] == coverage["authority"]["eligible_total"] == 1033
     assert coverage["polar_authority"]["covered"] == 91
     spatial = coverage["spatial_locations"]
     assert spatial["ready"] and spatial["records"] == 1239 and spatial["points"] == 5851
-    assert spatial["display_points"] == 11791
+    assert spatial["display_points"] == 11822
     status = bundled_client.get("/api/status").json()
-    assert status["corpus"]["count"] == 7784 and status["corpus"]["version"] == "global-v26"
+    assert status["corpus"]["count"] == 7815 and status["corpus"]["version"] == "global-v26"
     assert status["semantic"]["ready"] is False and status["history"]["ready"] is False
 
 
 @pytest.mark.parametrize(("code", "identifier", "country_count"), [
     ("KI", "auth:dva:betio-coast-watchers-memorial", 13),
     ("NR", "auth:sprep:d6eab109-2e10-4654-b3c4-5bb94f6a8867", 13),
-    ("NU", "auth:commonwealth:67579", 12),
+    ("NU", "auth:commonwealth:67579", 14),
 ])
 def test_real_unknown_authority_records_remain_browsable_searchable_and_unmapped(
     bundled_client: TestClient, code: str, identifier: str, country_count: int,
