@@ -75,11 +75,11 @@ def test_public_private_duplicate_names_and_second_point_in_real_api(
 ) -> None:
     with TestClient(create_app(home=tmp_path, sites=shipped_corpus)) as client:
         report = client.get("/api/coverage").json()
-        assert report["total"] == 7734 and report["corpus_version"] == "global-v26"
+        assert report["total"] == 7784 and report["corpus_version"] == "global-v26"
         assert len(report["countries"]) == 248 and len(report["regions"]) == 7
         countries = {row["id"]: row["count"] for row in report["countries"]}
         assert {key: countries[key] for key in ["AS", "GU", "MP", "UM", "FM", "MH", "PW"]} == {
-            "AS": 18, "GU": 74, "MP": 22, "UM": 12, "FM": 23, "MH": 12, "PW": 14,
+            "AS": 18, "GU": 74, "MP": 22, "UM": 12, "FM": 23, "MH": 13, "PW": 14,
         }
         page = client.get("/api/sites", params={"region": "nps-pacific", "limit": 100}).json()
         assert page["total"] == 138
@@ -114,7 +114,7 @@ def test_nps_diagnostics_never_invent_relevance_judgments(tmp_path: Path) -> Non
     queries = cohort.DATA_DIR / "queries-nps-pacific.json"
     assert len(load_queries(queries)) == 20
     result = evaluate_corpus(tmp_path / "missing-model", tmp_path / "report.json", queries=queries)
-    assert result["corpus_count"] == 7734 and result["metrics"] is None
+    assert result["corpus_count"] == 7784 and result["metrics"] is None
     assert not result["qrels"]["confirmed"] and not result["runs_complete"]
     assert all(row["error"] is None for key, group in result["runs"].items()
                if key.startswith("bm25_") for row in group["queries"])

@@ -69,14 +69,14 @@ def test_public_point_search_catalogue_and_provenance(
         assert spain["total"] == 69
         assert sum(point["id"].startswith("auth:es-dera:") for point in spain["points"]) == 23
         taiwan = client.get("/api/catalogue?country=TW").json()
-        assert taiwan["total"] == len(taiwan["points"]) == 265
-        assert sum(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"]) == 252
+        assert taiwan["total"] == len(taiwan["points"]) == 286
+        assert sum(point["id"].startswith("auth:tw-moc:") for point in taiwan["points"]) == 273
         assert all(
             point["id"].startswith(("auth:tw-moc:", "auth:tw-public:"))
             for point in taiwan["points"]
         )
         countries = client.get("/api/coverage").json()["countries"]
-        assert {"id": "TW", "label": "Taiwan", "count": 265} in countries
+        assert {"id": "TW", "label": "Taiwan", "count": 286} in countries
         detail = client.get("/api/sites/auth:tw-moc:19831228000008").json()
         assert detail["title"] == "赤嵌樓"
         assert detail["chronology"]["phases"] == []
@@ -130,7 +130,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("FJ", "auth:fj-public:", 11),
             ("VU", "auth:vu-public:", 11),
             ("TZ", "auth:tz-public:", 8),
-            ("UG", "auth:ug-public:", 10),
+            ("UG", "auth:ug-public:", 12),
             ("KE", "auth:ke-public:", 6),
             ("UY", "auth:uy-public:", 11),
             ("PY", "auth:py-public:", 12),
@@ -138,7 +138,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("UZ", "auth:uz-public:", 8),
             ("GB", "auth:gb-nhle:", 29),
             ("EC", "auth:ec-public:", 12),
-            ("SR", "auth:sr-public:", 9),
+            ("SR", "auth:sr-public:", 10),
             ("BO", "auth:bo-public:", 7),
             ("AR", "auth:ar-public:", 6),
             ("BR", "auth:br-public:", 3),
@@ -151,11 +151,11 @@ def test_public_point_search_catalogue_and_provenance(
             ("ZM", "auth:zm-public:", 10),
             ("ID", "auth:id-public:", 19),
             ("KG", "auth:kg-public:", 10),
-            ("TJ", "auth:tj-public:", 9),
+            ("TJ", "auth:tj-public:", 10),
             ("GB", "auth:gb-dfc-hed:", 60),
             ("SN", "auth:sn-public:", 8),
             ("BJ", "auth:bj-public:", 10),
-            ("TG", "auth:tg-public:", 10),
+            ("TG", "auth:tg-public:", 12),
             ("GH", "auth:gh-public:", 13),
             ("NG", "auth:ng-public:", 10),
             ("PH", "auth:ph-public:", 10),
@@ -163,7 +163,7 @@ def test_public_point_search_catalogue_and_provenance(
             ("EE", "auth:ee-kpois:", 11),
             ("LV", "auth:lv-public:", 14),
             ("AL", "auth:al-public:", 12),
-            ("MK", "auth:mk-public:", 10),
+            ("MK", "auth:mk-public:", 12),
             ("OM", "auth:om-public:", 7),
             ("BH", "auth:bh-public:", 9),
             ("QA", "auth:qa-public:", 13),
@@ -192,19 +192,19 @@ def test_public_point_search_catalogue_and_provenance(
             ("CM", "auth:cm-public:", 12),
             ("CO", "auth:co-public:", 5),
             ("VE", "auth:ve-public:", 10),
-            ("CN", "auth:cn-public:", 555),
+            ("CN", "auth:cn-public:", 563),
             ("TR", "auth:tr-public:", 13),
             ("MZ", "auth:mz-public:", 15),
             ("AO", "auth:ao-public:", 10),
             ("CZ", "auth:cz-npu:", 28),
             ("SL", "auth:sl-public:", 11),
             ("LR", "auth:lr-public:", 10),
-            ("GM", "auth:gm-public:", 9),
+            ("GM", "auth:gm-public:", 10),
             ("MR", "auth:mr-public:", 10),
-            ("ML", "auth:ml-public:", 7),
+            ("ML", "auth:ml-public:", 8),
             ("MU", "auth:mu-public:", 11),
             ("SC", "auth:sc-public:", 10),
-            ("MG", "auth:mg-public:", 10),
+            ("MG", "auth:mg-public:", 12),
             ("MV", "auth:mv-public:", 11),
             ("AU", "auth:au-ga2012:", 16),
             ("AU", "auth:au-public:", 11),

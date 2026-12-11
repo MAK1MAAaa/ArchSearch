@@ -2077,6 +2077,46 @@ EMIRATES_KUWAIT_TAJIKISTAN_HISTORICAL_SITES = NamedPlaceCohort(
     "6276ab3284e8a187c87b03d34df016c9a3a885dd1e04da2da0fa38e1f0b5166a",
 )
 
+CHINA_SICHUAN_ZHEJIANG_JIANGXI_REGISTERED_HERITAGE = NamedPlaceCohort(
+    "china-sichuan-zhejiang-jiangxi-registered-heritage-v1",
+    "global-v26",
+    "china_sichuan_zhejiang_jiangxi_registered_heritage",
+    "efd8ff893278078b2fa404d2c5ec37cc9f1410c2bf31c70cf33be5b69427bffa",
+    "c24afda6eefbbb0c550457f705541dbb426de7c68c7de0bb8d265c75c71b1e8b",
+)
+
+ISLANDS_BALKANS_AND_OTHER_LOW_COVERAGE_HERITAGE = NamedPlaceCohort(
+    "islands-balkans-and-other-low-coverage-heritage-v1",
+    "global-v26",
+    "islands_balkans_and_other_low_coverage_heritage",
+    "c91453a261a889301651bb843144be3fbdfffcc6f2a88fbfb94def4bbbe1d789",
+    "4896b5a034d567091697e8ea8e56d00063a781194f94fdc9797203d0e7914572",
+)
+
+TOGO_UGANDA_LESOTHO_TAJIKISTAN_HISTORICAL_SITES = NamedPlaceCohort(
+    "togo-uganda-lesotho-tajikistan-historical-sites-v1",
+    "global-v26",
+    "togo_uganda_lesotho_tajikistan_historical_sites",
+    "92d9942905348ebb54ba8caf83a5fa9d9d362fdb7d34f3692ae40e2d47866a6e",
+    "032cf0ec2807bbdd16f6632a93b1ac795dbaf2e69649fa2cfcccd4d2a819f39a",
+)
+
+WEST_AFRICA_AND_MADAGASCAR_HISTORICAL_SITES = NamedPlaceCohort(
+    "west-africa-and-madagascar-historical-sites-v1",
+    "global-v26",
+    "west_africa_and_madagascar_historical_sites",
+    "aaf84d0c55adece25b59665ddc74e45633190f6fd2134ac14bc7e32fdd98c0b9",
+    "09f058640a8faaefffd928953f6f9798c632d1d2495a34861bd45944d142ed83",
+)
+
+TAIWAN_REGISTERED_PUBLIC_HERITAGE_EXTENSION = NamedPlaceCohort(
+    "taiwan-registered-public-heritage-extension-v1",
+    "global-v26",
+    "taiwan_registered_public_heritage_extension",
+    "6db27d3d026df8553fc7d369330f3e3ad31dbb16aa2e5f44017943a1f3cf3d6b",
+    "9e5910f296d0c0cb454bbb55b7f9cff57ece7e7c1caced35c93afae4a23456f5",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -2296,6 +2336,11 @@ POINT_COHORTS = (
     AMERICAS_AND_EUROPE_LOW_COVERAGE_HERITAGE,
     MOZAMBIQUE_SIERRA_LEONE_GHANA_HISTORICAL_SITES,
     EMIRATES_KUWAIT_TAJIKISTAN_HISTORICAL_SITES,
+    CHINA_SICHUAN_ZHEJIANG_JIANGXI_REGISTERED_HERITAGE,
+    ISLANDS_BALKANS_AND_OTHER_LOW_COVERAGE_HERITAGE,
+    TOGO_UGANDA_LESOTHO_TAJIKISTAN_HISTORICAL_SITES,
+    WEST_AFRICA_AND_MADAGASCAR_HISTORICAL_SITES,
+    TAIWAN_REGISTERED_PUBLIC_HERITAGE_EXTENSION,
 )
 
 
