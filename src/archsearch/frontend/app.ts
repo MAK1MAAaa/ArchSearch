@@ -158,6 +158,9 @@
     statusDot: byId("status-dot", HTMLSpanElement), settingsStatusDot: byId("settings-status-dot", HTMLSpanElement),
     runtimeLabel: byId("runtime-label", HTMLSpanElement),
     workspace: byId("workspace", HTMLElement),
+    mapComparison: byId("map-comparison", HTMLDivElement),
+    searchMotion: byId("search-motion", HTMLDivElement),
+    searchPhrases: byId("search-phrases", HTMLDivElement),
     resultsPanel: byId("results-panel", HTMLDivElement), resultCount: byId("result-count", HTMLSpanElement),
     resultSummary: byId("result-summary", HTMLParagraphElement), activeMode: byId("active-mode", HTMLSpanElement),
     resultContext: byId("result-context", HTMLDListElement),
@@ -713,6 +716,7 @@
   function revealWorkspace(restoreCameras = true): void {
     if (!ui.workspace.hidden) return;
     ui.workspace.hidden = false;
+    positionSearchMotion();
     document.body.classList.remove("workbench-idle");
     ui.examplesMenu.open = false;
     document.querySelectorAll<HTMLElement>("[data-workbench-skip]").forEach((link) => { link.hidden = false; });
@@ -853,7 +857,7 @@
     updateComparisonSelection(site, true);
     const marker = state.markers.get(site.id) ?? state.selectionMarker;
     marker?.openTooltip();
-    byId("map-comparison", HTMLDivElement).scrollIntoView({ block: "start", behavior: "instant" });
+    ui.mapComparison.scrollIntoView({ block: "start", behavior: "instant" });
     marker?.getElement()?.focus({ preventScroll: true });
     announce(`已在地图定位 ${displayTitle(site)}。可按 Enter 或空格重新打开详情。`);
   }
@@ -1183,8 +1187,53 @@
     saveViewLink();
   }
 
-  function setLoading(value: boolean, reason?: "cancelled"): void {
+  let phraseTimer: number | undefined;
+  let motionStarted = 0;
+
+  function positionSearchMotion(): void {
+    if (ui.workspace.hidden) return;
+    const sidebarOverMaps = window.matchMedia("(max-width: 900px)").matches
+      && !ArchSearchWorkspace.isSidebarCollapsed();
+    const host = sidebarOverMaps ? ui.workspace : ui.mapComparison;
+    if (ui.searchMotion.parentElement !== host) host.append(ui.searchMotion);
+  }
+
+  function updateSearchMotion(request: SearchRequest | null, completed: boolean): void {
+    window.clearTimeout(phraseTimer);
+    const motion = ui.searchMotion;
+    const phrases = ui.searchPhrases;
+    const reduced = prefersReducedMotion();
+    const clear = (): void => {
+      motion.hidden = true;
+      motion.classList.remove("is-echo");
+      phrases.replaceChildren();
+    };
+    // Quick searches can finish before the first paint. Echo the query over the
+    // live maps briefly without holding back the response or capturing clicks.
+    if (!reduced && completed && !motion.hidden && performance.now() - motionStarted < 400) {
+      motion.classList.add("is-echo");
+      phraseTimer = window.setTimeout(clear, 850);
+      return;
+    }
+    clear();
+    if (!request || reduced) return;
+    const words = ArchSearchResearch.searchPhrases(request.query);
+    if (!words.length) return;
+    motionStarted = performance.now();
+    motion.hidden = false;
+    let index = 0;
+    const advance = (): void => {
+      if (phrases.childElementCount === 2) phrases.firstElementChild?.remove();
+      phrases.append(element("span", null, words[index]));
+      index = (index + 1) % words.length;
+      if (words.length > 1) phraseTimer = window.setTimeout(advance, 1900);
+    };
+    advance();
+  }
+
+  function setLoading(value: boolean, reason?: "cancelled" | "completed"): void {
     const focusWasInProgress = !value && ui.searchProgress.contains(document.activeElement);
+    updateSearchMotion(value ? state.activeSearch : null, reason === "completed");
     state.searching = value;
     ui.resultsPanel.setAttribute("aria-busy", String(value));
     ui.form.classList.toggle("is-searching", value);
@@ -1266,6 +1315,7 @@
       focusWithinView(ui.progressLabel);
     }
     announce(ui.progressLabel.textContent ?? "");
+    let completed = false;
     try {
       const data = await api<SearchResponse>("/api/search", {
         method: "POST", signal: controller.signal,
@@ -1280,6 +1330,7 @@
       renderResults(data, { type: request.type, limit: request.limit, country: request.country, region: request.region,
         ...(request.subdivision ? { subdivision: request.subdivision } : {}),
         ...(request.enhance ? { enhance: true, llm_revision: request.llm_revision } : {}) });
+      completed = true;
     } catch (error) {
       if (isAbortError(error) || sequence !== state.searchSequence) return;
       state.failedSearch = { ...request };
@@ -1294,7 +1345,7 @@
       if (sequence === state.searchSequence) {
         state.searchController = null;
         state.activeSearch = null;
-        setLoading(false);
+        setLoading(false, completed ? "completed" : undefined);
       }
     }
   }
@@ -1932,7 +1983,7 @@
       choosePhase(known);
       presentSelection(known, result?.matched_fields ?? [], true, moveMap);
       if (!showDetail && moveMap && !restoring) {
-        if (window.matchMedia("(max-width: 780px)").matches) byId("map-comparison", HTMLDivElement).scrollIntoView({ block: "start", behavior: "instant" });
+        if (window.matchMedia("(max-width: 780px)").matches) ui.mapComparison.scrollIntoView({ block: "start", behavior: "instant" });
         (state.markers.get(id) ?? state.selectionMarker)?.getElement()?.focus({ preventScroll: true });
       }
     } else {
@@ -2034,6 +2085,7 @@
     ui.detailPanel.hidden = true;
   });
   window.addEventListener("archsearch:workspacechange", () => {
+    positionSearchMotion();
     mapComparison?.invalidateSizes();
   });
 

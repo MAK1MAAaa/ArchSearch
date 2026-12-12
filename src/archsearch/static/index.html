@@ -8,22 +8,39 @@
     <title>考古图志 · 全球历史遗址资料检索</title>
     <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
-    <link rel="stylesheet" href="/static/styles.css?v=20261210-11">
+    <link rel="stylesheet" href="/static/styles.css?v=20261212-3">
     <link rel="stylesheet" href="/static/site-header.css?v=20261212-2">
     <script defer src="/static/vendor/leaflet/leaflet.js"></script>
-    <script defer src="/static/research.js?v=20261207-1"></script>
+    <script defer src="/static/research.js?v=20261212-3"></script>
     <script defer src="/static/map-view.js?v=20261125-11"></script>
     <script defer src="/static/history.js?v=20261207-4"></script>
     <script defer src="/static/registered-areas.js?v=20261125-11"></script>
     <script defer src="/static/llm.js?v=20261210-8"></script>
     <script defer src="/static/comparison.js?v=20261210-6"></script>
     <script defer src="/static/workspace.js?v=20261210-5"></script>
-    <script defer src="/static/app.js?v=20261210-9"></script>
+    <script defer src="/static/app.js?v=20261212-3"></script>
   </head>
   <body class="research-workbench workbench-idle"><nav class="skip-navigation" aria-label="快捷导航"><a class="skip-link" href="#query">跳到检索</a><a class="skip-link" href="#workspace-toggle-sidebar" data-workbench-skip hidden>跳到资料面板</a><a class="skip-link" href="#map" data-workbench-skip hidden>跳到地图</a></nav>
     <!-- site:header -->
     <div class="page-shell"><main><section class="search-section" aria-labelledby="search-title">
-          <h1 id="search-title">寻找一处遗址</h1>
+          <div class="search-intro">
+            <h1 id="search-title"><span>寻找</span><span>一处</span><span>遗址</span></h1>
+            <div id="search-motion" class="search-motion" aria-hidden="true" hidden>
+              <svg class="search-compass" viewBox="0 0 248 64" fill="none" stroke="currentColor">
+                <path d="M2 32h82m80 0h82M78 29v6m92-6v6M124 1v5m0 52v5" opacity=".45"/>
+                <circle cx="124" cy="32" r="24" opacity=".36" stroke-dasharray="1 3.189"/>
+                <circle cx="124" cy="32" r="18" opacity=".4"/>
+                <g class="compass-orbit">
+                  <path d="M95 32a29 29 0 0 1 29-29m29 29a29 29 0 0 1-29 29" opacity=".72"/>
+                  <circle cx="95" cy="32" r="2" fill="currentColor"/>
+                  <circle cx="153" cy="32" r="2" fill="currentColor"/>
+                </g>
+                <path d="m124 11 4 17 12 4-12 4-4 17-4-17-12-4 12-4Z"/>
+                <path d="M124 11v21l-4-4Zm0 42V32l4 4ZM108 32h16l-4 4Zm32 0h-16l4-4Z" fill="currentColor"/>
+              </svg>
+              <div id="search-phrases" class="search-phrases" dir="auto"></div>
+            </div>
+          </div>
           <form id="search-form" autocomplete="off">
             <label class="visually-hidden" for="query">描述你的研究问题</label>
             <div class="search-input-row">

@@ -353,8 +353,12 @@ select {
   backdrop-filter: none;
 }
 
-.workbench-idle #search-title {
+.workbench-idle .search-intro {
+  position: relative;
   margin-bottom: clamp(1.25rem, 3.6vw, 2.25rem);
+}
+
+.workbench-idle #search-title {
   color: var(--ink-primary);
   font: 700 clamp(2.5rem, 6vw, 5rem)/1.14 var(--font-serif);
   letter-spacing: -.045em;
@@ -412,6 +416,31 @@ select {
   order: 4;
 }
 
+.workbench-idle .is-searching .search-progress {
+  justify-content: center;
+  padding: 0;
+  border: none;
+  background: none;
+}
+
+.workbench-idle .is-searching .search-progress-label {
+  flex: 0 1 auto;
+  color: var(--ink-secondary);
+}
+
+.workbench-idle .is-searching #cancel-search {
+  border-color: var(--border-default);
+  border-radius: var(--radius-pill);
+  color: var(--accent-deep);
+}
+
+@media (min-height: 570px) {
+  .workbench-idle .is-searching .search-progress {
+    position: absolute;
+    inset: calc(100% + 1rem) 0 auto;
+  }
+}
+
 .workbench-idle .workspace-examples {
   width: 100%;
 }
@@ -434,6 +463,169 @@ select {
 
 .workbench-idle .example-queries {
   justify-content: center;
+}
+
+/* The masthead stays fixed while the title, input and examples come into focus. */
+@media (prefers-reduced-motion: no-preference) {
+  .workbench-idle .search-section {
+    --enter-ease: cubic-bezier(.18, .76, .24, 1);
+  }
+
+  .workbench-idle #search-title {
+    transition: filter .32s ease, opacity .3s ease, transform .32s var(--enter-ease);
+  }
+
+  .workbench-idle #search-title span {
+    display: inline-block;
+    animation: workbench-rise .68s var(--enter-ease) backwards;
+  }
+
+  .workbench-idle #search-title span:nth-child(2) { animation-delay: 75ms; }
+  .workbench-idle #search-title span:nth-child(3) { animation-delay: 150ms; }
+
+  .workbench-idle .search-input-row,
+  .workbench-idle .primary-button,
+  .workbench-idle .example-queries > * {
+    animation: workbench-rise .58s var(--enter-ease) .18s backwards;
+  }
+
+  .workbench-idle .primary-button { animation-delay: .24s; }
+  .workbench-idle .example-queries > * { animation-delay: .32s; }
+  .workbench-idle .example-queries > :nth-child(n+5) { animation-delay: .39s; }
+  .workbench-idle .example-queries > :nth-child(n+9) { animation-delay: .46s; }
+
+  .workbench-idle #search-form :focus-within {
+    animation-delay: -1s;
+  }
+
+  .search-intro:has(.search-motion:not([hidden])) #search-title {
+    opacity: .12;
+    filter: blur(14px);
+    transform: scale(.94);
+  }
+}
+
+@keyframes workbench-rise {
+  from { opacity: 0; transform: translateY(18px); filter: blur(9px); }
+  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+
+/* A decorative layer only. The request status and cancel control stay in the form. */
+.search-motion {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  justify-items: center;
+  align-content: center;
+  gap: 10px;
+  pointer-events: none;
+  user-select: none;
+  isolation: isolate;
+  animation: motion-in .32s ease-out both;
+}
+
+.search-intro .search-motion {
+  bottom: 0;
+  top: auto;
+}
+
+.search-compass {
+  width: clamp(10rem, 26vw, 14.5rem);
+  color: var(--accent);
+}
+
+.compass-orbit {
+  transform-origin: 50% 50%;
+  animation: compass-orbit 5s linear infinite;
+}
+
+.search-phrases {
+  display: grid;
+  width: 100%;
+  min-width: 0;
+  color: var(--ink-primary);
+  font: 700 clamp(1.65rem, 3.25vw, 2.85rem)/1.32 var(--font-serif);
+  text-align: center;
+}
+
+.search-phrases > span {
+  grid-area: 1 / 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  animation: phrase-surface .58s cubic-bezier(.2,.78,.25,1) backwards;
+}
+
+.search-phrases > span:not(:last-child) {
+  animation: phrase-lift .4s ease-in forwards;
+}
+
+:is(.workspace, .comparison-columns) > .search-motion {
+  background: rgba(253, 251, 247, .85);
+  backdrop-filter: blur(12px);
+  mask-image: radial-gradient(ellipse at center, #000 38%, transparent 74%);
+}
+
+.comparison-columns > .search-motion {
+  grid-area: 2 / 1 / 3 / -1;
+}
+
+.workspace > .search-motion {
+  inset: 56px 0 auto;
+  z-index: 1051;
+  height: min(48dvh, 360px);
+}
+
+.workspace .search-phrases {
+  width: min(72%, 38rem);
+  font-size: clamp(1.4rem, 2.4vw, 2.2rem);
+}
+
+.search-motion.is-echo {
+  animation: search-echo .82s ease both;
+}
+
+@keyframes motion-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes compass-orbit {
+  to { transform: rotate(1turn); }
+}
+
+@keyframes phrase-surface {
+  from { opacity: 0; filter: blur(10px); transform: translateY(.52em) scale(.96); }
+  to { opacity: 1; filter: blur(0); transform: translateY(0) scale(1); }
+}
+
+@keyframes phrase-lift {
+  to { opacity: 0; filter: blur(8px); transform: translateY(-.65em) scale(.98); }
+}
+
+@keyframes search-echo {
+  0% { opacity: 0; }
+  24%, 58% { opacity: 1; }
+  100% { opacity: 0; transform: translateY(-12px); }
+}
+
+@media (max-width: 620px) {
+  .comparison-columns > .search-motion {
+    inset: 44px 0 auto;
+    height: 360px;
+  }
+
+  .workbench-idle .search-input-row {
+    flex-basis: 160px;
+  }
+
+  .workbench-idle .search-phrases {
+    width: 94%;
+    font-size: clamp(1.35rem, 6vw, 1.65rem);
+  }
 }
 
 .search-section {
@@ -1636,6 +1828,7 @@ select {
 
 /* Dual Map Columns */
 .comparison-columns {
+  position: relative;
   flex: 1;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -4417,6 +4610,10 @@ select {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .search-motion {
+    display: none;
+  }
+
   html {
     scroll-behavior: auto;
   }
