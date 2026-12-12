@@ -3021,6 +3021,94 @@ ARGENTINA_BUENOS_AIRES_PROTECTED_HISTORICAL_SITES = NamedPlaceCohort(
     "4be35922278fbe9f67df3c3b78cdaa1eedbfbdc2144cfaa6bdc32b1e53e827ff",
 )
 
+SHAANXI_XIAN_HISTORIC_PLACES = NamedPlaceCohort(
+    "shaanxi-xian-historic-places-v1",
+    "global-v27",
+    "shaanxi_xian_historic_places",
+    "634dbd6bd92b4cd64b98d3b3ec5ff56889192e70209ee0a1d21669b2d3d1741e",
+    "e0c022ed0f40dd3bfb5f809858c7450140b80627c0c12b3e7c1a0e5888e2fedd",
+)
+
+SHAANXI_REGIONAL_HISTORIC_PLACES = NamedPlaceCohort(
+    "shaanxi-regional-historic-places-v1",
+    "global-v27",
+    "shaanxi_regional_historic_places",
+    "7f9e89994278bab8952030f9cae43619b168d3c29edeb54e89d5bb116e53cfbb",
+    "ab4dc5ab1c970542056a6eac187f1bd4d69f43a319102d9185faec98af1fd213",
+)
+
+WESTERN_CHINA_HISTORIC_BUILDINGS = NamedPlaceCohort(
+    "western-china-historic-buildings-v1",
+    "global-v27",
+    "western_china_historic_buildings",
+    "947431cf7f4bccd8848467b610ce0092463180f4c5abb50854b2c21502b6d752",
+    "69882271521af4db35ea3267b9e8b17baf5c0881fbf3946fb772a65461119ef4",
+)
+
+ICELAND_TURF_BUILDINGS = NamedPlaceCohort(
+    "iceland-turf-buildings-v1",
+    "global-v27",
+    "iceland_turf_buildings",
+    "bf481026070ac550c5950d9d6b9e53dd5e2a42ee32fbf1f9ebaee3324b7246f9",
+    "a953d9bce0500a490d7a126f3d4307fa0d38247390eb3a62ce2048cd3340867a",
+)
+
+CROATIA_PULA_OLD_TOWN = NamedPlaceCohort(
+    "croatia-pula-old-town-v1",
+    "global-v27",
+    "croatia_pula_old_town",
+    "1d7146fc2655eb16095782e23b616d92f8bb660ed3a3d2906cf782fcf27f8bb6",
+    "2d781af963d3390b8374be85b7ca8acadf0ff3fd2ad355d2f4d80cdcbe315327",
+)
+
+NEPAL_MALDIVES_HISTORIC_PLACES = NamedPlaceCohort(
+    "nepal-maldives-historic-places-v1",
+    "global-v27",
+    "nepal_maldives_historic_places",
+    "9824d7c1eb8f6b1932628aab86c560dfdd5e5121525e738a880b6261f090f9d6",
+    "b2c15351d22acb044391d0c51a1337104fd0c7fbc38d7d97c0684b7e0cd1eb80",
+)
+
+INDIAN_OCEAN_WORKING_LANDSCAPES = NamedPlaceCohort(
+    "indian-ocean-working-landscapes-v1",
+    "global-v27",
+    "indian_ocean_working_landscapes",
+    "64d63891ac5aaf3ca81cef73fd506a62fc0dc3042f9d349a46c5730f6db4c732",
+    "e76307d37fe46ebeef7647b26c807ff25267eb0e8c4b92eda3d2233f8ec81818",
+)
+
+AFRICA_ASIA_MONUMENTS_AND_SITES = NamedPlaceCohort(
+    "africa-asia-monuments-and-sites-v1",
+    "global-v27",
+    "africa_asia_monuments_and_sites",
+    "054fd2462e756c2f500422b46e4a8172e22ba07b1c086db65dfb84a9038a1e68",
+    "7b46d054ee045645aa2341d0f376399757dcbbe62d435526c8cd90aa37e57704",
+)
+
+PACIFIC_CARIBBEAN_AMERICAN_LANDMARKS = NamedPlaceCohort(
+    "pacific-caribbean-american-landmarks-v1",
+    "global-v27",
+    "pacific_caribbean_american_landmarks",
+    "4b42272f3a87f61e13105e367e16bbb0e6d298a41368710afb92f309796c8750",
+    "70afa0bec12c1ca469581f813eadf87db086799a12ec157780a9f7eb58b069ea",
+)
+
+POLAR_SURVEY_AND_URBAN_MEMORIALS = NamedPlaceCohort(
+    "polar-survey-and-urban-memorials-v1",
+    "global-v27",
+    "polar_survey_and_urban_memorials",
+    "53f38266c19ba3ef62fa0d2d08e23bf9b8972d48287eb37fa0a0b3d234fd2ad9",
+    "e935583d535eb442659778363a303811b96a601f58bcd6363fde5def7dde3c11",
+)
+
+TOKELAU_COMMUNITY_HISTORY = NamedPlaceCohort(
+    "tokelau-community-history-v1",
+    "global-v27",
+    "tokelau_community_history",
+    "9cfe58a67808a72d1996fbe195a5a304f573a1d3621925affa1adabfef820eb1",
+    "925889454c5821f827884b3168f042e929365b31c16dd8494a65cbac3a724bb2",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -3358,6 +3446,17 @@ POINT_COHORTS = (
     MALAYSIA_PUBLIC_FORTS_ARCHAEOLOGICAL_PARKS,
     ALBANIA_FINIQ_HADRIANOPOLIS_ARCHAEOLOGICAL_SITES,
     ARGENTINA_BUENOS_AIRES_PROTECTED_HISTORICAL_SITES,
+    SHAANXI_XIAN_HISTORIC_PLACES,
+    SHAANXI_REGIONAL_HISTORIC_PLACES,
+    WESTERN_CHINA_HISTORIC_BUILDINGS,
+    ICELAND_TURF_BUILDINGS,
+    CROATIA_PULA_OLD_TOWN,
+    NEPAL_MALDIVES_HISTORIC_PLACES,
+    INDIAN_OCEAN_WORKING_LANDSCAPES,
+    AFRICA_ASIA_MONUMENTS_AND_SITES,
+    PACIFIC_CARIBBEAN_AMERICAN_LANDMARKS,
+    POLAR_SURVEY_AND_URBAN_MEMORIALS,
+    TOKELAU_COMMUNITY_HISTORY,
 )
 
 

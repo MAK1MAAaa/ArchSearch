@@ -1,0 +1,3062 @@
+{
+  "base_count": 8849,
+  "base_ids_sha256": "34a45dd08aaff786eaa382cbc0f9958da64050d52a475b7fa696d73e0fff949e",
+  "base_sites_sha256": "804f006ac572be93ec64c9d9018cf3359599c5fb4c41c027fe334087b267ac50",
+  "cohort_version": "africa-asia-monuments-and-sites-v1",
+  "corpus_version": "global-v27",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Named museum node inside the mapped house footprint. The point represents this house alone, distinct from Honmè Palace and the Adandé museum.",
+        "point": [
+          2.620295,
+          6.4707256
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/8583411948/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核读索邦出版社著作第6段所述私人住宅，区别于翁梅王宫及阿当德博物馆。博物馆节点8583411948与Q106834446固定修订的P625相差不足1米。重算原件SHA-256，以完整节点核对OSM 423625438 v1的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Named museum node inside the mapped house footprint. The point represents this house alone, distinct from Honmè Palace and the Adandé museum.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Éditions de la Sorbonne, Alain Richard and Céline Lebret",
+          "Wikidata contributors",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A study of Porto-Novo’s architectural heritage identifies the Da Silva museum as a private Afro-Brazilian house that opened to visitors.",
+        "description_zh": "波多诺伏的建筑遗产研究记载，达席尔瓦博物馆设在一座非裔巴西风格的私人宅邸内，曾向公众开放。",
+        "details": "波多诺伏的建筑遗产研究记载，达席尔瓦博物馆设在一座非裔巴西风格的私人宅邸内，曾向公众开放。",
+        "geography": {
+          "authority_id": "supplement:auth:bj-public:porto-novo-da-silva-museum-house",
+          "countries": [
+            "BJ"
+          ],
+          "note": "Named museum node inside the mapped house footprint. The point represents this house alone, distinct from Honmè Palace and the Adandé museum.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes the Da Silva museum as a privately owned Afro-Brazilian house in Porto-Novo, distinct from the other museums enumerated.",
+            "id": "auth:bj-public:porto-novo-da-silva-museum-house:source-1",
+            "license": null,
+            "publisher": "Éditions de la Sorbonne, Alain Richard and Céline Lebret",
+            "revision": "Porto-Novo : patrimoine et développement, pp. 291–299, paragraph 6. Original SHA-256 994ff4003389a4d5b21a65ae2ba54593aa42be8b085fd44279b8f8171efff1db.",
+            "title": "Maison du patrimoine et du tourisme de Porto-Novo : propositions pour un projet bénino-franco-allemand",
+            "uri": "https://books.openedition.org/psorbonne/137305"
+          }
+        },
+        "id": "auth:bj-public:porto-novo-da-silva-museum-house",
+        "location_precision": null,
+        "names": [
+          "波多诺伏达席尔瓦博物馆",
+          "Musée Da-Silva",
+          "Musée da Silva, Porto-Novo"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          2.620295,
+          6.4707256
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes the Da Silva museum as a privately owned Afro-Brazilian house in Porto-Novo, distinct from the other museums enumerated.",
+            "id": "auth:bj-public:porto-novo-da-silva-museum-house:source-1",
+            "license": null,
+            "publisher": "Éditions de la Sorbonne, Alain Richard and Céline Lebret",
+            "revision": "Porto-Novo : patrimoine et développement, pp. 291–299, paragraph 6. Original SHA-256 994ff4003389a4d5b21a65ae2ba54593aa42be8b085fd44279b8f8171efff1db.",
+            "title": "Maison du patrimoine et du tourisme de Porto-Novo : propositions pour un projet bénino-franco-allemand",
+            "uri": "https://books.openedition.org/psorbonne/137305"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The P625 statement at 2.62030 E, 6.47073 N agrees with the museum node to within one metre.",
+            "id": "auth:bj-public:porto-novo-da-silva-museum-house:source-2",
+            "license": "CC0 1.0",
+            "publisher": "Wikidata contributors",
+            "revision": "Wikidata revision 2312756078, P625. Original SHA-256 2795ff6e7d2125ed03e10f1eaa07c56e9b9277d5c85a35836c359888d78a0c12.",
+            "title": "Musée Da-Silva (Q106834446)",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q106834446.json?revision=2312756078"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at 2.620295, 6.4707256 (longitude, latitude).",
+            "id": "auth:bj-public:porto-novo-da-silva-museum-house:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 8583411948 v2, 2021-05-14. Original SHA-256 fe474778c44e5a0ff3c095626af4f7f0a48c0f524ca1d42ac323220115b77969.",
+            "title": "Musée Da-Silva · OpenStreetMap node 8583411948 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/8583411948/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides a containing polygon to cross-check the separately named landmark node.",
+            "id": "auth:bj-public:porto-novo-da-silva-museum-house:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 423625438 v1, 2016-06-08. Original SHA-256 8cfcfa8dbb6d04397e4ad80932cba60e6f5ca41b8ee641b502269049e43f3eb6.",
+            "title": "Surrounding building · OpenStreetMap way 423625438 v1",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/423625438/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:bj-public:porto-novo-da-silva-museum-house:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 423625438 v1, including constituent node versions. Original SHA-256 38fc09ea091474ab90a19c699e087117b030e4f850a43437c9e9f07c6dfd22ee.",
+            "title": "Surrounding building · OpenStreetMap way 423625438 v1 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/423625438/full.json"
+          }
+        ],
+        "source_uri": "https://books.openedition.org/psorbonne/137305",
+        "title": "Da Silva Museum House, Porto-Novo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bj-adande-opened.html",
+          "sha256": "994ff4003389a4d5b21a65ae2ba54593aa42be8b085fd44279b8f8171efff1db",
+          "uri": "https://books.openedition.org/psorbonne/137305"
+        },
+        {
+          "filename": "bj-silva-wd-pin.json",
+          "sha256": "2795ff6e7d2125ed03e10f1eaa07c56e9b9277d5c85a35836c359888d78a0c12",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q106834446.json?revision=2312756078"
+        },
+        {
+          "filename": "bj-silva-v2.json",
+          "sha256": "fe474778c44e5a0ff3c095626af4f7f0a48c0f524ca1d42ac323220115b77969",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/8583411948/2.json"
+        },
+        {
+          "filename": "bj-building-v1.json",
+          "sha256": "8cfcfa8dbb6d04397e4ad80932cba60e6f5ca41b8ee641b502269049e43f3eb6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/423625438/1.json"
+        },
+        {
+          "filename": "bj-building-full.json",
+          "sha256": "38fc09ea091474ab90a19c699e087117b030e4f850a43437c9e9f07c6dfd22ee",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/423625438/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior representative of the named Baraka mission church. The nearby school and wider mission lands are outside this record.",
+        "point": [
+          9.4579058,
+          0.375262
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1126610069/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "加蓬通讯社对巴拉卡传教站老教堂及1842年传教士抵达的记述，与内政部公布的教会地点相符。只取教堂，未计入学校。重算原件SHA-256，以完整节点核对OSM 1126610069 v4的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Interior representative of the named Baraka mission church. The nearby school and wider mission lands are outside this record.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Agence Gabonaise de Presse",
+          "Ministère de l’Intérieur, Gabon",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The old Protestant church marks the Baraka mission in Libreville. The mission traces its history to the arrival of American missionaries on the Komo in 1842.",
+        "description_zh": "这座老教堂位于利伯维尔的巴拉卡传教站。传教站的历史可追溯至1842年美国传教士抵达科莫河畔。",
+        "details": "这座老教堂位于利伯维尔的巴拉卡传教站。传教站的历史可追溯至1842年美国传教士抵达科莫河畔。",
+        "geography": {
+          "authority_id": "supplement:auth:ga-public:libreville-baraka-mission-church",
+          "countries": [
+            "GA"
+          ],
+          "note": "Interior representative of the named Baraka mission church. The nearby school and wider mission lands are outside this record.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the old Protestant church at Libreville’s Baraka mission and recounts the arrival of American missionaries in 1842.",
+            "id": "auth:ga-public:libreville-baraka-mission-church:source-1",
+            "license": null,
+            "publisher": "Agence Gabonaise de Presse",
+            "revision": "Société & Culture, 3 February 2021. Original SHA-256 078407e36e4b4a2ea51803e8e3e9aab70e652566a6524fc2952674a3a4c30f69.",
+            "title": "Coopération : Philippe Autié en visite à la Mission Baraka",
+            "uri": "https://agpgabon.ga/cooperation-philippe-autie-en-visite-a-la-mission-baraka/"
+          }
+        },
+        "id": "auth:ga-public:libreville-baraka-mission-church",
+        "location_precision": null,
+        "names": [
+          "利伯维尔巴拉卡传教站新教教堂",
+          "Mission évangélique de Baraka",
+          "Temple protestant de Baraka"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.4579058,
+          0.375262
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the old Protestant church at Libreville’s Baraka mission and recounts the arrival of American missionaries in 1842.",
+            "id": "auth:ga-public:libreville-baraka-mission-church:source-1",
+            "license": null,
+            "publisher": "Agence Gabonaise de Presse",
+            "revision": "Société & Culture, 3 February 2021. Original SHA-256 078407e36e4b4a2ea51803e8e3e9aab70e652566a6524fc2952674a3a4c30f69.",
+            "title": "Coopération : Philippe Autié en visite à la Mission Baraka",
+            "uri": "https://agpgabon.ga/cooperation-philippe-autie-en-visite-a-la-mission-baraka/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Names Baraka Mission as the site of a visit to the Evangelical Church of Gabon.",
+            "id": "auth:ga-public:libreville-baraka-mission-church:source-2",
+            "license": null,
+            "publisher": "Ministère de l’Intérieur, Gabon",
+            "revision": "Ministry notice for 12 November 2015. Original SHA-256 d023426512c9d8e74a82639f50dbc2002137bfce4162b4b9813dd4c557e5ae18.",
+            "title": "Le Ministre Pacôme Moubelet-Boubeya à l’Eglise Evangélique du Gabon",
+            "uri": "https://interieur.gouv.ga/le-ministrepacome-moubelet-boubeya-a-leglise-evangelique-du-gabon/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 5 sides of its closed ring.",
+            "id": "auth:ga-public:libreville-baraka-mission-church:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1126610069 v4, 2025-08-01. Original SHA-256 bb3d03e10f275be5763ef627bbb38a82d76869dceb80c2dde148b56a9206afff.",
+            "title": "Mission évangélique de Baraka · OpenStreetMap way 1126610069 v4",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1126610069/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:ga-public:libreville-baraka-mission-church:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 1126610069 v4, including constituent node versions. Original SHA-256 feb73c4ea32e193183d8dc389612d39200fbdac9f9baa863370538c462e4f4b9.",
+            "title": "Mission évangélique de Baraka · OpenStreetMap way 1126610069 v4 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1126610069/full.json"
+          }
+        ],
+        "source_uri": "https://agpgabon.ga/cooperation-philippe-autie-en-visite-a-la-mission-baraka/",
+        "title": "Historic Protestant Church of Baraka Mission, Libreville",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ga-baraka-agp.html",
+          "sha256": "078407e36e4b4a2ea51803e8e3e9aab70e652566a6524fc2952674a3a4c30f69",
+          "uri": "https://agpgabon.ga/cooperation-philippe-autie-en-visite-a-la-mission-baraka/"
+        },
+        {
+          "filename": "ga-baraka-minister.html",
+          "sha256": "d023426512c9d8e74a82639f50dbc2002137bfce4162b4b9813dd4c557e5ae18",
+          "uri": "https://interieur.gouv.ga/le-ministrepacome-moubelet-boubeya-a-leglise-evangelique-du-gabon/"
+        },
+        {
+          "filename": "ga-baraka-v4.json",
+          "sha256": "bb3d03e10f275be5763ef627bbb38a82d76869dceb80c2dde148b56a9206afff",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1126610069/4.json"
+        },
+        {
+          "filename": "ga-baraka-full.json",
+          "sha256": "feb73c4ea32e193183d8dc389612d39200fbdac9f9baa863370538c462e4f4b9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1126610069/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior representative of the university grounds on Capitol Hill in central Monrovia, separate from Fendall and from the College of West Africa.",
+        "point": [
+          -10.7943491,
+          6.3001015
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/94957275/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "校方历史回顾、庆典公告和图书馆目录相互印证国会山校区。核对蒙罗维亚校区具名轮廓，与芬德尔校区分开。重算原件SHA-256，以完整节点核对OSM 94957275 v9的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Interior representative of the university grounds on Capitol Hill in central Monrovia, separate from Fendall and from the College of West Africa.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "University of Liberia",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The University of Liberia was using its Capitol Hill campus in Monrovia by the 1960s. The university locates its main library here and documents later expansion at Fendall.",
+        "description_zh": "利比里亚大学在20世纪60年代已使用蒙罗维亚的国会山校区。校方资料将总图书馆列在这里，并记载了后来向芬德尔扩建的经过。",
+        "details": "利比里亚大学在20世纪60年代已使用蒙罗维亚的国会山校区。校方资料将总图书馆列在这里，并记载了后来向芬德尔扩建的经过。",
+        "geography": {
+          "authority_id": "supplement:auth:lr-public:monrovia-university-of-liberia-capitol-hill",
+          "countries": [
+            "LR"
+          ],
+          "note": "Interior representative of the university grounds on Capitol Hill in central Monrovia, separate from Fendall and from the College of West Africa.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Recalls the Capitol Hill campus in use in the 1960s and the subsequent need for land at Fendall.",
+            "id": "auth:lr-public:monrovia-university-of-liberia-capitol-hill:source-1",
+            "license": null,
+            "publisher": "University of Liberia",
+            "revision": "University of Liberia, 14 October 2020. Original SHA-256 5afaa30a099b6085edce8fea8a3cf12ac73dbb470792fe5baefc0b71d820f5d8.",
+            "title": "UL Fendall Land Development Committee Historicizes Acquisition of Fendall Property",
+            "uri": "https://ul.edu.lr/new/ul-fendall-land-development-committee-historicizes-acquisition-of-fendall-property/"
+          }
+        },
+        "id": "auth:lr-public:monrovia-university-of-liberia-capitol-hill",
+        "location_precision": null,
+        "names": [
+          "蒙罗维亚利比里亚大学国会山老校区",
+          "University of Liberia, Capitol Hill Campus",
+          "UL Capitol Hill"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -10.7943491,
+          6.3001015
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Recalls the Capitol Hill campus in use in the 1960s and the subsequent need for land at Fendall.",
+            "id": "auth:lr-public:monrovia-university-of-liberia-capitol-hill:source-1",
+            "license": null,
+            "publisher": "University of Liberia",
+            "revision": "University of Liberia, 14 October 2020. Original SHA-256 5afaa30a099b6085edce8fea8a3cf12ac73dbb470792fe5baefc0b71d820f5d8.",
+            "title": "UL Fendall Land Development Committee Historicizes Acquisition of Fendall Property",
+            "uri": "https://ul.edu.lr/new/ul-fendall-land-development-committee-historicizes-acquisition-of-fendall-property/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Locates the university anniversary launch in the Nathaniel Casselle Building on the Capitol Hill campus.",
+            "id": "auth:lr-public:monrovia-university-of-liberia-capitol-hill:source-2",
+            "license": null,
+            "publisher": "University of Liberia",
+            "revision": "University of Liberia, 9 February 2026. Original SHA-256 f85bac988ddbe02aec079fa7c87d6274f516e37c20d75638580f0f7688808766.",
+            "title": "UL Announces 75th Anniversary",
+            "uri": "https://ul.edu.lr/new/ul-announces-75th-anniversary/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The university’s library directory places the main library on the Capitol Hill campus and distinguishes the Fendall facilities.",
+            "id": "auth:lr-public:monrovia-university-of-liberia-capitol-hill:source-3",
+            "license": null,
+            "publisher": "University of Liberia",
+            "revision": "Libraries, location and collections entries. Original SHA-256 c558b13d2849073475cda0290c10f29f007315ed693613364f609103470ba3f7.",
+            "title": "Libraries",
+            "uri": "https://ul.edu.lr/new/libraries/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 19 sides of its closed ring.",
+            "id": "auth:lr-public:monrovia-university-of-liberia-capitol-hill:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 94957275 v9, 2022-01-23. Original SHA-256 3bbd0b100f4a65c3da54e1c9e28e73e50a6ac71d4d4dfc844bd6a5bf289621c2.",
+            "title": "University of Liberia · OpenStreetMap way 94957275 v9",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/94957275/9.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:lr-public:monrovia-university-of-liberia-capitol-hill:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 94957275 v9, including constituent node versions. Original SHA-256 fff1f0039aadaa53848c7188f04d47c4ea363941bc9f63af3e3dfaade6b31e7c.",
+            "title": "University of Liberia · OpenStreetMap way 94957275 v9 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/94957275/full.json"
+          }
+        ],
+        "source_uri": "https://ul.edu.lr/new/ul-fendall-land-development-committee-historicizes-acquisition-of-fendall-property/",
+        "title": "University of Liberia Historic Capitol Hill Campus, Monrovia",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lr-fendall.html",
+          "sha256": "5afaa30a099b6085edce8fea8a3cf12ac73dbb470792fe5baefc0b71d820f5d8",
+          "uri": "https://ul.edu.lr/new/ul-fendall-land-development-committee-historicizes-acquisition-of-fendall-property/"
+        },
+        {
+          "filename": "lr-anniversary.html",
+          "sha256": "f85bac988ddbe02aec079fa7c87d6274f516e37c20d75638580f0f7688808766",
+          "uri": "https://ul.edu.lr/new/ul-announces-75th-anniversary/"
+        },
+        {
+          "filename": "lr-campus-lib.html",
+          "sha256": "c558b13d2849073475cda0290c10f29f007315ed693613364f609103470ba3f7",
+          "uri": "https://ul.edu.lr/new/libraries/"
+        },
+        {
+          "filename": "lr-uni-v9.json",
+          "sha256": "3bbd0b100f4a65c3da54e1c9e28e73e50a6ac71d4d4dfc844bd6a5bf289621c2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/94957275/9.json"
+        },
+        {
+          "filename": "lr-uni-full.json",
+          "sha256": "fff1f0039aadaa53848c7188f04d47c4ea363941bc9f63af3e3dfaade6b31e7c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/94957275/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The named St Saviour’s church on Linare Road represents the Hlotse mission. No claim is made that the mapped building is the original chapel.",
+        "point": [
+          28.0444273,
+          -28.871731
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/293124765/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "教区沿革与《Historic Buildings of Basutoland》PDF第14至15页相互印证1876年赫洛采传教站。采用利纳雷路具名圣公会教堂作代表点，未推定其为最初小礼拜堂。重算原件SHA-256，以完整节点核对OSM 293124765 v9的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "The named St Saviour’s church on Linare Road represents the Hlotse mission. No claim is made that the mapped building is the original chapel.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Anglican Diocese of Lesotho",
+          "James Walton, Morija Printing Works, archived by the University of Cape Town",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "John Widdicombe established the Anglican mission at Hlotse in 1876. The Diocese of Lesotho records St Saviour’s as one of its earliest missions.",
+        "description_zh": "约翰·威迪科姆于1876年在赫洛采创立了圣公会传教站。莱索托教区将圣救主传教站列为当地最早的一批传教站之一。",
+        "details": "约翰·威迪科姆于1876年在赫洛采创立了圣公会传教站。莱索托教区将圣救主传教站列为当地最早的一批传教站之一。",
+        "geography": {
+          "authority_id": "supplement:auth:ls-public:hlotse-st-saviour-anglican-mission",
+          "countries": [
+            "LS"
+          ],
+          "note": "The named St Saviour’s church on Linare Road represents the Hlotse mission. No claim is made that the mapped building is the original chapel.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The diocese identifies St Saviour’s at Hlotse as the mission begun by John Widdicombe at Leribe in 1876.",
+            "id": "auth:ls-public:hlotse-st-saviour-anglican-mission:source-1",
+            "license": null,
+            "publisher": "Anglican Diocese of Lesotho",
+            "revision": "Diocesan history, early missions at Leribe and Sekubu. Original SHA-256 1339de4f524660a6e354f39145e4ac9d28c0a7305e75e2fd625cfc81d4acad1e.",
+            "title": "Short History",
+            "uri": "https://dol.org.ls/shorthistory"
+          }
+        },
+        "id": "auth:ls-public:hlotse-st-saviour-anglican-mission",
+        "location_precision": null,
+        "names": [
+          "赫洛采圣救主圣公会传教站",
+          "St. Saviours Anglican Church",
+          "St Saviour’s Mission, Leribe"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.0444273,
+          -28.871731
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The diocese identifies St Saviour’s at Hlotse as the mission begun by John Widdicombe at Leribe in 1876.",
+            "id": "auth:ls-public:hlotse-st-saviour-anglican-mission:source-1",
+            "license": null,
+            "publisher": "Anglican Diocese of Lesotho",
+            "revision": "Diocesan history, early missions at Leribe and Sekubu. Original SHA-256 1339de4f524660a6e354f39145e4ac9d28c0a7305e75e2fd625cfc81d4acad1e.",
+            "title": "Short History",
+            "uri": "https://dol.org.ls/shorthistory"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The account describes the establishment of the Anglican mission at Hlotse Heights, its early chapel and its history.",
+            "id": "auth:ls-public:hlotse-st-saviour-anglican-mission:source-2",
+            "license": null,
+            "publisher": "James Walton, Morija Printing Works, archived by the University of Cape Town",
+            "revision": "1957 edition, PDF pages 14–15. Original SHA-256 02e3bc468d52a02555520317a91c1f613eb2a36c6981698e6394f56cc9cd2a96.",
+            "title": "Historic Buildings of Basutoland",
+            "uri": "https://emandulo.apc.uct.ac.za/collection/FHYA%20Depot/Books%20and%20Published%20Records/PR-RCS-PAM-00547-H-00001-historic-buildings-of-basutoland.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 20 sides of its closed ring.",
+            "id": "auth:ls-public:hlotse-st-saviour-anglican-mission:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 293124765 v9, 2026-05-28. Original SHA-256 b8521e79e1c0fc4b0e8fc136c845a85dcfa14a0befd0eb55bdf93380297c429b.",
+            "title": "St. Saviours Anglican Church · OpenStreetMap way 293124765 v9",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/293124765/9.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:ls-public:hlotse-st-saviour-anglican-mission:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 293124765 v9, including constituent node versions. Original SHA-256 8bf7e64aaf0fb19519015ba5dfc34fdd54b0e238b29675ffad1e0183727fb09c.",
+            "title": "St. Saviours Anglican Church · OpenStreetMap way 293124765 v9 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/293124765/full.json"
+          }
+        ],
+        "source_uri": "https://dol.org.ls/shorthistory",
+        "title": "St Saviour’s Anglican Mission, Hlotse",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ls-diocese.html",
+          "sha256": "1339de4f524660a6e354f39145e4ac9d28c0a7305e75e2fd625cfc81d4acad1e",
+          "uri": "https://dol.org.ls/shorthistory"
+        },
+        {
+          "filename": "ls-basutoland.pdf",
+          "sha256": "02e3bc468d52a02555520317a91c1f613eb2a36c6981698e6394f56cc9cd2a96",
+          "uri": "https://emandulo.apc.uct.ac.za/collection/FHYA%20Depot/Books%20and%20Published%20Records/PR-RCS-PAM-00547-H-00001-historic-buildings-of-basutoland.pdf"
+        },
+        {
+          "filename": "ls-saviour-v9.json",
+          "sha256": "b8521e79e1c0fc4b0e8fc136c845a85dcfa14a0befd0eb55bdf93380297c429b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/293124765/9.json"
+        },
+        {
+          "filename": "ls-saviour-full.json",
+          "sha256": "8bf7e64aaf0fb19519015ba5dfc34fdd54b0e238b29675ffad1e0183727fb09c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/293124765/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Catalogue point at 29°18′50.54″ S, 27°28′52.42″ E checked inside the named church building. The church is separate from Makoanyane Square and its former post office.",
+        "point": [
+          27.4812278,
+          -29.3140389
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=17818",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "复算南部非洲建筑数据库17818条的度分秒坐标，得东经27.4812278、南纬29.3140389。核对1911年、奠基石和钟的图注，教堂与旧邮局相距约183米。重算原件SHA-256，以完整节点核对OSM 319148633 v7的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Catalogue point at 29°18′50.54″ S, 27°28′52.42″ E checked inside the named church building. The church is separate from Makoanyane Square and its former post office.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Artefacts, South African architectural database",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The architectural inventory dates St John’s Anglican Church in Maseru to 1911 and documents its foundation stone and bell.",
+        "description_zh": "南部非洲建筑资料库将马塞卢圣约翰圣公会教堂的建筑年代记为1911年，并收录了教堂奠基石和钟的照片。",
+        "details": "南部非洲建筑资料库将马塞卢圣约翰圣公会教堂的建筑年代记为1911年，并收录了教堂奠基石和钟的照片。",
+        "geography": {
+          "authority_id": "supplement:auth:ls-public:maseru-st-john-anglican-church",
+          "countries": [
+            "LS"
+          ],
+          "note": "Catalogue point at 29°18′50.54″ S, 27°28′52.42″ E checked inside the named church building. The church is separate from Makoanyane Square and its former post office.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The architectural entry records the church in 1911, supplies coordinates and illustrates the building and foundation stone.",
+            "id": "auth:ls-public:maseru-st-john-anglican-church:source-1",
+            "license": null,
+            "publisher": "Artefacts, South African architectural database",
+            "revision": "Building 17818, St John’s Anglican Church. Original SHA-256 90226772b401e777c5828cd34e316decb67584e1d05356774180d54f5f52fff5.",
+            "title": "St John’s Anglican Church, Maseru, Lesotho",
+            "uri": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=17818"
+          }
+        },
+        "id": "auth:ls-public:maseru-st-john-anglican-church",
+        "location_precision": null,
+        "names": [
+          "马塞卢圣约翰圣公会教堂",
+          "St John's Anglican Church, Maseru"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.4812278,
+          -29.3140389
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The architectural entry records the church in 1911, supplies coordinates and illustrates the building and foundation stone.",
+            "id": "auth:ls-public:maseru-st-john-anglican-church:source-1",
+            "license": null,
+            "publisher": "Artefacts, South African architectural database",
+            "revision": "Building 17818, St John’s Anglican Church. Original SHA-256 90226772b401e777c5828cd34e316decb67584e1d05356774180d54f5f52fff5.",
+            "title": "St John’s Anglican Church, Maseru, Lesotho",
+            "uri": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=17818"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 8 sides of its closed ring.",
+            "id": "auth:ls-public:maseru-st-john-anglican-church:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 319148633 v7, 2026-05-10. Original SHA-256 8722e6845d3de253f7388f7c335f158eab6460e0a67adc9e49392661b4a4b6bd.",
+            "title": "St John's Anglican Church · OpenStreetMap way 319148633 v7",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/319148633/7.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:ls-public:maseru-st-john-anglican-church:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 319148633 v7, including constituent node versions. Original SHA-256 ff7936232938ee2e4d257dde77a6f887670769f3f0ae9dddbecc233272d42766.",
+            "title": "St John's Anglican Church · OpenStreetMap way 319148633 v7 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/319148633/full.json"
+          }
+        ],
+        "source_uri": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=17818",
+        "title": "St John’s Anglican Church, Maseru",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ls-stjohns.html",
+          "sha256": "90226772b401e777c5828cd34e316decb67584e1d05356774180d54f5f52fff5",
+          "uri": "https://artefacts.co.za/main/Buildings/bldgframes.php?bldgid=17818"
+        },
+        {
+          "filename": "ls-john-v7.json",
+          "sha256": "8722e6845d3de253f7388f7c335f158eab6460e0a67adc9e49392661b4a4b6bd",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/319148633/7.json"
+        },
+        {
+          "filename": "ls-john-full.json",
+          "sha256": "ff7936232938ee2e4d257dde77a6f887670769f3f0ae9dddbecc233272d42766",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/319148633/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior representative of the named church building within the separately mapped Ambatonakanga church grounds. Both outlines refer to a single site.",
+        "point": [
+          47.527844,
+          -18.9132467
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/605278113/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "FJKM教会史单列安巴图纳康加石砌纪念堂。代表点同时在具名建筑与院落内，两层几何仅计一处。重算原件SHA-256，以完整节点核对OSM 605278113 v3、627350367 v1的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Interior representative of the named church building within the separately mapped Ambatonakanga church grounds. Both outlines refer to a single site.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Fiangonan’i Jesoa Kristy eto Madagasikara (FJKM)",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Protestant church of Ambatonakanga is one of the stone churches in Antananarivo built in memory of Christian martyrs.",
+        "description_zh": "安巴图纳康加新教教堂是塔那那利佛为纪念基督徒殉道者而建的石砌教堂之一。",
+        "details": "安巴图纳康加新教教堂是塔那那利佛为纪念基督徒殉道者而建的石砌教堂之一。",
+        "geography": {
+          "authority_id": "supplement:auth:mg-public:antananarivo-ambatonakanga-stone-memorial-church",
+          "countries": [
+            "MG"
+          ],
+          "note": "Interior representative of the named church building within the separately mapped Ambatonakanga church grounds. Both outlines refer to a single site.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The church history names Ambatonakanga among the stone memorial churches commemorating Christian martyrs.",
+            "id": "auth:mg-public:antananarivo-ambatonakanga-stone-memorial-church:source-1",
+            "license": null,
+            "publisher": "Fiangonan’i Jesoa Kristy eto Madagasikara (FJKM)",
+            "revision": "FJKM, Tantara sy Arsiva, paragraph on trano vato. Original SHA-256 914959b5e89220e383229eb3cd4391d9f8d353e8686b914d5eb40b56228a0eaa.",
+            "title": "Histoire / Ranavalona II",
+            "uri": "https://www.fjkm.mg/ny-fjkm/tantara-sy-arsiva/histoire-ranavalona-ii/"
+          }
+        },
+        "id": "auth:mg-public:antananarivo-ambatonakanga-stone-memorial-church",
+        "location_precision": null,
+        "names": [
+          "塔那那利佛安巴图纳康加纪念教堂",
+          "FJKM Tranovato Ambatonakanga",
+          "Temple commémoratif d’Ambatonakanga"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          47.527844,
+          -18.9132467
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The church history names Ambatonakanga among the stone memorial churches commemorating Christian martyrs.",
+            "id": "auth:mg-public:antananarivo-ambatonakanga-stone-memorial-church:source-1",
+            "license": null,
+            "publisher": "Fiangonan’i Jesoa Kristy eto Madagasikara (FJKM)",
+            "revision": "FJKM, Tantara sy Arsiva, paragraph on trano vato. Original SHA-256 914959b5e89220e383229eb3cd4391d9f8d353e8686b914d5eb40b56228a0eaa.",
+            "title": "Histoire / Ranavalona II",
+            "uri": "https://www.fjkm.mg/ny-fjkm/tantara-sy-arsiva/histoire-ranavalona-ii/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 5 sides of its closed ring.",
+            "id": "auth:mg-public:antananarivo-ambatonakanga-stone-memorial-church:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 605278113 v3, 2026-03-17. Original SHA-256 53df3226e9b5246b7fa19922a2eb8352e38504e0febb7fe63b8420fe40634b21.",
+            "title": "FJKM Tranovato Ambatonakanga · OpenStreetMap way 605278113 v3",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/605278113/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:mg-public:antananarivo-ambatonakanga-stone-memorial-church:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 605278113 v3, including constituent node versions. Original SHA-256 c5683c87f0efd117a9e2903a2767d01f29b0cdb6c2b1d7a8fa63b5088481e5ee.",
+            "title": "FJKM Tranovato Ambatonakanga · OpenStreetMap way 605278113 v3 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/605278113/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 19 sides of its closed ring.",
+            "id": "auth:mg-public:antananarivo-ambatonakanga-stone-memorial-church:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 627350367 v1, 2018-09-22. Original SHA-256 9d0ffe27a5fdd474dfeda8d58284ced88fb0e82d061456fbfdd3c62dc2369906.",
+            "title": "FJKM Tranovato Ambatonakanga · OpenStreetMap way 627350367 v1",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/627350367/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:mg-public:antananarivo-ambatonakanga-stone-memorial-church:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 627350367 v1, including constituent node versions. Original SHA-256 f686c5b3bd5b4093cc6a41796d330bc9054147e04b21cabc818eec7c4eef9bc7.",
+            "title": "FJKM Tranovato Ambatonakanga · OpenStreetMap way 627350367 v1 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/627350367/full.json"
+          }
+        ],
+        "source_uri": "https://www.fjkm.mg/ny-fjkm/tantara-sy-arsiva/histoire-ranavalona-ii/",
+        "title": "Ambatonakanga Stone Memorial Church, Antananarivo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mg-fjkm-history.html",
+          "sha256": "914959b5e89220e383229eb3cd4391d9f8d353e8686b914d5eb40b56228a0eaa",
+          "uri": "https://www.fjkm.mg/ny-fjkm/tantara-sy-arsiva/histoire-ranavalona-ii/"
+        },
+        {
+          "filename": "mg-ambatonakanga-v3.json",
+          "sha256": "53df3226e9b5246b7fa19922a2eb8352e38504e0febb7fe63b8420fe40634b21",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/605278113/3.json"
+        },
+        {
+          "filename": "mg-ambatonakanga-full.json",
+          "sha256": "c5683c87f0efd117a9e2903a2767d01f29b0cdb6c2b1d7a8fa63b5088481e5ee",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/605278113/full.json"
+        },
+        {
+          "filename": "mg-ambatonakanga2-v1.json",
+          "sha256": "9d0ffe27a5fdd474dfeda8d58284ced88fb0e82d061456fbfdd3c62dc2369906",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/627350367/1.json"
+        },
+        {
+          "filename": "mg-ambatonakanga2-full.json",
+          "sha256": "f686c5b3bd5b4093cc6a41796d330bc9054147e04b21cabc818eec7c4eef9bc7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/627350367/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative inside the named FJKM church footprint, separate from the royal precinct of the Rova and from the nearby cliff.",
+        "point": [
+          47.5312517,
+          -18.9219555
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/465642128/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对照当地教会沿革所述十四位殉道者及FJKM纪念石教堂名录，核实安帕马里纳纳教堂，与附近王宫和崖壁分开。重算原件SHA-256，以完整节点核对OSM 465642128 v5的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative inside the named FJKM church footprint, separate from the royal precinct of the Rova and from the nearby cliff.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Fiangonan’i Jesoa Kristy eto Madagasikara (FJKM)",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The stone church at Ambonin’Ampamarinana commemorates fourteen Christian martyrs. The congregation preserves the history of this place in Antananarivo.",
+        "description_zh": "塔那那利佛安帕马里纳纳的石砌教堂为纪念十四位基督徒殉道者而建。当地教会保存了这座教堂的沿革记录。",
+        "details": "塔那那利佛安帕马里纳纳的石砌教堂为纪念十四位基督徒殉道者而建。当地教会保存了这座教堂的沿革记录。",
+        "geography": {
+          "authority_id": "supplement:auth:mg-public:antananarivo-amboninampamarinana-memorial-church",
+          "countries": [
+            "MG"
+          ],
+          "note": "Representative inside the named FJKM church footprint, separate from the royal precinct of the Rova and from the nearby cliff.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The congregation recounts its early history, the commemoration of fourteen martyrs and the dedication of the stone church.",
+            "id": "auth:mg-public:antananarivo-amboninampamarinana-memorial-church:source-1",
+            "license": null,
+            "publisher": "Fiangonan’i Jesoa Kristy eto Madagasikara (FJKM)",
+            "revision": "FJKM, Tantara, 12 August 2019. Original SHA-256 b756f7c3aef81ab1ba13b0a204791fad83eb9fdb61dc15624bed47aa6b9faf2b.",
+            "title": "FJKM Ambonin’Ampamarinana",
+            "uri": "https://www.fjkm.mg/synodamparitany/fjkm-amboninampamarinana/"
+          }
+        },
+        "id": "auth:mg-public:antananarivo-amboninampamarinana-memorial-church",
+        "location_precision": null,
+        "names": [
+          "塔那那利佛安帕马里纳纳纪念教堂",
+          "FJKM Tranovato Ambonin'Ampamarinana",
+          "Temple d’Ampamarinana"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          47.5312517,
+          -18.9219555
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The congregation recounts its early history, the commemoration of fourteen martyrs and the dedication of the stone church.",
+            "id": "auth:mg-public:antananarivo-amboninampamarinana-memorial-church:source-1",
+            "license": null,
+            "publisher": "Fiangonan’i Jesoa Kristy eto Madagasikara (FJKM)",
+            "revision": "FJKM, Tantara, 12 August 2019. Original SHA-256 b756f7c3aef81ab1ba13b0a204791fad83eb9fdb61dc15624bed47aa6b9faf2b.",
+            "title": "FJKM Ambonin’Ampamarinana",
+            "uri": "https://www.fjkm.mg/synodamparitany/fjkm-amboninampamarinana/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The church history names Ampamarinana among the stone memorial churches commemorating Christian martyrs.",
+            "id": "auth:mg-public:antananarivo-amboninampamarinana-memorial-church:source-2",
+            "license": null,
+            "publisher": "Fiangonan’i Jesoa Kristy eto Madagasikara (FJKM)",
+            "revision": "FJKM, Tantara sy Arsiva, paragraph on trano vato. Original SHA-256 914959b5e89220e383229eb3cd4391d9f8d353e8686b914d5eb40b56228a0eaa.",
+            "title": "Histoire / Ranavalona II",
+            "uri": "https://www.fjkm.mg/ny-fjkm/tantara-sy-arsiva/histoire-ranavalona-ii/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 16 sides of its closed ring.",
+            "id": "auth:mg-public:antananarivo-amboninampamarinana-memorial-church:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 465642128 v5, 2021-06-14. Original SHA-256 22d02b0eeb8c45fc544b63059bb74e0b8dffe12b6f19080c6e5212ead67e9463.",
+            "title": "FJKM Tranovato Ambonin'Ampamarinana · OpenStreetMap way 465642128 v5",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/465642128/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:mg-public:antananarivo-amboninampamarinana-memorial-church:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 465642128 v5, including constituent node versions. Original SHA-256 e66954fb95fdaa749fdc7bc09619dcc408854f2387a8257d207b61bba311da3f.",
+            "title": "FJKM Tranovato Ambonin'Ampamarinana · OpenStreetMap way 465642128 v5 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/465642128/full.json"
+          }
+        ],
+        "source_uri": "https://www.fjkm.mg/synodamparitany/fjkm-amboninampamarinana/",
+        "title": "Ambonin’Ampamarinana Stone Memorial Church, Antananarivo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mg-fjkm.html",
+          "sha256": "b756f7c3aef81ab1ba13b0a204791fad83eb9fdb61dc15624bed47aa6b9faf2b",
+          "uri": "https://www.fjkm.mg/synodamparitany/fjkm-amboninampamarinana/"
+        },
+        {
+          "filename": "mg-fjkm-history.html",
+          "sha256": "914959b5e89220e383229eb3cd4391d9f8d353e8686b914d5eb40b56228a0eaa",
+          "uri": "https://www.fjkm.mg/ny-fjkm/tantara-sy-arsiva/histoire-ranavalona-ii/"
+        },
+        {
+          "filename": "mg-ampamarinana-v5.json",
+          "sha256": "22d02b0eeb8c45fc544b63059bb74e0b8dffe12b6f19080c6e5212ead67e9463",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/465642128/5.json"
+        },
+        {
+          "filename": "mg-ampamarinana-full.json",
+          "sha256": "e66954fb95fdaa749fdc7bc09619dcc408854f2387a8257d207b61bba311da3f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/465642128/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative within the named stone church of Faravohitra, distinct from the other memorial churches on the hills of Antananarivo.",
+        "point": [
+          47.5302221,
+          -18.908737
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/974078040/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核读FJKM法文教会史的石砌纪念堂段落，核实法拉沃希特拉与火刑殉道者的关联，并核对具名教堂轮廓。重算原件SHA-256，以完整节点核对OSM 974078040 v2的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative within the named stone church of Faravohitra, distinct from the other memorial churches on the hills of Antananarivo.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Fiangonan’i Jesoa Kristy eto Madagasikara (FJKM)",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Faravohitra stone church in Antananarivo commemorates Christians who died by burning. FJKM records it among the city’s memorial churches.",
+        "description_zh": "法拉沃希特拉石砌教堂是塔那那利佛的纪念教堂之一。当地教会记载，这座教堂纪念遭火刑的基督徒。",
+        "details": "法拉沃希特拉石砌教堂是塔那那利佛的纪念教堂之一。当地教会记载，这座教堂纪念遭火刑的基督徒。",
+        "geography": {
+          "authority_id": "supplement:auth:mg-public:antananarivo-faravohitra-stone-memorial-church",
+          "countries": [
+            "MG"
+          ],
+          "note": "Representative within the named stone church of Faravohitra, distinct from the other memorial churches on the hills of Antananarivo.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The church history names Faravohitra among the stone memorial churches commemorating Christian martyrs.",
+            "id": "auth:mg-public:antananarivo-faravohitra-stone-memorial-church:source-1",
+            "license": null,
+            "publisher": "Fiangonan’i Jesoa Kristy eto Madagasikara (FJKM)",
+            "revision": "FJKM, Tantara sy Arsiva, paragraph on trano vato. Original SHA-256 914959b5e89220e383229eb3cd4391d9f8d353e8686b914d5eb40b56228a0eaa.",
+            "title": "Histoire / Ranavalona II",
+            "uri": "https://www.fjkm.mg/ny-fjkm/tantara-sy-arsiva/histoire-ranavalona-ii/"
+          }
+        },
+        "id": "auth:mg-public:antananarivo-faravohitra-stone-memorial-church",
+        "location_precision": null,
+        "names": [
+          "塔那那利佛法拉沃希特拉纪念教堂",
+          "FJKM Tranovato Faravohitra",
+          "Temple commémoratif de Faravohitra"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          47.5302221,
+          -18.908737
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The church history names Faravohitra among the stone memorial churches commemorating Christian martyrs.",
+            "id": "auth:mg-public:antananarivo-faravohitra-stone-memorial-church:source-1",
+            "license": null,
+            "publisher": "Fiangonan’i Jesoa Kristy eto Madagasikara (FJKM)",
+            "revision": "FJKM, Tantara sy Arsiva, paragraph on trano vato. Original SHA-256 914959b5e89220e383229eb3cd4391d9f8d353e8686b914d5eb40b56228a0eaa.",
+            "title": "Histoire / Ranavalona II",
+            "uri": "https://www.fjkm.mg/ny-fjkm/tantara-sy-arsiva/histoire-ranavalona-ii/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 14 sides of its closed ring.",
+            "id": "auth:mg-public:antananarivo-faravohitra-stone-memorial-church:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 974078040 v2, 2025-05-20. Original SHA-256 39ec5f9410957432a91eeda2a294c3674731e07c77bb42230fc2a99eb3b71fa0.",
+            "title": "FJKM Tranovato Faravohitra · OpenStreetMap way 974078040 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/974078040/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:mg-public:antananarivo-faravohitra-stone-memorial-church:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 974078040 v2, including constituent node versions. Original SHA-256 4ada6c67fa7dbbb1d04ff73fe24c8202f68a88b15c51286976993a3ba74cefe4.",
+            "title": "FJKM Tranovato Faravohitra · OpenStreetMap way 974078040 v2 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/974078040/full.json"
+          }
+        ],
+        "source_uri": "https://www.fjkm.mg/ny-fjkm/tantara-sy-arsiva/histoire-ranavalona-ii/",
+        "title": "Faravohitra Stone Memorial Church, Antananarivo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mg-fjkm-history.html",
+          "sha256": "914959b5e89220e383229eb3cd4391d9f8d353e8686b914d5eb40b56228a0eaa",
+          "uri": "https://www.fjkm.mg/ny-fjkm/tantara-sy-arsiva/histoire-ranavalona-ii/"
+        },
+        {
+          "filename": "mg-faravohitra-v2.json",
+          "sha256": "39ec5f9410957432a91eeda2a294c3674731e07c77bb42230fc2a99eb3b71fa0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/974078040/2.json"
+        },
+        {
+          "filename": "mg-faravohitra-full.json",
+          "sha256": "4ada6c67fa7dbbb1d04ff73fe24c8202f68a88b15c51286976993a3ba74cefe4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/974078040/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative inside the named Catholic cathedral on Catholic Mission Street. The nearby City Hall and the Anglican cathedral on the Marina are distinct places.",
+        "point": [
+          3.3964284,
+          6.4500107
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/381370025/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对地方政府名录及州政府PDF第11页右栏，确认市政厅对面的天主教传教街与具名主教座堂对应，区别于附近自由公园及滨海路教堂。重算原件SHA-256，以完整节点核对OSM 381370025 v7的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative inside the named Catholic cathedral on Catholic Mission Street. The nearby City Hall and the Anglican cathedral on the Marina are distinct places.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Lagos Island Local Government",
+          "Lagos State Building Control Agency",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Holy Cross Cathedral is a historic Catholic landmark on Lagos Island. The state inventory places the church opposite City Hall on Catholic Mission Street.",
+        "description_zh": "圣十字主教座堂是拉各斯岛的天主教历史地标。州政府名录记载，教堂位于天主教传教街，与市政厅相对。",
+        "details": "圣十字主教座堂是拉各斯岛的天主教历史地标。州政府名录记载，教堂位于天主教传教街，与市政厅相对。",
+        "geography": {
+          "authority_id": "supplement:auth:ng-public:lagos-island-holy-cross-cathedral",
+          "countries": [
+            "NG"
+          ],
+          "note": "Representative inside the named Catholic cathedral on Catholic Mission Street. The nearby City Hall and the Anglican cathedral on the Marina are distinct places.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies Holy Cross Cathedral as a Catholic heritage landmark on Lagos Island.",
+            "id": "auth:ng-public:lagos-island-holy-cross-cathedral:source-1",
+            "license": null,
+            "publisher": "Lagos Island Local Government",
+            "revision": "Tourism and Culture Unit, municipal heritage list. Original SHA-256 7b5afdb54f91fb727354abf23040fd3af1b9b01923c7be70acefd8abfa616f83.",
+            "title": "Tourism, Key Heritage and Tourism Assets",
+            "uri": "https://lagosislandlg.lg.gov.ng/Departments/Tourism.aspx"
+          }
+        },
+        "id": "auth:ng-public:lagos-island-holy-cross-cathedral",
+        "location_precision": null,
+        "names": [
+          "拉各斯岛圣十字主教座堂",
+          "Holy Cross Cathedral, Lagos",
+          "Holy Cross Cathedral Catholic Church"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          3.3964284,
+          6.4500107
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies Holy Cross Cathedral as a Catholic heritage landmark on Lagos Island.",
+            "id": "auth:ng-public:lagos-island-holy-cross-cathedral:source-1",
+            "license": null,
+            "publisher": "Lagos Island Local Government",
+            "revision": "Tourism and Culture Unit, municipal heritage list. Original SHA-256 7b5afdb54f91fb727354abf23040fd3af1b9b01923c7be70acefd8abfa616f83.",
+            "title": "Tourism, Key Heritage and Tourism Assets",
+            "uri": "https://lagosislandlg.lg.gov.ng/Departments/Tourism.aspx"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The illustrated inventory identifies Holy Cross Cathedral Catholic Church on Catholic Mission Street opposite City Hall.",
+            "id": "auth:ng-public:lagos-island-holy-cross-cathedral:source-2",
+            "license": null,
+            "publisher": "Lagos State Building Control Agency",
+            "revision": "Lagos Island, September 2022, PDF page 11. Original SHA-256 38211a9299831fcbe3c06275c41897b55c4f01b819e4a6748797e115759f0a77.",
+            "title": "Compendium on Churches and Mosques within Lagos Island District Office Area of Jurisdiction",
+            "uri": "https://lasbca.lagosstate.gov.ng/wp-content/uploads/2022/10/COMPENDIUM-OF-WORSHIP-CENTRES-LAGOS-ISLAND-SEPTEMBER-2022.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 13 sides of its closed ring.",
+            "id": "auth:ng-public:lagos-island-holy-cross-cathedral:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 381370025 v7, 2026-05-14. Original SHA-256 ec010f3d01d1a8dfacfcf04ce807c6553834cd574a7ff1b4f362e77d53c2a93c.",
+            "title": "Holy Cross Cathedral · OpenStreetMap way 381370025 v7",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/381370025/7.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:ng-public:lagos-island-holy-cross-cathedral:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 381370025 v7, including constituent node versions. Original SHA-256 a94a20f1643d3fa2d3556d6a8d872b584b57048b4e754a4a0f5f1e5d6cc610e9.",
+            "title": "Holy Cross Cathedral · OpenStreetMap way 381370025 v7 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/381370025/full.json"
+          }
+        ],
+        "source_uri": "https://lagosislandlg.lg.gov.ng/Departments/Tourism.aspx",
+        "title": "Holy Cross Cathedral, Lagos Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ng-lagos-heritage.html",
+          "sha256": "7b5afdb54f91fb727354abf23040fd3af1b9b01923c7be70acefd8abfa616f83",
+          "uri": "https://lagosislandlg.lg.gov.ng/Departments/Tourism.aspx"
+        },
+        {
+          "filename": "ng-worship.pdf",
+          "sha256": "38211a9299831fcbe3c06275c41897b55c4f01b819e4a6748797e115759f0a77",
+          "uri": "https://lasbca.lagosstate.gov.ng/wp-content/uploads/2022/10/COMPENDIUM-OF-WORSHIP-CENTRES-LAGOS-ISLAND-SEPTEMBER-2022.pdf"
+        },
+        {
+          "filename": "ng-holy-cross-v7.json",
+          "sha256": "ec010f3d01d1a8dfacfcf04ce807c6553834cd574a7ff1b4f362e77d53c2a93c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/381370025/7.json"
+        },
+        {
+          "filename": "ng-holy-cross-full.json",
+          "sha256": "a94a20f1643d3fa2d3556d6a8d872b584b57048b4e754a4a0f5f1e5d6cc610e9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/381370025/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior representative of the named public square on Lagos Island. The statue and the surrounding streets do not receive separate records.",
+        "point": [
+          3.3894375,
+          6.4538384
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/748641728/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对拉各斯岛地方政府历史广场名录及州政府出版物PDF第7、9页图注，仅以具名广场定位，未另计鹰翼雕塑。重算原件SHA-256，以完整节点核对OSM 748641728 v2的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Interior representative of the named public square on Lagos Island. The statue and the surrounding streets do not receive separate records.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Lagos Island Local Government",
+          "Lagos State Government",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Lagos Island’s municipal heritage list includes Tinubu Square, a historic public space. A state publication illustrates the Eagles’ Wings statue in the square.",
+        "description_zh": "蒂努布广场是拉各斯岛地方政府列出的历史公共空间。拉各斯州的出版物还收录了广场上鹰翼雕塑的照片。",
+        "details": "蒂努布广场是拉各斯岛地方政府列出的历史公共空间。拉各斯州的出版物还收录了广场上鹰翼雕塑的照片。",
+        "geography": {
+          "authority_id": "supplement:auth:ng-public:lagos-island-tinubu-square",
+          "countries": [
+            "NG"
+          ],
+          "note": "Interior representative of the named public square on Lagos Island. The statue and the surrounding streets do not receive separate records.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The local government identifies Tinubu Square as a historic public square on Lagos Island.",
+            "id": "auth:ng-public:lagos-island-tinubu-square:source-1",
+            "license": null,
+            "publisher": "Lagos Island Local Government",
+            "revision": "Tourism and Culture Unit, municipal heritage list. Original SHA-256 7b5afdb54f91fb727354abf23040fd3af1b9b01923c7be70acefd8abfa616f83.",
+            "title": "Tourism, Key Heritage and Tourism Assets",
+            "uri": "https://lagosislandlg.lg.gov.ng/Departments/Tourism.aspx"
+          }
+        },
+        "id": "auth:ng-public:lagos-island-tinubu-square",
+        "location_precision": null,
+        "names": [
+          "拉各斯岛蒂努布广场",
+          "Tinubu Square",
+          "Tinubu Square, Lagos Island"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          3.3894375,
+          6.4538384
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The local government identifies Tinubu Square as a historic public square on Lagos Island.",
+            "id": "auth:ng-public:lagos-island-tinubu-square:source-1",
+            "license": null,
+            "publisher": "Lagos Island Local Government",
+            "revision": "Tourism and Culture Unit, municipal heritage list. Original SHA-256 7b5afdb54f91fb727354abf23040fd3af1b9b01923c7be70acefd8abfa616f83.",
+            "title": "Tourism, Key Heritage and Tourism Assets",
+            "uri": "https://lagosislandlg.lg.gov.ng/Departments/Tourism.aspx"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The publication identifies Tinubu Square on Lagos Island and illustrates the Eagles’ Wings statue at the square.",
+            "id": "auth:ng-public:lagos-island-tinubu-square:source-2",
+            "license": null,
+            "publisher": "Lagos State Government",
+            "revision": "PDF pages 7 and 9, illustrated captions. Original SHA-256 5659ce782ff85d967384b560dc44b3c255c70910b14c8800bc8fefa10718e5f4.",
+            "title": "Lagos Resilience Strategy",
+            "uri": "https://lasbca.lagosstate.gov.ng/wp-content/uploads/2021/05/Lagos_Resilience_Strategy.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 16 sides of its closed ring.",
+            "id": "auth:ng-public:lagos-island-tinubu-square:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 748641728 v2, 2020-05-30. Original SHA-256 96066865973106cb667b4b7a5067e05fccba69c56f9c33a31ad4ff305d4bd794.",
+            "title": "Tinubu Square · OpenStreetMap way 748641728 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/748641728/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:ng-public:lagos-island-tinubu-square:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 748641728 v2, including constituent node versions. Original SHA-256 6bb188346e7aa413a3f52be27cb71f2bf172718d56a62d4e297b60d288dffe09.",
+            "title": "Tinubu Square · OpenStreetMap way 748641728 v2 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/748641728/full.json"
+          }
+        ],
+        "source_uri": "https://lagosislandlg.lg.gov.ng/Departments/Tourism.aspx",
+        "title": "Historic Tinubu Square, Lagos Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ng-lagos-heritage.html",
+          "sha256": "7b5afdb54f91fb727354abf23040fd3af1b9b01923c7be70acefd8abfa616f83",
+          "uri": "https://lagosislandlg.lg.gov.ng/Departments/Tourism.aspx"
+        },
+        {
+          "filename": "ng-state.pdf",
+          "sha256": "5659ce782ff85d967384b560dc44b3c255c70910b14c8800bc8fefa10718e5f4",
+          "uri": "https://lasbca.lagosstate.gov.ng/wp-content/uploads/2021/05/Lagos_Resilience_Strategy.pdf"
+        },
+        {
+          "filename": "ng-tinubu-v2.json",
+          "sha256": "96066865973106cb667b4b7a5067e05fccba69c56f9c33a31ad4ff305d4bd794",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/748641728/2.json"
+        },
+        {
+          "filename": "ng-tinubu-full.json",
+          "sha256": "6bb188346e7aa413a3f52be27cb71f2bf172718d56a62d4e297b60d288dffe09",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/748641728/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative within the named Anglican cathedral on Old Marina Street, distinct from the similarly named church on Okesuna Street and the Holy Cross Cathedral.",
+        "point": [
+          3.3902087,
+          6.4508904
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/669975482/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核读当地遗产清单、教堂参观指南、州政府PDF第22和23页，核实滨海路教堂及塔钟，与奥克苏纳街同名教堂区分。重算原件SHA-256，以完整节点核对OSM 669975482 v3的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative within the named Anglican cathedral on Old Marina Street, distinct from the similarly named church on Okesuna Street and the Holy Cross Cathedral.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Lagos Island Local Government",
+          "Lagos State Building Control Agency",
+          "The Cathedral Church of Christ, Marina Lagos",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Gothic-style Cathedral Church of Christ stands on the Marina on Lagos Island. The cathedral’s visitor guide highlights its tower clock made by Smith of Derby.",
+        "description_zh": "基督大教堂位于拉各斯岛滨海路，采用哥特式建筑风格。教堂的参观指南特别介绍了德比史密斯公司制作的塔钟。",
+        "details": "基督大教堂位于拉各斯岛滨海路，采用哥特式建筑风格。教堂的参观指南特别介绍了德比史密斯公司制作的塔钟。",
+        "geography": {
+          "authority_id": "supplement:auth:ng-public:lagos-marina-cathedral-church-of-christ",
+          "countries": [
+            "NG"
+          ],
+          "note": "Representative within the named Anglican cathedral on Old Marina Street, distinct from the similarly named church on Okesuna Street and the Holy Cross Cathedral.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies Christ Church Cathedral (CMS) among the heritage assets of Lagos Island.",
+            "id": "auth:ng-public:lagos-marina-cathedral-church-of-christ:source-1",
+            "license": null,
+            "publisher": "Lagos Island Local Government",
+            "revision": "Tourism and Culture Unit, municipal heritage list. Original SHA-256 7b5afdb54f91fb727354abf23040fd3af1b9b01923c7be70acefd8abfa616f83.",
+            "title": "Tourism, Key Heritage and Tourism Assets",
+            "uri": "https://lagosislandlg.lg.gov.ng/Departments/Tourism.aspx"
+          }
+        },
+        "id": "auth:ng-public:lagos-marina-cathedral-church-of-christ",
+        "location_precision": null,
+        "names": [
+          "拉各斯岛滨海路基督大教堂",
+          "Cathedral Church of Christ, Marina",
+          "Christ Church Cathedral (CMS)"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          3.3902087,
+          6.4508904
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies Christ Church Cathedral (CMS) among the heritage assets of Lagos Island.",
+            "id": "auth:ng-public:lagos-marina-cathedral-church-of-christ:source-1",
+            "license": null,
+            "publisher": "Lagos Island Local Government",
+            "revision": "Tourism and Culture Unit, municipal heritage list. Original SHA-256 7b5afdb54f91fb727354abf23040fd3af1b9b01923c7be70acefd8abfa616f83.",
+            "title": "Tourism, Key Heritage and Tourism Assets",
+            "uri": "https://lagosislandlg.lg.gov.ng/Departments/Tourism.aspx"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The district inventory locates the Cathedral Church of Christ at Marina (C.M.S), distinct from the Okesuna Street listing.",
+            "id": "auth:ng-public:lagos-marina-cathedral-church-of-christ:source-2",
+            "license": null,
+            "publisher": "Lagos State Building Control Agency",
+            "revision": "Lagos Island, September 2022, PDF page 22. Original SHA-256 38211a9299831fcbe3c06275c41897b55c4f01b819e4a6748797e115759f0a77.",
+            "title": "Compendium on Churches and Mosques within Lagos Island District Office Area of Jurisdiction",
+            "uri": "https://lasbca.lagosstate.gov.ng/wp-content/uploads/2022/10/COMPENDIUM-OF-WORSHIP-CENTRES-LAGOS-ISLAND-SEPTEMBER-2022.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The cathedral identifies its Gothic architecture and its tower clock by Smith of Derby.",
+            "id": "auth:ng-public:lagos-marina-cathedral-church-of-christ:source-3",
+            "license": null,
+            "publisher": "The Cathedral Church of Christ, Marina Lagos",
+            "revision": "Cathedral visitor guide, tour highlights. Original SHA-256 eeb500d651f7bbba5666144b5e808100295f01b991622b9dabb006c1d46792c0.",
+            "title": "Cathedral Tourism",
+            "uri": "https://www.thecathedrallagos.org/cathedral-tourism"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 16 sides of its closed ring.",
+            "id": "auth:ng-public:lagos-marina-cathedral-church-of-christ:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 669975482 v3, 2026-05-14. Original SHA-256 178a9363846e19365c6cbb0286cbaaa1e79b88cc58c52c54be6254b0d37d15d4.",
+            "title": "Cathedral Church of Christ · OpenStreetMap way 669975482 v3",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/669975482/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:ng-public:lagos-marina-cathedral-church-of-christ:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 669975482 v3, including constituent node versions. Original SHA-256 06623b2f9492bde9ca8a4f1fbd8bd40dc58b4d7ad27fdceabb1d6fec33852e57.",
+            "title": "Cathedral Church of Christ · OpenStreetMap way 669975482 v3 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/669975482/full.json"
+          }
+        ],
+        "source_uri": "https://lagosislandlg.lg.gov.ng/Departments/Tourism.aspx",
+        "title": "Cathedral Church of Christ, Marina, Lagos Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ng-lagos-heritage.html",
+          "sha256": "7b5afdb54f91fb727354abf23040fd3af1b9b01923c7be70acefd8abfa616f83",
+          "uri": "https://lagosislandlg.lg.gov.ng/Departments/Tourism.aspx"
+        },
+        {
+          "filename": "ng-worship.pdf",
+          "sha256": "38211a9299831fcbe3c06275c41897b55c4f01b819e4a6748797e115759f0a77",
+          "uri": "https://lasbca.lagosstate.gov.ng/wp-content/uploads/2022/10/COMPENDIUM-OF-WORSHIP-CENTRES-LAGOS-ISLAND-SEPTEMBER-2022.pdf"
+        },
+        {
+          "filename": "ng-cathedral.html",
+          "sha256": "eeb500d651f7bbba5666144b5e808100295f01b991622b9dabb006c1d46792c0",
+          "uri": "https://www.thecathedrallagos.org/cathedral-tourism"
+        },
+        {
+          "filename": "ng-cathedral-v3.json",
+          "sha256": "178a9363846e19365c6cbb0286cbaaa1e79b88cc58c52c54be6254b0d37d15d4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/669975482/3.json"
+        },
+        {
+          "filename": "ng-cathedral-full.json",
+          "sha256": "06623b2f9492bde9ca8a4f1fbd8bd40dc58b4d7ad27fdceabb1d6fec33852e57",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/669975482/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Component 3 at N31 49 13 E35 30 5, converted from the submitted coordinates and checked inside the mapped monastery grounds. Represents the present location only.",
+        "point": [
+          35.5013889,
+          31.8202778
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6954/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "按巴勒斯坦提交给联合国教科文组织的预备名单6954第3项复算度分秒，得东经35.5013889、北纬31.8202778。仅定位现址，旧址靠近泉水的说法保留不确定性。重算原件SHA-256，以完整节点核对OSM 924116790 v2的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Component 3 at N31 49 13 E35 30 5, converted from the submitted coordinates and checked inside the mapped monastery grounds. Represents the present location only.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Permanent Delegation of the State of Palestine to UNESCO, UNESCO World Heritage Centre",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Deir Hajla is a Greek Orthodox monastery west of the Jordan River. The Palestinian submission distinguishes the present monastery from an earlier site thought to have been closer to the spring of Ein Hajla.",
+        "description_zh": "哈杰拉修道院位于约旦河以西，属希腊东正教。巴勒斯坦提交的资料区分了现址和可能位于泉水附近的早期院址。",
+        "details": "哈杰拉修道院位于约旦河以西，属希腊东正教。巴勒斯坦提交的资料区分了现址和可能位于泉水附近的早期院址。",
+        "geography": {
+          "authority_id": "supplement:auth:ps-public:deir-hajla-monastery-of-saint-gerasimos",
+          "countries": [
+            "PS"
+          ],
+          "note": "Component 3 at N31 49 13 E35 30 5, converted from the submitted coordinates and checked inside the mapped monastery grounds. Represents the present location only.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies Deir Hajla at N31 49 13 E35 30 5 and distinguishes the location of the present buildings from the earlier site.",
+            "id": "auth:ps-public:deir-hajla-monastery-of-saint-gerasimos:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the State of Palestine to UNESCO, UNESCO World Heritage Centre",
+            "revision": "Tentative List 6954, 13 January 2026, description and component 3. Original SHA-256 b8fa77d79942d39c694085e4f9f667657831d0efd9d209768b69df18e1915336.",
+            "title": "Monasteries of the Jerusalem Wilderness (El-Bariyah)",
+            "uri": "https://whc.unesco.org/en/tentativelists/6954/"
+          }
+        },
+        "id": "auth:ps-public:deir-hajla-monastery-of-saint-gerasimos",
+        "location_precision": null,
+        "names": [
+          "圣杰拉西莫斯修道院",
+          "哈杰拉修道院",
+          "Deir Hajla",
+          "Deir Hijleh",
+          "Monastery of Saint Gerasimos"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          35.5013889,
+          31.8202778
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies Deir Hajla at N31 49 13 E35 30 5 and distinguishes the location of the present buildings from the earlier site.",
+            "id": "auth:ps-public:deir-hajla-monastery-of-saint-gerasimos:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the State of Palestine to UNESCO, UNESCO World Heritage Centre",
+            "revision": "Tentative List 6954, 13 January 2026, description and component 3. Original SHA-256 b8fa77d79942d39c694085e4f9f667657831d0efd9d209768b69df18e1915336.",
+            "title": "Monasteries of the Jerusalem Wilderness (El-Bariyah)",
+            "uri": "https://whc.unesco.org/en/tentativelists/6954/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 19 sides of its closed ring.",
+            "id": "auth:ps-public:deir-hajla-monastery-of-saint-gerasimos:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 924116790 v2, 2023-08-06. Original SHA-256 e4c98d1b3577132e8e8d9832333d435c69dec376a6056a67f6c30355127c647a.",
+            "title": "Saint Jerosimus Monastery · OpenStreetMap way 924116790 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/924116790/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:ps-public:deir-hajla-monastery-of-saint-gerasimos:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 924116790 v2, including constituent node versions. Original SHA-256 8a7d552662619bfaf1a7503cf4b85cd0acc420da1a455e0aa4c392739012b568.",
+            "title": "Saint Jerosimus Monastery · OpenStreetMap way 924116790 v2 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/924116790/full.json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6954/",
+        "title": "Deir Hajla, Monastery of Saint Gerasimos",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ps-unesco.html",
+          "sha256": "b8fa77d79942d39c694085e4f9f667657831d0efd9d209768b69df18e1915336",
+          "uri": "https://whc.unesco.org/en/tentativelists/6954/"
+        },
+        {
+          "filename": "ps-hajla-v2.json",
+          "sha256": "e4c98d1b3577132e8e8d9832333d435c69dec376a6056a67f6c30355127c647a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/924116790/2.json"
+        },
+        {
+          "filename": "ps-hajla-full.json",
+          "sha256": "8a7d552662619bfaf1a7503cf4b85cd0acc420da1a455e0aa4c392739012b568",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/924116790/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Component 4 at N31 42 17 E35 19 52, converted from the submitted coordinates and checked within the named monastery. Represents the main compound alone.",
+        "point": [
+          35.3311111,
+          31.7047222
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6954/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核读预备名单6954第4项的汲沦谷地貌与修院描述，按度分秒复算得东经35.3311111、北纬31.7047222，采用主体修道院的位置。重算原件SHA-256，以完整节点核对OSM 652796933 v13的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Component 4 at N31 42 17 E35 19 52, converted from the submitted coordinates and checked within the named monastery. Represents the main compound alone.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Permanent Delegation of the State of Palestine to UNESCO, UNESCO World Heritage Centre",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Greek Orthodox monastery of Mar Saba stands on the side of the Kidron Valley. Its chapels and monastic cells follow the limestone cliffs.",
+        "description_zh": "马尔萨巴修道院坐落在汲沦谷一侧，属希腊东正教。修道院的小圣堂和修士居室依石灰岩峭壁而建。",
+        "details": "马尔萨巴修道院坐落在汲沦谷一侧，属希腊东正教。修道院的小圣堂和修士居室依石灰岩峭壁而建。",
+        "geography": {
+          "authority_id": "supplement:auth:ps-public:kidron-valley-mar-saba-monastery",
+          "countries": [
+            "PS"
+          ],
+          "note": "Component 4 at N31 42 17 E35 19 52, converted from the submitted coordinates and checked within the named monastery. Represents the main compound alone.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Locates Deir Mar Saba at N31 42 17 E35 19 52 and describes its adaptation to the limestone cliffs of the Kidron Valley.",
+            "id": "auth:ps-public:kidron-valley-mar-saba-monastery:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the State of Palestine to UNESCO, UNESCO World Heritage Centre",
+            "revision": "Tentative List 6954, 13 January 2026, description and component 4. Original SHA-256 b8fa77d79942d39c694085e4f9f667657831d0efd9d209768b69df18e1915336.",
+            "title": "Monasteries of the Jerusalem Wilderness (El-Bariyah)",
+            "uri": "https://whc.unesco.org/en/tentativelists/6954/"
+          }
+        },
+        "id": "auth:ps-public:kidron-valley-mar-saba-monastery",
+        "location_precision": null,
+        "names": [
+          "马尔萨巴修道院",
+          "圣萨巴修道院",
+          "Mar Saba Monastery",
+          "Deir Mar Saba",
+          "دير مار سابا"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          35.3311111,
+          31.7047222
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Locates Deir Mar Saba at N31 42 17 E35 19 52 and describes its adaptation to the limestone cliffs of the Kidron Valley.",
+            "id": "auth:ps-public:kidron-valley-mar-saba-monastery:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the State of Palestine to UNESCO, UNESCO World Heritage Centre",
+            "revision": "Tentative List 6954, 13 January 2026, description and component 4. Original SHA-256 b8fa77d79942d39c694085e4f9f667657831d0efd9d209768b69df18e1915336.",
+            "title": "Monasteries of the Jerusalem Wilderness (El-Bariyah)",
+            "uri": "https://whc.unesco.org/en/tentativelists/6954/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 41 sides of its closed ring.",
+            "id": "auth:ps-public:kidron-valley-mar-saba-monastery:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 652796933 v13, 2026-09-22. Original SHA-256 f1b2edc9c6dbe9ee5bd26d16a058fa348f8e5a800af9857e0b12d715ee8dc5c9.",
+            "title": "Mar Saba Monastery · OpenStreetMap way 652796933 v13",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/652796933/13.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:ps-public:kidron-valley-mar-saba-monastery:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 652796933 v13, including constituent node versions. Original SHA-256 ed045ab69c0a3aa00c1ac117fcc2d98377b1fc25c68801f1fb20fa4000fdc7c2.",
+            "title": "Mar Saba Monastery · OpenStreetMap way 652796933 v13 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/652796933/full.json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6954/",
+        "title": "Deir Mar Saba, Monastery of Saint Sabas",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ps-unesco.html",
+          "sha256": "b8fa77d79942d39c694085e4f9f667657831d0efd9d209768b69df18e1915336",
+          "uri": "https://whc.unesco.org/en/tentativelists/6954/"
+        },
+        {
+          "filename": "ps-saba-v13.json",
+          "sha256": "f1b2edc9c6dbe9ee5bd26d16a058fa348f8e5a800af9857e0b12d715ee8dc5c9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/652796933/13.json"
+        },
+        {
+          "filename": "ps-saba-full.json",
+          "sha256": "ed045ab69c0a3aa00c1ac117fcc2d98377b1fc25c68801f1fb20fa4000fdc7c2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/652796933/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Named mausoleum node within a mapped building. This represents the tomb site, separate from the Khalifa House Museum to the south and the mosque to the north.",
+        "point": [
+          32.4885409,
+          15.6395472
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4720409590/3.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核实苏丹使馆条目与英国国家陆军博物馆藏品1973-05-42-149所示受损陵墓。具名节点4720409590位于建筑内，与南侧既有哈里发故居博物馆相距约93米，亦区别于北面的清真寺。重算原件SHA-256，以完整节点核对OSM 1227518702 v1的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Named mausoleum node within a mapped building. This represents the tomb site, separate from the Khalifa House Museum to the south and the mosque to the north.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Embassy of the Republic of the Sudan, The Hague",
+          "National Army Museum, London",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Mahdi’s mausoleum in Omdurman is a landmark of Sudan’s Mahdist heritage. A photograph from 1898 shows the damaged mausoleum beyond a courtyard.",
+        "description_zh": "恩图曼的马赫迪陵是苏丹马赫迪时期的历史地标。在一张摄于1898年的照片中，庭院后方可见受损的陵墓。",
+        "details": "恩图曼的马赫迪陵是苏丹马赫迪时期的历史地标。在一张摄于1898年的照片中，庭院后方可见受损的陵墓。",
+        "geography": {
+          "authority_id": "supplement:auth:sd-public:omdurman-mahdi-mausoleum",
+          "countries": [
+            "SD"
+          ],
+          "note": "Named mausoleum node within a mapped building. This represents the tomb site, separate from the Khalifa House Museum to the south and the mosque to the north.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The entry on the Mahdi’s Tomb places it in Omdurman and identifies its significance to Sudanese heritage of the Mahdist period.",
+            "id": "auth:sd-public:omdurman-mahdi-mausoleum:source-1",
+            "license": null,
+            "publisher": "Embassy of the Republic of the Sudan, The Hague",
+            "revision": "Omdurman entries, The Mahdi’s Tomb. Original SHA-256 3eee2873e34c09d8370984fc4c5ecffac4b16f1052df785c9e6daa881a3b4819.",
+            "title": "Museums in Sudan",
+            "uri": "https://www.sudanembassy.nl/museums-in-sudan/"
+          }
+        },
+        "id": "auth:sd-public:omdurman-mahdi-mausoleum",
+        "location_precision": null,
+        "names": [
+          "恩图曼马赫迪陵",
+          "The Mahdi’s Tomb, Omdurman",
+          "Imam Al-Mahdi Tomb"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.4885409,
+          15.6395472
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The entry on the Mahdi’s Tomb places it in Omdurman and identifies its significance to Sudanese heritage of the Mahdist period.",
+            "id": "auth:sd-public:omdurman-mahdi-mausoleum:source-1",
+            "license": null,
+            "publisher": "Embassy of the Republic of the Sudan, The Hague",
+            "revision": "Omdurman entries, The Mahdi’s Tomb. Original SHA-256 3eee2873e34c09d8370984fc4c5ecffac4b16f1052df785c9e6daa881a3b4819.",
+            "title": "Museums in Sudan",
+            "uri": "https://www.sudanembassy.nl/museums-in-sudan/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum identifies the damaged mausoleum in the background of an 1898 courtyard photograph.",
+            "id": "auth:sd-public:omdurman-mahdi-mausoleum:source-2",
+            "license": null,
+            "publisher": "National Army Museum, London",
+            "revision": "Collection object 1973-05-42-149, image 126158. Original SHA-256 6aad00d3137e3eaa23d076a8c4d4b9271bd0035620f1d2b44158ded597aee4b1.",
+            "title": "The Mahdi’s Tomb, Omdurman, September 1898",
+            "uri": "https://collection.nam.ac.uk/detail.php?acc=1973-05-42-149"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at 32.4885409, 15.6395472 (longitude, latitude).",
+            "id": "auth:sd-public:omdurman-mahdi-mausoleum:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 4720409590 v3, 2025-03-17. Original SHA-256 9ede7343412230c703744f8766680cb9180b82081bbccd32c54ccbcf9925aefb.",
+            "title": "The Madhi's Tomb · OpenStreetMap node 4720409590 v3",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4720409590/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides a containing polygon to cross-check the separately named landmark node.",
+            "id": "auth:sd-public:omdurman-mahdi-mausoleum:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1227518702 v1, 2023-11-29. Original SHA-256 9473d6ca4e969ef8b9bc19c970de8af814a015ff4731038d7f9aa5c8192afec7.",
+            "title": "Surrounding building · OpenStreetMap way 1227518702 v1",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1227518702/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:sd-public:omdurman-mahdi-mausoleum:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 1227518702 v1, including constituent node versions. Original SHA-256 996a3d251ee3c7ef237d2cdf518eacf58748aac7b500b996d190125e826f06d2.",
+            "title": "Surrounding building · OpenStreetMap way 1227518702 v1 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1227518702/full.json"
+          }
+        ],
+        "source_uri": "https://www.sudanembassy.nl/museums-in-sudan/",
+        "title": "Mahdi’s Mausoleum, Omdurman",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sd-embassy.html",
+          "sha256": "3eee2873e34c09d8370984fc4c5ecffac4b16f1052df785c9e6daa881a3b4819",
+          "uri": "https://www.sudanembassy.nl/museums-in-sudan/"
+        },
+        {
+          "filename": "sd-nam.html",
+          "sha256": "6aad00d3137e3eaa23d076a8c4d4b9271bd0035620f1d2b44158ded597aee4b1",
+          "uri": "https://collection.nam.ac.uk/detail.php?acc=1973-05-42-149"
+        },
+        {
+          "filename": "sd-mahdi-v3.json",
+          "sha256": "9ede7343412230c703744f8766680cb9180b82081bbccd32c54ccbcf9925aefb",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4720409590/3.json"
+        },
+        {
+          "filename": "sd-building-v1.json",
+          "sha256": "9473d6ca4e969ef8b9bc19c970de8af814a015ff4731038d7f9aa5c8192afec7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1227518702/1.json"
+        },
+        {
+          "filename": "sd-building-full.json",
+          "sha256": "996a3d251ee3c7ef237d2cdf518eacf58748aac7b500b996d190125e826f06d2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1227518702/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The named memorial node and the Wikidata point are both inside the African Solidarity Square ring. The record represents the monument alone.",
+        "point": [
+          45.3419989,
+          2.0391606
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4340149892/6.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对照索马里政府旅游资料和国家通讯社独立日纪念活动报道。具名节点4340149892与Q55608871的P625相差不足6米，均位于非洲团结广场内，仅计纪念碑。重算原件SHA-256，以完整节点核对OSM 5204947 v11的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "The named memorial node and the Wikidata point are both inside the African Solidarity Square ring. The record represents the monument alone.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Federal Republic of Somalia",
+          "Somali National News Agency (SONNA)",
+          "Wikidata contributors",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Daljirka Dahsoon is Mogadishu’s monument to the Unknown Soldier. It is a site of public remembrance during Somalia’s independence celebrations.",
+        "description_zh": "达尔吉尔卡·达赫松是摩加迪沙的无名战士纪念碑。索马里独立日庆典期间，人们在这里举行纪念活动。",
+        "details": "达尔吉尔卡·达赫松是摩加迪沙的无名战士纪念碑。索马里独立日庆典期间，人们在这里举行纪念活动。",
+        "geography": {
+          "authority_id": "supplement:auth:so-public:mogadishu-daljirka-dahsoon-monument",
+          "countries": [
+            "SO"
+          ],
+          "note": "The named memorial node and the Wikidata point are both inside the African Solidarity Square ring. The record represents the monument alone.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The official visitor guide names the Monument to the Unknown Soldier among the public memorials of Mogadishu.",
+            "id": "auth:so-public:mogadishu-daljirka-dahsoon-monument:source-1",
+            "license": null,
+            "publisher": "Federal Republic of Somalia",
+            "revision": "Tourism, Mogadishu entry. Original SHA-256 8d2bb8299bc8704211025a2d98bb8c376481ad73fd46d50f8aa8dac6be8b6066.",
+            "title": "Tourism, places to visit in Somalia",
+            "uri": "https://www.somalia.gov.so/about-somalia/tourism"
+          }
+        },
+        "id": "auth:so-public:mogadishu-daljirka-dahsoon-monument",
+        "location_precision": null,
+        "names": [
+          "摩加迪沙无名战士纪念碑",
+          "Tomb of the Unknown Soldier, Mogadishu",
+          "Daljirka Dahsoon"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          45.3419989,
+          2.0391606
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official visitor guide names the Monument to the Unknown Soldier among the public memorials of Mogadishu.",
+            "id": "auth:so-public:mogadishu-daljirka-dahsoon-monument:source-1",
+            "license": null,
+            "publisher": "Federal Republic of Somalia",
+            "revision": "Tourism, Mogadishu entry. Original SHA-256 8d2bb8299bc8704211025a2d98bb8c376481ad73fd46d50f8aa8dac6be8b6066.",
+            "title": "Tourism, places to visit in Somalia",
+            "uri": "https://www.somalia.gov.so/about-somalia/tourism"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies Daljirka Dahsoon in Mogadishu as the site of an Independence Day commemoration.",
+            "id": "auth:so-public:mogadishu-daljirka-dahsoon-monument:source-2",
+            "license": null,
+            "publisher": "Somali National News Agency (SONNA)",
+            "revision": "Khadar Aweis, 1 July 2025. Original SHA-256 fae41321c0156ff4a9b90608d4cf76452db041e3d828e22413f6e261a06ee961.",
+            "title": "President Hassan Lays Wreath at Daljirka Dahsoon in Honor of Somalia’s 65th Independence Anniversary",
+            "uri": "https://sonna.so/en/article/president-hassan-lays-wreath-at-daljirka-dahsoon-in-honor-of-somalias-65th-independence-anniversary"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The P625 coordinate at 45.342038 E, 2.039137 N lies within six metres of the mapped monument node.",
+            "id": "auth:so-public:mogadishu-daljirka-dahsoon-monument:source-3",
+            "license": "CC0 1.0",
+            "publisher": "Wikidata contributors",
+            "revision": "Wikidata revision 2014221096, P625. Original SHA-256 55fdd5a86f617631e8ba74708b0bf3c6db54634795ae072259a225c37bb2750f.",
+            "title": "Daljirka Dahsoon (Q55608871)",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q55608871.json?revision=2014221096"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at 45.3419989, 2.0391606 (longitude, latitude).",
+            "id": "auth:so-public:mogadishu-daljirka-dahsoon-monument:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 4340149892 v6, 2025-03-31. Original SHA-256 fa72917cdf1e1791ad9a59c8e5075463ca7b028fd66f2c7b926e0694cd326c1a.",
+            "title": "Tomb of the Unknown Soldier · OpenStreetMap node 4340149892 v6",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4340149892/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides a containing polygon to cross-check the separately named landmark node.",
+            "id": "auth:so-public:mogadishu-daljirka-dahsoon-monument:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 5204947 v11, 2026-10-11. Original SHA-256 e57e8f954a321898f3af634f8e1ba09ea4fda0a433af0682b08a13ad8940ad3a.",
+            "title": "African Solidarity Square · OpenStreetMap way 5204947 v11",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/5204947/11.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:so-public:mogadishu-daljirka-dahsoon-monument:source-6",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 5204947 v11, including constituent node versions. Original SHA-256 e26d007b2d1165050366132abeceaf2617f980ee9779485f8b930edd96ce1b11.",
+            "title": "African Solidarity Square · OpenStreetMap way 5204947 v11 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/5204947/full.json"
+          }
+        ],
+        "source_uri": "https://www.somalia.gov.so/about-somalia/tourism",
+        "title": "Daljirka Dahsoon, Mogadishu",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "so-tourism.html",
+          "sha256": "8d2bb8299bc8704211025a2d98bb8c376481ad73fd46d50f8aa8dac6be8b6066",
+          "uri": "https://www.somalia.gov.so/about-somalia/tourism"
+        },
+        {
+          "filename": "so-unknown.html",
+          "sha256": "fae41321c0156ff4a9b90608d4cf76452db041e3d828e22413f6e261a06ee961",
+          "uri": "https://sonna.so/en/article/president-hassan-lays-wreath-at-daljirka-dahsoon-in-honor-of-somalias-65th-independence-anniversary"
+        },
+        {
+          "filename": "so-daljirka-wd-pin.json",
+          "sha256": "55fdd5a86f617631e8ba74708b0bf3c6db54634795ae072259a225c37bb2750f",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q55608871.json?revision=2014221096"
+        },
+        {
+          "filename": "so-unknown-v6.json",
+          "sha256": "fa72917cdf1e1791ad9a59c8e5075463ca7b028fd66f2c7b926e0694cd326c1a",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4340149892/6.json"
+        },
+        {
+          "filename": "so-daljirka-square-v11.json",
+          "sha256": "e57e8f954a321898f3af634f8e1ba09ea4fda0a433af0682b08a13ad8940ad3a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/5204947/11.json"
+        },
+        {
+          "filename": "so-daljirka-square-full.json",
+          "sha256": "e26d007b2d1165050366132abeceaf2617f980ee9779485f8b930edd96ce1b11",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/5204947/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative inside the named theatre building on Rudaki Avenue. The Ayni memorial and the nearby public transport stops are separate features.",
+        "point": [
+          68.794885,
+          38.5687001
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1582118154/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核读塔吉克文化部门专访、亚洲加通讯社报道及剧院修缮报道。剧院名称、立面民族纹样与鲁达基大街建筑对应，未将艾尼纪念像计入。重算原件SHA-256，以完整节点核对OSM 1582118154 v1的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative inside the named theatre building on Rudaki Avenue. The Ayni memorial and the nearby public transport stops are separate features.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Khovar, National Information Agency of Tajikistan",
+          "Asia-Plus, Tajikistan",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Tajikistan’s heritage authorities identify the Ayni Opera and Ballet Theatre among Dushanbe’s architectural monuments. A report on its renovation describes the national motifs added to its façade.",
+        "description_zh": "塔吉克斯坦文化遗产部门将艾尼歌剧芭蕾舞剧院列为杜尚别的建筑遗产。有关修缮的报道记载了立面上新添的民族纹样。",
+        "details": "塔吉克斯坦文化遗产部门将艾尼歌剧芭蕾舞剧院列为杜尚别的建筑遗产。有关修缮的报道记载了立面上新添的民族纹样。",
+        "geography": {
+          "authority_id": "supplement:auth:tj-public:dushanbe-ayni-opera-ballet-theatre",
+          "countries": [
+            "TJ"
+          ],
+          "note": "Representative inside the named theatre building on Rudaki Avenue. The Ayni memorial and the nearby public transport stops are separate features.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "A Ministry of Culture heritage official names the Sadriddin Ayni Opera and Ballet Theatre among Dushanbe’s architectural monuments.",
+            "id": "auth:tj-public:dushanbe-ayni-opera-ballet-theatre:source-1",
+            "license": null,
+            "publisher": "Khovar, National Information Agency of Tajikistan",
+            "revision": "24 February 2020, interview with the Ministry of Culture’s heritage department. Original SHA-256 713bba94dc24325135b74ebb82fad30026a8d9c5df9edb5425562cd29e3214c6.",
+            "title": "Какие в Душанбе есть археологические, монументальные и архитектурные памятники?",
+            "uri": "https://khovar.tj/rus/2020/02/sprashivajte-otvechaem-kakie-v-dushanbe-est-arheologicheskie-monumentalnye-i-arhitekturnye-pamyatniki/"
+          }
+        },
+        "id": "auth:tj-public:dushanbe-ayni-opera-ballet-theatre",
+        "location_precision": null,
+        "names": [
+          "杜尚别萨德里丁·艾尼歌剧芭蕾舞剧院",
+          "Ayni Opera and Ballet Theatre",
+          "Театри опера ва балети ба номи Садриддин Айнӣ"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          68.794885,
+          38.5687001
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "A Ministry of Culture heritage official names the Sadriddin Ayni Opera and Ballet Theatre among Dushanbe’s architectural monuments.",
+            "id": "auth:tj-public:dushanbe-ayni-opera-ballet-theatre:source-1",
+            "license": null,
+            "publisher": "Khovar, National Information Agency of Tajikistan",
+            "revision": "24 February 2020, interview with the Ministry of Culture’s heritage department. Original SHA-256 713bba94dc24325135b74ebb82fad30026a8d9c5df9edb5425562cd29e3214c6.",
+            "title": "Какие в Душанбе есть археологические, монументальные и архитектурные памятники?",
+            "uri": "https://khovar.tj/rus/2020/02/sprashivajte-otvechaem-kakie-v-dushanbe-est-arheologicheskie-monumentalnye-i-arhitekturnye-pamyatniki/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Reports a heritage official’s identification of the Ayni theatre and the Somoni memorial complex as historically and architecturally significant.",
+            "id": "auth:tj-public:dushanbe-ayni-opera-ballet-theatre:source-2",
+            "license": null,
+            "publisher": "Asia-Plus, Tajikistan",
+            "revision": "28 April 2016, Ministry of Culture heritage assessment. Original SHA-256 cbaf0ce8381294cce2e86171da9de078aca30e9ea9ee1ceb0b6d9a5410ffaccd.",
+            "title": "Минкультуры: В Душанбе не 15, а лишь 4 объекта имеют историческую и архитектурную ценность",
+            "uri": "https://asiaplus.news/2016/04/28/minkultury-v-dushanbe-ne-15-a-lish-4-obekta-imeyut-istoricheskuyu-i-arhitekturnuyu-czennost/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Reports renovation of the Ayni theatre and the use of national ornament on the façade.",
+            "id": "auth:tj-public:dushanbe-ayni-opera-ballet-theatre:source-3",
+            "license": null,
+            "publisher": "Khovar, National Information Agency of Tajikistan",
+            "revision": "27 August 2008, interview with the director of the Ayni theatre. Original SHA-256 1a2886b9c13b61912d3103382d1b27a9d2e17fcb48946f8b332806437bf6ba2c.",
+            "title": "В марте театр оперы и балета предстанет в новом виде",
+            "uri": "https://khovar.tj/rus/2008/08/v-marte-teatr-opery-i-baleta-predstanet-v-novom-vide/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 24 sides of its closed ring.",
+            "id": "auth:tj-public:dushanbe-ayni-opera-ballet-theatre:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1582118154 v1, 2026-11-19. Original SHA-256 d0dd577572ab6129bf5d6ebfa3bd622bf116722d92303ae7bdf89c1cfacff158.",
+            "title": "Ayni Opera and Ballet Theatre · OpenStreetMap way 1582118154 v1",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1582118154/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:tj-public:dushanbe-ayni-opera-ballet-theatre:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 1582118154 v1, including constituent node versions. Original SHA-256 0dbffc28ffeaa1286e0168ebde963e0806dbe9136f86ff5b13fa138ede9da2cd.",
+            "title": "Ayni Opera and Ballet Theatre · OpenStreetMap way 1582118154 v1 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1582118154/full.json"
+          }
+        ],
+        "source_uri": "https://khovar.tj/rus/2020/02/sprashivajte-otvechaem-kakie-v-dushanbe-est-arheologicheskie-monumentalnye-i-arhitekturnye-pamyatniki/",
+        "title": "Sadriddin Ayni Opera and Ballet Theatre, Dushanbe",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tj-heritage-khovar.html",
+          "sha256": "713bba94dc24325135b74ebb82fad30026a8d9c5df9edb5425562cd29e3214c6",
+          "uri": "https://khovar.tj/rus/2020/02/sprashivajte-otvechaem-kakie-v-dushanbe-est-arheologicheskie-monumentalnye-i-arhitekturnye-pamyatniki/"
+        },
+        {
+          "filename": "tj-heritage-asia.html",
+          "sha256": "cbaf0ce8381294cce2e86171da9de078aca30e9ea9ee1ceb0b6d9a5410ffaccd",
+          "uri": "https://asiaplus.news/2016/04/28/minkultury-v-dushanbe-ne-15-a-lish-4-obekta-imeyut-istoricheskuyu-i-arhitekturnuyu-czennost/"
+        },
+        {
+          "filename": "tj-opera.html",
+          "sha256": "1a2886b9c13b61912d3103382d1b27a9d2e17fcb48946f8b332806437bf6ba2c",
+          "uri": "https://khovar.tj/rus/2008/08/v-marte-teatr-opery-i-baleta-predstanet-v-novom-vide/"
+        },
+        {
+          "filename": "tj-opera-v1.json",
+          "sha256": "d0dd577572ab6129bf5d6ebfa3bd622bf116722d92303ae7bdf89c1cfacff158",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1582118154/1.json"
+        },
+        {
+          "filename": "tj-opera-full.json",
+          "sha256": "0dbffc28ffeaa1286e0168ebde963e0806dbe9136f86ff5b13fa138ede9da2cd",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1582118154/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior representative of the named monument in the National Unity ensemble, distinct from the smaller memorial near the National Museum.",
+        "point": [
+          68.7853619,
+          38.5739365
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1375034135/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对照塔吉克文化部门专访与亚洲加通讯社报道，核实鲁达基大街民族团结建筑群及索莫尼纪念碑，以具名纪念碑轮廓定位。重算原件SHA-256，以完整节点核对OSM 1375034135 v2的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Interior representative of the named monument in the National Unity ensemble, distinct from the smaller memorial near the National Museum.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Khovar, National Information Agency of Tajikistan",
+          "Asia-Plus, Tajikistan",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The monument to Ismail Somoni forms part of Dushanbe’s National Unity complex on Rudaki Avenue. The Ministry of Culture identifies this ensemble among the city’s monuments.",
+        "description_zh": "伊斯梅尔·索莫尼纪念碑位于杜尚别鲁达基大街，是民族团结纪念建筑群的一部分。塔吉克斯坦文化部门将其列为该市的纪念性建筑。",
+        "details": "伊斯梅尔·索莫尼纪念碑位于杜尚别鲁达基大街，是民族团结纪念建筑群的一部分。塔吉克斯坦文化部门将其列为该市的纪念性建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:tj-public:dushanbe-ismail-somoni-monument",
+          "countries": [
+            "TJ"
+          ],
+          "note": "Interior representative of the named monument in the National Unity ensemble, distinct from the smaller memorial near the National Museum.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Locates the National Unity complex with the Ismail Somoni monument on Rudaki Avenue.",
+            "id": "auth:tj-public:dushanbe-ismail-somoni-monument:source-1",
+            "license": null,
+            "publisher": "Khovar, National Information Agency of Tajikistan",
+            "revision": "24 February 2020, interview with the Ministry of Culture’s heritage department. Original SHA-256 713bba94dc24325135b74ebb82fad30026a8d9c5df9edb5425562cd29e3214c6.",
+            "title": "Какие в Душанбе есть археологические, монументальные и архитектурные памятники?",
+            "uri": "https://khovar.tj/rus/2020/02/sprashivajte-otvechaem-kakie-v-dushanbe-est-arheologicheskie-monumentalnye-i-arhitekturnye-pamyatniki/"
+          }
+        },
+        "id": "auth:tj-public:dushanbe-ismail-somoni-monument",
+        "location_precision": null,
+        "names": [
+          "杜尚别伊斯梅尔·索莫尼纪念碑",
+          "Monument to Ismail Somoni",
+          "Ismoil Somoni statue",
+          "Ҳайкали Исмоили Сомонӣ"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          68.7853619,
+          38.5739365
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Locates the National Unity complex with the Ismail Somoni monument on Rudaki Avenue.",
+            "id": "auth:tj-public:dushanbe-ismail-somoni-monument:source-1",
+            "license": null,
+            "publisher": "Khovar, National Information Agency of Tajikistan",
+            "revision": "24 February 2020, interview with the Ministry of Culture’s heritage department. Original SHA-256 713bba94dc24325135b74ebb82fad30026a8d9c5df9edb5425562cd29e3214c6.",
+            "title": "Какие в Душанбе есть археологические, монументальные и архитектурные памятники?",
+            "uri": "https://khovar.tj/rus/2020/02/sprashivajte-otvechaem-kakie-v-dushanbe-est-arheologicheskie-monumentalnye-i-arhitekturnye-pamyatniki/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Reports a heritage official’s identification of the Ayni theatre and the Somoni memorial complex as historically and architecturally significant.",
+            "id": "auth:tj-public:dushanbe-ismail-somoni-monument:source-2",
+            "license": null,
+            "publisher": "Asia-Plus, Tajikistan",
+            "revision": "28 April 2016, Ministry of Culture heritage assessment. Original SHA-256 cbaf0ce8381294cce2e86171da9de078aca30e9ea9ee1ceb0b6d9a5410ffaccd.",
+            "title": "Минкультуры: В Душанбе не 15, а лишь 4 объекта имеют историческую и архитектурную ценность",
+            "uri": "https://asiaplus.news/2016/04/28/minkultury-v-dushanbe-ne-15-a-lish-4-obekta-imeyut-istoricheskuyu-i-arhitekturnuyu-czennost/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 12 sides of its closed ring.",
+            "id": "auth:tj-public:dushanbe-ismail-somoni-monument:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1375034135 v2, 2025-09-28. Original SHA-256 274bd838b01938b2f196173427e18a73a8dd87d31a3b2a7fac8586c6d69867d8.",
+            "title": "Monument to Ismail Somoni · OpenStreetMap way 1375034135 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1375034135/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:tj-public:dushanbe-ismail-somoni-monument:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 1375034135 v2, including constituent node versions. Original SHA-256 490069aa3a1024fa39c13a477cd7c4bc9f0fb00619231960672ae666e5912f15.",
+            "title": "Monument to Ismail Somoni · OpenStreetMap way 1375034135 v2 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1375034135/full.json"
+          }
+        ],
+        "source_uri": "https://khovar.tj/rus/2020/02/sprashivajte-otvechaem-kakie-v-dushanbe-est-arheologicheskie-monumentalnye-i-arhitekturnye-pamyatniki/",
+        "title": "Ismail Somoni Monument, Dushanbe",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tj-heritage-khovar.html",
+          "sha256": "713bba94dc24325135b74ebb82fad30026a8d9c5df9edb5425562cd29e3214c6",
+          "uri": "https://khovar.tj/rus/2020/02/sprashivajte-otvechaem-kakie-v-dushanbe-est-arheologicheskie-monumentalnye-i-arhitekturnye-pamyatniki/"
+        },
+        {
+          "filename": "tj-heritage-asia.html",
+          "sha256": "cbaf0ce8381294cce2e86171da9de078aca30e9ea9ee1ceb0b6d9a5410ffaccd",
+          "uri": "https://asiaplus.news/2016/04/28/minkultury-v-dushanbe-ne-15-a-lish-4-obekta-imeyut-istoricheskuyu-i-arhitekturnuyu-czennost/"
+        },
+        {
+          "filename": "tj-isma-v2.json",
+          "sha256": "274bd838b01938b2f196173427e18a73a8dd87d31a3b2a7fac8586c6d69867d8",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1375034135/2.json"
+        },
+        {
+          "filename": "tj-isma-full.json",
+          "sha256": "490069aa3a1024fa39c13a477cd7c4bc9f0fb00619231960672ae666e5912f15",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1375034135/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative inside the mapped monument footprint, distinct from the public garden as a whole and from the nearby Pushkin memorial.",
+        "point": [
+          58.3846057,
+          37.9396269
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/267021789/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核读土库曼斯坦国营通讯社城市史中卡列林、彩釉瓷砖及地毯纹样记载。定位纪念碑本体，与约133米外的普希金纪念像区分。重算原件SHA-256，以完整节点核对OSM 267021789 v11的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative inside the mapped monument footprint, distinct from the public garden as a whole and from the nearby Pushkin memorial.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Turkmenistan: Golden Age, State News Agency of Turkmenistan",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Alexander Karelin’s monument to Lenin in Ashgabat features coloured glazed tiles. Their designs draw on patterns found in Turkmen carpets.",
+        "description_zh": "阿什哈巴德的列宁纪念碑由亚历山大·卡列林设计，表面的彩釉瓷砖借用了土库曼地毯的纹样。",
+        "details": "阿什哈巴德的列宁纪念碑由亚历山大·卡列林设计，表面的彩釉瓷砖借用了土库曼地毯的纹样。",
+        "geography": {
+          "authority_id": "supplement:auth:tm-public:ashgabat-lenin-monument",
+          "countries": [
+            "TM"
+          ],
+          "note": "Representative inside the mapped monument footprint, distinct from the public garden as a whole and from the nearby Pushkin memorial.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The urban history identifies Alexander Karelin’s Lenin monument and its colourful ceramic decoration inspired by Turkmen carpet patterns.",
+            "id": "auth:tm-public:ashgabat-lenin-monument:source-1",
+            "license": null,
+            "publisher": "Turkmenistan: Golden Age, State News Agency of Turkmenistan",
+            "revision": "Culture, 13 May 2021. Original SHA-256 669ae4106cd17d4938fca5ba30b0e9bd76d513a2d661048a772ec73aea0750a0.",
+            "title": "History of Ashgabat: Time of big changes",
+            "uri": "https://www.turkmenistan.gov.tm/en/post/54428/history-ashgabat-time-big-changes"
+          }
+        },
+        "id": "auth:tm-public:ashgabat-lenin-monument",
+        "location_precision": null,
+        "names": [
+          "阿什哈巴德列宁纪念碑",
+          "Lenin Monumenti",
+          "Lenin Monument, Turkmenistan"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          58.3846057,
+          37.9396269
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The urban history identifies Alexander Karelin’s Lenin monument and its colourful ceramic decoration inspired by Turkmen carpet patterns.",
+            "id": "auth:tm-public:ashgabat-lenin-monument:source-1",
+            "license": null,
+            "publisher": "Turkmenistan: Golden Age, State News Agency of Turkmenistan",
+            "revision": "Culture, 13 May 2021. Original SHA-256 669ae4106cd17d4938fca5ba30b0e9bd76d513a2d661048a772ec73aea0750a0.",
+            "title": "History of Ashgabat: Time of big changes",
+            "uri": "https://www.turkmenistan.gov.tm/en/post/54428/history-ashgabat-time-big-changes"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 4 sides of its closed ring.",
+            "id": "auth:tm-public:ashgabat-lenin-monument:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 267021789 v11, 2026-02-24. Original SHA-256 d399648d903cc82c987c6884adab246e9d562402a713cc8dce5c61633045c0d4.",
+            "title": "Lenin Monument · OpenStreetMap way 267021789 v11",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/267021789/11.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:tm-public:ashgabat-lenin-monument:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 267021789 v11, including constituent node versions. Original SHA-256 e53c03f0a4de7ccf246a3749bddf3109686898f69abbf7b226e6a5f90ba580b2.",
+            "title": "Lenin Monument · OpenStreetMap way 267021789 v11 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/267021789/full.json"
+          }
+        ],
+        "source_uri": "https://www.turkmenistan.gov.tm/en/post/54428/history-ashgabat-time-big-changes",
+        "title": "Lenin Monument, Ashgabat",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tm-soviet.html",
+          "sha256": "669ae4106cd17d4938fca5ba30b0e9bd76d513a2d661048a772ec73aea0750a0",
+          "uri": "https://www.turkmenistan.gov.tm/en/post/54428/history-ashgabat-time-big-changes"
+        },
+        {
+          "filename": "tm-lenin-v11.json",
+          "sha256": "d399648d903cc82c987c6884adab246e9d562402a713cc8dce5c61633045c0d4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/267021789/11.json"
+        },
+        {
+          "filename": "tm-lenin-full.json",
+          "sha256": "e53c03f0a4de7ccf246a3749bddf3109686898f69abbf7b226e6a5f90ba580b2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/267021789/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The named bust node lies inside the mapped Pushkin Square park. The record covers the memorial alone, separate from the adjacent street and park.",
+        "point": [
+          58.3857172,
+          37.9388187
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/5787214853/4.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核读两篇国营通讯社城市史和纪念报道。普希金纪念像节点5787214853位于同名花园内，区别于附近列宁纪念碑。重算原件SHA-256，以完整节点核对OSM 91302861 v11的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "The named bust node lies inside the mapped Pushkin Square park. The record covers the memorial alone, separate from the adjacent street and park.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Turkmenistan: Golden Age, State News Agency of Turkmenistan",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The memorial to the poet Alexander Pushkin stands in a public garden in Ashgabat. The city’s history places the monument near the former regional library and schools.",
+        "description_zh": "诗人亚历山大·普希金的纪念像坐落在阿什哈巴德的一座公共花园里。城市史资料记载，昔日的地区图书馆和学校就在附近。",
+        "details": "诗人亚历山大·普希金的纪念像坐落在阿什哈巴德的一座公共花园里。城市史资料记载，昔日的地区图书馆和学校就在附近。",
+        "geography": {
+          "authority_id": "supplement:auth:tm-public:ashgabat-pushkin-memorial",
+          "countries": [
+            "TM"
+          ],
+          "note": "The named bust node lies inside the mapped Pushkin Square park. The record covers the memorial alone, separate from the adjacent street and park.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The urban history describes the surviving Pushkin monument in its original public garden setting near former schools and the regional library.",
+            "id": "auth:tm-public:ashgabat-pushkin-memorial:source-1",
+            "license": null,
+            "publisher": "Turkmenistan: Golden Age, State News Agency of Turkmenistan",
+            "revision": "Culture, 6 May 2021. Original SHA-256 706be13223d5f98c0162081a7b18952ac75a24a25ad5418a6cf2d59c55925f89.",
+            "title": "History of Ashgabat: At the dawn of the XX century",
+            "uri": "https://www.turkmenistan.gov.tm/en/post/54136/history-ashgabat-dawn-xx-century"
+          }
+        },
+        "id": "auth:tm-public:ashgabat-pushkin-memorial",
+        "location_precision": null,
+        "names": [
+          "阿什哈巴德普希金纪念像",
+          "A.S. Puşkin",
+          "A.S. Pushkin, Ashgabat",
+          "Pushkin Monument, Ashgabat"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          58.3857172,
+          37.9388187
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The urban history describes the surviving Pushkin monument in its original public garden setting near former schools and the regional library.",
+            "id": "auth:tm-public:ashgabat-pushkin-memorial:source-1",
+            "license": null,
+            "publisher": "Turkmenistan: Golden Age, State News Agency of Turkmenistan",
+            "revision": "Culture, 6 May 2021. Original SHA-256 706be13223d5f98c0162081a7b18952ac75a24a25ad5418a6cf2d59c55925f89.",
+            "title": "History of Ashgabat: At the dawn of the XX century",
+            "uri": "https://www.turkmenistan.gov.tm/en/post/54136/history-ashgabat-dawn-xx-century"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the Pushkin monument as a gathering place for commemorations in the park by the street bearing his name.",
+            "id": "auth:tm-public:ashgabat-pushkin-memorial:source-2",
+            "license": null,
+            "publisher": "Turkmenistan: Golden Age, State News Agency of Turkmenistan",
+            "revision": "Culture, 6 June 2019. Original SHA-256 f205e513a49b7c49570ec8ea055842a8183cd60f5ada55400e7a69e3d33c65f2.",
+            "title": "Ashgabat Celebrates 220th Anniversary of Alexander Pushkin’s Birth",
+            "uri": "https://turkmenistan.gov.tm/en/post/12793/ashgabat-celebrates-220th-anniversary-of-alexander-pushkin%e2%80%99s-birth"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at 58.3857172, 37.9388187 (longitude, latitude).",
+            "id": "auth:tm-public:ashgabat-pushkin-memorial:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 5787214853 v4, 2025-12-14. Original SHA-256 b347e410f86a5f80d404292fcf7a584a4a93d07438ab27376f1f7a478c8e9474.",
+            "title": "A.S. Pushkin · OpenStreetMap node 5787214853 v4",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/5787214853/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides a containing polygon to cross-check the separately named landmark node.",
+            "id": "auth:tm-public:ashgabat-pushkin-memorial:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 91302861 v11, 2026-02-23. Original SHA-256 635ba1a56ef4b0921d8f19301f94bda441bfc0a2820bd76429f53a508a3652c3.",
+            "title": "Pushkin Square · OpenStreetMap way 91302861 v11",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/91302861/11.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:tm-public:ashgabat-pushkin-memorial:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 91302861 v11, including constituent node versions. Original SHA-256 4e829f2078a91a5b31104d6f144efa3c9a6b0937d9b1a2039350f7432005b86d.",
+            "title": "Pushkin Square · OpenStreetMap way 91302861 v11 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/91302861/full.json"
+          }
+        ],
+        "source_uri": "https://www.turkmenistan.gov.tm/en/post/54136/history-ashgabat-dawn-xx-century",
+        "title": "Alexander Pushkin Memorial, Ashgabat",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tm-story.html",
+          "sha256": "706be13223d5f98c0162081a7b18952ac75a24a25ad5418a6cf2d59c55925f89",
+          "uri": "https://www.turkmenistan.gov.tm/en/post/54136/history-ashgabat-dawn-xx-century"
+        },
+        {
+          "filename": "tm-pushkin.html",
+          "sha256": "f205e513a49b7c49570ec8ea055842a8183cd60f5ada55400e7a69e3d33c65f2",
+          "uri": "https://turkmenistan.gov.tm/en/post/12793/ashgabat-celebrates-220th-anniversary-of-alexander-pushkin%e2%80%99s-birth"
+        },
+        {
+          "filename": "tm-pushkin-v4.json",
+          "sha256": "b347e410f86a5f80d404292fcf7a584a4a93d07438ab27376f1f7a478c8e9474",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/5787214853/4.json"
+        },
+        {
+          "filename": "tm-square-v11.json",
+          "sha256": "635ba1a56ef4b0921d8f19301f94bda441bfc0a2820bd76429f53a508a3652c3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/91302861/11.json"
+        },
+        {
+          "filename": "tm-square-full.json",
+          "sha256": "4e829f2078a91a5b31104d6f144efa3c9a6b0937d9b1a2039350f7432005b86d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/91302861/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative inside the named castle footprint, distinct from Mount Sira and the adjacent city district. The city-level submission point is not used.",
+        "point": [
+          45.0497236,
+          12.778968
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/95428201/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核读也门提交的预备名单6858中明确列出的锡拉城堡，与地图所标城堡的阿拉伯文及英文名对应，区别于山体和整座港城。重算原件SHA-256，以完整节点核对OSM 95428201 v8的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative inside the named castle footprint, distinct from Mount Sira and the adjacent city district. The city-level submission point is not used.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Permanent Delegation of the Republic of Yemen to UNESCO, UNESCO World Heritage Centre",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Sira Castle is a landmark in the historic port of Aden. Yemen’s heritage submission highlights it among the monuments of the old city.",
+        "description_zh": "锡拉城堡是历史港城亚丁的一处地标。也门提交的遗产资料将其列为亚丁老城的重要古迹之一。",
+        "details": "锡拉城堡是历史港城亚丁的一处地标。也门提交的遗产资料将其列为亚丁老城的重要古迹之一。",
+        "geography": {
+          "authority_id": "supplement:auth:ye-public:aden-sira-castle",
+          "countries": [
+            "YE"
+          ],
+          "note": "Representative inside the named castle footprint, distinct from Mount Sira and the adjacent city district. The city-level submission point is not used.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Singles out Sira Castle among the principal historic monuments in Aden.",
+            "id": "auth:ye-public:aden-sira-castle:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the Republic of Yemen to UNESCO, UNESCO World Heritage Centre",
+            "revision": "Tentative List 6858, 20 June 2025, description and justification. Original SHA-256 3064d21ac8349558ed0582463d1eb9bd798565e0403e4cdabe3f2e4eabc32560.",
+            "title": "The Historic City of Aden",
+            "uri": "https://whc.unesco.org/en/tentativelists/6858/"
+          }
+        },
+        "id": "auth:ye-public:aden-sira-castle",
+        "location_precision": null,
+        "names": [
+          "亚丁锡拉城堡",
+          "Sira Castle",
+          "قلعة صيرة"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          45.0497236,
+          12.778968
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Singles out Sira Castle among the principal historic monuments in Aden.",
+            "id": "auth:ye-public:aden-sira-castle:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the Republic of Yemen to UNESCO, UNESCO World Heritage Centre",
+            "revision": "Tentative List 6858, 20 June 2025, description and justification. Original SHA-256 3064d21ac8349558ed0582463d1eb9bd798565e0403e4cdabe3f2e4eabc32560.",
+            "title": "The Historic City of Aden",
+            "uri": "https://whc.unesco.org/en/tentativelists/6858/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 30 sides of its closed ring.",
+            "id": "auth:ye-public:aden-sira-castle:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 95428201 v8, 2024-11-27. Original SHA-256 f2e767d579fd1063a8feb44071c501ae6823f70f77173fea03b431fe11d8c748.",
+            "title": "Sira Castle · OpenStreetMap way 95428201 v8",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/95428201/8.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:ye-public:aden-sira-castle:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 95428201 v8, including constituent node versions. Original SHA-256 d0241efba06235d440b825b6ccf831158cefbb440d786b790e7b390972e0da07.",
+            "title": "Sira Castle · OpenStreetMap way 95428201 v8 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/95428201/full.json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6858/",
+        "title": "Sira Castle, Aden",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ye-aden.html",
+          "sha256": "3064d21ac8349558ed0582463d1eb9bd798565e0403e4cdabe3f2e4eabc32560",
+          "uri": "https://whc.unesco.org/en/tentativelists/6858/"
+        },
+        {
+          "filename": "ye-sira-v8.json",
+          "sha256": "f2e767d579fd1063a8feb44071c501ae6823f70f77173fea03b431fe11d8c748",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/95428201/8.json"
+        },
+        {
+          "filename": "ye-sira-full.json",
+          "sha256": "d0241efba06235d440b825b6ccf831158cefbb440d786b790e7b390972e0da07",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/95428201/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative within the named historic reservoir footprint, marking the cistern ensemble. The city-level submission coordinate is not used for this individual feature.",
+        "point": [
+          45.029108,
+          12.774598
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/172897425/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核读也门提交的预备名单6858关于塔维拉蓄水池及雨水排导系统的说明。按具名池区取点，未使用城市中心坐标。重算原件SHA-256，以完整节点核对OSM 172897425 v5的固定版本与闭合轮廓，代表点严格位于内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative within the named historic reservoir footprint, marking the cistern ensemble. The city-level submission coordinate is not used for this individual feature.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Permanent Delegation of the Republic of Yemen to UNESCO, UNESCO World Heritage Centre",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Tawila cisterns belong to the historic rainwater system of Aden. Runoff from the plateau collected in reservoirs, with overflow carried away through channels.",
+        "description_zh": "塔维拉蓄水池群是亚丁历史集雨系统的一部分。高地汇集的雨水流入蓄水池，多余的水则经沟渠排出。",
+        "details": "塔维拉蓄水池群是亚丁历史集雨系统的一部分。高地汇集的雨水流入蓄水池，多余的水则经沟渠排出。",
+        "geography": {
+          "authority_id": "supplement:auth:ye-public:aden-tawila-cisterns",
+          "countries": [
+            "YE"
+          ],
+          "note": "Representative within the named historic reservoir footprint, marking the cistern ensemble. The city-level submission coordinate is not used for this individual feature.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Names the Tawila cisterns in Aden and explains how rainwater moved between the plateau, reservoirs and overflow channels.",
+            "id": "auth:ye-public:aden-tawila-cisterns:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the Republic of Yemen to UNESCO, UNESCO World Heritage Centre",
+            "revision": "Tentative List 6858, 20 June 2025, description and justification. Original SHA-256 3064d21ac8349558ed0582463d1eb9bd798565e0403e4cdabe3f2e4eabc32560.",
+            "title": "The Historic City of Aden",
+            "uri": "https://whc.unesco.org/en/tentativelists/6858/"
+          }
+        },
+        "id": "auth:ye-public:aden-tawila-cisterns",
+        "location_precision": null,
+        "names": [
+          "亚丁塔维拉蓄水池群",
+          "Aden Cisterns",
+          "Sahareej al-Tawila",
+          "صهاريج عدن"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          45.029108,
+          12.774598
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Names the Tawila cisterns in Aden and explains how rainwater moved between the plateau, reservoirs and overflow channels.",
+            "id": "auth:ye-public:aden-tawila-cisterns:source-1",
+            "license": null,
+            "publisher": "Permanent Delegation of the Republic of Yemen to UNESCO, UNESCO World Heritage Centre",
+            "revision": "Tentative List 6858, 20 June 2025, description and justification. Original SHA-256 3064d21ac8349558ed0582463d1eb9bd798565e0403e4cdabe3f2e4eabc32560.",
+            "title": "The Historic City of Aden",
+            "uri": "https://whc.unesco.org/en/tentativelists/6858/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 20 sides of its closed ring.",
+            "id": "auth:ye-public:aden-tawila-cisterns:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 172897425 v5, 2020-04-13. Original SHA-256 1b45207fe7d959a43f4a4b3d81d41a8d98e9448b3e01d12ba652bfa9fb138ea3.",
+            "title": "Cisterns of Tawila · OpenStreetMap way 172897425 v5",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/172897425/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:ye-public:aden-tawila-cisterns:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 172897425 v5, including constituent node versions. Original SHA-256 714f37693f7301fd24efce44f4c0f4abb0ff9b79deb0d3e15d99ae04f26e5a4c.",
+            "title": "Cisterns of Tawila · OpenStreetMap way 172897425 v5 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/172897425/full.json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6858/",
+        "title": "Cisterns of Tawila, Aden",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ye-aden.html",
+          "sha256": "3064d21ac8349558ed0582463d1eb9bd798565e0403e4cdabe3f2e4eabc32560",
+          "uri": "https://whc.unesco.org/en/tentativelists/6858/"
+        },
+        {
+          "filename": "ye-tawila-v5.json",
+          "sha256": "1b45207fe7d959a43f4a4b3d81d41a8d98e9448b3e01d12ba652bfa9fb138ea3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/172897425/5.json"
+        },
+        {
+          "filename": "ye-tawila-full.json",
+          "sha256": "714f37693f7301fd24efce44f4c0f4abb0ff9b79deb0d3e15d99ae04f26e5a4c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/172897425/full.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "非洲和亚洲历史遗址及纪念建筑"
+}

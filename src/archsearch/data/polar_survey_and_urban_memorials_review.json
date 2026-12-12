@@ -1,0 +1,571 @@
+{
+  "base_count": 8888,
+  "base_ids_sha256": "d518943964c01383c4034b3bb26d393a15b9863fae87fb915d1276ec4178f4fc",
+  "base_sites_sha256": "7d0272e2f5b8e3bfc20fd7fc15b55a980549d036e722334907da1f8bf1bb285c",
+  "cohort_version": "polar-survey-and-urban-memorials-v1",
+  "corpus_version": "global-v27",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "原报告表列经纬度与附图存在差异，未用作定位。采用挪威极地研究所对同名冰川的官方代表点，不表示仪器原址或现存设施。",
+        "point": [
+          3.3833334,
+          -54.443
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.npolar.no/placename/d97641c6-4c68-56e7-bb37-492c952b77da",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read Skrifter 175, printed pp. 72–73, figure 2 and table 1. RGL is identified as Randi Glacier. Cross-checked Randibreen against GeoNames BV 3371189 and used the Norwegian Polar Institute’s official glacier point only. Conflicting station coordinates were excluded.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "原报告表列经纬度与附图存在差异，未用作定位。采用挪威极地研究所对同名冰川的官方代表点，不表示仪器原址或现存设施。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Norwegian Polar Institute",
+          "GeoNames"
+        ],
+        "description": "The Norwegian expedition listed Randi Glacier as the site of a temporary seismograph in its microearthquake survey. The point represents the named glacier only.",
+        "description_zh": "挪威南极考察报告将兰迪冰川列为微震观测临时台站 RGL 的所在地。这里只标示考察涉及的冰川范围。",
+        "details": "挪威南极考察报告将兰迪冰川列为微震观测临时台站 RGL 的所在地。这里只标示考察涉及的冰川范围。",
+        "geography": {
+          "authority_id": "supplement:auth:bv-public:randibreen-seismic-survey-area",
+          "countries": [
+            "BV"
+          ],
+          "note": "原报告表列经纬度与附图存在差异，未用作定位。采用挪威极地研究所对同名冰川的官方代表点，不表示仪器原址或现存设施。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Table 1 identifies Randi Glacier as a temporary seismic station in the 1978–79 expedition.",
+            "id": "auth:bv-public:randibreen-seismic-survey-area:source-1",
+            "license": null,
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Skrifter 175 (1981), p. 73, fig. 2 and table 1. Open NVA attachment Skrifter175.pdf. Original SHA-256 e1eef30e7e905ec045619b6a5205e6596ff6ca96d9cc45c068f9dbe52caf934e.",
+            "title": "Bouvetøya · The microearthquake survey, station RGL",
+            "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+          }
+        },
+        "id": "auth:bv-public:randibreen-seismic-survey-area",
+        "location_precision": null,
+        "names": [
+          "布韦岛兰迪冰川地震考察区",
+          "Randibreen",
+          "Randi Glacier",
+          "RGL seismic station"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          3.3833334,
+          -54.443
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Table 1 identifies Randi Glacier as a temporary seismic station in the 1978–79 expedition.",
+            "id": "auth:bv-public:randibreen-seismic-survey-area:source-1",
+            "license": null,
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Skrifter 175 (1981), p. 73, fig. 2 and table 1. Open NVA attachment Skrifter175.pdf. Original SHA-256 e1eef30e7e905ec045619b6a5205e6596ff6ca96d9cc45c068f9dbe52caf934e.",
+            "title": "Bouvetøya · The microearthquake survey, station RGL",
+            "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Randi Glacier and Randibreen are alternate names for the same feature.",
+            "id": "auth:bv-public:randibreen-seismic-survey-area:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "BV.txt, entry 3371189, 2012-01-19. For names only. Original SHA-256 38293c2ad9961af10c32918fcb02a070e4b0fa21acf0be46840436183538e371.",
+            "title": "GeoNames · Randi Glacier · 3371189",
+            "uri": "https://download.geonames.org/export/dump/BV.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Randibreen is identified west of Nyknausen on the southern coast.",
+            "id": "auth:bv-public:randibreen-seismic-survey-area:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Place name d97641c6-4c68-56e7-bb37-492c952b77da, revision 2017-02-10. Original SHA-256 6924290444c162f87abe506f90ff15c956d577a2a1899ff3d06b45ed39cc5ee8.",
+            "title": "Randibreen · Official place names in Norwegian polar areas",
+            "uri": "https://api.npolar.no/placename/d97641c6-4c68-56e7-bb37-492c952b77da"
+          }
+        ],
+        "source_uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928",
+        "title": "Randi Glacier Historic Seismic Survey Area, Bouvet Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bv-skrifter175.pdf",
+          "sha256": "e1eef30e7e905ec045619b6a5205e6596ff6ca96d9cc45c068f9dbe52caf934e",
+          "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+        },
+        {
+          "filename": "bv-name.zip",
+          "sha256": "38293c2ad9961af10c32918fcb02a070e4b0fa21acf0be46840436183538e371",
+          "uri": "https://download.geonames.org/export/dump/BV.zip"
+        },
+        {
+          "filename": "bv-randi.json",
+          "sha256": "6924290444c162f87abe506f90ff15c956d577a2a1899ff3d06b45ed39cc5ee8",
+          "uri": "https://api.npolar.no/placename/d97641c6-4c68-56e7-bb37-492c952b77da"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 4714383（版本 7）内的代表点。仅标示金沙萨主教座堂主体。",
+        "point": [
+          15.2946051,
+          -4.3238212
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/4714383/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The September 2024 ACP account records the parish anniversary at Notre-Dame du Congo. Matched the Kinshasa cathedral listing to way 4714383 v7, rebuilt the footprint and verified its interior centroid.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 4714383（版本 7）内的代表点。仅标示金沙萨主教座堂主体。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Agence Congolaise de Presse",
+          "GCatholic",
+          "OpenStreetMap contributors"
+        ],
+        "description": "The metropolitan cathedral of Kinshasa hosted a service marking the parish’s seventy-fifth anniversary.",
+        "description_zh": "金沙萨总教区的主教座堂，堂区成立七十五周年纪念礼在这里举行。",
+        "details": "金沙萨总教区的主教座堂，堂区成立七十五周年纪念礼在这里举行。",
+        "geography": {
+          "authority_id": "supplement:auth:cd-public:kinshasa-notre-dame-du-congo-cathedral",
+          "countries": [
+            "CD"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 4714383（版本 7）内的代表点。仅标示金沙萨主教座堂主体。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "A service commemorated the 75th anniversary at the cathedral in Kinshasa.",
+            "id": "auth:cd-public:kinshasa-notre-dame-du-congo-cathedral:source-1",
+            "license": null,
+            "publisher": "Agence Congolaise de Presse",
+            "revision": "1 September 2024. Original SHA-256 43882668cf4efa3445a626861f251735d56c004507efe1ef1cf57b754b8e9761.",
+            "title": "Kinshasa · 75ème anniversaire de la cathédrale Notre-Dame du Congo",
+            "uri": "https://acp.cd/urbain/kinshasa-commemoration-du-75eme-anniversaire-de-la-cathedrale-notre-dame-du-congo/"
+          }
+        },
+        "id": "auth:cd-public:kinshasa-notre-dame-du-congo-cathedral",
+        "location_precision": null,
+        "names": [
+          "金沙萨刚果圣母主教座堂",
+          "Cathédrale Notre-Dame du Congo"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          15.2946051,
+          -4.3238212
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "A service commemorated the 75th anniversary at the cathedral in Kinshasa.",
+            "id": "auth:cd-public:kinshasa-notre-dame-du-congo-cathedral:source-1",
+            "license": null,
+            "publisher": "Agence Congolaise de Presse",
+            "revision": "1 September 2024. Original SHA-256 43882668cf4efa3445a626861f251735d56c004507efe1ef1cf57b754b8e9761.",
+            "title": "Kinshasa · 75ème anniversaire de la cathédrale Notre-Dame du Congo",
+            "uri": "https://acp.cd/urbain/kinshasa-commemoration-du-75eme-anniversaire-de-la-cathedrale-notre-dame-du-congo/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The directory identifies the cathedral of the Kinshasa archdiocese.",
+            "id": "auth:cd-public:kinshasa-notre-dame-du-congo-cathedral:source-2",
+            "license": null,
+            "publisher": "GCatholic",
+            "revision": "Church ID 1494. Original SHA-256 29ca84843dbe29e39b874cb2e011360f4bc239262a2a18db8c804a9c634d4dcc.",
+            "title": "Cathédrale Notre-Dame du Congo, Kinshasa",
+            "uri": "https://gcatholic.org/churches/africa/1494"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Cathédrale Notre-Dame du Congo (way 4714383).",
+            "id": "auth:cd-public:kinshasa-notre-dame-du-congo-cathedral:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2024-11-28. Original SHA-256 bc786480a3723cfccbd3a65a67edddd5d7ec3cb797b851e4dcb0d2e805a67db6.",
+            "title": "OpenStreetMap way 4714383 v7 · Cathédrale Notre-Dame du Congo",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/4714383/7.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Cathédrale Notre-Dame du Congo and its constituent nodes.",
+            "id": "auth:cd-public:kinshasa-notre-dame-du-congo-cathedral:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 fae3bca87d34107a1aaa93fa7ca7f6d0032a84effc2a50986a5d9f83e2f3c50b.",
+            "title": "OpenStreetMap way 4714383 v7 · Cathédrale Notre-Dame du Congo · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/4714383/full.json"
+          }
+        ],
+        "source_uri": "https://acp.cd/urbain/kinshasa-commemoration-du-75eme-anniversaire-de-la-cathedrale-notre-dame-du-congo/",
+        "title": "Our Lady of the Congo Cathedral, Kinshasa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cd-main.html",
+          "sha256": "43882668cf4efa3445a626861f251735d56c004507efe1ef1cf57b754b8e9761",
+          "uri": "https://acp.cd/urbain/kinshasa-commemoration-du-75eme-anniversaire-de-la-cathedrale-notre-dame-du-congo/"
+        },
+        {
+          "filename": "cd-church.html",
+          "sha256": "29ca84843dbe29e39b874cb2e011360f4bc239262a2a18db8c804a9c634d4dcc",
+          "uri": "https://gcatholic.org/churches/africa/1494"
+        },
+        {
+          "filename": "cd-object.json",
+          "sha256": "bc786480a3723cfccbd3a65a67edddd5d7ec3cb797b851e4dcb0d2e805a67db6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/4714383/7.json"
+        },
+        {
+          "filename": "cd-full.json",
+          "sha256": "fae3bca87d34107a1aaa93fa7ca7f6d0032a84effc2a50986a5d9f83e2f3c50b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/4714383/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 3737102551（版本 11）的公开位置。仅标示近现代纪念建筑，与牡丹峰古城墙遗址分开。",
+        "point": [
+          125.7531861,
+          39.0446761
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/3737102551/11.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the Korean and English monument names on node 3737102551 v11 and verified its coordinates. The two accounts support the location at Moran Hill and memorial purpose. This is separate from the historic walled area.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 3737102551（版本 11）的公开位置。仅标示近现代纪念建筑，与牡丹峰古城墙遗址分开。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Korean Central News Agency",
+          "Koryo Tours",
+          "OpenStreetMap contributors"
+        ],
+        "description": "This commemorative arch at the foot of Moran Hill marks the end of Japanese colonial rule in Korea.",
+        "description_zh": "平壤牡丹峰山麓的近现代纪念性拱门，纪念朝鲜半岛结束日本殖民统治。",
+        "details": "平壤牡丹峰山麓的近现代纪念性拱门，纪念朝鲜半岛结束日本殖民统治。",
+        "geography": {
+          "authority_id": "supplement:auth:kp-public:pyongyang-arch-of-triumph",
+          "countries": [
+            "KP"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 3737102551（版本 11）的公开位置。仅标示近现代纪念建筑，与牡丹峰古城墙遗址分开。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The monument stands at the foot of Moran Hill in Pyongyang.",
+            "id": "auth:kp-public:pyongyang-arch-of-triumph:source-1",
+            "license": null,
+            "publisher": "Korean Central News Agency",
+            "revision": "English archive, article 884ad8e87b15337f5bd716f98f721ac7. Original SHA-256 4ccef77bff5f3974b05c0743da32730cfad6001e175d61c7a75c51bf12818715.",
+            "title": "Grand Monuments Symbolic of Historic Feats of National Liberation",
+            "uri": "http://www.kcna.kp/en/article/detail/884ad8e87b15337f5bd716f98f721ac7"
+          }
+        },
+        "id": "auth:kp-public:pyongyang-arch-of-triumph",
+        "location_precision": null,
+        "names": [
+          "平壤凯旋门",
+          "개선문"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          125.7531861,
+          39.0446761
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The monument stands at the foot of Moran Hill in Pyongyang.",
+            "id": "auth:kp-public:pyongyang-arch-of-triumph:source-1",
+            "license": null,
+            "publisher": "Korean Central News Agency",
+            "revision": "English archive, article 884ad8e87b15337f5bd716f98f721ac7. Original SHA-256 4ccef77bff5f3974b05c0743da32730cfad6001e175d61c7a75c51bf12818715.",
+            "title": "Grand Monuments Symbolic of Historic Feats of National Liberation",
+            "uri": "http://www.kcna.kp/en/article/detail/884ad8e87b15337f5bd716f98f721ac7"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The memorial arch commemorates liberation from Japanese colonial rule.",
+            "id": "auth:kp-public:pyongyang-arch-of-triumph:source-2",
+            "license": null,
+            "publisher": "Koryo Tours",
+            "revision": "Public online record. Original SHA-256 e1cb6d668930da0f6fb576917cf813b118e79e0a9fc5a2e9c3eb27673ea6f02a.",
+            "title": "Arch of Triumph · North Korea Travel Guide",
+            "uri": "https://koryogroup.com/travel-guide/north-korea-guide-arch-of-triumph"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "개선문 / Arch of Triumph (node 3737102551).",
+            "id": "auth:kp-public:pyongyang-arch-of-triumph:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2022-12-15. Original SHA-256 900ffc53afd313493b20892a98198f388497a42a3fea67682b41a6a2348b692e.",
+            "title": "OpenStreetMap node 3737102551 v11 · 개선문 / Arch of Triumph",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/3737102551/11.json"
+          }
+        ],
+        "source_uri": "http://www.kcna.kp/en/article/detail/884ad8e87b15337f5bd716f98f721ac7",
+        "title": "Arch of Triumph, Pyongyang",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kp-monument.html",
+          "sha256": "4ccef77bff5f3974b05c0743da32730cfad6001e175d61c7a75c51bf12818715",
+          "uri": "http://www.kcna.kp/en/article/detail/884ad8e87b15337f5bd716f98f721ac7"
+        },
+        {
+          "filename": "kp-guide.html",
+          "sha256": "e1cb6d668930da0f6fb576917cf813b118e79e0a9fc5a2e9c3eb27673ea6f02a",
+          "uri": "https://koryogroup.com/travel-guide/north-korea-guide-arch-of-triumph"
+        },
+        {
+          "filename": "kp-object.json",
+          "sha256": "900ffc53afd313493b20892a98198f388497a42a3fea67682b41a6a2348b692e",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/3737102551/11.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 450419987（版本 4）内的代表点。以沙特清真寺别名与毛里塔尼亚通讯社记录交叉确认。",
+        "point": [
+          -15.9756456,
+          18.0904273
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/450419987/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the Saudi Mosque alias in the Mauritanian agency account and the Arabic restoration report. The 1972 and 1978 references support the decade only in this entry. Rebuilt way 450419987 v4 and checked its interior point and matching alias.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 450419987（版本 4）内的代表点。以沙特清真寺别名与毛里塔尼亚通讯社记录交叉确认。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Agence Mauritanienne d’Information",
+          "Agence Atlas Info",
+          "OpenStreetMap contributors"
+        ],
+        "description": "The capital’s King Faisal Mosque is also known as the Saudi Mosque. Local reporting on restoration places its origins in the 1970s.",
+        "description_zh": "努瓦克肖特的费萨尔国王清真寺又称沙特清真寺。当地有关修缮的报道将其建造历史追溯到二十世纪七十年代。",
+        "details": "努瓦克肖特的费萨尔国王清真寺又称沙特清真寺。当地有关修缮的报道将其建造历史追溯到二十世纪七十年代。",
+        "geography": {
+          "authority_id": "supplement:auth:mr-public:nouakchott-king-faisal-mosque",
+          "countries": [
+            "MR"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 450419987（版本 4）内的代表点。以沙特清真寺别名与毛里塔尼亚通讯社记录交叉确认。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "La Mosquée du Roi Faisal bin Abdulaziz est aussi appelée Mosquée saoudienne.",
+            "id": "auth:mr-public:nouakchott-king-faisal-mosque:source-1",
+            "license": null,
+            "publisher": "Agence Mauritanienne d’Information",
+            "revision": "3 December 2025, item 284734. Original SHA-256 c16a4542cf26a0248dea64c1b4f36b01d963444be64d10eb22d85f363404faef.",
+            "title": "Conférence à la Mosquée saoudienne de Nouakchott",
+            "uri": "https://ami.mr/fr/archives/284734"
+          }
+        },
+        "id": "auth:mr-public:nouakchott-king-faisal-mosque",
+        "location_precision": null,
+        "names": [
+          "努瓦克肖特费萨尔国王清真寺",
+          "Mosquée du Roi Faisal bin Abdulaziz",
+          "Mosquée saoudienne",
+          "المسجد السعودي"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -15.9756456,
+          18.0904273
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "La Mosquée du Roi Faisal bin Abdulaziz est aussi appelée Mosquée saoudienne.",
+            "id": "auth:mr-public:nouakchott-king-faisal-mosque:source-1",
+            "license": null,
+            "publisher": "Agence Mauritanienne d’Information",
+            "revision": "3 December 2025, item 284734. Original SHA-256 c16a4542cf26a0248dea64c1b4f36b01d963444be64d10eb22d85f363404faef.",
+            "title": "Conférence à la Mosquée saoudienne de Nouakchott",
+            "uri": "https://ami.mr/fr/archives/284734"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The report on restoration traces the mosque to the 1970s.",
+            "id": "auth:mr-public:nouakchott-king-faisal-mosque:source-2",
+            "license": null,
+            "publisher": "Agence Atlas Info",
+            "revision": "Article 31413. Original SHA-256 2cc33bdbca7fa649a9b552c326a67947aef16e956615f83a10417b66896f2aaa.",
+            "title": "ترميم المسجد السعودي",
+            "uri": "https://www.atlasinfo.info/node/31413"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The ministry documented work on the main mosque in Nouakchott.",
+            "id": "auth:mr-public:nouakchott-king-faisal-mosque:source-3",
+            "license": null,
+            "publisher": "Agence Mauritanienne d’Information",
+            "revision": "27 January 2023, item 215452. Original SHA-256 3442ff0e5e35a73f9068431aa049c6496c96b72ded5bb5d3810fb04275aa5f04.",
+            "title": "Achèvement du tapissage de la grande mosquée saoudienne",
+            "uri": "https://ami.mr/fr/archives/215452"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grande Mosquée المسجد الكبير / Mosquée saoudienne (way 450419987).",
+            "id": "auth:mr-public:nouakchott-king-faisal-mosque:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2025-02-23. Original SHA-256 8e62ecb4342b489af493f5152982ed207ff4fdbd825c114aa2b9c0bc5ece3c21.",
+            "title": "OpenStreetMap way 450419987 v4 · Grande Mosquée المسجد الكبير / Mosquée saoudienne",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/450419987/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Grande Mosquée المسجد الكبير / Mosquée saoudienne and its constituent nodes.",
+            "id": "auth:mr-public:nouakchott-king-faisal-mosque:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 07566aa5fe764d2308aa5ef7525a9810575e1d7962753a42ba9bf700e031d54d.",
+            "title": "OpenStreetMap way 450419987 v4 · Grande Mosquée المسجد الكبير / Mosquée saoudienne · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/450419987/full.json"
+          }
+        ],
+        "source_uri": "https://ami.mr/fr/archives/284734",
+        "title": "King Faisal Mosque, Nouakchott",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mr-pres.html",
+          "sha256": "c16a4542cf26a0248dea64c1b4f36b01d963444be64d10eb22d85f363404faef",
+          "uri": "https://ami.mr/fr/archives/284734"
+        },
+        {
+          "filename": "mr-restoration.html",
+          "sha256": "2cc33bdbca7fa649a9b552c326a67947aef16e956615f83a10417b66896f2aaa",
+          "uri": "https://www.atlasinfo.info/node/31413"
+        },
+        {
+          "filename": "mr-mosque.html",
+          "sha256": "3442ff0e5e35a73f9068431aa049c6496c96b72ded5bb5d3810fb04275aa5f04",
+          "uri": "https://ami.mr/fr/archives/215452"
+        },
+        {
+          "filename": "mr-object.json",
+          "sha256": "8e62ecb4342b489af493f5152982ed207ff4fdbd825c114aa2b9c0bc5ece3c21",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/450419987/4.json"
+        },
+        {
+          "filename": "mr-full.json",
+          "sha256": "07566aa5fe764d2308aa5ef7525a9810575e1d7962753a42ba9bf700e031d54d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/450419987/full.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "布韦岛考察区与非洲、亚洲城市地标"
+}
