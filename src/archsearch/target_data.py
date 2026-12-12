@@ -3941,6 +3941,174 @@ BAHAMIAN_LIGHTS_VILLAGES_AND_BELIZE_HERITAGE = NamedPlaceCohort(
     "691bbeba0aadb758047cbe5694303ac223bca8e9b170996b5a5037fbcb651ada",
 )
 
+NATIONAL_REGISTERS_YUNNAN = NamedPlaceCohort(
+    "national-registers-yunnan-v1",
+    "global-v30",
+    "national_registers_yunnan",
+    "bd0abfef5183696e1ae6205ade08a16be205123ead98cb56df6cfcf2e199093e",
+    "c15acfc898e2d5912baa744270d17b722317c0b543b1880334cc4609cab0712a",
+)
+
+HISTORIC_DISTRICTS_AND_CITY_SITES = NamedPlaceCohort(
+    "historic-districts-and-city-sites-v1",
+    "global-v30",
+    "historic_districts_and_city_sites",
+    "fd71d233d1c85d822f60df6e40500ec39a7f7a0b8f7ced73715b5bf79116c06d",
+    "d9e730efe52d31996c2628aae358a8ff0a0ae8d0ca7bcc120c2f29feb2a697fa",
+)
+
+HISTORIC_TOWN_REGISTERS = NamedPlaceCohort(
+    "historic-town-registers-v1",
+    "global-v30",
+    "historic_town_registers",
+    "ad7d02afe6db1501abd9f4ef156bd21baf6b23d1d6d26672e9bae551d91dd909",
+    "316bdb5960b19a71ee798db9d09e84423f29b08423e9d57551dcdeb31a18b9e6",
+)
+
+NINGXIA_WALLED_SITES_AND_HAINAN_BUILT_HERITAGE = NamedPlaceCohort(
+    "ningxia-walled-sites-and-hainan-built-heritage-v1",
+    "global-v30",
+    "ningxia_walled_sites_and_hainan_built_heritage",
+    "fee7d4d2112b00aa09e4351d4930f1d7b134727adc1ac9f52ff5746210fdf355",
+    "e7ddd0e15c0de8d755a18a90c75a4b8744fe6a44449c7f977d13dccd66b3a370",
+)
+
+CHONGQING_QIANJIANG_TOWN_HERITAGE_RECORDS = NamedPlaceCohort(
+    "chongqing-qianjiang-town-heritage-records-v1",
+    "global-v30",
+    "chongqing_qianjiang_town_heritage_records",
+    "a3645662c9349d8a25759278cbdb81aadc591c8096e929d6c45b4c2dc2867243",
+    "693513e837ad4a84f7297eda61ee8b0ae5f2b996d24bdeb8f56f34df28878065",
+)
+
+CHILE_CMN_ARCHAEOLOGY_AND_FORTS = NamedPlaceCohort(
+    "chile-cmn-archaeology-and-forts-v1",
+    "global-v30",
+    "chile_cmn_archaeology_and_forts",
+    "68024df2e6050bb4b0b8b4a97dbc051c36573d5b2f697bee26736f93bfa2851b",
+    "1330f6daa71626f85ece404fa115f72320cd6db5b6e9bc07475deced3b6cb786",
+)
+
+CHILE_CMN_CHURCHES_AND_MISSIONS = NamedPlaceCohort(
+    "chile-cmn-churches-and-missions-v1",
+    "global-v30",
+    "chile_cmn_churches_and_missions",
+    "2baaabcab04971857132c3259fa08d4918c3d7fdbcd215d3fb24d86546f173cc",
+    "bbe7f59c9bed8176155734b1342d80dd09202d29f234fabb00820ca8057b390b",
+)
+
+CHILE_CMN_INDUSTRIAL_AND_CIVIC_LANDMARKS = NamedPlaceCohort(
+    "chile-cmn-industrial-and-civic-landmarks-v1",
+    "global-v30",
+    "chile_cmn_industrial_and_civic_landmarks",
+    "3ffa83417f1efc240e9b0c1b0763f916e5ca7d1a8d898c7cc49480ac336c9963",
+    "1a76594c0b863cba5459df632a6f2479e4ec6a1f7c59cbb32936b2f19044905d",
+)
+
+FINNISH_VARK_HILLFORTS_AND_CASTLES = NamedPlaceCohort(
+    "finnish-vark-hillforts-and-castles-v1",
+    "global-v30",
+    "finnish_vark_hillforts_and_castles",
+    "b3501053781a7c0c9087d36221f7764e2f9533a98965fd7b146a440b5bad830d",
+    "537eca412574a79c0f09d7461d072dae527385ccceff8f5d36f1b1b5e1933732",
+)
+
+FINNISH_VARK_IRONWORKS_AND_CHURCH_SITES = NamedPlaceCohort(
+    "finnish-vark-ironworks-and-church-sites-v1",
+    "global-v30",
+    "finnish_vark_ironworks_and_church_sites",
+    "98422dcd3d34da9e59ac2ec542a46d9340e75ed15060dbf9acd8af78ee397279",
+    "3beb379e36cefec74964ede03a3b2fd1918d7146166850bf2e38883ab0f0635e",
+)
+
+FINNISH_VARK_ROCK_PAINTINGS = NamedPlaceCohort(
+    "finnish-vark-rock-paintings-v1",
+    "global-v30",
+    "finnish_vark_rock_paintings",
+    "c06e36018c9bc540a9494bc581e8f1ccb389c3441ae3a4bd369e837697be3157",
+    "ab9674f0c419d563fc36b786397e6adc8dacd4face1a666706e804e8a2511af4",
+)
+
+IRAQ_SAUDI_DARB_ZUBAYDAH_ROUTE = NamedPlaceCohort(
+    "iraq-saudi-darb-zubaydah-route-v1",
+    "global-v30",
+    "iraq_saudi_darb_zubaydah_route",
+    "755123580939d42a71272fdb6f0efdaf3398c1446459cb90a0998b9f61dc2a3f",
+    "670110a9dabc3b5faddab87ccb180187548608c6989d74172822e1e95d314e7a",
+)
+
+LITHUANIA_KVR_HILLFORTS = NamedPlaceCohort(
+    "lithuania-kvr-hillforts-v1",
+    "global-v30",
+    "lithuania_kvr_hillforts",
+    "5f44b7da8831b44bafc19472c14bafe5d1ca2fb0c0fcc87b24c03a978b12a7b7",
+    "9ec3969944e34eb7dcfa3dc190da41727c6e34d55d4869d3a3db06e4a24afd12",
+)
+
+QUITO_HISTORIC_CHURCHES_PALACE_AND_MILL = NamedPlaceCohort(
+    "quito-historic-churches-palace-and-mill-v1",
+    "global-v30",
+    "quito_historic_churches_palace_and_mill",
+    "5ed64bf312445f99944f58b8f5b3e767a2a6fe663cc4105b18e3eb29645606dd",
+    "80fca5197a322fb060b0652b86b8826e06bcf03d4702bfb514b0c6006ea2f9bb",
+)
+
+SAUDI_STONE_STRUCTURES_AND_ANCIENT_DAMS = NamedPlaceCohort(
+    "saudi-stone-structures-and-ancient-dams-v1",
+    "global-v30",
+    "saudi_stone_structures_and_ancient_dams",
+    "c9c6ad328e921da839684a03066e336bedc5018f0ce6bfd94d34a63367483ec2",
+    "24675406d1eba550d17b33fe9b7d113baf39c1d59448d572ad2af1ae1b203f12",
+)
+
+BENIN_HISTORIC_ROUTE_AND_ASMARA_LANDMARKS = NamedPlaceCohort(
+    "benin-historic-route-and-asmara-landmarks-v1",
+    "global-v30",
+    "benin_historic_route_and_asmara_landmarks",
+    "8214cd8f2b57c4778b2e5f3d0d716e6f0b082c610df2c156701f1c06b374b1ba",
+    "a4d9dc3c9fe3635fdc9fd9224a1281e0a0540f66659226c0da450c4e9a832dd9",
+)
+
+GUINEA_GAMBIA_COMOROS_HISTORIC_PLACES = NamedPlaceCohort(
+    "guinea-gambia-comoros-historic-places-v1",
+    "global-v30",
+    "guinea_gambia_comoros_historic_places",
+    "9cf2db116eead019654af9a81495f22484cd26f0fa1631f5b54baa0a636738c2",
+    "76a3274af24f4b55b78255dbcffe7115ededa43589f0bde18e21ae8df1d53b58",
+)
+
+PORT_VILA_CHURCH_ARCHIVE = NamedPlaceCohort(
+    "port-vila-church-archive-v1",
+    "global-v30",
+    "port_vila_church_archive",
+    "149c376f4d5b1ddc93ec685030bb9cce6e5468752b2959ebbedb42be907fe834",
+    "007321b5332e99554b741222c560220a7b6b3a11cfa459292d9bb0d21c3ccdfc",
+)
+
+BOUVET_OLAVTOPPEN_EXPEDITIONS = NamedPlaceCohort(
+    "bouvet-olavtoppen-expeditions-v1",
+    "global-v30",
+    "bouvet_olavtoppen_expeditions",
+    "71f0d9e2ff0ab68d9ce2768bff0af1dae645eb208f991b2015c360b1ceca0562",
+    "6eef855873ce0844c4c9a52d9a169bf8e4046bbaa55382f4e716eaba29b7f759",
+)
+
+BELIZE_MAYA_PLAZAS_AND_CULTURAL_LANDMARKS = NamedPlaceCohort(
+    "belize-maya-plazas-and-cultural-landmarks-v1",
+    "global-v30",
+    "belize_maya_plazas_and_cultural_landmarks",
+    "18f2c0d2ce076da6875bada463455d8509352bb8f99967e41b2f4b17323419f8",
+    "21fb88cae416b9ceb07b0cf23e3234d7a123fca3fb205d7fe900c9472f457d81",
+)
+
+PACIFIC_MEMORIALS_AND_EDUCATIONAL_HISTORY = NamedPlaceCohort(
+    "pacific-memorials-and-educational-history-v1",
+    "global-v30",
+    "pacific_memorials_and_educational_history",
+    "3ab0bc37d40399bb219445b826cb3cafeaf5c5af5488198d75c1190e87ac7b5c",
+    "52b4745249c374b296c14b489cc2a3e3736e87bd32a7c69ca9bef579fa3bc0a0",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -4393,6 +4561,27 @@ POINT_COHORTS = (
     MONTSERRAT_AND_AMERICAN_ISLAND_LANDMARKS,
     BAHAMIAN_LANDMARKS_AND_BELIZE_MAYA_CENTRES,
     BAHAMIAN_LIGHTS_VILLAGES_AND_BELIZE_HERITAGE,
+    NATIONAL_REGISTERS_YUNNAN,
+    HISTORIC_DISTRICTS_AND_CITY_SITES,
+    HISTORIC_TOWN_REGISTERS,
+    NINGXIA_WALLED_SITES_AND_HAINAN_BUILT_HERITAGE,
+    CHONGQING_QIANJIANG_TOWN_HERITAGE_RECORDS,
+    CHILE_CMN_ARCHAEOLOGY_AND_FORTS,
+    CHILE_CMN_CHURCHES_AND_MISSIONS,
+    CHILE_CMN_INDUSTRIAL_AND_CIVIC_LANDMARKS,
+    FINNISH_VARK_HILLFORTS_AND_CASTLES,
+    FINNISH_VARK_IRONWORKS_AND_CHURCH_SITES,
+    FINNISH_VARK_ROCK_PAINTINGS,
+    IRAQ_SAUDI_DARB_ZUBAYDAH_ROUTE,
+    LITHUANIA_KVR_HILLFORTS,
+    QUITO_HISTORIC_CHURCHES_PALACE_AND_MILL,
+    SAUDI_STONE_STRUCTURES_AND_ANCIENT_DAMS,
+    BENIN_HISTORIC_ROUTE_AND_ASMARA_LANDMARKS,
+    GUINEA_GAMBIA_COMOROS_HISTORIC_PLACES,
+    PORT_VILA_CHURCH_ARCHIVE,
+    BOUVET_OLAVTOPPEN_EXPEDITIONS,
+    BELIZE_MAYA_PLAZAS_AND_CULTURAL_LANDMARKS,
+    PACIFIC_MEMORIALS_AND_EDUCATIONAL_HISTORY,
 )
 
 

@@ -1,0 +1,155 @@
+{
+  "base_count": 12706,
+  "base_ids_sha256": "af3945105cc80bc0bf7801a2c9c017d2e1b1130e44990e5b2d90fe29ed02af00",
+  "base_sites_sha256": "e95ba96693240766ede4067ea3668dff4fae1cc461d0d96498cc30a55e29d400",
+  "cohort_version": "bouvet-olavtoppen-expeditions-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用挪威极地研究所 B0 地名库的峰顶代表点，表示有文献记录的考察活动地点，未定位具体降落点。",
+        "point": [
+          3.35,
+          -54.408
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.npolar.no/placename/f3556412-425e-5884-9a45-b6e695bd3778",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立核对挪威政府白皮书第18页专栏3.2关于四人登顶的记载、美国高山学刊对早期测绘活动的记录，核验挪威极地研究所 B0 地名库 Olavtoppen 坐标与许可。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用挪威极地研究所 B0 地名库的峰顶代表点，表示有文献记录的考察活动地点，未定位具体降落点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Norwegian Government",
+          "Damien Gildea · American Alpine Club",
+          "Norwegian Polar Institute",
+          "Norwegian Polar Institute · data.norge.no"
+        ],
+        "description": "Twentieth-century scientists mapping Bouvet Island sometimes landed by helicopter on its highest peak, Olavtoppen. Norway records a four-person expedition as the first to reach the summit on foot in February 2012.",
+        "description_zh": "20世纪的布韦岛测绘人员曾乘直升机在岛上最高峰奥拉夫峰降落。挪威政府记录了一支四人考察队于2012年2月首次徒步登顶的经历。",
+        "details": "20世纪的布韦岛测绘人员曾乘直升机在岛上最高峰奥拉夫峰降落。挪威政府记录了一支四人考察队于2012年2月首次徒步登顶的经历。",
+        "geography": {
+          "authority_id": "supplement:auth:bv-public:olavtoppen-research-summit",
+          "countries": [
+            "BV"
+          ],
+          "note": "采用挪威极地研究所 B0 地名库的峰顶代表点，表示有文献记录的考察活动地点，未定位具体降落点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The parliamentary paper identifies the four expedition members who first reached the summit on foot on 20 February 2012.",
+            "id": "auth:bv-public:olavtoppen-research-summit:source-1",
+            "license": null,
+            "publisher": "Norwegian Government",
+            "revision": "Published document, PDF page 18. Original SHA-256 0a830f6ef7d33aa4ba7c76fdb7382582d0de4a76546a370ae4dbc784577c5bd2.",
+            "title": "Norske interesser og politikk for Bouvetøya · Meld. St. 33 (2014–2015) · box 3.2",
+            "uri": "https://www.regjeringen.no/contentassets/3b9c5d88bb1f4ad2a01dc6d87cdf63ca/no/pdfs/stm201420150033000dddpdfs.pdf#page=18"
+          }
+        },
+        "id": "auth:bv-public:olavtoppen-research-summit",
+        "location_precision": null,
+        "names": [
+          "布韦岛奥拉夫峰历史考察区",
+          "Olavtoppen"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          3.35,
+          -54.408
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The parliamentary paper identifies the four expedition members who first reached the summit on foot on 20 February 2012.",
+            "id": "auth:bv-public:olavtoppen-research-summit:source-1",
+            "license": null,
+            "publisher": "Norwegian Government",
+            "revision": "Published document, PDF page 18. Original SHA-256 0a830f6ef7d33aa4ba7c76fdb7382582d0de4a76546a370ae4dbc784577c5bd2.",
+            "title": "Norske interesser og politikk for Bouvetøya · Meld. St. 33 (2014–2015) · box 3.2",
+            "uri": "https://www.regjeringen.no/contentassets/3b9c5d88bb1f4ad2a01dc6d87cdf63ca/no/pdfs/stm201420150033000dddpdfs.pdf#page=18"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The account distinguishes scientific flights to the summit from the 2012 climb from the coast.",
+            "id": "auth:bv-public:olavtoppen-research-summit:source-2",
+            "license": null,
+            "publisher": "Damien Gildea · American Alpine Club",
+            "revision": "Published document, PDF page 1. Original SHA-256 7329e8ac578153f4c466373e20cab393463736f6476c7a874421d230bbb64fc6.",
+            "title": "Olavtoppen (774m), first true ascent · American Alpine Journal",
+            "uri": "https://aac-publications.s3.amazonaws.com/documents/aaj/2012/PDF/AAJ_2012_54_86_199c.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Norway’s place-name authority identifies the summit on the north-eastern rim of the crater.",
+            "id": "auth:bv-public:olavtoppen-research-summit:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Official mountain record, 2017-02-10 revision. Original SHA-256 03f87ae33d06fdbb4486e23eb4c9b82811d96f649c5c121536ef8e9bdca00975.",
+            "title": "Olavtoppen · B0 Stedsnavn, Bouvetøya",
+            "uri": "https://api.npolar.no/placename/f3556412-425e-5884-9a45-b6e695bd3778"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The national catalogue confirms attribution terms for the place-name dataset.",
+            "id": "auth:bv-public:olavtoppen-research-summit:source-4",
+            "license": "CC BY 4.0",
+            "publisher": "Norwegian Polar Institute · data.norge.no",
+            "revision": "National data catalogue snapshot. Original SHA-256 8414b5391dcb5dfe191c35ccd3569d033724011ba212f642018aaa521da9ca2f.",
+            "title": "B0 Stedsnavn (Bouvetøya)",
+            "uri": "https://data.norge.no/en/datasets/37b6dd78-cd94-31ee-bf0c-9a4bf6a56a1e/b0-stedsnavn-bouvetoya"
+          }
+        ],
+        "source_uri": "https://www.regjeringen.no/contentassets/3b9c5d88bb1f4ad2a01dc6d87cdf63ca/no/pdfs/stm201420150033000dddpdfs.pdf#page=18",
+        "title": "Olavtoppen Historic Expedition Site, Bouvet Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bvNew4-3.pdf",
+          "sha256": "0a830f6ef7d33aa4ba7c76fdb7382582d0de4a76546a370ae4dbc784577c5bd2",
+          "uri": "https://www.regjeringen.no/contentassets/3b9c5d88bb1f4ad2a01dc6d87cdf63ca/no/pdfs/stm201420150033000dddpdfs.pdf#page=18"
+        },
+        {
+          "filename": "bvNew1-1.pdf",
+          "sha256": "7329e8ac578153f4c466373e20cab393463736f6476c7a874421d230bbb64fc6",
+          "uri": "https://aac-publications.s3.amazonaws.com/documents/aaj/2012/PDF/AAJ_2012_54_86_199c.pdf#page=1"
+        },
+        {
+          "filename": "bv-obj-f3556.json",
+          "sha256": "03f87ae33d06fdbb4486e23eb4c9b82811d96f649c5c121536ef8e9bdca00975",
+          "uri": "https://api.npolar.no/placename/f3556412-425e-5884-9a45-b6e695bd3778"
+        },
+        {
+          "filename": "bv-npi-license.html",
+          "sha256": "8414b5391dcb5dfe191c35ccd3569d033724011ba212f642018aaa521da9ca2f",
+          "uri": "https://data.norge.no/en/datasets/37b6dd78-cd94-31ee-bf0c-9a4bf6a56a1e/b0-stedsnavn-bouvetoya"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "布韦岛奥拉夫峰历史考察区"
+}
