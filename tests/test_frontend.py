@@ -20,7 +20,7 @@ class LocalAssets(HTMLParser):
         self.elements.append(values)
         if tag in {"script", "img"} and values.get("src"):
             self.assets.append(str(values["src"]))
-        if tag == "link" and values.get("rel") == "stylesheet":
+        if tag == "link" and values.get("rel") in {"stylesheet", "icon"}:
             self.assets.append(str(values["href"]))
 
 
@@ -34,12 +34,18 @@ def test_frontend_assets_are_served_locally_without_a_model(
             assert "考古图志" in page.text
             assets = LocalAssets()
             assets.feed(page.text)
-            assert assets.assets
+            assert "/static/favicon.ico" in assets.assets
             for uri in assets.assets:
                 assert uri.startswith("/static/")
                 response = client.get(uri)
                 assert response.status_code == 200, uri
                 assert response.content
+        icon = client.get("/favicon.ico", follow_redirects=False)
+        assert icon.status_code == 200 and icon.headers["content-type"] == "image/x-icon"
+        assert icon.content.startswith(b"\x00\x00\x01\x00")
+        assert icon.content == client.get("/static/favicon.ico").content
+        head = client.head("/favicon.ico", follow_redirects=False)
+        assert head.status_code == 200 and not head.content
         assert client.get("/api/status").json()["semantic"]["ready"] is False
         assert client.get("/static/vendor/leaflet/images/marker-icon.png").status_code == 200
 
