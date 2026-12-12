@@ -3109,6 +3109,46 @@ TOKELAU_COMMUNITY_HISTORY = NamedPlaceCohort(
     "925889454c5821f827884b3168f042e929365b31c16dd8494a65cbac3a724bb2",
 )
 
+SHENYANG_JINAN_HERITAGE = NamedPlaceCohort(
+    "shenyang-jinan-heritage-v1",
+    "global-v28",
+    "shenyang_jinan_heritage",
+    "02803dd5beac698c9c94fe17a9fc3c9091c008f141a603f1f5c9f25de078c276",
+    "6bed00ba98c7dd09bf8ca42b93fe0c4f440cc47d5efedf8d29470105e98599f7",
+)
+
+AFRICAN_AND_PYONGYANG_LANDMARKS = NamedPlaceCohort(
+    "african-and-pyongyang-landmarks-v1",
+    "global-v28",
+    "african_and_pyongyang_landmarks",
+    "1cd34b43728f52a6ecc64f856feb803a3b5fe21056bc5a7d758df654ab8042c2",
+    "e594dbfeba8da30c2f915d25420abc3f043fd31f42493ccb6a62ad956d3b3cd5",
+)
+
+ISLAND_AND_CENTRAL_AMERICAN_HERITAGE = NamedPlaceCohort(
+    "island-and-central-american-heritage-v1",
+    "global-v28",
+    "island_and_central_american_heritage",
+    "77bdf740fb14483d2df574902052ed644e893cce50fb0467401b1442f9671cdb",
+    "205c38079be82b5265b316d58c41785d1775731a138c3c10a1616a57290237ab",
+)
+
+SWISS_INVENTORY_HISTORIC_PLACES = NamedPlaceCohort(
+    "swiss-inventory-historic-places-v1",
+    "global-v28",
+    "swiss_inventory_historic_places",
+    "af6579d4d9203217412d57a9f1ba89a518b2b921d59fcdd4437204623ab1532c",
+    "a61026224c9e7707aa15e37c3afef46513476e4d70c0da9f9befc58d554fc024",
+)
+
+TENTATIVE_LIST_SITES_AND_COMPONENTS = NamedPlaceCohort(
+    "tentative-list-sites-and-components-v1",
+    "global-v28",
+    "tentative_list_sites_and_components",
+    "ab5085e4a0290cf4fea7809c790c1e125cd34b8504ef6f576b2a403e89e6b8fc",
+    "d13917ade278bd6c17c99d49398f30660e69f617d6d88374aedbccf8badae6ea",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -3457,6 +3497,11 @@ POINT_COHORTS = (
     PACIFIC_CARIBBEAN_AMERICAN_LANDMARKS,
     POLAR_SURVEY_AND_URBAN_MEMORIALS,
     TOKELAU_COMMUNITY_HISTORY,
+    SHENYANG_JINAN_HERITAGE,
+    AFRICAN_AND_PYONGYANG_LANDMARKS,
+    ISLAND_AND_CENTRAL_AMERICAN_HERITAGE,
+    SWISS_INVENTORY_HISTORIC_PLACES,
+    TENTATIVE_LIST_SITES_AND_COMPONENTS,
 )
 
 

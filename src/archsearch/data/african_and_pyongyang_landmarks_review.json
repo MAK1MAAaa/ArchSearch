@@ -1,0 +1,1152 @@
+{
+  "base_count": 8917,
+  "base_ids_sha256": "24ca281a37a59f96813be3e318e111ac25a2a6e6e85a681f5d5fb3905c648862",
+  "base_sites_sha256": "8e0030f8baeb0d1528ec7b96403aa3dd5e790e6e22ab63c999a326d3370ed1d4",
+  "cohort_version": "african-and-pyongyang-landmarks-v1",
+  "corpus_version": "global-v28",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior representative in the larger northern parcel of the named garden. Both mapped parcels are treated as one garden, without reconstructing former forest boundaries.",
+        "point": [
+          2.615216,
+          6.4744877
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/300750037/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "逐条比对索邦出版社同一章节的植物园条目及非洲遗产学校在园内举办的活动记录，区别达席尔瓦住宅。实测同名南园426083858 v4面积较小，仅作对照，整园只在北地块设一点。重算原件SHA-256，逐节点复原OSM 300750037 v3的闭合轮廓，确认代表点在内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Interior representative in the larger northern parcel of the named garden. Both mapped parcels are treated as one garden, without reconstructing former forest boundaries.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Éditions de la Sorbonne, Alain Richard and Céline Lebret",
+          "École du Patrimoine Africain",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Jardin des Plantes et de la Nature in Porto-Novo occupies the site of a sacred forest and a former French governor’s garden. A meeting there brought together partners in a heritage education project.",
+        "description_zh": "波多诺伏植物与自然园所在之处原有一片圣林和法国总督的花园。非洲遗产学校等机构后来在这里商议遗产教育项目。",
+        "details": "波多诺伏植物与自然园所在之处原有一片圣林和法国总督的花园。非洲遗产学校等机构后来在这里商议遗产教育项目。",
+        "geography": {
+          "authority_id": "supplement:auth:bj-public:porto-novo-historic-jardin-plantes-nature",
+          "countries": [
+            "BJ"
+          ],
+          "note": "Interior representative in the larger northern parcel of the named garden. Both mapped parcels are treated as one garden, without reconstructing former forest boundaries.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the garden on land formerly occupied by a sacred forest and the French governor’s garden.",
+            "id": "auth:bj-public:porto-novo-historic-jardin-plantes-nature:source-1",
+            "license": null,
+            "publisher": "Éditions de la Sorbonne, Alain Richard and Céline Lebret",
+            "revision": "Porto-Novo : patrimoine et développement, pp. 291–299, paragraph 6. Original SHA-256 994ff4003389a4d5b21a65ae2ba54593aa42be8b085fd44279b8f8171efff1db.",
+            "title": "Maison du patrimoine et du tourisme de Porto-Novo : propositions pour un projet bénino-franco-allemand",
+            "uri": "https://books.openedition.org/psorbonne/137305"
+          }
+        },
+        "id": "auth:bj-public:porto-novo-historic-jardin-plantes-nature",
+        "location_precision": null,
+        "names": [
+          "波多诺伏植物与自然园",
+          "Le Jardin des Plantes et de la Nature",
+          "JPN Porto-Novo"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          2.615216,
+          6.4744877
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the garden on land formerly occupied by a sacred forest and the French governor’s garden.",
+            "id": "auth:bj-public:porto-novo-historic-jardin-plantes-nature:source-1",
+            "license": null,
+            "publisher": "Éditions de la Sorbonne, Alain Richard and Céline Lebret",
+            "revision": "Porto-Novo : patrimoine et développement, pp. 291–299, paragraph 6. Original SHA-256 994ff4003389a4d5b21a65ae2ba54593aa42be8b085fd44279b8f8171efff1db.",
+            "title": "Maison du patrimoine et du tourisme de Porto-Novo : propositions pour un projet bénino-franco-allemand",
+            "uri": "https://books.openedition.org/psorbonne/137305"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Places the garden in Porto-Novo and records a heritage education initiative with municipal participation.",
+            "id": "auth:bj-public:porto-novo-historic-jardin-plantes-nature:source-2",
+            "license": null,
+            "publisher": "École du Patrimoine Africain",
+            "revision": "Actualités, 10 September 2021. Original SHA-256 dfc20a255c133221e1ca1cd15127b348256bbed2c5f76a4aaa71b3efc9faa115.",
+            "title": "Education au patrimoine et redynamisation du Jardin des Plantes et de la Nature",
+            "uri": "https://www.epa-prema.net/seance-de-travail-entre-les-acteurs-du-projet-education-au-patrimoine-et-redynamisation-du-jardin-des-plantes-et-de-la-nature-jpn/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 7 sides of its closed ring.",
+            "id": "auth:bj-public:porto-novo-historic-jardin-plantes-nature:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 426083858 v4, 2023-12-13. Original SHA-256 e858a663cb7c7bf85319ec6e7c9a75c90ed3f6c95bf4202895280226178be9fa.",
+            "title": "Le Jardin des Plantes et de la Nature · OpenStreetMap way 426083858 v4",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/426083858/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The second parcel to the south bears the same garden name. Its geometry is used for comparison only and receives no separate representative point.",
+            "id": "auth:bj-public:porto-novo-historic-jardin-plantes-nature:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 426083858 v4, including constituent node versions. Original SHA-256 cef8ec18180c49d5902fb7ea7f2b29d8b7b18b760be1a901de4b1b62cdd6671a.",
+            "title": "Le Jardin des Plantes et de la Nature · OpenStreetMap way 426083858 v4 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/426083858/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 4 sides of its closed ring.",
+            "id": "auth:bj-public:porto-novo-historic-jardin-plantes-nature:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 300750037 v3, 2016-06-20. Original SHA-256 e05704b380e57434d7f4366ab0af6f4fd8d433029433dae5bbd37452fd4edad0.",
+            "title": "Le Jardin des Plantes et de la Nature · OpenStreetMap way 300750037 v3",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/300750037/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:bj-public:porto-novo-historic-jardin-plantes-nature:source-6",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 300750037 v3, including constituent node versions. Original SHA-256 fb02d58e817406674c18efc40107b9a8eda0fc5057a28dfe546eb6a37b9d98ca.",
+            "title": "Le Jardin des Plantes et de la Nature · OpenStreetMap way 300750037 v3 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/300750037/full.json"
+          }
+        ],
+        "source_uri": "https://books.openedition.org/psorbonne/137305",
+        "title": "Jardin des Plantes et de la Nature, Porto-Novo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bj-adande-opened.html",
+          "sha256": "994ff4003389a4d5b21a65ae2ba54593aa42be8b085fd44279b8f8171efff1db",
+          "uri": "https://books.openedition.org/psorbonne/137305"
+        },
+        {
+          "filename": "bj-epa.html",
+          "sha256": "dfc20a255c133221e1ca1cd15127b348256bbed2c5f76a4aaa71b3efc9faa115",
+          "uri": "https://www.epa-prema.net/seance-de-travail-entre-les-acteurs-du-projet-education-au-patrimoine-et-redynamisation-du-jardin-des-plantes-et-de-la-nature-jpn/"
+        },
+        {
+          "filename": "bj-garden2-v4.json",
+          "sha256": "e858a663cb7c7bf85319ec6e7c9a75c90ed3f6c95bf4202895280226178be9fa",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/426083858/4.json"
+        },
+        {
+          "filename": "bj-garden2-full.json",
+          "sha256": "cef8ec18180c49d5902fb7ea7f2b29d8b7b18b760be1a901de4b1b62cdd6671a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/426083858/full.json"
+        },
+        {
+          "filename": "bj-garden1-v3.json",
+          "sha256": "e05704b380e57434d7f4366ab0af6f4fd8d433029433dae5bbd37452fd4edad0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/300750037/3.json"
+        },
+        {
+          "filename": "bj-garden1-full.json",
+          "sha256": "fb02d58e817406674c18efc40107b9a8eda0fc5057a28dfe546eb6a37b9d98ca",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/300750037/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The named temple node represents the public landmark in Porto-Novo. The record does not assign a separate point to a place in the oral tradition.",
+        "point": [
+          2.6328345,
+          6.4690232
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/7198609105/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "市政文保页第3项Temple Abesan与市政发展规划PDF第32页Accron街区的Temple Abessan相符。核对节点7198609105 v2的神庙标签和经纬度，区别清真寺，传说只作背景。重算原件SHA-256，核对固定版本节点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "The named temple node represents the public landmark in Porto-Novo. The record does not assign a separate point to a place in the oral tradition.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Mairie de Porto-Novo",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Porto-Novo’s municipal inventory places the Abessan Vodun temple in Accron. Local tradition links it to a story of Yoruba hunters encountering a nine-headed creature.",
+        "description_zh": "波多诺伏的市政名录将阿贝桑伏都教神庙列在阿克龙街区。当地传说把神庙的来历与约鲁巴猎人遇见九头异兽的故事联系在一起。",
+        "details": "波多诺伏的市政名录将阿贝桑伏都教神庙列在阿克龙街区。当地传说把神庙的来历与约鲁巴猎人遇见九头异兽的故事联系在一起。",
+        "geography": {
+          "authority_id": "supplement:auth:bj-public:porto-novo-temple-abessan-accron",
+          "countries": [
+            "BJ"
+          ],
+          "note": "The named temple node represents the public landmark in Porto-Novo. The record does not assign a separate point to a place in the oral tradition.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The municipality associates the Vodun temple with a local account of Yoruba hunters encountering a nine-headed creature.",
+            "id": "auth:bj-public:porto-novo-temple-abessan-accron:source-1",
+            "license": null,
+            "publisher": "Mairie de Porto-Novo",
+            "revision": "Patrimoine culturel, item 3. Original SHA-256 bd1de975f0a867be18c9ceaea62c13d5a3dcc25dd6c364476e970f72efc8e9cf.",
+            "title": "Patrimoine culturel, Temple Abesan",
+            "uri": "https://porto-novo.mairie.bj/patrimoine"
+          }
+        },
+        "id": "auth:bj-public:porto-novo-temple-abessan-accron",
+        "location_precision": null,
+        "names": [
+          "波多诺伏阿贝桑神庙",
+          "Temple Abesan",
+          "Temple Abessan",
+          "Temple vodùn Abessan"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          2.6328345,
+          6.4690232
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The municipality associates the Vodun temple with a local account of Yoruba hunters encountering a nine-headed creature.",
+            "id": "auth:bj-public:porto-novo-temple-abessan-accron:source-1",
+            "license": null,
+            "publisher": "Mairie de Porto-Novo",
+            "revision": "Patrimoine culturel, item 3. Original SHA-256 bd1de975f0a867be18c9ceaea62c13d5a3dcc25dd6c364476e970f72efc8e9cf.",
+            "title": "Patrimoine culturel, Temple Abesan",
+            "uri": "https://porto-novo.mairie.bj/patrimoine"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The municipal inventory lists Temple Abessan in the Accron neighbourhood.",
+            "id": "auth:bj-public:porto-novo-temple-abessan-accron:source-2",
+            "license": null,
+            "publisher": "Mairie de Porto-Novo",
+            "revision": "Municipal development plan, PDF page 32, tourist attractions inventory. Original SHA-256 7f121a1f63f8c2465d3bc0309e0f3945cfd0d386a6b2e6e06dc021d941e555a2.",
+            "title": "Plan de développement municipal de Porto-Novo 2021–2026",
+            "uri": "https://porto-novo.mairie.bj/sites/default/files/2023-05/PDM%20Porto-Novo%202021-2026_%20Finale_Apr%C3%A8s%20Approbation.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at 2.6328345, 6.4690232 (longitude, latitude).",
+            "id": "auth:bj-public:porto-novo-temple-abessan-accron:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 7198609105 v2, 2024-02-01. Original SHA-256 151993570e4410dfe95254b308014c0d29f29d9d730888c8f2d526d3c5ccb022.",
+            "title": "Temple vodùn Abessan · OpenStreetMap node 7198609105 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/7198609105/2.json"
+          }
+        ],
+        "source_uri": "https://porto-novo.mairie.bj/patrimoine",
+        "title": "Abessan Temple, Porto-Novo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bj-patrimoine.html",
+          "sha256": "bd1de975f0a867be18c9ceaea62c13d5a3dcc25dd6c364476e970f72efc8e9cf",
+          "uri": "https://porto-novo.mairie.bj/patrimoine"
+        },
+        {
+          "filename": "bj-pdm.pdf",
+          "sha256": "7f121a1f63f8c2465d3bc0309e0f3945cfd0d386a6b2e6e06dc021d941e555a2",
+          "uri": "https://porto-novo.mairie.bj/sites/default/files/2023-05/PDM%20Porto-Novo%202021-2026_%20Finale_Apr%C3%A8s%20Approbation.pdf"
+        },
+        {
+          "filename": "bj-abessan-v2.json",
+          "sha256": "151993570e4410dfe95254b308014c0d29f29d9d730888c8f2d526d3c5ccb022",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/7198609105/2.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Named statue node by the Rénovation building in Libreville. The record represents the single memorial, excluding the surrounding square and nearby buildings.",
+        "point": [
+          9.4478139,
+          0.383077
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/10286203425/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对加蓬新闻社2023年及2024年报道，分别对应Rénovation大楼旁纪念像和广场整修。点取同名雕像节点10286203425 v2的经纬度，未另计广场。重算原件SHA-256，核对固定版本节点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Named statue node by the Rénovation building in Libreville. The record represents the single memorial, excluding the surrounding square and nearby buildings.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Agence Gabonaise de Presse",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The statue beside the Rénovation building in Libreville honours Charles N’Tchoréré. The square around the monument was refurbished in 2024.",
+        "description_zh": "利伯维尔雷诺瓦雄大楼旁的雕像纪念夏尔·恩乔雷雷。纪念像所在的广场于2024年完成整修。",
+        "details": "利伯维尔雷诺瓦雄大楼旁的雕像纪念夏尔·恩乔雷雷。纪念像所在的广场于2024年完成整修。",
+        "geography": {
+          "authority_id": "supplement:auth:ga-public:libreville-capitaine-charles-ntchorere-statue",
+          "countries": [
+            "GA"
+          ],
+          "note": "Named statue node by the Rénovation building in Libreville. The record represents the single memorial, excluding the surrounding square and nearby buildings.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Reports the dedication of the refurbished square on Boulevard de l’Indépendance, sixty years after the monument’s inauguration.",
+            "id": "auth:ga-public:libreville-capitaine-charles-ntchorere-statue:source-1",
+            "license": null,
+            "publisher": "Agence Gabonaise de Presse",
+            "revision": "Gabonese state press agency, 7 June 2024. Original SHA-256 69cf2f25bd01db760f1460294ed3866f1584bff45599850776748dce4b44382e.",
+            "title": "Le Gabon commémore les 84 ans du décès du capitaine Charles N’Tchoréré",
+            "uri": "https://agpgabon.ga/les-84-ans-du-deces-du-capitaine-charles-ntchorere-lhommage-de-la-nation/"
+          }
+        },
+        "id": "auth:ga-public:libreville-capitaine-charles-ntchorere-statue",
+        "location_precision": null,
+        "names": [
+          "利伯维尔夏尔·恩乔雷雷纪念像",
+          "Capitaine Charles N'Tchoréré",
+          "Monument du capitaine N’Tchoréré"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.4478139,
+          0.383077
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Reports the dedication of the refurbished square on Boulevard de l’Indépendance, sixty years after the monument’s inauguration.",
+            "id": "auth:ga-public:libreville-capitaine-charles-ntchorere-statue:source-1",
+            "license": null,
+            "publisher": "Agence Gabonaise de Presse",
+            "revision": "Gabonese state press agency, 7 June 2024. Original SHA-256 69cf2f25bd01db760f1460294ed3866f1584bff45599850776748dce4b44382e.",
+            "title": "Le Gabon commémore les 84 ans du décès du capitaine Charles N’Tchoréré",
+            "uri": "https://agpgabon.ga/les-84-ans-du-deces-du-capitaine-charles-ntchorere-lhommage-de-la-nation/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the statue by the Rénovation building and records the commemoration of Charles N’Tchoréré.",
+            "id": "auth:ga-public:libreville-capitaine-charles-ntchorere-statue:source-2",
+            "license": null,
+            "publisher": "Agence Gabonaise de Presse",
+            "revision": "Gabonese state press agency, 6 June 2023. Original SHA-256 10ac74de9536ae47f6c632751fcaf15d9442776aecb88b288839d7a0082242e5.",
+            "title": "L’armée gabonaise rend hommage au capitaine N’tchoréré",
+            "uri": "https://agpgabon.ga/larmee-gabonaise-rend-hommage-au-capitaine-ntchorere/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at 9.4478139, 0.383077 (longitude, latitude).",
+            "id": "auth:ga-public:libreville-capitaine-charles-ntchorere-statue:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 10286203425 v2, 2022-12-25. Original SHA-256 2d698b63f25aed2fd048fc11955f46612cf5301a1eee878196169500b14c4208.",
+            "title": "Capitaine Charles N'Tchoréré · OpenStreetMap node 10286203425 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/10286203425/2.json"
+          }
+        ],
+        "source_uri": "https://agpgabon.ga/les-84-ans-du-deces-du-capitaine-charles-ntchorere-lhommage-de-la-nation/",
+        "title": "Charles N’Tchoréré Memorial Statue, Libreville",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ga-agp2.html",
+          "sha256": "69cf2f25bd01db760f1460294ed3866f1584bff45599850776748dce4b44382e",
+          "uri": "https://agpgabon.ga/les-84-ans-du-deces-du-capitaine-charles-ntchorere-lhommage-de-la-nation/"
+        },
+        {
+          "filename": "ga-agp1.html",
+          "sha256": "10ac74de9536ae47f6c632751fcaf15d9442776aecb88b288839d7a0082242e5",
+          "uri": "https://agpgabon.ga/larmee-gabonaise-rend-hommage-au-capitaine-ntchorere/"
+        },
+        {
+          "filename": "ga-charles-v2.json",
+          "sha256": "2d698b63f25aed2fd048fc11955f46612cf5301a1eee878196169500b14c4208",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/10286203425/2.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Interior point of the individually named tower northwest of Moran Hill. The twentieth-century memorial is distinct from the historic walled area.",
+        "point": [
+          125.7559235,
+          39.0509553
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1072842733/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对中国驻朝使馆与外交部关于牡丹峰西北侧、1959年建成及纪念对象的记载，使馆另载石材。只计友谊塔，与牡丹峰古城墙片区和凯旋门分开。重算原件SHA-256，逐节点复原OSM 1072842733 v2的闭合轮廓，确认代表点在内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Interior point of the individually named tower northwest of Moran Hill. The twentieth-century memorial is distinct from the historic walled area.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Embassy of the People’s Republic of China in the DPRK",
+          "Ministry of Foreign Affairs of the People’s Republic of China",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Friendship Tower in Pyongyang commemorates members of the Chinese People’s Volunteers who died in Korea. Completed in 1959, the monument is built of granite and marble.",
+        "description_zh": "平壤友谊塔纪念在朝鲜牺牲的中国人民志愿军烈士。塔身由花岗岩和大理石砌成，1959年建成。",
+        "details": "平壤友谊塔纪念在朝鲜牺牲的中国人民志愿军烈士。塔身由花岗岩和大理石砌成，1959年建成。",
+        "geography": {
+          "authority_id": "supplement:auth:kp-public:pyongyang-sino-korean-friendship-tower",
+          "countries": [
+            "KP"
+          ],
+          "note": "Interior point of the individually named tower northwest of Moran Hill. The twentieth-century memorial is distinct from the historic walled area.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes the memorial northwest of Moran Hill, its granite and marble blocks and its completion in 1959.",
+            "id": "auth:kp-public:pyongyang-sino-korean-friendship-tower:source-1",
+            "license": null,
+            "publisher": "Embassy of the People’s Republic of China in the DPRK",
+            "revision": "Embassy feature, 29 June 2023. Original SHA-256 01bcdb9fd64814ab0d5fc816013bdf3ce9aaf888a3f12e53bd4e223cb03b2699.",
+            "title": "友谊塔：中朝传统友谊的象征",
+            "uri": "https://kp.china-embassy.gov.cn/zxxx/202306/t20230629_11105640.htm"
+          }
+        },
+        "id": "auth:kp-public:pyongyang-sino-korean-friendship-tower",
+        "location_precision": null,
+        "names": [
+          "平壤中朝友谊塔",
+          "中朝友谊塔",
+          "朝中友谊塔",
+          "우의탑",
+          "조중우의탑"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          125.7559235,
+          39.0509553
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes the memorial northwest of Moran Hill, its granite and marble blocks and its completion in 1959.",
+            "id": "auth:kp-public:pyongyang-sino-korean-friendship-tower:source-1",
+            "license": null,
+            "publisher": "Embassy of the People’s Republic of China in the DPRK",
+            "revision": "Embassy feature, 29 June 2023. Original SHA-256 01bcdb9fd64814ab0d5fc816013bdf3ce9aaf888a3f12e53bd4e223cb03b2699.",
+            "title": "友谊塔：中朝传统友谊的象征",
+            "uri": "https://kp.china-embassy.gov.cn/zxxx/202306/t20230629_11105640.htm"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The account confirms the memorial’s location, its dedication to the Chinese People’s Volunteers and its completion date.",
+            "id": "auth:kp-public:pyongyang-sino-korean-friendship-tower:source-2",
+            "license": null,
+            "publisher": "Ministry of Foreign Affairs of the People’s Republic of China",
+            "revision": "Ministry report, 24 October 2011. Original SHA-256 a4914867661eb5f3fd9e9a5b33604bbf381fcd6cd9503252659896c48ad771b9.",
+            "title": "李克强参谒友谊塔",
+            "uri": "https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/ywzt_675099/2011nzt_675363/lkq_cx_hg_675367/201110/t20111024_9284508.shtml"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 4 sides of its closed ring.",
+            "id": "auth:kp-public:pyongyang-sino-korean-friendship-tower:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1072842733 v2, 2023-12-19. Original SHA-256 8faf7e39de267cff416e8941d1db7770b2cf79eebf55e69d4b5f133cdf52f420.",
+            "title": "Sino-Korean Friendship Tower · OpenStreetMap way 1072842733 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1072842733/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:kp-public:pyongyang-sino-korean-friendship-tower:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 1072842733 v2, including constituent node versions. Original SHA-256 003e05c280d05b5d3d4a43d9bc048cfca010ea1d599a628453d460a4e24f2db1.",
+            "title": "Sino-Korean Friendship Tower · OpenStreetMap way 1072842733 v2 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1072842733/full.json"
+          }
+        ],
+        "source_uri": "https://kp.china-embassy.gov.cn/zxxx/202306/t20230629_11105640.htm",
+        "title": "Sino-Korean Friendship Tower, Pyongyang",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kp-embassy.html",
+          "sha256": "01bcdb9fd64814ab0d5fc816013bdf3ce9aaf888a3f12e53bd4e223cb03b2699",
+          "uri": "https://kp.china-embassy.gov.cn/zxxx/202306/t20230629_11105640.htm"
+        },
+        {
+          "filename": "kp-mfa.html",
+          "sha256": "a4914867661eb5f3fd9e9a5b33604bbf381fcd6cd9503252659896c48ad771b9",
+          "uri": "https://www.mfa.gov.cn/web/ziliao_674904/zt_674979/ywzt_675099/2011nzt_675363/lkq_cx_hg_675367/201110/t20111024_9284508.shtml"
+        },
+        {
+          "filename": "kp-friendship-v2.json",
+          "sha256": "8faf7e39de267cff416e8941d1db7770b2cf79eebf55e69d4b5f133cdf52f420",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1072842733/2.json"
+        },
+        {
+          "filename": "kp-friendship-full.json",
+          "sha256": "003e05c280d05b5d3d4a43d9bc048cfca010ea1d599a628453d460a4e24f2db1",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1072842733/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative inside the named Catholic cathedral building. The historical reference concerns the parish and does not date the present building. Trinity Episcopal Cathedral is a separate site.",
+        "point": [
+          -10.810215,
+          6.3190617
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/299927206/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对总教区堂区名录的Broad及Ashmun街和GCatholic第2852条，只援引堂区沿革。与约206米外的圣三一圣公会主教座堂名称、教派和位置有别。重算原件SHA-256，逐节点复原OSM 299927206 v7的闭合轮廓，确认代表点在内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative inside the named Catholic cathedral building. The historical reference concerns the parish and does not date the present building. Trinity Episcopal Cathedral is a separate site.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Archdiocese of Monrovia",
+          "GCatholic",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Roman Catholic cathedral stands on Broad Street in Monrovia. The archdiocese places the origins of its parish in the late nineteenth or early twentieth century.",
+        "description_zh": "圣心主教座堂位于蒙罗维亚布罗德街，属天主教。总教区资料将堂区的起源追溯到19世纪末或20世纪初。",
+        "details": "圣心主教座堂位于蒙罗维亚布罗德街，属天主教。总教区资料将堂区的起源追溯到19世纪末或20世纪初。",
+        "geography": {
+          "authority_id": "supplement:auth:lr-public:monrovia-sacred-heart-cathedral",
+          "countries": [
+            "LR"
+          ],
+          "note": "Representative inside the named Catholic cathedral building. The historical reference concerns the parish and does not date the present building. Trinity Episcopal Cathedral is a separate site.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The archdiocese records the parish near Broad and Ashmun streets and gives alternative periods for its establishment.",
+            "id": "auth:lr-public:monrovia-sacred-heart-cathedral:source-1",
+            "license": null,
+            "publisher": "Archdiocese of Monrovia",
+            "revision": "Cathedral parish register, location and establishment entries. Original SHA-256 f70f5ada8f850ce3de2d16d3cac5896f982aa565b6149eb678f384d85cbe1909.",
+            "title": "Our Parishes, Sacred Heart Cathedral",
+            "uri": "https://archdioceseofmonrovia.com/our-parishes/"
+          }
+        },
+        "id": "auth:lr-public:monrovia-sacred-heart-cathedral",
+        "location_precision": null,
+        "names": [
+          "蒙罗维亚圣心主教座堂",
+          "Sacred Heart Cathedral Church",
+          "Sacred Heart Cathedral, Liberia"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -10.810215,
+          6.3190617
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The archdiocese records the parish near Broad and Ashmun streets and gives alternative periods for its establishment.",
+            "id": "auth:lr-public:monrovia-sacred-heart-cathedral:source-1",
+            "license": null,
+            "publisher": "Archdiocese of Monrovia",
+            "revision": "Cathedral parish register, location and establishment entries. Original SHA-256 f70f5ada8f850ce3de2d16d3cac5896f982aa565b6149eb678f384d85cbe1909.",
+            "title": "Our Parishes, Sacred Heart Cathedral",
+            "uri": "https://archdioceseofmonrovia.com/our-parishes/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The directory identifies Sacred Heart as the Roman Catholic cathedral in the Metropolitan Archdiocese of Monrovia.",
+            "id": "auth:lr-public:monrovia-sacred-heart-cathedral:source-2",
+            "license": null,
+            "publisher": "GCatholic",
+            "revision": "Church identifier 2852. Original SHA-256 69e8052e0d6ca67a625636987ca4a3d6a7b86c661409de1e87faea73709a0272.",
+            "title": "Sacred Heart Cathedral, Monrovia, Montserrado, Liberia",
+            "uri": "https://gcatholic.org/churches/africa/2852"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 9 sides of its closed ring.",
+            "id": "auth:lr-public:monrovia-sacred-heart-cathedral:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 299927206 v7, 2026-05-13. Original SHA-256 321119c14b14d7cb9f2e2cd762ad6a09f4eeaba323fb710e229398428d3778f4.",
+            "title": "Sacred Heart Cathedral Church · OpenStreetMap way 299927206 v7",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/299927206/7.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:lr-public:monrovia-sacred-heart-cathedral:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 299927206 v7, including constituent node versions. Original SHA-256 ed4fab1d6b861cb96517cd921061a128a65bc89f083533256d5f79b4fba174bf.",
+            "title": "Sacred Heart Cathedral Church · OpenStreetMap way 299927206 v7 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/299927206/full.json"
+          }
+        ],
+        "source_uri": "https://archdioceseofmonrovia.com/our-parishes/",
+        "title": "Sacred Heart Cathedral, Monrovia",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lr-parish.html",
+          "sha256": "f70f5ada8f850ce3de2d16d3cac5896f982aa565b6149eb678f384d85cbe1909",
+          "uri": "https://archdioceseofmonrovia.com/our-parishes/"
+        },
+        {
+          "filename": "lr-cathedral.html",
+          "sha256": "69e8052e0d6ca67a625636987ca4a3d6a7b86c661409de1e87faea73709a0272",
+          "uri": "https://gcatholic.org/churches/africa/2852"
+        },
+        {
+          "filename": "lr-sacred-v7.json",
+          "sha256": "321119c14b14d7cb9f2e2cd762ad6a09f4eeaba323fb710e229398428d3778f4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/299927206/7.json"
+        },
+        {
+          "filename": "lr-sacred-full.json",
+          "sha256": "ed4fab1d6b861cb96517cd921061a128a65bc89f083533256d5f79b4fba174bf",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/299927206/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative inside the named ethnological museum near University Street and El Mek Nimr Street. The record gives the historical location without asserting the current condition of the collections.",
+        "point": [
+          32.5342384,
+          15.6080375
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/203922525/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对苏丹主管部门及使馆民族志博物馆条目，核实大学街与El Mek Nimr街交会处、1956年及农牧家用器具，区别尼罗河大街的国家博物馆。重算原件SHA-256，逐节点复原OSM 203922525 v4的闭合轮廓，确认代表点在内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative inside the named ethnological museum near University Street and El Mek Nimr Street. The record gives the historical location without asserting the current condition of the collections.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ministère de la Culture et de l’Information, Soudan",
+          "Embassy of the Republic of the Sudan, The Hague",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Sudan’s Ethnographic Museum was established in Khartoum in 1956. Its collections documented everyday practices through household implements and objects used in farming and pastoral life.",
+        "description_zh": "苏丹民族志博物馆于1956年在喀土穆设立。馆藏的家用器具、农具和游牧生活用品记录了苏丹各地的日常生活。",
+        "details": "苏丹民族志博物馆于1956年在喀土穆设立。馆藏的家用器具、农具和游牧生活用品记录了苏丹各地的日常生活。",
+        "geography": {
+          "authority_id": "supplement:auth:sd-public:khartoum-ethnographic-museum",
+          "countries": [
+            "SD"
+          ],
+          "note": "Representative inside the named ethnological museum near University Street and El Mek Nimr Street. The record gives the historical location without asserting the current condition of the collections.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The ministry locates the ethnographic museum at the intersection of Al-Jami’a and El Mek Nimr streets.",
+            "id": "auth:sd-public:khartoum-ethnographic-museum:source-1",
+            "license": null,
+            "publisher": "Ministère de la Culture et de l’Information, Soudan",
+            "revision": "Ministry directory, Musée Ethnographique. Original SHA-256 f627245e3878406e696a7e6277aff92b4d77bf04993d762c0fd23211f14d41fa.",
+            "title": "Musées au Soudan",
+            "uri": "https://mociat.gov.sd/fr/musees/"
+          }
+        },
+        "id": "auth:sd-public:khartoum-ethnographic-museum",
+        "location_precision": null,
+        "names": [
+          "喀土穆民族志博物馆",
+          "Ethnological Museum, Khartoum",
+          "Musée Ethnographique de Khartoum",
+          "متحف الإثنولوجي"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.5342384,
+          15.6080375
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The ministry locates the ethnographic museum at the intersection of Al-Jami’a and El Mek Nimr streets.",
+            "id": "auth:sd-public:khartoum-ethnographic-museum:source-1",
+            "license": null,
+            "publisher": "Ministère de la Culture et de l’Information, Soudan",
+            "revision": "Ministry directory, Musée Ethnographique. Original SHA-256 f627245e3878406e696a7e6277aff92b4d77bf04993d762c0fd23211f14d41fa.",
+            "title": "Musées au Soudan",
+            "uri": "https://mociat.gov.sd/fr/musees/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The embassy gives 1956 as the year of establishment and describes household, agricultural and nomadic objects.",
+            "id": "auth:sd-public:khartoum-ethnographic-museum:source-2",
+            "license": null,
+            "publisher": "Embassy of the Republic of the Sudan, The Hague",
+            "revision": "Museum directory, Sudan’s Ethnographic Museum. Original SHA-256 3eee2873e34c09d8370984fc4c5ecffac4b16f1052df785c9e6daa881a3b4819.",
+            "title": "Museums in Sudan",
+            "uri": "https://www.sudanembassy.nl/museums-in-sudan/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 11 sides of its closed ring.",
+            "id": "auth:sd-public:khartoum-ethnographic-museum:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 203922525 v4, 2020-07-15. Original SHA-256 0d38718c3c5752f57790103dc8d46da365e8bf9d6c96ca51fdb77cb93cce8ce7.",
+            "title": "Ethnological Museum · OpenStreetMap way 203922525 v4",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/203922525/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:sd-public:khartoum-ethnographic-museum:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 203922525 v4, including constituent node versions. Original SHA-256 ff06ebe55c5611115469aa3df23f1091ce54d6d1d695b115faf315d5376b380d.",
+            "title": "Ethnological Museum · OpenStreetMap way 203922525 v4 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/203922525/full.json"
+          }
+        ],
+        "source_uri": "https://mociat.gov.sd/fr/musees/",
+        "title": "Ethnographic Museum, Khartoum",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sd-museums.html",
+          "sha256": "f627245e3878406e696a7e6277aff92b4d77bf04993d762c0fd23211f14d41fa",
+          "uri": "https://mociat.gov.sd/fr/musees/"
+        },
+        {
+          "filename": "sd-embassy.html",
+          "sha256": "3eee2873e34c09d8370984fc4c5ecffac4b16f1052df785c9e6daa881a3b4819",
+          "uri": "https://www.sudanembassy.nl/museums-in-sudan/"
+        },
+        {
+          "filename": "sd-ethno-v4.json",
+          "sha256": "0d38718c3c5752f57790103dc8d46da365e8bf9d6c96ca51fdb77cb93cce8ce7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/203922525/4.json"
+        },
+        {
+          "filename": "sd-ethno-full.json",
+          "sha256": "ff06ebe55c5611115469aa3df23f1091ce54d6d1d695b115faf315d5376b380d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/203922525/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative inside the named national museum grounds, separate from the ethnographic museum. No collection storage, access information or current exhibition status is inferred.",
+        "point": [
+          32.5083479,
+          15.6061345
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/303334100/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对苏丹主管部门及使馆的国家博物馆条目和联合国教科文组织修复项目，核实尼罗河大街、1971年和哈勒法文物。与民族志博物馆相距约2.78公里。重算原件SHA-256，逐节点复原OSM 303334100 v6的闭合轮廓，确认代表点在内部。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative inside the named national museum grounds, separate from the ethnographic museum. No collection storage, access information or current exhibition status is inferred.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ministère de la Culture et de l’Information, Soudan",
+          "Embassy of the Republic of the Sudan, The Hague",
+          "UNESCO",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Sudan’s National Museum opened in 1971 on Nile Avenue in Khartoum. Its archaeological collections included antiquities from the Halfa region.",
+        "description_zh": "苏丹国家博物馆于1971年在喀土穆尼罗河大街开馆，考古藏品包括来自哈勒法地区的文物。",
+        "details": "苏丹国家博物馆于1971年在喀土穆尼罗河大街开馆，考古藏品包括来自哈勒法地区的文物。",
+        "geography": {
+          "authority_id": "supplement:auth:sd-public:khartoum-national-museum-of-sudan",
+          "countries": [
+            "SD"
+          ],
+          "note": "Representative inside the named national museum grounds, separate from the ethnographic museum. No collection storage, access information or current exhibition status is inferred.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The ministry identifies the 1971 opening in Khartoum and the collection of antiquities from the Halfa region.",
+            "id": "auth:sd-public:khartoum-national-museum-of-sudan:source-1",
+            "license": null,
+            "publisher": "Ministère de la Culture et de l’Information, Soudan",
+            "revision": "Ministry directory, Le Musée National du Soudan. Original SHA-256 f627245e3878406e696a7e6277aff92b4d77bf04993d762c0fd23211f14d41fa.",
+            "title": "Musées au Soudan",
+            "uri": "https://mociat.gov.sd/fr/musees/"
+          }
+        },
+        "id": "auth:sd-public:khartoum-national-museum-of-sudan",
+        "location_precision": null,
+        "names": [
+          "喀土穆苏丹国家博物馆",
+          "Sudan National Museum",
+          "Musée National du Soudan",
+          "متحف السودان"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.5083479,
+          15.6061345
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The ministry identifies the 1971 opening in Khartoum and the collection of antiquities from the Halfa region.",
+            "id": "auth:sd-public:khartoum-national-museum-of-sudan:source-1",
+            "license": null,
+            "publisher": "Ministère de la Culture et de l’Information, Soudan",
+            "revision": "Ministry directory, Le Musée National du Soudan. Original SHA-256 f627245e3878406e696a7e6277aff92b4d77bf04993d762c0fd23211f14d41fa.",
+            "title": "Musées au Soudan",
+            "uri": "https://mociat.gov.sd/fr/musees/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The embassy places the museum on Nile Avenue and records the establishment of the institution in 1971.",
+            "id": "auth:sd-public:khartoum-national-museum-of-sudan:source-2",
+            "license": null,
+            "publisher": "Embassy of the Republic of the Sudan, The Hague",
+            "revision": "Museum directory, Sudan’s National Museum. Original SHA-256 3eee2873e34c09d8370984fc4c5ecffac4b16f1052df785c9e6daa881a3b4819.",
+            "title": "Museums in Sudan",
+            "uri": "https://www.sudanembassy.nl/museums-in-sudan/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The UNESCO Khartoum Office documents a conservation project for the national museum.",
+            "id": "auth:sd-public:khartoum-national-museum-of-sudan:source-3",
+            "license": null,
+            "publisher": "UNESCO",
+            "revision": "10 December 2018, updated 20 April 2023. Original SHA-256 678dbc86acb00f43b3644dfa82743896ff2dc8281474af1a7b755cc38f1d932e.",
+            "title": "Launching of the Project for Rehabilitating the Sudanese National Museum in Khartoum, Sudan",
+            "uri": "https://www.unesco.org/en/articles/launching-project-rehabilitating-sudanese-national-museum-khartoum-sudan"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 5 sides of its closed ring.",
+            "id": "auth:sd-public:khartoum-national-museum-of-sudan:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 303334100 v6, 2025-09-24. Original SHA-256 3dc4eacc549b9d905379323138599999276d9dbc3ff6e9ac0a6bb180b632f155.",
+            "title": "National Museum of Sudan · OpenStreetMap way 303334100 v6",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/303334100/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:sd-public:khartoum-national-museum-of-sudan:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 303334100 v6, including constituent node versions. Original SHA-256 b3465e9db0d8c2349568f8ec7823eaa8b3d37c524e4e015dc573439106c3d82b.",
+            "title": "National Museum of Sudan · OpenStreetMap way 303334100 v6 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/303334100/full.json"
+          }
+        ],
+        "source_uri": "https://mociat.gov.sd/fr/musees/",
+        "title": "National Museum of Sudan, Khartoum",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sd-museums.html",
+          "sha256": "f627245e3878406e696a7e6277aff92b4d77bf04993d762c0fd23211f14d41fa",
+          "uri": "https://mociat.gov.sd/fr/musees/"
+        },
+        {
+          "filename": "sd-embassy.html",
+          "sha256": "3eee2873e34c09d8370984fc4c5ecffac4b16f1052df785c9e6daa881a3b4819",
+          "uri": "https://www.sudanembassy.nl/museums-in-sudan/"
+        },
+        {
+          "filename": "sd-un.html",
+          "sha256": "678dbc86acb00f43b3644dfa82743896ff2dc8281474af1a7b755cc38f1d932e",
+          "uri": "https://www.unesco.org/en/articles/launching-project-rehabilitating-sudanese-national-museum-khartoum-sudan"
+        },
+        {
+          "filename": "sd-museum-v6.json",
+          "sha256": "3dc4eacc549b9d905379323138599999276d9dbc3ff6e9ac0a6bb180b632f155",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/303334100/6.json"
+        },
+        {
+          "filename": "sd-museum-full.json",
+          "sha256": "b3465e9db0d8c2349568f8ec7823eaa8b3d37c524e4e015dc573439106c3d82b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/303334100/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Public monument represented by the named Xaawo Taako node in Mogadishu. This site is separate from the Daljirka Dahsoon memorial.",
+        "point": [
+          45.3382172,
+          2.0372544
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4235952594/4.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对索马里国家通讯社2026年6月21日报道的Xaawo Taako纪念碑，节点4235952594 v4的索马里文、英文名及经纬度相符。与约30米外的国家博物馆、另址的无名英雄纪念碑分别计录。重算原件SHA-256，核对固定版本节点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Public monument represented by the named Xaawo Taako node in Mogadishu. This site is separate from the Daljirka Dahsoon memorial.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Somali National News Agency (SONNA)",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The monument to Hawa Taako in Mogadishu is a site of public commemoration. The committee preparing Somalia’s Independence Week visited the monument in 2026.",
+        "description_zh": "摩加迪沙的哈瓦·塔科纪念碑是一处公共纪念地。2026年，索马里独立周筹备委员会到访了这座纪念碑。",
+        "details": "摩加迪沙的哈瓦·塔科纪念碑是一处公共纪念地。2026年，索马里独立周筹备委员会到访了这座纪念碑。",
+        "geography": {
+          "authority_id": "supplement:auth:so-public:mogadishu-xaawo-taako-monument",
+          "countries": [
+            "SO"
+          ],
+          "note": "Public monument represented by the named Xaawo Taako node in Mogadishu. This site is separate from the Daljirka Dahsoon memorial.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The report names the Xaawo Taako monument among the historic locations visited during preparations for Independence Week.",
+            "id": "auth:so-public:mogadishu-xaawo-taako-monument:source-1",
+            "license": null,
+            "publisher": "Somali National News Agency (SONNA)",
+            "revision": "Dahir Aadan Cali, 21 June 2026. Original SHA-256 a16787128c388a93ab257dd9b9d4bd3b469a4f3d35aa157f1d177caaf3e94c8c.",
+            "title": "Guddiga qaban qaabada toddobaadka xorriyadda oo kormeeray goobaha taariikhiga ee dalka",
+            "uri": "https://sonna.so/so/article/Guddiga-qaban-qaabada-toddobaadka-xorriyadda-oo-kormeeray-goobaha-taariikhiga-ee-dalka"
+          }
+        },
+        "id": "auth:so-public:mogadishu-xaawo-taako-monument",
+        "location_precision": null,
+        "names": [
+          "摩加迪沙哈瓦·塔科纪念碑",
+          "Taallada Xaawo Taako",
+          "Hawa Taako Monument",
+          "نصب هاوا تاكو التذكاري"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          45.3382172,
+          2.0372544
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The report names the Xaawo Taako monument among the historic locations visited during preparations for Independence Week.",
+            "id": "auth:so-public:mogadishu-xaawo-taako-monument:source-1",
+            "license": null,
+            "publisher": "Somali National News Agency (SONNA)",
+            "revision": "Dahir Aadan Cali, 21 June 2026. Original SHA-256 a16787128c388a93ab257dd9b9d4bd3b469a4f3d35aa157f1d177caaf3e94c8c.",
+            "title": "Guddiga qaban qaabada toddobaadka xorriyadda oo kormeeray goobaha taariikhiga ee dalka",
+            "uri": "https://sonna.so/so/article/Guddiga-qaban-qaabada-toddobaadka-xorriyadda-oo-kormeeray-goobaha-taariikhiga-ee-dalka"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at 45.3382172, 2.0372544 (longitude, latitude).",
+            "id": "auth:so-public:mogadishu-xaawo-taako-monument:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 4235952594 v4, 2026-10-11. Original SHA-256 665f275210243221b8293d20390e1cb90392ce6cffb03389e56b5e73ea263a6e.",
+            "title": "Hawa Taako Monument · OpenStreetMap node 4235952594 v4",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4235952594/4.json"
+          }
+        ],
+        "source_uri": "https://sonna.so/so/article/Guddiga-qaban-qaabada-toddobaadka-xorriyadda-oo-kormeeray-goobaha-taariikhiga-ee-dalka",
+        "title": "Hawa Taako Monument, Mogadishu",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "so-agency.html",
+          "sha256": "a16787128c388a93ab257dd9b9d4bd3b469a4f3d35aa157f1d177caaf3e94c8c",
+          "uri": "https://sonna.so/so/article/Guddiga-qaban-qaabada-toddobaadka-xorriyadda-oo-kormeeray-goobaha-taariikhiga-ee-dalka"
+        },
+        {
+          "filename": "so-hawa-v4.json",
+          "sha256": "665f275210243221b8293d20390e1cb90392ce6cffb03389e56b5e73ea263a6e",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4235952594/4.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "非洲与平壤的文化遗存和纪念建筑"
+}
