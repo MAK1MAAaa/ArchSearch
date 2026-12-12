@@ -522,21 +522,19 @@ def load_guyana_corpus(data_dir: Path | None = None) -> list[Site]:
 def load_corpus(data_dir: Path | None = None) -> list[Site]:
     """Load the current source-verified corpus for retrieval and catalogue browsing."""
     from archsearch.supplement_data import reuse_base_contract_fragments
-    from archsearch.target_data import POINT_COHORTS, TargetDataError, load_targets
+    from archsearch.target_data import POINT_COHORTS, TargetDataError, load_target_cohorts
 
     with reuse_base_contract_fragments():
         sites = load_guyana_corpus(data_dir)
-        directory = Path(data_dir) if data_dir is not None else DATA_DIR
-        for cohort in POINT_COHORTS:
-            if data_dir is not None and not any(
-                (directory / name).exists() for name in cohort.filenames
-            ):
-                continue
-            try:
-                sites = load_targets(sites, directory, cohort=cohort)
-            except TargetDataError as error:
-                raise CorpusError(str(error)) from error
-        return sites
+    directory = Path(data_dir) if data_dir is not None else DATA_DIR
+    cohorts = [
+        cohort for cohort in POINT_COHORTS
+        if data_dir is None or any((directory / name).exists() for name in cohort.filenames)
+    ]
+    try:
+        return load_target_cohorts(sites, directory, cohorts)
+    except TargetDataError as error:
+        raise CorpusError(str(error)) from error
 
 
 def _archive_members(archive_path: Path) -> Iterable[tuple[str, bytes]]:

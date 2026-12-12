@@ -277,7 +277,7 @@ def test_help_and_prepare_never_load_dotenv(
         cli.main()
     assert exited.value.code == 0
     monkeypatch.setattr(cli, "load_corpus", lambda: [])
-    monkeypatch.setattr(cli, "prepare_index", lambda *args: {"site_ids": []})
+    monkeypatch.setattr(cli, "prepare_index", lambda *args, **kwargs: {"site_ids": []})
     monkeypatch.setattr(sys, "argv", ["archsearch", "prepare"])
     cli.main()
     assert '"ready": true' in capsys.readouterr().out

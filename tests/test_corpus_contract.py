@@ -4,6 +4,7 @@ import hashlib
 import json
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import nullcontext
+from pathlib import Path
 from threading import Event, get_ident
 from typing import Any
 
@@ -11,6 +12,7 @@ import pytest
 
 from archsearch.domain import ChronologyReview, Geography, HistoricalPhase, Site, SourceReference
 from archsearch.supplement_data import base_contract, reuse_base_contract_fragments
+from archsearch.target_data import DATA_DIR, POINT_COHORTS, TargetDataError, load_target_cohorts
 
 
 def _site(identifier: str, point: tuple[float, float] | None = None) -> Site:
@@ -82,6 +84,34 @@ def _record_site_encodings(monkeypatch: pytest.MonkeyPatch) -> list[tuple[int, i
 
     monkeypatch.setattr(json, "dumps", observe)
     return batches
+
+
+def test_append_only_loader_encodes_each_site_once_and_keeps_all_checks(
+    shipped_corpus: list[Site], monkeypatch: pytest.MonkeyPatch, tmp_path: Path,
+) -> None:
+    cohorts = POINT_COHORTS[:3]
+    for cohort in cohorts:
+        for name in cohort.filenames:
+            (tmp_path / name).write_bytes((DATA_DIR / name).read_bytes())
+    first = json.loads((tmp_path / cohorts[0].filenames[2]).read_bytes())
+    last_manifest = tmp_path / cohorts[-1].filenames[2]
+    last = json.loads(last_manifest.read_bytes())
+    base = shipped_corpus[:first["base_count"]]
+    batches = _record_site_encodings(monkeypatch)
+    sites = load_target_cohorts(base, tmp_path, cohorts)
+    assert sites == shipped_corpus[:last["counts"]["total"]]
+    assert sum(size for _, size in batches) == len(sites)
+    assert len(base) == first["base_count"]
+
+    last["counts"]["total"] += 1
+    last_manifest.write_text(json.dumps(last), encoding="utf-8")
+    with pytest.raises(TargetDataError, match="shipped files"):
+        load_target_cohorts(base, tmp_path, cohorts)
+    with pytest.raises(TargetDataError, match="base identities"):
+        load_target_cohorts(base, tmp_path, [cohorts[0], cohorts[2]])
+    edited = [base[0].model_copy(update={"title": "changed"}), *base[1:]]
+    with pytest.raises(TargetDataError, match="base identities"):
+        load_target_cohorts(edited, tmp_path, cohorts)
 
 
 def test_fingerprint_preserves_empty_nested_and_ordered_records() -> None:

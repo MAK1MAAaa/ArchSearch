@@ -14,11 +14,20 @@ from archsearch.history import HistoryUnavailable, prepare_history
 from archsearch.index import IndexUnavailable, prepare_index
 
 
+def _report_reuse(reused: int, total: int) -> None:
+    if reused == total:
+        message = f"本地索引校验通过，复用全部 {total} 条向量。"
+    else:
+        message = f"复用 {reused} 条向量，正在为 {total - reused} 条资料生成向量。"
+    print(message, file=sys.stderr, flush=True)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(prog="archsearch", description="古迹语义检索与地图")
     parser.add_argument("--home", type=Path, default=DEFAULT_HOME, help="模型、索引与报告目录")
     commands = parser.add_subparsers(dest="command", required=True)
-    commands.add_parser("prepare", help="联网下载固定版本模型并构建本地索引")
+    prepare = commands.add_parser("prepare", help="校验并更新本地索引，模型缺失时联网下载")
+    prepare.add_argument("--force", action="store_true", help="忽略已有向量，重新编码全部资料")
     commands.add_parser("prepare-history", help="准备固定版本 Cliopatria 历史疆域本地缓存")
     commands.add_parser("coverage", help="离线报告资料来源、国家／地区覆盖及未知状态")
     serve = commands.add_parser("serve", help="启动网页及 API，支持可选的天地图浏览器配置")
@@ -33,7 +42,10 @@ def main() -> None:
     args = parser.parse_args()
     try:
         if args.command == "prepare":
-            result = prepare_index(load_corpus(), args.home)
+            print("正在校验本地语料、模型和索引…", file=sys.stderr, flush=True)
+            result = prepare_index(
+                load_corpus(), args.home, force=args.force, progress=_report_reuse,
+            )
             print(json.dumps({"ready": True, "count": len(result["site_ids"])}, ensure_ascii=False))
         elif args.command == "prepare-history":
             print(json.dumps(prepare_history(args.home), ensure_ascii=False, indent=2))
@@ -63,6 +75,7 @@ def main() -> None:
                 llm = LlmManager(environment_config_invalid=True)
             else:
                 llm = LlmManager.from_environment(config)
+            print("正在加载本地语料和检索索引…", file=sys.stderr, flush=True)
             app = create_app(args.home, llm=llm, modern_map=load_modern_map_env_config(env_path))
             uvicorn.run(app, host=args.host, port=args.port)
         else:

@@ -389,7 +389,155 @@ def test_scores_many_never_publishes_a_batch_across_resource_generations(
     assert calls[-2:] == [(1, "query: 港口"), (1, "query: 浴场")]
 
 
-def test_parallel_prepare_writers_finish_with_a_coherent_generation(
+@pytest.mark.parametrize("legacy", [True, False])
+def test_prepare_reuses_verified_index_without_encoder_or_publication(
+    prepared_home: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyPatch, legacy: bool,
+) -> None:
+    if not legacy:
+        publish_next_generation(prepare_next_generation(prepared_home, sample_sites), prepared_home)
+    manifest_path = prepared_home / "index" / "manifest.json"
+    original = json.loads(manifest_path.read_bytes())
+
+    def unexpected(*args: Any, **kwargs: Any) -> None:
+        pytest.fail("a verified cache hit should not instantiate the model or replace a file")
+
+    monkeypatch.setattr(index, "LocalEncoder", unexpected)
+    monkeypatch.setattr(os, "replace", unexpected)
+    events: list[tuple[int, int]] = []
+    result = index.prepare_index(
+        sample_sites, prepared_home,
+        progress=lambda reused, total: events.append((reused, total)),
+    )
+    assert result == original
+    assert events == [(3, 3)]
+
+
+def test_prepare_appends_once_and_preserves_the_verified_prefix(
+    tmp_path: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    previous = unit_vectors(2)[[1, 0]]
+    write_assets(tmp_path, sample_sites[:2], vectors=previous)
+    calls: list[list[str]] = []
+
+    class AppendEncoder:
+        def __init__(self, model_dir: Path) -> None:
+            pass
+
+        def encode(self, texts: list[str]) -> NDArray[np.float32]:
+            calls.append(texts)
+            return unit_vectors(3)[[2]]
+
+    monkeypatch.setattr(index, "LocalEncoder", AppendEncoder)
+    events: list[tuple[int, int]] = []
+
+    def report(reused: int, total: int) -> None:
+        events.append((reused, total))
+
+    with ThreadPoolExecutor(max_workers=2) as executor:
+        requests = [
+            executor.submit(index.prepare_index, sample_sites, tmp_path, progress=report)
+            for _ in range(2)
+        ]
+        assert requests[0].result(timeout=5) == requests[1].result(timeout=5)
+    assert events == [(2, 3), (3, 3)]
+    assert calls == [["passage: " + build_document(sample_sites[2])]]
+    semantic = index.SemanticIndex(sample_sites, tmp_path)
+    assert semantic.ready
+    assert np.array_equal(semantic.vectors, unit_vectors(3)[[1, 0, 2]])
+
+
+def test_prepare_uses_same_documents_when_progress_reorders_input(
+    tmp_path: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    original = sample_sites.copy()
+    write_assets(tmp_path, original[:2])
+
+    class AppendEncoder:
+        def __init__(self, model_dir: Path) -> None:
+            pass
+
+        def encode(self, texts: list[str]) -> NDArray[np.float32]:
+            assert texts == ["passage: " + build_document(original[2])]
+            return unit_vectors(3)[[2]]
+
+    monkeypatch.setattr(index, "LocalEncoder", AppendEncoder)
+    index.prepare_index(
+        sample_sites, tmp_path, progress=lambda reused, total: sample_sites.reverse(),
+    )
+    assert index.SemanticIndex(original, tmp_path).ready
+    assert not index.SemanticIndex(sample_sites, tmp_path).ready
+
+
+@pytest.mark.parametrize("resource", ["manifest", "model", "embeddings"])
+def test_prepare_rejects_resources_replaced_during_cache_validation(
+    prepared_home: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyPatch, resource: str,
+) -> None:
+    directory = prepared_home / "index"
+    selected = {
+        "manifest": directory / "manifest.json",
+        "model": prepared_home / "model" / "tokenizer.json",
+        "embeddings": directory / "embeddings.npy",
+    }[resource]
+    validate = index._validate_vectors
+
+    def replace_after_load(vectors: NDArray[Any], rows: int) -> NDArray[np.float32]:
+        selected.write_bytes(b"another generation")
+        return validate(vectors, rows)
+
+    monkeypatch.setattr(index, "_validate_vectors", replace_after_load)
+    with pytest.raises(index.IndexUnavailable, match="更新"):
+        index.prepare_index(sample_sites, prepared_home)
+
+
+@pytest.mark.parametrize("fault", [
+    "text", "order", "model", "revision", "malformed", "pointer", "checksum", "normalization",
+])
+def test_prepare_rebuilds_all_rows_when_previous_prefix_cannot_be_verified(
+    tmp_path: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyPatch, fault: str,
+) -> None:
+    write_assets(tmp_path, sample_sites[:2])
+    path = tmp_path / "index" / "manifest.json"
+    meta = json.loads(path.read_bytes())
+    vector_file = path.with_name("embeddings.npy")
+    if fault == "text":
+        sample_sites[0] = sample_sites[0].model_copy(update={"description_zh": "改写后的摘要"})
+    elif fault == "order":
+        sample_sites.reverse()
+    elif fault == "model":
+        model = tmp_path / "model"
+        (model / "tokenizer.json").write_bytes(b"updated")
+        (model / index.MODEL_MARKER).write_text(json.dumps(index._model_manifest(model)), "utf-8")
+    elif fault == "revision":
+        meta["model_revision"] = "different"
+    elif fault == "pointer":
+        meta["embeddings_file"] = "../index/embeddings.npy"
+    elif fault == "checksum":
+        vector_file.write_bytes(b"damaged")
+    elif fault == "normalization":
+        np.save(vector_file, 2 * unit_vectors(2), allow_pickle=False)
+        meta["embeddings_sha256"] = index.sha256(vector_file)
+    path.write_text("[" if fault == "malformed" else json.dumps(meta), "utf-8")
+    calls: list[list[str]] = []
+
+    class RepairEncoder:
+        def __init__(self, model_dir: Path) -> None:
+            pass
+
+        def encode(self, texts: list[str]) -> NDArray[np.float32]:
+            calls.append(texts)
+            return unit_vectors(len(texts))
+
+    monkeypatch.setattr(index, "LocalEncoder", RepairEncoder)
+    events: list[tuple[int, int]] = []
+    index.prepare_index(
+        sample_sites, tmp_path, progress=lambda reused, total: events.append((reused, total))
+    )
+    assert events == [(0, 3)]
+    assert calls == [["passage: " + build_document(site) for site in sample_sites]]
+    assert index.SemanticIndex(sample_sites, tmp_path).ready
+
+
+def test_parallel_forced_preparations_finish_with_a_coherent_generation(
     prepared_home: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyPatch,
 ) -> None:
     encoding_first = threading.Event()
@@ -412,11 +560,11 @@ def test_parallel_prepare_writers_finish_with_a_coherent_generation(
 
     def prepare_second() -> dict[str, Any]:
         started_second.set()
-        return index.prepare_index(sample_sites, prepared_home)
+        return index.prepare_index(sample_sites, prepared_home, force=True)
 
     monkeypatch.setattr(index, "LocalEncoder", GatedPrepareEncoder)
     with ThreadPoolExecutor(max_workers=2) as executor:
-        first = executor.submit(index.prepare_index, sample_sites, prepared_home)
+        first = executor.submit(index.prepare_index, sample_sites, prepared_home, force=True)
         try:
             assert encoding_first.wait(5), "the first writer did not start"
             second = executor.submit(prepare_second)
@@ -469,7 +617,7 @@ def test_prepare_manifest_replace_failure_keeps_the_previous_index(
 
     monkeypatch.setattr(index, "LocalEncoder", OfflineEncoder)
     if not legacy_manifest:
-        index.prepare_index(sample_sites, prepared_home)
+        index.prepare_index(sample_sites, prepared_home, force=True)
     previous_manifest = manifest_path.read_bytes()
     metadata = json.loads(previous_manifest)
     vectors_path = index_dir / metadata.get("embeddings_file", "embeddings.npy")
@@ -477,10 +625,13 @@ def test_prepare_manifest_replace_failure_keeps_the_previous_index(
     previous_digest = index.sha256(vectors_path)
 
     changed_documents = True
+    updated_sites = [
+        sample_sites[0].model_copy(update={"title": "Updated harbor"}), *sample_sites[1:]
+    ]
     monkeypatch.setattr(os, "replace", reject_manifest_publish)
     with vectors_path.open("rb") as previous_reader:
         with pytest.raises((OSError, index.IndexUnavailable)):
-            index.prepare_index(sample_sites, prepared_home)
+            index.prepare_index(updated_sites, prepared_home)
         assert previous_reader.read() == previous_vectors
 
     assert len(seen_new_digests) == 1 and seen_new_digests[0] != previous_digest
@@ -533,6 +684,7 @@ def test_prepare_uses_fixed_snapshot_passage_prefix_and_reuses_valid_model(
         assert index.prepare_index(sample_sites, tmp_path) == manifest
         assert hashlib.sha256(reader.read()).hexdigest() == manifest["embeddings_sha256"]
     assert len(downloads) == 1
+    assert len(calls) == 1
 
 
 def test_local_encoder_is_cpu_local_only_normalized_and_serialized(
@@ -577,3 +729,16 @@ def test_local_encoder_is_cpu_local_only_normalized_and_serialized(
     assert encoder.model.max_seq_length == 512
     assert maximum_active == 1
     assert all(item["normalize_embeddings"] is True for item in arguments)
+    assert all(item["show_progress_bar"] is False for item in arguments)
+    with monkeypatch.context() as screen:
+        screen.setattr(sys, "stderr", SimpleNamespace(isatty=lambda: True))
+        encoder.encode(["query: one"])
+        encoder.encode(["passage: one batch"] * 32)
+        encoder.encode(["passage: two batches"] * 33)
+        screen.setattr(sys, "stderr", SimpleNamespace(isatty=lambda: False))
+        encoder.encode(["passage: redirected"] * 33)
+        screen.setattr(sys, "stderr", None)
+        encoder.encode(["passage: no terminal"] * 33)
+    assert [item["show_progress_bar"] for item in arguments[-5:]] == [
+        False, False, True, False, False,
+    ]

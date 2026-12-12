@@ -5,6 +5,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+from collections.abc import Sequence
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any, Literal
@@ -4800,8 +4801,41 @@ def _read(path: Path) -> bytes:
     return raw
 
 
+class _CohortPrefix:
+    """Fingerprint only the append-only portion of a single verified corpus load."""
+
+    def __init__(self, base: list[Site]) -> None:
+        self.ids: set[str] = set()
+        self._ids = hashlib.sha256(b"[\n")
+        self._sites = hashlib.sha256(b"[\n")
+        for start in range(0, len(base), 256):
+            batch = base[start:start + 256]
+            self.append(batch, _bytes([site.model_dump(mode="json") for site in batch]))
+
+    def append(self, sites: list[Site], payload: bytes) -> None:
+        # Nonempty _bytes arrays share the indentation of the complete corpus.
+        if self.ids:
+            self._ids.update(b",\n")
+            self._sites.update(b",\n")
+        ids = [site.id for site in sites]
+        self._ids.update(_bytes(ids)[2:-3])
+        self._sites.update(payload[2:-3])
+        self.ids.update(ids)
+
+    def contract(self) -> dict[str, str | int]:
+        ids, sites = self._ids.copy(), self._sites.copy()
+        ids.update(b"\n]\n")
+        sites.update(b"\n]\n")
+        return {
+            "base_count": len(self.ids),
+            "base_ids_sha256": ids.hexdigest(),
+            "base_sites_sha256": sites.hexdigest(),
+        }
+
+
 def _compile(
     base: list[Site], directory: Path, cohort: NamedPlaceCohort,
+    prefix: _CohortPrefix | None = None,
 ) -> tuple[list[Site], bytes, dict[str, Any]]:
     spec_file, sites_file, _ = cohort.filenames
     raw = _read(directory / spec_file)
@@ -4810,12 +4844,13 @@ def _compile(
     spec = TargetSpec.model_validate_json(raw)
     if (spec.cohort_version, spec.corpus_version) != (cohort.version, cohort.corpus_version):
         raise TargetDataError("named-place review belongs to another cohort or corpus version")
-    base_facts = base_contract(base)
+    base_facts = prefix.contract() if prefix is not None else base_contract(base)
     if any(getattr(spec, key) != value for key, value in base_facts.items()):
         raise TargetDataError("named-place base identities or fields changed")
     additions = sorted((record.site for record in spec.records), key=lambda site: site.id)
-    ids = [site.id for site in [*base, *additions]]
-    if len(ids) != len(set(ids)):
+    known = prefix.ids if prefix is not None else {site.id for site in base}
+    added = {site.id for site in additions}
+    if len(known) != len(base) or len(added) != len(additions) or not known.isdisjoint(added):
         raise TargetDataError("named places duplicate an existing corpus identity")
     payload = _bytes([site.model_dump(mode="json") for site in additions])
     if _hash(payload) != cohort.sites_sha256:
@@ -4834,19 +4869,39 @@ def _compile(
     return additions, payload, manifest
 
 
-def load_targets(
-    base: list[Site], data_dir: Path = DATA_DIR, *, cohort: NamedPlaceCohort = ORIGINAL,
+def _load_batch(
+    base: list[Site], data_dir: Path, cohort: NamedPlaceCohort, prefix: _CohortPrefix | None,
 ) -> list[Site]:
-    """Validate and append the frozen named-place cohort without reading source caches."""
     try:
         _, sites_file, manifest_file = cohort.filenames
-        additions, payload, manifest = _compile(base, data_dir, cohort)
+        additions, payload, manifest = _compile(base, data_dir, cohort, prefix)
         if (_read(data_dir / sites_file) != payload
                 or json.loads(_read(data_dir / manifest_file)) != manifest):
             raise TargetDataError("named-place shipped files do not match their reviewed facts")
-        return [*base, *additions]
+        if prefix is not None:
+            prefix.append(additions, payload)
+        return additions
     except (OSError, ValueError, TypeError, KeyError, RecursionError) as error:
         raise TargetDataError("named-place evidence is absent or invalid") from error
+
+
+def load_targets(
+    base: list[Site], data_dir: Path = DATA_DIR, *, cohort: NamedPlaceCohort = ORIGINAL,
+) -> list[Site]:
+    """Validate one cohort against the caller's current, potentially edited records."""
+    return [*base, *_load_batch(base, data_dir, cohort, None)]
+
+
+def load_target_cohorts(
+    base: list[Site], data_dir: Path, cohorts: Sequence[NamedPlaceCohort],
+) -> list[Site]:
+    """Check every frozen prefix without re-encoding earlier records at each step."""
+    sites = list(base)
+    if cohorts:
+        prefix = _CohortPrefix(sites)
+        for cohort in cohorts:
+            sites.extend(_load_batch(sites, data_dir, cohort, prefix))
+    return sites
 
 
 def rebuild_targets(
@@ -4877,11 +4932,9 @@ def main() -> None:
     )
     args = parser.parse_args()
     if args.cohort:
-        base = load_guyana_corpus()
-        for cohort in POINT_COHORTS:
-            if cohort.file_prefix == args.cohort:
-                break
-            base = load_targets(base, cohort=cohort)
+        cohort = next(item for item in POINT_COHORTS if item.file_prefix == args.cohort)
+        previous = POINT_COHORTS[:POINT_COHORTS.index(cohort)]
+        base = load_target_cohorts(load_guyana_corpus(), DATA_DIR, previous)
     elif args.guyana:
         base, cohort = load_named_places_v1_corpus(), GUYANA
     else:
