@@ -3789,6 +3789,158 @@ SOUTHERN_ISLANDS_SCIENCE_AND_COMMUNITY_LANDMARKS = NamedPlaceCohort(
     "cf9f96472d12f9841e474cf1a4c554f05761704738332aa779476c07ca160c6b",
 )
 
+NATIONAL_REGISTERS_HUNAN_SICHUAN = NamedPlaceCohort(
+    "national-registers-hunan-sichuan-v1",
+    "global-v30",
+    "national_registers_hunan_sichuan",
+    "ca5371f32fb194a4e0a4e1c7e7472ff59c495fbb8bfe76f621d85e91758127bd",
+    "f8d33bc7b92794deeb2f9914c03c7b27236858e9bb1477974ffd814bea402b59",
+)
+
+NATIONAL_REGISTERS_SHANDONG_GUANGDONG_QINGHAI = NamedPlaceCohort(
+    "national-registers-shandong-guangdong-qinghai-v1",
+    "global-v30",
+    "national_registers_shandong_guangdong_qinghai",
+    "f498fd5009c209da0f11b35ccb11016ad6405bb6fb9029ba06aff859468689f3",
+    "696015004ac3b4284d6d735a0fb067e04d6a2e42231c84d1f88d36d71052aea0",
+)
+
+HAINAN_AND_NINGXIA_HISTORIC_PLACES = NamedPlaceCohort(
+    "hainan-and-ningxia-historic-places-v1",
+    "global-v30",
+    "hainan_and_ningxia_historic_places",
+    "d782f3415b1d0d35b9dec628f949987354861233d2fbe2999b8eef80a7f55b89",
+    "ae41f98529c7c9b268ee497d87a1798d5c08551608f4c2fe7f9b7191238482d4",
+)
+
+JILIN_PUBLIC_REGISTER_POINTS_EAST = NamedPlaceCohort(
+    "jilin-public-register-points-east-v1",
+    "global-v30",
+    "jilin_public_register_points_east",
+    "1148fde6826f924c6d3acff8a02a46592595bdfbd8baec55e193efe8b0afaa8c",
+    "05d304de444b74273858c3f8957226de7971a02600cf9d5288d93a7812585ef6",
+)
+
+JILIN_PUBLIC_REGISTER_POINTS_WEST = NamedPlaceCohort(
+    "jilin-public-register-points-west-v1",
+    "global-v30",
+    "jilin_public_register_points_west",
+    "f1fb5651dbb255f7611551a4b67c0f7c3958006ca3de8a25cdf3deaa5ca3656e",
+    "781ca506b7a3a1730f571efa0b7d3c437a1fe424e821bbccec84b280d5fd074d",
+)
+
+LIAONING_PANSHAN_CHAOYANG_HUANREN = NamedPlaceCohort(
+    "liaoning-panshan-chaoyang-huanren-v1",
+    "global-v30",
+    "liaoning_panshan_chaoyang_huanren",
+    "61da24710154a9cba400255be118355f1a28eb49933a78a2a7941a754bace5a3",
+    "0588137f003b85692e695f071ec5ff71beaf0b8c54321091e801960be06d7fdd",
+)
+
+LOCAL_HERITAGE_COORDINATES_LIAONING_SHANDONG = NamedPlaceCohort(
+    "local-heritage-coordinates-liaoning-shandong-v1",
+    "global-v30",
+    "local_heritage_coordinates_liaoning_shandong",
+    "237527c48f7c8bcbf364f65c6ec857029ee970515aa6d307eb6ba336db5ff397",
+    "054d39b9ce51edb992b9bbcf09dcf0ceca517af8e635a44498dac67658cccd4b",
+)
+
+TRADITIONAL_VILLAGE_REGISTER_HUNAN_SICHUAN = NamedPlaceCohort(
+    "traditional-village-register-hunan-sichuan-v1",
+    "global-v30",
+    "traditional_village_register_hunan_sichuan",
+    "1c8849c5ca954d4c02f6e3c7e153756f6a4da24bf7b471a7c381f878fd2e949e",
+    "56220f4b36aebc415ab59a3a639a1b9149b080149c8100d76f06c48d4a9ed957",
+)
+
+TRADITIONAL_VILLAGE_REGISTER_QINGHAI_SHANDONG_GUANGDONG_YUNNAN = NamedPlaceCohort(
+    "traditional-village-register-qinghai-shandong-guangdong-yunnan-v1",
+    "global-v30",
+    "traditional_village_register_qinghai_shandong_guangdong_yunnan",
+    "533b374fee1bbaeea355ed783c25968c47204c7e70e03bcf5bfb490e9d6f946e",
+    "93ee20ea3303b2d36eea132f32c05f5c6a4cb70adbc583ff9416604e04a52a0c",
+)
+
+COSTA_RICAN_HISTORIC_WALKING_ROUTES = NamedPlaceCohort(
+    "costa-rican-historic-walking-routes-v1",
+    "global-v30",
+    "costa_rican_historic_walking_routes",
+    "0b40c0f3de50cc7d53d2e542b2326b12b9b6106e6afa68cf8751de5821d0a7bb",
+    "81de928a8e38069291643f93186653349ea03b7f50e878ac2d144e3c947d91bb",
+)
+
+CUBAN_HISTORIC_BUILDINGS_AND_SQUARES = NamedPlaceCohort(
+    "cuban-historic-buildings-and-squares-v1",
+    "global-v30",
+    "cuban_historic_buildings_and_squares",
+    "fb87e2ec5f7e968de0add99ba525d3a8d401489a463803441b0edb3918431f69",
+    "495877278b3c9bc1f27f04003b3c11f3e8725a82b4b65dd39e83c65cf2ac573a",
+)
+
+BHUTAN_NEPAL_TEMPLES_AND_HISTORIC_PRECINCTS = NamedPlaceCohort(
+    "bhutan-nepal-temples-and-historic-precincts-v1",
+    "global-v30",
+    "bhutan_nepal_temples_and_historic_precincts",
+    "1f1f0d85e2e5b32df172c457220253c4641e94ef39551e4bd43135ed2048709b",
+    "dbd7e09ae9292eebd24b9f05cd4dcf68bf00e9ef615b7a845f4ca62cd514c82f",
+)
+
+TAJIK_PALAEOLITHIC_AND_PAMIR_ROCK_ART_SITES = NamedPlaceCohort(
+    "tajik-palaeolithic-and-pamir-rock-art-sites-v1",
+    "global-v30",
+    "tajik_palaeolithic_and_pamir_rock_art_sites",
+    "dea98a4b6c9a29fd7c6aa8fb7027295a45ebbba4979fba8722fe7fd6b8b54f0d",
+    "13550d34cca6378cf98e783694a7e9cc760fc7d67956dc7bf3d7a93bef4b5c23",
+)
+
+INDIAN_OCEAN_ARCHAEOLOGY_AND_URBAN_HERITAGE = NamedPlaceCohort(
+    "indian-ocean-archaeology-and-urban-heritage-v1",
+    "global-v30",
+    "indian_ocean_archaeology_and_urban_heritage",
+    "ce1f60369698f99c1b58a8dd95746d1d6b7e374d9c288790c313171efbe31227",
+    "2de12d41db02762b74beb7c291a54f835637fbee1ef09632253e2864f510ee87",
+)
+
+MAURITIUS_AND_SEYCHELLES_HISTORIC_PLACES = NamedPlaceCohort(
+    "mauritius-and-seychelles-historic-places-v1",
+    "global-v30",
+    "mauritius_and_seychelles_historic_places",
+    "1351aedacbc9151abf0539418afe8c776b7bedf9ee23496fabee99eee7152f5d",
+    "d980e018d7b1fda8cc4459036f2940e4b5cd143fe327a32f59f5836fbba7e799",
+)
+
+SOUTH_AFRICAN_AND_MOZAMBICAN_FIELD_SITES = NamedPlaceCohort(
+    "south-african-and-mozambican-field-sites-v1",
+    "global-v30",
+    "south_african_and_mozambican_field_sites",
+    "866b7841a5072919b1fb0b964edfe956fe53505330685470f8e7d18aad37edef",
+    "239e2293ba491851894936ca9b3ffad696a2cf3d76199fbcc18766da401ac589",
+)
+
+MONTSERRAT_AND_AMERICAN_ISLAND_LANDMARKS = NamedPlaceCohort(
+    "montserrat-and-american-island-landmarks-v1",
+    "global-v30",
+    "montserrat_and_american_island_landmarks",
+    "139e71664741a15d9769879fdca0b845fb575b2bc6a70f6d5ee8efa7604a31d8",
+    "7f97a7465be64746d1e82c4b31e8b03acaeba734dfc8d1fc96f9b3b29e6d4e14",
+)
+
+BAHAMIAN_LANDMARKS_AND_BELIZE_MAYA_CENTRES = NamedPlaceCohort(
+    "bahamian-landmarks-and-belize-maya-centres-v1",
+    "global-v30",
+    "bahamian_landmarks_and_belize_maya_centres",
+    "640f8b3a88e8c0489254dbd0b5e047255839c92c174281e15223b3d503e223c9",
+    "cb48cc6d7f95fe4aa7aa4fe4d477dabe8abba0295a96b4e91aafb4c04717f52b",
+)
+
+BAHAMIAN_LIGHTS_VILLAGES_AND_BELIZE_HERITAGE = NamedPlaceCohort(
+    "bahamian-lights-villages-and-belize-heritage-v1",
+    "global-v30",
+    "bahamian_lights_villages_and_belize_heritage",
+    "bc1bba9c871d75f947248d251bdf4636230d5926c667c1fdab2afce4d4f14037",
+    "691bbeba0aadb758047cbe5694303ac223bca8e9b170996b5a5037fbcb651ada",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -4222,6 +4374,25 @@ POINT_COHORTS = (
     CARIBBEAN_CIVIC_AND_RELIGIOUS_SITES,
     NORFOLK_ISLAND_KINGSTON_HISTORIC_BUILDINGS,
     SOUTHERN_ISLANDS_SCIENCE_AND_COMMUNITY_LANDMARKS,
+    NATIONAL_REGISTERS_HUNAN_SICHUAN,
+    NATIONAL_REGISTERS_SHANDONG_GUANGDONG_QINGHAI,
+    HAINAN_AND_NINGXIA_HISTORIC_PLACES,
+    JILIN_PUBLIC_REGISTER_POINTS_EAST,
+    JILIN_PUBLIC_REGISTER_POINTS_WEST,
+    LIAONING_PANSHAN_CHAOYANG_HUANREN,
+    LOCAL_HERITAGE_COORDINATES_LIAONING_SHANDONG,
+    TRADITIONAL_VILLAGE_REGISTER_HUNAN_SICHUAN,
+    TRADITIONAL_VILLAGE_REGISTER_QINGHAI_SHANDONG_GUANGDONG_YUNNAN,
+    COSTA_RICAN_HISTORIC_WALKING_ROUTES,
+    CUBAN_HISTORIC_BUILDINGS_AND_SQUARES,
+    BHUTAN_NEPAL_TEMPLES_AND_HISTORIC_PRECINCTS,
+    TAJIK_PALAEOLITHIC_AND_PAMIR_ROCK_ART_SITES,
+    INDIAN_OCEAN_ARCHAEOLOGY_AND_URBAN_HERITAGE,
+    MAURITIUS_AND_SEYCHELLES_HISTORIC_PLACES,
+    SOUTH_AFRICAN_AND_MOZAMBICAN_FIELD_SITES,
+    MONTSERRAT_AND_AMERICAN_ISLAND_LANDMARKS,
+    BAHAMIAN_LANDMARKS_AND_BELIZE_MAYA_CENTRES,
+    BAHAMIAN_LIGHTS_VILLAGES_AND_BELIZE_HERITAGE,
 )
 
 
