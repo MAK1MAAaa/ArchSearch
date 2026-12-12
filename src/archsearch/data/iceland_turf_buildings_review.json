@@ -1,0 +1,1098 @@
+{
+  "base_count": 8821,
+  "base_ids_sha256": "e9155cdd6b8dee8dc2878cbaea0aa35e570dc62ffa688de6030c17c5e4f13cbf",
+  "base_sites_sha256": "187a04983b087289cb2afaedc88c7b781141b1393e732209b0bbec462c399fdf",
+  "cohort_version": "iceland-turf-buildings-v1",
+  "corpus_version": "global-v27",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+        "point": [
+          -21.81965,
+          64.1184167
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the Árbær component in Tentative List 5589 against the Elliðaárdalur farm and open-air museum account. Recomputed its point from decimal minutes, using negative west longitude.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Iceland / UNESCO World Heritage Centre"
+        ],
+        "description": "The former farmstead in the Elliðaárdalur valley survives within the city’s open-air museum.",
+        "description_zh": "埃利扎河谷的旧农舍，今属雷克雅未克露天博物馆。",
+        "details": "埃利扎河谷的旧农舍，今属雷克雅未克露天博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:is-public:arbaer-turf",
+          "countries": [
+            "IS"
+          ],
+          "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Árbær, Reykjavík, 64° 7,105'N, 21° 49,179'W",
+            "id": "auth:is-public:arbaer-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Árbær",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        },
+        "id": "auth:is-public:arbaer-turf",
+        "location_precision": null,
+        "names": [
+          "雷克雅未克阿尔拜尔草皮农舍",
+          "Árbær"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -21.81965,
+          64.1184167
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Árbær, Reykjavík, 64° 7,105'N, 21° 49,179'W",
+            "id": "auth:is-public:arbaer-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Árbær",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "title": "Árbær Historic Turf Farm, Reykjavík",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "is-turf.html",
+          "sha256": "cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0",
+          "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "名录坐标与具名农庄相距约 450 米。取 OpenStreetMap 具名轮廓 708040958（版本 1）内的代表点。仅代表同名农庄院落，未定位单栋草皮房屋。",
+        "point": [
+          -20.9070871,
+          63.8819561
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/708040958/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked Iceland’s Tentative List 5589 entry near Selfoss. Converted the listed west longitude and confirmed its approximately 450 m offset from the centroid inside the named farmyard, OSM way 708040958 v1. The record does not identify an individual house.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "名录坐标与具名农庄相距约 450 米。取 OpenStreetMap 具名轮廓 708040958（版本 1）内的代表点。仅代表同名农庄院落，未定位单栋草皮房屋。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Iceland / UNESCO World Heritage Centre",
+          "OpenStreetMap contributors"
+        ],
+        "description": "This farm near Selfoss preserves the vernacular turf-building tradition of the southern lowlands.",
+        "description_zh": "冰岛南部塞尔福斯附近的传统农庄，保存低地农区的草皮建筑。",
+        "details": "冰岛南部塞尔福斯附近的传统农庄，保存低地农区的草皮建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:is-public:austur-medalholt-turf",
+          "countries": [
+            "IS"
+          ],
+          "note": "名录坐标与具名农庄相距约 450 米。取 OpenStreetMap 具名轮廓 708040958（版本 1）内的代表点。仅代表同名农庄院落，未定位单栋草皮房屋。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Austur-Meðalholt, Árnessýsla, 63° 52,960'N, 20° 54,968'W",
+            "id": "auth:is-public:austur-medalholt-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Austur-Meðalholt",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        },
+        "id": "auth:is-public:austur-medalholt-turf",
+        "location_precision": null,
+        "names": [
+          "奥斯图尔梅扎尔霍尔特草皮农庄",
+          "Austur-Meðalholt"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -20.9070871,
+          63.8819561
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Austur-Meðalholt, Árnessýsla, 63° 52,960'N, 20° 54,968'W",
+            "id": "auth:is-public:austur-medalholt-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Austur-Meðalholt",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Austur-Meðalholt (way 708040958).",
+            "id": "auth:is-public:austur-medalholt-turf:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2019-07-27. Original SHA-256 de2586b541d3710390318ec1d7c5c0dd46664c43484a3fcfd49cdf00c0ccad70.",
+            "title": "OpenStreetMap way 708040958 v1 · Austur-Meðalholt",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/708040958/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Austur-Meðalholt and its constituent nodes.",
+            "id": "auth:is-public:austur-medalholt-turf:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 22c780371bd67be2518dfcc588b023283aab39c9d232b49908b112c784548eb3.",
+            "title": "OpenStreetMap way 708040958 v1 · Austur-Meðalholt · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/708040958/full.json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "title": "Austur-Meðalholt Turf Farm, Flói",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "is-turf.html",
+          "sha256": "cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0",
+          "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+        },
+        {
+          "filename": "is-austur-object.json",
+          "sha256": "de2586b541d3710390318ec1d7c5c0dd46664c43484a3fcfd49cdf00c0ccad70",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/708040958/1.json"
+        },
+        {
+          "filename": "is-austur-full.json",
+          "sha256": "22c780371bd67be2518dfcc588b023283aab39c9d232b49908b112c784548eb3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/708040958/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+        "point": [
+          -15.1587333,
+          65.5850167
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the Vopnafjörður dwelling and adjoining stables to the Bustarfell component of 5589. Its degree and decimal-minute pair independently converts to the submitted point.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Iceland / UNESCO World Heritage Centre"
+        ],
+        "description": "The traditional dwelling at Bustarfell is joined to its stables. Modern farm buildings were added separately.",
+        "description_zh": "沃普纳菲厄泽地区的传统农庄，旧居与畜舍相连，另有后建的农场建筑。",
+        "details": "沃普纳菲厄泽地区的传统农庄，旧居与畜舍相连，另有后建的农场建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:is-public:bustarfell-turf",
+          "countries": [
+            "IS"
+          ],
+          "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Bustarfell, Norður Múlasýsla, 65° 35,101'N, 15° 9,524'W",
+            "id": "auth:is-public:bustarfell-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Bustarfell",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        },
+        "id": "auth:is-public:bustarfell-turf",
+        "location_precision": null,
+        "names": [
+          "布斯塔费尔草皮农庄",
+          "Bustarfell"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -15.1587333,
+          65.5850167
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bustarfell, Norður Múlasýsla, 65° 35,101'N, 15° 9,524'W",
+            "id": "auth:is-public:bustarfell-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Bustarfell",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "title": "Bustarfell Turf Farm, Vopnafjörður",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "is-turf.html",
+          "sha256": "cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0",
+          "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+        "point": [
+          -14.43455,
+          65.4506667
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the commoner’s dwelling and attached stables in Hróarstunga to Galtastaðir fremri in 5589. Recalculated the named entry’s decimal-minute coordinate with west negative.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Iceland / UNESCO World Heritage Centre"
+        ],
+        "description": "A modest home with attached stables illustrates everyday rural building traditions in eastern Iceland.",
+        "description_zh": "冰岛东部的小型传统农居，住宅与畜舍相连，体现当地普通农户的居住方式。",
+        "details": "冰岛东部的小型传统农居，住宅与畜舍相连，体现当地普通农户的居住方式。",
+        "geography": {
+          "authority_id": "supplement:auth:is-public:galtastadir-fremri-turf",
+          "countries": [
+            "IS"
+          ],
+          "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Galtastaðir fremri, Suður Múlasýsla, 65° 27,040'N, 14° 26,073'W",
+            "id": "auth:is-public:galtastadir-fremri-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Galtastaðir fremri",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        },
+        "id": "auth:is-public:galtastadir-fremri-turf",
+        "location_precision": null,
+        "names": [
+          "加尔塔斯塔济尔旧草皮农舍",
+          "Galtastaðir fremri"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -14.43455,
+          65.4506667
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Galtastaðir fremri, Suður Múlasýsla, 65° 27,040'N, 14° 26,073'W",
+            "id": "auth:is-public:galtastadir-fremri-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Galtastaðir fremri",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "title": "Galtastaðir fremri Turf Farm, Hróarstunga",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "is-turf.html",
+          "sha256": "cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0",
+          "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+        "point": [
+          -16.9967,
+          65.54065
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the named farm and outbuildings in the volcanic Mývatn district. Independently converted the Grænavatn component coordinates from 5589.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Iceland / UNESCO World Heritage Centre"
+        ],
+        "description": "The dwelling and farm outbuildings stand in the volcanic countryside of the Mývatn district.",
+        "description_zh": "米湖地区火山地貌中的传统农庄，包括居住房屋与农用附属建筑。",
+        "details": "米湖地区火山地貌中的传统农庄，包括居住房屋与农用附属建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:is-public:graenavatn-turf",
+          "countries": [
+            "IS"
+          ],
+          "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Grænavatn, Suður Þingeyjasýsla, 65° 32,439'N, 16° 59,802'W",
+            "id": "auth:is-public:graenavatn-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Grænavatn",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        },
+        "id": "auth:is-public:graenavatn-turf",
+        "location_precision": null,
+        "names": [
+          "米湖地区格赖纳瓦特草皮农庄",
+          "Grænavatn"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -16.9967,
+          65.54065
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grænavatn, Suður Þingeyjasýsla, 65° 32,439'N, 16° 59,802'W",
+            "id": "auth:is-public:graenavatn-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Grænavatn",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "title": "Grænavatn Turf Farm, Mývatnssveit",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "is-turf.html",
+          "sha256": "cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0",
+          "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+        "point": [
+          -17.35095,
+          65.8208667
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the former vicarage in Aðaldalur against the Grenjaðarstaður component text and recalculated the component coordinates from degree and decimal-minute fields in 5589.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Iceland / UNESCO World Heritage Centre"
+        ],
+        "description": "A former parsonage in the farmland of Aðaldalur preserves a northern Icelandic turf dwelling.",
+        "description_zh": "冰岛北部阿扎尔达吕尔农区的旧牧师住宅，保存当地草皮建筑形式。",
+        "details": "冰岛北部阿扎尔达吕尔农区的旧牧师住宅，保存当地草皮建筑形式。",
+        "geography": {
+          "authority_id": "supplement:auth:is-public:grenjadarstadur-turf",
+          "countries": [
+            "IS"
+          ],
+          "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Grenjaðarstaður, Suður Þingeyjasýsla, 65° 49,252'N, 17° 21,057'W",
+            "id": "auth:is-public:grenjadarstadur-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Grenjaðarstaður",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        },
+        "id": "auth:is-public:grenjadarstadur-turf",
+        "location_precision": null,
+        "names": [
+          "格伦亚扎斯塔聚落旧牧师住宅",
+          "Grenjaðarstaður"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -17.35095,
+          65.8208667
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grenjaðarstaður, Suður Þingeyjasýsla, 65° 49,252'N, 17° 21,057'W",
+            "id": "auth:is-public:grenjadarstadur-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Grenjaðarstaður",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "title": "Grenjaðarstaður Turf Farm, Aðaldalur",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "is-turf.html",
+          "sha256": "cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0",
+          "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+        "point": [
+          -16.70675,
+          63.907
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the Hof turf church to the Öræfi component between the glacier and floodplains. Verified both coordinates against the named entry in 5589.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Iceland / UNESCO World Heritage Centre"
+        ],
+        "description": "The turf church at Hof stands on farmland between the glacier and the southern outwash plains.",
+        "description_zh": "霍夫农地上的草皮教堂，位于冰川和冰水冲积平原之间。",
+        "details": "霍夫农地上的草皮教堂，位于冰川和冰水冲积平原之间。",
+        "geography": {
+          "authority_id": "supplement:auth:is-public:hofskirkja-turf",
+          "countries": [
+            "IS"
+          ],
+          "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Hofskirkja, Austur Skaftafellssýsla, 63° 54,420'N, 16° 42,405'W",
+            "id": "auth:is-public:hofskirkja-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Hofskirkja",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        },
+        "id": "auth:is-public:hofskirkja-turf",
+        "location_precision": null,
+        "names": [
+          "厄赖菲霍夫草皮教堂",
+          "Hofskirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -16.70675,
+          63.907
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Hofskirkja, Austur Skaftafellssýsla, 63° 54,420'N, 16° 42,405'W",
+            "id": "auth:is-public:hofskirkja-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Hofskirkja",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "title": "Hofskirkja Turf Church, Öræfi",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "is-turf.html",
+          "sha256": "cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0",
+          "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+        "point": [
+          -17.57775,
+          63.9602333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified that the coastal Núpsstaður farmstead and chapel form a single component in 5589. Converted the listed degree and decimal-minute pair and checked the representative position.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Iceland / UNESCO World Heritage Centre"
+        ],
+        "description": "A southern Icelandic farmstead and chapel occupy the coastal farming strip below Vatnajökull.",
+        "description_zh": "瓦特纳冰川南侧沿海农地上的草皮农庄与礼拜堂，按一处建筑群收录。",
+        "details": "瓦特纳冰川南侧沿海农地上的草皮农庄与礼拜堂，按一处建筑群收录。",
+        "geography": {
+          "authority_id": "supplement:auth:is-public:nupsstadur-turf",
+          "countries": [
+            "IS"
+          ],
+          "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Núpsstaður, Vestur Skaftafellssýsla, 63° 57,614'N, 17° 34,665'W",
+            "id": "auth:is-public:nupsstadur-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Núpsstaður",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        },
+        "id": "auth:is-public:nupsstadur-turf",
+        "location_precision": null,
+        "names": [
+          "努普斯斯塔杜尔草皮农庄与礼拜堂",
+          "Núpsstaður"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -17.57775,
+          63.9602333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Núpsstaður, Vestur Skaftafellssýsla, 63° 57,614'N, 17° 34,665'W",
+            "id": "auth:is-public:nupsstadur-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Núpsstaður",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "title": "Núpsstaður Turf Farm and Chapel, Fljótshverfi",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "is-turf.html",
+          "sha256": "cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0",
+          "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+        "point": [
+          -17.24585,
+          65.7318667
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the Laxárdalur dwelling and outbuildings in the Þverá component and recomputed its decimal-minute coordinate from 5589.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Iceland / UNESCO World Heritage Centre"
+        ],
+        "description": "This northern farm in the Laxá valley preserves a turf dwelling and associated farm buildings.",
+        "description_zh": "拉克萨河谷的草皮农庄，包括居住房屋和附属农用建筑。",
+        "details": "拉克萨河谷的草皮农庄，包括居住房屋和附属农用建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:is-public:thvera-turf",
+          "countries": [
+            "IS"
+          ],
+          "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Þverá, Suður Þingeyjasýsla, 65° 43,912'N, 17° 14,751'W",
+            "id": "auth:is-public:thvera-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Þverá",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        },
+        "id": "auth:is-public:thvera-turf",
+        "location_precision": null,
+        "names": [
+          "拉克萨河谷特韦劳草皮农庄",
+          "Þverá"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -17.24585,
+          65.7318667
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Þverá, Suður Þingeyjasýsla, 65° 43,912'N, 17° 14,751'W",
+            "id": "auth:is-public:thvera-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Þverá",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "title": "Þverá Turf Farm, Laxárdalur",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "is-turf.html",
+          "sha256": "cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0",
+          "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+        "point": [
+          -19.1251833,
+          65.3905333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the Kjálki location and Skagafjörður farm account. Independently converted the Tyrfingsstaðir coordinate in 5589 with negative west longitude.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Iceland / UNESCO World Heritage Centre"
+        ],
+        "description": "The farm in Kjálki represents the turf-house tradition in the Skagafjörður region of northern Iceland.",
+        "description_zh": "冰岛北部斯卡加峡湾地区的传统草皮农庄，位于基奥尔基一带。",
+        "details": "冰岛北部斯卡加峡湾地区的传统草皮农庄，位于基奥尔基一带。",
+        "geography": {
+          "authority_id": "supplement:auth:is-public:tyrfingsstadir-turf",
+          "countries": [
+            "IS"
+          ],
+          "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Tyrfingsstaðir, Skagafjarðarsýsla, 65° 23,432'N, 19° 7,511'W",
+            "id": "auth:is-public:tyrfingsstadir-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Tyrfingsstaðir",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        },
+        "id": "auth:is-public:tyrfingsstadir-turf",
+        "location_precision": null,
+        "names": [
+          "蒂尔芬斯塔济尔草皮农庄",
+          "Tyrfingsstaðir"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -19.1251833,
+          65.3905333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Tyrfingsstaðir, Skagafjarðarsýsla, 65° 23,432'N, 19° 7,511'W",
+            "id": "auth:is-public:tyrfingsstadir-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Tyrfingsstaðir",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "title": "Tyrfingsstaðir Turf Farm, Kjálki",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "is-turf.html",
+          "sha256": "cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0",
+          "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+        "point": [
+          -19.4704333,
+          65.5387333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched the church on Víðimýri farm to the named church component in 5589 and checked the submitted point against its degree and decimal-minute pair.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Iceland / UNESCO World Heritage Centre"
+        ],
+        "description": "The church on the Víðimýri farm illustrates the use of turf in religious buildings in northern Iceland.",
+        "description_zh": "维济米里农庄中的教堂，是冰岛北部草皮建造传统用于宗教建筑的实例。",
+        "details": "维济米里农庄中的教堂，是冰岛北部草皮建造传统用于宗教建筑的实例。",
+        "geography": {
+          "authority_id": "supplement:auth:is-public:vidimyrarkirkja-turf",
+          "countries": [
+            "IS"
+          ],
+          "note": "采用冰岛提交的预备名录中该单项的度与十进制分坐标，西经取负。代表整个登记对象，不标示建筑边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Víðimýrarkirkja, Skagafjarðarsýsla, 65° 32,324'N, 19° 28,226'W",
+            "id": "auth:is-public:vidimyrarkirkja-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Víðimýrarkirkja",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        },
+        "id": "auth:is-public:vidimyrarkirkja-turf",
+        "location_precision": null,
+        "names": [
+          "维济米里草皮教堂",
+          "Víðimýrarkirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -19.4704333,
+          65.5387333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Víðimýrarkirkja, Skagafjarðarsýsla, 65° 32,324'N, 19° 28,226'W",
+            "id": "auth:is-public:vidimyrarkirkja-turf:source-1",
+            "license": null,
+            "publisher": "Iceland / UNESCO World Heritage Centre",
+            "revision": "Tentative List 5589, individual component description and coordinate list. Original SHA-256 cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0.",
+            "title": "The Turf House Tradition · Víðimýrarkirkja",
+            "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5589/",
+        "title": "Víðimýrarkirkja Turf Church, Skagafjörður",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "is-turf.html",
+          "sha256": "cd850ed1d1722becbf6fb16bf63381fae405cdf641fd0163eddeb102d4915aa0",
+          "uri": "https://whc.unesco.org/en/tentativelists/5589/"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "冰岛草皮农庄与教堂"
+}

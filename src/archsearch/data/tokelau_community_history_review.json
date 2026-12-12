@@ -1,0 +1,300 @@
+{
+  "base_count": 8892,
+  "base_ids_sha256": "6c691e89ef688cc30b0c34f348c3874970bc570f105c518b922eb18afd510107",
+  "base_sites_sha256": "2a44f6946379c30c4b05a7f39c8b8804ed6690dfe8d3ad666d6da499e80cb6fd",
+  "cohort_version": "tokelau-community-history-v1",
+  "corpus_version": "global-v27",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "One campus-level point from GeoNames 7603216, revised in 2010 before the 2013 construction. It does not locate a specific school building or assume that the older structures survive.",
+        "point": [
+          -172.51858,
+          -8.53744
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://download.geonames.org/export/dump/TK.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重算来源 SHA-256，核实资产报告 PDF 86–87 页对旧校舍与后续增建的区分，教育评估第 4 页及毕业典礼公告核对校名。对照 TK.txt 7603216 的 SCH 类别和经纬度，限于校区地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "One campus-level point from GeoNames 7603216, revised in 2010 before the 2013 construction. It does not locate a specific school building or assume that the older structures survive.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of Tokelau",
+          "Education Review Office, New Zealand",
+          "GeoNames"
+        ],
+        "description": "Tokelau’s asset inventory distinguishes older school buildings on Atafu, estimated to date from the 1980s, from additions built in 2013. Matauala also hosted a University of the South Pacific graduation.",
+        "description_zh": "托克劳政府资产名录区分了阿塔富学校估建于20世纪80年代的旧校舍和2013年增建的校舍。马塔乌阿拉学校还曾承办南太平洋大学毕业典礼。",
+        "details": "托克劳政府资产名录区分了阿塔富学校估建于20世纪80年代的旧校舍和2013年增建的校舍。马塔乌阿拉学校还曾承办南太平洋大学毕业典礼。",
+        "geography": {
+          "authority_id": "supplement:auth:tk-public:atafu-matauala-historic-school-campus",
+          "countries": [
+            "TK"
+          ],
+          "note": "One campus-level point from GeoNames 7603216, revised in 2010 before the 2013 construction. It does not locate a specific school building or assume that the older structures survive.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Atafu inventory differentiates education buildings estimated to date from the 1980s from those built in 2013.",
+            "id": "auth:tk-public:atafu-matauala-historic-school-campus:source-1",
+            "license": null,
+            "publisher": "Government of Tokelau",
+            "revision": "August 2014, Appendix A, Education Buildings, PDF pages 86–87. Original SHA-256 dca0a4b89b6748813aa9e59f641dad63130e78a60d4dd9d4be0f78f307c75939.",
+            "title": "Asset Management Plan 2015–30 – Atafu education buildings",
+            "uri": "https://www.tokelau.org.nz/site/tokelau/Asset%20Management%20Project.pdf"
+          }
+        },
+        "id": "auth:tk-public:atafu-matauala-historic-school-campus",
+        "location_precision": null,
+        "names": [
+          "阿塔富马塔乌阿拉学校历史校区",
+          "Matauala School",
+          "Matauala School, Atafu"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -172.51858,
+          -8.53744
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Atafu inventory differentiates education buildings estimated to date from the 1980s from those built in 2013.",
+            "id": "auth:tk-public:atafu-matauala-historic-school-campus:source-1",
+            "license": null,
+            "publisher": "Government of Tokelau",
+            "revision": "August 2014, Appendix A, Education Buildings, PDF pages 86–87. Original SHA-256 dca0a4b89b6748813aa9e59f641dad63130e78a60d4dd9d4be0f78f307c75939.",
+            "title": "Asset Management Plan 2015–30 – Atafu education buildings",
+            "uri": "https://www.tokelau.org.nz/site/tokelau/Asset%20Management%20Project.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The national evaluation identifies Matauala as the school on Atafu.",
+            "id": "auth:tk-public:atafu-matauala-historic-school-campus:source-2",
+            "license": null,
+            "publisher": "Education Review Office, New Zealand",
+            "revision": "February 2014, Background to the Review, PDF page 4. Original SHA-256 bd21f3f87ca7dd89756057e26d8c76aa7626c5f3cedebf292badaf3589df5785.",
+            "title": "National Evaluation of Education Provision in Tokelau",
+            "uri": "https://www.tokelau.org.nz/site/tokelau/ERO%20National%20Evaluation%20of%20Education%20%20Provision%20in%20Tokelau%20-%20Confirmed%20February%202014.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The government bulletin places a university graduation at Matauala School on Atafu.",
+            "id": "auth:tk-public:atafu-matauala-historic-school-campus:source-3",
+            "license": null,
+            "publisher": "Government of Tokelau",
+            "revision": "Government of Tokelau, 2013 bulletin archive. Original SHA-256 a8e92fe14b385fefead9c1f953b218384be4a0bb09838105eb182260f045d43a.",
+            "title": "Graduation Ceremony for USP students",
+            "uri": "https://www.tokelau.org.nz/Bulletin/Articles+archive+2013/Graduation+Ceremony+for+USP+students.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Matauala School (SCH) in Tokelau, entry 7603216.",
+            "id": "auth:tk-public:atafu-matauala-historic-school-campus:source-4",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "TK.txt, entry 7603216, last modified 2010-12-02. Original SHA-256 487b9ba053047a06c64477028d5d74d13976336c31f6a775def084781e77c66c.",
+            "title": "GeoNames · Matauala School · 7603216",
+            "uri": "https://download.geonames.org/export/dump/TK.zip"
+          }
+        ],
+        "source_uri": "https://www.tokelau.org.nz/site/tokelau/Asset%20Management%20Project.pdf",
+        "title": "Matauala School Historic Campus, Atafu",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tk-school-4.pdf",
+          "sha256": "dca0a4b89b6748813aa9e59f641dad63130e78a60d4dd9d4be0f78f307c75939",
+          "uri": "https://www.tokelau.org.nz/site/tokelau/Asset%20Management%20Project.pdf"
+        },
+        {
+          "filename": "tk-atafu-3.pdf",
+          "sha256": "bd21f3f87ca7dd89756057e26d8c76aa7626c5f3cedebf292badaf3589df5785",
+          "uri": "https://www.tokelau.org.nz/site/tokelau/ERO%20National%20Evaluation%20of%20Education%20%20Provision%20in%20Tokelau%20-%20Confirmed%20February%202014.pdf"
+        },
+        {
+          "filename": "tk-atafu-2.html",
+          "sha256": "a8e92fe14b385fefead9c1f953b218384be4a0bb09838105eb182260f045d43a",
+          "uri": "https://www.tokelau.org.nz/Bulletin/Articles+archive+2013/Graduation+Ceremony+for+USP+students.html"
+        },
+        {
+          "filename": "tk-name.zip",
+          "sha256": "487b9ba053047a06c64477028d5d74d13976336c31f6a775def084781e77c66c",
+          "uri": "https://download.geonames.org/export/dump/TK.zip"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative of the named hotel locality from GeoNames 7603155, revised in 2010. The point does not establish the exact footprint of the earlier pub or continuity of the building.",
+        "point": [
+          -171.85002,
+          -9.1981
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://download.geonames.org/export/dump/TK.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "复核 1997 影像目录对旅馆前身的描述、托克劳政府对环礁的定位及 NIWA 调查 PDF 第 30 页。逐份核验 SHA-256，独立核对 TK.txt 7603155 HTL 的坐标和版本，未将旧酒馆建筑位置等同于旅馆。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative of the named hotel locality from GeoNames 7603155, revised in 2010. The point does not establish the exact footprint of the earlier pub or continuity of the building.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "University of Auckland Library via Digital Pasifik",
+          "Government of Tokelau",
+          "National Institute of Water and Atmospheric Research, New Zealand",
+          "GeoNames"
+        ],
+        "description": "A 1997 photographic catalogue describes Luana Liki’s change from a pub in 1981 to a motel. A 2006 coastal survey documents the hotel on Nukunonu’s lagoon shore.",
+        "description_zh": "奥克兰大学的1997年影像档案记载，卢阿纳利基在1981年是酒馆，后来改作旅馆。2006年海岸调查记录了这家旅馆在努库诺努潟湖岸边的位置。",
+        "details": "奥克兰大学的1997年影像档案记载，卢阿纳利基在1981年是酒馆，后来改作旅馆。2006年海岸调查记录了这家旅馆在努库诺努潟湖岸边的位置。",
+        "geography": {
+          "authority_id": "supplement:auth:tk-public:nukunonu-luana-liki-historic-hotel",
+          "countries": [
+            "TK"
+          ],
+          "note": "Representative of the named hotel locality from GeoNames 7603155, revised in 2010. The point does not establish the exact footprint of the earlier pub or continuity of the building.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The catalogue documents the transition from a pub in 1981 to a motel by 1997.",
+            "id": "auth:tk-public:nukunonu-luana-liki-historic-hotel:source-1",
+            "license": null,
+            "publisher": "University of Auckland Library via Digital Pasifik",
+            "revision": "Anthropology Photographic Archive, 1997, Digital Pasifik 664877. Catalogue facts only. Original SHA-256 7b390955de4e325af5b8c15d371d3eca5cba6d1814f940d4b8e1930b6d4eda8b.",
+            "title": "The ‘Luana Liki’ Hotel",
+            "uri": "https://digitalpasifik.org/items/664877"
+          }
+        },
+        "id": "auth:tk-public:nukunonu-luana-liki-historic-hotel",
+        "location_precision": null,
+        "names": [
+          "努库诺努卢阿纳利基旅馆历史地点",
+          "Luana Liki Hotel",
+          "Luana Liki, Nukunonu"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -171.85002,
+          -9.1981
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The catalogue documents the transition from a pub in 1981 to a motel by 1997.",
+            "id": "auth:tk-public:nukunonu-luana-liki-historic-hotel:source-1",
+            "license": null,
+            "publisher": "University of Auckland Library via Digital Pasifik",
+            "revision": "Anthropology Photographic Archive, 1997, Digital Pasifik 664877. Catalogue facts only. Original SHA-256 7b390955de4e325af5b8c15d371d3eca5cba6d1814f940d4b8e1930b6d4eda8b.",
+            "title": "The ‘Luana Liki’ Hotel",
+            "uri": "https://digitalpasifik.org/items/664877"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The government identifies the hotel by name on Nukunonu Atoll.",
+            "id": "auth:tk-public:nukunonu-luana-liki-historic-hotel:source-2",
+            "license": null,
+            "publisher": "Government of Tokelau",
+            "revision": "Accommodation section. Original SHA-256 bb9c15d60898dfa1b0ceeace535b003dbb0e5c9d3fb8b18a6eaf4db400f05277.",
+            "title": "Visiting Tokelau – FAQs",
+            "uri": "https://www.tokelau.org.nz/Tokelau+Government/Visiting+Tokelau/FAQs.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The coastal survey locates the named hotel beside the lagoon.",
+            "id": "auth:tk-public:nukunonu-luana-liki-historic-hotel:source-3",
+            "license": null,
+            "publisher": "National Institute of Water and Atmospheric Research, New Zealand",
+            "revision": "NIWA report HAM2006-078, June 2006, figure 14, printed page 22, PDF page 30. Original SHA-256 336f49a0eb8e82507e8a56e936ff47552b681d98881348bff53200f3e0e0604b.",
+            "title": "Reducing the risks of cyclone storm surge inundation on the atolls of Tokelau – Nukunonu",
+            "uri": "https://www.tokelau.org.nz/site/tokelau/files/ClimateChange/2006-Nukunonu-Final.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Luana Liki Hotel (HTL) in Tokelau, entry 7603155.",
+            "id": "auth:tk-public:nukunonu-luana-liki-historic-hotel:source-4",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "TK.txt, entry 7603155, last modified 2010-12-03. Original SHA-256 487b9ba053047a06c64477028d5d74d13976336c31f6a775def084781e77c66c.",
+            "title": "GeoNames · Luana Liki Hotel · 7603155",
+            "uri": "https://download.geonames.org/export/dump/TK.zip"
+          }
+        ],
+        "source_uri": "https://digitalpasifik.org/items/664877",
+        "title": "Luana Liki Historic Hotel Site, Nukunonu",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tk-hotel-0.html",
+          "sha256": "7b390955de4e325af5b8c15d371d3eca5cba6d1814f940d4b8e1930b6d4eda8b",
+          "uri": "https://digitalpasifik.org/items/664877"
+        },
+        {
+          "filename": "tk-hotel-1.html",
+          "sha256": "bb9c15d60898dfa1b0ceeace535b003dbb0e5c9d3fb8b18a6eaf4db400f05277",
+          "uri": "https://www.tokelau.org.nz/Tokelau+Government/Visiting+Tokelau/FAQs.html"
+        },
+        {
+          "filename": "tk-hotel-2.pdf",
+          "sha256": "336f49a0eb8e82507e8a56e936ff47552b681d98881348bff53200f3e0e0604b",
+          "uri": "https://www.tokelau.org.nz/site/tokelau/files/ClimateChange/2006-Nukunonu-Final.pdf"
+        },
+        {
+          "filename": "tk-name.zip",
+          "sha256": "487b9ba053047a06c64477028d5d74d13976336c31f6a775def084781e77c66c",
+          "uri": "https://download.geonames.org/export/dump/TK.zip"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "托克劳历史校区与社区旅馆"
+}

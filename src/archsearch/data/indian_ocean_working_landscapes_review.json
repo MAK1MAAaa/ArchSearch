@@ -1,0 +1,557 @@
+{
+  "base_count": 8845,
+  "base_ids_sha256": "3567b1caeba90532766da44f551227f962f098992c5429c9e0c0a2b93b936b95",
+  "base_sites_sha256": "4ecaf0f0bb8e9fdcd9b54d9a4efc13ad61907caae24f581ca74d6bb76d55b247",
+  "cohort_version": "indian-ocean-working-landscapes-v1",
+  "corpus_version": "global-v27",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "澳大利亚地名录 AAD_155 的现代海滩代表点，仅对应文献所指岸段，未推定营地位置。",
+        "point": [
+          73.6421072,
+          -53.1622144
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked ANARE Research Notes 97, PDF pages 13 and 22, linking Little Beach beyond Winston Lagoon to Capsize Beach. Recomputed the rounded WGS 84 point from Gazetteer beach AAD_155 and checked attribution metadata.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "澳大利亚地名录 AAD_155 的现代海滩代表点，仅对应文献所指岸段，未推定营地位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Max Downes / Australian Antarctic Division",
+          "Geoscience Australia",
+          "Geoscience Australia / Australian Antarctic Division"
+        ],
+        "description": "The sealing logbook study identifies this south-coast locality beyond Winston Lagoon with the beach once called Little Beach.",
+        "description_zh": "捕海豹航海日志研究将温斯顿潟湖以远的南岸旧称“小海滩”对应到今天的倾覆海滩。",
+        "details": "捕海豹航海日志研究将温斯顿潟湖以远的南岸旧称“小海滩”对应到今天的倾覆海滩。",
+        "geography": {
+          "authority_id": "supplement:auth:hm-public:capsize-beach-historic-sealing-shore",
+          "countries": [
+            "HM"
+          ],
+          "note": "澳大利亚地名录 AAD_155 的现代海滩代表点，仅对应文献所指岸段，未推定营地位置。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Little Beach is identified with the present Capsize Beach.",
+            "id": "auth:hm-public:capsize-beach-historic-sealing-shore:source-1",
+            "license": null,
+            "publisher": "Max Downes / Australian Antarctic Division",
+            "revision": "ANARE Research Notes 97, section 6.1, PDF pp. 13, 22. Original SHA-256 7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001.",
+            "title": "Indexing sealers’ logbooks from Heard Island · The elephant beaches",
+            "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+          }
+        },
+        "id": "auth:hm-public:capsize-beach-historic-sealing-shore",
+        "location_precision": null,
+        "names": [
+          "赫德岛倾覆海滩历史捕海豹岸段",
+          "Capsize Beach",
+          "Little Beach"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          73.6421072,
+          -53.1622144
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Little Beach is identified with the present Capsize Beach.",
+            "id": "auth:hm-public:capsize-beach-historic-sealing-shore:source-1",
+            "license": null,
+            "publisher": "Max Downes / Australian Antarctic Division",
+            "revision": "ANARE Research Notes 97, section 6.1, PDF pp. 13, 22. Original SHA-256 7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001.",
+            "title": "Indexing sealers’ logbooks from Heard Island · The elephant beaches",
+            "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Gazetteer metadata and reuse terms.",
+            "id": "auth:hm-public:capsize-beach-historic-sealing-shore:source-2",
+            "license": null,
+            "publisher": "Geoscience Australia",
+            "revision": "Geoscience Australia metadata record 7cf21762-2599-4b25-816a-a9afe06dce37. Original SHA-256 a86b104e75030d4141fdc446ed0717b5b222127cfda1d653be4d393522555cee.",
+            "title": "Composite Gazetteer of Australia · metadata",
+            "uri": "https://ecat.ga.gov.au/geonetwork/srv/api/records/7cf21762-2599-4b25-816a-a9afe06dce37/formatters/xml"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Capsize Beach (BEACH), AAD_155.",
+            "id": "auth:hm-public:capsize-beach-historic-sealing-shore:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "Geoscience Australia / Australian Antarctic Division",
+            "revision": "Composite Gazetteer of Australia GeoJSON, WGS 84, AAD_155. Original SHA-256 58cb4c77db9e55943bf004ea7495eea4348aa29b4c30f0bbba1c26c01d574e5c.",
+            "title": "Composite Gazetteer of Australia · Capsize Beach",
+            "uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson"
+          }
+        ],
+        "source_uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf",
+        "title": "Capsize Beach Historic Sealing Shore, Heard Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "hm-notes.pdf",
+          "sha256": "7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001",
+          "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+        },
+        {
+          "filename": "hm-ga-license.xml",
+          "sha256": "a86b104e75030d4141fdc446ed0717b5b222127cfda1d653be4d393522555cee",
+          "uri": "https://ecat.ga.gov.au/geonetwork/srv/api/records/7cf21762-2599-4b25-816a-a9afe06dce37/formatters/xml"
+        },
+        {
+          "filename": "hm-names.json",
+          "sha256": "58cb4c77db9e55943bf004ea7495eea4348aa29b4c30f0bbba1c26c01d574e5c",
+          "uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "澳大利亚地名录 AAD_156 的现代海滩代表点，仅对应文献所指岸段，未推定营地位置。",
+        "point": [
+          73.6509127,
+          -53.0517978
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked ANARE Research Notes 97, PDF pages 13 and 22, distinguishing Rocky Beach from historical Fairchilds Beach at Skua. Verified the rounded WGS 84 point in beach record AAD_156 and the attribution metadata.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "澳大利亚地名录 AAD_156 的现代海滩代表点，仅对应文献所指岸段，未推定营地位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Max Downes / Australian Antarctic Division",
+          "Geoscience Australia",
+          "Geoscience Australia / Australian Antarctic Division"
+        ],
+        "description": "Historical sealing logs identify this northern shore as Rocky Beach. The similar historic name Fairchilds Beach referred to Skua Beach.",
+        "description_zh": "旧航海日志中的“岩石海滩”对应今天的费尔柴尔德海滩。旧称 Fairchilds Beach 指另一处贼鸥海滩。",
+        "details": "旧航海日志中的“岩石海滩”对应今天的费尔柴尔德海滩。旧称 Fairchilds Beach 指另一处贼鸥海滩。",
+        "geography": {
+          "authority_id": "supplement:auth:hm-public:fairchild-beach-historic-sealing-shore",
+          "countries": [
+            "HM"
+          ],
+          "note": "澳大利亚地名录 AAD_156 的现代海滩代表点，仅对应文献所指岸段，未推定营地位置。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Rocky Beach is identified with the present Fairchild Beach.",
+            "id": "auth:hm-public:fairchild-beach-historic-sealing-shore:source-1",
+            "license": null,
+            "publisher": "Max Downes / Australian Antarctic Division",
+            "revision": "ANARE Research Notes 97, section 6.1, PDF pp. 13, 22. Original SHA-256 7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001.",
+            "title": "Indexing sealers’ logbooks from Heard Island · The elephant beaches",
+            "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+          }
+        },
+        "id": "auth:hm-public:fairchild-beach-historic-sealing-shore",
+        "location_precision": null,
+        "names": [
+          "赫德岛费尔柴尔德海滩历史捕海豹岸段",
+          "Fairchild Beach",
+          "Rocky Beach"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          73.6509127,
+          -53.0517978
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Rocky Beach is identified with the present Fairchild Beach.",
+            "id": "auth:hm-public:fairchild-beach-historic-sealing-shore:source-1",
+            "license": null,
+            "publisher": "Max Downes / Australian Antarctic Division",
+            "revision": "ANARE Research Notes 97, section 6.1, PDF pp. 13, 22. Original SHA-256 7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001.",
+            "title": "Indexing sealers’ logbooks from Heard Island · The elephant beaches",
+            "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Gazetteer metadata and reuse terms.",
+            "id": "auth:hm-public:fairchild-beach-historic-sealing-shore:source-2",
+            "license": null,
+            "publisher": "Geoscience Australia",
+            "revision": "Geoscience Australia metadata record 7cf21762-2599-4b25-816a-a9afe06dce37. Original SHA-256 a86b104e75030d4141fdc446ed0717b5b222127cfda1d653be4d393522555cee.",
+            "title": "Composite Gazetteer of Australia · metadata",
+            "uri": "https://ecat.ga.gov.au/geonetwork/srv/api/records/7cf21762-2599-4b25-816a-a9afe06dce37/formatters/xml"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fairchild Beach (BEACH), AAD_156.",
+            "id": "auth:hm-public:fairchild-beach-historic-sealing-shore:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "Geoscience Australia / Australian Antarctic Division",
+            "revision": "Composite Gazetteer of Australia GeoJSON, WGS 84, AAD_156. Original SHA-256 58cb4c77db9e55943bf004ea7495eea4348aa29b4c30f0bbba1c26c01d574e5c.",
+            "title": "Composite Gazetteer of Australia · Fairchild Beach",
+            "uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson"
+          }
+        ],
+        "source_uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf",
+        "title": "Fairchild Beach Historic Sealing Shore, Heard Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "hm-notes.pdf",
+          "sha256": "7d1ef58ad198f29ed5b66caac2b1aa5848e26b60350b8775e6bfd4046bc8e001",
+          "uri": "https://www.antarctica.gov.au/site/assets/files/64914/arn_097.pdf"
+        },
+        {
+          "filename": "hm-ga-license.xml",
+          "sha256": "a86b104e75030d4141fdc446ed0717b5b222127cfda1d653be4d393522555cee",
+          "uri": "https://ecat.ga.gov.au/geonetwork/srv/api/records/7cf21762-2599-4b25-816a-a9afe06dce37/formatters/xml"
+        },
+        {
+          "filename": "hm-names.json",
+          "sha256": "58cb4c77db9e55943bf004ea7495eea4348aa29b4c30f0bbba1c26c01d574e5c",
+          "uri": "https://services.ga.gov.au/gis/rest/services/Composite_Gazetteer_of_Australia/MapServer/0/query?where=name%20IN%20('Fairchild%20Beach'%2C'Capsize%20Beach')&outFields=id%2Cauth_id%2Cname%2Cfeature%2Cauthority%2Csupply_date&outSR=4326&f=geojson"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 旧聚落条目 6904653 的代表点，仅表示历史种植园聚落范围，未定位单体建筑或墓地。",
+        "point": [
+          72.46777,
+          -7.3529
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://download.geonames.org/export/dump/IO.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked schedule entry 1 against the historical oil-production table in Stoddart, PDF page 5. Verified the coordinates and abandoned-settlement code PPLQ in GeoNames IO row 6904653. The point represents the former settlement only.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 旧聚落条目 6904653 的代表点，仅表示历史种植园聚落范围，未定位单体建筑或墓地。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "British Indian Ocean Territory Administration",
+          "D. R. Stoddart / Smithsonian Institution",
+          "GeoNames"
+        ],
+        "description": "The historic settlement at East Point served the coconut plantation. The heritage schedule records buildings, foundations and agricultural remains.",
+        "description_zh": "东角旧聚落与椰子种植业有关，历史遗址名录记载了房屋、地基和农业遗存。",
+        "details": "东角旧聚落与椰子种植业有关，历史遗址名录记载了房屋、地基和农业遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:io-public:east-point-plantation-settlement",
+          "countries": [
+            "IO"
+          ],
+          "note": "采用 GeoNames 旧聚落条目 6904653 的代表点，仅表示历史种植园聚落范围，未定位单体建筑或墓地。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "East Point Plantation is listed for surviving structures and foundations.",
+            "id": "auth:io-public:east-point-plantation-settlement:source-1",
+            "license": null,
+            "publisher": "British Indian Ocean Territory Administration",
+            "revision": "Revised 26 March 2024, Chapter E.8, schedule entry 1, PDF page 4. Original SHA-256 cef678a528bca9644e0bcabb39fbbeb44636a72d8e4279a948b1a3e9d5a5e9d2.",
+            "title": "Designation of Historic Sites and Monuments Regulations 2019 · East Point Plantation",
+            "uri": "https://www.biot.gov.io/wp-content/uploads/The-Designation-of-Historic-Sites-and-Monuments-Regulations-2019-E.8-2024-Final.pdf"
+          }
+        },
+        "id": "auth:io-public:east-point-plantation-settlement",
+        "location_precision": null,
+        "names": [
+          "查戈斯群岛东角种植园旧聚落",
+          "East Point Plantation",
+          "East Point Settlement"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          72.46777,
+          -7.3529
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "East Point Plantation is listed for surviving structures and foundations.",
+            "id": "auth:io-public:east-point-plantation-settlement:source-1",
+            "license": null,
+            "publisher": "British Indian Ocean Territory Administration",
+            "revision": "Revised 26 March 2024, Chapter E.8, schedule entry 1, PDF page 4. Original SHA-256 cef678a528bca9644e0bcabb39fbbeb44636a72d8e4279a948b1a3e9d5a5e9d2.",
+            "title": "Designation of Historic Sites and Monuments Regulations 2019 · East Point Plantation",
+            "uri": "https://www.biot.gov.io/wp-content/uploads/The-Designation-of-Historic-Sites-and-Monuments-Regulations-2019-E.8-2024-Final.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "East Point appears in historical accounts of coconut oil production.",
+            "id": "auth:io-public:east-point-plantation-settlement:source-2",
+            "license": null,
+            "publisher": "D. R. Stoddart / Smithsonian Institution",
+            "revision": "Atoll Research Bulletin 149 (1971), chapter 18, PDF p. 5, Chagos Archive copy. Original SHA-256 d3cfe3cc9b0a3c2e1dda5c84e757c7aef0c4b3542626d1b70613b04ad87ad4d4.",
+            "title": "Settlement and Development of Diego Garcia",
+            "uri": "http://edspace.american.edu/chagosarchive/wp-content/uploads/sites/941/2017/04/Stoddart-D.-R.-Settlements-and-Development-of-Diego-Garcia.-Atoll-Research-Bulletin.-27-08-71.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "East Point Settlement (PPLQ, abandoned populated place).",
+            "id": "auth:io-public:east-point-plantation-settlement:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "IO.txt row 6904653, last modified 2021-06-11. Original SHA-256 e56d32a45bc0059128266fee9487a6201e315f9a32950759f2346fe961bbc805.",
+            "title": "GeoNames · East Point Settlement · 6904653",
+            "uri": "https://download.geonames.org/export/dump/IO.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "P.PPLQ: abandoned populated place.",
+            "id": "auth:io-public:east-point-plantation-settlement:source-4",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames feature code table. Original SHA-256 d44f129c1cffdeabf759c99fe7ea5b84f615c7f3e7366fb76ccf990f408f6af7.",
+            "title": "GeoNames feature codes · P.PPLQ",
+            "uri": "https://download.geonames.org/export/dump/featureCodes_en.txt"
+          }
+        ],
+        "source_uri": "https://www.biot.gov.io/wp-content/uploads/The-Designation-of-Historic-Sites-and-Monuments-Regulations-2019-E.8-2024-Final.pdf",
+        "title": "East Point Historic Plantation Settlement, Chagos",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "io-law.pdf",
+          "sha256": "cef678a528bca9644e0bcabb39fbbeb44636a72d8e4279a948b1a3e9d5a5e9d2",
+          "uri": "https://www.biot.gov.io/wp-content/uploads/The-Designation-of-Historic-Sites-and-Monuments-Regulations-2019-E.8-2024-Final.pdf"
+        },
+        {
+          "filename": "io-stoddart.pdf",
+          "sha256": "d3cfe3cc9b0a3c2e1dda5c84e757c7aef0c4b3542626d1b70613b04ad87ad4d4",
+          "uri": "http://edspace.american.edu/chagosarchive/wp-content/uploads/sites/941/2017/04/Stoddart-D.-R.-Settlements-and-Development-of-Diego-Garcia.-Atoll-Research-Bulletin.-27-08-71.pdf"
+        },
+        {
+          "filename": "io-name.zip",
+          "sha256": "e56d32a45bc0059128266fee9487a6201e315f9a32950759f2346fe961bbc805",
+          "uri": "https://download.geonames.org/export/dump/IO.zip"
+        },
+        {
+          "filename": "io-classes.txt",
+          "sha256": "d44f129c1cffdeabf759c99fe7ea5b84f615c7f3e7366fb76ccf990f408f6af7",
+          "uri": "https://download.geonames.org/export/dump/featureCodes_en.txt"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 旧聚落条目 1282544 的代表点，仅表示历史种植园聚落范围，未定位单体建筑或墓地。",
+        "point": [
+          72.48292,
+          -7.31693
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://download.geonames.org/export/dump/IO.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked schedule entry 6 and the Minni Minni plantation row in Stoddart’s historical table. Recomputed longitude and latitude from GeoNames IO row 1282544 and verified the abandoned-settlement code PPLQ.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 旧聚落条目 1282544 的代表点，仅表示历史种植园聚落范围，未定位单体建筑或墓地。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "British Indian Ocean Territory Administration",
+          "D. R. Stoddart / Smithsonian Institution",
+          "GeoNames"
+        ],
+        "description": "The former settlement at Minni Minni is documented in accounts of coconut production. A heritage inventory records the remains of its plantation.",
+        "description_zh": "明尼明尼旧聚落见于椰子种植和生产史料，历史遗址名录记录了当地种植园的建筑遗存。",
+        "details": "明尼明尼旧聚落见于椰子种植和生产史料，历史遗址名录记录了当地种植园的建筑遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:io-public:minni-minni-plantation-settlement",
+          "countries": [
+            "IO"
+          ],
+          "note": "采用 GeoNames 旧聚落条目 1282544 的代表点，仅表示历史种植园聚落范围，未定位单体建筑或墓地。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Minni Minni Plantation is listed for surviving structures and foundations.",
+            "id": "auth:io-public:minni-minni-plantation-settlement:source-1",
+            "license": null,
+            "publisher": "British Indian Ocean Territory Administration",
+            "revision": "Revised 26 March 2024, Chapter E.8, schedule entry 6, PDF page 4. Original SHA-256 cef678a528bca9644e0bcabb39fbbeb44636a72d8e4279a948b1a3e9d5a5e9d2.",
+            "title": "Designation of Historic Sites and Monuments Regulations 2019 · Minni Minni Plantation",
+            "uri": "https://www.biot.gov.io/wp-content/uploads/The-Designation-of-Historic-Sites-and-Monuments-Regulations-2019-E.8-2024-Final.pdf"
+          }
+        },
+        "id": "auth:io-public:minni-minni-plantation-settlement",
+        "location_precision": null,
+        "names": [
+          "查戈斯群岛明尼明尼种植园旧聚落",
+          "Minni Minni Plantation",
+          "Minni Minni"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          72.48292,
+          -7.31693
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Minni Minni Plantation is listed for surviving structures and foundations.",
+            "id": "auth:io-public:minni-minni-plantation-settlement:source-1",
+            "license": null,
+            "publisher": "British Indian Ocean Territory Administration",
+            "revision": "Revised 26 March 2024, Chapter E.8, schedule entry 6, PDF page 4. Original SHA-256 cef678a528bca9644e0bcabb39fbbeb44636a72d8e4279a948b1a3e9d5a5e9d2.",
+            "title": "Designation of Historic Sites and Monuments Regulations 2019 · Minni Minni Plantation",
+            "uri": "https://www.biot.gov.io/wp-content/uploads/The-Designation-of-Historic-Sites-and-Monuments-Regulations-2019-E.8-2024-Final.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Minni Minni appears in historical accounts of coconut oil production.",
+            "id": "auth:io-public:minni-minni-plantation-settlement:source-2",
+            "license": null,
+            "publisher": "D. R. Stoddart / Smithsonian Institution",
+            "revision": "Atoll Research Bulletin 149 (1971), chapter 18, PDF p. 5, Chagos Archive copy. Original SHA-256 d3cfe3cc9b0a3c2e1dda5c84e757c7aef0c4b3542626d1b70613b04ad87ad4d4.",
+            "title": "Settlement and Development of Diego Garcia",
+            "uri": "http://edspace.american.edu/chagosarchive/wp-content/uploads/sites/941/2017/04/Stoddart-D.-R.-Settlements-and-Development-of-Diego-Garcia.-Atoll-Research-Bulletin.-27-08-71.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Minni Minni (PPLQ, abandoned populated place).",
+            "id": "auth:io-public:minni-minni-plantation-settlement:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "IO.txt row 1282544, last modified 2021-06-09. Original SHA-256 e56d32a45bc0059128266fee9487a6201e315f9a32950759f2346fe961bbc805.",
+            "title": "GeoNames · Minni Minni · 1282544",
+            "uri": "https://download.geonames.org/export/dump/IO.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "P.PPLQ: abandoned populated place.",
+            "id": "auth:io-public:minni-minni-plantation-settlement:source-4",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames feature code table. Original SHA-256 d44f129c1cffdeabf759c99fe7ea5b84f615c7f3e7366fb76ccf990f408f6af7.",
+            "title": "GeoNames feature codes · P.PPLQ",
+            "uri": "https://download.geonames.org/export/dump/featureCodes_en.txt"
+          }
+        ],
+        "source_uri": "https://www.biot.gov.io/wp-content/uploads/The-Designation-of-Historic-Sites-and-Monuments-Regulations-2019-E.8-2024-Final.pdf",
+        "title": "Minni Minni Historic Plantation Settlement, Chagos",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "io-law.pdf",
+          "sha256": "cef678a528bca9644e0bcabb39fbbeb44636a72d8e4279a948b1a3e9d5a5e9d2",
+          "uri": "https://www.biot.gov.io/wp-content/uploads/The-Designation-of-Historic-Sites-and-Monuments-Regulations-2019-E.8-2024-Final.pdf"
+        },
+        {
+          "filename": "io-stoddart.pdf",
+          "sha256": "d3cfe3cc9b0a3c2e1dda5c84e757c7aef0c4b3542626d1b70613b04ad87ad4d4",
+          "uri": "http://edspace.american.edu/chagosarchive/wp-content/uploads/sites/941/2017/04/Stoddart-D.-R.-Settlements-and-Development-of-Diego-Garcia.-Atoll-Research-Bulletin.-27-08-71.pdf"
+        },
+        {
+          "filename": "io-name.zip",
+          "sha256": "e56d32a45bc0059128266fee9487a6201e315f9a32950759f2346fe961bbc805",
+          "uri": "https://download.geonames.org/export/dump/IO.zip"
+        },
+        {
+          "filename": "io-classes.txt",
+          "sha256": "d44f129c1cffdeabf759c99fe7ea5b84f615c7f3e7366fb76ccf990f408f6af7",
+          "uri": "https://download.geonames.org/export/dump/featureCodes_en.txt"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "查戈斯群岛旧聚落与赫德岛历史岸段"
+}
