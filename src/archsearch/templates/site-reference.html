@@ -1,42 +1,34 @@
-<section class="reference-band reference-band-paper" id="reference-usage" aria-labelledby="reference-usage-title">
-  <div class="frame section-frame">
-    <p class="reference-eyebrow">01 / 使用方法</p>
-    <div class="section-intro">
-      <h2 id="reference-usage-title">先发现，再核验。</h2>
-      <div class="section-copy">
-        <p>用问题找到候选，阅读来源原文，再核对地图位置与来源记录。</p>
-      </div>
-    </div>
+<section class="reference-band reference-band-paper" aria-labelledby="reference-usage-title">
+  <details class="frame" id="reference-usage" open>
+    <summary>
+      <h2 id="reference-usage-title"><span>01</span>使用方法<small>先发现，再核验。</small></h2>
+    </summary>
     <ol class="reference-steps">
       <li>
         <span class="reference-step-index" aria-hidden="true">01</span>
         <h3>提出问题</h3>
-        <p>输入中文问题进行语义检索，专名可保留原文；默认返回 10 条相近候选，也可从示例快速开始。</p>
+        <p>输入中文问题，或从工作台的示例开始。地名可以保留原文，默认列出 10 条候选。</p>
       </li>
       <li>
         <span class="reference-step-index" aria-hidden="true">02</span>
         <h3>阅读候选</h3>
-        <p>对照名称、类型和原始描述；打开详情，查看时期记录、资料贡献者与原始来源。</p>
+        <p>选择一条记录，打开“资料详情”。对照中文摘要和原文，查看年代依据、贡献者与来源。</p>
       </li>
       <li>
         <span class="reference-step-index" aria-hidden="true">03</span>
         <h3>核验位置</h3>
-        <p>选择结果或地图标记，结合来源中的位置精度与记录范围判断候选是否适合研究问题。</p>
+        <p>从列表或地图选中遗址。结合资料中的位置精度和登记范围，判断这个点能否支持你的研究。</p>
       </li>
     </ol>
-    <p class="reference-tip">资料面板可收起，桌面可拖动右缘调宽；两图保持常开同步平移与同级缩放，缩放滑块位于左侧居中且移开自动收起。点击结果定位，点击“资料详情”打开弹窗；右上角指示灯可打开设置刷新本地服务或接入 OpenAI 兼容 API。</p>
-  </div>
+    <p class="reference-tip">想看更大的地图，可以收起资料面板，或在电脑上拖动面板右边缘。双图同步移动和缩放。工作台右上角的“设置”可查看本地服务状态或接入兼容 OpenAI 的 API。</p>
+  </details>
 </section>
 
-<section class="reference-band reference-band-stone" id="reference-limits" aria-labelledby="reference-limits-title">
-  <div class="frame section-frame">
-    <p class="reference-eyebrow">02 / 资料范围与阅读边界</p>
-    <div class="section-intro">
-      <h2 id="reference-limits-title">范围、断代<br>与阅读边界。</h2>
-      <div class="section-copy">
-        <p>在对照现代位置与历史疆域之前，先明确语料覆盖、断代精度、代表点与检索分数的适用范围。</p>
-      </div>
-    </div>
+<section class="reference-band reference-band-stone" aria-labelledby="reference-limits-title">
+  <details class="frame" id="reference-limits">
+    <summary>
+      <h2 id="reference-limits-title"><span>02</span>资料范围与阅读边界<small>了解断代、坐标与检索分数的含义。</small></h2>
+    </summary>
     <dl class="reference-limits">
       <div>
         <dt>数据范围</dt>
@@ -60,22 +52,17 @@
       </div>
       <div>
         <dt>分数与匹配</dt>
-        <dd>语义检索按文本相近度排序；问题中的年代与空间表述仍需人工核验原始来源。</dd>
+        <dd>语义检索按文本相近度排序。请对照原始来源，核实每条候选的年代与位置是否满足问题中的条件。</dd>
       </div>
     </dl>
-  </div>
+  </details>
 </section>
 
-<section class="reference-band reference-band-atlas" id="reference-sources" aria-labelledby="reference-sources-title">
-  <div class="frame section-frame">
-    <p class="reference-eyebrow">03 / 来源与许可</p>
-    <div class="section-intro">
-      <h2 id="reference-sources-title">每一条记录，<br>都有据可查。</h2>
-      <div class="section-copy">
-        <p>按遗址资料、地图底图与开源组件分别列出原始出处与开放许可。</p>
-      </div>
-    </div>
-
+<section class="reference-band reference-band-atlas" aria-labelledby="reference-sources-title">
+  <details class="frame" id="reference-sources">
+    <summary>
+      <h2 id="reference-sources-title"><span>03</span>来源与许可<small>查阅遗址、地图与软件的原始出处。</small></h2>
+    </summary>
     <div class="reference-sources-grid">
       <div class="reference-source-column" aria-labelledby="reference-sites-title">
         <h3 id="reference-sites-title">遗址资料</h3>
@@ -128,10 +115,10 @@
         <p>巴西登记资料采用 <a href="https://dados.mg.gov.br/dataset/bens-tombados" target="_blank" rel="noopener noreferrer">Iepha-MG 经 dados.mg.gov.br 发布的 Patrimônio Cultural Tombado</a>，取得日期 2026-11-05，按 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a> 整理为登记范围与原市镇字段；源未给坐标，保留未知位置。</p>
       </aside>
     </div>
-
-    <div class="reference-colophon">
-      <span class="reference-colophon-brand">考古图志 <small>ArchSearch</small></span>
-      <p>具体资料的许可与版本以各条原始来源为准。</p>
-    </div>
+  </details>
+  <div class="frame reference-colophon">
+    <span class="reference-colophon-brand">考古图志 <small>ArchSearch</small></span>
+    <p>具体资料的许可与版本以各条原始来源为准。</p>
+    <a href="#main">回到顶部 <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
   </div>
 </section>

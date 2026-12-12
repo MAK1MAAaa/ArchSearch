@@ -14,21 +14,64 @@
   color: var(--atlas-ink, #f7f2e7);
 }
 
-.reference-eyebrow {
-  margin: 0 0 clamp(1rem, 2vw, 1.5rem);
-  color: var(--accent, #98472f);
-  font: 600 .8rem/1.2 var(--sans, system-ui, sans-serif);
-  letter-spacing: .16em;
-  font-variant-numeric: tabular-nums;
+.reference-band summary {
+  position: relative;
+  display: block;
+  list-style: none;
+  padding: clamp(1.9rem, 3.3vw, 3.6rem) 3.5rem clamp(1.9rem, 3.3vw, 3.6rem) 0;
+  cursor: pointer;
 }
 
-.reference-band-atlas .reference-eyebrow {
-  color: var(--atlas-muted, #d0d9cb);
+.reference-band summary::-webkit-details-marker { display: none; }
+
+.reference-band details[open] { padding-bottom: clamp(2.6rem, 4.5vw, 4.6rem); }
+
+.reference-band h2 {
+  display: flex;
+  align-items: center;
+  gap: clamp(1rem, 3vw, 3.4rem);
+  font-size: clamp(1.3rem, 2.1vw, 2rem);
+  font-weight: 600;
 }
 
-.reference-band-atlas .section-copy p {
-  color: var(--atlas-muted, #d0d9cb);
+.reference-band h2 span {
+  color: var(--accent);
+  font: italic 1.2rem Georgia, serif;
 }
+
+.reference-band-atlas h2 span { color: #efb58c; }
+
+.reference-band h2 small {
+  color: var(--muted);
+  font: 400 .95rem/1.7 var(--sans);
+  letter-spacing: normal;
+}
+
+.reference-band summary::before, .reference-band summary::after {
+  content: "";
+  position: absolute;
+  right: .55rem;
+  top: 50%;
+  width: 1.28rem;
+  height: 1.5px;
+  background: currentColor;
+  transition: transform .32s var(--ease);
+}
+
+.reference-band details:not([open]) summary::after { transform: rotate(90deg); }
+.reference-band summary:hover h2 { text-decoration: underline; text-underline-offset: .22em; text-decoration-thickness: 1px; }
+.reference-band summary:focus-visible { outline-offset: -2px; }
+
+.reference-colophon a {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  color: var(--atlas-ink);
+  text-decoration: none;
+}
+
+.reference-colophon .icon { transform: rotate(-90deg); width: 1rem; }
+.reference-colophon a:hover { text-decoration: underline; }
 
 /* 01: Borderless 3-column editorial steps */
 .reference-steps {
@@ -242,8 +285,7 @@
   justify-content: space-between;
   align-items: baseline;
   gap: .6rem 1.5rem;
-  margin-top: clamp(2.25rem, 4vw, 3.25rem);
-  padding-top: 1.4rem;
+  padding-block: 1.7rem 2.2rem;
   border-top: 1px solid rgba(247, 242, 231, 0.16);
   color: var(--atlas-muted, #d0d9cb);
   font-size: .84rem;
@@ -267,7 +309,6 @@
 }
 
 @supports (animation-timeline: view()) {
-  .reference-band .section-intro,
   .reference-steps li,
   .reference-limits > div,
   .reference-sources-grid,
@@ -289,6 +330,11 @@
 }
 
 @media (max-width: 760px) {
+  .reference-band h2 small { display: none; }
+  .reference-band h2 { font-size: 1.2rem; }
+  .reference-band summary { padding-right: 2.4rem; }
+  .reference-colophon p { order: 1; width: 100%; }
+
   .reference-steps,
   .reference-limits,
   .reference-source-list-two,
