@@ -1,0 +1,1813 @@
+{
+  "base_count": 11584,
+  "base_ids_sha256": "8938f9d14fc429ed9fdb460df3c0424c063b4a1bd39a113c00abc709a074ec74",
+  "base_sites_sha256": "d5dd8c55234a1c41f72cc2691428902f03f53adacf1a933da69d85ab0069cdd5",
+  "cohort_version": "lusophone-african-urban-heritage-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 1057634628（版本 7）的内部代表点。代表历史广场公共空间。",
+        "point": [
+          -24.9889294,
+          16.8862236
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1057634628/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实城市史的广场名称和位置。比对原件哈希、邻近地点及 OSM way 1057634628 v7 的名称和几何，复算闭合面内部代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 1057634628（版本 7）的内部代表点。代表历史广场公共空间。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Wendy Castro · ISCTE",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Mindelo’s urban history records Dom Luís Square as a public space in the growing historic port town.",
+        "description_zh": "明德卢的城市发展史资料记录了路易斯一世广场在早期港口城镇中的位置。",
+        "details": "明德卢的城市发展史资料记录了路易斯一世广场在早期港口城镇中的位置。",
+        "geography": {
+          "authority_id": "supplement:auth:cv-public:dom-luis-square",
+          "countries": [
+            "CV"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 1057634628（版本 7）的内部代表点。代表历史广场公共空间。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Inventory or historical reference to Praça D. Luís.",
+            "id": "auth:cv-public:dom-luis-square:source-1",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 49. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · Praça D. Luís",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=49"
+          }
+        },
+        "id": "auth:cv-public:dom-luis-square",
+        "location_precision": null,
+        "names": [
+          "明德卢路易斯一世广场",
+          "Praça Dom Luís"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -24.9889294,
+          16.8862236
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Inventory or historical reference to Praça D. Luís.",
+            "id": "auth:cv-public:dom-luis-square:source-1",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 49. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · Praça D. Luís",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=49"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Inventory or historical reference to Praça Dom Luís.",
+            "id": "auth:cv-public:dom-luis-square:source-2",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 53. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · Praça Dom Luís",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=53"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Praça Dom Luís.",
+            "id": "auth:cv-public:dom-luis-square:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1057634628 v7, 2026-10-30. Original SHA-256 fb1a7951c02692a3a2f1dd620ebe6754a6ed07451a5844398d59eed9ed11eae4.",
+            "title": "Praça Dom Luís · OpenStreetMap way 1057634628 v7",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1057634628/7.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:cv-public:dom-luis-square:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 1057634628 v7. Original SHA-256 bee1bd88499c0de665c0ea79b0370f30b1b6df93d36b23a10ddefbc1e25ef94f.",
+            "title": "Praça Dom Luís · OpenStreetMap way 1057634628 v7 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1057634628/full.json"
+          }
+        ],
+        "source_uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=49",
+        "title": "Dom Luís Square, Mindelo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cv-mindelo.pdf",
+          "sha256": "c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37",
+          "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=49"
+        },
+        {
+          "filename": "cv-mindelo.pdf",
+          "sha256": "c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37",
+          "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=53"
+        },
+        {
+          "filename": "cv-dl-v7.json",
+          "sha256": "fb1a7951c02692a3a2f1dd620ebe6754a6ed07451a5844398d59eed9ed11eae4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1057634628/7.json"
+        },
+        {
+          "filename": "cv-dl-full.json",
+          "sha256": "bee1bd88499c0de665c0ea79b0370f30b1b6df93d36b23a10ddefbc1e25ef94f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1057634628/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 4159448552（版本 12）的代表位置。按旧中学的具名位置代表整个校址。",
+        "point": [
+          -24.9858824,
+          16.8860556
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4159448552/12.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实学校旧址及早期用途。比对原件哈希、邻近地点及 OSM node 4159448552 v12 的名称和几何，核对具名节点经纬顺序。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 4159448552（版本 12）的代表位置。按旧中学的具名位置代表整个校址。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Wendy Castro · ISCTE",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The historic school building in Mindelo was converted from an earlier barracks complex.",
+        "description_zh": "明德卢旧中学利用早先的营房改建而成，遗产清册记录了建筑教育用途的变化。",
+        "details": "明德卢旧中学利用早先的营房改建而成，遗产清册记录了建筑教育用途的变化。",
+        "geography": {
+          "authority_id": "supplement:auth:cv-public:liceu-velho",
+          "countries": [
+            "CV"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 4159448552（版本 12）的代表位置。按旧中学的具名位置代表整个校址。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Inventory or historical reference to CV2320023 · Liceu Velho.",
+            "id": "auth:cv-public:liceu-velho:source-1",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 88. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · CV2320023 · Liceu Velho",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=88"
+          }
+        },
+        "id": "auth:cv-public:liceu-velho",
+        "location_precision": null,
+        "names": [
+          "明德卢旧中学校舍",
+          "Liceu Velho",
+          "Liceu Nacional Infante D. Henrique"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -24.9858824,
+          16.8860556
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Inventory or historical reference to CV2320023 · Liceu Velho.",
+            "id": "auth:cv-public:liceu-velho:source-1",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 88. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · CV2320023 · Liceu Velho",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=88"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Inventory or historical reference to Liceu Nacional Infante D. Henrique.",
+            "id": "auth:cv-public:liceu-velho:source-2",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 89. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · Liceu Nacional Infante D. Henrique",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=89"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named node for Liceu Velho.",
+            "id": "auth:cv-public:liceu-velho:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 4159448552 v12, 2022-12-04. Original SHA-256 3264e3f3e920d29555b0b7cb5d0959c84cb303b0bbdebdac8712554ee8ebe3a3.",
+            "title": "Liceu Velho · OpenStreetMap node 4159448552 v12",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4159448552/12.json"
+          }
+        ],
+        "source_uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=88",
+        "title": "Liceu Velho Historic School, Mindelo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cv-mindelo.pdf",
+          "sha256": "c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37",
+          "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=88"
+        },
+        {
+          "filename": "cv-mindelo.pdf",
+          "sha256": "c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37",
+          "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=89"
+        },
+        {
+          "filename": "cv-velho-v12.json",
+          "sha256": "3264e3f3e920d29555b0b7cb5d0959c84cb303b0bbdebdac8712554ee8ebe3a3",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4159448552/12.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 194995981（版本 2）的内部代表点。取市立市场，区别于滨海鱼市。",
+        "point": [
+          -24.9878531,
+          16.8863316
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/194995981/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实市场地址与年代。比对原件哈希、邻近地点及 OSM way 194995981 v2 的名称和几何，复算闭合面内部代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 194995981（版本 2）的内部代表点。取市立市场，区别于滨海鱼市。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Wendy Castro · ISCTE",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The cultural inventory documents the nineteenth-century municipal market on Rua Libertadores de África in central Mindelo.",
+        "description_zh": "遗产清册记录了明德卢历史中心非洲解放者街上的十九世纪市立市场。",
+        "details": "遗产清册记录了明德卢历史中心非洲解放者街上的十九世纪市立市场。",
+        "geography": {
+          "authority_id": "supplement:auth:cv-public:mindelo-municipal-market",
+          "countries": [
+            "CV"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 194995981（版本 2）的内部代表点。取市立市场，区别于滨海鱼市。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The cultural inventory documents the nineteenth-century municipal market on Rua Libertadores de África in central Mindelo.",
+            "id": "auth:cv-public:mindelo-municipal-market:source-1",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 76. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · CV2320007 · Mercado Municipal",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=76"
+          }
+        },
+        "id": "auth:cv-public:mindelo-municipal-market",
+        "location_precision": null,
+        "names": [
+          "明德卢市立市场",
+          "Mercado Municipal"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -24.9878531,
+          16.8863316
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The cultural inventory documents the nineteenth-century municipal market on Rua Libertadores de África in central Mindelo.",
+            "id": "auth:cv-public:mindelo-municipal-market:source-1",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 76. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · CV2320007 · Mercado Municipal",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=76"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Mercado Municipal.",
+            "id": "auth:cv-public:mindelo-municipal-market:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 194995981 v2, 2020-01-08. Original SHA-256 7c402a1eb589489d20c25f6b58b2f6d0fe1a70e5316cf93968b724b5ae0273dc.",
+            "title": "Mercado Municipal · OpenStreetMap way 194995981 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/194995981/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:cv-public:mindelo-municipal-market:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 194995981 v2. Original SHA-256 3471918f249e400523bfe067ab15dcafae5a9416b35281b53838be6278811c79.",
+            "title": "Mercado Municipal · OpenStreetMap way 194995981 v2 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/194995981/full.json"
+          }
+        ],
+        "source_uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=76",
+        "title": "Mindelo Historic Municipal Market",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cv-mindelo.pdf",
+          "sha256": "c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37",
+          "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=76"
+        },
+        {
+          "filename": "cv-mer-v2.json",
+          "sha256": "7c402a1eb589489d20c25f6b58b2f6d0fe1a70e5316cf93968b724b5ae0273dc",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/194995981/2.json"
+        },
+        {
+          "filename": "cv-mer-full.json",
+          "sha256": "3471918f249e400523bfe067ab15dcafae5a9416b35281b53838be6278811c79",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/194995981/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 11550123395（版本 1）的代表位置。取旧海关建筑，不指附近的旧码头。",
+        "point": [
+          -24.9890222,
+          16.8870017
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/11550123395/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实旧海关与文化中心对应关系。比对原件哈希、邻近地点及 OSM node 11550123395 v1 的名称和几何，核对具名节点经纬顺序。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 11550123395（版本 1）的代表位置。取旧海关建筑，不指附近的旧码头。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Wendy Castro · ISCTE",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A former customs building facing the bay now houses Mindelo’s cultural centre.",
+        "description_zh": "明德卢滨海大道上的旧海关建筑面向海湾，后改作文化中心。",
+        "details": "明德卢滨海大道上的旧海关建筑面向海湾，后改作文化中心。",
+        "geography": {
+          "authority_id": "supplement:auth:cv-public:old-customs-house",
+          "countries": [
+            "CV"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 11550123395（版本 1）的代表位置。取旧海关建筑，不指附近的旧码头。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Inventory or historical reference to CV2320013 · Centro Cultural do Mindelo.",
+            "id": "auth:cv-public:old-customs-house:source-1",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 80. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · CV2320013 · Centro Cultural do Mindelo",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=80"
+          }
+        },
+        "id": "auth:cv-public:old-customs-house",
+        "location_precision": null,
+        "names": [
+          "明德卢旧海关与文化中心",
+          "Alfândega Velha - Centro Cultural do Mindelo",
+          "Centro Cultural do Mindelo"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -24.9890222,
+          16.8870017
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Inventory or historical reference to CV2320013 · Centro Cultural do Mindelo.",
+            "id": "auth:cv-public:old-customs-house:source-1",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 80. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · CV2320013 · Centro Cultural do Mindelo",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=80"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Inventory or historical reference to Antiga Alfândega.",
+            "id": "auth:cv-public:old-customs-house:source-2",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 81. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · Antiga Alfândega",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=81"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named node for Alfândega Velha - Centro Cultural do Mindelo.",
+            "id": "auth:cv-public:old-customs-house:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 11550123395 v1, 2024-01-25. Original SHA-256 1ac8942fd230266b577534e15114b48c87da1eb65bc2a6064a994ad062c20ea0.",
+            "title": "Alfândega Velha - Centro Cultural do Mindelo · OpenStreetMap node 11550123395 v1",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/11550123395/1.json"
+          }
+        ],
+        "source_uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=80",
+        "title": "Former Customs House, Mindelo Cultural Centre",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cv-mindelo.pdf",
+          "sha256": "c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37",
+          "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=80"
+        },
+        {
+          "filename": "cv-mindelo.pdf",
+          "sha256": "c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37",
+          "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=81"
+        },
+        {
+          "filename": "cv-cc-v1.json",
+          "sha256": "1ac8942fd230266b577534e15114b48c87da1eb65bc2a6064a994ad062c20ea0",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/11550123395/1.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 194995983（版本 5）的内部代表点。沿用地方建筑清册中的专名。",
+        "point": [
+          -24.9868802,
+          16.886548
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/194995983/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实人民宫旧用途及展览用途，地图采用城市别称。比对原件哈希、邻近地点及 OSM way 194995983 v5 的名称和几何，复算闭合面内部代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 194995983（版本 5）的内部代表点。沿用地方建筑清册中的专名。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Wendy Castro · ISCTE",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The nineteenth-century building in Mindelo served as a government palace before its use as an exhibition venue.",
+        "description_zh": "明德卢人民宫建于十九世纪，曾作行政官邸，后成为展览场所。",
+        "details": "明德卢人民宫建于十九世纪，曾作行政官邸，后成为展览场所。",
+        "geography": {
+          "authority_id": "supplement:auth:cv-public:palacio-do-povo",
+          "countries": [
+            "CV"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 194995983（版本 5）的内部代表点。沿用地方建筑清册中的专名。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Inventory or historical reference to CV2320022 · Palácio do Povo.",
+            "id": "auth:cv-public:palacio-do-povo:source-1",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 88. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · CV2320022 · Palácio do Povo",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=88"
+          }
+        },
+        "id": "auth:cv-public:palacio-do-povo",
+        "location_precision": null,
+        "names": [
+          "明德卢人民宫",
+          "Palácio do Mindelo",
+          "Palácio do Povo"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -24.9868802,
+          16.886548
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Inventory or historical reference to CV2320022 · Palácio do Povo.",
+            "id": "auth:cv-public:palacio-do-povo:source-1",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 88. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · CV2320022 · Palácio do Povo",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=88"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Inventory or historical reference to Palacete do Governo.",
+            "id": "auth:cv-public:palacio-do-povo:source-2",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 44. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · Palacete do Governo",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=44"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Palácio do Mindelo.",
+            "id": "auth:cv-public:palacio-do-povo:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 194995983 v5, 2025-05-19. Original SHA-256 4889b795cb22df63fe3b69a13b9b17d1831fbefff3d1074cf54c70b5ab2d1cad.",
+            "title": "Palácio do Mindelo · OpenStreetMap way 194995983 v5",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/194995983/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:cv-public:palacio-do-povo:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 194995983 v5. Original SHA-256 2262720dbaf5562b354d3bae3155308178d00cb9a470f2ef3b614cc4ba9d2c22.",
+            "title": "Palácio do Mindelo · OpenStreetMap way 194995983 v5 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/194995983/full.json"
+          }
+        ],
+        "source_uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=88",
+        "title": "Palácio do Povo, Mindelo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cv-mindelo.pdf",
+          "sha256": "c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37",
+          "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=88"
+        },
+        {
+          "filename": "cv-mindelo.pdf",
+          "sha256": "c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37",
+          "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=44"
+        },
+        {
+          "filename": "cv-pal-v5.json",
+          "sha256": "4889b795cb22df63fe3b69a13b9b17d1831fbefff3d1074cf54c70b5ab2d1cad",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/194995983/5.json"
+        },
+        {
+          "filename": "cv-pal-full.json",
+          "sha256": "2262720dbaf5562b354d3bae3155308178d00cb9a470f2ef3b614cc4ba9d2c22",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/194995983/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 194995973（版本 7）的内部代表点。取现文化机构的范围，表示历史建筑所在处。",
+        "point": [
+          -24.9878247,
+          16.890333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/194995973/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实住宅转用设计中心。比对原件哈希、邻近地点及 OSM way 194995973 v7 的名称和几何，复算闭合面内部代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 194995973（版本 7）的内部代表点。取现文化机构的范围，表示历史建筑所在处。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Wendy Castro · ISCTE",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The inventory identifies the former residence of Senator Vera Cruz near Praça Nova with the national centre for crafts and design.",
+        "description_zh": "明德卢新广场附近的韦拉克鲁斯参议员旧宅，后来改作国家手工艺与设计中心。",
+        "details": "明德卢新广场附近的韦拉克鲁斯参议员旧宅，后来改作国家手工艺与设计中心。",
+        "geography": {
+          "authority_id": "supplement:auth:cv-public:vera-cruz-house",
+          "countries": [
+            "CV"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 194995973（版本 7）的内部代表点。取现文化机构的范围，表示历史建筑所在处。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The inventory identifies the former residence of Senator Vera Cruz near Praça Nova with the national centre for crafts and design.",
+            "id": "auth:cv-public:vera-cruz-house:source-1",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 86. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · CV2320020 · Casa do Senador Vera Cruz",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=86"
+          }
+        },
+        "id": "auth:cv-public:vera-cruz-house",
+        "location_precision": null,
+        "names": [
+          "明德卢韦拉克鲁斯旧宅",
+          "CNAD - National Centre for Arts, Craft and Design",
+          "Casa do Senador Vera Cruz",
+          "Centro Nacional de Artesanato e Design"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -24.9878247,
+          16.890333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The inventory identifies the former residence of Senator Vera Cruz near Praça Nova with the national centre for crafts and design.",
+            "id": "auth:cv-public:vera-cruz-house:source-1",
+            "license": null,
+            "publisher": "Wendy Castro · ISCTE",
+            "revision": "MSc dissertation, historic buildings inventory and city history, PDF page 86. Original SHA-256 c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37.",
+            "title": "A valorização do património cultural da cidade do Mindelo, Cabo Verde, através da proposta de criação de um itinerário turístico · CV2320020 · Casa do Senador Vera Cruz",
+            "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=86"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for CNAD - National Centre for Arts, Craft and Design.",
+            "id": "auth:cv-public:vera-cruz-house:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 194995973 v7, 2024-01-10. Original SHA-256 8b2468ceb65ac3670658eb044876cf17ced96944386bb93fbcdc72ae0ceca7d7.",
+            "title": "CNAD - National Centre for Arts, Craft and Design · OpenStreetMap way 194995973 v7",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/194995973/7.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:cv-public:vera-cruz-house:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 194995973 v7. Original SHA-256 8cc0d79e4cd62793d79e26f4edd1f123441209eb9bb35fa2c485428c31ad8a8a.",
+            "title": "CNAD - National Centre for Arts, Craft and Design · OpenStreetMap way 194995973 v7 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/194995973/full.json"
+          }
+        ],
+        "source_uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=86",
+        "title": "Former Vera Cruz House, Mindelo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cv-mindelo.pdf",
+          "sha256": "c321250a4862845c478588a4f552c96c976b4d57dcd24e6f6122088f99ec6c37",
+          "uri": "https://repositorio.iscte-iul.pt/bitstream/10071/19410/1/master_wendy_santos_castro.pdf#page=86"
+        },
+        {
+          "filename": "cv-cnad-v7.json",
+          "sha256": "8b2468ceb65ac3670658eb044876cf17ced96944386bb93fbcdc72ae0ceca7d7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/194995973/7.json"
+        },
+        {
+          "filename": "cv-cnad-full.json",
+          "sha256": "8cc0d79e4cd62793d79e26f4edd1f123441209eb9bb35fa2c485428c31ad8a8a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/194995973/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 596236052（版本 3）的内部代表点。仅标示海关广场，不把历史记载中的旧雕像视为原地现存。",
+        "point": [
+          -15.5772772,
+          11.8602543
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/596236052/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实城市史中的历史广场与纪念物。比对原件哈希、邻近地点及 OSM way 596236052 v3 的名称和几何，复算闭合面内部代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 596236052（版本 3）的内部代表点。仅标示海关广场，不把历史记载中的旧雕像视为原地现存。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ana Vaz Milheiro · ISCTE",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "An architectural study records the old customs square as one of the commemorative public spaces in the historic city.",
+        "description_zh": "里斯本大学研究院的城市史资料将海关广场列为比绍旧城中曾设置纪念物的公共空间之一。",
+        "details": "里斯本大学研究院的城市史资料将海关广场列为比绍旧城中曾设置纪念物的公共空间之一。",
+        "geography": {
+          "authority_id": "supplement:auth:gw-public:customs-square",
+          "countries": [
+            "GW"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 596236052（版本 3）的内部代表点。仅标示海关广场，不把历史记载中的旧雕像视为原地现存。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "An architectural study records the old customs square as one of the commemorative public spaces in the historic city.",
+            "id": "auth:gw-public:customs-square:source-1",
+            "license": null,
+            "publisher": "Ana Vaz Milheiro · ISCTE",
+            "revision": "Estudo Prévio, 2014, PDF page 11. Original SHA-256 bbf921e9e7fbe460fe0e3c2498205823a9c3425b951aa9e5a25aa6bd44d4bd49.",
+            "title": "Praças do Império no espaço colonial português no Estado Novo · Praça da Alfândega",
+            "uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/60599969-9553-4078-9623-9982b21f2510/content#page=11"
+          }
+        },
+        "id": "auth:gw-public:customs-square",
+        "location_precision": null,
+        "names": [
+          "比绍旧海关广场",
+          "Praça da Alfândega"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -15.5772772,
+          11.8602543
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "An architectural study records the old customs square as one of the commemorative public spaces in the historic city.",
+            "id": "auth:gw-public:customs-square:source-1",
+            "license": null,
+            "publisher": "Ana Vaz Milheiro · ISCTE",
+            "revision": "Estudo Prévio, 2014, PDF page 11. Original SHA-256 bbf921e9e7fbe460fe0e3c2498205823a9c3425b951aa9e5a25aa6bd44d4bd49.",
+            "title": "Praças do Império no espaço colonial português no Estado Novo · Praça da Alfândega",
+            "uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/60599969-9553-4078-9623-9982b21f2510/content#page=11"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Praça da Alfândega.",
+            "id": "auth:gw-public:customs-square:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 596236052 v3, 2018-10-14. Original SHA-256 67e2a1e532aa9185c44d4216ce6916ee6bc0c3bc87180ba39f2bc7fd857c2824.",
+            "title": "Praça da Alfândega · OpenStreetMap way 596236052 v3",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/596236052/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:gw-public:customs-square:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 596236052 v3. Original SHA-256 11bd8099c0d5788b14ca1fca893afc0e9c9ccbbfd9941f2002c2201c0682bc79.",
+            "title": "Praça da Alfândega · OpenStreetMap way 596236052 v3 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/596236052/full.json"
+          }
+        ],
+        "source_uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/60599969-9553-4078-9623-9982b21f2510/content#page=11",
+        "title": "Historic Customs Square, Bissau",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gw-iscte1.pdf",
+          "sha256": "bbf921e9e7fbe460fe0e3c2498205823a9c3425b951aa9e5a25aa6bd44d4bd49",
+          "uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/60599969-9553-4078-9623-9982b21f2510/content#page=11"
+        },
+        {
+          "filename": "gw-alf-v3.json",
+          "sha256": "67e2a1e532aa9185c44d4216ce6916ee6bc0c3bc87180ba39f2bc7fd857c2824",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/596236052/3.json"
+        },
+        {
+          "filename": "gw-alf-full.json",
+          "sha256": "11bd8099c0d5788b14ca1fca893afc0e9c9ccbbfd9941f2002c2201c0682bc79",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/596236052/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 130126038（版本 5）的内部代表点。仅代表有历史记载的建筑。",
+        "point": [
+          -15.584909,
+          11.8639967
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/130126038/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实广场旁受损和重建的历史建筑。比对原件哈希、邻近地点及 OSM way 130126038 v5 的名称和几何，复算闭合面内部代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 130126038（版本 5）的内部代表点。仅代表有历史记载的建筑。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Joana Benzinho and Marta Rosa · European Union",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The palace by National Heroes Square was rebuilt following extensive damage in the late twentieth century.",
+        "description_zh": "比绍民族英雄广场旁的总统府在二十世纪末严重受损，后来得到重建。",
+        "details": "比绍民族英雄广场旁的总统府在二十世纪末严重受损，后来得到重建。",
+        "geography": {
+          "authority_id": "supplement:auth:gw-public:historic-palace",
+          "countries": [
+            "GW"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 130126038（版本 5）的内部代表点。仅代表有历史记载的建筑。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The palace by National Heroes Square was rebuilt following extensive damage in the late twentieth century.",
+            "id": "auth:gw-public:historic-palace:source-1",
+            "license": null,
+            "publisher": "Joana Benzinho and Marta Rosa · European Union",
+            "revision": "2nd edition, ISBN 978-989-20-6252-5, 2018, PDF page 41. Original SHA-256 5a90d06f92a58e0edce86ea9d57da25cca71bb6ee582910bf690a502412c20bb.",
+            "title": "Guia turístico à descoberta da Guiné-Bissau · Palácio Presidencial",
+            "uri": "https://www.eeas.europa.eu/sites/default/files/guia_turistico_guine-bissau_ue_acl2018_pt_web.pdf#page=41"
+          }
+        },
+        "id": "auth:gw-public:historic-palace",
+        "location_precision": null,
+        "names": [
+          "比绍总统府历史建筑",
+          "Palácio Presidencial"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -15.584909,
+          11.8639967
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The palace by National Heroes Square was rebuilt following extensive damage in the late twentieth century.",
+            "id": "auth:gw-public:historic-palace:source-1",
+            "license": null,
+            "publisher": "Joana Benzinho and Marta Rosa · European Union",
+            "revision": "2nd edition, ISBN 978-989-20-6252-5, 2018, PDF page 41. Original SHA-256 5a90d06f92a58e0edce86ea9d57da25cca71bb6ee582910bf690a502412c20bb.",
+            "title": "Guia turístico à descoberta da Guiné-Bissau · Palácio Presidencial",
+            "uri": "https://www.eeas.europa.eu/sites/default/files/guia_turistico_guine-bissau_ue_acl2018_pt_web.pdf#page=41"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Palácio Presidencial.",
+            "id": "auth:gw-public:historic-palace:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 130126038 v5, 2024-05-31. Original SHA-256 02e8fc56520492ce5b75642220689ab859acb5caffde1c272b48a0a05ae7b78a.",
+            "title": "Palácio Presidencial · OpenStreetMap way 130126038 v5",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/130126038/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:gw-public:historic-palace:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 130126038 v5. Original SHA-256 dad307dee0424f1ec0cdf58ee890dc0106131e3931f16c6be3d03c1639a01300.",
+            "title": "Palácio Presidencial · OpenStreetMap way 130126038 v5 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/130126038/full.json"
+          }
+        ],
+        "source_uri": "https://www.eeas.europa.eu/sites/default/files/guia_turistico_guine-bissau_ue_acl2018_pt_web.pdf#page=41",
+        "title": "Historic Presidential Palace, Bissau",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gw-eu.pdf",
+          "sha256": "5a90d06f92a58e0edce86ea9d57da25cca71bb6ee582910bf690a502412c20bb",
+          "uri": "https://www.eeas.europa.eu/sites/default/files/guia_turistico_guine-bissau_ue_acl2018_pt_web.pdf#page=41"
+        },
+        {
+          "filename": "gw-pal-v5.json",
+          "sha256": "02e8fc56520492ce5b75642220689ab859acb5caffde1c272b48a0a05ae7b78a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/130126038/5.json"
+        },
+        {
+          "filename": "gw-pal-full.json",
+          "sha256": "dad307dee0424f1ec0cdf58ee890dc0106131e3931f16c6be3d03c1639a01300",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/130126038/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 126563206（版本 11）的内部代表点。取同名环形道路围成区域的内部代表点，不定位已移走的雕像。",
+        "point": [
+          -15.5835422,
+          11.8601281
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/126563206/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实独立后的更名记录，取环形道路围成的区域。比对原件哈希、邻近地点及 OSM way 126563206 v11 的名称和几何，复算闭合面内部代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 126563206（版本 11）的内部代表点。取同名环形道路围成区域的内部代表点，不定位已移走的雕像。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Agenda Cultural da Cidade de Bissau · Corubal and Instituto Camões",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The square commemorated Honório Barreto before it acquired its present name after independence.",
+        "description_zh": "这座比绍广场原以奥诺里奥·巴雷托命名，独立后改称切·格瓦拉广场。",
+        "details": "这座比绍广场原以奥诺里奥·巴雷托命名，独立后改称切·格瓦拉广场。",
+        "geography": {
+          "authority_id": "supplement:auth:gw-public:praca-che-guevara",
+          "countries": [
+            "GW"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 126563206（版本 11）的内部代表点。取同名环形道路围成区域的内部代表点，不定位已移走的雕像。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The square commemorated Honório Barreto before it acquired its present name after independence.",
+            "id": "auth:gw-public:praca-che-guevara:source-1",
+            "license": null,
+            "publisher": "Agenda Cultural da Cidade de Bissau · Corubal and Instituto Camões",
+            "revision": "July–September 2016, PDF page 21. Original SHA-256 b2f3cdc167cbf1944b5b9ac0c44974bd720ebad68a012ba9179e65bec06013f4.",
+            "title": "Agenda Cultural de Bissau · Roteiro das praças · Praça Che-Guevara",
+            "uri": "https://www.instituto-camoes.pt/images/lingua_cultura/agenda_bissau.pdf#page=21"
+          }
+        },
+        "id": "auth:gw-public:praca-che-guevara",
+        "location_precision": null,
+        "names": [
+          "比绍切·格瓦拉广场",
+          "Praça Che Guevara",
+          "Praça Honório Barreto"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -15.5835422,
+          11.8601281
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The square commemorated Honório Barreto before it acquired its present name after independence.",
+            "id": "auth:gw-public:praca-che-guevara:source-1",
+            "license": null,
+            "publisher": "Agenda Cultural da Cidade de Bissau · Corubal and Instituto Camões",
+            "revision": "July–September 2016, PDF page 21. Original SHA-256 b2f3cdc167cbf1944b5b9ac0c44974bd720ebad68a012ba9179e65bec06013f4.",
+            "title": "Agenda Cultural de Bissau · Roteiro das praças · Praça Che-Guevara",
+            "uri": "https://www.instituto-camoes.pt/images/lingua_cultura/agenda_bissau.pdf#page=21"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Praça Che Guevara.",
+            "id": "auth:gw-public:praca-che-guevara:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 126563206 v11, 2019-02-08. Original SHA-256 6f72a8d51eaaeb9f3fd5c3d851cc7b45a86e0ef758d15d2b200078d5973eef8d.",
+            "title": "Praça Che Guevara · OpenStreetMap way 126563206 v11",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/126563206/11.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:gw-public:praca-che-guevara:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 126563206 v11. Original SHA-256 fdd94f284d7bf7d8f8ae895d16bbfbfad0f195f29b10d0b938d220047703d983.",
+            "title": "Praça Che Guevara · OpenStreetMap way 126563206 v11 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/126563206/full.json"
+          }
+        ],
+        "source_uri": "https://www.instituto-camoes.pt/images/lingua_cultura/agenda_bissau.pdf#page=21",
+        "title": "Che Guevara Square, Bissau",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gw-camoes.pdf",
+          "sha256": "b2f3cdc167cbf1944b5b9ac0c44974bd720ebad68a012ba9179e65bec06013f4",
+          "uri": "https://www.instituto-camoes.pt/images/lingua_cultura/agenda_bissau.pdf#page=21"
+        },
+        {
+          "filename": "gw-che-v11.json",
+          "sha256": "6f72a8d51eaaeb9f3fd5c3d851cc7b45a86e0ef758d15d2b200078d5973eef8d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/126563206/11.json"
+        },
+        {
+          "filename": "gw-che-full.json",
+          "sha256": "fdd94f284d7bf7d8f8ae895d16bbfbfad0f195f29b10d0b938d220047703d983",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/126563206/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 378151929（版本 3）的内部代表点。取广场中央绿地的具名轮廓，未取外围道路。",
+        "point": [
+          -15.5843231,
+          11.8632374
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/378151929/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实帝国广场旧名。比对原件哈希、邻近地点及 OSM way 378151929 v3 的名称和几何，复算闭合面内部代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 378151929（版本 3）的内部代表点。取广场中央绿地的具名轮廓，未取外围道路。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Agenda Cultural da Cidade de Bissau · Corubal and Instituto Camões",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Bissau cultural guide identifies the former Praça do Império with today’s National Heroes Square.",
+        "description_zh": "比绍文化导览记录了原帝国广场更名为民族英雄广场的历史。",
+        "details": "比绍文化导览记录了原帝国广场更名为民族英雄广场的历史。",
+        "geography": {
+          "authority_id": "supplement:auth:gw-public:praca-herois-nacionais",
+          "countries": [
+            "GW"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 378151929（版本 3）的内部代表点。取广场中央绿地的具名轮廓，未取外围道路。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Bissau cultural guide identifies the former Praça do Império with today’s National Heroes Square.",
+            "id": "auth:gw-public:praca-herois-nacionais:source-1",
+            "license": null,
+            "publisher": "Agenda Cultural da Cidade de Bissau · Corubal and Instituto Camões",
+            "revision": "July–September 2016, PDF page 18. Original SHA-256 b2f3cdc167cbf1944b5b9ac0c44974bd720ebad68a012ba9179e65bec06013f4.",
+            "title": "Agenda Cultural de Bissau · Roteiro das praças · Praça dos Heróis Nacionais",
+            "uri": "https://www.instituto-camoes.pt/images/lingua_cultura/agenda_bissau.pdf#page=18"
+          }
+        },
+        "id": "auth:gw-public:praca-herois-nacionais",
+        "location_precision": null,
+        "names": [
+          "比绍民族英雄广场",
+          "Praça dos Heróis Nacionais",
+          "Praça do Império"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -15.5843231,
+          11.8632374
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Bissau cultural guide identifies the former Praça do Império with today’s National Heroes Square.",
+            "id": "auth:gw-public:praca-herois-nacionais:source-1",
+            "license": null,
+            "publisher": "Agenda Cultural da Cidade de Bissau · Corubal and Instituto Camões",
+            "revision": "July–September 2016, PDF page 18. Original SHA-256 b2f3cdc167cbf1944b5b9ac0c44974bd720ebad68a012ba9179e65bec06013f4.",
+            "title": "Agenda Cultural de Bissau · Roteiro das praças · Praça dos Heróis Nacionais",
+            "uri": "https://www.instituto-camoes.pt/images/lingua_cultura/agenda_bissau.pdf#page=18"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Praça dos Heróis Nacionais.",
+            "id": "auth:gw-public:praca-herois-nacionais:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 378151929 v3, 2024-05-31. Original SHA-256 6e70c7b4867127a6d74b54705f1b9c87ebc0bac33a730a0d06151f4c2f39fc38.",
+            "title": "Praça dos Heróis Nacionais · OpenStreetMap way 378151929 v3",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/378151929/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:gw-public:praca-herois-nacionais:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 378151929 v3. Original SHA-256 f6e7c6d27eb4cf312d4719422b2421bfa59c5773356d1cb8b2242665acf924b4.",
+            "title": "Praça dos Heróis Nacionais · OpenStreetMap way 378151929 v3 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/378151929/full.json"
+          }
+        ],
+        "source_uri": "https://www.instituto-camoes.pt/images/lingua_cultura/agenda_bissau.pdf#page=18",
+        "title": "National Heroes Square, Bissau",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gw-camoes.pdf",
+          "sha256": "b2f3cdc167cbf1944b5b9ac0c44974bd720ebad68a012ba9179e65bec06013f4",
+          "uri": "https://www.instituto-camoes.pt/images/lingua_cultura/agenda_bissau.pdf#page=18"
+        },
+        {
+          "filename": "gw-praca-v3.json",
+          "sha256": "6e70c7b4867127a6d74b54705f1b9c87ebc0bac33a730a0d06151f4c2f39fc38",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/378151929/3.json"
+        },
+        {
+          "filename": "gw-praca-full.json",
+          "sha256": "f6e7c6d27eb4cf312d4719422b2421bfa59c5773356d1cb8b2242665acf924b4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/378151929/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 1288347449（版本 1）的内部代表点。采用同名公共绿地轮廓。",
+        "point": [
+          -15.5878642,
+          11.8625046
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1288347449/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实旧名和中等教育用途。比对原件哈希、邻近地点及 OSM way 1288347449 v1 的名称和几何，复算闭合面内部代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 1288347449（版本 1）的内部代表点。采用同名公共绿地轮廓。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Agenda Cultural da Cidade de Bissau · Corubal and Instituto Camões",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The square once called Largo Os Lusíadas has historical ties to Bissau’s secondary schools.",
+        "description_zh": "蒂蒂娜·西拉广场原名奥斯卢济亚达斯广场，它的发展与比绍当地中等教育的历史有关。",
+        "details": "蒂蒂娜·西拉广场原名奥斯卢济亚达斯广场，它的发展与比绍当地中等教育的历史有关。",
+        "geography": {
+          "authority_id": "supplement:auth:gw-public:praca-titina-sila",
+          "countries": [
+            "GW"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 1288347449（版本 1）的内部代表点。采用同名公共绿地轮廓。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The square once called Largo Os Lusíadas has historical ties to Bissau’s secondary schools.",
+            "id": "auth:gw-public:praca-titina-sila:source-1",
+            "license": null,
+            "publisher": "Agenda Cultural da Cidade de Bissau · Corubal and Instituto Camões",
+            "revision": "July–September 2016, PDF page 20. Original SHA-256 b2f3cdc167cbf1944b5b9ac0c44974bd720ebad68a012ba9179e65bec06013f4.",
+            "title": "Agenda Cultural de Bissau · Roteiro das praças · Praça Titina Silá",
+            "uri": "https://www.instituto-camoes.pt/images/lingua_cultura/agenda_bissau.pdf#page=20"
+          }
+        },
+        "id": "auth:gw-public:praca-titina-sila",
+        "location_precision": null,
+        "names": [
+          "比绍蒂蒂娜·西拉广场",
+          "Praça Titina Silá",
+          "Largo Os Lusíadas"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -15.5878642,
+          11.8625046
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The square once called Largo Os Lusíadas has historical ties to Bissau’s secondary schools.",
+            "id": "auth:gw-public:praca-titina-sila:source-1",
+            "license": null,
+            "publisher": "Agenda Cultural da Cidade de Bissau · Corubal and Instituto Camões",
+            "revision": "July–September 2016, PDF page 20. Original SHA-256 b2f3cdc167cbf1944b5b9ac0c44974bd720ebad68a012ba9179e65bec06013f4.",
+            "title": "Agenda Cultural de Bissau · Roteiro das praças · Praça Titina Silá",
+            "uri": "https://www.instituto-camoes.pt/images/lingua_cultura/agenda_bissau.pdf#page=20"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Praça Titina Silá.",
+            "id": "auth:gw-public:praca-titina-sila:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1288347449 v1, 2024-05-31. Original SHA-256 18594bac3d9afc19768c2875ac08f021f8deebce9b279cd4936d77b86954234b.",
+            "title": "Praça Titina Silá · OpenStreetMap way 1288347449 v1",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1288347449/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:gw-public:praca-titina-sila:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 1288347449 v1. Original SHA-256 2a6e5efb10de21c19580b142528e6ebbba68547df905d0028b6f85c7a13ddcfa.",
+            "title": "Praça Titina Silá · OpenStreetMap way 1288347449 v1 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1288347449/full.json"
+          }
+        ],
+        "source_uri": "https://www.instituto-camoes.pt/images/lingua_cultura/agenda_bissau.pdf#page=20",
+        "title": "Titina Silá Square, Bissau",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gw-camoes.pdf",
+          "sha256": "b2f3cdc167cbf1944b5b9ac0c44974bd720ebad68a012ba9179e65bec06013f4",
+          "uri": "https://www.instituto-camoes.pt/images/lingua_cultura/agenda_bissau.pdf#page=20"
+        },
+        {
+          "filename": "gw-titina-v1.json",
+          "sha256": "18594bac3d9afc19768c2875ac08f021f8deebce9b279cd4936d77b86954234b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1288347449/1.json"
+        },
+        {
+          "filename": "gw-titina-full.json",
+          "sha256": "2a6e5efb10de21c19580b142528e6ebbba68547df905d0028b6f85c7a13ddcfa",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1288347449/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 1127815440（版本 1）的内部代表点。取广场整体，区别于既录的电影院和档案馆建筑。",
+        "point": [
+          6.736471,
+          0.3402156
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1127815440/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实广场及周边两座公共建筑。比对原件哈希、邻近地点及 OSM way 1127815440 v1 的名称和几何，复算闭合面内部代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 1127815440（版本 1）的内部代表点。取广场整体，区别于既录的电影院和档案馆建筑。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Teresa Madeira da Silva · ISCTE",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A study of São Tomé’s modernist architecture places the former Império cinema and historic archive building on this square.",
+        "description_zh": "圣多美城市建筑研究记载，旧帝国电影院和历史档案馆建筑都坐落在自由英雄广场上。",
+        "details": "圣多美城市建筑研究记载，旧帝国电影院和历史档案馆建筑都坐落在自由英雄广场上。",
+        "geography": {
+          "authority_id": "supplement:auth:st-public:heroes-liberty-square",
+          "countries": [
+            "ST"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 1127815440（版本 1）的内部代表点。取广场整体，区别于既录的电影院和档案馆建筑。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "A study of São Tomé’s modernist architecture places the former Império cinema and historic archive building on this square.",
+            "id": "auth:st-public:heroes-liberty-square:source-1",
+            "license": null,
+            "publisher": "Teresa Madeira da Silva · ISCTE",
+            "revision": "September 2008, PDF page 5. Original SHA-256 2ce237996c197c7cbaa8c261c8cd3a810d63daac00e9663cc60ce67e03af6ff1.",
+            "title": "São Tomé · Cidade · Praça dos Heróis da Liberdade",
+            "uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/a8fe4e5b-1a8a-492e-8dfc-ba84b691c8d7/content#page=5"
+          }
+        },
+        "id": "auth:st-public:heroes-liberty-square",
+        "location_precision": null,
+        "names": [
+          "圣多美自由英雄广场",
+          "Praça dos Heróis da Liberdade"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          6.736471,
+          0.3402156
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "A study of São Tomé’s modernist architecture places the former Império cinema and historic archive building on this square.",
+            "id": "auth:st-public:heroes-liberty-square:source-1",
+            "license": null,
+            "publisher": "Teresa Madeira da Silva · ISCTE",
+            "revision": "September 2008, PDF page 5. Original SHA-256 2ce237996c197c7cbaa8c261c8cd3a810d63daac00e9663cc60ce67e03af6ff1.",
+            "title": "São Tomé · Cidade · Praça dos Heróis da Liberdade",
+            "uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/a8fe4e5b-1a8a-492e-8dfc-ba84b691c8d7/content#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Praça dos Heróis da Liberdade.",
+            "id": "auth:st-public:heroes-liberty-square:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1127815440 v1, 2023-01-06. Original SHA-256 7a075d50a40e6d3a872d5c3f2e56186dc92e2aac17516434d5f9ca16e967c06c.",
+            "title": "Praça dos Heróis da Liberdade · OpenStreetMap way 1127815440 v1",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1127815440/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:st-public:heroes-liberty-square:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 1127815440 v1. Original SHA-256 78afad3cb88e70a4250a7106d5f3d8fe64ac43552ea1bd5b52bfa4921ed4aae6.",
+            "title": "Praça dos Heróis da Liberdade · OpenStreetMap way 1127815440 v1 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1127815440/full.json"
+          }
+        ],
+        "source_uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/a8fe4e5b-1a8a-492e-8dfc-ba84b691c8d7/content#page=5",
+        "title": "Heroes of Liberty Square, São Tomé",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "st-iscte1.pdf",
+          "sha256": "2ce237996c197c7cbaa8c261c8cd3a810d63daac00e9663cc60ce67e03af6ff1",
+          "uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/a8fe4e5b-1a8a-492e-8dfc-ba84b691c8d7/content#page=5"
+        },
+        {
+          "filename": "st-hero-v1.json",
+          "sha256": "7a075d50a40e6d3a872d5c3f2e56186dc92e2aac17516434d5f9ca16e967c06c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1127815440/1.json"
+        },
+        {
+          "filename": "st-hero-full.json",
+          "sha256": "78afad3cb88e70a4250a7106d5f3d8fe64ac43552ea1bd5b52bfa4921ed4aae6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1127815440/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 198310275（版本 8）的内部代表点。取现有建筑范围，未将历史塔楼另行定位。",
+        "point": [
+          6.7332497,
+          0.3390474
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/198310275/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实广场一带的旧塔与宫殿。比对原件哈希、邻近地点及 OSM way 198310275 v8 的名称和几何，复算闭合面内部代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 198310275（版本 8）的内部代表点。取现有建筑范围，未将历史塔楼另行定位。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Teresa Madeira da Silva · ISCTE",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The palace and its gardens occupy the former site of the captain’s tower on Praça do Povo.",
+        "description_zh": "人民广场附近的总统府及庭园坐落在旧长官塔楼所在的地段。",
+        "details": "人民广场附近的总统府及庭园坐落在旧长官塔楼所在的地段。",
+        "geography": {
+          "authority_id": "supplement:auth:st-public:historic-palace",
+          "countries": [
+            "ST"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 198310275（版本 8）的内部代表点。取现有建筑范围，未将历史塔楼另行定位。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The palace and its gardens occupy the former site of the captain’s tower on Praça do Povo.",
+            "id": "auth:st-public:historic-palace:source-1",
+            "license": null,
+            "publisher": "Teresa Madeira da Silva · ISCTE",
+            "revision": "September 2008, PDF page 4. Original SHA-256 2ce237996c197c7cbaa8c261c8cd3a810d63daac00e9663cc60ce67e03af6ff1.",
+            "title": "São Tomé · Cidade · Palácio presidencial",
+            "uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/a8fe4e5b-1a8a-492e-8dfc-ba84b691c8d7/content#page=4"
+          }
+        },
+        "id": "auth:st-public:historic-palace",
+        "location_precision": null,
+        "names": [
+          "圣多美总统府历史建筑",
+          "Presidential Palace",
+          "Palácio Presidencial"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          6.7332497,
+          0.3390474
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The palace and its gardens occupy the former site of the captain’s tower on Praça do Povo.",
+            "id": "auth:st-public:historic-palace:source-1",
+            "license": null,
+            "publisher": "Teresa Madeira da Silva · ISCTE",
+            "revision": "September 2008, PDF page 4. Original SHA-256 2ce237996c197c7cbaa8c261c8cd3a810d63daac00e9663cc60ce67e03af6ff1.",
+            "title": "São Tomé · Cidade · Palácio presidencial",
+            "uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/a8fe4e5b-1a8a-492e-8dfc-ba84b691c8d7/content#page=4"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Presidential Palace.",
+            "id": "auth:st-public:historic-palace:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 198310275 v8, 2026-06-08. Original SHA-256 004a285bbb6052cdceeea50b97481e17326ee717201e46ba713198d0a34809b8.",
+            "title": "Presidential Palace · OpenStreetMap way 198310275 v8",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/198310275/8.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:st-public:historic-palace:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 198310275 v8. Original SHA-256 0f7a0cb0f55b3ab08ea8100251f66ffbe7c4b455254770c6d262fcde11661fb8.",
+            "title": "Presidential Palace · OpenStreetMap way 198310275 v8 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/198310275/full.json"
+          }
+        ],
+        "source_uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/a8fe4e5b-1a8a-492e-8dfc-ba84b691c8d7/content#page=4",
+        "title": "Historic Presidential Palace, São Tomé",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "st-iscte1.pdf",
+          "sha256": "2ce237996c197c7cbaa8c261c8cd3a810d63daac00e9663cc60ce67e03af6ff1",
+          "uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/a8fe4e5b-1a8a-492e-8dfc-ba84b691c8d7/content#page=4"
+        },
+        {
+          "filename": "st-pre-v8.json",
+          "sha256": "004a285bbb6052cdceeea50b97481e17326ee717201e46ba713198d0a34809b8",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/198310275/8.json"
+        },
+        {
+          "filename": "st-pre-full.json",
+          "sha256": "0f7a0cb0f55b3ab08ea8100251f66ffbe7c4b455254770c6d262fcde11661fb8",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/198310275/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 5414618598（版本 3）的代表位置。取国际银行建筑所在地，与邻近中央银行及广场本身区分。",
+        "point": [
+          6.7302054,
+          0.3397278
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/5414618598/3.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立回读葡语档案指定页，核实银行单体及开间节奏，区别附近同名广场。比对原件哈希、邻近地点及 OSM node 5414618598 v3 的名称和几何，核对具名节点经纬顺序。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 5414618598（版本 3）的代表位置。取国际银行建筑所在地，与邻近中央银行及广场本身区分。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Teresa Madeira da Silva · ISCTE",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The architectural survey highlights the repeated balconies and openings of the bank building on Independence Square.",
+        "description_zh": "建筑调查将独立广场上的这座银行列为现代主义建筑，特别记录了立面上成排的阳台和门窗。",
+        "details": "建筑调查将独立广场上的这座银行列为现代主义建筑，特别记录了立面上成排的阳台和门窗。",
+        "geography": {
+          "authority_id": "supplement:auth:st-public:international-bank",
+          "countries": [
+            "ST"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 5414618598（版本 3）的代表位置。取国际银行建筑所在地，与邻近中央银行及广场本身区分。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The architectural survey highlights the repeated balconies and openings of the bank building on Independence Square.",
+            "id": "auth:st-public:international-bank:source-1",
+            "license": null,
+            "publisher": "Teresa Madeira da Silva · ISCTE",
+            "revision": "September 2008, PDF page 5. Original SHA-256 2ce237996c197c7cbaa8c261c8cd3a810d63daac00e9663cc60ce67e03af6ff1.",
+            "title": "São Tomé · Cidade · Banco Internacional de São Tomé e Príncipe",
+            "uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/a8fe4e5b-1a8a-492e-8dfc-ba84b691c8d7/content#page=5"
+          }
+        },
+        "id": "auth:st-public:international-bank",
+        "location_precision": null,
+        "names": [
+          "圣多美国际银行历史建筑",
+          "Banco Internacional de São Tomé e Príncipe"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          6.7302054,
+          0.3397278
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The architectural survey highlights the repeated balconies and openings of the bank building on Independence Square.",
+            "id": "auth:st-public:international-bank:source-1",
+            "license": null,
+            "publisher": "Teresa Madeira da Silva · ISCTE",
+            "revision": "September 2008, PDF page 5. Original SHA-256 2ce237996c197c7cbaa8c261c8cd3a810d63daac00e9663cc60ce67e03af6ff1.",
+            "title": "São Tomé · Cidade · Banco Internacional de São Tomé e Príncipe",
+            "uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/a8fe4e5b-1a8a-492e-8dfc-ba84b691c8d7/content#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named node for Banco Internacional de São Tomé e Príncipe.",
+            "id": "auth:st-public:international-bank:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 5414618598 v3, 2025-04-05. Original SHA-256 44e457f302347aa5ca2a7582cffbb0672922698b7c555b6eb80f8cbc20ed085b.",
+            "title": "Banco Internacional de São Tomé e Príncipe · OpenStreetMap node 5414618598 v3",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/5414618598/3.json"
+          }
+        ],
+        "source_uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/a8fe4e5b-1a8a-492e-8dfc-ba84b691c8d7/content#page=5",
+        "title": "Historic International Bank Building, São Tomé",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "st-iscte1.pdf",
+          "sha256": "2ce237996c197c7cbaa8c261c8cd3a810d63daac00e9663cc60ce67e03af6ff1",
+          "uri": "https://repositorio.iscte-iul.pt/server/api/core/bitstreams/a8fe4e5b-1a8a-492e-8dfc-ba84b691c8d7/content#page=5"
+        },
+        {
+          "filename": "st-bank-v3.json",
+          "sha256": "44e457f302347aa5ca2a7582cffbb0672922698b7c555b6eb80f8cbc20ed085b",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/5414618598/3.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "比绍、圣多美和明德卢的城市建筑与历史广场"
+}

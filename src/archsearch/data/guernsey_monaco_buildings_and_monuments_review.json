@@ -1,0 +1,1588 @@
+{
+  "base_count": 11546,
+  "base_ids_sha256": "9bba87c7ef53e23d37c0f96878c410963d9d1cff46194a945662209a1a734a14",
+  "base_sites_sha256": "79a8a6d0e12cb65ec648271c85ca884fe4f17333f2bcf0bece3c3792d42215e6",
+  "cohort_version": "guernsey-monaco-buildings-and-monuments-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 25206522（版本 8）内的代表点。",
+        "point": [
+          -2.540196,
+          49.4589166
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/25206522/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "依据 VisitGuernsey 原件复核坎迪花园曾为私人庄园一部分以及园林修复和港口景观。按 OpenStreetMap 具名闭合轮廓 25206522 版本 8 复算并验证多边形内部质心，核对名称、文件校验值及邻近基线记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 25206522（版本 8）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "VisitGuernsey",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "These restored Victorian gardens overlooking the harbour of St Peter Port were once part of a private estate.",
+        "description_zh": "这处俯瞰圣彼得港的维多利亚时期园林原属私人庄园，后经修复。",
+        "details": "这处俯瞰圣彼得港的维多利亚时期园林原属私人庄园，后经修复。",
+        "geography": {
+          "authority_id": "supplement:auth:gg-public:candie-gardens",
+          "countries": [
+            "GG"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 25206522（版本 8）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "These restored Victorian gardens overlooking the harbour of St Peter Port were once part of a private estate.",
+            "id": "auth:gg-public:candie-gardens:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 364bb285533cbc8be6c59ee3c26b08e3d269c922c20d1fee422725a386ada37d.",
+            "title": "Candie Gardens | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/candie-gardens/"
+          }
+        },
+        "id": "auth:gg-public:candie-gardens",
+        "location_precision": null,
+        "names": [
+          "圣彼得港坎迪花园",
+          "Candie Gardens"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.540196,
+          49.4589166
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "These restored Victorian gardens overlooking the harbour of St Peter Port were once part of a private estate.",
+            "id": "auth:gg-public:candie-gardens:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 364bb285533cbc8be6c59ee3c26b08e3d269c922c20d1fee422725a386ada37d.",
+            "title": "Candie Gardens | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/candie-gardens/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Candie Gardens, way 25206522.",
+            "id": "auth:gg-public:candie-gardens:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-08-09T18:22:05Z Original SHA-256 ca8e40d799ec080f2f25efc876b58825e94b8b6834c2f76ea881f46a80ba29bd.",
+            "title": "OpenStreetMap way 25206522 v8 · Candie Gardens",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/25206522/8.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Candie Gardens, way and nodes.",
+            "id": "auth:gg-public:candie-gardens:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 8. Original SHA-256 f563f8942ca611f12ce5b689d028fe9f165074cda4775220ad220903985d7549.",
+            "title": "OpenStreetMap way 25206522 v8 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/25206522/full.json"
+          }
+        ],
+        "source_uri": "https://www.visitguernsey.com/experiences/activities/candie-gardens/",
+        "title": "Candie Gardens, St Peter Port",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "herit16-GG2.html",
+          "sha256": "364bb285533cbc8be6c59ee3c26b08e3d269c922c20d1fee422725a386ada37d",
+          "uri": "https://www.visitguernsey.com/experiences/activities/candie-gardens/"
+        },
+        {
+          "filename": "osm-w25206522-v8.json",
+          "sha256": "ca8e40d799ec080f2f25efc876b58825e94b8b6834c2f76ea881f46a80ba29bd",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/25206522/8.json"
+        },
+        {
+          "filename": "osm-w25206522-geom.json",
+          "sha256": "f563f8942ca611f12ce5b689d028fe9f165074cda4775220ad220903985d7549",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/25206522/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 367618596（版本 2）内的代表点。",
+        "point": [
+          -2.5053887,
+          49.5059588
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/367618596/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "依据 VisitGuernsey 原件复核多伊尔堡1805年落成及命名缘由。按 OpenStreetMap 具名闭合轮廓 367618596 版本 2 复算并验证多边形内部质心，核对名称、文件校验值及邻近基线记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 367618596（版本 2）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "VisitGuernsey",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The fort completed in 1805 was named after Sir John Doyle, the island’s lieutenant governor.",
+        "description_zh": "这座堡垒于1805年建成，以时任根西岛副总督约翰·多伊尔爵士的姓名命名。",
+        "details": "这座堡垒于1805年建成，以时任根西岛副总督约翰·多伊尔爵士的姓名命名。",
+        "geography": {
+          "authority_id": "supplement:auth:gg-public:doyle-guernsey",
+          "countries": [
+            "GG"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 367618596（版本 2）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The fort completed in 1805 was named after Sir John Doyle, the island’s lieutenant governor.",
+            "id": "auth:gg-public:doyle-guernsey:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 80bae25336425c46fbb50b4fa62c13f1b7d9acdebc6f8ce9f48a60cf510dfd5c.",
+            "title": "Fort Doyle | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/fort-doyle/"
+          }
+        },
+        "id": "auth:gg-public:doyle-guernsey",
+        "location_precision": null,
+        "names": [
+          "根西岛多伊尔堡",
+          "Fort Doyle"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.5053887,
+          49.5059588
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The fort completed in 1805 was named after Sir John Doyle, the island’s lieutenant governor.",
+            "id": "auth:gg-public:doyle-guernsey:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 80bae25336425c46fbb50b4fa62c13f1b7d9acdebc6f8ce9f48a60cf510dfd5c.",
+            "title": "Fort Doyle | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/fort-doyle/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fort Doyle, way 367618596.",
+            "id": "auth:gg-public:doyle-guernsey:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2022-05-20T19:12:58Z Original SHA-256 e7355967d1cb463df8b9b6879d06ea3c7a2a989fa6ef4d41f976914376a2cbfe.",
+            "title": "OpenStreetMap way 367618596 v2 · Fort Doyle",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/367618596/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fort Doyle, way and nodes.",
+            "id": "auth:gg-public:doyle-guernsey:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 2. Original SHA-256 a7c854e3b3338e43ebb3f3b6c58ea9964d55678e5b14b58d007e8d0e263259fd.",
+            "title": "OpenStreetMap way 367618596 v2 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/367618596/full.json"
+          }
+        ],
+        "source_uri": "https://www.visitguernsey.com/experiences/activities/fort-doyle/",
+        "title": "Fort Doyle, Guernsey",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "herit16-GG3.html",
+          "sha256": "80bae25336425c46fbb50b4fa62c13f1b7d9acdebc6f8ce9f48a60cf510dfd5c",
+          "uri": "https://www.visitguernsey.com/experiences/activities/fort-doyle/"
+        },
+        {
+          "filename": "osm-w367618596-v2.json",
+          "sha256": "e7355967d1cb463df8b9b6879d06ea3c7a2a989fa6ef4d41f976914376a2cbfe",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/367618596/2.json"
+        },
+        {
+          "filename": "osm-w367618596-geom.json",
+          "sha256": "a7c854e3b3338e43ebb3f3b6c58ea9964d55678e5b14b58d007e8d0e263259fd",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/367618596/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 274572618（版本 2）的位置。",
+        "point": [
+          -2.5186425,
+          49.5088257
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/274572618/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "依据 VisitGuernsey 原件复核勒马尚堡建成时间和1680年左右的前身。按 OpenStreetMap 具名节点 274572618 版本 2 核对坐标，核对名称、文件校验值及邻近基线记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 274572618（版本 2）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "VisitGuernsey",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The fort completed in 1805 occupies a site that had an earlier fortification around 1680.",
+        "description_zh": "现存堡垒建于1805年。当地历史资料指出，约1680年这一地点已有更早的防御建筑。",
+        "details": "现存堡垒建于1805年。当地历史资料指出，约1680年这一地点已有更早的防御建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:gg-public:fort-le-marchant",
+          "countries": [
+            "GG"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 274572618（版本 2）的位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The fort completed in 1805 occupies a site that had an earlier fortification around 1680.",
+            "id": "auth:gg-public:fort-le-marchant:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 64b3ad9e3aca098815da451fc5f3f9bdd238445c762715dd4d30a80fc8ea761d.",
+            "title": "Fort Le Marchant | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/fort-le-marchant/"
+          }
+        },
+        "id": "auth:gg-public:fort-le-marchant",
+        "location_precision": null,
+        "names": [
+          "根西岛勒马尚堡",
+          "Fort Le Marchant"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.5186425,
+          49.5088257
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The fort completed in 1805 occupies a site that had an earlier fortification around 1680.",
+            "id": "auth:gg-public:fort-le-marchant:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 64b3ad9e3aca098815da451fc5f3f9bdd238445c762715dd4d30a80fc8ea761d.",
+            "title": "Fort Le Marchant | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/fort-le-marchant/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fort Le Marchant, node 274572618.",
+            "id": "auth:gg-public:fort-le-marchant:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2015-08-26T13:29:54Z Original SHA-256 0323f560495a61c08e3d936ff50a4e7886e04dc7aa9f186b7b81533f7d33ea1e.",
+            "title": "OpenStreetMap node 274572618 v2 · Fort Le Marchant",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/274572618/2.json"
+          }
+        ],
+        "source_uri": "https://www.visitguernsey.com/experiences/activities/fort-le-marchant/",
+        "title": "Fort Le Marchant, Guernsey",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "herit16-GG4.html",
+          "sha256": "64b3ad9e3aca098815da451fc5f3f9bdd238445c762715dd4d30a80fc8ea761d",
+          "uri": "https://www.visitguernsey.com/experiences/activities/fort-le-marchant/"
+        },
+        {
+          "filename": "osm-n274572618-v2.json",
+          "sha256": "0323f560495a61c08e3d936ff50a4e7886e04dc7aa9f186b7b81533f7d33ea1e",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/274572618/2.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 1062185522（版本 1）内的代表点。",
+        "point": [
+          -2.6712817,
+          49.4370873
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1062185522/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "依据 VisitGuernsey 原件复核佩泽里堡早期记录及十八世纪扩建内容。按 OpenStreetMap 具名闭合轮廓 1062185522 版本 1 复算并验证多边形内部质心，核对名称、文件校验值及邻近基线记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 1062185522（版本 1）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "VisitGuernsey",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The history of fortification at Pezeries extends back to at least 1680, with further building activity in the eighteenth century.",
+        "description_zh": "佩泽里堡的历史至少可以追溯到1680年，十八世纪又有扩建。",
+        "details": "佩泽里堡的历史至少可以追溯到1680年，十八世纪又有扩建。",
+        "geography": {
+          "authority_id": "supplement:auth:gg-public:fort-pezeries",
+          "countries": [
+            "GG"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 1062185522（版本 1）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The history of fortification at Pezeries extends back to at least 1680, with further building activity in the eighteenth century.",
+            "id": "auth:gg-public:fort-pezeries:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 4eab359003750af8be0d47dcab059e3511c73397335c221675ca84e470a05cf1.",
+            "title": "Fort Pezeries | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/fort-pezeries/"
+          }
+        },
+        "id": "auth:gg-public:fort-pezeries",
+        "location_precision": null,
+        "names": [
+          "根西岛佩泽里堡",
+          "Fort Pezeries"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.6712817,
+          49.4370873
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The history of fortification at Pezeries extends back to at least 1680, with further building activity in the eighteenth century.",
+            "id": "auth:gg-public:fort-pezeries:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 4eab359003750af8be0d47dcab059e3511c73397335c221675ca84e470a05cf1.",
+            "title": "Fort Pezeries | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/fort-pezeries/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fort Pezeries, way 1062185522.",
+            "id": "auth:gg-public:fort-pezeries:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2022-05-20T20:00:11Z Original SHA-256 656c5a95dfc1c3a6b7efb7c148777df2bd857ab530527078806e1fd77ac2eb74.",
+            "title": "OpenStreetMap way 1062185522 v1 · Fort Pezeries",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1062185522/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Fort Pezeries, way and nodes.",
+            "id": "auth:gg-public:fort-pezeries:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 1. Original SHA-256 98d5370a6b380910e7c8e171e79d50b79817a6f565880340f15e49443618ab95.",
+            "title": "OpenStreetMap way 1062185522 v1 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1062185522/full.json"
+          }
+        ],
+        "source_uri": "https://www.visitguernsey.com/experiences/activities/fort-pezeries/",
+        "title": "Fort Pezeries, Guernsey",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "herit16-GG5.html",
+          "sha256": "4eab359003750af8be0d47dcab059e3511c73397335c221675ca84e470a05cf1",
+          "uri": "https://www.visitguernsey.com/experiences/activities/fort-pezeries/"
+        },
+        {
+          "filename": "osm-w1062185522-v1.json",
+          "sha256": "656c5a95dfc1c3a6b7efb7c148777df2bd857ab530527078806e1fd77ac2eb74",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1062185522/1.json"
+        },
+        {
+          "filename": "osm-w1062185522-geom.json",
+          "sha256": "98d5370a6b380910e7c8e171e79d50b79817a6f565880340f15e49443618ab95",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1062185522/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 539887164（版本 3）内的代表点。",
+        "point": [
+          -2.5930543,
+          49.4295223
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/539887164/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "依据 VisitGuernsey 原件复核岛上机场附近的博物馆和居民生活史展览。按 OpenStreetMap 具名闭合轮廓 539887164 版本 3 复算并验证多边形内部质心，核对名称、文件校验值及邻近基线记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 539887164（版本 3）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "VisitGuernsey",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Near Guernsey Airport, the museum documents civilian life on the island during the German occupation.",
+        "description_zh": "根西岛机场附近的博物馆保存并展出与德占时期当地社会生活有关的史料。",
+        "details": "根西岛机场附近的博物馆保存并展出与德占时期当地社会生活有关的史料。",
+        "geography": {
+          "authority_id": "supplement:auth:gg-public:occupation-museum",
+          "countries": [
+            "GG"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 539887164（版本 3）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Near Guernsey Airport, the museum documents civilian life on the island during the German occupation.",
+            "id": "auth:gg-public:occupation-museum:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 41aa494a2aba82c90b91890f07be2d0fde59d731c9aa6dbcc5a5470e8494afc4.",
+            "title": "German Occupation Museum | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/german-occupation-museum/"
+          }
+        },
+        "id": "auth:gg-public:occupation-museum",
+        "location_precision": null,
+        "names": [
+          "根西岛德占史博物馆",
+          "German Occupation Museum World War II"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.5930543,
+          49.4295223
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Near Guernsey Airport, the museum documents civilian life on the island during the German occupation.",
+            "id": "auth:gg-public:occupation-museum:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 41aa494a2aba82c90b91890f07be2d0fde59d731c9aa6dbcc5a5470e8494afc4.",
+            "title": "German Occupation Museum | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/german-occupation-museum/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "German Occupation Museum World War II, way 539887164.",
+            "id": "auth:gg-public:occupation-museum:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-04-16T09:17:19Z Original SHA-256 294d101387037353b73b955680b5320ffeb43f75d78276867f75d4d75b36a351.",
+            "title": "OpenStreetMap way 539887164 v3 · German Occupation Museum World War II",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/539887164/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "German Occupation Museum World War II, way and nodes.",
+            "id": "auth:gg-public:occupation-museum:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 3. Original SHA-256 495e4b2ae161ec0a73a1d97b495aafc7c44945c1add4d571211e4d86160a951e.",
+            "title": "OpenStreetMap way 539887164 v3 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/539887164/full.json"
+          }
+        ],
+        "source_uri": "https://www.visitguernsey.com/experiences/activities/german-occupation-museum/",
+        "title": "German Occupation Museum, Guernsey",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "herit16-GG10.html",
+          "sha256": "41aa494a2aba82c90b91890f07be2d0fde59d731c9aa6dbcc5a5470e8494afc4",
+          "uri": "https://www.visitguernsey.com/experiences/activities/german-occupation-museum/"
+        },
+        {
+          "filename": "osm-w539887164-v3.json",
+          "sha256": "294d101387037353b73b955680b5320ffeb43f75d78276867f75d4d75b36a351",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/539887164/3.json"
+        },
+        {
+          "filename": "osm-w539887164-geom.json",
+          "sha256": "495e4b2ae161ec0a73a1d97b495aafc7c44945c1add4d571211e4d86160a951e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/539887164/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 274395839（版本 2）的位置。",
+        "point": [
+          -2.6713097,
+          49.4326747
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/274395839/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "依据 VisitGuernsey 原件复核普兰蒙五层观察塔的位置与二十世纪四十年代的历史。按 OpenStreetMap 具名节点 274395839 版本 2 核对坐标，核对名称、文件校验值及邻近基线记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 274395839（版本 2）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "VisitGuernsey",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This five-storey tower on the Guernsey coast survives from the wartime occupation in the 1940s.",
+        "description_zh": "位于根西岛海岸的五层建筑，是二十世纪四十年代德占时期留存的观察塔。",
+        "details": "位于根西岛海岸的五层建筑，是二十世纪四十年代德占时期留存的观察塔。",
+        "geography": {
+          "authority_id": "supplement:auth:gg-public:pleinmont-observation-tower",
+          "countries": [
+            "GG"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 274395839（版本 2）的位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This five-storey tower on the Guernsey coast survives from the wartime occupation in the 1940s.",
+            "id": "auth:gg-public:pleinmont-observation-tower:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 941ccf1695be38aff90237c08741413ecc1c0fdacc7aff98468d747c2cb3ade0.",
+            "title": "Pleinmont Observation Tower | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/pleinmont-observation-tower/"
+          }
+        },
+        "id": "auth:gg-public:pleinmont-observation-tower",
+        "location_precision": null,
+        "names": [
+          "普兰蒙观察塔",
+          "Pleinmont Tower"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.6713097,
+          49.4326747
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This five-storey tower on the Guernsey coast survives from the wartime occupation in the 1940s.",
+            "id": "auth:gg-public:pleinmont-observation-tower:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 941ccf1695be38aff90237c08741413ecc1c0fdacc7aff98468d747c2cb3ade0.",
+            "title": "Pleinmont Observation Tower | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/pleinmont-observation-tower/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Pleinmont Tower, node 274395839.",
+            "id": "auth:gg-public:pleinmont-observation-tower:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2014-03-29T12:36:15Z Original SHA-256 c6cb2886981e8178c5605a81013b86d0020ef287f4f1fa3d90a80ccc3310f7df.",
+            "title": "OpenStreetMap node 274395839 v2 · Pleinmont Tower",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/274395839/2.json"
+          }
+        ],
+        "source_uri": "https://www.visitguernsey.com/experiences/activities/pleinmont-observation-tower/",
+        "title": "Pleinmont Observation Tower",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "herit16-GG11.html",
+          "sha256": "941ccf1695be38aff90237c08741413ecc1c0fdacc7aff98468d747c2cb3ade0",
+          "uri": "https://www.visitguernsey.com/experiences/activities/pleinmont-observation-tower/"
+        },
+        {
+          "filename": "osm-n274395839-v2.json",
+          "sha256": "c6cb2886981e8178c5605a81013b86d0020ef287f4f1fa3d90a80ccc3310f7df",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/274395839/2.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 420020696（版本 4）内的代表点。",
+        "point": [
+          -2.5428157,
+          49.4582133
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/420020696/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "依据 VisitGuernsey 原件复核维多利亚塔的1848年建造记录与1846年到访缘由。按 OpenStreetMap 具名闭合轮廓 420020696 版本 4 复算并验证多边形内部质心，核对名称、文件校验值及邻近基线记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 420020696（版本 4）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "VisitGuernsey",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The 1848 tower commemorates the 1846 visit of Queen Victoria and Prince Albert to the island.",
+        "description_zh": "圣彼得港这座塔建于1848年，用以纪念维多利亚女王与阿尔伯特亲王于1846年到访根西岛。",
+        "details": "圣彼得港这座塔建于1848年，用以纪念维多利亚女王与阿尔伯特亲王于1846年到访根西岛。",
+        "geography": {
+          "authority_id": "supplement:auth:gg-public:st-peter-port-victoria",
+          "countries": [
+            "GG"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 420020696（版本 4）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The 1848 tower commemorates the 1846 visit of Queen Victoria and Prince Albert to the island.",
+            "id": "auth:gg-public:st-peter-port-victoria:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 08d3c96f26cfd97055bf0a21d4754ab9ce68a56aae24be1149a99a54b44179e0.",
+            "title": "Victoria Tower | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/victoria-tower/"
+          }
+        },
+        "id": "auth:gg-public:st-peter-port-victoria",
+        "location_precision": null,
+        "names": [
+          "圣彼得港维多利亚纪念塔",
+          "Victoria Commemorative Tower"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.5428157,
+          49.4582133
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The 1848 tower commemorates the 1846 visit of Queen Victoria and Prince Albert to the island.",
+            "id": "auth:gg-public:st-peter-port-victoria:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 08d3c96f26cfd97055bf0a21d4754ab9ce68a56aae24be1149a99a54b44179e0.",
+            "title": "Victoria Tower | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/victoria-tower/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Victoria Commemorative  Tower, way 420020696.",
+            "id": "auth:gg-public:st-peter-port-victoria:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2022-09-28T08:34:05Z Original SHA-256 649da6fab735c5467175ad33c8e981b8f05a02d969f0c0c6f015aee14c6e05ad.",
+            "title": "OpenStreetMap way 420020696 v4 · Victoria Commemorative  Tower",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/420020696/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Victoria Commemorative  Tower, way and nodes.",
+            "id": "auth:gg-public:st-peter-port-victoria:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 4. Original SHA-256 0d7249ea841b78e0589e13c3ac90f68c5dd19ebaa50cb3613b8c3ad91f04e0fb.",
+            "title": "OpenStreetMap way 420020696 v4 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/420020696/full.json"
+          }
+        ],
+        "source_uri": "https://www.visitguernsey.com/experiences/activities/victoria-tower/",
+        "title": "Victoria Tower, St Peter Port",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "herit16-GG0.html",
+          "sha256": "08d3c96f26cfd97055bf0a21d4754ab9ce68a56aae24be1149a99a54b44179e0",
+          "uri": "https://www.visitguernsey.com/experiences/activities/victoria-tower/"
+        },
+        {
+          "filename": "osm-w420020696-v4.json",
+          "sha256": "649da6fab735c5467175ad33c8e981b8f05a02d969f0c0c6f015aee14c6e05ad",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/420020696/4.json"
+        },
+        {
+          "filename": "osm-w420020696-geom.json",
+          "sha256": "0d7249ea841b78e0589e13c3ac90f68c5dd19ebaa50cb3613b8c3ad91f04e0fb",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/420020696/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 41862022（版本 2）内的代表点。",
+        "point": [
+          -2.6726852,
+          49.435989
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/41862022/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "依据 VisitGuernsey 原件复核普兰蒙石桌、石圈及巡礼歇脚点和民间故事。按 OpenStreetMap 具名闭合轮廓 41862022 版本 2 复算并验证多边形内部质心，核对名称、文件校验值及邻近基线记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 41862022（版本 2）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "VisitGuernsey",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This stone table and ring on the Pleinmont headland are associated with a stopping place on a traditional procession route.",
+        "description_zh": "普兰蒙岬的石桌与石圈位于传统巡行路线的歇脚点，因当地民间故事也被称为仙人环。",
+        "details": "普兰蒙岬的石桌与石圈位于传统巡行路线的歇脚点，因当地民间故事也被称为仙人环。",
+        "geography": {
+          "authority_id": "supplement:auth:gg-public:table-des-pions",
+          "countries": [
+            "GG"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 41862022（版本 2）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This stone table and ring on the Pleinmont headland are associated with a stopping place on a traditional procession route.",
+            "id": "auth:gg-public:table-des-pions:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 333d13215d851d026890a79fb50bce8582f8573ea8016c2c1cc85d5c2fd9f801.",
+            "title": "Table des Pions - The Fairy ring | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/table-des-pions-the-fairy-ring/"
+          }
+        },
+        "id": "auth:gg-public:table-des-pions",
+        "location_precision": null,
+        "names": [
+          "普兰蒙石桌遗迹",
+          "La Table des Pions",
+          "Fairy Ring"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.6726852,
+          49.435989
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This stone table and ring on the Pleinmont headland are associated with a stopping place on a traditional procession route.",
+            "id": "auth:gg-public:table-des-pions:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 333d13215d851d026890a79fb50bce8582f8573ea8016c2c1cc85d5c2fd9f801.",
+            "title": "Table des Pions - The Fairy ring | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/table-des-pions-the-fairy-ring/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "La Table des Pions, way 41862022.",
+            "id": "auth:gg-public:table-des-pions:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2016-09-04T19:06:34Z Original SHA-256 f646fc1d2a217a7b5c6c5513ec9fd9fbb636e7a387ac4e5b066be0aab72f4772.",
+            "title": "OpenStreetMap way 41862022 v2 · La Table des Pions",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/41862022/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "La Table des Pions, way and nodes.",
+            "id": "auth:gg-public:table-des-pions:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 2. Original SHA-256 3e8266abe01166c81cb0e74e43f68fadeaf8430871cc0a76c0d44f162f5475d7.",
+            "title": "OpenStreetMap way 41862022 v2 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/41862022/full.json"
+          }
+        ],
+        "source_uri": "https://www.visitguernsey.com/experiences/activities/table-des-pions-the-fairy-ring/",
+        "title": "Table des Pions, Pleinmont",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "herit16-GG7.html",
+          "sha256": "333d13215d851d026890a79fb50bce8582f8573ea8016c2c1cc85d5c2fd9f801",
+          "uri": "https://www.visitguernsey.com/experiences/activities/table-des-pions-the-fairy-ring/"
+        },
+        {
+          "filename": "osm-w41862022-v2.json",
+          "sha256": "f646fc1d2a217a7b5c6c5513ec9fd9fbb636e7a387ac4e5b066be0aab72f4772",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/41862022/2.json"
+        },
+        {
+          "filename": "osm-w41862022-geom.json",
+          "sha256": "3e8266abe01166c81cb0e74e43f68fadeaf8430871cc0a76c0d44f162f5475d7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/41862022/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 440654796（版本 2）内的代表点。",
+        "point": [
+          -2.6426579,
+          49.4602367
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/440654796/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "依据 VisitGuernsey 原件复核勒特雷皮耶通道墓、佩雷尔湾和巫术审判资料。按 OpenStreetMap 具名闭合轮廓 440654796 版本 2 复算并验证多边形内部质心，核对名称、文件校验值及邻近基线记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 440654796（版本 2）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "VisitGuernsey",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This prehistoric passage grave overlooking Perelle Bay also appears in accounts of witch trials in the seventeenth century.",
+        "description_zh": "这处史前通道墓位于佩雷尔湾上方，十七世纪的巫术审判记录也曾提到此地。",
+        "details": "这处史前通道墓位于佩雷尔湾上方，十七世纪的巫术审判记录也曾提到此地。",
+        "geography": {
+          "authority_id": "supplement:auth:gg-public:trepied-dolmen",
+          "countries": [
+            "GG"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 440654796（版本 2）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This prehistoric passage grave overlooking Perelle Bay also appears in accounts of witch trials in the seventeenth century.",
+            "id": "auth:gg-public:trepied-dolmen:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 dc2f23179f7ade14b6ac6a5579d0a646ef3612c4ac94240f09a610bd9b107d5a.",
+            "title": "Le Trépied Megalithic Burial Chamber | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/le-trepied-megalithic-burial-chamber/"
+          }
+        },
+        "id": "auth:gg-public:trepied-dolmen",
+        "location_precision": null,
+        "names": [
+          "勒特雷皮耶巨石通道墓",
+          "Le Trépied Dolmen"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.6426579,
+          49.4602367
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This prehistoric passage grave overlooking Perelle Bay also appears in accounts of witch trials in the seventeenth century.",
+            "id": "auth:gg-public:trepied-dolmen:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 dc2f23179f7ade14b6ac6a5579d0a646ef3612c4ac94240f09a610bd9b107d5a.",
+            "title": "Le Trépied Megalithic Burial Chamber | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/le-trepied-megalithic-burial-chamber/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Le Trépied Dolmen, way 440654796.",
+            "id": "auth:gg-public:trepied-dolmen:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2022-08-14T01:11:32Z Original SHA-256 41118e9f9389c203d0c42e57e928bb2925aaa49d65074278ec2d072619fdfb3d.",
+            "title": "OpenStreetMap way 440654796 v2 · Le Trépied Dolmen",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/440654796/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Le Trépied Dolmen, way and nodes.",
+            "id": "auth:gg-public:trepied-dolmen:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 2. Original SHA-256 f5c28c688adb11da06b881306ddbea7accbfb644b9a397478ead0affbbc7a2b1.",
+            "title": "OpenStreetMap way 440654796 v2 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/440654796/full.json"
+          }
+        ],
+        "source_uri": "https://www.visitguernsey.com/experiences/activities/le-trepied-megalithic-burial-chamber/",
+        "title": "Le Trépied Passage Grave",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "herit16-GG8.html",
+          "sha256": "dc2f23179f7ade14b6ac6a5579d0a646ef3612c4ac94240f09a610bd9b107d5a",
+          "uri": "https://www.visitguernsey.com/experiences/activities/le-trepied-megalithic-burial-chamber/"
+        },
+        {
+          "filename": "osm-w440654796-v2.json",
+          "sha256": "41118e9f9389c203d0c42e57e928bb2925aaa49d65074278ec2d072619fdfb3d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/440654796/2.json"
+        },
+        {
+          "filename": "osm-w440654796-geom.json",
+          "sha256": "f5c28c688adb11da06b881306ddbea7accbfb644b9a397478ead0affbbc7a2b1",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/440654796/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 274571018（版本 3）的位置。",
+        "point": [
+          -2.5773476,
+          49.4424197
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/274571018/3.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "依据 VisitGuernsey 原件复核根西岛地下医院与占领时期的历史关联。按 OpenStreetMap 具名节点 274571018 版本 3 核对坐标，核对名称、文件校验值及邻近基线记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 274571018（版本 3）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "VisitGuernsey",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The underground hospital complex is a substantial surviving structure from the German occupation of the Channel Islands.",
+        "description_zh": "这座地下医院建筑群是海峡群岛德占时期留存的大型地下建筑。",
+        "details": "这座地下医院建筑群是海峡群岛德占时期留存的大型地下建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:gg-public:underground-hospital",
+          "countries": [
+            "GG"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 274571018（版本 3）的位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The underground hospital complex is a substantial surviving structure from the German occupation of the Channel Islands.",
+            "id": "auth:gg-public:underground-hospital:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 cd5cc392f0f891c5d6f5083ac71896e06ba0f1d85fc2c8350ab4e2cb47713fbb.",
+            "title": "German Underground Hospital | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/german-underground-hospital/"
+          }
+        },
+        "id": "auth:gg-public:underground-hospital",
+        "location_precision": null,
+        "names": [
+          "根西岛德占时期地下医院",
+          "German Military Underground Hospital"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.5773476,
+          49.4424197
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The underground hospital complex is a substantial surviving structure from the German occupation of the Channel Islands.",
+            "id": "auth:gg-public:underground-hospital:source-1",
+            "license": null,
+            "publisher": "VisitGuernsey",
+            "revision": "Public record. Original SHA-256 cd5cc392f0f891c5d6f5083ac71896e06ba0f1d85fc2c8350ab4e2cb47713fbb.",
+            "title": "German Underground Hospital | Visit Guernsey",
+            "uri": "https://www.visitguernsey.com/experiences/activities/german-underground-hospital/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "German Military Underground Hospital, node 274571018.",
+            "id": "auth:gg-public:underground-hospital:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2016-06-08T21:37:42Z Original SHA-256 baab7b4fb85911106f38dd70f76d7aaa5f2cfda6c96232e174049594c1a72051.",
+            "title": "OpenStreetMap node 274571018 v3 · German Military Underground Hospital",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/274571018/3.json"
+          }
+        ],
+        "source_uri": "https://www.visitguernsey.com/experiences/activities/german-underground-hospital/",
+        "title": "German Underground Hospital, Guernsey",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "herit16-GG9.html",
+          "sha256": "cd5cc392f0f891c5d6f5083ac71896e06ba0f1d85fc2c8350ab4e2cb47713fbb",
+          "uri": "https://www.visitguernsey.com/experiences/activities/german-underground-hospital/"
+        },
+        {
+          "filename": "osm-n274571018-v3.json",
+          "sha256": "baab7b4fb85911106f38dd70f76d7aaa5f2cfda6c96232e174049594c1a72051",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/274571018/3.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 5919288520（版本 9）的位置。",
+        "point": [
+          7.4175837,
+          43.7308722
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/5919288520/9.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "依据 Musée des Timbres et des Monnaies de Monaco 原件复核丰维耶馆舍1996年1月开放和邮币馆藏。按 OpenStreetMap 具名节点 5919288520 版本 9 核对坐标，核对名称、文件校验值及邻近基线记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 5919288520（版本 9）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Musée des Timbres et des Monnaies de Monaco",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This museum in Fontvieille opened in January 1996 to display the philatelic and numismatic collections.",
+        "description_zh": "位于丰维耶的这座博物馆于1996年1月向公众开放，展示摩纳哥邮票和钱币收藏。",
+        "details": "位于丰维耶的这座博物馆于1996年1月向公众开放，展示摩纳哥邮票和钱币收藏。",
+        "geography": {
+          "authority_id": "supplement:auth:mc-public:fontvieille-stamps",
+          "countries": [
+            "MC"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 5919288520（版本 9）的位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This museum in Fontvieille opened in January 1996 to display the philatelic and numismatic collections.",
+            "id": "auth:mc-public:fontvieille-stamps:source-1",
+            "license": null,
+            "publisher": "Musée des Timbres et des Monnaies de Monaco",
+            "revision": "Public record. Original SHA-256 8c9203c9716eb137bacf0e0ab50bfd8807904b06864ad109356275d3a7433ad8.",
+            "title": "Musée des Timbres et des Monnaies de Monaco",
+            "uri": "https://www.mtm-monaco.mc/index.php?information_id=8&route=information%2Finformation"
+          }
+        },
+        "id": "auth:mc-public:fontvieille-stamps",
+        "location_precision": null,
+        "names": [
+          "丰维耶邮票与钱币博物馆",
+          "Musée des Timbres et des Monnaies"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.4175837,
+          43.7308722
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This museum in Fontvieille opened in January 1996 to display the philatelic and numismatic collections.",
+            "id": "auth:mc-public:fontvieille-stamps:source-1",
+            "license": null,
+            "publisher": "Musée des Timbres et des Monnaies de Monaco",
+            "revision": "Public record. Original SHA-256 8c9203c9716eb137bacf0e0ab50bfd8807904b06864ad109356275d3a7433ad8.",
+            "title": "Musée des Timbres et des Monnaies de Monaco",
+            "uri": "https://www.mtm-monaco.mc/index.php?information_id=8&route=information%2Finformation"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Musée des Timbres et des Monnaies, node 5919288520.",
+            "id": "auth:mc-public:fontvieille-stamps:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-10-12T16:10:18Z Original SHA-256 9009be3a69a98061743c82b58a8756adb9798e6f2831a4b682c71f67f11d9640.",
+            "title": "OpenStreetMap node 5919288520 v9 · Musée des Timbres et des Monnaies",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/5919288520/9.json"
+          }
+        ],
+        "source_uri": "https://www.mtm-monaco.mc/index.php?information_id=8&route=information%2Finformation",
+        "title": "Museum of Stamps and Coins, Fontvieille",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "herit16-10.html",
+          "sha256": "8c9203c9716eb137bacf0e0ab50bfd8807904b06864ad109356275d3a7433ad8",
+          "uri": "https://www.mtm-monaco.mc/index.php?information_id=8&route=information%2Finformation"
+        },
+        {
+          "filename": "osm-n5919288520-v9.json",
+          "sha256": "9009be3a69a98061743c82b58a8756adb9798e6f2831a4b682c71f67f11d9640",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/5919288520/9.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 1681932253（版本 7）的位置。",
+        "point": [
+          7.413935,
+          43.7320036
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1681932253/7.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "依据 Musée d’Anthropologie préhistorique de Monaco 原件复核阿尔贝一世创立的史前人类学博物馆，与邻近植物园、洞穴分别核查。按 OpenStreetMap 具名节点 1681932253 版本 7 核对坐标，核对名称、文件校验值及邻近基线记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 1681932253（版本 7）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Musée d’Anthropologie préhistorique de Monaco",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The museum was founded by Prince Albert I to document the region’s prehistory.",
+        "description_zh": "摩纳哥史前人类学博物馆由阿尔贝一世亲王创立，馆舍位置与附近的史前洞穴分别标示。",
+        "details": "摩纳哥史前人类学博物馆由阿尔贝一世亲王创立，馆舍位置与附近的史前洞穴分别标示。",
+        "geography": {
+          "authority_id": "supplement:auth:mc-public:prehistory-museum",
+          "countries": [
+            "MC"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 1681932253（版本 7）的位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum was founded by Prince Albert I to document the region’s prehistory.",
+            "id": "auth:mc-public:prehistory-museum:source-1",
+            "license": null,
+            "publisher": "Musée d’Anthropologie préhistorique de Monaco",
+            "revision": "Public record. Original SHA-256 cb3ea901f4d9df3fcaf566613d1f03788ae3f921afdc3541d6432423202deb84.",
+            "title": "Musée d'Anthropologie préhistorique de Monaco",
+            "uri": "https://map-mc.org/"
+          }
+        },
+        "id": "auth:mc-public:prehistory-museum",
+        "location_precision": null,
+        "names": [
+          "摩纳哥史前人类学博物馆",
+          "Musée d’Anthropologie préhistorique de Monaco"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.413935,
+          43.7320036
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum was founded by Prince Albert I to document the region’s prehistory.",
+            "id": "auth:mc-public:prehistory-museum:source-1",
+            "license": null,
+            "publisher": "Musée d’Anthropologie préhistorique de Monaco",
+            "revision": "Public record. Original SHA-256 cb3ea901f4d9df3fcaf566613d1f03788ae3f921afdc3541d6432423202deb84.",
+            "title": "Musée d'Anthropologie préhistorique de Monaco",
+            "uri": "https://map-mc.org/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Musée d'Anthropologie Préhistorique, node 1681932253.",
+            "id": "auth:mc-public:prehistory-museum:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-10-12T16:10:18Z Original SHA-256 f7b864d7a049cbcaa1603cb9d4fc5e11a72b940c30f8adddd64b79db57a2de7a.",
+            "title": "OpenStreetMap node 1681932253 v7 · Musée d'Anthropologie Préhistorique",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1681932253/7.json"
+          }
+        ],
+        "source_uri": "https://map-mc.org/",
+        "title": "Museum of Prehistoric Anthropology, Monaco",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "herit16-19.html",
+          "sha256": "cb3ea901f4d9df3fcaf566613d1f03788ae3f921afdc3541d6432423202deb84",
+          "uri": "https://map-mc.org/"
+        },
+        {
+          "filename": "osm-n1681932253-v7.json",
+          "sha256": "f7b864d7a049cbcaa1603cb9d4fc5e11a72b940c30f8adddd64b79db57a2de7a",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1681932253/7.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 94452665（版本 6）内的代表点。",
+        "point": [
+          7.4291177,
+          43.7432817
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/94452665/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "依据 Saint Paul’s Anglican Church, Monaco 原件复核圣保罗堂1923年10月奠基记录，与附近圣夏尔堂区别。按 OpenStreetMap 具名闭合轮廓 94452665 版本 6 复算并验证多边形内部质心，核对名称、文件校验值及邻近基线记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 94452665（版本 6）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saint Paul’s Anglican Church, Monaco",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The parish centenary account dates the laying of the church’s foundation stone to October 1923.",
+        "description_zh": "堂区百年纪念资料记载，圣保罗教堂于1923年10月奠基。",
+        "details": "堂区百年纪念资料记载，圣保罗教堂于1923年10月奠基。",
+        "geography": {
+          "authority_id": "supplement:auth:mc-public:saint-pauls-anglican",
+          "countries": [
+            "MC"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 94452665（版本 6）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The parish centenary account dates the laying of the church’s foundation stone to October 1923.",
+            "id": "auth:mc-public:saint-pauls-anglican:source-1",
+            "license": null,
+            "publisher": "Saint Paul’s Anglican Church, Monaco",
+            "revision": "Public record. Original SHA-256 e507c369e0fee734c0b523f19031e2aa8c0c11c800541961cf3f693c2043f743.",
+            "title": "Centenary – St Paul's",
+            "uri": "https://stpaulsmonaco.com/centenary/"
+          }
+        },
+        "id": "auth:mc-public:saint-pauls-anglican",
+        "location_precision": null,
+        "names": [
+          "摩纳哥圣保罗圣公会教堂",
+          "Saint Paul's Anglican Church"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.4291177,
+          43.7432817
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The parish centenary account dates the laying of the church’s foundation stone to October 1923.",
+            "id": "auth:mc-public:saint-pauls-anglican:source-1",
+            "license": null,
+            "publisher": "Saint Paul’s Anglican Church, Monaco",
+            "revision": "Public record. Original SHA-256 e507c369e0fee734c0b523f19031e2aa8c0c11c800541961cf3f693c2043f743.",
+            "title": "Centenary – St Paul's",
+            "uri": "https://stpaulsmonaco.com/centenary/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Saint Paul's Anglican Church, way 94452665.",
+            "id": "auth:mc-public:saint-pauls-anglican:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2024-12-13T23:00:26Z Original SHA-256 b9118d0c35ad90374f956df0c22fc5f1e0845ad2fb88ceb4b571d34bcb8f0949.",
+            "title": "OpenStreetMap way 94452665 v6 · Saint Paul's Anglican Church",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/94452665/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Saint Paul's Anglican Church, way and nodes.",
+            "id": "auth:mc-public:saint-pauls-anglican:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 6. Original SHA-256 1ef78abab53575836c60e86488a7f96f28e1a0a806e69fbafd782c093b5b79cf.",
+            "title": "OpenStreetMap way 94452665 v6 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/94452665/full.json"
+          }
+        ],
+        "source_uri": "https://stpaulsmonaco.com/centenary/",
+        "title": "Saint Paul’s Anglican Church, Monaco",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "herit16-14.html",
+          "sha256": "e507c369e0fee734c0b523f19031e2aa8c0c11c800541961cf3f693c2043f743",
+          "uri": "https://stpaulsmonaco.com/centenary/"
+        },
+        {
+          "filename": "osm-w94452665-v6.json",
+          "sha256": "b9118d0c35ad90374f956df0c22fc5f1e0845ad2fb88ceb4b571d34bcb8f0949",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/94452665/6.json"
+        },
+        {
+          "filename": "osm-w94452665-geom.json",
+          "sha256": "1ef78abab53575836c60e86488a7f96f28e1a0a806e69fbafd782c093b5b79cf",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/94452665/full.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "根西岛及摩纳哥历史建筑、遗迹与馆舍"
+}

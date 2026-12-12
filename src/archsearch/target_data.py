@@ -3645,6 +3645,150 @@ CARIBBEAN_ISLAND_BUILDINGS_AND_MEMOIRS = NamedPlaceCohort(
     "32f16349381b8e8139af660fd47cb670f39a38e3f814fca695197c59fb3e0ce7",
 )
 
+NATIONAL_REGISTERS_JILIN_LIAONING_FUJIAN = NamedPlaceCohort(
+    "national-registers-jilin-liaoning-fujian-v1",
+    "global-v30",
+    "national_registers_jilin_liaoning_fujian",
+    "27003d940d7f5417607f15cf4c295294b34e110368f31a45e10e96ca0b5c8dd5",
+    "a93bca623fc1f3fb231bf5889d898d853a8cddcf9d6b1da3b332716f1495fc5b",
+)
+
+NATIONAL_REGISTERS_WESTERN_REGIONS = NamedPlaceCohort(
+    "national-registers-western-regions-v1",
+    "global-v30",
+    "national_registers_western_regions",
+    "c72425f5e15bbd2bd21b175be600e9411ed6839ab9c208351cd4442a77951dd9",
+    "6e5e7310374fda7cc055fb982c22456faecaad9ca4f0a302b5af2be1fae8c56a",
+)
+
+HEILONGJIANG_HERITAGE_PLAN = NamedPlaceCohort(
+    "heilongjiang-heritage-plan-v1",
+    "global-v30",
+    "heilongjiang_heritage_plan",
+    "5b7a044155979ec5c42cb90fc9e5dac850b4345b724b8145cc16c7f6b776e514",
+    "7e449bc1110bfb2aed0222ab1d842f56f1418a4ce0e636e035828d028ec778c8",
+)
+
+REGIONAL_HERITAGE_NINGXIA_HAINAN_GUIZHOU = NamedPlaceCohort(
+    "regional-heritage-ningxia-hainan-guizhou-v1",
+    "global-v30",
+    "regional_heritage_ningxia_hainan_guizhou",
+    "5c94da39f2414d8178fbf68cf0d4676d5f3b441cb4b3e17f29a8e2c39f7d4187",
+    "e6a017e8b1daf923baa1177e408179708e05cee4da085a6a8f0c2367f9b3fd07",
+)
+
+TRADITIONAL_VILLAGE_REGISTER_SOUTHWEST_AND_OTHER_PROVINCES = NamedPlaceCohort(
+    "traditional-village-register-southwest-and-other-provinces-v1",
+    "global-v30",
+    "traditional_village_register_southwest_and_other_provinces",
+    "294f919ee99f625ccdad92d3f3e7fdccb0808a585eaf1815fe9625cc72ffe8dc",
+    "19fed54192d37f557c7b48c0ee8fcae3f1377da373893ccb063bc780ddce04ee",
+)
+
+TRADITIONAL_VILLAGE_REGISTER_GUANGXI_JIANGXI = NamedPlaceCohort(
+    "traditional-village-register-guangxi-jiangxi-v1",
+    "global-v30",
+    "traditional_village_register_guangxi_jiangxi",
+    "069e9e2bf7f5648987f1f5b0f7e7e27a0755868296f885a839b646a2d879c91f",
+    "d30b8450e73c71155f447f6a6f7b7eb5ccb6cb66fd3810e637ed5bae852322f0",
+)
+
+TRADITIONAL_VILLAGE_REGISTER_JILIN_LIAONING_FUJIAN = NamedPlaceCohort(
+    "traditional-village-register-jilin-liaoning-fujian-v1",
+    "global-v30",
+    "traditional_village_register_jilin_liaoning_fujian",
+    "577bdd94dc5761c759cc1e70a9e86ac052895f2a170be4df37e92b1b8dcbe404",
+    "3797b04e31c5ff9afa830e33e87f24149391a48218897bab3884634b251ed87c",
+)
+
+TRADITIONAL_VILLAGE_REGISTER_WESTERN_REGIONS = NamedPlaceCohort(
+    "traditional-village-register-western-regions-v1",
+    "global-v30",
+    "traditional_village_register_western_regions",
+    "80aa1a3abafe295d2dedd83e594698e058ff30b91c3d57b99f0d384fcc1034e9",
+    "960690eee8f62b73d64afbe239953172f74c2944ec8b026f0c6aee4d9e3891f2",
+)
+
+BULGARIA_AND_CAUCASUS_ANCIENT_PLACES = NamedPlaceCohort(
+    "bulgaria-and-caucasus-ancient-places-v1",
+    "global-v30",
+    "bulgaria_and_caucasus_ancient_places",
+    "b9319adf161edbeae87c717a8dff94b2a69109a6663348722c3e338b945a0c50",
+    "30aadfcc19b6af7cac4fea92d0dacd327317247a21bd6f06613a5a47dfeb1054",
+)
+
+GUERNSEY_MONACO_BUILDINGS_AND_MONUMENTS = NamedPlaceCohort(
+    "guernsey-monaco-buildings-and-monuments-v1",
+    "global-v30",
+    "guernsey_monaco_buildings_and_monuments",
+    "22b7af31eeeb053bec8992cd727a5e15c48188a111bb084e7d4bf0bb9b4c9ce1",
+    "b4c1e3e6763234108f3ed2bfab5568f78565abaf4d8abbfbfeb8cc77cb07f361",
+)
+
+QATAR_HISTORIC_MOSQUES_AND_PALACE = NamedPlaceCohort(
+    "qatar-historic-mosques-and-palace-v1",
+    "global-v30",
+    "qatar_historic_mosques_and_palace",
+    "6a62062b681b1f9374fbb6328468726586026672ae55631955e964b393eb84eb",
+    "48bbfdeb8a280f72aacb7225f23218bbf24a1dbf913166f3b28183b662d56112",
+)
+
+GREAT_LAKES_CERAMIC_AND_SURVEY_SITES = NamedPlaceCohort(
+    "great-lakes-ceramic-and-survey-sites-v1",
+    "global-v30",
+    "great_lakes_ceramic_and_survey_sites",
+    "de6914cb2d2527a6973197a1923e3f07d3bfc6d9c78f0930bde0427420d10631",
+    "3cf48eca3abd2d0a5362011779c90fc04d835e5874d30e90bc4012e7511a45d6",
+)
+
+LUSOPHONE_AFRICAN_URBAN_HERITAGE = NamedPlaceCohort(
+    "lusophone-african-urban-heritage-v1",
+    "global-v30",
+    "lusophone_african_urban_heritage",
+    "6e7430f3bd3603e4e16c47e232dae4f9dc685201846e44db1737f84f2fc434be",
+    "6935042390a8d90955769e6667b48c7bdc6e6fbbf21486b9073a6e4e67d57d5f",
+)
+
+SOUTH_SUDAN_HISTORIC_MISSIONS = NamedPlaceCohort(
+    "south-sudan-historic-missions-v1",
+    "global-v30",
+    "south_sudan_historic_missions",
+    "8b1a2e6c51b0a7969f407178360d9dbdbd9c36cfd8392eb3f000f3c644b79597",
+    "e9dd024a49adb1770db446667abb4052778d33fa82208a9327ee9920c9b1d93c",
+)
+
+WEST_AFRICAN_RIVER_AND_PLATEAU_SITES = NamedPlaceCohort(
+    "west-african-river-and-plateau-sites-v1",
+    "global-v30",
+    "west_african_river_and_plateau_sites",
+    "863f410c7098229af3c749893688e739be1f96e10c2da1ac8ee1ed2f80df24b8",
+    "07f379510af7679b9df67145885b5c8639b1906e7a708210056d1c1890145fcd",
+)
+
+CARIBBEAN_CIVIC_AND_RELIGIOUS_SITES = NamedPlaceCohort(
+    "caribbean-civic-and-religious-sites-v1",
+    "global-v30",
+    "caribbean_civic_and_religious_sites",
+    "ecbf22e006e17564cc814f5726cf96f922b910e386f0a655109fa07791859c4c",
+    "82d7c3d620de539a2b1c2583376a9ed0aa41d71091ff8a52814f597a312e5f6e",
+)
+
+NORFOLK_ISLAND_KINGSTON_HISTORIC_BUILDINGS = NamedPlaceCohort(
+    "norfolk-island-kingston-historic-buildings-v1",
+    "global-v30",
+    "norfolk_island_kingston_historic_buildings",
+    "cdaab9dbb64f7949654b64c08c43edd49bcb772fdb2ec1d992f26615af5db988",
+    "c9e88aab714d95d034c3598c01545f43d14114e5f6472247933c5e5e58f8e6a6",
+)
+
+SOUTHERN_ISLANDS_SCIENCE_AND_COMMUNITY_LANDMARKS = NamedPlaceCohort(
+    "southern-islands-science-and-community-landmarks-v1",
+    "global-v30",
+    "southern_islands_science_and_community_landmarks",
+    "4df225c3200c46e481ced792b78969ad9f2e00f7e538501ae73a8fd74e5f3d94",
+    "cf9f96472d12f9841e474cf1a4c554f05761704738332aa779476c07ca160c6b",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -4060,6 +4204,24 @@ POINT_COHORTS = (
     COCOS_REGISTERED_HOUSES_AND_GRAVES,
     PACIFIC_AND_INDIAN_OCEAN_HISTORICAL_PLACES,
     CARIBBEAN_ISLAND_BUILDINGS_AND_MEMOIRS,
+    NATIONAL_REGISTERS_JILIN_LIAONING_FUJIAN,
+    NATIONAL_REGISTERS_WESTERN_REGIONS,
+    HEILONGJIANG_HERITAGE_PLAN,
+    REGIONAL_HERITAGE_NINGXIA_HAINAN_GUIZHOU,
+    TRADITIONAL_VILLAGE_REGISTER_SOUTHWEST_AND_OTHER_PROVINCES,
+    TRADITIONAL_VILLAGE_REGISTER_GUANGXI_JIANGXI,
+    TRADITIONAL_VILLAGE_REGISTER_JILIN_LIAONING_FUJIAN,
+    TRADITIONAL_VILLAGE_REGISTER_WESTERN_REGIONS,
+    BULGARIA_AND_CAUCASUS_ANCIENT_PLACES,
+    GUERNSEY_MONACO_BUILDINGS_AND_MONUMENTS,
+    QATAR_HISTORIC_MOSQUES_AND_PALACE,
+    GREAT_LAKES_CERAMIC_AND_SURVEY_SITES,
+    LUSOPHONE_AFRICAN_URBAN_HERITAGE,
+    SOUTH_SUDAN_HISTORIC_MISSIONS,
+    WEST_AFRICAN_RIVER_AND_PLATEAU_SITES,
+    CARIBBEAN_CIVIC_AND_RELIGIOUS_SITES,
+    NORFOLK_ISLAND_KINGSTON_HISTORIC_BUILDINGS,
+    SOUTHERN_ISLANDS_SCIENCE_AND_COMMUNITY_LANDMARKS,
 )
 
 
