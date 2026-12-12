@@ -1,0 +1,2805 @@
+{
+  "base_count": 9203,
+  "base_ids_sha256": "bf2c5126e8bd1c77758118949fecaffde9bd2c6b2600c719b1bd5824f6216332",
+  "base_sites_sha256": "c86a0154f72e3bd04e276fd2387bc61bd9464a0e67080e53e79ac4618baad929",
+  "cohort_version": "faroese-churches-v1",
+  "corpus_version": "global-v29",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 229119005（版本 6）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -7.1514845,
+          62.053877
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/229119005/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 4 米。核对 OSM 的 Sandavágs kirkja 闭合轮廓，代表点位于其内部（way 229119005 v6）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 229119005（版本 6）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Sandavágur in the Faroe Islands. Work began during the First World War and the church opened in 1917.",
+        "description_zh": "法罗群岛桑达沃格教堂。教堂在第一次世界大战期间动工，1917 年启用。",
+        "details": "法罗群岛桑达沃格教堂。教堂在第一次世界大战期间动工，1917 年启用。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-229119005",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 229119005（版本 6）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Sandavágur · Sandavágur",
+            "id": "auth:fo-public:church-229119005:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Sandavágur. Original SHA-256 d0415c0d092f4ffe64d82c54cd9cb04f5e1461ffccb62a920231f9ba62b1f613.",
+            "title": "Church of Sandavágur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-sandavagur"
+          }
+        },
+        "id": "auth:fo-public:church-229119005",
+        "location_precision": null,
+        "names": [
+          "法罗群岛桑达沃格教堂",
+          "Sandavágs kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -7.1514845,
+          62.053877
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Sandavágur · Sandavágur",
+            "id": "auth:fo-public:church-229119005:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Sandavágur. Original SHA-256 d0415c0d092f4ffe64d82c54cd9cb04f5e1461ffccb62a920231f9ba62b1f613.",
+            "title": "Church of Sandavágur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-sandavagur"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Sandavágs kirkja (way 229119005).",
+            "id": "auth:fo-public:church-229119005:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2023-02-14. Original SHA-256 04c2d4f43d1df6924bda9af8201760a4cb74a5783eb0ad0c52c03d7e53c1fffc.",
+            "title": "OpenStreetMap way 229119005 v6 · Sandavágs kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/229119005/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Sandavágs kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-229119005:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 c39519ef3b1b9383d7dd5b8ac090349f80f1421d261fb23eba37f4c805962280.",
+            "title": "OpenStreetMap way 229119005 v6 · Sandavágs kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/229119005/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-sandavagur",
+        "title": "Church of Sandavágur, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-12.html",
+          "sha256": "d0415c0d092f4ffe64d82c54cd9cb04f5e1461ffccb62a920231f9ba62b1f613",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-sandavagur"
+        },
+        {
+          "filename": "fo-12-object.json",
+          "sha256": "04c2d4f43d1df6924bda9af8201760a4cb74a5783eb0ad0c52c03d7e53c1fffc",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/229119005/6.json"
+        },
+        {
+          "filename": "fo-12-full.json",
+          "sha256": "c39519ef3b1b9383d7dd5b8ac090349f80f1421d261fb23eba37f4c805962280",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/229119005/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 43436931（版本 7）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -7.3704453,
+          62.0863815
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/43436931/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 3 米。核对 OSM 的 Bíggjar kirkja 闭合轮廓，代表点位于其内部（way 43436931 v7）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 43436931（版本 7）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Bøur in the Faroe Islands. A cast iron altarpiece is among the furnishings of this church on Vágar.",
+        "description_zh": "法罗群岛伯乌尔教堂。这座位于沃格岛的教堂内保存有铸铁祭坛装饰。",
+        "details": "法罗群岛伯乌尔教堂。这座位于沃格岛的教堂内保存有铸铁祭坛装饰。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-43436931",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 43436931（版本 7）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Bøur · Bøur",
+            "id": "auth:fo-public:church-43436931:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Bøur. Original SHA-256 e3339efde9b7a3289d6309fb58ffe1ccba0924e121aa249f4329fa0156ceee52.",
+            "title": "Church of Bøur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-bour"
+          }
+        },
+        "id": "auth:fo-public:church-43436931",
+        "location_precision": null,
+        "names": [
+          "法罗群岛伯乌尔教堂",
+          "Bíggjar kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -7.3704453,
+          62.0863815
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Bøur · Bøur",
+            "id": "auth:fo-public:church-43436931:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Bøur. Original SHA-256 e3339efde9b7a3289d6309fb58ffe1ccba0924e121aa249f4329fa0156ceee52.",
+            "title": "Church of Bøur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-bour"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bíggjar kirkja (way 43436931).",
+            "id": "auth:fo-public:church-43436931:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2020-08-02. Original SHA-256 9a5fa682f556747fbf416678365311658082f370f0d00db029d9781eca061366.",
+            "title": "OpenStreetMap way 43436931 v7 · Bíggjar kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/43436931/7.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Bíggjar kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-43436931:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 f1ace552e7641fac38c6770e493423ecaa75aa40ad0858f6304b663b209fa82d.",
+            "title": "OpenStreetMap way 43436931 v7 · Bíggjar kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/43436931/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-bour",
+        "title": "Church of Bøur, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-15.html",
+          "sha256": "e3339efde9b7a3289d6309fb58ffe1ccba0924e121aa249f4329fa0156ceee52",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-bour"
+        },
+        {
+          "filename": "fo-15-object.json",
+          "sha256": "9a5fa682f556747fbf416678365311658082f370f0d00db029d9781eca061366",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/43436931/7.json"
+        },
+        {
+          "filename": "fo-15-full.json",
+          "sha256": "f1ace552e7641fac38c6770e493423ecaa75aa40ad0858f6304b663b209fa82d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/43436931/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 43868070（版本 5）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -7.3090825,
+          62.0729807
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/43868070/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 1 米。核对 OSM 的 Sørvágs kirkja 闭合轮廓，代表点位于其内部（way 43868070 v5）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 43868070（版本 5）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Sørvágur in the Faroe Islands. This traditional timber church has a turf roof.",
+        "description_zh": "法罗群岛瑟沃格教堂。这座传统木教堂覆有草皮屋顶。",
+        "details": "法罗群岛瑟沃格教堂。这座传统木教堂覆有草皮屋顶。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-43868070",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 43868070（版本 5）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Sørvágur · Sørvágur",
+            "id": "auth:fo-public:church-43868070:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Sørvágur. Original SHA-256 19d3ab754c8e38d7f3e8720f8cce8569f87e43089a2802408ef71e5c493c24ee.",
+            "title": "Church of Sørvágur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-sorvagur"
+          }
+        },
+        "id": "auth:fo-public:church-43868070",
+        "location_precision": null,
+        "names": [
+          "法罗群岛瑟沃格教堂",
+          "Sørvágs kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -7.3090825,
+          62.0729807
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Sørvágur · Sørvágur",
+            "id": "auth:fo-public:church-43868070:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Sørvágur. Original SHA-256 19d3ab754c8e38d7f3e8720f8cce8569f87e43089a2802408ef71e5c493c24ee.",
+            "title": "Church of Sørvágur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-sorvagur"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Sørvágs kirkja (way 43868070).",
+            "id": "auth:fo-public:church-43868070:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2025-06-01. Original SHA-256 5144fbee1f3ea13600f14fcc218b81b751f5c7cb8874faadfa1238e2ff0ed7d9.",
+            "title": "OpenStreetMap way 43868070 v5 · Sørvágs kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/43868070/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Sørvágs kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-43868070:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 deb96842b7748735d544a25576d55daf105d9bf10a2fbfd94ac0b3844571e92e.",
+            "title": "OpenStreetMap way 43868070 v5 · Sørvágs kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/43868070/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-sorvagur",
+        "title": "Church of Sørvágur, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-13.html",
+          "sha256": "19d3ab754c8e38d7f3e8720f8cce8569f87e43089a2802408ef71e5c493c24ee",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-sorvagur"
+        },
+        {
+          "filename": "fo-13-object.json",
+          "sha256": "5144fbee1f3ea13600f14fcc218b81b751f5c7cb8874faadfa1238e2ff0ed7d9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/43868070/5.json"
+        },
+        {
+          "filename": "fo-13-full.json",
+          "sha256": "deb96842b7748735d544a25576d55daf105d9bf10a2fbfd94ac0b3844571e92e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/43868070/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 43917412（版本 6）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -7.1943761,
+          62.0481637
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/43917412/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 4 米。核对 OSM 的 Miðvágs kirkja 闭合轮廓，代表点位于其内部（way 43917412 v6）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 43917412（版本 6）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Miðvágur in the Faroe Islands. The guide links this church to architectural traditions of western Norway.",
+        "description_zh": "法罗群岛米德沃格教堂。地方导览记述了这座教堂与挪威西部建筑传统的联系。",
+        "details": "法罗群岛米德沃格教堂。地方导览记述了这座教堂与挪威西部建筑传统的联系。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-43917412",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 43917412（版本 6）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Miðvágur · Miðvágur",
+            "id": "auth:fo-public:church-43917412:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Miðvágur. Original SHA-256 f5a359e2390b145b4fe747103d5026433c59413a69a51ecd5eca60e90b03f746.",
+            "title": "Church of Miðvágur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-midvagur"
+          }
+        },
+        "id": "auth:fo-public:church-43917412",
+        "location_precision": null,
+        "names": [
+          "法罗群岛米德沃格教堂",
+          "Miðvágs kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -7.1943761,
+          62.0481637
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Miðvágur · Miðvágur",
+            "id": "auth:fo-public:church-43917412:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Miðvágur. Original SHA-256 f5a359e2390b145b4fe747103d5026433c59413a69a51ecd5eca60e90b03f746.",
+            "title": "Church of Miðvágur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-midvagur"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Miðvágs kirkja (way 43917412).",
+            "id": "auth:fo-public:church-43917412:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2023-07-02. Original SHA-256 90cdc61edad70db4b971410e39824c67768b60316d5d0f15384be630739f8aa3.",
+            "title": "OpenStreetMap way 43917412 v6 · Miðvágs kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/43917412/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Miðvágs kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-43917412:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 345c65bb93c1ea47687ef92cdb3d60c944760f31145919dcc2b1a39c38ed54a6.",
+            "title": "OpenStreetMap way 43917412 v6 · Miðvágs kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/43917412/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-midvagur",
+        "title": "Church of Miðvágur, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-19.html",
+          "sha256": "f5a359e2390b145b4fe747103d5026433c59413a69a51ecd5eca60e90b03f746",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-midvagur"
+        },
+        {
+          "filename": "fo-19-object.json",
+          "sha256": "90cdc61edad70db4b971410e39824c67768b60316d5d0f15384be630739f8aa3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/43917412/6.json"
+        },
+        {
+          "filename": "fo-19-full.json",
+          "sha256": "345c65bb93c1ea47687ef92cdb3d60c944760f31145919dcc2b1a39c38ed54a6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/43917412/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 44022795（版本 4）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -7.0923453,
+          62.2758848
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/44022795/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 10 米。核对 OSM 的 Haldórsvíkar kirkja 闭合轮廓，代表点位于其内部（way 44022795 v4）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 44022795（版本 4）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Haldórsvík in the Faroe Islands. The octagonal design draws on the church at Frederiksberg.",
+        "description_zh": "法罗群岛哈尔多斯维克教堂。教堂的八角形设计参考了腓特烈斯贝的教堂。",
+        "details": "法罗群岛哈尔多斯维克教堂。教堂的八角形设计参考了腓特烈斯贝的教堂。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-44022795",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 44022795（版本 4）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Haldórsvík · Haldórsvík",
+            "id": "auth:fo-public:church-44022795:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Haldórsvík. Original SHA-256 b65212bdadc42ac11f3ab350270d4f198708d5cc1c997575854b46a2e38bf100.",
+            "title": "Church of Haldórsvík",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-haldorsvik"
+          }
+        },
+        "id": "auth:fo-public:church-44022795",
+        "location_precision": null,
+        "names": [
+          "法罗群岛哈尔多斯维克教堂",
+          "Haldórsvíkar kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -7.0923453,
+          62.2758848
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Haldórsvík · Haldórsvík",
+            "id": "auth:fo-public:church-44022795:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Haldórsvík. Original SHA-256 b65212bdadc42ac11f3ab350270d4f198708d5cc1c997575854b46a2e38bf100.",
+            "title": "Church of Haldórsvík",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-haldorsvik"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Haldórsvíkar kirkja (way 44022795).",
+            "id": "auth:fo-public:church-44022795:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2020-08-15. Original SHA-256 5a86b71fde558ac3c896570ce21fc7cf0780255351f144f75f9fead9c455accb.",
+            "title": "OpenStreetMap way 44022795 v4 · Haldórsvíkar kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44022795/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Haldórsvíkar kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-44022795:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 ee63a03e1d0faa0037542d8fceeb19d6b6248ba69e99ab8a62bfa678e683768c.",
+            "title": "OpenStreetMap way 44022795 v4 · Haldórsvíkar kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44022795/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-haldorsvik",
+        "title": "Church of Haldórsvík, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-28.html",
+          "sha256": "b65212bdadc42ac11f3ab350270d4f198708d5cc1c997575854b46a2e38bf100",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-haldorsvik"
+        },
+        {
+          "filename": "fo-28-object.json",
+          "sha256": "5a86b71fde558ac3c896570ce21fc7cf0780255351f144f75f9fead9c455accb",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44022795/4.json"
+        },
+        {
+          "filename": "fo-28-full.json",
+          "sha256": "ee63a03e1d0faa0037542d8fceeb19d6b6248ba69e99ab8a62bfa678e683768c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44022795/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 44024351（版本 5）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -7.1482318,
+          62.289267
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/44024351/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 10 米。核对 OSM 的 Tjørnuvíkar kirkja 闭合轮廓，代表点位于其内部（way 44024351 v5）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 44024351（版本 5）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Tjørnuvík in the Faroe Islands. The village church dates to 1936.",
+        "description_zh": "法罗群岛乔尔努维克教堂。村庄教堂建于 1936 年。",
+        "details": "法罗群岛乔尔努维克教堂。村庄教堂建于 1936 年。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-44024351",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 44024351（版本 5）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Tjørnuvík · Tjørnuvík",
+            "id": "auth:fo-public:church-44024351:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Tjørnuvík. Original SHA-256 4a702ffb48661699659443ffb733a2f02fd62be6f18a9b16a60df02c3cbdf56d.",
+            "title": "Church of Tjørnuvík",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-tjornuvik"
+          }
+        },
+        "id": "auth:fo-public:church-44024351",
+        "location_precision": null,
+        "names": [
+          "法罗群岛乔尔努维克教堂",
+          "Tjørnuvíkar kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -7.1482318,
+          62.289267
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Tjørnuvík · Tjørnuvík",
+            "id": "auth:fo-public:church-44024351:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Tjørnuvík. Original SHA-256 4a702ffb48661699659443ffb733a2f02fd62be6f18a9b16a60df02c3cbdf56d.",
+            "title": "Church of Tjørnuvík",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-tjornuvik"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Tjørnuvíkar kirkja (way 44024351).",
+            "id": "auth:fo-public:church-44024351:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2020-08-20. Original SHA-256 f3551205ca159019c2fca29f000de35c86673b790a0a00ea60d4f0d9224ef371.",
+            "title": "OpenStreetMap way 44024351 v5 · Tjørnuvíkar kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44024351/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Tjørnuvíkar kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-44024351:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 427bed3f4aeb8d16423bff807658d19f04d4720ebe8c848ed1954edf0631983e.",
+            "title": "OpenStreetMap way 44024351 v5 · Tjørnuvíkar kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44024351/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-tjornuvik",
+        "title": "Church of Tjørnuvík, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-29.html",
+          "sha256": "4a702ffb48661699659443ffb733a2f02fd62be6f18a9b16a60df02c3cbdf56d",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-tjornuvik"
+        },
+        {
+          "filename": "fo-29-object.json",
+          "sha256": "f3551205ca159019c2fca29f000de35c86673b790a0a00ea60d4f0d9224ef371",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44024351/5.json"
+        },
+        {
+          "filename": "fo-29-full.json",
+          "sha256": "427bed3f4aeb8d16423bff807658d19f04d4720ebe8c848ed1954edf0631983e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44024351/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 44365160（版本 4）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -6.9532063,
+          61.5977299
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/44365160/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 132 米。核对 OSM 的 Hvalbiar kirkja 闭合轮廓，代表点位于其内部（way 44365160 v4）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 44365160（版本 4）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Hvalba in the Faroe Islands. The church on Suðuroy was consecrated in 1935.",
+        "description_zh": "法罗群岛赫瓦尔巴教堂。这座位于苏沃罗伊岛的教堂于 1935 年祝圣。",
+        "details": "法罗群岛赫瓦尔巴教堂。这座位于苏沃罗伊岛的教堂于 1935 年祝圣。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-44365160",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 44365160（版本 4）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Hvalba · Hvalba",
+            "id": "auth:fo-public:church-44365160:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Hvalba. Original SHA-256 48f32c862dec5eebc56d02bc1fa1c5689b6757d547f3ab8906d6deba744e404c.",
+            "title": "Church of Hvalba",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-hvalba"
+          }
+        },
+        "id": "auth:fo-public:church-44365160",
+        "location_precision": null,
+        "names": [
+          "法罗群岛赫瓦尔巴教堂",
+          "Hvalbiar kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.9532063,
+          61.5977299
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Hvalba · Hvalba",
+            "id": "auth:fo-public:church-44365160:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Hvalba. Original SHA-256 48f32c862dec5eebc56d02bc1fa1c5689b6757d547f3ab8906d6deba744e404c.",
+            "title": "Church of Hvalba",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-hvalba"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Hvalbiar kirkja (way 44365160).",
+            "id": "auth:fo-public:church-44365160:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2021-02-03. Original SHA-256 09d3389e472724929af4fbdafb2ac58e17da5c10523a6863877aad18a0d9ca3b.",
+            "title": "OpenStreetMap way 44365160 v4 · Hvalbiar kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44365160/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Hvalbiar kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-44365160:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 ed71778793f04fc63270fc25568fbc0360a999e5200b836fded5cbe41457a827.",
+            "title": "OpenStreetMap way 44365160 v4 · Hvalbiar kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44365160/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-hvalba",
+        "title": "Church of Hvalba, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-21.html",
+          "sha256": "48f32c862dec5eebc56d02bc1fa1c5689b6757d547f3ab8906d6deba744e404c",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-hvalba"
+        },
+        {
+          "filename": "fo-21-object.json",
+          "sha256": "09d3389e472724929af4fbdafb2ac58e17da5c10523a6863877aad18a0d9ca3b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44365160/4.json"
+        },
+        {
+          "filename": "fo-21-full.json",
+          "sha256": "ed71778793f04fc63270fc25568fbc0360a999e5200b836fded5cbe41457a827",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44365160/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 44582410（版本 7）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -6.5435208,
+          62.359838
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/44582410/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 24 米。核对 OSM 的 Viðareiðis kirkja 闭合轮廓，代表点位于其内部（way 44582410 v7）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 44582410（版本 7）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Viðareiði in the Faroe Islands. A stone church on the coast in the northern islands, consecrated in 1892.",
+        "description_zh": "法罗群岛维达雷迪教堂。这座位于北部群岛海岸的石教堂于 1892 年祝圣。",
+        "details": "法罗群岛维达雷迪教堂。这座位于北部群岛海岸的石教堂于 1892 年祝圣。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-44582410",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 44582410（版本 7）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Viðareiði · Viðareiði",
+            "id": "auth:fo-public:church-44582410:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Viðareiði. Original SHA-256 919df47259ebcf06d60659e4578098548c84ae6bd788b7288f1e05b149682f25.",
+            "title": "Church of Viðareiði",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-vidareidi"
+          }
+        },
+        "id": "auth:fo-public:church-44582410",
+        "location_precision": null,
+        "names": [
+          "法罗群岛维达雷迪教堂",
+          "Viðareiðis kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.5435208,
+          62.359838
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Viðareiði · Viðareiði",
+            "id": "auth:fo-public:church-44582410:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Viðareiði. Original SHA-256 919df47259ebcf06d60659e4578098548c84ae6bd788b7288f1e05b149682f25.",
+            "title": "Church of Viðareiði",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-vidareidi"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Viðareiðis kirkja (way 44582410).",
+            "id": "auth:fo-public:church-44582410:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2026-05-10. Original SHA-256 8361bb4f0b37ddafe707dc75c157cccdf6507452017acf920a1007f10bd654db.",
+            "title": "OpenStreetMap way 44582410 v7 · Viðareiðis kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44582410/7.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Viðareiðis kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-44582410:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 ab0fd4523f84d521b2e4f868b3e33371d637c1ac15c262810148c69a4f1e5b69.",
+            "title": "OpenStreetMap way 44582410 v7 · Viðareiðis kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44582410/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-vidareidi",
+        "title": "Church of Viðareiði, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-5.html",
+          "sha256": "919df47259ebcf06d60659e4578098548c84ae6bd788b7288f1e05b149682f25",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-vidareidi"
+        },
+        {
+          "filename": "fo-5-object.json",
+          "sha256": "8361bb4f0b37ddafe707dc75c157cccdf6507452017acf920a1007f10bd654db",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44582410/7.json"
+        },
+        {
+          "filename": "fo-5-full.json",
+          "sha256": "ab0fd4523f84d521b2e4f868b3e33371d637c1ac15c262810148c69a4f1e5b69",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44582410/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 44651223（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -7.6438249,
+          62.1039961
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/44651223/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 2 米。核对 OSM 的 Mykinesar kirkja 闭合轮廓，代表点位于其内部（way 44651223 v2）。1879 年为风灾后重新启用。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 44651223（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Mykines in the Faroe Islands. The church on Mykines reopened after storm repairs in 1879.",
+        "description_zh": "法罗群岛米基内斯教堂。米基内斯岛的教堂曾在风暴中受损，修复后于 1879 年重新启用。",
+        "details": "法罗群岛米基内斯教堂。米基内斯岛的教堂曾在风暴中受损，修复后于 1879 年重新启用。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-44651223",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 44651223（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Mykines · Mykines",
+            "id": "auth:fo-public:church-44651223:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Mykines. Original SHA-256 42cdfbc1ba5da9358fd2e731f0ed2872a96caa05a29d90ed138603b2d15839db.",
+            "title": "Church of Mykines",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-mykines"
+          }
+        },
+        "id": "auth:fo-public:church-44651223",
+        "location_precision": null,
+        "names": [
+          "法罗群岛米基内斯教堂",
+          "Mykinesar kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -7.6438249,
+          62.1039961
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Mykines · Mykines",
+            "id": "auth:fo-public:church-44651223:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Mykines. Original SHA-256 42cdfbc1ba5da9358fd2e731f0ed2872a96caa05a29d90ed138603b2d15839db.",
+            "title": "Church of Mykines",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-mykines"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mykinesar kirkja (way 44651223).",
+            "id": "auth:fo-public:church-44651223:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2019-09-13. Original SHA-256 b4a8c2eefe609631e60ee05d5f8b82da12d817abdb846b7135e71e3705dd7d4f.",
+            "title": "OpenStreetMap way 44651223 v2 · Mykinesar kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44651223/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Mykinesar kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-44651223:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 69e3e19ce6ed4231db20641b011e15d929e025a34e21d6727b044e0847b702a4.",
+            "title": "OpenStreetMap way 44651223 v2 · Mykinesar kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44651223/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-mykines",
+        "title": "Church of Mykines, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-14.html",
+          "sha256": "42cdfbc1ba5da9358fd2e731f0ed2872a96caa05a29d90ed138603b2d15839db",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-mykines"
+        },
+        {
+          "filename": "fo-14-object.json",
+          "sha256": "b4a8c2eefe609631e60ee05d5f8b82da12d817abdb846b7135e71e3705dd7d4f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44651223/2.json"
+        },
+        {
+          "filename": "fo-14-full.json",
+          "sha256": "69e3e19ce6ed4231db20641b011e15d929e025a34e21d6727b044e0847b702a4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44651223/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 44700698（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -6.9664074,
+          62.2868152
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/44700698/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 10 米。核对 OSM 的 Funnings kirkja 闭合轮廓，代表点位于其内部（way 44700698 v3）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 44700698（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Funningur in the Faroe Islands. A river separates this wooden church from the village cemetery.",
+        "description_zh": "法罗群岛富宁厄教堂。村中河流将这座木教堂与墓园隔开。",
+        "details": "法罗群岛富宁厄教堂。村中河流将这座木教堂与墓园隔开。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-44700698",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 44700698（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Funningur · Funningur",
+            "id": "auth:fo-public:church-44700698:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Funningur. Original SHA-256 ad79639f7fa3042ff7eb275a95eda318d8b0fd294844662bd131f55b82cac5d0.",
+            "title": "Church of Funningur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-funningur"
+          }
+        },
+        "id": "auth:fo-public:church-44700698",
+        "location_precision": null,
+        "names": [
+          "法罗群岛富宁厄教堂",
+          "Funnings kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.9664074,
+          62.2868152
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Funningur · Funningur",
+            "id": "auth:fo-public:church-44700698:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Funningur. Original SHA-256 ad79639f7fa3042ff7eb275a95eda318d8b0fd294844662bd131f55b82cac5d0.",
+            "title": "Church of Funningur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-funningur"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Funnings kirkja (way 44700698).",
+            "id": "auth:fo-public:church-44700698:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2019-11-06. Original SHA-256 d3c5dc71bac577a00f01d701708ae95f8756518f599ad5fd3b43adbd01be2e74.",
+            "title": "OpenStreetMap way 44700698 v3 · Funnings kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44700698/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Funnings kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-44700698:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 d903965fee3bd2d9b830f348e5a4db32a5edb3948fa88f4cdcc62691becea415.",
+            "title": "OpenStreetMap way 44700698 v3 · Funnings kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44700698/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-funningur",
+        "title": "Church of Funningur, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-0.html",
+          "sha256": "ad79639f7fa3042ff7eb275a95eda318d8b0fd294844662bd131f55b82cac5d0",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-funningur"
+        },
+        {
+          "filename": "fo-0-object.json",
+          "sha256": "d3c5dc71bac577a00f01d701708ae95f8756518f599ad5fd3b43adbd01be2e74",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44700698/3.json"
+        },
+        {
+          "filename": "fo-0-full.json",
+          "sha256": "d903965fee3bd2d9b830f348e5a4db32a5edb3948fa88f4cdcc62691becea415",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44700698/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 44700818（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -6.9132621,
+          62.2823755
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/44700818/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 6 米。核对 OSM 的 Elduvíkar Kirkja 闭合轮廓，代表点位于其内部（way 44700818 v3）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 44700818（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Elduvík in the Faroe Islands. The village met at its school in 1947 to start planning a church.",
+        "description_zh": "法罗群岛埃尔杜维克教堂。村民在 1947 年齐聚学校，商议兴建教堂。",
+        "details": "法罗群岛埃尔杜维克教堂。村民在 1947 年齐聚学校，商议兴建教堂。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-44700818",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 44700818（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Elduvík · Elduvík",
+            "id": "auth:fo-public:church-44700818:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Elduvík. Original SHA-256 80ae2ff8662cac4cd182fd656c88d66ccd2a4b95474b3944424870e9ae8e5306.",
+            "title": "Church of Elduvík",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-elduvik0"
+          }
+        },
+        "id": "auth:fo-public:church-44700818",
+        "location_precision": null,
+        "names": [
+          "法罗群岛埃尔杜维克教堂",
+          "Elduvíkar Kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.9132621,
+          62.2823755
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Elduvík · Elduvík",
+            "id": "auth:fo-public:church-44700818:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Elduvík. Original SHA-256 80ae2ff8662cac4cd182fd656c88d66ccd2a4b95474b3944424870e9ae8e5306.",
+            "title": "Church of Elduvík",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-elduvik0"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Elduvíkar Kirkja (way 44700818).",
+            "id": "auth:fo-public:church-44700818:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2019-09-13. Original SHA-256 39797079c872534d5004c7e8e98d55e6dd8a45f0ea729b189b1bb9ab9ac60ae0.",
+            "title": "OpenStreetMap way 44700818 v3 · Elduvíkar Kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44700818/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Elduvíkar Kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-44700818:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 0e4f230882c388022c5713d7bbad4eb8e9b2f45325b67acf004cd236f015bc44.",
+            "title": "OpenStreetMap way 44700818 v3 · Elduvíkar Kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44700818/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-elduvik0",
+        "title": "Church of Elduvík, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-8.html",
+          "sha256": "80ae2ff8662cac4cd182fd656c88d66ccd2a4b95474b3944424870e9ae8e5306",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-elduvik0"
+        },
+        {
+          "filename": "fo-8-object.json",
+          "sha256": "39797079c872534d5004c7e8e98d55e6dd8a45f0ea729b189b1bb9ab9ac60ae0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44700818/3.json"
+        },
+        {
+          "filename": "fo-8-full.json",
+          "sha256": "0e4f230882c388022c5713d7bbad4eb8e9b2f45325b67acf004cd236f015bc44",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44700818/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 46617903（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -6.9015869,
+          62.1169994
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/46617903/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 8 米。核对 OSM 的 Kollafjarðar kirkja 闭合轮廓，代表点位于其内部（way 46617903 v2）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 46617903（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Kollafjørður in the Faroe Islands. The church stands in the old part of the village known as við Sjógv.",
+        "description_zh": "法罗群岛科拉峡湾教堂。这座教堂位于名为 við Sjógv 的村落老区。",
+        "details": "法罗群岛科拉峡湾教堂。这座教堂位于名为 við Sjógv 的村落老区。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-46617903",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 46617903（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Kollafjørður · Kollafjørður",
+            "id": "auth:fo-public:church-46617903:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Kollafjørður. Original SHA-256 fea752d9cffa6c48f83f2e687bd126cd7a93f95a514b84b8e253887a6ecc0ef5.",
+            "title": "Church of Kollafjørður",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-in-kollafjordur0"
+          }
+        },
+        "id": "auth:fo-public:church-46617903",
+        "location_precision": null,
+        "names": [
+          "法罗群岛科拉峡湾教堂",
+          "Kollafjarðar kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.9015869,
+          62.1169994
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Kollafjørður · Kollafjørður",
+            "id": "auth:fo-public:church-46617903:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Kollafjørður. Original SHA-256 fea752d9cffa6c48f83f2e687bd126cd7a93f95a514b84b8e253887a6ecc0ef5.",
+            "title": "Church of Kollafjørður",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-in-kollafjordur0"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kollafjarðar kirkja (way 46617903).",
+            "id": "auth:fo-public:church-46617903:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2019-09-11. Original SHA-256 56e560b12f0f26224c26e499fee310cba2b380f895917dfe33f4d3668661e2bf.",
+            "title": "OpenStreetMap way 46617903 v2 · Kollafjarðar kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/46617903/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Kollafjarðar kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-46617903:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 7a1adfbf5e6d5fa34c5925e21145f2ee4311ef9dbbb2d179bd51f60d9f6d8d11.",
+            "title": "OpenStreetMap way 46617903 v2 · Kollafjarðar kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/46617903/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/church-in-kollafjordur0",
+        "title": "Church of Kollafjørður, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-27.html",
+          "sha256": "fea752d9cffa6c48f83f2e687bd126cd7a93f95a514b84b8e253887a6ecc0ef5",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-in-kollafjordur0"
+        },
+        {
+          "filename": "fo-27-object.json",
+          "sha256": "56e560b12f0f26224c26e499fee310cba2b380f895917dfe33f4d3668661e2bf",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/46617903/2.json"
+        },
+        {
+          "filename": "fo-27-full.json",
+          "sha256": "7a1adfbf5e6d5fa34c5925e21145f2ee4311ef9dbbb2d179bd51f60d9f6d8d11",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/46617903/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 502781810（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -6.7131922,
+          61.4041025
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/502781810/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 46 米。核对 OSM 的 Sumbiar Kirkja 闭合轮廓，代表点位于其内部（way 502781810 v3）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 502781810（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Sumba in the Faroe Islands. The community inaugurated this village church in 1887.",
+        "description_zh": "法罗群岛松巴教堂。这座村庄教堂在 1887 年启用。",
+        "details": "法罗群岛松巴教堂。这座村庄教堂在 1887 年启用。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-502781810",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 502781810（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Sumba · Sumba",
+            "id": "auth:fo-public:church-502781810:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Sumba. Original SHA-256 aaad894d49d54ec363357bbcdaf2073cbdeca5d185d61b2c82906ba0e9876bd0.",
+            "title": "Church of Sumba",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-sumba"
+          }
+        },
+        "id": "auth:fo-public:church-502781810",
+        "location_precision": null,
+        "names": [
+          "法罗群岛松巴教堂",
+          "Sumbiar Kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.7131922,
+          61.4041025
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Sumba · Sumba",
+            "id": "auth:fo-public:church-502781810:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Sumba. Original SHA-256 aaad894d49d54ec363357bbcdaf2073cbdeca5d185d61b2c82906ba0e9876bd0.",
+            "title": "Church of Sumba",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-sumba"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Sumbiar Kirkja (way 502781810).",
+            "id": "auth:fo-public:church-502781810:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2020-10-11. Original SHA-256 cf9224bf72456b34b760b363cfef89a78a6cb5730fcd6cb02249a94652682c59.",
+            "title": "OpenStreetMap way 502781810 v3 · Sumbiar Kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/502781810/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Sumbiar Kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-502781810:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 af43b4550228c0b2bdd668f8311cafaebc244469f6004ec86620e7a249a52b0b.",
+            "title": "OpenStreetMap way 502781810 v3 · Sumbiar Kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/502781810/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-sumba",
+        "title": "Church of Sumba, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-24.html",
+          "sha256": "aaad894d49d54ec363357bbcdaf2073cbdeca5d185d61b2c82906ba0e9876bd0",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-sumba"
+        },
+        {
+          "filename": "fo-24-object.json",
+          "sha256": "cf9224bf72456b34b760b363cfef89a78a6cb5730fcd6cb02249a94652682c59",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/502781810/3.json"
+        },
+        {
+          "filename": "fo-24-full.json",
+          "sha256": "af43b4550228c0b2bdd668f8311cafaebc244469f6004ec86620e7a249a52b0b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/502781810/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 511472500（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -7.07453,
+          62.1174918
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/511472500/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 129 米。核对 OSM 的 Kvívíkar kirkja 闭合轮廓，代表点位于其内部（way 511472500 v2）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 511472500（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Kvívík in the Faroe Islands. The village church serves a parish that also includes Stykkið, Leynar and Skælingur.",
+        "description_zh": "法罗群岛克维维克教堂。该堂区还包括斯蒂基、莱纳和斯凯灵厄等村庄。",
+        "details": "法罗群岛克维维克教堂。该堂区还包括斯蒂基、莱纳和斯凯灵厄等村庄。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-511472500",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 511472500（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Kvívík · Kvívík",
+            "id": "auth:fo-public:church-511472500:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Kvívík. Original SHA-256 8ae28ac2864f4b73e573e209396b6c84635b0ddffdcca8a77aa6481b185b6a94.",
+            "title": "Church of Kvívík",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-in-kvivik"
+          }
+        },
+        "id": "auth:fo-public:church-511472500",
+        "location_precision": null,
+        "names": [
+          "法罗群岛克维维克教堂",
+          "Kvívíkar kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -7.07453,
+          62.1174918
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Kvívík · Kvívík",
+            "id": "auth:fo-public:church-511472500:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Kvívík. Original SHA-256 8ae28ac2864f4b73e573e209396b6c84635b0ddffdcca8a77aa6481b185b6a94.",
+            "title": "Church of Kvívík",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-in-kvivik"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kvívíkar kirkja (way 511472500).",
+            "id": "auth:fo-public:church-511472500:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2023-10-08. Original SHA-256 34d6ac54ea4c586aa47da8a10dcb71e7ef49f5e16cbd223015e600e579f17a8d.",
+            "title": "OpenStreetMap way 511472500 v2 · Kvívíkar kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/511472500/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Kvívíkar kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-511472500:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 6a8bb6f1f5c961174902339cdb8e69b20a09ab475b8e0d70ad22e475d1f0c954.",
+            "title": "OpenStreetMap way 511472500 v2 · Kvívíkar kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/511472500/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/church-in-kvivik",
+        "title": "Church of Kvívík, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-3.html",
+          "sha256": "8ae28ac2864f4b73e573e209396b6c84635b0ddffdcca8a77aa6481b185b6a94",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-in-kvivik"
+        },
+        {
+          "filename": "fo-3-object.json",
+          "sha256": "34d6ac54ea4c586aa47da8a10dcb71e7ef49f5e16cbd223015e600e579f17a8d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/511472500/2.json"
+        },
+        {
+          "filename": "fo-3-full.json",
+          "sha256": "6a8bb6f1f5c961174902339cdb8e69b20a09ab475b8e0d70ad22e475d1f0c954",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/511472500/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 51831968（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -6.8519045,
+          62.2769821
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/51831968/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 132 米。核对 OSM 的 Oyndarfjarðar kirkja 闭合轮廓，代表点位于其内部（way 51831968 v2）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 51831968（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Oyndarfjørður in the Faroe Islands. A wooden church on Eysturoy dating to 1838.",
+        "description_zh": "法罗群岛奥因达峡湾教堂。这座位于东岛的木教堂建于 1838 年。",
+        "details": "法罗群岛奥因达峡湾教堂。这座位于东岛的木教堂建于 1838 年。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-51831968",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 51831968（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Oyndarfjørður · Oyndarfjørður",
+            "id": "auth:fo-public:church-51831968:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Oyndarfjørður. Original SHA-256 59f1bb2004989e44fcae2c8214513785fae91b9924a47e0e79536fa8a21e9917.",
+            "title": "Church of Oyndarfjørður",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-oyndarfjordur"
+          }
+        },
+        "id": "auth:fo-public:church-51831968",
+        "location_precision": null,
+        "names": [
+          "法罗群岛奥因达峡湾教堂",
+          "Oyndarfjarðar kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.8519045,
+          62.2769821
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Oyndarfjørður · Oyndarfjørður",
+            "id": "auth:fo-public:church-51831968:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Oyndarfjørður. Original SHA-256 59f1bb2004989e44fcae2c8214513785fae91b9924a47e0e79536fa8a21e9917.",
+            "title": "Church of Oyndarfjørður",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-oyndarfjordur"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Oyndarfjarðar kirkja (way 51831968).",
+            "id": "auth:fo-public:church-51831968:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2021-01-13. Original SHA-256 71e1d75098480d11499cba6ff61e3f9289175096d12ac9f95ba3fac6bbe9f609.",
+            "title": "OpenStreetMap way 51831968 v2 · Oyndarfjarðar kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/51831968/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Oyndarfjarðar kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-51831968:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 e10481a62cc3640d3f03f412f2df10d10cda73c96f4d8e2b2cc7bb1733de7d30.",
+            "title": "OpenStreetMap way 51831968 v2 · Oyndarfjarðar kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/51831968/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-oyndarfjordur",
+        "title": "Church of Oyndarfjørður, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-6.html",
+          "sha256": "59f1bb2004989e44fcae2c8214513785fae91b9924a47e0e79536fa8a21e9917",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-oyndarfjordur"
+        },
+        {
+          "filename": "fo-6-object.json",
+          "sha256": "71e1d75098480d11499cba6ff61e3f9289175096d12ac9f95ba3fac6bbe9f609",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/51831968/2.json"
+        },
+        {
+          "filename": "fo-6-full.json",
+          "sha256": "e10481a62cc3640d3f03f412f2df10d10cda73c96f4d8e2b2cc7bb1733de7d30",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/51831968/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 551508254（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -6.6715283,
+          62.292878
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/551508254/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 12 米。核对 OSM 的 Kunoyar kirkja 闭合轮廓，代表点位于其内部（way 551508254 v3）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 551508254（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Kunoy in the Faroe Islands. The island community built the church that opened in 1867.",
+        "description_zh": "法罗群岛库诺伊教堂。岛上居民共同建起教堂，1867 年启用。",
+        "details": "法罗群岛库诺伊教堂。岛上居民共同建起教堂，1867 年启用。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-551508254",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 551508254（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Kunoy · Kunoy",
+            "id": "auth:fo-public:church-551508254:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Kunoy. Original SHA-256 aba8b8c9ae043bed951c24e615e6d8add9f04411c5f73ac6cb655ba7f6e08fe1.",
+            "title": "Church of Kunoy",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-kunoy"
+          }
+        },
+        "id": "auth:fo-public:church-551508254",
+        "location_precision": null,
+        "names": [
+          "法罗群岛库诺伊教堂",
+          "Kunoyar kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.6715283,
+          62.292878
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Kunoy · Kunoy",
+            "id": "auth:fo-public:church-551508254:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Kunoy. Original SHA-256 aba8b8c9ae043bed951c24e615e6d8add9f04411c5f73ac6cb655ba7f6e08fe1.",
+            "title": "Church of Kunoy",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-kunoy"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kunoyar kirkja (way 551508254).",
+            "id": "auth:fo-public:church-551508254:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2019-09-14. Original SHA-256 eb17c085e866bb9bba0e0a3f998120b1aa98ef3b87ec007989908a7f85b49936.",
+            "title": "OpenStreetMap way 551508254 v3 · Kunoyar kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/551508254/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Kunoyar kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-551508254:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 46389b4074d6833b1521c87717ad52a54d9f5956c240430b25c741254b7f0879.",
+            "title": "OpenStreetMap way 551508254 v3 · Kunoyar kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/551508254/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-kunoy",
+        "title": "Church of Kunoy, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-7.html",
+          "sha256": "aba8b8c9ae043bed951c24e615e6d8add9f04411c5f73ac6cb655ba7f6e08fe1",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-kunoy"
+        },
+        {
+          "filename": "fo-7-object.json",
+          "sha256": "eb17c085e866bb9bba0e0a3f998120b1aa98ef3b87ec007989908a7f85b49936",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/551508254/3.json"
+        },
+        {
+          "filename": "fo-7-full.json",
+          "sha256": "46389b4074d6833b1521c87717ad52a54d9f5956c240430b25c741254b7f0879",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/551508254/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 55546725（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -6.9294715,
+          61.6334122
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/55546725/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 25 米。核对 OSM 的 Sandvíkar kirkja 闭合轮廓，代表点位于其内部（way 55546725 v3）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 55546725（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Sandvík in the Faroe Islands. The building was moved to Sandvík in 1908 after earlier use elsewhere.",
+        "description_zh": "法罗群岛桑维克教堂。这座教堂原在别处使用，1908 年迁至桑维克。",
+        "details": "法罗群岛桑维克教堂。这座教堂原在别处使用，1908 年迁至桑维克。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-55546725",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 55546725（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Sandvík · Sandvík",
+            "id": "auth:fo-public:church-55546725:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Sandvík. Original SHA-256 a687bd6501a06071484e8e9dd73d13e137f5fbdb8973beecb3f68efd462808c2.",
+            "title": "Church of Sandvík",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-sandvik"
+          }
+        },
+        "id": "auth:fo-public:church-55546725",
+        "location_precision": null,
+        "names": [
+          "法罗群岛桑维克教堂",
+          "Sandvíkar kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.9294715,
+          61.6334122
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Sandvík · Sandvík",
+            "id": "auth:fo-public:church-55546725:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Sandvík. Original SHA-256 a687bd6501a06071484e8e9dd73d13e137f5fbdb8973beecb3f68efd462808c2.",
+            "title": "Church of Sandvík",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-sandvik"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Sandvíkar kirkja (way 55546725).",
+            "id": "auth:fo-public:church-55546725:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2021-01-13. Original SHA-256 9317ae05bdf19e1d9290969b4f2392c677f289d0038a1d85489a05674e7f5a49.",
+            "title": "OpenStreetMap way 55546725 v3 · Sandvíkar kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/55546725/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Sandvíkar kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-55546725:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 621b4b3a891580c75116d8fb0a5f9d1f2efc52d693558c0ada4a4605e3203b9d.",
+            "title": "OpenStreetMap way 55546725 v3 · Sandvíkar kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/55546725/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-sandvik",
+        "title": "Church of Sandvík, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-23.html",
+          "sha256": "a687bd6501a06071484e8e9dd73d13e137f5fbdb8973beecb3f68efd462808c2",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-sandvik"
+        },
+        {
+          "filename": "fo-23-object.json",
+          "sha256": "9317ae05bdf19e1d9290969b4f2392c677f289d0038a1d85489a05674e7f5a49",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/55546725/3.json"
+        },
+        {
+          "filename": "fo-23-full.json",
+          "sha256": "621b4b3a891580c75116d8fb0a5f9d1f2efc52d693558c0ada4a4605e3203b9d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/55546725/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 587547166（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -7.1797195,
+          62.2463315
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/587547166/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 24 米。核对 OSM 的 Saksunar Kirkja 闭合轮廓，代表点位于其内部（way 587547166 v3）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 587547166（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Saksun in the Faroe Islands. The church history documents the debate over rebuilding in the middle of the nineteenth century.",
+        "description_zh": "法罗群岛萨克松教堂。地方教堂史记载了十九世纪中叶有关重建的讨论。",
+        "details": "法罗群岛萨克松教堂。地方教堂史记载了十九世纪中叶有关重建的讨论。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-587547166",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 587547166（版本 3）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Saksun · Saksun",
+            "id": "auth:fo-public:church-587547166:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Saksun. Original SHA-256 b82e6d0726b52d3c42c1a1ab72e3ef5f74ecd8398bfaddd13900ccffbffd8e9d.",
+            "title": "Church of Saksun",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-saksun0"
+          }
+        },
+        "id": "auth:fo-public:church-587547166",
+        "location_precision": null,
+        "names": [
+          "法罗群岛萨克松教堂",
+          "Saksunar Kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -7.1797195,
+          62.2463315
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Saksun · Saksun",
+            "id": "auth:fo-public:church-587547166:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Saksun. Original SHA-256 b82e6d0726b52d3c42c1a1ab72e3ef5f74ecd8398bfaddd13900ccffbffd8e9d.",
+            "title": "Church of Saksun",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-saksun0"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Saksunar Kirkja (way 587547166).",
+            "id": "auth:fo-public:church-587547166:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2025-07-05. Original SHA-256 4a0a9eb8516f703432fc8644ee95cf005ac265a11e281feddf91d569b8f1b53f.",
+            "title": "OpenStreetMap way 587547166 v3 · Saksunar Kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/587547166/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Saksunar Kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-587547166:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 109b0b76b479be553e9609840e18b3a3928b6201d42e2c955813bef0771eaaca.",
+            "title": "OpenStreetMap way 587547166 v3 · Saksunar Kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/587547166/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-saksun0",
+        "title": "Church of Saksun, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "start-7.html",
+          "sha256": "b82e6d0726b52d3c42c1a1ab72e3ef5f74ecd8398bfaddd13900ccffbffd8e9d",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-saksun0"
+        },
+        {
+          "filename": "start-7-object.json",
+          "sha256": "4a0a9eb8516f703432fc8644ee95cf005ac265a11e281feddf91d569b8f1b53f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/587547166/3.json"
+        },
+        {
+          "filename": "start-7-full.json",
+          "sha256": "109b0b76b479be553e9609840e18b3a3928b6201d42e2c955813bef0771eaaca",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/587547166/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 589344651（版本 4）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -6.8117342,
+          61.8331113
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/589344651/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 17 米。核对 OSM 的 Sands kirkja 闭合轮廓，代表点位于其内部（way 589344651 v4）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 589344651（版本 4）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Sandur in the Faroe Islands. The guide describes successive churches on this site and a coin discovery in the old cemetery.",
+        "description_zh": "法罗群岛桑杜尔教堂。地方导览记载了同址历代教堂和旧墓地出土的钱币。",
+        "details": "法罗群岛桑杜尔教堂。地方导览记载了同址历代教堂和旧墓地出土的钱币。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-589344651",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 589344651（版本 4）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Sandur · Sandur",
+            "id": "auth:fo-public:church-589344651:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Sandur. Original SHA-256 57d8351a56b238a5f6b42ff5a858c48bb8ad499b316fd68e365b551e9c10e534.",
+            "title": "Church of Sandur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-sandur"
+          }
+        },
+        "id": "auth:fo-public:church-589344651",
+        "location_precision": null,
+        "names": [
+          "法罗群岛桑杜尔教堂",
+          "Sands kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.8117342,
+          61.8331113
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Sandur · Sandur",
+            "id": "auth:fo-public:church-589344651:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Sandur. Original SHA-256 57d8351a56b238a5f6b42ff5a858c48bb8ad499b316fd68e365b551e9c10e534.",
+            "title": "Church of Sandur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-sandur"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Sands kirkja (way 589344651).",
+            "id": "auth:fo-public:church-589344651:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2023-08-05. Original SHA-256 e08f7ed3c34fc66b3a390be3139c4bc9c62299affbf3a732db58c02df04116fe.",
+            "title": "OpenStreetMap way 589344651 v4 · Sands kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/589344651/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Sands kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-589344651:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 46eec22555f9a0884e66e21984bd42d7008845a24647a65d4b59dd3ee5e8aa53.",
+            "title": "OpenStreetMap way 589344651 v4 · Sands kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/589344651/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-sandur",
+        "title": "Church of Sandur, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "start-6.html",
+          "sha256": "57d8351a56b238a5f6b42ff5a858c48bb8ad499b316fd68e365b551e9c10e534",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-sandur"
+        },
+        {
+          "filename": "start-6-object.json",
+          "sha256": "e08f7ed3c34fc66b3a390be3139c4bc9c62299affbf3a732db58c02df04116fe",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/589344651/4.json"
+        },
+        {
+          "filename": "start-6-full.json",
+          "sha256": "46eec22555f9a0884e66e21984bd42d7008845a24647a65d4b59dd3ee5e8aa53",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/589344651/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 66990278（版本 5）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -6.746285,
+          62.1933724
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/66990278/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 2 米。核对 OSM 的 Gøtu Kirkja 闭合轮廓，代表点位于其内部（way 66990278 v5）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 66990278（版本 5）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Old Church of Gøta in the Faroe Islands. This timber church stands in Norðragøta and dates to 1833.",
+        "description_zh": "法罗群岛格塔旧教堂。这座木教堂位于北格塔，建于 1833 年。",
+        "details": "法罗群岛格塔旧教堂。这座木教堂位于北格塔，建于 1833 年。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-66990278",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 66990278（版本 5）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Old Church of Gøta · Gøta",
+            "id": "auth:fo-public:church-66990278:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Gøta. Original SHA-256 382a26d78ce6a5ded0f90853aff7d7bc3f7b102c0570d967bccd4b512efcf3ad.",
+            "title": "Old Church of Gøta",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/old-church-of-gota0"
+          }
+        },
+        "id": "auth:fo-public:church-66990278",
+        "location_precision": null,
+        "names": [
+          "法罗群岛格塔旧教堂",
+          "Gøtu Kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.746285,
+          62.1933724
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Old Church of Gøta · Gøta",
+            "id": "auth:fo-public:church-66990278:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Gøta. Original SHA-256 382a26d78ce6a5ded0f90853aff7d7bc3f7b102c0570d967bccd4b512efcf3ad.",
+            "title": "Old Church of Gøta",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/old-church-of-gota0"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Gøtu Kirkja (way 66990278).",
+            "id": "auth:fo-public:church-66990278:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2023-03-16. Original SHA-256 a8bfa9557d6bef6013592bb5aa05a33f53180989242ab2c7112323dd0670d10c.",
+            "title": "OpenStreetMap way 66990278 v5 · Gøtu Kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/66990278/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Gøtu Kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-66990278:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 0618122abfb3072a63f7d4ccd4c425d76b2a37cdce1396317bf0d31f45b19411.",
+            "title": "OpenStreetMap way 66990278 v5 · Gøtu Kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/66990278/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/old-church-of-gota0",
+        "title": "Old Church of Gøta, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "start-5.html",
+          "sha256": "382a26d78ce6a5ded0f90853aff7d7bc3f7b102c0570d967bccd4b512efcf3ad",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/old-church-of-gota0"
+        },
+        {
+          "filename": "start-5-object.json",
+          "sha256": "a8bfa9557d6bef6013592bb5aa05a33f53180989242ab2c7112323dd0670d10c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/66990278/5.json"
+        },
+        {
+          "filename": "start-5-full.json",
+          "sha256": "0618122abfb3072a63f7d4ccd4c425d76b2a37cdce1396317bf0d31f45b19411",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/66990278/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 71881239（版本 5）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -6.8010943,
+          61.5538873
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/71881239/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 14 米。核对 OSM 的 Tvøroyrar Kirkja 闭合轮廓，代表点位于其内部（way 71881239 v5）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 71881239（版本 5）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Tvøroyri in the Faroe Islands. The church history distinguishes the present building from an earlier church moved to Sandvík.",
+        "description_zh": "法罗群岛特沃罗伊里教堂。地方教堂史区分了现址建筑与后来迁至桑维克的旧堂。",
+        "details": "法罗群岛特沃罗伊里教堂。地方教堂史区分了现址建筑与后来迁至桑维克的旧堂。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-71881239",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 71881239（版本 5）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Tvøroyri · Tvøroyri",
+            "id": "auth:fo-public:church-71881239:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Tvøroyri. Original SHA-256 9a875b559b63b06e02c45ebb8ddb17c3fd572a69ee70d9f88451801abdb4ae11.",
+            "title": "Church of Tvøroyri",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-tvoroyri"
+          }
+        },
+        "id": "auth:fo-public:church-71881239",
+        "location_precision": null,
+        "names": [
+          "法罗群岛特沃罗伊里教堂",
+          "Tvøroyrar Kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.8010943,
+          61.5538873
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Tvøroyri · Tvøroyri",
+            "id": "auth:fo-public:church-71881239:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Tvøroyri. Original SHA-256 9a875b559b63b06e02c45ebb8ddb17c3fd572a69ee70d9f88451801abdb4ae11.",
+            "title": "Church of Tvøroyri",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-tvoroyri"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Tvøroyrar Kirkja (way 71881239).",
+            "id": "auth:fo-public:church-71881239:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2020-02-01. Original SHA-256 1307711d0aed72956c408f08c5b5416eb4706a0023e020670aebde765ba341c6.",
+            "title": "OpenStreetMap way 71881239 v5 · Tvøroyrar Kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/71881239/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Tvøroyrar Kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-71881239:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 8744d252b5a32c3f4f56d6c3da95ac23a084c06082b5a213022d4719345a99b3.",
+            "title": "OpenStreetMap way 71881239 v5 · Tvøroyrar Kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/71881239/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-tvoroyri",
+        "title": "Church of Tvøroyri, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-20.html",
+          "sha256": "9a875b559b63b06e02c45ebb8ddb17c3fd572a69ee70d9f88451801abdb4ae11",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/the-church-of-tvoroyri"
+        },
+        {
+          "filename": "fo-20-object.json",
+          "sha256": "1307711d0aed72956c408f08c5b5416eb4706a0023e020670aebde765ba341c6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/71881239/5.json"
+        },
+        {
+          "filename": "fo-20-full.json",
+          "sha256": "8744d252b5a32c3f4f56d6c3da95ac23a084c06082b5a213022d4719345a99b3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/71881239/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 724465084（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+        "point": [
+          -6.8082726,
+          61.4736354
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/724465084/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对 Visit Faroe Islands 教堂史及名称，导览参考点与建筑代表点相距约 28 米。核对 OSM 的 Vágs kirkja 闭合轮廓，代表点位于其内部（way 724465084 v2）。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 724465084（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Faroe Islands",
+          "OpenStreetMap contributors"
+        ],
+        "description": "Church of Vágur in the Faroe Islands. This Gothic Revival church on Suðuroy dates to 1939.",
+        "description_zh": "法罗群岛沃格教堂。这座位于苏沃罗伊岛的哥特复兴式教堂可追溯到 1939 年。",
+        "details": "法罗群岛沃格教堂。这座位于苏沃罗伊岛的哥特复兴式教堂可追溯到 1939 年。",
+        "geography": {
+          "authority_id": "supplement:auth:fo-public:church-724465084",
+          "countries": [
+            "FO"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 724465084（版本 2）内的代表点。仅标示本条所述现址，不延伸至旧址或整个堂区。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Vágur · Vágur",
+            "id": "auth:fo-public:church-724465084:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Vágur. Original SHA-256 81e4cc7012e5f622915afcac93b1a0d05c3121f60330b069d8cc72b7aaa6f6fe.",
+            "title": "Church of Vágur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-vagur1"
+          }
+        },
+        "id": "auth:fo-public:church-724465084",
+        "location_precision": null,
+        "names": [
+          "法罗群岛沃格教堂",
+          "Vágs kirkja"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -6.8082726,
+          61.4736354
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Church of Vágur · Vágur",
+            "id": "auth:fo-public:church-724465084:source-1",
+            "license": null,
+            "publisher": "Visit Faroe Islands",
+            "revision": "Public heritage and visitor guide for Vágur. Original SHA-256 81e4cc7012e5f622915afcac93b1a0d05c3121f60330b069d8cc72b7aaa6f6fe.",
+            "title": "Church of Vágur",
+            "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-vagur1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Vágs kirkja (way 724465084).",
+            "id": "auth:fo-public:church-724465084:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Versioned object dated 2020-08-08. Original SHA-256 b66fff8bc163af3e15839cf35892ee2bf22b00fbe6c8753d05fe83d1a30ae5e9.",
+            "title": "OpenStreetMap way 724465084 v2 · Vágs kirkja",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/724465084/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Closed outline for Vágs kirkja and its constituent nodes.",
+            "id": "auth:fo-public:church-724465084:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "OpenStreetMap contributors",
+            "revision": "Dated snapshot of way and node geometry. Original SHA-256 8ab78640b41688a26c0c0429d6dbdfa6e31758a10993a00d463f9fc4654f4172.",
+            "title": "OpenStreetMap way 724465084 v2 · Vágs kirkja · complete geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/724465084/full.json"
+          }
+        ],
+        "source_uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-vagur1",
+        "title": "Church of Vágur, Faroe Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fo-22.html",
+          "sha256": "81e4cc7012e5f622915afcac93b1a0d05c3121f60330b069d8cc72b7aaa6f6fe",
+          "uri": "https://visitfaroeislands.com/en/whatson/places/place/church-of-vagur1"
+        },
+        {
+          "filename": "fo-22-object.json",
+          "sha256": "b66fff8bc163af3e15839cf35892ee2bf22b00fbe6c8753d05fe83d1a30ae5e9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/724465084/2.json"
+        },
+        {
+          "filename": "fo-22-full.json",
+          "sha256": "8ab78640b41688a26c0c0429d6dbdfa6e31758a10993a00d463f9fc4654f4172",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/724465084/full.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "法罗群岛历史教堂"
+}
