@@ -4205,6 +4205,38 @@ LATVIAN_CASTLE_SITES_AND_HISTORIC_ARCHITECTURE = NamedPlaceCohort(
     "922d6ca1c2f32fd858914d01a240c7be45764dde51e8010f9932e90da5427d89",
 )
 
+FIJIAN_HISTORY_PUBLIC_PLACES = NamedPlaceCohort(
+    "fijian-history-public-places-v1",
+    "global-v30",
+    "fijian_history_public_places",
+    "e36a670f610f88cdf8742efd09704ddaba97f0a4cfcf5f80d3a58c7636cca6d5",
+    "3729652f96d72775b0b265f02cb21c486fd1945db2a44755f3cd92ac1750c5e8",
+)
+
+FIJI_COASTAL_HERITAGE_LANDMARKS = NamedPlaceCohort(
+    "fiji-coastal-heritage-landmarks-v1",
+    "global-v30",
+    "fiji_coastal_heritage_landmarks",
+    "2c3641b06cb45363c689a1c2c5109feb264801e6e7799165eda55b131e238ca6",
+    "0827dd26bc68a355e5c8ee4210ddbb08c16e23b0fe3247cabc1810412ef56f8e",
+)
+
+HEARD_ISLAND_MARITIME_FINDS_AND_EXPEDITION = NamedPlaceCohort(
+    "heard-island-maritime-finds-and-expedition-v1",
+    "global-v30",
+    "heard_island_maritime_finds_and_expedition",
+    "964ecbaaa0674958d7f583001b532638e4c319ab24bb2099737385dc31799b29",
+    "00a198af47a47b079d8c72e1017805d8e506a7e1c68229e3c2c831e7703854de",
+)
+
+NAURU_BOE_COMMEMORATIONS_AND_AIWO_CAMPUS = NamedPlaceCohort(
+    "nauru-boe-commemorations-and-aiwo-campus-v1",
+    "global-v30",
+    "nauru_boe_commemorations_and_aiwo_campus",
+    "2f2f8c6dae637f64a051d583f4c878659755bc45f45a706ccaecec8e6c30c2bb",
+    "40740dd314839e9c7d9f54f72b4f2b80a62c1f6ccab1108531f31e14d5894d46",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -4690,6 +4722,10 @@ POINT_COHORTS = (
     LATVIAN_REGISTERED_HILLFORTS,
     LATVIAN_REGIONAL_HISTORIC_CHURCHES,
     LATVIAN_CASTLE_SITES_AND_HISTORIC_ARCHITECTURE,
+    FIJIAN_HISTORY_PUBLIC_PLACES,
+    FIJI_COASTAL_HERITAGE_LANDMARKS,
+    HEARD_ISLAND_MARITIME_FINDS_AND_EXPEDITION,
+    NAURU_BOE_COMMEMORATIONS_AND_AIWO_CAMPUS,
 )
 
 
