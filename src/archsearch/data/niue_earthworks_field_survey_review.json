@@ -1,0 +1,492 @@
+{
+  "base_count": 10946,
+  "base_ids_sha256": "5c5e68db763fb742a22a6e17d919dcd56a094efb6813ce7f1a84aefc6eaf1a8e",
+  "base_sites_sha256": "1b914ca4a357774a20bc0363ce9cfc89729f726a3c4839f9497fafffd23ed746",
+  "cohort_version": "niue-earthworks-field-survey-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "依据考古调查报告第4.3节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。",
+        "point": [
+          -169.898051,
+          -18.990931
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=17",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "另取原版报告，核实第10页 UTM 2S，独立将第17页 4.3 Futaua 的 E615992 N7899813 按 EPSG:32702 转为经纬度，逐项核验摘要、坐标、原件哈希与邻近地点。蕨类覆盖的椭圆土丘与无人机摄影测量。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "依据考古调查报告第4.3节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham"
+        ],
+        "description": "At Futaua, the Niue survey recorded a fern-covered oval mound using aerial photography.",
+        "description_zh": "纽埃文化遗产调查使用无人机摄影测量记录法莱皮皮的椭圆形土丘。调查时丘面大部分被蕨类植物覆盖。",
+        "details": "纽埃文化遗产调查使用无人机摄影测量记录法莱皮皮的椭圆形土丘。调查时丘面大部分被蕨类植物覆盖。",
+        "geography": {
+          "authority_id": "supplement:auth:nu-public:futaua-falepipi",
+          "countries": [
+            "NU"
+          ],
+          "note": "依据考古调查报告第4.3节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "At Futaua, the Niue survey recorded a fern-covered oval mound using aerial photography.",
+            "id": "auth:nu-public:futaua-falepipi:source-1",
+            "license": null,
+            "publisher": "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham",
+            "revision": "May 2023. Section 4.3, p. 17. UTM 2S grid described on p. 10. Original SHA-256 f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e.",
+            "title": "Pacific Islands Endangered Cultural Heritage Survey · Niue 2023 Pilot Study · 4.3",
+            "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=17"
+          }
+        },
+        "id": "auth:nu-public:futaua-falepipi",
+        "location_precision": null,
+        "names": [
+          "法莱皮皮富陶阿椭圆土丘",
+          "Futaua",
+          "Falepipi"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -169.898051,
+          -18.990931
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "At Futaua, the Niue survey recorded a fern-covered oval mound using aerial photography.",
+            "id": "auth:nu-public:futaua-falepipi:source-1",
+            "license": null,
+            "publisher": "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham",
+            "revision": "May 2023. Section 4.3, p. 17. UTM 2S grid described on p. 10. Original SHA-256 f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e.",
+            "title": "Pacific Islands Endangered Cultural Heritage Survey · Niue 2023 Pilot Study · 4.3",
+            "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=17"
+          }
+        ],
+        "source_uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=17",
+        "title": "Futaua Oval Mound, Falepipi",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nu-coast.pdf",
+          "sha256": "f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e",
+          "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=17"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "依据考古调查报告第4.13节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。",
+        "point": [
+          -169.849075,
+          -19.059516
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=25",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "另取原版报告，核实第10页 UTM 2S，独立将第25页 4.13 Hago 的 E621098 N7892190 按 EPSG:32702 转为经纬度，逐项核验摘要、坐标、原件哈希与邻近地点。25米圆丘对应4.13，未用4.14的异常网格。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "依据考古调查报告第4.13节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham"
+        ],
+        "description": "The recorded circular earth mound at Hago measured about 25 metres across. Surveyors used aerial photography and drew a plan.",
+        "description_zh": "哈戈的圆形土丘直径约25米。调查团队以航拍与平面草图记录了这处遗存。",
+        "details": "哈戈的圆形土丘直径约25米。调查团队以航拍与平面草图记录了这处遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:nu-public:hago-mound",
+          "countries": [
+            "NU"
+          ],
+          "note": "依据考古调查报告第4.13节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The recorded circular earth mound at Hago measured about 25 metres across. Surveyors used aerial photography and drew a plan.",
+            "id": "auth:nu-public:hago-mound:source-1",
+            "license": null,
+            "publisher": "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham",
+            "revision": "May 2023. Section 4.13, p. 25. UTM 2S grid described on p. 10. Original SHA-256 f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e.",
+            "title": "Pacific Islands Endangered Cultural Heritage Survey · Niue 2023 Pilot Study · 4.13",
+            "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=25"
+          }
+        },
+        "id": "auth:nu-public:hago-mound",
+        "location_precision": null,
+        "names": [
+          "哈戈圆形土丘",
+          "Hago"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -169.849075,
+          -19.059516
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The recorded circular earth mound at Hago measured about 25 metres across. Surveyors used aerial photography and drew a plan.",
+            "id": "auth:nu-public:hago-mound:source-1",
+            "license": null,
+            "publisher": "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham",
+            "revision": "May 2023. Section 4.13, p. 25. UTM 2S grid described on p. 10. Original SHA-256 f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e.",
+            "title": "Pacific Islands Endangered Cultural Heritage Survey · Niue 2023 Pilot Study · 4.13",
+            "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=25"
+          }
+        ],
+        "source_uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=25",
+        "title": "Hago Circular Earth Mound",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nu-coast.pdf",
+          "sha256": "f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e",
+          "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=25"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "依据考古调查报告第4.15节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。",
+        "point": [
+          -169.878006,
+          -19.053342
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=27",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "另取原版报告，核实第10页 UTM 2S，独立将第27页 4.15 Mana 的 E618058 N7892893 按 EPSG:32702 转为经纬度，逐项核验摘要、坐标、原件哈希与邻近地点。三面珊瑚块和南面修整过的珊瑚板。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "依据考古调查报告第4.15节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham"
+        ],
+        "description": "A rectangular mound at Mana incorporates coral cobbles on three sides and worked coral slabs on its southern face.",
+        "description_zh": "马纳长方形台丘南北向延伸，北、东、西三面以珊瑚石块砌成，南面使用修整过的珊瑚石板。",
+        "details": "马纳长方形台丘南北向延伸，北、东、西三面以珊瑚石块砌成，南面使用修整过的珊瑚石板。",
+        "geography": {
+          "authority_id": "supplement:auth:nu-public:mana-platform",
+          "countries": [
+            "NU"
+          ],
+          "note": "依据考古调查报告第4.15节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "A rectangular mound at Mana incorporates coral cobbles on three sides and worked coral slabs on its southern face.",
+            "id": "auth:nu-public:mana-platform:source-1",
+            "license": null,
+            "publisher": "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham",
+            "revision": "May 2023. Section 4.15, p. 27. UTM 2S grid described on p. 10. Original SHA-256 f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e.",
+            "title": "Pacific Islands Endangered Cultural Heritage Survey · Niue 2023 Pilot Study · 4.15",
+            "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=27"
+          }
+        },
+        "id": "auth:nu-public:mana-platform",
+        "location_precision": null,
+        "names": [
+          "马纳珊瑚石台丘",
+          "Mana"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -169.878006,
+          -19.053342
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "A rectangular mound at Mana incorporates coral cobbles on three sides and worked coral slabs on its southern face.",
+            "id": "auth:nu-public:mana-platform:source-1",
+            "license": null,
+            "publisher": "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham",
+            "revision": "May 2023. Section 4.15, p. 27. UTM 2S grid described on p. 10. Original SHA-256 f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e.",
+            "title": "Pacific Islands Endangered Cultural Heritage Survey · Niue 2023 Pilot Study · 4.15",
+            "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=27"
+          }
+        ],
+        "source_uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=27",
+        "title": "Mana Coral Stone Mound",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nu-coast.pdf",
+          "sha256": "f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e",
+          "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=27"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "依据考古调查报告第4.6节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。采用东侧椭圆围址代表点，不另拆邻近石台和围址。",
+        "point": [
+          -169.869634,
+          -19.059092
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=21",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "另取原版报告，核实第10页 UTM 2S，独立将第21页 4.6 Paluki 的 E618935 N7892251 按 EPSG:32702 转为经纬度，逐项核验摘要、坐标、原件哈希与邻近地点。仅取东侧围址，未另拆同页其他点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "依据考古调查报告第4.6节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。采用东侧椭圆围址代表点，不另拆邻近石台和围址。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham"
+        ],
+        "description": "At Paluki, an oval enclosure lies east of the present track. The field team documented the surviving earthwork photographically.",
+        "description_zh": "帕卢基小路东侧有一处椭圆形围址。调查人员记录了植被覆盖状况和地表遗迹。",
+        "details": "帕卢基小路东侧有一处椭圆形围址。调查人员记录了植被覆盖状况和地表遗迹。",
+        "geography": {
+          "authority_id": "supplement:auth:nu-public:paluki-oval-enclosure",
+          "countries": [
+            "NU"
+          ],
+          "note": "依据考古调查报告第4.6节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。采用东侧椭圆围址代表点，不另拆邻近石台和围址。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "At Paluki, an oval enclosure lies east of the present track. The field team documented the surviving earthwork photographically.",
+            "id": "auth:nu-public:paluki-oval-enclosure:source-1",
+            "license": null,
+            "publisher": "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham",
+            "revision": "May 2023. Section 4.6, p. 21. UTM 2S grid described on p. 10. Original SHA-256 f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e.",
+            "title": "Pacific Islands Endangered Cultural Heritage Survey · Niue 2023 Pilot Study · 4.6",
+            "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=21"
+          }
+        },
+        "id": "auth:nu-public:paluki-oval-enclosure",
+        "location_precision": null,
+        "names": [
+          "帕卢基椭圆围址",
+          "Paluki"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -169.869634,
+          -19.059092
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "At Paluki, an oval enclosure lies east of the present track. The field team documented the surviving earthwork photographically.",
+            "id": "auth:nu-public:paluki-oval-enclosure:source-1",
+            "license": null,
+            "publisher": "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham",
+            "revision": "May 2023. Section 4.6, p. 21. UTM 2S grid described on p. 10. Original SHA-256 f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e.",
+            "title": "Pacific Islands Endangered Cultural Heritage Survey · Niue 2023 Pilot Study · 4.6",
+            "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=21"
+          }
+        ],
+        "source_uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=21",
+        "title": "Paluki Oval Enclosure",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nu-coast.pdf",
+          "sha256": "f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e",
+          "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=21"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "依据考古调查报告第4.5节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。沿用实地记录单点，未将历史编号分拆为多个点。",
+        "point": [
+          -169.880748,
+          -19.017204
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=20",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "另取原版报告，核实第10页 UTM 2S，独立将第20页 4.5 Segisegi 的 E617795 N7896894 按 EPSG:32702 转为经纬度，逐项核验摘要、坐标、原件哈希与邻近地点。早期四个编号合计只对应一个复查点，石墙表述保留不确定性。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "依据考古调查报告第4.5节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。沿用实地记录单点，未将历史编号分拆为多个点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham"
+        ],
+        "description": "The survey relocated a low mound in Segisegi but could not assign it to a particular one of four earlier records.",
+        "description_zh": "调查人员在塞吉塞吉重新发现一处低矮土丘，其上可能残有石墙。早年曾登记四座土丘，本次无法确定它对应其中哪一座。",
+        "details": "调查人员在塞吉塞吉重新发现一处低矮土丘，其上可能残有石墙。早年曾登记四座土丘，本次无法确定它对应其中哪一座。",
+        "geography": {
+          "authority_id": "supplement:auth:nu-public:segisegi-low-mound",
+          "countries": [
+            "NU"
+          ],
+          "note": "依据考古调查报告第4.5节的 UTM 2S 网格点，按 WGS84 换算为经纬度。仅标示遗址概略位置。沿用实地记录单点，未将历史编号分拆为多个点。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The survey relocated a low mound in Segisegi but could not assign it to a particular one of four earlier records.",
+            "id": "auth:nu-public:segisegi-low-mound:source-1",
+            "license": null,
+            "publisher": "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham",
+            "revision": "May 2023. Section 4.5, p. 20. UTM 2S grid described on p. 10. Original SHA-256 f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e.",
+            "title": "Pacific Islands Endangered Cultural Heritage Survey · Niue 2023 Pilot Study · 4.5",
+            "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=20"
+          }
+        },
+        "id": "auth:nu-public:segisegi-low-mound",
+        "location_precision": null,
+        "names": [
+          "塞吉塞吉低矮土丘",
+          "Segisegi"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -169.880748,
+          -19.017204
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The survey relocated a low mound in Segisegi but could not assign it to a particular one of four earlier records.",
+            "id": "auth:nu-public:segisegi-low-mound:source-1",
+            "license": null,
+            "publisher": "Andrew Brown, Jane Downes, Colin Richards, Lawrence Shaw, Francisco Torres Hochstetter and Kate Welham",
+            "revision": "May 2023. Section 4.5, p. 20. UTM 2S grid described on p. 10. Original SHA-256 f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e.",
+            "title": "Pacific Islands Endangered Cultural Heritage Survey · Niue 2023 Pilot Study · 4.5",
+            "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=20"
+          }
+        ],
+        "source_uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=20",
+        "title": "Segisegi Low Mound",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nu-coast.pdf",
+          "sha256": "f070458ed6f6b8a6d3ed444dfc4824323705c696a9d9b63ec6741cfc5b2ccc2e",
+          "uri": "https://eprints.bournemouth.ac.uk/38887/7/PACIFIC%20ISLANDS%20ENDANGERED%20CULTURAL%20HERITAGE%20SURVEY_Niue_Pilot_study_Report_May_23_image_permissions.pdf#page=20"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "纽埃田野调查记录的土丘、石台与围址"
+}

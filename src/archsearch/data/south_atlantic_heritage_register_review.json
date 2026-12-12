@@ -1,0 +1,1829 @@
+{
+  "base_count": 11048,
+  "base_ids_sha256": "b586d8fbc741e9232c183126412e4a482ab2f62d74f972717beae2b8a0c725c5",
+  "base_sites_sha256": "19ad186c0b2c3796eeba27852b8385848040bef6994fb54ee808ba3d5ea35970",
+  "cohort_version": "south-atlantic-heritage-register-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自具名地图要素的闭合轮廓内部。",
+        "point": [
+          -5.702901,
+          -15.952268
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/35796244/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "从原件重新提取圣赫勒拿历史环境调查第777页，核对资产 10357（Alarm house）的名称和建筑或历史说明。按全量节点复建 OSM 轮廓 35796244 v2（Alarm House），内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自具名地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The historic survey describes a house with a basement and two main storeys. Its principal elevation is arranged in four bays.",
+        "description_zh": "阿拉姆宅邸的主体地上两层，另设地下室。圣赫勒拿岛历史环境调查记载，它的主立面分为四个开间。",
+        "details": "阿拉姆宅邸的主体地上两层，另设地下室。圣赫勒拿岛历史环境调查记载，它的主立面分为四个开间。",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:alarm-house",
+          "countries": [
+            "SH"
+          ],
+          "note": "代表点取自具名地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10357 identifies Alarm house in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:alarm-house:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10357, p. 777. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10357 · Alarm house",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=777"
+          }
+        },
+        "id": "auth:sh-public:alarm-house",
+        "location_precision": null,
+        "names": [
+          "圣赫勒拿阿拉姆宅邸"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.702901,
+          -15.952268
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10357 identifies Alarm house in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:alarm-house:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10357, p. 777. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10357 · Alarm house",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=777"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 35796244 and its member nodes map the extent associated with Alarm House.",
+            "id": "auth:sh-public:alarm-house:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 35796244, revision 2, complete geometry snapshot. Original SHA-256 fdd8a68d58785b4422be0388dd2b14811aa8f759c28dbf9e05c4300ebfa93df3.",
+            "title": "OpenStreetMap · Alarm House · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/35796244/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Alarm House.",
+            "id": "auth:sh-public:alarm-house:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2013-12-06. Original SHA-256 634bba52364027bf01bc3d38c7889805db97d2d07173e45b60de496c626282fd.",
+            "title": "OpenStreetMap · Alarm House · way 35796244",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/35796244/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sh-public:alarm-house:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=777",
+        "title": "Historic Alarm House, St Helena",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sh9-0.pdf",
+          "sha256": "9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c",
+          "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=777"
+        },
+        {
+          "filename": "osm-way-35796244.json",
+          "sha256": "fdd8a68d58785b4422be0388dd2b14811aa8f759c28dbf9e05c4300ebfa93df3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/35796244/full.json"
+        },
+        {
+          "filename": "osm-way-35796244-2.json",
+          "sha256": "634bba52364027bf01bc3d38c7889805db97d2d07173e45b60de496c626282fd",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/35796244/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自具名地图要素的闭合轮廓内部。",
+        "point": [
+          -5.683608,
+          -15.949033
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/545554524/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "从原件重新提取圣赫勒拿历史环境调查第71页，核对资产 10001（Bertrand's Cottage）的名称和建筑或历史说明。按全量节点复建 OSM 轮廓 545554524 v2（Bertrand's Cottage），内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自具名地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This single-storey house was built for Count Henri Bertrand and his family. Bertrand accompanied Napoleon to St Helena.",
+        "description_zh": "朗伍德的贝特朗旧宅是一栋单层建筑，为亨利·贝特朗伯爵及其家人而建。贝特朗曾随拿破仑来到圣赫勒拿岛。",
+        "details": "朗伍德的贝特朗旧宅是一栋单层建筑，为亨利·贝特朗伯爵及其家人而建。贝特朗曾随拿破仑来到圣赫勒拿岛。",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:bertrand-cottage",
+          "countries": [
+            "SH"
+          ],
+          "note": "代表点取自具名地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10001 identifies Bertrand's Cottage in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:bertrand-cottage:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10001, p. 71. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10001 · Bertrand's Cottage",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=71"
+          }
+        },
+        "id": "auth:sh-public:bertrand-cottage",
+        "location_precision": null,
+        "names": [
+          "圣赫勒拿贝特朗旧宅"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.683608,
+          -15.949033
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10001 identifies Bertrand's Cottage in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:bertrand-cottage:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10001, p. 71. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10001 · Bertrand's Cottage",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=71"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 545554524 and its member nodes map the extent associated with Bertrand's Cottage.",
+            "id": "auth:sh-public:bertrand-cottage:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 545554524, revision 2, complete geometry snapshot. Original SHA-256 72ce099475c29bac13e37521ff0787cd3af271ba2068b9694a8a3eec0f107a66.",
+            "title": "OpenStreetMap · Bertrand's Cottage · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/545554524/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Bertrand's Cottage.",
+            "id": "auth:sh-public:bertrand-cottage:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2024-03-11. Original SHA-256 6c486e8baf601ec3e6a2b519a9c438c44317428dc52edd93aeb90d2e5f1f1a18.",
+            "title": "OpenStreetMap · Bertrand's Cottage · way 545554524",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/545554524/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sh-public:bertrand-cottage:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=71",
+        "title": "Bertrand’s Cottage, Longwood, St Helena",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sh9-0.pdf",
+          "sha256": "9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c",
+          "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=71"
+        },
+        {
+          "filename": "osm-way-545554524.json",
+          "sha256": "72ce099475c29bac13e37521ff0787cd3af271ba2068b9694a8a3eec0f107a66",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/545554524/full.json"
+        },
+        {
+          "filename": "osm-way-545554524-2.json",
+          "sha256": "6c486e8baf601ec3e6a2b519a9c438c44317428dc52edd93aeb90d2e5f1f1a18",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/545554524/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自具名地图要素的闭合轮廓内部。",
+        "point": [
+          -5.715942,
+          -15.957261
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1352994719/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "从原件重新提取圣赫勒拿历史环境调查第771页，核对资产 10354（Boer Cemetery）的名称和建筑或历史说明。按全量节点复建 OSM 轮廓 1352994719 v1（Boer Cemetery），内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自具名地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The stepped cemetery dates from the time Boer prisoners were held on the island. The heritage survey records two memorials.",
+        "description_zh": "这座阶梯状墓园与布尔战争战俘被拘留在圣赫勒拿岛的时期有关。历史环境调查记录了墓园内的两处纪念物。",
+        "details": "这座阶梯状墓园与布尔战争战俘被拘留在圣赫勒拿岛的时期有关。历史环境调查记录了墓园内的两处纪念物。",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:boer-prisoner-cemetery",
+          "countries": [
+            "SH"
+          ],
+          "note": "代表点取自具名地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10354 identifies Boer Cemetery in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:boer-prisoner-cemetery:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10354, p. 771. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10354 · Boer Cemetery",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=771"
+          }
+        },
+        "id": "auth:sh-public:boer-prisoner-cemetery",
+        "location_precision": null,
+        "names": [
+          "圣赫勒拿布尔人墓园"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.715942,
+          -15.957261
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10354 identifies Boer Cemetery in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:boer-prisoner-cemetery:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10354, p. 771. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10354 · Boer Cemetery",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=771"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 1352994719 and its member nodes map the extent associated with Boer Cemetery.",
+            "id": "auth:sh-public:boer-prisoner-cemetery:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 1352994719, revision 1, complete geometry snapshot. Original SHA-256 fc2cab4618266b38f38ce38c3d54e35dd083339cf030b23cc13437f5625320a3.",
+            "title": "OpenStreetMap · Boer Cemetery · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1352994719/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Boer Cemetery.",
+            "id": "auth:sh-public:boer-prisoner-cemetery:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 1, 2025-01-20. Original SHA-256 3dc7374d9879bfb7a25311934d66d0973f030ef69e518cf3c0d630fc3207ba7a.",
+            "title": "OpenStreetMap · Boer Cemetery · way 1352994719",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1352994719/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sh-public:boer-prisoner-cemetery:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=771",
+        "title": "Boer Cemetery, St Helena",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sh9-0.pdf",
+          "sha256": "9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c",
+          "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=771"
+        },
+        {
+          "filename": "osm-way-1352994719.json",
+          "sha256": "fc2cab4618266b38f38ce38c3d54e35dd083339cf030b23cc13437f5625320a3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1352994719/full.json"
+        },
+        {
+          "filename": "osm-way-1352994719-1.json",
+          "sha256": "3dc7374d9879bfb7a25311934d66d0973f030ef69e518cf3c0d630fc3207ba7a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1352994719/1.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自具名地图要素的闭合轮廓内部。",
+        "point": [
+          -5.717531,
+          -15.925497
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/557203467/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "从原件重新提取圣赫勒拿历史环境调查第1549页，核对资产 10746（Broadway House）的名称和建筑或历史说明。按全量节点复建 OSM 轮廓 557203467 v2（Broadway House），内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自具名地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This three-storey dwelling has a cellar and a pitched roof. The island survey records surviving historic joinery.",
+        "description_zh": "詹姆斯敦的百老汇宅邸有三层，建有地下室，屋顶为坡屋顶。历史调查记录了宅邸中保存的传统木作。",
+        "details": "詹姆斯敦的百老汇宅邸有三层，建有地下室，屋顶为坡屋顶。历史调查记录了宅邸中保存的传统木作。",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:broadway-house",
+          "countries": [
+            "SH"
+          ],
+          "note": "代表点取自具名地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10746 identifies Broadway House in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:broadway-house:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10746, p. 1549. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10746 · Broadway House",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1549"
+          }
+        },
+        "id": "auth:sh-public:broadway-house",
+        "location_precision": null,
+        "names": [
+          "圣赫勒拿詹姆斯敦百老汇宅邸"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.717531,
+          -15.925497
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10746 identifies Broadway House in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:broadway-house:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10746, p. 1549. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10746 · Broadway House",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1549"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 557203467 and its member nodes map the extent associated with Broadway House.",
+            "id": "auth:sh-public:broadway-house:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 557203467, revision 2, complete geometry snapshot. Original SHA-256 7a5b5f7f58796500f0d75299c72abcac2392c9e3074cb3d482da4cdbce5ab27d.",
+            "title": "OpenStreetMap · Broadway House · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/557203467/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Broadway House.",
+            "id": "auth:sh-public:broadway-house:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2023-12-14. Original SHA-256 5a94e167fa752b1fff143f03423e5c0935f9fd3840cf454e4d532923e02b5550.",
+            "title": "OpenStreetMap · Broadway House · way 557203467",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/557203467/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sh-public:broadway-house:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1549",
+        "title": "Broadway House, Jamestown, St Helena",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sh9-0.pdf",
+          "sha256": "9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c",
+          "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1549"
+        },
+        {
+          "filename": "osm-way-557203467.json",
+          "sha256": "7a5b5f7f58796500f0d75299c72abcac2392c9e3074cb3d482da4cdbce5ab27d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/557203467/full.json"
+        },
+        {
+          "filename": "osm-way-557203467-2.json",
+          "sha256": "5a94e167fa752b1fff143f03423e5c0935f9fd3840cf454e4d532923e02b5550",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/557203467/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用地图上的具名节点作为代表点。",
+        "point": [
+          -5.6994568,
+          -15.9619506
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/6313563734/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "从原件重新提取圣赫勒拿历史环境调查第658页，核对资产 10297（Halley's observatory）的名称和建筑或历史说明。OSM 节点 6313563734 v1（Halley’s Observatory）经纬度一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用地图上的具名节点作为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Edmond Halley established an observatory on St Helena in 1676. The island survey cautions that the low walls may be reconstructions.",
+        "description_zh": "1676年，埃德蒙·哈雷在圣赫勒拿岛设立天文台。岛上历史环境调查指出，现场可见的矮墙可能是在原有遗迹上重建的。",
+        "details": "1676年，埃德蒙·哈雷在圣赫勒拿岛设立天文台。岛上历史环境调查指出，现场可见的矮墙可能是在原有遗迹上重建的。",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:halley-observatory",
+          "countries": [
+            "SH"
+          ],
+          "note": "采用地图上的具名节点作为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10297 identifies Halley's observatory in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:halley-observatory:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10297, p. 658. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10297 · Halley's observatory",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=658"
+          }
+        },
+        "id": "auth:sh-public:halley-observatory",
+        "location_precision": null,
+        "names": [
+          "圣赫勒拿哈雷天文台旧址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.6994568,
+          -15.9619506
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10297 identifies Halley's observatory in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:halley-observatory:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10297, p. 658. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10297 · Halley's observatory",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=658"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped node named Halley’s Observatory.",
+            "id": "auth:sh-public:halley-observatory:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 1, 2019-03-03. Original SHA-256 2089abfde723d5e8be7c35aeed862b876548ea2a9a3c8d3ddb7dfcb39ea6443b.",
+            "title": "OpenStreetMap · Halley’s Observatory · node 6313563734",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/6313563734/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sh-public:halley-observatory:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=658",
+        "title": "Edmond Halley Observatory Site, St Helena",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sh9-0.pdf",
+          "sha256": "9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c",
+          "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=658"
+        },
+        {
+          "filename": "osm-node-6313563734-1.json",
+          "sha256": "2089abfde723d5e8be7c35aeed862b876548ea2a9a3c8d3ddb7dfcb39ea6443b",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/6313563734/1.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用地图上的具名节点作为代表点。",
+        "point": [
+          -5.7187379,
+          -15.9243425
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/11417103425/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对照岛政府对2024年11月追思仪式的报道，核实纪念碑与詹姆斯敦地名。OSM 节点 11417103425 v1（Cenotaph）经纬度一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用地图上的具名节点作为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "St Helena Government",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Jamestown cenotaph is a focus of remembrance on St Helena. The island government documents the service held there in November 2024.",
+        "description_zh": "詹姆斯敦战争纪念碑是圣赫勒拿岛举行追思活动的地点。岛政府记录了2024年11月在此举办的纪念仪式。",
+        "details": "詹姆斯敦战争纪念碑是圣赫勒拿岛举行追思活动的地点。岛政府记录了2024年11月在此举办的纪念仪式。",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:jamestown-cenotaph",
+          "countries": [
+            "SH"
+          ],
+          "note": "采用地图上的具名节点作为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The government identifies the cenotaph in Jamestown as the venue of the remembrance service.",
+            "id": "auth:sh-public:jamestown-cenotaph:source-1",
+            "license": null,
+            "publisher": "St Helena Government",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 a19f5433f0b2e349559f2309dcf8e7e719a783ead942ec6cad063b0691f80dad.",
+            "title": "Remembrance Sunday Divine Services 2024",
+            "uri": "https://www.sainthelena.gov.sh/remembrance-sunday-divine-services-2024/"
+          }
+        },
+        "id": "auth:sh-public:jamestown-cenotaph",
+        "location_precision": null,
+        "names": [
+          "圣赫勒拿詹姆斯敦战争纪念碑"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.7187379,
+          -15.9243425
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The government identifies the cenotaph in Jamestown as the venue of the remembrance service.",
+            "id": "auth:sh-public:jamestown-cenotaph:source-1",
+            "license": null,
+            "publisher": "St Helena Government",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 a19f5433f0b2e349559f2309dcf8e7e719a783ead942ec6cad063b0691f80dad.",
+            "title": "Remembrance Sunday Divine Services 2024",
+            "uri": "https://www.sainthelena.gov.sh/remembrance-sunday-divine-services-2024/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped node named Cenotaph.",
+            "id": "auth:sh-public:jamestown-cenotaph:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 1, 2023-12-14. Original SHA-256 bd1b2bfc2e04de0f3902717cb746b25f1c7e03353dd3ff8a66e1659914134b4c.",
+            "title": "OpenStreetMap · Cenotaph · node 11417103425",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/11417103425/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sh-public:jamestown-cenotaph:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.sainthelena.gov.sh/remembrance-sunday-divine-services-2024/",
+        "title": "Jamestown Cenotaph, St Helena",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sh10-0.html",
+          "sha256": "a19f5433f0b2e349559f2309dcf8e7e719a783ead942ec6cad063b0691f80dad",
+          "uri": "https://www.sainthelena.gov.sh/remembrance-sunday-divine-services-2024/"
+        },
+        {
+          "filename": "osm-node-11417103425-1.json",
+          "sha256": "bd1b2bfc2e04de0f3902717cb746b25f1c7e03353dd3ff8a66e1659914134b4c",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/11417103425/1.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自具名地图要素的闭合轮廓内部。",
+        "point": [
+          -5.718345,
+          -15.925331
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/254448042/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "从原件重新提取圣赫勒拿历史环境调查第1509页，核对资产 10726（Prison）的名称和建筑或历史说明。按全量节点复建 OSM 轮廓 254448042 v4（The Prison），内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自具名地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Jamestown register describes a nineteenth-century prison building of rubble masonry and dressed stone, with a rear yard.",
+        "description_zh": "詹姆斯敦这座监狱建筑见于圣赫勒拿岛的历史环境调查。调查记载它建于19世纪，以毛石和加工石材砌筑，后方设有院落。",
+        "details": "詹姆斯敦这座监狱建筑见于圣赫勒拿岛的历史环境调查。调查记载它建于19世纪，以毛石和加工石材砌筑，后方设有院落。",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:jamestown-prison",
+          "countries": [
+            "SH"
+          ],
+          "note": "代表点取自具名地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10726 identifies Prison in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:jamestown-prison:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10726, p. 1509. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10726 · Prison",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1509"
+          }
+        },
+        "id": "auth:sh-public:jamestown-prison",
+        "location_precision": null,
+        "names": [
+          "圣赫勒拿詹姆斯敦历史监狱"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.718345,
+          -15.925331
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10726 identifies Prison in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:jamestown-prison:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10726, p. 1509. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10726 · Prison",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1509"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 254448042 and its member nodes map the extent associated with The Prison.",
+            "id": "auth:sh-public:jamestown-prison:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 254448042, revision 4, complete geometry snapshot. Original SHA-256 ceb4231664ab012f1dbf29cbf1b3cc4d60e020bcbb9cd8a5561432aeb5076540.",
+            "title": "OpenStreetMap · The Prison · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/254448042/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named The Prison.",
+            "id": "auth:sh-public:jamestown-prison:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 4, 2022-09-11. Original SHA-256 8ab9d4d2478fae41c47f03c86c181e658c011b27bdcb5db1825e340b327d9029.",
+            "title": "OpenStreetMap · The Prison · way 254448042",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/254448042/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sh-public:jamestown-prison:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1509",
+        "title": "Historic Prison, Jamestown, St Helena",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sh9-0.pdf",
+          "sha256": "9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c",
+          "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1509"
+        },
+        {
+          "filename": "osm-way-254448042.json",
+          "sha256": "ceb4231664ab012f1dbf29cbf1b3cc4d60e020bcbb9cd8a5561432aeb5076540",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/254448042/full.json"
+        },
+        {
+          "filename": "osm-way-254448042-4.json",
+          "sha256": "8ab9d4d2478fae41c47f03c86c181e658c011b27bdcb5db1825e340b327d9029",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/254448042/4.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自具名地图要素的闭合轮廓内部。",
+        "point": [
+          -5.702483,
+          -15.953205
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/35796242/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "从原件重新提取圣赫勒拿历史环境调查第783页，核对资产 10360（Prospect house）的名称和建筑或历史说明。按全量节点复建 OSM 轮廓 35796242 v2（Prospect House），内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自具名地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The historic environment survey associates this two-storey house with Governor Brooke and records a date stone bearing his name.",
+        "description_zh": "圣赫勒拿岛历史环境调查把这座两层建筑与总督布鲁克联系起来，并记录了刻有其姓名的纪年石。",
+        "details": "圣赫勒拿岛历史环境调查把这座两层建筑与总督布鲁克联系起来，并记录了刻有其姓名的纪年石。",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:prospect-house",
+          "countries": [
+            "SH"
+          ],
+          "note": "代表点取自具名地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10360 identifies Prospect house in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:prospect-house:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10360, p. 783. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10360 · Prospect house",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=783"
+          }
+        },
+        "id": "auth:sh-public:prospect-house",
+        "location_precision": null,
+        "names": [
+          "圣赫勒拿普罗斯佩克特宅邸"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.702483,
+          -15.953205
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10360 identifies Prospect house in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:prospect-house:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10360, p. 783. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10360 · Prospect house",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=783"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 35796242 and its member nodes map the extent associated with Prospect House.",
+            "id": "auth:sh-public:prospect-house:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 35796242, revision 2, complete geometry snapshot. Original SHA-256 c7288afa3aee12172d8afc5806412e8c48d70ed716e61a321e174a0c9e5f46cc.",
+            "title": "OpenStreetMap · Prospect House · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/35796242/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Prospect House.",
+            "id": "auth:sh-public:prospect-house:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2013-12-06. Original SHA-256 1dfe1e10be783a4345e45ab75b136f351d8caf579f0396e9aea1b020a3a846dd.",
+            "title": "OpenStreetMap · Prospect House · way 35796242",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/35796242/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sh-public:prospect-house:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=783",
+        "title": "Prospect House, St Helena",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sh9-0.pdf",
+          "sha256": "9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c",
+          "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=783"
+        },
+        {
+          "filename": "osm-way-35796242.json",
+          "sha256": "c7288afa3aee12172d8afc5806412e8c48d70ed716e61a321e174a0c9e5f46cc",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/35796242/full.json"
+        },
+        {
+          "filename": "osm-way-35796242-2.json",
+          "sha256": "1dfe1e10be783a4345e45ab75b136f351d8caf579f0396e9aea1b020a3a846dd",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/35796242/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自具名地图要素的闭合轮廓内部。",
+        "point": [
+          -5.712018,
+          -15.933082
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/464125475/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "从原件重新提取圣赫勒拿历史环境调查第1900页，核对资产 10928（Church of the Sacred Heart）的名称和建筑或历史说明。按全量节点复建 OSM 轮廓 464125475 v3（Sacred Heart Roman Catholic Church），内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自具名地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The island inventory dates this church to the earlier part of the nineteenth century and notes Gothic-style windows by its entrance.",
+        "description_zh": "圣赫勒拿岛的历史调查将詹姆斯敦圣心教堂列为19世纪较早期的建筑，记录了入口两侧的哥特风格窗户。",
+        "details": "圣赫勒拿岛的历史调查将詹姆斯敦圣心教堂列为19世纪较早期的建筑，记录了入口两侧的哥特风格窗户。",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:sacred-heart-church",
+          "countries": [
+            "SH"
+          ],
+          "note": "代表点取自具名地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10928 identifies Church of the Sacred Heart in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:sacred-heart-church:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10928, p. 1900. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10928 · Church of the Sacred Heart",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1900"
+          }
+        },
+        "id": "auth:sh-public:sacred-heart-church",
+        "location_precision": null,
+        "names": [
+          "圣赫勒拿詹姆斯敦圣心教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.712018,
+          -15.933082
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10928 identifies Church of the Sacred Heart in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:sacred-heart-church:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10928, p. 1900. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10928 · Church of the Sacred Heart",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1900"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 464125475 and its member nodes map the extent associated with Sacred Heart Roman Catholic Church.",
+            "id": "auth:sh-public:sacred-heart-church:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 464125475, revision 3, complete geometry snapshot. Original SHA-256 26ec4b306d7671498660e137d3be34828ab31758c4ca27c59fefdb9eccfd6ee5.",
+            "title": "OpenStreetMap · Sacred Heart Roman Catholic Church · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/464125475/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Sacred Heart Roman Catholic Church.",
+            "id": "auth:sh-public:sacred-heart-church:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2021-03-25. Original SHA-256 bb6c5abe634e1b58a874fc18370fa62883d0ee7138e4dfb7f4c1fb5f6a63bb7e.",
+            "title": "OpenStreetMap · Sacred Heart Roman Catholic Church · way 464125475",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/464125475/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sh-public:sacred-heart-church:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1900",
+        "title": "Church of the Sacred Heart, Jamestown, St Helena",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sh9-0.pdf",
+          "sha256": "9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c",
+          "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1900"
+        },
+        {
+          "filename": "osm-way-464125475.json",
+          "sha256": "26ec4b306d7671498660e137d3be34828ab31758c4ca27c59fefdb9eccfd6ee5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/464125475/full.json"
+        },
+        {
+          "filename": "osm-way-464125475-3.json",
+          "sha256": "bb6c5abe634e1b58a874fc18370fa62883d0ee7138e4dfb7f4c1fb5f6a63bb7e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/464125475/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自具名地图要素的闭合轮廓内部。",
+        "point": [
+          -5.717421,
+          -15.926306
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/557203455/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "从原件重新提取圣赫勒拿历史环境调查第1569页，核对资产 10756（The Star）的名称和建筑或历史说明。按全量节点复建 OSM 轮廓 557203455 v3（The Star），内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自具名地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Star combined commercial premises with accommodation above. The heritage inventory describes a two-storey masonry structure.",
+        "description_zh": "历史环境调查将詹姆斯敦的星号商楼描述为一座两层石砌建筑，商业用房上方另有居室。",
+        "details": "历史环境调查将詹姆斯敦的星号商楼描述为一座两层石砌建筑，商业用房上方另有居室。",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:the-star",
+          "countries": [
+            "SH"
+          ],
+          "note": "代表点取自具名地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10756 identifies The Star in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:the-star:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10756, p. 1569. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10756 · The Star",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1569"
+          }
+        },
+        "id": "auth:sh-public:the-star",
+        "location_precision": null,
+        "names": [
+          "圣赫勒拿詹姆斯敦星号老商楼"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.717421,
+          -15.926306
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10756 identifies The Star in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:the-star:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10756, p. 1569. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10756 · The Star",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1569"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 557203455 and its member nodes map the extent associated with The Star.",
+            "id": "auth:sh-public:the-star:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 557203455, revision 3, complete geometry snapshot. Original SHA-256 78f999b77198d84624ff6f9938594651a76d436cc444c44dc6f86192dd52bc98.",
+            "title": "OpenStreetMap · The Star · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/557203455/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named The Star.",
+            "id": "auth:sh-public:the-star:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2020-04-17. Original SHA-256 25569b94490b32a9a6fd81b5c6546d46f97d806ff87a735a307ae2b4e8a29ab6.",
+            "title": "OpenStreetMap · The Star · way 557203455",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/557203455/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sh-public:the-star:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1569",
+        "title": "The Star Historic Commercial Building, Jamestown, St Helena",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sh9-0.pdf",
+          "sha256": "9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c",
+          "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1569"
+        },
+        {
+          "filename": "osm-way-557203455.json",
+          "sha256": "78f999b77198d84624ff6f9938594651a76d436cc444c44dc6f86192dd52bc98",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/557203455/full.json"
+        },
+        {
+          "filename": "osm-way-557203455-3.json",
+          "sha256": "25569b94490b32a9a6fd81b5c6546d46f97d806ff87a735a307ae2b4e8a29ab6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/557203455/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自具名地图要素的闭合轮廓内部。",
+        "point": [
+          -12.313721,
+          -37.066661
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1267603663/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "交叉核对长艇博物馆的实物展示描述及另一次访岛记录将其与茅顶屋分列的说明。按全量节点复建 OSM 轮廓 1267603663 v6（Longboat Museum），内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自具名地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Tristan da Cunha · Official Website",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Longboat Museum exhibits a full-size traditional island boat. Island visitor reports name it separately from the Thatched House Museum.",
+        "description_zh": "岛上长艇博物馆展示实物长艇。当地访问记录分别提到了长艇博物馆和茅顶屋博物馆。",
+        "details": "岛上长艇博物馆展示实物长艇。当地访问记录分别提到了长艇博物馆和茅顶屋博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:tristan-longboat-museum",
+          "countries": [
+            "SH"
+          ],
+          "note": "代表点取自具名地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The visit report contrasts model longboats with the full-size boat displayed in the museum.",
+            "id": "auth:sh-public:tristan-longboat-museum:source-1",
+            "license": null,
+            "publisher": "Tristan da Cunha · Official Website",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 7817cc108d9538f63dbcdd513db9be43d76b986798e6339978f3e49682033e60.",
+            "title": "SA Agulhas II visitors’ activities 2026",
+            "uri": "https://www.tristandc.com/news-2026-10-26-agulhas-ii.php"
+          }
+        },
+        "id": "auth:sh-public:tristan-longboat-museum",
+        "location_precision": null,
+        "names": [
+          "特里斯坦-达库尼亚长艇博物馆"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -12.313721,
+          -37.066661
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The visit report contrasts model longboats with the full-size boat displayed in the museum.",
+            "id": "auth:sh-public:tristan-longboat-museum:source-1",
+            "license": null,
+            "publisher": "Tristan da Cunha · Official Website",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 7817cc108d9538f63dbcdd513db9be43d76b986798e6339978f3e49682033e60.",
+            "title": "SA Agulhas II visitors’ activities 2026",
+            "uri": "https://www.tristandc.com/news-2026-10-26-agulhas-ii.php"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The account names the Thatched House and Longboat museums.",
+            "id": "auth:sh-public:tristan-longboat-museum:source-2",
+            "license": null,
+            "publisher": "Tristan da Cunha · Official Website",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 136506e3f77c9ce6d68e6cbfb9b1105d26ea18c0c9f6e9fb7086b2fe60de7351.",
+            "title": "Visit of the SH Diana, November 2024",
+            "uri": "https://www.tristandc.com/shipping/news-2024-11-22-sh-diana.php"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 1267603663 and its member nodes map the extent associated with Longboat Museum.",
+            "id": "auth:sh-public:tristan-longboat-museum:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 1267603663, revision 6, complete geometry snapshot. Original SHA-256 115363ef96c482e9db794e9d2573345a64637cd2400e04120afcc81d3e914a8a.",
+            "title": "OpenStreetMap · Longboat Museum · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1267603663/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Longboat Museum.",
+            "id": "auth:sh-public:tristan-longboat-museum:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 6, 2026-12-09. Original SHA-256 91d8ea5661270ec8a9480bd47bdb205278f1a58e712d118c391afd6a6484733d.",
+            "title": "OpenStreetMap · Longboat Museum · way 1267603663",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1267603663/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sh-public:tristan-longboat-museum:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.tristandc.com/news-2026-10-26-agulhas-ii.php",
+        "title": "Longboat Museum, Tristan da Cunha",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sh7-1.html",
+          "sha256": "7817cc108d9538f63dbcdd513db9be43d76b986798e6339978f3e49682033e60",
+          "uri": "https://www.tristandc.com/news-2026-10-26-agulhas-ii.php"
+        },
+        {
+          "filename": "sh7-3.html",
+          "sha256": "136506e3f77c9ce6d68e6cbfb9b1105d26ea18c0c9f6e9fb7086b2fe60de7351",
+          "uri": "https://www.tristandc.com/shipping/news-2024-11-22-sh-diana.php"
+        },
+        {
+          "filename": "osm-way-1267603663.json",
+          "sha256": "115363ef96c482e9db794e9d2573345a64637cd2400e04120afcc81d3e914a8a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1267603663/full.json"
+        },
+        {
+          "filename": "osm-way-1267603663-6.json",
+          "sha256": "91d8ea5661270ec8a9480bd47bdb205278f1a58e712d118c391afd6a6484733d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1267603663/6.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "标示当代传统民居展示馆。代表点取自具名地图要素的闭合轮廓内部。",
+        "point": [
+          -12.305996,
+          -37.066738
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/917857454/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对照岛屿机构原页，复核茅顶屋博物馆的2012年新建说明、当地火山石和新西兰麻材料。按全量节点复建 OSM 轮廓 917857454 v11（Thatched House Museum），内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "标示当代传统民居展示馆。代表点取自具名地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Tristan da Cunha · Official Website",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Built in 2012 with local volcanic stone and a flax roof, this museum shows the island’s traditional cottage construction.",
+        "description_zh": "这座博物馆以当地火山石筑墙、以新西兰麻覆顶，展示特里斯坦-达库尼亚群岛的传统住宅形制。现存展示建筑建于2012年。",
+        "details": "这座博物馆以当地火山石筑墙、以新西兰麻覆顶，展示特里斯坦-达库尼亚群岛的传统住宅形制。现存展示建筑建于2012年。",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:tristan-thatched-cottage",
+          "countries": [
+            "SH"
+          ],
+          "note": "标示当代传统民居展示馆。代表点取自具名地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The island account describes a new museum cottage made of volcanic stone and flax.",
+            "id": "auth:sh-public:tristan-thatched-cottage:source-1",
+            "license": null,
+            "publisher": "Tristan da Cunha · Official Website",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 aeff4e595c2efaf0fcd9964bb26202b5b3c5d96f63d7ecfa05aee79a23ede0d5.",
+            "title": "Tristan da Cunha Thatched House Museum",
+            "uri": "https://tristandc.com/thatchedhouse.php"
+          }
+        },
+        "id": "auth:sh-public:tristan-thatched-cottage",
+        "location_precision": null,
+        "names": [
+          "特里斯坦-达库尼亚茅顶屋博物馆"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -12.305996,
+          -37.066738
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The island account describes a new museum cottage made of volcanic stone and flax.",
+            "id": "auth:sh-public:tristan-thatched-cottage:source-1",
+            "license": null,
+            "publisher": "Tristan da Cunha · Official Website",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 aeff4e595c2efaf0fcd9964bb26202b5b3c5d96f63d7ecfa05aee79a23ede0d5.",
+            "title": "Tristan da Cunha Thatched House Museum",
+            "uri": "https://tristandc.com/thatchedhouse.php"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 917857454 and its member nodes map the extent associated with Thatched House Museum.",
+            "id": "auth:sh-public:tristan-thatched-cottage:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 917857454, revision 11, complete geometry snapshot. Original SHA-256 7bb3408a59b8785a2cf37ecfd2139920e6d75e905e9aa46e74876740af4d66ad.",
+            "title": "OpenStreetMap · Thatched House Museum · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/917857454/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Thatched House Museum.",
+            "id": "auth:sh-public:tristan-thatched-cottage:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 11, 2026-11-01. Original SHA-256 31e7729e523c3271333409e46e736053a8ce418c22378beb917fd39d28f7c59b.",
+            "title": "OpenStreetMap · Thatched House Museum · way 917857454",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/917857454/11.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sh-public:tristan-thatched-cottage:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://tristandc.com/thatchedhouse.php",
+        "title": "Thatched House Museum, Tristan da Cunha",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sh3-1.html",
+          "sha256": "aeff4e595c2efaf0fcd9964bb26202b5b3c5d96f63d7ecfa05aee79a23ede0d5",
+          "uri": "https://tristandc.com/thatchedhouse.php"
+        },
+        {
+          "filename": "osm-way-917857454.json",
+          "sha256": "7bb3408a59b8785a2cf37ecfd2139920e6d75e905e9aa46e74876740af4d66ad",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/917857454/full.json"
+        },
+        {
+          "filename": "osm-way-917857454-11.json",
+          "sha256": "31e7729e523c3271333409e46e736053a8ce418c22378beb917fd39d28f7c59b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/917857454/11.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自具名地图要素的闭合轮廓内部。",
+        "point": [
+          -5.717638,
+          -15.925832
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/254448047/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "从原件重新提取圣赫勒拿历史环境调查第1541页，核对资产 10742（Wellington House）的名称和建筑或历史说明。按全量节点复建 OSM 轮廓 254448047 v3（Wellington House），内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自具名地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The survey of Wellington House identifies four dormers above a five-bay elevation and notes the basement beneath its two storeys.",
+        "description_zh": "詹姆斯敦惠灵顿宅邸的立面分为五个开间，屋顶设四扇老虎窗。这座两层建筑下方另有地下室。",
+        "details": "詹姆斯敦惠灵顿宅邸的立面分为五个开间，屋顶设四扇老虎窗。这座两层建筑下方另有地下室。",
+        "geography": {
+          "authority_id": "supplement:auth:sh-public:wellington-house",
+          "countries": [
+            "SH"
+          ],
+          "note": "代表点取自具名地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10742 identifies Wellington House in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:wellington-house:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10742, p. 1541. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10742 · Wellington House",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1541"
+          }
+        },
+        "id": "auth:sh-public:wellington-house",
+        "location_precision": null,
+        "names": [
+          "圣赫勒拿詹姆斯敦惠灵顿宅邸"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.717638,
+          -15.925832
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Asset 10742 identifies Wellington House in the Saint Helena historic environment survey.",
+            "id": "auth:sh-public:wellington-house:source-1",
+            "license": null,
+            "publisher": "Saint Helena Historic Environment Record · hosted by Saint Helena Island Info",
+            "revision": "Printed 15 May 2012. Asset 10742, p. 1541. Original SHA-256 9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c.",
+            "title": "Saint Helena Historic Environment Record · 10742 · Wellington House",
+            "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1541"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 254448047 and its member nodes map the extent associated with Wellington House.",
+            "id": "auth:sh-public:wellington-house:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 254448047, revision 3, complete geometry snapshot. Original SHA-256 d8edc8d00616242a289243e1307ce32966e9dd71dac692d5966dd0afac363ee6.",
+            "title": "OpenStreetMap · Wellington House · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/254448047/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Wellington House.",
+            "id": "auth:sh-public:wellington-house:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2026-06-04. Original SHA-256 0dcd8bbb405f1264b775662f74dc45f59df4515a2abdabbae400c71da1bcd284.",
+            "title": "OpenStreetMap · Wellington House · way 254448047",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/254448047/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sh-public:wellington-house:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1541",
+        "title": "Wellington House, Jamestown, St Helena",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sh9-0.pdf",
+          "sha256": "9ce4d6afbefa4a7d26d8c3cd45703933cfd8aaa10a628c5c80d35ff6d457dc8c",
+          "uri": "https://sainthelenaisland.info/historicenvironmentrecord2012.pdf#page=1541"
+        },
+        {
+          "filename": "osm-way-254448047.json",
+          "sha256": "d8edc8d00616242a289243e1307ce32966e9dd71dac692d5966dd0afac363ee6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/254448047/full.json"
+        },
+        {
+          "filename": "osm-way-254448047-3.json",
+          "sha256": "0dcd8bbb405f1264b775662f74dc45f59df4515a2abdabbae400c71da1bcd284",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/254448047/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "圣赫勒拿历史环境名录与特里斯坦群岛文化场馆"
+}

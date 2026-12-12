@@ -1,0 +1,893 @@
+{
+  "base_count": 11076,
+  "base_ids_sha256": "7827aec427cb9dd1a364a814da15bb8c33f2f33c2ee156e97eb1ea6b99c83b11",
+  "base_sites_sha256": "fd614735a22d39f460af3003e75407477fe68a56ecd29a87622b9d4dbfadc0ce",
+  "cohort_version": "cocos-registered-houses-and-graves-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+        "point": [
+          96.896278,
+          -12.115492
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取澳大利亚联邦遗产名录条目 105361，核对对象、登记状态与说明。以 PLACE_ID 对应空间库 FID 274，核验几何、不重叠性及 GDA94 转换后的面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Australian Heritage Database",
+          "Australian Government · Department of the Environment"
+        ],
+        "description": "The heritage record associates this nineteenth-century grave on Home Island with the islands’ shipping history. It identifies two brick-edged graves, one belonging to a dog.",
+        "description_zh": "霍姆岛的巴拉德船长墓与19世纪当地航运史有关。遗产名录记载这里有两处以砖围砌的墓葬，一座为船长墓，另一座为犬墓。",
+        "details": "霍姆岛的巴拉德船长墓与19世纪当地航运史有关。遗产名录记载这里有两处以砖围砌的墓葬，一座为船长墓，另一座为犬墓。",
+        "geography": {
+          "authority_id": "supplement:auth:cc-public:ballard-grave",
+          "countries": [
+            "CC"
+          ],
+          "note": "取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The register links Captain Ballard’s grave with nineteenth-century maritime trade and records a second, smaller grave.",
+            "id": "auth:cc-public:ballard-grave:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105361. Original SHA-256 dbf89bcfc084abe5fb8b88b5b5c636f90c5b07c602db4b1407b5d9cf0eb86860.",
+            "title": "Captain Ballards Grave · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105361"
+          }
+        },
+        "id": "auth:cc-public:ballard-grave",
+        "location_precision": null,
+        "names": [
+          "科科斯群岛霍姆岛巴拉德船长墓"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          96.896278,
+          -12.115492
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The register links Captain Ballard’s grave with nineteenth-century maritime trade and records a second, smaller grave.",
+            "id": "auth:cc-public:ballard-grave:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105361. Original SHA-256 dbf89bcfc084abe5fb8b88b5b5c636f90c5b07c602db4b1407b5d9cf0eb86860.",
+            "title": "Captain Ballards Grave · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105361"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Feature 274 represents registered place 105361, Captain Ballards Grave.",
+            "id": "auth:cc-public:ballard-grave:source-2",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "SDE_COMMONWEALTH_HER_LIST, FID 274, PLACE_ID 105361. Original SHA-256 97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a.",
+            "title": "Commonwealth Heritage List spatial database · Captain Ballards Grave",
+            "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The catalogue records the licensing and origin of the published spatial archive.",
+            "id": "auth:cc-public:ballard-grave:source-3",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "Dataset 4c954a30-7074-419e-a6da-dbfda0d3d3de. Original SHA-256 4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1.",
+            "title": "Commonwealth Heritage List Spatial Database (CHL) · data.gov.au",
+            "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+          }
+        ],
+        "source_uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105361",
+        "title": "Captain Ballard’s Grave, Home Island, Cocos (Keeling) Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ah-105361.html",
+          "sha256": "dbf89bcfc084abe5fb8b88b5b5c636f90c5b07c602db4b1407b5d9cf0eb86860",
+          "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105361"
+        },
+        {
+          "filename": "au-chl.zip",
+          "sha256": "97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a",
+          "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+        },
+        {
+          "filename": "au-chl-licence.json",
+          "sha256": "4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1",
+          "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。整组仅保留一个点。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+        "point": [
+          96.833007,
+          -12.193214
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取澳大利亚联邦遗产名录条目 105358，核对对象、登记状态与说明。以 PLACE_ID 对应空间库 FID 47，核验几何、不重叠性及 GDA94 转换后的面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。整组仅保留一个点。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Australian Heritage Database",
+          "Australian Government · Department of the Environment"
+        ],
+        "description": "These two timber-framed houses came from a former signal and rescue station on Direction Island. They were moved to West Island after 1966.",
+        "description_zh": "这两座木构住宅原属迪雷克申岛的通信救援站，1966年后迁至西岛。",
+        "details": "这两座木构住宅原属迪雷克申岛的通信救援站，1966年后迁至西岛。",
+        "geography": {
+          "authority_id": "supplement:auth:cc-public:direction-island-houses",
+          "countries": [
+            "CC"
+          ],
+          "note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。整组仅保留一个点。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The register identifies two timber-framed houses relocated from Direction Island.",
+            "id": "auth:cc-public:direction-island-houses:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105358. Original SHA-256 8d26124bd2fa45154a12ab9f34201ccda1076fce3370e87ee8d0b19e1bc55970.",
+            "title": "Direction Island (DI) Houses · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105358"
+          }
+        },
+        "id": "auth:cc-public:direction-island-houses",
+        "location_precision": null,
+        "names": [
+          "科科斯群岛西岛原迪雷克申岛住宅"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          96.833007,
+          -12.193214
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The register identifies two timber-framed houses relocated from Direction Island.",
+            "id": "auth:cc-public:direction-island-houses:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105358. Original SHA-256 8d26124bd2fa45154a12ab9f34201ccda1076fce3370e87ee8d0b19e1bc55970.",
+            "title": "Direction Island (DI) Houses · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105358"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Feature 47 represents registered place 105358, Direction Island (DI) Houses.",
+            "id": "auth:cc-public:direction-island-houses:source-2",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "SDE_COMMONWEALTH_HER_LIST, FID 47, PLACE_ID 105358. Original SHA-256 97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a.",
+            "title": "Commonwealth Heritage List spatial database · Direction Island (DI) Houses",
+            "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The catalogue records the licensing and origin of the published spatial archive.",
+            "id": "auth:cc-public:direction-island-houses:source-3",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "Dataset 4c954a30-7074-419e-a6da-dbfda0d3d3de. Original SHA-256 4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1.",
+            "title": "Commonwealth Heritage List Spatial Database (CHL) · data.gov.au",
+            "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+          }
+        ],
+        "source_uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105358",
+        "title": "Relocated Direction Island Houses, West Island, Cocos (Keeling) Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ah-105358.html",
+          "sha256": "8d26124bd2fa45154a12ab9f34201ccda1076fce3370e87ee8d0b19e1bc55970",
+          "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105358"
+        },
+        {
+          "filename": "au-chl.zip",
+          "sha256": "97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a",
+          "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+        },
+        {
+          "filename": "au-chl-licence.json",
+          "sha256": "4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1",
+          "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+        "point": [
+          96.833272,
+          -12.194057
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取澳大利亚联邦遗产名录条目 105359，核对对象、登记状态与说明。以 PLACE_ID 对应空间库 FID 272，核验几何、不重叠性及 GDA94 转换后的面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Australian Heritage Database",
+          "Australian Government · Department of the Environment"
+        ],
+        "description": "The heritage register identifies two elevated houses at the southern edge of the West Island residential area. Their layout was adapted to local climatic conditions.",
+        "description_zh": "西岛历史住宅区南缘的两座架空住宅在联邦遗产名录中单独登记。住宅布局考虑了当地的气候条件。",
+        "details": "西岛历史住宅区南缘的两座架空住宅在联邦遗产名录中单独登记。住宅布局考虑了当地的气候条件。",
+        "geography": {
+          "authority_id": "supplement:auth:cc-public:elevated-houses",
+          "countries": [
+            "CC"
+          ],
+          "note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The register describes two elevated houses at the southern end of the residential area.",
+            "id": "auth:cc-public:elevated-houses:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105359. Original SHA-256 5766bd3aad0ef57835dd9fd83cf43601dd488e547404150911543df2c0454f4d.",
+            "title": "West Island Elevated Houses · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105359"
+          }
+        },
+        "id": "auth:cc-public:elevated-houses",
+        "location_precision": null,
+        "names": [
+          "科科斯群岛西岛架空住宅组"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          96.833272,
+          -12.194057
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The register describes two elevated houses at the southern end of the residential area.",
+            "id": "auth:cc-public:elevated-houses:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105359. Original SHA-256 5766bd3aad0ef57835dd9fd83cf43601dd488e547404150911543df2c0454f4d.",
+            "title": "West Island Elevated Houses · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105359"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Feature 272 represents registered place 105359, West Island Elevated Houses.",
+            "id": "auth:cc-public:elevated-houses:source-2",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "SDE_COMMONWEALTH_HER_LIST, FID 272, PLACE_ID 105359. Original SHA-256 97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a.",
+            "title": "Commonwealth Heritage List spatial database · West Island Elevated Houses",
+            "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The catalogue records the licensing and origin of the published spatial archive.",
+            "id": "auth:cc-public:elevated-houses:source-3",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "Dataset 4c954a30-7074-419e-a6da-dbfda0d3d3de. Original SHA-256 4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1.",
+            "title": "Commonwealth Heritage List Spatial Database (CHL) · data.gov.au",
+            "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+          }
+        ],
+        "source_uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105359",
+        "title": "West Island Elevated Houses, Cocos (Keeling) Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ah-105359.html",
+          "sha256": "5766bd3aad0ef57835dd9fd83cf43601dd488e547404150911543df2c0454f4d",
+          "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105359"
+        },
+        {
+          "filename": "au-chl.zip",
+          "sha256": "97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a",
+          "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+        },
+        {
+          "filename": "au-chl-licence.json",
+          "sha256": "4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1",
+          "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+        "point": [
+          96.832787,
+          -12.193793
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取澳大利亚联邦遗产名录条目 105360，核对对象、登记状态与说明。以 PLACE_ID 对应空间库 FID 273，核验几何、不重叠性及 GDA94 转换后的面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Australian Heritage Database",
+          "Australian Government · Department of the Environment"
+        ],
+        "description": "Government House was built on West Island around 1953. The house and its garden occupy a seafront site at the southern end of the housing precinct.",
+        "description_zh": "西岛政府官邸约建于1953年。住宅与花园位于西岛历史住宅区南端，面向海岸。",
+        "details": "西岛政府官邸约建于1953年。住宅与花园位于西岛历史住宅区南端，面向海岸。",
+        "geography": {
+          "authority_id": "supplement:auth:cc-public:government-house",
+          "countries": [
+            "CC"
+          ],
+          "note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The heritage entry dates Government House to about 1953 and notes its oceanfront garden.",
+            "id": "auth:cc-public:government-house:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105360. Original SHA-256 4c605fb13e72737ff123d82b9e678bd052125cc752511c643a56aa420291053b.",
+            "title": "Government House · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105360"
+          }
+        },
+        "id": "auth:cc-public:government-house",
+        "location_precision": null,
+        "names": [
+          "科科斯群岛西岛政府官邸"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          96.832787,
+          -12.193793
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The heritage entry dates Government House to about 1953 and notes its oceanfront garden.",
+            "id": "auth:cc-public:government-house:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105360. Original SHA-256 4c605fb13e72737ff123d82b9e678bd052125cc752511c643a56aa420291053b.",
+            "title": "Government House · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105360"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Feature 273 represents registered place 105360, Government House.",
+            "id": "auth:cc-public:government-house:source-2",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "SDE_COMMONWEALTH_HER_LIST, FID 273, PLACE_ID 105360. Original SHA-256 97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a.",
+            "title": "Commonwealth Heritage List spatial database · Government House",
+            "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The catalogue records the licensing and origin of the published spatial archive.",
+            "id": "auth:cc-public:government-house:source-3",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "Dataset 4c954a30-7074-419e-a6da-dbfda0d3d3de. Original SHA-256 4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1.",
+            "title": "Commonwealth Heritage List Spatial Database (CHL) · data.gov.au",
+            "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+          }
+        ],
+        "source_uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105360",
+        "title": "Government House, West Island, Cocos (Keeling) Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ah-105360.html",
+          "sha256": "4c605fb13e72737ff123d82b9e678bd052125cc752511c643a56aa420291053b",
+          "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105360"
+        },
+        {
+          "filename": "au-chl.zip",
+          "sha256": "97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a",
+          "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+        },
+        {
+          "filename": "au-chl-licence.json",
+          "sha256": "4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1",
+          "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+        "point": [
+          96.898113,
+          -12.118884
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取澳大利亚联邦遗产名录条目 105362，核对对象、登记状态与说明。以 PLACE_ID 对应空间库 FID 275，核验几何、不重叠性及 GDA94 转换后的面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Australian Heritage Database",
+          "Australian Government · Department of the Environment"
+        ],
+        "description": "The register records three graves on Home Island dating to the late nineteenth century. It identifies Suma’s grave within this group.",
+        "description_zh": "澳大利亚遗产名录记录了霍姆岛这组19世纪末的移民墓葬。这里共有三座墓，包括苏玛墓。",
+        "details": "澳大利亚遗产名录记录了霍姆岛这组19世纪末的移民墓葬。这里共有三座墓，包括苏玛墓。",
+        "geography": {
+          "authority_id": "supplement:auth:cc-public:settlers-graves",
+          "countries": [
+            "CC"
+          ],
+          "note": "取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The heritage entry records a group of three graves including Suma’s.",
+            "id": "auth:cc-public:settlers-graves:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105362. Original SHA-256 d4cf21f224d99fbe4b158c6de524f9ba471b3ae4af2359f64ebccaa94eafe6e2.",
+            "title": "Early Settlers Graves · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105362"
+          }
+        },
+        "id": "auth:cc-public:settlers-graves",
+        "location_precision": null,
+        "names": [
+          "科科斯群岛霍姆岛早期移民墓群"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          96.898113,
+          -12.118884
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The heritage entry records a group of three graves including Suma’s.",
+            "id": "auth:cc-public:settlers-graves:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105362. Original SHA-256 d4cf21f224d99fbe4b158c6de524f9ba471b3ae4af2359f64ebccaa94eafe6e2.",
+            "title": "Early Settlers Graves · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105362"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Feature 275 represents registered place 105362, Early Settlers Graves.",
+            "id": "auth:cc-public:settlers-graves:source-2",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "SDE_COMMONWEALTH_HER_LIST, FID 275, PLACE_ID 105362. Original SHA-256 97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a.",
+            "title": "Commonwealth Heritage List spatial database · Early Settlers Graves",
+            "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The catalogue records the licensing and origin of the published spatial archive.",
+            "id": "auth:cc-public:settlers-graves:source-3",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "Dataset 4c954a30-7074-419e-a6da-dbfda0d3d3de. Original SHA-256 4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1.",
+            "title": "Commonwealth Heritage List Spatial Database (CHL) · data.gov.au",
+            "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+          }
+        ],
+        "source_uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105362",
+        "title": "Early Settlers’ Graves, Home Island, Cocos (Keeling) Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ah-105362.html",
+          "sha256": "d4cf21f224d99fbe4b158c6de524f9ba471b3ae4af2359f64ebccaa94eafe6e2",
+          "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105362"
+        },
+        {
+          "filename": "au-chl.zip",
+          "sha256": "97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a",
+          "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+        },
+        {
+          "filename": "au-chl-licence.json",
+          "sha256": "4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1",
+          "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。整组仅保留一个点。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+        "point": [
+          96.832738,
+          -12.192772
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取澳大利亚联邦遗产名录条目 105357，核对对象、登记状态与说明。以 PLACE_ID 对应空间库 FID 36，核验几何、不重叠性及 GDA94 转换后的面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。整组仅保留一个点。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Australian Heritage Database",
+          "Australian Government · Department of the Environment"
+        ],
+        "description": "The Type 2 houses were part of a programme of accommodation for government employees on West Island. Their elevated design reflects the local climate.",
+        "description_zh": "西岛二型住宅组属于当地为政府雇员建设的住房，建筑采用适应岛屿气候的架空设计。",
+        "details": "西岛二型住宅组属于当地为政府雇员建设的住房，建筑采用适应岛屿气候的架空设计。",
+        "geography": {
+          "authority_id": "supplement:auth:cc-public:type-2-residences",
+          "countries": [
+            "CC"
+          ],
+          "note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。整组仅保留一个点。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The listed group comprises elevated government housing adapted to the climate of the islands.",
+            "id": "auth:cc-public:type-2-residences:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105357. Original SHA-256 b911a179e318ff1a53119d1b2e0a30ea7e144be6785dbf2a693fa40895724b23.",
+            "title": "Type 2 Residences · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105357"
+          }
+        },
+        "id": "auth:cc-public:type-2-residences",
+        "location_precision": null,
+        "names": [
+          "科科斯群岛西岛二型住宅组"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          96.832738,
+          -12.192772
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The listed group comprises elevated government housing adapted to the climate of the islands.",
+            "id": "auth:cc-public:type-2-residences:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105357. Original SHA-256 b911a179e318ff1a53119d1b2e0a30ea7e144be6785dbf2a693fa40895724b23.",
+            "title": "Type 2 Residences · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105357"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Feature 36 represents registered place 105357, Type 2 Residences.",
+            "id": "auth:cc-public:type-2-residences:source-2",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "SDE_COMMONWEALTH_HER_LIST, FID 36, PLACE_ID 105357. Original SHA-256 97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a.",
+            "title": "Commonwealth Heritage List spatial database · Type 2 Residences",
+            "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The catalogue records the licensing and origin of the published spatial archive.",
+            "id": "auth:cc-public:type-2-residences:source-3",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "Dataset 4c954a30-7074-419e-a6da-dbfda0d3d3de. Original SHA-256 4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1.",
+            "title": "Commonwealth Heritage List Spatial Database (CHL) · data.gov.au",
+            "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+          }
+        ],
+        "source_uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105357",
+        "title": "Type 2 Residences, West Island, Cocos (Keeling) Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ah-105357.html",
+          "sha256": "b911a179e318ff1a53119d1b2e0a30ea7e144be6785dbf2a693fa40895724b23",
+          "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105357"
+        },
+        {
+          "filename": "au-chl.zip",
+          "sha256": "97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a",
+          "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+        },
+        {
+          "filename": "au-chl-licence.json",
+          "sha256": "4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1",
+          "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。整组仅保留一个点。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+        "point": [
+          96.831007,
+          -12.191234
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取澳大利亚联邦遗产名录条目 105408，核对对象、登记状态与说明。以 PLACE_ID 对应空间库 FID 183，核验几何、不重叠性及 GDA94 转换后的面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。整组仅保留一个点。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Australian Heritage Database",
+          "Australian Government · Department of the Environment"
+        ],
+        "description": "The heritage inventory records a group of twenty Type T houses on West Island built during the 1950s and upgraded in 1979.",
+        "description_zh": "西岛T型住宅组包括20座建于20世纪50年代的住宅。遗产名录记载，住宅在1979年进行了改造。",
+        "details": "西岛T型住宅组包括20座建于20世纪50年代的住宅。遗产名录记载，住宅在1979年进行了改造。",
+        "geography": {
+          "authority_id": "supplement:auth:cc-public:type-t-houses",
+          "countries": [
+            "CC"
+          ],
+          "note": "登记范围位于西岛住宅区内，本条单列独立登记的建筑。整组仅保留一个点。取澳大利亚联邦遗产名录该项轮廓的面内代表点，由 GDA94 转为 WGS84，经纬度保留六位小数。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The register describes a group of twenty houses dating to the 1950s.",
+            "id": "auth:cc-public:type-t-houses:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105408. Original SHA-256 e1f47a577df7c0d1da51e10c01080f2b89c7ca22f8cc6f7af8f1633bf2c14d8f.",
+            "title": "Type T Houses Precinct · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105408"
+          }
+        },
+        "id": "auth:cc-public:type-t-houses",
+        "location_precision": null,
+        "names": [
+          "科科斯群岛西岛T型住宅组"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          96.831007,
+          -12.191234
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The register describes a group of twenty houses dating to the 1950s.",
+            "id": "auth:cc-public:type-t-houses:source-1",
+            "license": null,
+            "publisher": "Australian Heritage Database",
+            "revision": "Online place record 105408. Original SHA-256 e1f47a577df7c0d1da51e10c01080f2b89c7ca22f8cc6f7af8f1633bf2c14d8f.",
+            "title": "Type T Houses Precinct · Commonwealth Heritage List",
+            "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105408"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Feature 183 represents registered place 105408, Type T Houses Precinct.",
+            "id": "auth:cc-public:type-t-houses:source-2",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "SDE_COMMONWEALTH_HER_LIST, FID 183, PLACE_ID 105408. Original SHA-256 97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a.",
+            "title": "Commonwealth Heritage List spatial database · Type T Houses Precinct",
+            "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The catalogue records the licensing and origin of the published spatial archive.",
+            "id": "auth:cc-public:type-t-houses:source-3",
+            "license": "CC BY 3.0 Australia, © Commonwealth of Australia (Department of the Environment), 2013",
+            "publisher": "Australian Government · Department of the Environment",
+            "revision": "Dataset 4c954a30-7074-419e-a6da-dbfda0d3d3de. Original SHA-256 4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1.",
+            "title": "Commonwealth Heritage List Spatial Database (CHL) · data.gov.au",
+            "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+          }
+        ],
+        "source_uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105408",
+        "title": "Type T Houses Precinct, West Island, Cocos (Keeling) Islands",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ah-105408.html",
+          "sha256": "e1f47a577df7c0d1da51e10c01080f2b89c7ca22f8cc6f7af8f1633bf2c14d8f",
+          "uri": "https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105408"
+        },
+        {
+          "filename": "au-chl.zip",
+          "sha256": "97f019a39fef4e38952038289c8e566ed39285e545573e73cc1dfa670cc0b09a",
+          "uri": "https://data.gov.au/data/dataset/4c954a30-7074-419e-a6da-dbfda0d3d3de/resource/a1260575-efe1-4bfa-a303-b5382fdffbc6/download/57720684-4948-45db-a2c8-37259d531d87.zip"
+        },
+        {
+          "filename": "au-chl-licence.json",
+          "sha256": "4ee98c99544e455a0ae7d621ba067f0b484fbdb3ba5030ef10018b5571ed93a1",
+          "uri": "https://data.gov.au/data/api/3/action/package_show?id=4c954a30-7074-419e-a6da-dbfda0d3d3de"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "科科斯群岛的登记住宅与早期墓地"
+}
