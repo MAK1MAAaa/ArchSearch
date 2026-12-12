@@ -1,0 +1,2603 @@
+{
+  "base_count": 12541,
+  "base_ids_sha256": "7f3dfe315fce046381021f2ee8c8764c134a7c01d0e336557c4b88d6ac8ff916",
+  "base_sites_sha256": "b0f1a602c82706cf6ebef3bc83ecb3122a1c77e18d1f241a1fd23befe36ac042",
+  "cohort_version": "finnish-vark-hillforts-and-castles-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100528，古迹登记编号 50010023。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          22.15512712,
+          61.10609302
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100528",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100528 对应单个 Mj_tunnus 50010023，核对 Linnavuori, Eura、双语地名、类别 muinaislinnat、Ajoitus 分期 rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100528，古迹登记编号 50010023。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Linnavuori in Eura as a hillfort. The register associates the site with the Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Eura 的欧拉林纳沃里山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "details": "芬兰国家遗产局把 Eura 的欧拉林纳沃里山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100528",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100528，古迹登记编号 50010023。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnavuori · muinaislinnat · Eura · VARK 100528 · 50010023",
+            "id": "auth:fi-vark:100528:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100528. Mj_tunnus=50010023. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnavuori, Eura",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100528"
+          }
+        },
+        "id": "auth:fi-vark:100528",
+        "location_precision": null,
+        "names": [
+          "欧拉林纳沃里山堡遗址",
+          "Linnavuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          22.15512712,
+          61.10609302
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnavuori · muinaislinnat · Eura · VARK 100528 · 50010023",
+            "id": "auth:fi-vark:100528:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100528. Mj_tunnus=50010023. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnavuori, Eura",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100528"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100528",
+        "title": "Linnavuori, Eura",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100528"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100539，古迹登记编号 220010022。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          23.66903504,
+          60.04785643
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100539",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100539 对应单个 Mj_tunnus 220010022，核对 Bockklint, Raasepori、双语地名、类别 muinaislinnat、Ajoitus 分期 rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100539，古迹登记编号 220010022。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Bockklint in Raasepori as a hillfort. The register associates the site with the Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Raasepori 的博克克林特山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "details": "芬兰国家遗产局把 Raasepori 的博克克林特山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100539",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100539，古迹登记编号 220010022。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Bockklint · muinaislinnat · Raasepori · VARK 100539 · 220010022",
+            "id": "auth:fi-vark:100539:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100539. Mj_tunnus=220010022. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Bockklint, Raasepori",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100539"
+          }
+        },
+        "id": "auth:fi-vark:100539",
+        "location_precision": null,
+        "names": [
+          "博克克林特山堡遗址",
+          "Bockklint"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.66903504,
+          60.04785643
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bockklint · muinaislinnat · Raasepori · VARK 100539 · 220010022",
+            "id": "auth:fi-vark:100539:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100539. Mj_tunnus=220010022. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Bockklint, Raasepori",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100539"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100539",
+        "title": "Bockklint, Raasepori",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100539"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100540，古迹登记编号 223010003。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          23.76169986,
+          60.2118297
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100540",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100540 对应单个 Mj_tunnus 223010003，核对 Uusipyölin linnavuori, Lohja、双语地名、类别 muinaislinnat、Ajoitus 分期 keskiaikainen, rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100540，古迹登记编号 223010003。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Uusipyölin linnavuori in Lohja as a hillfort. The register associates the site with the medieval period and Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Lohja 的乌西皮厄利山堡遗址列为国家重要考古遗址，分期栏标注为中世纪、铁器时代。",
+        "details": "芬兰国家遗产局把 Lohja 的乌西皮厄利山堡遗址列为国家重要考古遗址，分期栏标注为中世纪、铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100540",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100540，古迹登记编号 223010003。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Uusipyölin linnavuori · muinaislinnat · Lohja · VARK 100540 · 223010003",
+            "id": "auth:fi-vark:100540:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100540. Mj_tunnus=223010003. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen, rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Uusipyölin linnavuori, Lohja",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100540"
+          }
+        },
+        "id": "auth:fi-vark:100540",
+        "location_precision": null,
+        "names": [
+          "乌西皮厄利山堡遗址",
+          "Uusipyölin linnavuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.76169986,
+          60.2118297
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Uusipyölin linnavuori · muinaislinnat · Lohja · VARK 100540 · 223010003",
+            "id": "auth:fi-vark:100540:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100540. Mj_tunnus=223010003. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen, rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Uusipyölin linnavuori, Lohja",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100540"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100540",
+        "title": "Uusipyölin linnavuori, Lohja",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100540"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100626，古迹登记编号 481500001。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          22.00555502,
+          60.53467022
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100626",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100626 对应单个 Mj_tunnus 481500001，核对 Stenberga, Masku、双语地名、类别 linnat、Ajoitus 分期 keskiaikainen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100626，古迹登记编号 481500001。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Stenberga in Masku as a castle site. The register associates the site with the medieval period.",
+        "description_zh": "芬兰国家遗产局把 Masku 的斯滕贝里城堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "details": "芬兰国家遗产局把 Masku 的斯滕贝里城堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100626",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100626，古迹登记编号 481500001。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Stenberga · linnat · Masku · VARK 100626 · 481500001",
+            "id": "auth:fi-vark:100626:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100626. Mj_tunnus=481500001. Alatyyppi=linnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Stenberga, Masku",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100626"
+          }
+        },
+        "id": "auth:fi-vark:100626",
+        "location_precision": null,
+        "names": [
+          "斯滕贝里城堡遗址",
+          "Stenberga"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          22.00555502,
+          60.53467022
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Stenberga · linnat · Masku · VARK 100626 · 481500001",
+            "id": "auth:fi-vark:100626:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100626. Mj_tunnus=481500001. Alatyyppi=linnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Stenberga, Masku",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100626"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100626",
+        "title": "Stenberga, Masku",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100626"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100627，古迹登记编号 499500009。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          21.7212794,
+          63.06948902
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100627",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100627 对应单个 Mj_tunnus 499500009，核对 Korsholma, Vaasa、双语地名、类别 linnat、Ajoitus 分期 historiallinen, keskiaikainen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100627，古迹登记编号 499500009。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Korsholma in Vaasa as a castle site. The register associates the site with the historical period and medieval period.",
+        "description_zh": "芬兰国家遗产局把 Vaasa 的科什霍尔马城堡遗址列为国家重要考古遗址，分期栏标注为历史时期、中世纪。",
+        "details": "芬兰国家遗产局把 Vaasa 的科什霍尔马城堡遗址列为国家重要考古遗址，分期栏标注为历史时期、中世纪。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100627",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100627，古迹登记编号 499500009。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Korsholma · linnat · Vaasa · VARK 100627 · 499500009",
+            "id": "auth:fi-vark:100627:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100627. Mj_tunnus=499500009. Alatyyppi=linnat. Ajoitus=historiallinen, keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Korsholma, Vaasa",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100627"
+          }
+        },
+        "id": "auth:fi-vark:100627",
+        "location_precision": null,
+        "names": [
+          "科什霍尔马城堡遗址",
+          "Korsholma"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          21.7212794,
+          63.06948902
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Korsholma · linnat · Vaasa · VARK 100627 · 499500009",
+            "id": "auth:fi-vark:100627:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100627. Mj_tunnus=499500009. Alatyyppi=linnat. Ajoitus=historiallinen, keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Korsholma, Vaasa",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100627"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100627",
+        "title": "Korsholma, Vaasa",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100627"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100634，古迹登记编号 623010008。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          27.94754975,
+          61.55645818
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100634",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100634 对应单个 Mj_tunnus 623010008，核对 Ihanteensalo, Puumala、双语地名、类别 muinaislinnat、Ajoitus 分期 rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100634，古迹登记编号 623010008。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Ihanteensalo in Puumala as a hillfort. The register associates the site with the Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Puumala 的伊汉滕萨洛山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "details": "芬兰国家遗产局把 Puumala 的伊汉滕萨洛山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100634",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100634，古迹登记编号 623010008。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Ihanteensalo · muinaislinnat · Puumala · VARK 100634 · 623010008",
+            "id": "auth:fi-vark:100634:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100634. Mj_tunnus=623010008. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Ihanteensalo, Puumala",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100634"
+          }
+        },
+        "id": "auth:fi-vark:100634",
+        "location_precision": null,
+        "names": [
+          "伊汉滕萨洛山堡遗址",
+          "Ihanteensalo"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.94754975,
+          61.55645818
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Ihanteensalo · muinaislinnat · Puumala · VARK 100634 · 623010008",
+            "id": "auth:fi-vark:100634:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100634. Mj_tunnus=623010008. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Ihanteensalo, Puumala",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100634"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100634",
+        "title": "Ihanteensalo, Puumala",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100634"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100659，古迹登记编号 1000010289。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          27.41567221,
+          60.52708144
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100659",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100659 对应单个 Mj_tunnus 1000010289，核对 Kirkkovuori, Virolahti、双语地名、类别 muinaislinnat、Ajoitus 分期 rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100659，古迹登记编号 1000010289。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Kirkkovuori in Virolahti as a hillfort. The register associates the site with the Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Virolahti 的基尔科沃里山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "details": "芬兰国家遗产局把 Virolahti 的基尔科沃里山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100659",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100659，古迹登记编号 1000010289。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Kirkkovuori · muinaislinnat · Virolahti · VARK 100659 · 1000010289",
+            "id": "auth:fi-vark:100659:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100659. Mj_tunnus=1000010289. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Kirkkovuori, Virolahti",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100659"
+          }
+        },
+        "id": "auth:fi-vark:100659",
+        "location_precision": null,
+        "names": [
+          "基尔科沃里山堡遗址",
+          "Kirkkovuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.41567221,
+          60.52708144
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kirkkovuori · muinaislinnat · Virolahti · VARK 100659 · 1000010289",
+            "id": "auth:fi-vark:100659:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100659. Mj_tunnus=1000010289. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Kirkkovuori, Virolahti",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100659"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100659",
+        "title": "Kirkkovuori, Virolahti",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100659"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100696，古迹登记编号 577010001。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          22.6569498,
+          60.47196245
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100696",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100696 对应单个 Mj_tunnus 577010001，核对 Nakolinna, Paimio、双语地名、类别 muinaislinnat、Ajoitus 分期 rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100696，古迹登记编号 577010001。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Nakolinna in Paimio as a hillfort. The register associates the site with the Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Paimio 的纳科林纳山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "details": "芬兰国家遗产局把 Paimio 的纳科林纳山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100696",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100696，古迹登记编号 577010001。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Nakolinna · muinaislinnat · Paimio · VARK 100696 · 577010001",
+            "id": "auth:fi-vark:100696:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100696. Mj_tunnus=577010001. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Nakolinna, Paimio",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100696"
+          }
+        },
+        "id": "auth:fi-vark:100696",
+        "location_precision": null,
+        "names": [
+          "纳科林纳山堡遗址",
+          "Nakolinna"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          22.6569498,
+          60.47196245
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Nakolinna · muinaislinnat · Paimio · VARK 100696 · 577010001",
+            "id": "auth:fi-vark:100696:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100696. Mj_tunnus=577010001. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Nakolinna, Paimio",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100696"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100696",
+        "title": "Nakolinna, Paimio",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100696"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100771，古迹登记编号 576010009。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          25.41310805,
+          61.45293671
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100771",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100771 对应单个 Mj_tunnus 576010009，核对 Linnasaari, Padasjoki、双语地名、类别 muinaislinnat、Ajoitus 分期 keskiaikainen, rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100771，古迹登记编号 576010009。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Linnasaari in Padasjoki as a hillfort. The register associates the site with the medieval period and Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Padasjoki 的林纳萨里山堡遗址列为国家重要考古遗址，分期栏标注为中世纪、铁器时代。",
+        "details": "芬兰国家遗产局把 Padasjoki 的林纳萨里山堡遗址列为国家重要考古遗址，分期栏标注为中世纪、铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100771",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100771，古迹登记编号 576010009。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnasaari · muinaislinnat · Padasjoki · VARK 100771 · 576010009",
+            "id": "auth:fi-vark:100771:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100771. Mj_tunnus=576010009. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen, rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnasaari, Padasjoki",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100771"
+          }
+        },
+        "id": "auth:fi-vark:100771",
+        "location_precision": null,
+        "names": [
+          "林纳萨里山堡遗址",
+          "Linnasaari"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.41310805,
+          61.45293671
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnasaari · muinaislinnat · Padasjoki · VARK 100771 · 576010009",
+            "id": "auth:fi-vark:100771:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100771. Mj_tunnus=576010009. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen, rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnasaari, Padasjoki",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100771"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100771",
+        "title": "Linnasaari, Padasjoki",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100771"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100787，古迹登记编号 91010026。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          25.12018051,
+          60.22067573
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100787",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100787 对应单个 Mj_tunnus 91010026，核对 Vartiokylän linnavuori, Helsinki、双语地名、类别 muinaislinnat、Ajoitus 分期 keskiaikainen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100787，古迹登记编号 91010026。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Vartiokylän linnavuori in Helsinki as a hillfort. The register associates the site with the medieval period.",
+        "description_zh": "芬兰国家遗产局把 Helsinki 的瓦尔蒂奥屈莱山堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "details": "芬兰国家遗产局把 Helsinki 的瓦尔蒂奥屈莱山堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100787",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100787，古迹登记编号 91010026。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Vartiokylän linnavuori · muinaislinnat · Helsinki · VARK 100787 · 91010026",
+            "id": "auth:fi-vark:100787:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100787. Mj_tunnus=91010026. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Vartiokylän linnavuori, Helsinki",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100787"
+          }
+        },
+        "id": "auth:fi-vark:100787",
+        "location_precision": null,
+        "names": [
+          "瓦尔蒂奥屈莱山堡遗址",
+          "Vartiokylän linnavuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.12018051,
+          60.22067573
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Vartiokylän linnavuori · muinaislinnat · Helsinki · VARK 100787 · 91010026",
+            "id": "auth:fi-vark:100787:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100787. Mj_tunnus=91010026. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Vartiokylän linnavuori, Helsinki",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100787"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100787",
+        "title": "Vartiokylän linnavuori, Helsinki",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100787"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100795，古迹登记编号 183010001。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          25.17003555,
+          61.91448674
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100795",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100795 对应单个 Mj_tunnus 183010001，核对 Linnasenmäki, Jämsä、双语地名、类别 muinaislinnat、Ajoitus 分期 keskiaikainen, rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100795，古迹登记编号 183010001。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Linnasenmäki in Jämsä as a hillfort. The register associates the site with the medieval period and Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Jämsä 的林纳森迈基山堡遗址列为国家重要考古遗址，分期栏标注为中世纪、铁器时代。",
+        "details": "芬兰国家遗产局把 Jämsä 的林纳森迈基山堡遗址列为国家重要考古遗址，分期栏标注为中世纪、铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100795",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100795，古迹登记编号 183010001。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnasenmäki · muinaislinnat · Jämsä · VARK 100795 · 183010001",
+            "id": "auth:fi-vark:100795:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100795. Mj_tunnus=183010001. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen, rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnasenmäki, Jämsä",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100795"
+          }
+        },
+        "id": "auth:fi-vark:100795",
+        "location_precision": null,
+        "names": [
+          "林纳森迈基山堡遗址",
+          "Linnasenmäki"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.17003555,
+          61.91448674
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnasenmäki · muinaislinnat · Jämsä · VARK 100795 · 183010001",
+            "id": "auth:fi-vark:100795:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100795. Mj_tunnus=183010001. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen, rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnasenmäki, Jämsä",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100795"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100795",
+        "title": "Linnasenmäki, Jämsä",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100795"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100802，古迹登记编号 271010037。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          22.30276462,
+          61.27440908
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100802",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100802 对应单个 Mj_tunnus 271010037，核对 Koskenkylä Linnaluoto/Kumo, Kokemäki、双语地名、类别 linnat、Ajoitus 分期 keskiaikainen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100802，古迹登记编号 271010037。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Koskenkylä Linnaluoto/Kumo in Kokemäki as a castle site. The register associates the site with the medieval period.",
+        "description_zh": "芬兰国家遗产局把 Kokemäki 的科斯肯屈莱林纳卢奥托城堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "details": "芬兰国家遗产局把 Kokemäki 的科斯肯屈莱林纳卢奥托城堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100802",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100802，古迹登记编号 271010037。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Koskenkylä Linnaluoto/Kumo · linnat · Kokemäki · VARK 100802 · 271010037",
+            "id": "auth:fi-vark:100802:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100802. Mj_tunnus=271010037. Alatyyppi=linnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Koskenkylä Linnaluoto/Kumo, Kokemäki",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100802"
+          }
+        },
+        "id": "auth:fi-vark:100802",
+        "location_precision": null,
+        "names": [
+          "科斯肯屈莱林纳卢奥托城堡遗址",
+          "Koskenkylä Linnaluoto/Kumo"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          22.30276462,
+          61.27440908
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Koskenkylä Linnaluoto/Kumo · linnat · Kokemäki · VARK 100802 · 271010037",
+            "id": "auth:fi-vark:100802:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100802. Mj_tunnus=271010037. Alatyyppi=linnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Koskenkylä Linnaluoto/Kumo, Kokemäki",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100802"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100802",
+        "title": "Koskenkylä Linnaluoto/Kumo, Kokemäki",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100802"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100823，古迹登记编号 51010006。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          21.60875323,
+          61.21803335
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100823",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100823 对应单个 Mj_tunnus 51010006，核对 Liinmaan linna, Eurajoki、双语地名、类别 linnat、Ajoitus 分期 keskiaikainen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100823，古迹登记编号 51010006。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Liinmaan linna in Eurajoki as a castle site. The register associates the site with the medieval period.",
+        "description_zh": "芬兰国家遗产局把 Eurajoki 的利因马城堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "details": "芬兰国家遗产局把 Eurajoki 的利因马城堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100823",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100823，古迹登记编号 51010006。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Liinmaan linna · linnat · Eurajoki · VARK 100823 · 51010006",
+            "id": "auth:fi-vark:100823:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100823. Mj_tunnus=51010006. Alatyyppi=linnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Liinmaan linna, Eurajoki",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100823"
+          }
+        },
+        "id": "auth:fi-vark:100823",
+        "location_precision": null,
+        "names": [
+          "利因马城堡遗址",
+          "Liinmaan linna"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          21.60875323,
+          61.21803335
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Liinmaan linna · linnat · Eurajoki · VARK 100823 · 51010006",
+            "id": "auth:fi-vark:100823:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100823. Mj_tunnus=51010006. Alatyyppi=linnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Liinmaan linna, Eurajoki",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100823"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100823",
+        "title": "Liinmaan linna, Eurajoki",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100823"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100876，古迹登记编号 492010008。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          27.31385521,
+          61.60204219
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100876",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100876 对应单个 Mj_tunnus 492010008，核对 Otralan linnavuori, Mikkeli、双语地名、类别 muinaislinnat、Ajoitus 分期 keskiaikainen, rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100876，古迹登记编号 492010008。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Otralan linnavuori in Mikkeli as a hillfort. The register associates the site with the medieval period and Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Mikkeli 的奥特拉拉山堡遗址列为国家重要考古遗址，分期栏标注为中世纪、铁器时代。",
+        "details": "芬兰国家遗产局把 Mikkeli 的奥特拉拉山堡遗址列为国家重要考古遗址，分期栏标注为中世纪、铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100876",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100876，古迹登记编号 492010008。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Otralan linnavuori · muinaislinnat · Mikkeli · VARK 100876 · 492010008",
+            "id": "auth:fi-vark:100876:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100876. Mj_tunnus=492010008. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen, rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Otralan linnavuori, Mikkeli",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100876"
+          }
+        },
+        "id": "auth:fi-vark:100876",
+        "location_precision": null,
+        "names": [
+          "奥特拉拉山堡遗址",
+          "Otralan linnavuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.31385521,
+          61.60204219
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Otralan linnavuori · muinaislinnat · Mikkeli · VARK 100876 · 492010008",
+            "id": "auth:fi-vark:100876:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100876. Mj_tunnus=492010008. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen, rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Otralan linnavuori, Mikkeli",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100876"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100876",
+        "title": "Otralan linnavuori, Mikkeli",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100876"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100896，古迹登记编号 146010021。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          30.93383067,
+          62.6433715
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100896",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100896 对应单个 Mj_tunnus 146010021，核对 Havukkakallio, Ilomantsi、双语地名、类别 muinaislinnat、Ajoitus 分期 keskiaikainen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100896，古迹登记编号 146010021。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Havukkakallio in Ilomantsi as a hillfort. The register associates the site with the medieval period.",
+        "description_zh": "芬兰国家遗产局把 Ilomantsi 的哈武卡卡利奥山堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "details": "芬兰国家遗产局把 Ilomantsi 的哈武卡卡利奥山堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100896",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100896，古迹登记编号 146010021。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Havukkakallio · muinaislinnat · Ilomantsi · VARK 100896 · 146010021",
+            "id": "auth:fi-vark:100896:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100896. Mj_tunnus=146010021. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Havukkakallio, Ilomantsi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100896"
+          }
+        },
+        "id": "auth:fi-vark:100896",
+        "location_precision": null,
+        "names": [
+          "哈武卡卡利奥山堡遗址",
+          "Havukkakallio"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          30.93383067,
+          62.6433715
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Havukkakallio · muinaislinnat · Ilomantsi · VARK 100896 · 146010021",
+            "id": "auth:fi-vark:100896:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100896. Mj_tunnus=146010021. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Havukkakallio, Ilomantsi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100896"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100896",
+        "title": "Havukkakallio, Ilomantsi",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100896"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100926，古迹登记编号 734010030。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          23.14087262,
+          60.36605662
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100926",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100926 对应单个 Mj_tunnus 734010030，核对 Hakostaron linnamäki, Salo、双语地名、类别 muinaislinnat、Ajoitus 分期 keskiaikainen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100926，古迹登记编号 734010030。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Hakostaron linnamäki in Salo as a hillfort. The register associates the site with the medieval period.",
+        "description_zh": "芬兰国家遗产局把 Salo 的哈科斯塔罗山堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "details": "芬兰国家遗产局把 Salo 的哈科斯塔罗山堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100926",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100926，古迹登记编号 734010030。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Hakostaron linnamäki · muinaislinnat · Salo · VARK 100926 · 734010030",
+            "id": "auth:fi-vark:100926:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100926. Mj_tunnus=734010030. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Hakostaron linnamäki, Salo",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100926"
+          }
+        },
+        "id": "auth:fi-vark:100926",
+        "location_precision": null,
+        "names": [
+          "哈科斯塔罗山堡遗址",
+          "Hakostaron linnamäki"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.14087262,
+          60.36605662
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Hakostaron linnamäki · muinaislinnat · Salo · VARK 100926 · 734010030",
+            "id": "auth:fi-vark:100926:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100926. Mj_tunnus=734010030. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Hakostaron linnamäki, Salo",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100926"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100926",
+        "title": "Hakostaron linnamäki, Salo",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100926"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100975，古迹登记编号 102010015。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          22.69606841,
+          61.22340772
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100975",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100975 对应单个 Mj_tunnus 102010015，核对 Räätikäsvuori, Huittinen、双语地名、类别 muinaislinnat、Ajoitus 分期 rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100975，古迹登记编号 102010015。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Räätikäsvuori in Huittinen as a hillfort. The register associates the site with the Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Huittinen 的赖蒂凯斯沃里山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "details": "芬兰国家遗产局把 Huittinen 的赖蒂凯斯沃里山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100975",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100975，古迹登记编号 102010015。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Räätikäsvuori · muinaislinnat · Huittinen · VARK 100975 · 102010015",
+            "id": "auth:fi-vark:100975:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100975. Mj_tunnus=102010015. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Räätikäsvuori, Huittinen",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100975"
+          }
+        },
+        "id": "auth:fi-vark:100975",
+        "location_precision": null,
+        "names": [
+          "赖蒂凯斯沃里山堡遗址",
+          "Räätikäsvuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          22.69606841,
+          61.22340772
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Räätikäsvuori · muinaislinnat · Huittinen · VARK 100975 · 102010015",
+            "id": "auth:fi-vark:100975:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100975. Mj_tunnus=102010015. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Räätikäsvuori, Huittinen",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100975"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100975",
+        "title": "Räätikäsvuori, Huittinen",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100975"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100980，古迹登记编号 220010088。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          23.78565142,
+          60.15280139
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100980",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100980 对应单个 Mj_tunnus 220010088，核对 Junkarsborg, Raasepori、双语地名、类别 muinaislinnat、Ajoitus 分期 keskiaikainen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100980，古迹登记编号 220010088。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Junkarsborg in Raasepori as a hillfort. The register associates the site with the medieval period.",
+        "description_zh": "芬兰国家遗产局把 Raasepori 的永卡斯堡山堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "details": "芬兰国家遗产局把 Raasepori 的永卡斯堡山堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100980",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100980，古迹登记编号 220010088。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Junkarsborg · muinaislinnat · Raasepori · VARK 100980 · 220010088",
+            "id": "auth:fi-vark:100980:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100980. Mj_tunnus=220010088. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Junkarsborg, Raasepori",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100980"
+          }
+        },
+        "id": "auth:fi-vark:100980",
+        "location_precision": null,
+        "names": [
+          "永卡斯堡山堡遗址",
+          "Junkarsborg"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.78565142,
+          60.15280139
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Junkarsborg · muinaislinnat · Raasepori · VARK 100980 · 220010088",
+            "id": "auth:fi-vark:100980:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100980. Mj_tunnus=220010088. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Junkarsborg, Raasepori",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100980"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100980",
+        "title": "Junkarsborg, Raasepori",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100980"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101075，古迹登记编号 1000028474。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          30.44698233,
+          62.55376964
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101075",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101075 对应单个 Mj_tunnus 1000028474，核对 Linnankukkula, Joensuu、双语地名、类别 muinaislinnat、Ajoitus 分期 keskiaikainen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101075，古迹登记编号 1000028474。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Linnankukkula in Joensuu as a hillfort. The register associates the site with the medieval period.",
+        "description_zh": "芬兰国家遗产局把 Joensuu 的林南库库拉山堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "details": "芬兰国家遗产局把 Joensuu 的林南库库拉山堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101075",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101075，古迹登记编号 1000028474。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnankukkula · muinaislinnat · Joensuu · VARK 101075 · 1000028474",
+            "id": "auth:fi-vark:101075:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101075. Mj_tunnus=1000028474. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnankukkula, Joensuu",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101075"
+          }
+        },
+        "id": "auth:fi-vark:101075",
+        "location_precision": null,
+        "names": [
+          "林南库库拉山堡遗址",
+          "Linnankukkula"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          30.44698233,
+          62.55376964
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnankukkula · muinaislinnat · Joensuu · VARK 101075 · 1000028474",
+            "id": "auth:fi-vark:101075:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101075. Mj_tunnus=1000028474. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnankukkula, Joensuu",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101075"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101075",
+        "title": "Linnankukkula, Joensuu",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101075"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101091，古迹登记编号 1000006101。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          25.46724548,
+          65.01730928
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101091",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101091 对应单个 Mj_tunnus 1000006101，核对 Linnansaari, Oulu、双语地名、类别 linnat、Ajoitus 分期 historiallinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101091，古迹登记编号 1000006101。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Linnansaari in Oulu as a castle site. The register associates the site with the historical period.",
+        "description_zh": "芬兰国家遗产局把 Oulu 的奥卢林南萨里城堡遗址列为国家重要考古遗址，分期栏标注为历史时期。",
+        "details": "芬兰国家遗产局把 Oulu 的奥卢林南萨里城堡遗址列为国家重要考古遗址，分期栏标注为历史时期。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101091",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101091，古迹登记编号 1000006101。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnansaari · linnat · Oulu · VARK 101091 · 1000006101",
+            "id": "auth:fi-vark:101091:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101091. Mj_tunnus=1000006101. Alatyyppi=linnat. Ajoitus=historiallinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnansaari, Oulu",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101091"
+          }
+        },
+        "id": "auth:fi-vark:101091",
+        "location_precision": null,
+        "names": [
+          "奥卢林南萨里城堡遗址",
+          "Linnansaari"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.46724548,
+          65.01730928
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnansaari · linnat · Oulu · VARK 101091 · 1000006101",
+            "id": "auth:fi-vark:101091:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101091. Mj_tunnus=1000006101. Alatyyppi=linnat. Ajoitus=historiallinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnansaari, Oulu",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101091"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101091",
+        "title": "Linnansaari, Oulu",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101091"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101120，古迹登记编号 753010020。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          25.31897766,
+          60.29318092
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101120",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101120 对应单个 Mj_tunnus 753010020，核对 Sibbesborg, Sipoo、双语地名、类别 linnat、Ajoitus 分期 keskiaikainen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101120，古迹登记编号 753010020。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Sibbesborg in Sipoo as a castle site. The register associates the site with the medieval period.",
+        "description_zh": "芬兰国家遗产局把 Sipoo 的西贝斯堡城堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "details": "芬兰国家遗产局把 Sipoo 的西贝斯堡城堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101120",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101120，古迹登记编号 753010020。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Sibbesborg · linnat · Sipoo · VARK 101120 · 753010020",
+            "id": "auth:fi-vark:101120:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101120. Mj_tunnus=753010020. Alatyyppi=linnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Sibbesborg, Sipoo",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101120"
+          }
+        },
+        "id": "auth:fi-vark:101120",
+        "location_precision": null,
+        "names": [
+          "西贝斯堡城堡遗址",
+          "Sibbesborg"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.31897766,
+          60.29318092
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Sibbesborg · linnat · Sipoo · VARK 101120 · 753010020",
+            "id": "auth:fi-vark:101120:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101120. Mj_tunnus=753010020. Alatyyppi=linnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Sibbesborg, Sipoo",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101120"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101120",
+        "title": "Sibbesborg, Sipoo",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101120"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101157，古迹登记编号 1000002320。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          27.35728799,
+          61.68187826
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101157",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101157 对应单个 Mj_tunnus 1000002320，核对 Sairilan linnavuori, Mikkeli、双语地名、类别 muinaislinnat、Ajoitus 分期 keskiaikainen, rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101157，古迹登记编号 1000002320。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Sairilan linnavuori in Mikkeli as a hillfort. The register associates the site with the medieval period and Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Mikkeli 的赛里拉山堡遗址列为国家重要考古遗址，分期栏标注为中世纪、铁器时代。",
+        "details": "芬兰国家遗产局把 Mikkeli 的赛里拉山堡遗址列为国家重要考古遗址，分期栏标注为中世纪、铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101157",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101157，古迹登记编号 1000002320。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Sairilan linnavuori · muinaislinnat · Mikkeli · VARK 101157 · 1000002320",
+            "id": "auth:fi-vark:101157:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101157. Mj_tunnus=1000002320. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen, rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Sairilan linnavuori, Mikkeli",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101157"
+          }
+        },
+        "id": "auth:fi-vark:101157",
+        "location_precision": null,
+        "names": [
+          "赛里拉山堡遗址",
+          "Sairilan linnavuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.35728799,
+          61.68187826
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Sairilan linnavuori · muinaislinnat · Mikkeli · VARK 101157 · 1000002320",
+            "id": "auth:fi-vark:101157:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101157. Mj_tunnus=1000002320. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen, rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Sairilan linnavuori, Mikkeli",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101157"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101157",
+        "title": "Sairilan linnavuori, Mikkeli",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101157"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101205，古迹登记编号 1000006162。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          25.65074122,
+          60.39900362
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101205",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101205 对应单个 Mj_tunnus 1000006162，核对 Iso Linnanmäki, Porvoo、双语地名、类别 linnat、Ajoitus 分期 keskiaikainen 及 EPSG 4326 代表点。波尔沃主教座堂与山堡为不同登记古迹。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101205，古迹登记编号 1000006162。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Iso Linnanmäki in Porvoo as a castle site. The register associates the site with the medieval period.",
+        "description_zh": "芬兰国家遗产局把 Porvoo 的大林南迈基城堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "details": "芬兰国家遗产局把 Porvoo 的大林南迈基城堡遗址列为国家重要考古遗址，分期栏标注为中世纪。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101205",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101205，古迹登记编号 1000006162。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Iso Linnanmäki · linnat · Porvoo · VARK 101205 · 1000006162",
+            "id": "auth:fi-vark:101205:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101205. Mj_tunnus=1000006162. Alatyyppi=linnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Iso Linnanmäki, Porvoo",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101205"
+          }
+        },
+        "id": "auth:fi-vark:101205",
+        "location_precision": null,
+        "names": [
+          "大林南迈基城堡遗址",
+          "Iso Linnanmäki"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.65074122,
+          60.39900362
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Iso Linnanmäki · linnat · Porvoo · VARK 101205 · 1000006162",
+            "id": "auth:fi-vark:101205:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101205. Mj_tunnus=1000006162. Alatyyppi=linnat. Ajoitus=keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Iso Linnanmäki, Porvoo",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101205"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101205",
+        "title": "Iso Linnanmäki, Porvoo",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101205"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101240，古迹登记编号 291010007。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          25.19499018,
+          61.63100421
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101240",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101240 对应单个 Mj_tunnus 291010007，核对 Päijälän Linnavuori, Kuhmoinen、双语地名、类别 muinaislinnat、Ajoitus 分期 keskiaikainen, rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101240，古迹登记编号 291010007。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Päijälän Linnavuori in Kuhmoinen as a hillfort. The register associates the site with the medieval period and Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Kuhmoinen 的派耶莱山堡遗址列为国家重要考古遗址，分期栏标注为中世纪、铁器时代。",
+        "details": "芬兰国家遗产局把 Kuhmoinen 的派耶莱山堡遗址列为国家重要考古遗址，分期栏标注为中世纪、铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101240",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101240，古迹登记编号 291010007。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Päijälän Linnavuori · muinaislinnat · Kuhmoinen · VARK 101240 · 291010007",
+            "id": "auth:fi-vark:101240:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101240. Mj_tunnus=291010007. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen, rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Päijälän Linnavuori, Kuhmoinen",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101240"
+          }
+        },
+        "id": "auth:fi-vark:101240",
+        "location_precision": null,
+        "names": [
+          "派耶莱山堡遗址",
+          "Päijälän Linnavuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.19499018,
+          61.63100421
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Päijälän Linnavuori · muinaislinnat · Kuhmoinen · VARK 101240 · 291010007",
+            "id": "auth:fi-vark:101240:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101240. Mj_tunnus=291010007. Alatyyppi=muinaislinnat. Ajoitus=keskiaikainen, rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Päijälän Linnavuori, Kuhmoinen",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101240"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101240",
+        "title": "Päijälän Linnavuori, Kuhmoinen",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101240"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101341，古迹登记编号 912010044。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          23.12509139,
+          61.38706961
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101341",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101341 对应单个 Mj_tunnus 912010044，核对 Pentti, Sastamala、双语地名、类别 muinaislinnat、Ajoitus 分期 rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101341，古迹登记编号 912010044。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Pentti in Sastamala as a hillfort. The register associates the site with the Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Sastamala 的彭蒂山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "details": "芬兰国家遗产局把 Sastamala 的彭蒂山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101341",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101341，古迹登记编号 912010044。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Pentti · muinaislinnat · Sastamala · VARK 101341 · 912010044",
+            "id": "auth:fi-vark:101341:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101341. Mj_tunnus=912010044. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Pentti, Sastamala",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101341"
+          }
+        },
+        "id": "auth:fi-vark:101341",
+        "location_precision": null,
+        "names": [
+          "彭蒂山堡遗址",
+          "Pentti"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.12509139,
+          61.38706961
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Pentti · muinaislinnat · Sastamala · VARK 101341 · 912010044",
+            "id": "auth:fi-vark:101341:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101341. Mj_tunnus=912010044. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Pentti, Sastamala",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101341"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101341",
+        "title": "Pentti, Sastamala",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101341"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101357，古迹登记编号 922010007。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          23.56972798,
+          61.23601408
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101357",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101357 对应单个 Mj_tunnus 922010007，核对 Linnamäki, Vesilahti、双语地名、类别 muinaislinnat、Ajoitus 分期 rautakautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101357，古迹登记编号 922010007。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Linnamäki in Vesilahti as a hillfort. The register associates the site with the Iron Age.",
+        "description_zh": "芬兰国家遗产局把 Vesilahti 的林纳迈基山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "details": "芬兰国家遗产局把 Vesilahti 的林纳迈基山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101357",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101357，古迹登记编号 922010007。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnamäki · muinaislinnat · Vesilahti · VARK 101357 · 922010007",
+            "id": "auth:fi-vark:101357:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101357. Mj_tunnus=922010007. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnamäki, Vesilahti",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101357"
+          }
+        },
+        "id": "auth:fi-vark:101357",
+        "location_precision": null,
+        "names": [
+          "林纳迈基山堡遗址",
+          "Linnamäki"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.56972798,
+          61.23601408
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnamäki · muinaislinnat · Vesilahti · VARK 101357 · 922010007",
+            "id": "auth:fi-vark:101357:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101357. Mj_tunnus=922010007. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnamäki, Vesilahti",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101357"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101357",
+        "title": "Linnamäki, Vesilahti",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101357"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101379，古迹登记编号 1000036669。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          24.24738872,
+          61.42121784
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101379",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101379 对应单个 Mj_tunnus 1000036669，核对 Linnavuori eli Poikavuori, Kangasala、双语地名、类别 muinaislinnat、Ajoitus 分期 rautakautinen, rautakautinen ja/tai keskiaikainen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101379，古迹登记编号 1000036669。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Linnavuori eli Poikavuori in Kangasala as a hillfort. The register associates the site with the Iron Age and Iron Age or medieval period, possibly both.",
+        "description_zh": "芬兰国家遗产局把 Kangasala 的波伊卡沃里山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代、铁器时代与中世纪之一或两者。",
+        "details": "芬兰国家遗产局把 Kangasala 的波伊卡沃里山堡遗址列为国家重要考古遗址，分期栏标注为铁器时代、铁器时代与中世纪之一或两者。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101379",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101379，古迹登记编号 1000036669。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnavuori eli Poikavuori · muinaislinnat · Kangasala · VARK 101379 · 1000036669",
+            "id": "auth:fi-vark:101379:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101379. Mj_tunnus=1000036669. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen, rautakautinen ja/tai keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnavuori eli Poikavuori, Kangasala",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101379"
+          }
+        },
+        "id": "auth:fi-vark:101379",
+        "location_precision": null,
+        "names": [
+          "波伊卡沃里山堡遗址",
+          "Linnavuori eli Poikavuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          24.24738872,
+          61.42121784
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Linnavuori eli Poikavuori · muinaislinnat · Kangasala · VARK 101379 · 1000036669",
+            "id": "auth:fi-vark:101379:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101379. Mj_tunnus=1000036669. Alatyyppi=muinaislinnat. Ajoitus=rautakautinen, rautakautinen ja/tai keskiaikainen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Linnavuori eli Poikavuori, Kangasala",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101379"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101379",
+        "title": "Linnavuori eli Poikavuori, Kangasala",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101379"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "芬兰山堡和城堡遗址"
+}

@@ -8,9 +8,136 @@
 
 ## 当前范围
 
-当前语料 `global-v29` 共 9,334 条，覆盖 248 个来源国家／地区标签和 7 个资料分组，详见[公共文化点位补充](#公共文化点位补充)。工作台前端以本地 CPU 运行 `intfloat/multilingual-e5-small` 执行中文／多语种语义检索，并可在右上角“设置”中接入 OpenAI 兼容 API 进行查询改写与 RRF 排名融合（后端接口及离线评测继续保留 BM25 基线，`.env` 亦兼容原生 Ollama）。模型设置、启动和实际限制见[LLM查询增强说明](llm-search.md)，生成内容不替代来源证据。
+当前语料 `global-v30` 共 12,980 条，覆盖 248 个来源国家／地区标签和 7 个资料分组，详见[公共文化点位补充](#公共文化点位补充)。工作台前端以本地 CPU 运行 `intfloat/multilingual-e5-small` 执行中文／多语种语义检索，并可在右上角“设置”中接入 OpenAI 兼容 API 进行查询改写与 RRF 排名融合（后端接口及离线评测继续保留 BM25 基线，`.env` 亦兼容原生 Ollama）。模型设置、启动和实际限制见[LLM查询增强说明](llm-search.md)，生成内容不替代来源证据。
 
 ### 公共文化点位补充
+
+`global-v30` 相对上一版新增 3646 条代表点，分布于 143 个已有来源国家／地区标签。收录依据为逐项公开遗产或考古材料及可复核的代表位置。来源原件的版本、访问日期、校验值与点位角色随记录保存。新增记录仅提供地点与来源，不推定遗址存续年代。
+
+如原站限制自动访问，明德卢光明圣母教堂可另查[梵蒂冈新闻网的周年展览报道](https://www.vaticannews.va/pt/africa/news/2023-04/a-igreja-o-espaco-e-as-suas-gentes-exposicao-no-mindelo.html)。圣诞岛旧神社台阶与旧图书馆礼拜堂可对照[澳大利亚遗产数据库第 105246 号记录](https://www.environment.gov.au/cgi-bin/ahdb/search.pl?mode=place_detail;place_id=105246)。
+
+阿斯马拉剧院、罗马电影院、卡皮托尔电影院及犹太会堂可对照[世界遗产中心保存的申报文件](https://whc.unesco.org/document/155767)（PDF 第 38、56、85、66 页）。其他可交叉核对的资料包括阿斯马拉犹太会堂的[African Synagogues 建筑档案](https://www.africansynagogues.org/html/countries/eritrea/eritrea1.html)、马达加斯加安布希扎图武纪念碑的[当地纪念活动记录](https://www.2424.mg/evenements-commemoration-de-linsurrection-de-1947-au-mausolee-andrianaivo-et-a-ambohijatovo/)、毛里求斯路易港圣路易主教座堂的[建堂史](https://lexpress.mu/node/75690)。
+
+- 84 处。河北省古建筑、石刻及近现代史迹。[来源与许可](../src/archsearch/data/HEBEI-REGISTERED-HISTORIC-PLACES-LICENSE.md)
+- 114 处。六安七县区历史建筑、桥梁与纪念物。[来源与许可](../src/archsearch/data/LUAN-HISTORIC-ARCHITECTURE-AND-MONUMENTS-LICENSE.md)
+- 116 处。上海五批历史建筑名录中的建筑与街坊。[来源与许可](../src/archsearch/data/SHANGHAI-REGISTERED-HISTORIC-BUILDINGS-LICENSE.md)
+- 100 处。甘肃、青海的考古调查与发掘地点。[来源与许可](../src/archsearch/data/ARCHAEOLOGICAL-RECORDS-GANSU-QINGHAI-LICENSE.md)
+- 100 处。河南、山西的考古调查与发掘地点。[来源与许可](../src/archsearch/data/ARCHAEOLOGICAL-RECORDS-HENAN-SHANXI-LICENSE.md)
+- 91 处。山东、内蒙古、河北、辽宁、吉林、黑龙江和北京的考古调查与发掘地点。[来源与许可](../src/archsearch/data/ARCHAEOLOGICAL-RECORDS-NORTH-NORTHEAST-LICENSE.md)
+- 63 处。陕西、新疆、宁夏的考古调查与发掘地点。[来源与许可](../src/archsearch/data/ARCHAEOLOGICAL-RECORDS-SHAANXI-XINJIANG-NINGXIA-LICENSE.md)
+- 110 处。长江流域、西南及东南地区的考古调查与发掘地点。[来源与许可](../src/archsearch/data/ARCHAEOLOGICAL-RECORDS-SOUTH-YANGTZE-LICENSE.md)
+- 26 处。挪威木板教堂。[来源与许可](../src/archsearch/data/NORWEGIAN-STAVE-CHURCHES-LICENSE.md)
+- 57 处。奥地利、匈牙利与斯洛伐克的新石器时代环沟。[来源与许可](../src/archsearch/data/CENTRAL-EUROPEAN-RONDELS-LICENSE.md)
+- 18 处。斯洛伐克城堡、庄园和宗教建筑。[来源与许可](../src/archsearch/data/SLOVAK-CASTLES-AND-MANORS-LICENSE.md)
+- 16 处。也门古商路及古城遗址。[来源与许可](../src/archsearch/data/YEMENI-INCENSE-ROUTES-AND-HISTORIC-TOWNS-LICENSE.md)
+- 42 处。孟加拉国三角洲遗址与莫卧儿时期建筑。[来源与许可](../src/archsearch/data/BANGLADESH-DELTA-AND-MUGHAL-SITES-LICENSE.md)
+- 52 处。中非考古记录中的遗址与遗存。[来源与许可](../src/archsearch/data/CENTRAL-AFRICAN-EXCAVATION-RECORDS-LICENSE.md)
+- 21 处。北非古代聚落、农庄及宗教建筑。[来源与许可](../src/archsearch/data/NORTH-AFRICA-ANCIENT-PLACES-LICENSE.md)
+- 38 处。非洲南部聚落、岩棚与冶金遗址。[来源与许可](../src/archsearch/data/SOUTHERN-AFRICAN-SETTLEMENTS-AND-SHELTERS-LICENSE.md)
+- 33 处。西非考古文献中的聚落与冶金遗存。[来源与许可](../src/archsearch/data/WEST-AFRICAN-ARCHAEOLOGICAL-RECORDS-LICENSE.md)
+- 23 处。尼加拉瓜莱昂历史建筑与宗教遗址。[来源与许可](../src/archsearch/data/NICARAGUAN-LEON-HERITAGE-LICENSE.md)
+- 16 处。格陵兰五地登记历史建筑。[来源与许可](../src/archsearch/data/GREENLAND-REGISTERED-HISTORIC-BUILDINGS-LICENSE.md)
+- 35 处。法属波利尼西亚传统祭祀与聚落遗址。[来源与许可](../src/archsearch/data/POLYNESIAN-CEREMONIAL-SITES-LICENSE.md)
+- 91 处。北京市全国重点和市级文物保护单位。[来源与许可](../src/archsearch/data/BEIJING-MUNICIPAL-CULTURAL-HERITAGE-REGISTERS-LICENSE.md)
+- 22 处。云南江川与河南襄城文保名录坐标。[来源与许可](../src/archsearch/data/JIANGCHUAN-XIANGCHENG-HERITAGE-COORDINATES-LICENSE.md)
+- 30 处。重庆市全国重点与市级文物保护单位。[来源与许可](../src/archsearch/data/CHONGQING-NATIONAL-AND-MUNICIPAL-REGISTERS-LICENSE.md)
+- 77 处。湖北省全国重点与省级文物保护单位。[来源与许可](../src/archsearch/data/HUBEI-CULTURAL-HERITAGE-REGISTERS-LICENSE.md)
+- 70 处。六省区全国重点文物保护单位名录补录。[来源与许可](../src/archsearch/data/NATIONAL-REGISTERS-SOUTH-EAST-AND-NORTH-LICENSE.md)
+- 31 处。南京文保名录中的历史建筑与遗址。[来源与许可](../src/archsearch/data/NANJING-HERITAGE-PLACES-AND-ARCHITECTURE-LICENSE.md)
+- 40 处。天津历史建筑、纪念设施与文化地标。[来源与许可](../src/archsearch/data/TIANJIN-PROTECTED-BUILDINGS-AND-CULTURAL-SITES-LICENSE.md)
+- 20 处。新疆阿克苏地区与伊犁河谷文保名录点位。[来源与许可](../src/archsearch/data/XINJIANG-HERITAGE-PROTECTION-SCHEDULE-LICENSE.md)
+- 13 处。文莱、老挝、马尔代夫及斐济的宗教建筑、文物馆舍与纪念地标。[来源与许可](../src/archsearch/data/ASIA-PACIFIC-CULTURAL-LANDMARKS-LICENSE.md)
+- 8 处。白俄罗斯防御型教堂、木教堂及朝鲜佛寺。[来源与许可](../src/archsearch/data/BELARUSIAN-CHURCHES-AND-KOREAN-TEMPLES-LICENSE.md)
+- 10 处。巴拿马城与加拉加斯的历史建筑、遗迹及纪念物。[来源与许可](../src/archsearch/data/PANAMA-CITY-AND-CARACAS-HISTORIC-ARCHITECTURE-LICENSE.md)
+- 42 处。多瑙河、黎凡特及中西亚古代聚落与考古遗址。[来源与许可](../src/archsearch/data/DANUBE-LEVANT-AND-ASIAN-GAZETTEER-LICENSE.md)
+- 5 处。纽埃田野调查记录的土丘、石台与围址。[来源与许可](../src/archsearch/data/NIUE-EARTHWORKS-FIELD-SURVEY-LICENSE.md)
+- 3 处。贾维斯岛、豪兰岛及纳瓦萨岛的历史矿区。[来源与许可](../src/archsearch/data/OUTLYING-ISLAND-MINING-LANDSCAPES-LICENSE.md)
+- 12 处。非洲城市公共建筑、纪念物与传统市场。[来源与许可](../src/archsearch/data/AFRICAN-CIVIC-HERITAGE-AND-MARKETS-LICENSE.md)
+- 19 处。非洲文化景观、聚落遗址及历史纪念地。[来源与许可](../src/archsearch/data/AFRICAN-CULTURAL-LANDSCAPES-AND-MONUMENTS-LICENSE.md)
+- 14 处。马拉维、乍得、几内亚与毛里塔尼亚的考古调查地点。[来源与许可](../src/archsearch/data/AFRICAN-FIELDWORK-LOCALITIES-LICENSE.md)
+- 9 处。西撒哈拉、摩洛哥、毛里塔尼亚与喀麦隆的考古调查地点。[来源与许可](../src/archsearch/data/ATLANTIC-SAHARA-AND-SAHEL-FIELD-SITES-LICENSE.md)
+- 18 处。努比亚、非洲之角及其他非洲古代遗址。[来源与许可](../src/archsearch/data/NUBIAN-AND-AFRICAN-ANCIENT-SITES-LICENSE.md)
+- 22 处。赞比亚国家古迹公告中的遗址、历史建筑与纪念地。[来源与许可](../src/archsearch/data/ZAMBIAN-NATIONAL-MONUMENTS-LICENSE.md)
+- 13 处。圣赫勒拿历史环境名录与特里斯坦群岛文化场馆。[来源与许可](../src/archsearch/data/SOUTH-ATLANTIC-HERITAGE-REGISTER-LICENSE.md)
+- 14 处。太平洋岛屿的聚落、海洋考古与纪念场所。[来源与许可](../src/archsearch/data/PACIFIC-SETTLEMENTS-AND-MARITIME-ARCHAEOLOGY-LICENSE.md)
+- 1 处。布韦岛梅特奥尔角历史地质考察区。[来源与许可](../src/archsearch/data/BOUVET-METEOR-RESEARCH-LANDSCAPE-LICENSE.md)
+- 7 处。科科斯群岛的登记住宅与早期墓地。[来源与许可](../src/archsearch/data/COCOS-REGISTERED-HOUSES-AND-GRAVES-LICENSE.md)
+- 7 处。太平洋与印度洋岛屿的聚落、航海和历史活动点。[来源与许可](../src/archsearch/data/PACIFIC-AND-INDIAN-OCEAN-HISTORICAL-PLACES-LICENSE.md)
+- 15 处。加勒比海岛屿的墓地、历史建筑与纪念场所。[来源与许可](../src/archsearch/data/CARIBBEAN-ISLAND-BUILDINGS-AND-MEMOIRS-LICENSE.md)
+- 35 处。吉林、辽宁与福建全国重点文物保护单位补录。[来源与许可](../src/archsearch/data/NATIONAL-REGISTERS-JILIN-LIAONING-FUJIAN-LICENSE.md)
+- 50 处。内蒙古、西藏与新疆全国重点文物保护单位补录。[来源与许可](../src/archsearch/data/NATIONAL-REGISTERS-WESTERN-REGIONS-LICENSE.md)
+- 12 处。黑龙江省城乡历史文化保护传承体系规划附表。[来源与许可](../src/archsearch/data/HEILONGJIANG-HERITAGE-PLAN-LICENSE.md)
+- 7 处。宁夏、海南与贵州地方文保资料补录。[来源与许可](../src/archsearch/data/REGIONAL-HERITAGE-NINGXIA-HAINAN-GUIZHOU-LICENSE.md)
+- 76 处。中国传统村落名录 · 宁夏、黑龙江、海南、贵州与江苏。[来源与许可](../src/archsearch/data/TRADITIONAL-VILLAGE-REGISTER-SOUTHWEST-AND-OTHER-PROVINCES-LICENSE.md)
+- 97 处。中国传统村落名录 · 广西与江西。[来源与许可](../src/archsearch/data/TRADITIONAL-VILLAGE-REGISTER-GUANGXI-JIANGXI-LICENSE.md)
+- 110 处。中国传统村落名录 · 吉林、辽宁与福建。[来源与许可](../src/archsearch/data/TRADITIONAL-VILLAGE-REGISTER-JILIN-LIAONING-FUJIAN-LICENSE.md)
+- 29 处。中国传统村落名录 · 内蒙古、西藏与新疆。[来源与许可](../src/archsearch/data/TRADITIONAL-VILLAGE-REGISTER-WESTERN-REGIONS-LICENSE.md)
+- 25 处。保加利亚与南高加索的考古遗址和宗教建筑。[来源与许可](../src/archsearch/data/BULGARIA-AND-CAUCASUS-ANCIENT-PLACES-LICENSE.md)
+- 13 处。根西岛及摩纳哥历史建筑、遗迹与馆舍。[来源与许可](../src/archsearch/data/GUERNSEY-MONACO-BUILDINGS-AND-MONUMENTS-LICENSE.md)
+- 8 处。卡塔尔历史清真寺与宫殿。[来源与许可](../src/archsearch/data/QATAR-HISTORIC-MOSQUES-AND-PALACE-LICENSE.md)
+- 17 处。非洲大湖区陶器遗址和维多利亚湖北岸考古调查地点。[来源与许可](../src/archsearch/data/GREAT-LAKES-CERAMIC-AND-SURVEY-SITES-LICENSE.md)
+- 14 处。比绍、圣多美和明德卢的城市建筑与历史广场。[来源与许可](../src/archsearch/data/LUSOPHONE-AFRICAN-URBAN-HERITAGE-LICENSE.md)
+- 9 处。南苏丹历史传教站聚落与教堂。[来源与许可](../src/archsearch/data/SOUTH-SUDAN-HISTORIC-MISSIONS-LICENSE.md)
+- 44 处。西非河谷及高原考古调查遗址。[来源与许可](../src/archsearch/data/WEST-AFRICAN-RIVER-AND-PLATEAU-SITES-LICENSE.md)
+- 17 处。加勒比海岛屿的公共建筑与宗教遗产。[来源与许可](../src/archsearch/data/CARIBBEAN-CIVIC-AND-RELIGIOUS-SITES-LICENSE.md)
+- 6 处。诺福克岛金斯敦建筑与阿瑟谷水磨遗迹。[来源与许可](../src/archsearch/data/NORFOLK-ISLAND-KINGSTON-HISTORIC-BUILDINGS-LICENSE.md)
+- 10 处。南大洋考察站、圣诞岛及美属萨摩亚历史地标。[来源与许可](../src/archsearch/data/SOUTHERN-ISLANDS-SCIENCE-AND-COMMUNITY-LANDMARKS-LICENSE.md)
+- 55 处。湖南与四川全国重点文物保护单位补录。[来源与许可](../src/archsearch/data/NATIONAL-REGISTERS-HUNAN-SICHUAN-LICENSE.md)
+- 38 处。山东、广东与青海全国重点文物保护单位补录。[来源与许可](../src/archsearch/data/NATIONAL-REGISTERS-SHANDONG-GUANGDONG-QINGHAI-LICENSE.md)
+- 14 处。海南、宁夏建筑与文化地点补录。[来源与许可](../src/archsearch/data/HAINAN-AND-NINGXIA-HISTORIC-PLACES-LICENSE.md)
+- 95 处。吉林省文物保护单位名录 · 吉林、白山、通化、延边。[来源与许可](../src/archsearch/data/JILIN-PUBLIC-REGISTER-POINTS-EAST-LICENSE.md)
+- 116 处。吉林省文物保护单位名录 · 长春、四平、辽源、白城、松原。[来源与许可](../src/archsearch/data/JILIN-PUBLIC-REGISTER-POINTS-WEST-LICENSE.md)
+- 36 处。辽宁省盘山、朝阳及桓仁文保名录。[来源与许可](../src/archsearch/data/LIAONING-PANSHAN-CHAOYANG-HUANREN-LICENSE.md)
+- 11 处。辽宁、山东地方文物保护范围资料。[来源与许可](../src/archsearch/data/LOCAL-HERITAGE-COORDINATES-LIAONING-SHANDONG-LICENSE.md)
+- 24 处。中国传统村落名录 · 湖南与四川。[来源与许可](../src/archsearch/data/TRADITIONAL-VILLAGE-REGISTER-HUNAN-SICHUAN-LICENSE.md)
+- 96 处。中国传统村落名录 · 青海、山东、广东与云南。[来源与许可](../src/archsearch/data/TRADITIONAL-VILLAGE-REGISTER-QINGHAI-SHANDONG-GUANGDONG-YUNNAN-LICENSE.md)
+- 16 处。哥斯达黎加四城建筑与历史公共空间。[来源与许可](../src/archsearch/data/COSTA-RICAN-HISTORIC-WALKING-ROUTES-LICENSE.md)
+- 20 处。古巴四城的历史建筑与广场。[来源与许可](../src/archsearch/data/CUBAN-HISTORIC-BUILDINGS-AND-SQUARES-LICENSE.md)
+- 17 处。不丹宗堡、尼泊尔王宫与寺院。[来源与许可](../src/archsearch/data/BHUTAN-NEPAL-TEMPLES-AND-HISTORIC-PRECINCTS-LICENSE.md)
+- 9 处。塔吉克斯坦旧石器遗址与帕米尔岩画。[来源与许可](../src/archsearch/data/TAJIK-PALAEOLITHIC-AND-PAMIR-ROCK-ART-SITES-LICENSE.md)
+- 17 处。索马里沿海贸易、马约特考古发现与塔那那利佛历史建筑。[来源与许可](../src/archsearch/data/INDIAN-OCEAN-ARCHAEOLOGY-AND-URBAN-HERITAGE-LICENSE.md)
+- 22 处。毛里求斯与塞舌尔的工业遗存和城镇纪念地。[来源与许可](../src/archsearch/data/MAURITIUS-AND-SEYCHELLES-HISTORIC-PLACES-LICENSE.md)
+- 18 处。南非与莫桑比克的聚落和岩棚考古记录。[来源与许可](../src/archsearch/data/SOUTH-AFRICAN-AND-MOZAMBICAN-FIELD-SITES-LICENSE.md)
+- 18 处。蒙特塞拉特历史聚落与美洲岛屿建筑、纪念地。[来源与许可](../src/archsearch/data/MONTSERRAT-AND-AMERICAN-ISLAND-LANDMARKS-LICENSE.md)
+- 12 处。巴哈马历史建筑与伯利兹玛雅遗址。[来源与许可](../src/archsearch/data/BAHAMIAN-LANDMARKS-AND-BELIZE-MAYA-CENTRES-LICENSE.md)
+- 15 处。巴哈马灯塔与历史社区、伯利兹文化遗存。[来源与许可](../src/archsearch/data/BAHAMIAN-LIGHTS-VILLAGES-AND-BELIZE-HERITAGE-LICENSE.md)
+- 52 处。云南省全国重点文物保护单位补录。[来源与许可](../src/archsearch/data/NATIONAL-REGISTERS-YUNNAN-LICENSE.md)
+- 10 处。海南、黑龙江、青海及新疆的老街与古城。[来源与许可](../src/archsearch/data/HISTORIC-DISTRICTS-AND-CITY-SITES-LICENSE.md)
+- 11 处。中国历史文化名镇 · 天津、重庆、广西与贵州。[来源与许可](../src/archsearch/data/HISTORIC-TOWN-REGISTERS-LICENSE.md)
+- 6 处。宁夏城址与海南历史建筑。[来源与许可](../src/archsearch/data/NINGXIA-WALLED-SITES-AND-HAINAN-BUILT-HERITAGE-LICENSE.md)
+- 3 处。重庆黔江两镇文物点档案。[来源与许可](../src/archsearch/data/CHONGQING-QIANJIANG-TOWN-HERITAGE-RECORDS-LICENSE.md)
+- 36 处。智利安第斯古址、历史城防和沿海遗址。[来源与许可](../src/archsearch/data/CHILE-CMN-ARCHAEOLOGY-AND-FORTS-LICENSE.md)
+- 46 处。智利北部高地与中南部历史教堂。[来源与许可](../src/archsearch/data/CHILE-CMN-CHURCHES-AND-MISSIONS-LICENSE.md)
+- 47 处。智利交通、工矿和历史公共建筑。[来源与许可](../src/archsearch/data/CHILE-CMN-INDUSTRIAL-AND-CIVIC-LANDMARKS-LICENSE.md)
+- 27 处。芬兰山堡和城堡遗址。[来源与许可](../src/archsearch/data/FINNISH-VARK-HILLFORTS-AND-CASTLES-LICENSE.md)
+- 21 处。芬兰历史铁厂和教堂遗址。[来源与许可](../src/archsearch/data/FINNISH-VARK-IRONWORKS-AND-CHURCH-SITES-LICENSE.md)
+- 27 处。芬兰湖区与内陆岩画遗址。[来源与许可](../src/archsearch/data/FINNISH-VARK-ROCK-PAINTINGS-LICENSE.md)
+- 13 处。伊拉克与沙特阿拉伯的祖拜达古道遗存。[来源与许可](../src/archsearch/data/IRAQ-SAUDI-DARB-ZUBAYDAH-ROUTE-LICENSE.md)
+- 26 处。立陶宛山堡与聚落遗址群的山堡组分。[来源与许可](../src/archsearch/data/LITHUANIA-KVR-HILLFORTS-LICENSE.md)
+- 9 处。厄瓜多尔基多历史建筑及纺织厂旧址。[来源与许可](../src/archsearch/data/QUITO-HISTORIC-CHURCHES-PALACE-AND-MILL-LICENSE.md)
+- 10 处。沙特阿拉伯史前石构遗迹与古坝。[来源与许可](../src/archsearch/data/SAUDI-STONE-STRUCTURES-AND-ANCIENT-DAMS-LICENSE.md)
+- 14 处。贝宁历史线路、纪念地与阿斯马拉城市文化遗产。[来源与许可](../src/archsearch/data/BENIN-HISTORIC-ROUTE-AND-ASMARA-LANDMARKS-LICENSE.md)
+- 14 处。几内亚、冈比亚和科摩罗的历史聚落与文化遗存。[来源与许可](../src/archsearch/data/GUINEA-GAMBIA-COMOROS-HISTORIC-PLACES-LICENSE.md)
+- 1 处。瓦努阿图维拉港历史教堂。[来源与许可](../src/archsearch/data/PORT-VILA-CHURCH-ARCHIVE-LICENSE.md)
+- 1 处。布韦岛奥拉夫峰历史考察区。[来源与许可](../src/archsearch/data/BOUVET-OLAVTOPPEN-EXPEDITIONS-LICENSE.md)
+- 7 处。伯利兹玛雅遗址、纪念地和文化建筑。[来源与许可](../src/archsearch/data/BELIZE-MAYA-PLAZAS-AND-CULTURAL-LANDMARKS-LICENSE.md)
+- 5 处。太平洋岛屿纪念地与教育史旧址。[来源与许可](../src/archsearch/data/PACIFIC-MEMORIALS-AND-EDUCATIONAL-HISTORY-LICENSE.md)
+- 14 处。浙江省全国重点文物保护单位补录。[来源与许可](../src/archsearch/data/NATIONAL-REGISTERS-ZHEJIANG-LICENSE.md)
+- 32 处。中国传统村落名录 · 海南、宁夏、黑龙江、天津、重庆和浙江。[来源与许可](../src/archsearch/data/TRADITIONAL-VILLAGE-REGISTER-HAINAN-NINGXIA-HEILONGJIANG-TIANJIN-CHONGQING-ZHEJIANG-LICENSE.md)
+- 11 处。湖南与新疆文物名录及石窟、古城档案。[来源与许可](../src/archsearch/data/HUNAN-XINJIANG-LOCAL-ARCHIVES-LICENSE.md)
+- 1 处。湖南道县玉蟾岩遗址。[来源与许可](../src/archsearch/data/HUNAN-YUCHANYAN-CAVE-RECORD-LICENSE.md)
+- 30 处。巴尔干半岛及周边、中亚与阿富汗的考古遗址。[来源与许可](../src/archsearch/data/BALKAN-AND-CENTRAL-ASIAN-ARCHAEOLOGICAL-PLACES-LICENSE.md)
+- 22 处。欧洲小国、马恩岛、泽西岛与马尔代夫的文化遗产和纪念地。[来源与许可](../src/archsearch/data/ISLAND-AND-SMALL-STATE-HERITAGE-LICENSE.md)
+- 4 处。赤道几内亚文化馆舍与雷博拉教堂旧址。[来源与许可](../src/archsearch/data/BIOKO-CULTURAL-BUILDINGS-LICENSE.md)
+- 19 处。利比里亚历史聚落、圣多美庄园与吉布提城市遗产。[来源与许可](../src/archsearch/data/LIBERIA-SAO-TOME-DJIBOUTI-PLACES-LICENSE.md)
+- 34 处。阿尔及利亚、摩洛哥和突尼斯的古聚落与考古遗址。[来源与许可](../src/archsearch/data/MAGHREB-ANCIENT-SETTLEMENTS-AND-MONUMENTS-LICENSE.md)
+- 25 处。拉脱维亚公开登记的山堡遗址。[来源与许可](../src/archsearch/data/LATVIAN-REGISTERED-HILLFORTS-LICENSE.md)
+- 15 处。拉脱维亚各地历史教堂。[来源与许可](../src/archsearch/data/LATVIAN-REGIONAL-HISTORIC-CHURCHES-LICENSE.md)
+- 28 处。拉脱维亚湖堡、中世纪城堡和历史建筑。[来源与许可](../src/archsearch/data/LATVIAN-CASTLE-SITES-AND-HISTORIC-ARCHITECTURE-LICENSE.md)
+- 20 处。斐济地方史中的村落、公共建筑与海事遗迹。[来源与许可](../src/archsearch/data/FIJIAN-HISTORY-PUBLIC-PLACES-LICENSE.md)
+- 5 处。斐济莱武卡、雷瓦、楠迪与拉奇拉奇的历史地标。[来源与许可](../src/archsearch/data/FIJI-COASTAL-HERITAGE-LANDMARKS-LICENSE.md)
+- 2 处。赫德岛海难遗物发现区和考察队登顶地。[来源与许可](../src/archsearch/data/HEARD-ISLAND-MARITIME-FINDS-AND-EXPEDITION-LICENSE.md)
+- 2 处。瑙鲁博埃公墓纪念地与艾沃大学旧校区。[来源与许可](../src/archsearch/data/NAURU-BOE-COMMEMORATIONS-AND-AIWO-CAMPUS-LICENSE.md)
 
 `global-v29` 相对上一版新增 361 条代表点，分布于 81 个已有来源国家／地区标签。收录依据为逐项公开遗产或考古材料及可复核的代表位置。来源原件的版本、访问日期、校验值与点位角色随记录保存。新增条目的断代状态为证据不足，暂不触发切年。
 
@@ -640,7 +767,7 @@ uv run --no-sync python -X utf8 -m archsearch.target_data --cohort sparse_midway
 uv run --no-sync archsearch coverage
 ```
 
-输出包括9334条来源统计、248个可筛国家／地区、7个资料分组、三态断代计数（156条已核验、5881条证据不足、3297条尚未核验），以及固定世界遗产名录覆盖1033／1033和ATS历史名录91／91。代表点单独统计为8938条主图可显示、3条极区点和393条暂无采用代表点；空值包含来源真实位置未知、地址披露限制、仅有登记范围或尚未采纳可信数字点等不同情况，以逐条说明为准。三个来源组共1239个身份、5851条来源点、5546个不同坐标、305次同身份重合；补绘原代表点后为13341个逻辑点，原始点列完整保留，并按当前视口和缩放，在所需的世界副本中显示单点或聚合；聚合数字表示定位点数，不是遗址数量。新加坡77个、Mérimée既有442个及122个扩充提供者点以参考代表点保存，新墓使用明确注明角色的教堂参考点，不增加上述三组源点序列计数；Iepha-MG新增133项无来源坐标，不生成地图点。海牙源175行及NPS156个源身份的审核结果单列，不作为新增或完整全球分母。完整来源缓存不进Git；可从固定归档重新生成派生文件：
+输出包括12980条来源统计、248个可筛国家／地区、7个资料分组、三态断代计数（156条已核验、9527条证据不足、3297条尚未核验），以及固定世界遗产名录覆盖1033／1033和ATS历史名录91／91。代表点单独统计为12584条主图可显示、3条极区点和393条暂无采用代表点；空值包含来源真实位置未知、地址披露限制、仅有登记范围或尚未采纳可信数字点等不同情况，以逐条说明为准。三个来源组共1239个身份、5851条来源点、5546个不同坐标、305次同身份重合；补绘原代表点后为16987个逻辑点，原始点列完整保留，并按当前视口和缩放，在所需的世界副本中显示单点或聚合；聚合数字表示定位点数，不是遗址数量。新加坡77个、Mérimée既有442个及122个扩充提供者点以参考代表点保存，新墓使用明确注明角色的教堂参考点，不增加上述三组源点序列计数；Iepha-MG新增133项无来源坐标，不生成地图点。海牙源175行及NPS156个源身份的审核结果单列，不作为新增或完整全球分母。完整来源缓存不进Git；可从固定归档重新生成派生文件：
 
 ```powershell
 uv run --no-sync python -m archsearch.catalogue_data --rebuild --download
@@ -662,7 +789,7 @@ Canada 目录支持13个来源省／地区：992个加拿大对象都有经过�
 
 读取所选遗址并确认详情与工作区的语料版本一致后，可导出资料。详情响应头为 `X-ArchSearch-Corpus-Version`。地图年份尚在请求中时，文件分别保存最后成功显示的年份和所选阶段。详情加载失败或地图范围尚未恢复时，按钮暂不可用。
 
-地区索引 `source-subdivisions-v13` 与9334条语料身份及来源国家字段绑定，完整保留既有202个选项、1836条关联和证据，独立于共享检索文本和E5向量保存。加拿大原993条整体省区关联、香港139条来源要素地区关联及巴西133条原登记市镇关联保持不变，角色分别说明。v5中的449项Mérimée原市镇关联及全部旧179个选项、1714条关联和证据顺序完整保留；v6依据独立的extension来源合同追加122条GF／YT／PM原记录关联与23个全文选项，合计202个选项、1836条关联、1834个不同对象。多市镇值不拆分，同COG的不同原拼写不自动合并，原Region不被现代统计区域覆盖。新加坡没有来源区级字段，不补造行政区。单独重建地区侧车无需下载模型；缺失或损坏时仅禁用该条件，清除条件后基础目录和检索仍可用。
+地区索引 `source-subdivisions-v13` 与12980条语料身份及来源国家字段绑定，完整保留既有202个选项、1836条关联和证据，独立于共享检索文本和E5向量保存。加拿大原993条整体省区关联、香港139条来源要素地区关联及巴西133条原登记市镇关联保持不变，角色分别说明。v5中的449项Mérimée原市镇关联及全部旧179个选项、1714条关联和证据顺序完整保留；v6依据独立的extension来源合同追加122条GF／YT／PM原记录关联与23个全文选项，合计202个选项、1836条关联、1834个不同对象。多市镇值不拆分，同COG的不同原拼写不自动合并，原Region不被现代统计区域覆盖。新加坡没有来源区级字段，不补造行政区。单独重建地区侧车无需下载模型；缺失或损坏时仅禁用该条件，清除条件后基础目录和检索仍可用。
 
 ```powershell
 # 使用随代码分发的冻结复核字段重建，不联网
@@ -740,7 +867,7 @@ API允许公元前3400年至公元2024年，负数表示公元前，不提供0�
 
 ### 语料构成
 
-当前语料 `global-v29` 共9334条：保留原500条Pleiades、100条已策展全球资料、934条文化／混合遗产名录记录及91条南极条约秘书处（ATS）正式历史遗址或纪念物，另有38处国家补充、26处北方／岛屿／内陆补充、11处南美文化遗址、95处海牙文化财产名录中的文化原址或历史建筑、5处非洲文化资料、7处太平洋／非洲内陆文化资料、133处NPS太平洋登记文化资料、59处澳大利亚国家遗产名录文化对象、977处加拿大历史文化资料、140项香港整体古迹、77项新加坡NHB古迹、133项巴西Iepha-MG文化登记资料，以及Mérimée既有449项加勒比／留尼汪名录范围、122项法属圭亚那／马约特／圣皮埃尔和密克隆名录范围、1处经来源核验的莎士比亚墓、7处圭亚那文化资料及前述公共文化点位。覆盖248个来源国家／地区标签和7个资料分组，其中南极为独立分类，不作主权归属标注。地图保留世界遗产5632条、海牙107条和NPS112条可绘来源定位记录，它们不增加遗址条目数。提供本地多语言语义检索、全库目录、原文证据与历史地图联动；这不是全球所有遗址或所有国家与属地的完整清单。
+当前语料 `global-v30` 共12980条：保留原500条Pleiades、100条已策展全球资料、934条文化／混合遗产名录记录及91条南极条约秘书处（ATS）正式历史遗址或纪念物，另有38处国家补充、26处北方／岛屿／内陆补充、11处南美文化遗址、95处海牙文化财产名录中的文化原址或历史建筑、5处非洲文化资料、7处太平洋／非洲内陆文化资料、133处NPS太平洋登记文化资料、59处澳大利亚国家遗产名录文化对象、977处加拿大历史文化资料、140项香港整体古迹、77项新加坡NHB古迹、133项巴西Iepha-MG文化登记资料，以及Mérimée既有449项加勒比／留尼汪名录范围、122项法属圭亚那／马约特／圣皮埃尔和密克隆名录范围、1处经来源核验的莎士比亚墓、7处圭亚那文化资料及前述公共文化点位。覆盖248个来源国家／地区标签和7个资料分组，其中南极为独立分类，不作主权归属标注。地图保留世界遗产5632条、海牙107条和NPS112条可绘来源定位记录，它们不增加遗址条目数。提供本地多语言语义检索、全库目录、原文证据与历史地图联动；这不是全球所有遗址或所有国家与属地的完整清单。
 
 ### 通用来源与分发许可
 
@@ -766,7 +893,7 @@ Leaflet 1.9.4 按 BSD-2-Clause 许可本地分发，许可位于 `src/archsearch
 # 从随仓库分发的已复核事实离线重建；普通安装不需要原网页缓存
 uv run --no-sync python -m archsearch.merimee_extension_data --rebuild
 uv run --no-sync python -m archsearch.subdivisions --rebuild
-# 升级后重建9334×384索引，再启动或重启服务；固定模型可离线复用
+# 升级后重建12980×384索引，再启动或重启服务；固定模型可离线复用
 uv run --no-sync archsearch prepare
 uv run --no-sync archsearch serve
 # 仅在持有完整固定来源缓存时执行
@@ -800,7 +927,7 @@ uv run --no-sync archsearch prepare
 资料按[Licence Ouverte / Open Licence2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0)保留法国文化部、数据集、取得日2026-11-05及加工说明；外链照片和附件不在本批许可声明内。具体冻结来源、精度和范围限制见[来源说明](../src/archsearch/data/MERIMEE-LICENSE.md)，本地实际结果见[本批验收](archive/merimee-validation.md)。
 
 ```powershell
-# 更新后重建9334×384索引，并重启服务；固定模型可离线复用
+# 更新后重建12980×384索引，并重启服务；固定模型可离线复用
 uv run --no-sync archsearch prepare
 uv run --no-sync archsearch serve
 # 只从随仓库分发的冻结复核事实离线重建
@@ -828,7 +955,7 @@ uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-merim
 本批源字段没有坐标，133项代表点、精度及历史阶段均保持未知；选择后保留地图视角和年份，不生成市镇中心。地图矩形条件会排除这些无点记录，清除矩形即可恢复目录。原有地图点序列及来源范围不变。页面与导出保留Iepha-MG署名及CC BY 4.0链接；这不是最新完整法定名录声明。
 
 ```powershell
-# 升级后重建9334×384索引并重启；已下载固定模型可离线复用
+# 升级后重建12980×384索引并重启；已下载固定模型可离线复用
 uv run --no-sync archsearch prepare
 uv run --no-sync archsearch serve
 # 只从随代码分发的冻结复核事实重建，不需要原网页
@@ -854,7 +981,7 @@ uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-minas
 较长的来源hash编号可在390px详情中完整换行，原编号、分享链接及导出值保持原样。
 
 ```powershell
-# 更新语料后重建9334×384索引，再启动或重启；既有固定模型可离线复用
+# 更新语料后重建12980×384索引，再启动或重启；既有固定模型可离线复用
 uv run --no-sync archsearch prepare
 uv run --no-sync archsearch serve
 # 从随仓库分发的已核字段离线重建，不需要原网页
@@ -882,7 +1009,7 @@ uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-singa
 全部140条未采用代表点，保留空值；这不表示地点实际未知。法定古迹宣布年份仅为现代元数据，不转换成建造、使用年代或历史阶段，选择后保留历史地图年份。多边形不进入代表点／来源点矩形匹配；限定地图范围时这些无点资料会被排除，清除范围可恢复。
 
 ```powershell
-# 本次升级重建9334×384索引，可离线复用已有固定模型；然后重启服务
+# 本次升级重建12980×384索引，可离线复用已有固定模型；然后重启服务
 uv run --no-sync archsearch prepare
 uv run --no-sync archsearch serve
 # 从随代码分发的固定复核字段离线重建，不需要原网页
@@ -917,7 +1044,7 @@ uv run --no-sync archsearch prepare
 uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-canada.json --output .archsearch/reports/evaluation-canada.json
 ```
 
-升级须重建9334×384索引并重启服务，可离线复用固定模型；旧1999条索引会被明确拒绝，BM25仍可用。政府发布数据适用 Open Government Licence – Canada，Wikidata结构化声明适用CC0，其他网页及第三方内容保留各自权利。参考点保留原始坐标声明、版本及角色，不是精确发掘坐标，不从范围计算中心。[来源与加工](../src/archsearch/data/CANADA-LICENSE.md)和[本批验收](archive/canada-validation.md)保留具体边界与实际失败排名。新增20对中英检索诊断不预填相关性，未确认人工标注的指标继续为`null`。中文E5仍会漏检新资料，原名BM25和国家目录可直接使用。
+升级须重建12980×384索引并重启服务，可离线复用固定模型；旧1999条索引会被明确拒绝，BM25仍可用。政府发布数据适用 Open Government Licence – Canada，Wikidata结构化声明适用CC0，其他网页及第三方内容保留各自权利。参考点保留原始坐标声明、版本及角色，不是精确发掘坐标，不从范围计算中心。[来源与加工](../src/archsearch/data/CANADA-LICENSE.md)和[本批验收](archive/canada-validation.md)保留具体边界与实际失败排名。新增20对中英检索诊断不预填相关性，未确认人工标注的指标继续为`null`。中文E5仍会漏检新资料，原名BM25和国家目录可直接使用。
 
 ### NPS太平洋资料分组
 
@@ -938,7 +1065,7 @@ uv run --no-sync python -m archsearch.nps_data --verify-source-cache .archsearch
 uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-nps-pacific.json --output .archsearch/reports/evaluation-nps-pacific.json
 ```
 
-普通安装不需要原始网页或范围缓存。派生资料随仓库分发；缺失或损坏NPS定位侧车时，全库点层明确退回代表点，基础检索仍可用，重建侧车后重启。升级须重建9334×384索引，可离线复用既有固定模型；旧1807条索引会明确失效。来源采用政府结构化登记事实，提名文件、图片、第三方文本保留各自权利，不统一套用CC0或DataHub许可。见[来源与加工](../src/archsearch/data/NPS-LICENSE.md)及[验收记录](archive/nps-pacific-validation.md)。新增20对中英主题诊断没有人工相关性标注，指标继续为`null`。
+普通安装不需要原始网页或范围缓存。派生资料随仓库分发；缺失或损坏NPS定位侧车时，全库点层明确退回代表点，基础检索仍可用，重建侧车后重启。升级须重建12980×384索引，可离线复用既有固定模型；旧1807条索引会明确失效。来源采用政府结构化登记事实，提名文件、图片、第三方文本保留各自权利，不统一套用CC0或DataHub许可。见[来源与加工](../src/archsearch/data/NPS-LICENSE.md)及[验收记录](archive/nps-pacific-validation.md)。新增20对中英主题诊断没有人工相关性标注，指标继续为`null`。
 
 ### 澳大利亚文化资料与现代登记范围
 
@@ -982,7 +1109,7 @@ uv run --no-sync python -m archsearch.pacific_data --verify-source-cache .archse
 uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-pacific.json --output .archsearch/reports/evaluation-pacific.json
 ```
 
-重建只编译冻结复核事实；升级后重新`prepare`生成9334×384索引并重启服务，可离线复用已下载模型，旧1800条索引会明确失效，BM25保持可用。导出增加本批版本和混合权利说明，不套用其他名录许可。[来源与加工](../src/archsearch/data/PACIFIC-LICENSE.md)及[验收记录](archive/pacific-validation.md)保留定位限制和真实交互证据。新增20对中英诊断不预填相关性，所有未确认标注的评测指标继续为`null`。 首七个专名诊断中，中文E5均未进Top10，英文E5均第1；失败问题完整保留。原文专名可明确使用BM25或地区目录访问，不会隐式切换检索方式。
+重建只编译冻结复核事实；升级后重新`prepare`生成12980×384索引并重启服务，可离线复用已下载模型，旧1800条索引会明确失效，BM25保持可用。导出增加本批版本和混合权利说明，不套用其他名录许可。[来源与加工](../src/archsearch/data/PACIFIC-LICENSE.md)及[验收记录](archive/pacific-validation.md)保留定位限制和真实交互证据。新增20对中英诊断不预填相关性，所有未确认标注的评测指标继续为`null`。 首七个专名诊断中，中文E5均未进Top10，英文E5均第1；失败问题完整保留。原文专名可明确使用BM25或地区目录访问，不会隐式切换检索方式。
 
 ### 非洲内陆文化资料补充
 
@@ -1000,7 +1127,7 @@ uv run --no-sync python -m archsearch.africa_data --verify-source-cache .archsea
 uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-africa.json --output .archsearch/reports/evaluation-africa.json
 ```
 
-重建只编译随代码分发的冻结复核事实。升级后重新`prepare`生成9334×384向量并重启服务，已下载模型可以离线复用，旧1795条索引会被明确拒绝；BM25保持可用。[来源与许可](../src/archsearch/data/AFRICA-LICENSE.md)和[验收记录](archive/africa-validation.md)保留范围与点位限制。新增20对中英诊断是面向该批的专名及主题探测，不是盲测或相关性确认，所有指标继续为`null`。 本批五个中英专名对照中，中文E5四条未进Top10，失败排名完整保留；原文专名较稀少时可明确选择BM25，并结合国家／地区筛选或直接打开目录。
+重建只编译随代码分发的冻结复核事实。升级后重新`prepare`生成12980×384向量并重启服务，已下载模型可以离线复用，旧1795条索引会被明确拒绝；BM25保持可用。[来源与许可](../src/archsearch/data/AFRICA-LICENSE.md)和[验收记录](archive/africa-validation.md)保留范围与点位限制。新增20对中英诊断是面向该批的专名及主题探测，不是盲测或相关性确认，所有指标继续为`null`。 本批五个中英专名对照中，中文E5四条未进Top10，失败排名完整保留；原文专名较稀少时可明确选择BM25，并结合国家／地区筛选或直接打开目录。
 
 ### 海牙名录中的文化原址与历史建筑
 
@@ -1021,7 +1148,7 @@ uv run --no-sync archsearch prepare
 uv run --no-sync python -m archsearch.protection_data --verify-source-cache .archsearch/downloads/protection-supplement-v1
 ```
 
-普通运行只读随代码分发的冻结复核、资料、定位侧车和清单。完整源导出、官方登记PDF及机构页面缓存不进入Git；DataHub资料衍生遵循同方式共享，辅助来源不被自动重新许可。升级须重新`prepare`生成9334×384向量并重启服务，已有模型可离线复用。[许可与来源](../src/archsearch/data/PROTECTION-LICENSE.md)及[验收记录](archive/protection-validation.md)说明完整175行审查、地图与检索证据和仍待核的范围。
+普通运行只读随代码分发的冻结复核、资料、定位侧车和清单。完整源导出、官方登记PDF及机构页面缓存不进入Git；DataHub资料衍生遵循同方式共享，辅助来源不被自动重新许可。升级须重新`prepare`生成12980×384向量并重启服务，已有模型可离线复用。[许可与来源](../src/archsearch/data/PROTECTION-LICENSE.md)及[验收记录](archive/protection-validation.md)说明完整175行审查、地图与检索证据和仍待核的范围。
 
 新增[20对海牙资料诊断查询](../src/archsearch/data/queries-protection.json)，连同既有四套问题分别比较BM25／E5 × 中文／英文，仍不预填相关性。来源只有名称而没有历史描述的条目，E5可能漏掉稀有专名；“寻找 Menjez 的巨石墓群”即未进Top10，失败问题仍在诊断中。界面的“Menjez 原名 · BM25”明确表示按完整来源名称使用关键词基线，点击才同步切换单选模式并发起一次检索，模型未准备时同样可用；它不是语义失败后的隐式降级。原检索模式、来源点范围、年份和历史阶段仍分别保存。
 
@@ -1046,7 +1173,7 @@ uv run --no-sync archsearch prepare
 uv run --no-sync python -m archsearch.southamerica_data --verify-source-cache .archsearch/downloads/southamerica-supplement-v1
 ```
 
-普通安装只需随代码分发的冻结复核、规范化资料与清单，无需完整来源缓存；重建是对已审查事实的确定性编译。该批最初扩展到1700条；当前重新`prepare`生成9334×384向量，已下载模型可离线复用，旧1689／1700条索引会明确失效；BM25保持可用。[来源与许可](../src/archsearch/data/SOUTHAMERICA-LICENSE.md)和[本批验收](archive/southamerica-validation.md)保留具体来源限制与检查结果。
+普通安装只需随代码分发的冻结复核、规范化资料与清单，无需完整来源缓存；重建是对已审查事实的确定性编译。该批最初扩展到1700条；当前重新`prepare`生成12980×384向量，已下载模型可离线复用，旧1689／1700条索引会明确失效；BM25保持可用。[来源与许可](../src/archsearch/data/SOUTHAMERICA-LICENSE.md)和[本批验收](archive/southamerica-validation.md)保留具体来源限制与检查结果。
 
 新增[20对南美诊断查询](../src/archsearch/data/queries-southamerica.json)，含命名地点发现与地区主题。它用于BM25／E5 × 中文／英文的排名、耗时比较，不是代表性盲测；四套问题各自有独立标注合同，未确认相关性前指标均为`null`。
 
@@ -1079,7 +1206,7 @@ uv run --no-sync archsearch prepare
 uv run --no-sync python -m archsearch.regional_data --verify-source-cache .archsearch/downloads/regional-supplement-v1
 ```
 
-重建只编译随代码分发的冻结复核事实；普通安装不需要原始页面或PDF缓存。`regional_supplement_review.json`、`regional_sites.json`与`regional_manifest.json`分别保存复核、规范化记录与来源合同，固定排序前缀为`regional-supplement-v1:`。该批首次扩充到1689条；当前完整语料，重新`prepare`生成9334×384索引，已下载模型可以离线复用。个别来源点缺失不影响基本检索、目录、分享和导出。[许可与加工](../src/archsearch/data/REGIONAL-LICENSE.md)逐条保留权利边界。
+重建只编译随代码分发的冻结复核事实；普通安装不需要原始页面或PDF缓存。`regional_supplement_review.json`、`regional_sites.json`与`regional_manifest.json`分别保存复核、规范化记录与来源合同，固定排序前缀为`regional-supplement-v1:`。该批首次扩充到1689条；当前完整语料，重新`prepare`生成12980×384索引，已下载模型可以离线复用。个别来源点缺失不影响基本检索、目录、分享和导出。[许可与加工](../src/archsearch/data/REGIONAL-LICENSE.md)逐条保留权利边界。
 
 [区域验收记录](archive/regional-coverage-validation.md)说明完整来源审查、中文匹配修复、真实离线浏览器和同口径空间诊断。632个固定粗网格样点中距现有资料点超过1000km的数量由129降至34；这不是全球面积或考古覆盖率，许多小岛不在该网格内。
 
@@ -1097,7 +1224,7 @@ uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-regio
 
 35条有可核代表点，基里巴斯Betio海岸观察员纪念物、瑙鲁Anibare旧日军碉堡与Father Kayser纪念标记、纽埃Nukai Peniamina墓3条暂未取得可信公开数字坐标，保留 `repr_point=null`。这表示当前资料缺少可核坐标，不宣称遗址真实位置不明；这些记录仍可检索、筛选、分享和导出，“定位选中”不可用，也不会补零坐标或岛屿中心点。瑙鲁来源为拟议遗产名录，不表述为已正式指定保护地。来源国家是记录关联，不根据代表点推断疆域归属。
 
-独立代理该批复核的是文化对象、来源关联、坐标与许可，未完成新增断代阶段复核，因此新增38条全部为“断代尚未核验”，不触发自动切年。该批完成时为149条阶段已核验、451条证据不足、1063条尚未核验；当前连同其余扩充、NPS、澳大利亚、加拿大、香港、新加坡、巴西及Mérimée批次为3297条尚未核验。新增检索文本使用原始描述、国家关联事实和资格短摘录；审计中提及的被排除对象不进入检索文档。原1625条规范化记录及检索文档保持不变，该批扩至1663条；当前完整索引为9334×384。
+独立代理该批复核的是文化对象、来源关联、坐标与许可，未完成新增断代阶段复核，因此新增38条全部为“断代尚未核验”，不触发自动切年。该批完成时为149条阶段已核验、451条证据不足、1063条尚未核验；当前连同其余扩充、NPS、澳大利亚、加拿大、香港、新加坡、巴西及Mérimée批次为3297条尚未核验。新增检索文本使用原始描述、国家关联事实和资格短摘录；审计中提及的被排除对象不进入检索文档。原1625条规范化记录及检索文档保持不变，该批扩至1663条；当前完整索引为12980×384。
 
 随代码分发的冻结复核清单可完全离线重建：
 
@@ -1149,7 +1276,7 @@ uv run --no-sync archsearch prepare
 
 ### 模型与本地数据准备
 
-本地服务的宣传首页为 `http://127.0.0.1:8000/`，检索工作台位于 `/explore`，API 状态地址为 `/api/status`。首次准备下载固定版本 E5 模型（单份权重约 471 MB）并构建 `9334 × 384` 向量，需要联网。升级语料后须重新运行 `prepare`，旧索引会被明确识别为失效；已下载模型可离线复用。基础检索后续只使用本地资源；首次查询包含模型加载，后续复用编码器。基础 E5 采用 CPU 推理，运行不需要 Node.js 或外部模型 API 密钥；可选 LLM 增强通过页面设置中的 OpenAI 兼容 API（或 `.env` 配置的 OpenAI 兼容 API / 原生 Ollama）提供，见[模型设置](llm-search.md)。
+本地服务的宣传首页为 `http://127.0.0.1:8000/`，检索工作台位于 `/explore`，API 状态地址为 `/api/status`。首次准备下载固定版本 E5 模型（单份权重约 471 MB）并构建 `12980 × 384` 向量，需要联网。升级语料后须重新运行 `prepare`，旧索引会被明确识别为失效；已下载模型可离线复用。基础检索后续只使用本地资源；首次查询包含模型加载，后续复用编码器。基础 E5 采用 CPU 推理，运行不需要 Node.js 或外部模型 API 密钥；可选 LLM 增强通过页面设置中的 OpenAI 兼容 API（或 `.env` 配置的 OpenAI 兼容 API / 原生 Ollama）提供，见[模型设置](llm-search.md)。
 
 `/api/status` 的语义就绪状态表示本地资源已校验，首次查询可以按需加载编码器。模型加载、编码和 RRF 多查询评分与状态读取使用独立的锁。一次语义检索始终核对同一份模型和向量，发现准备中的资源变化时返回可重试的 503。BM25 可独立运行。
 

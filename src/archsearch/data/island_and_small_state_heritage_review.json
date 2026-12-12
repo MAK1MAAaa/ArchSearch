@@ -1,0 +1,2722 @@
+{
+  "base_count": 12804,
+  "base_ids_sha256": "9a0485e62164695bd8f201fe5ac175d08b5687690f55505962f67df899aa64ee",
+  "base_sites_sha256": "f185f14298b96e0415eb18d9b0ce8e6bce4cca25365c46e80f70e8895bb3d572",
+  "cohort_version": "island-and-small-state-heritage-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 62226368（版本 10）内的代表点。",
+        "point": [
+          -4.4795529,
+          54.1543723
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/62226368/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Visit Isle of Man原件，核实1849年启用与后期壁画。校验 OSM way 62226368 v10 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 62226368（版本 10）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Isle of Man",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This church in Douglas opened in 1849. Later painters decorated the nave and chancel.",
+        "description_zh": "马恩岛道格拉斯的教堂于1849年启用，后在中殿与圣坛区绘制壁画。",
+        "details": "马恩岛道格拉斯的教堂于1849年启用，后在中殿与圣坛区绘制壁画。",
+        "geography": {
+          "authority_id": "supplement:auth:im-public:douglas-st-thomas",
+          "countries": [
+            "IM"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 62226368（版本 10）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This church in Douglas opened in 1849. Later painters decorated the nave and chancel.",
+            "id": "auth:im-public:douglas-st-thomas:source-1",
+            "license": null,
+            "publisher": "Visit Isle of Man",
+            "revision": "Public record. Original SHA-256 643b1c34bf729d4741864d88999103768498ff0df8da6f6254380859e58a3328.",
+            "title": "St Thomas' Church - Visit Isle of Man",
+            "uri": "https://www.visitisleofman.com/experience/st-thomas-church-p1312281"
+          }
+        },
+        "id": "auth:im-public:douglas-st-thomas",
+        "location_precision": null,
+        "names": [
+          "道格拉斯圣托马斯教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -4.4795529,
+          54.1543723
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This church in Douglas opened in 1849. Later painters decorated the nave and chancel.",
+            "id": "auth:im-public:douglas-st-thomas:source-1",
+            "license": null,
+            "publisher": "Visit Isle of Man",
+            "revision": "Public record. Original SHA-256 643b1c34bf729d4741864d88999103768498ff0df8da6f6254380859e58a3328.",
+            "title": "St Thomas' Church - Visit Isle of Man",
+            "uri": "https://www.visitisleofman.com/experience/st-thomas-church-p1312281"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Parish Church of Saint Thomas, way 62226368.",
+            "id": "auth:im-public:douglas-st-thomas:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2024-08-24T20:24:30Z Original SHA-256 531e6b369dd83c316f54a70aa308b36c91be57a4bf3176b6a2700dcb1f4b5907.",
+            "title": "OpenStreetMap way 62226368 v10 · The Parish Church of Saint Thomas",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/62226368/10.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Parish Church of Saint Thomas, way and nodes.",
+            "id": "auth:im-public:douglas-st-thomas:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 10. Original SHA-256 4995de099ad8bc049f75403bf059519ac0c33852c0e8d648296af5013300687c.",
+            "title": "OpenStreetMap way 62226368 v10 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/62226368/full.json"
+          }
+        ],
+        "source_uri": "https://www.visitisleofman.com/experience/st-thomas-church-p1312281",
+        "title": "St Thomas’ Church, Douglas",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "monu-2-17.html",
+          "sha256": "643b1c34bf729d4741864d88999103768498ff0df8da6f6254380859e58a3328",
+          "uri": "https://www.visitisleofman.com/experience/st-thomas-church-p1312281"
+        },
+        {
+          "filename": "osm-w62226368-v10.json",
+          "sha256": "531e6b369dd83c316f54a70aa308b36c91be57a4bf3176b6a2700dcb1f4b5907",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/62226368/10.json"
+        },
+        {
+          "filename": "osm-w62226368-geom.json",
+          "sha256": "4995de099ad8bc049f75403bf059519ac0c33852c0e8d648296af5013300687c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/62226368/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 8377085558（版本 7）的位置。",
+        "point": [
+          -4.6001109,
+          54.2666336
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/8377085558/7.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Visit Isle of Man原件，核实礼拜堂、周围墓地及居室遗迹。校验 OSM node 8377085558 v7 名称、类别，核实节点经纬度，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 8377085558（版本 7）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Isle of Man",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A burial ground and traces of a priest’s cell accompany this chapel site in Glen Mooar.",
+        "description_zh": "马恩岛格伦穆尔谷地的礼拜堂遗址，周围有墓地和神职人员居室遗迹。",
+        "details": "马恩岛格伦穆尔谷地的礼拜堂遗址，周围有墓地和神职人员居室遗迹。",
+        "geography": {
+          "authority_id": "supplement:auth:im-public:glen-mooar-cabbal-pherick",
+          "countries": [
+            "IM"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 8377085558（版本 7）的位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "A burial ground and traces of a priest’s cell accompany this chapel site in Glen Mooar.",
+            "id": "auth:im-public:glen-mooar-cabbal-pherick:source-1",
+            "license": null,
+            "publisher": "Visit Isle of Man",
+            "revision": "Public record. Original SHA-256 5fd4686d6293da76f4e75d8c183fcba09d8e016cd6f1928a1ab9f777d7da1471.",
+            "title": "Glen Mooar and Spooyt Vane Waterfall - Visit Isle of Man",
+            "uri": "https://www.visitisleofman.com/experience/glen-mooar-and-spooyt-vane-waterfall-p1314521"
+          }
+        },
+        "id": "auth:im-public:glen-mooar-cabbal-pherick",
+        "location_precision": null,
+        "names": [
+          "格伦穆尔圣帕特里克礼拜堂遗址",
+          "St Patrick’s Chapel, Glen Mooar"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -4.6001109,
+          54.2666336
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "A burial ground and traces of a priest’s cell accompany this chapel site in Glen Mooar.",
+            "id": "auth:im-public:glen-mooar-cabbal-pherick:source-1",
+            "license": null,
+            "publisher": "Visit Isle of Man",
+            "revision": "Public record. Original SHA-256 5fd4686d6293da76f4e75d8c183fcba09d8e016cd6f1928a1ab9f777d7da1471.",
+            "title": "Glen Mooar and Spooyt Vane Waterfall - Visit Isle of Man",
+            "uri": "https://www.visitisleofman.com/experience/glen-mooar-and-spooyt-vane-waterfall-p1314521"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Cabbal Pherick, node 8377085558.",
+            "id": "auth:im-public:glen-mooar-cabbal-pherick:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2023-09-24T15:55:43Z Original SHA-256 bc82d140ee6778f64953340c05841376b28ad01a610825aafba5d376562a9cd2.",
+            "title": "OpenStreetMap node 8377085558 v7 · Cabbal Pherick",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/8377085558/7.json"
+          }
+        ],
+        "source_uri": "https://www.visitisleofman.com/experience/glen-mooar-and-spooyt-vane-waterfall-p1314521",
+        "title": "Cabbal Pherick, Glen Mooar",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "europ-1.html",
+          "sha256": "5fd4686d6293da76f4e75d8c183fcba09d8e016cd6f1928a1ab9f777d7da1471",
+          "uri": "https://www.visitisleofman.com/experience/glen-mooar-and-spooyt-vane-waterfall-p1314521"
+        },
+        {
+          "filename": "osm-n8377085558-v7.json",
+          "sha256": "bc82d140ee6778f64953340c05841376b28ad01a610825aafba5d376562a9cd2",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/8377085558/7.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 68832219（版本 6）内的代表点。",
+        "point": [
+          -4.6492358,
+          54.0917126
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/68832219/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Visit Isle of Man原件，核实教堂邻近草地及彩绘玻璃、早期器物。校验 OSM way 68832219 v6 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 68832219（版本 6）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Isle of Man",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Manx parish church by the Great Meadow preserves stained glass and early religious objects.",
+        "description_zh": "马恩岛马卢教堂邻近大草地，保存彩绘玻璃与早期宗教器物。",
+        "details": "马恩岛马卢教堂邻近大草地，保存彩绘玻璃与早期宗教器物。",
+        "geography": {
+          "authority_id": "supplement:auth:im-public:kirk-malew",
+          "countries": [
+            "IM"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 68832219（版本 6）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Manx parish church by the Great Meadow preserves stained glass and early religious objects.",
+            "id": "auth:im-public:kirk-malew:source-1",
+            "license": null,
+            "publisher": "Visit Isle of Man",
+            "revision": "Public record. Original SHA-256 4bac4482531274d04a9a4441202e46908cd0a7683f3ebbb0ae701b5a05de24f0.",
+            "title": "Kirk Malew Church - Visit Isle of Man",
+            "uri": "https://www.visitisleofman.com/experience/kirk-malew-church-p1309461"
+          }
+        },
+        "id": "auth:im-public:kirk-malew",
+        "location_precision": null,
+        "names": [
+          "马卢教区教堂",
+          "Malew Parish Church"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -4.6492358,
+          54.0917126
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Manx parish church by the Great Meadow preserves stained glass and early religious objects.",
+            "id": "auth:im-public:kirk-malew:source-1",
+            "license": null,
+            "publisher": "Visit Isle of Man",
+            "revision": "Public record. Original SHA-256 4bac4482531274d04a9a4441202e46908cd0a7683f3ebbb0ae701b5a05de24f0.",
+            "title": "Kirk Malew Church - Visit Isle of Man",
+            "uri": "https://www.visitisleofman.com/experience/kirk-malew-church-p1309461"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Malew Parish Church, way 68832219.",
+            "id": "auth:im-public:kirk-malew:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2023-03-11T20:50:43Z Original SHA-256 a4c57b577edca4164134fef90b089b87625e46cb97d0419a6395c821558b8c2c.",
+            "title": "OpenStreetMap way 68832219 v6 · Malew Parish Church",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/68832219/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Malew Parish Church, way and nodes.",
+            "id": "auth:im-public:kirk-malew:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 6. Original SHA-256 e623e399b2a328a32decaec9b066a0f6115fbaf49665210cc4c23a8858eb4076.",
+            "title": "OpenStreetMap way 68832219 v6 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/68832219/full.json"
+          }
+        ],
+        "source_uri": "https://www.visitisleofman.com/experience/kirk-malew-church-p1309461",
+        "title": "Kirk Malew Church",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "monu-2-10.html",
+          "sha256": "4bac4482531274d04a9a4441202e46908cd0a7683f3ebbb0ae701b5a05de24f0",
+          "uri": "https://www.visitisleofman.com/experience/kirk-malew-church-p1309461"
+        },
+        {
+          "filename": "osm-w68832219-v6.json",
+          "sha256": "a4c57b577edca4164134fef90b089b87625e46cb97d0419a6395c821558b8c2c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/68832219/6.json"
+        },
+        {
+          "filename": "osm-w68832219-geom.json",
+          "sha256": "e623e399b2a328a32decaec9b066a0f6115fbaf49665210cc4c23a8858eb4076",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/68832219/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 335683665（版本 3）内的代表点。",
+        "point": [
+          -4.4052659,
+          54.2334139
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/335683665/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Visit Isle of Man原件，核实2006年重装水轮，区别于拉克西其他水轮。校验 OSM way 335683665 v3 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 335683665（版本 3）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Isle of Man",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The former Snaefell mining wheel was rebuilt at Valley Gardens in Laxey in 2006.",
+        "description_zh": "马恩岛斯奈费尔矿山旧水轮于2006年在拉克西谷地花园重新组装。",
+        "details": "马恩岛斯奈费尔矿山旧水轮于2006年在拉克西谷地花园重新组装。",
+        "geography": {
+          "authority_id": "supplement:auth:im-public:laxey-snaefell-wheel",
+          "countries": [
+            "IM"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 335683665（版本 3）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The former Snaefell mining wheel was rebuilt at Valley Gardens in Laxey in 2006.",
+            "id": "auth:im-public:laxey-snaefell-wheel:source-1",
+            "license": null,
+            "publisher": "Visit Isle of Man",
+            "revision": "Public record. Original SHA-256 41c6864cd4532e1b0cb2c866a041a136ccbb4fb48510ea3e61c41a75095747e7.",
+            "title": "Snaefell Wheel and Washing Floors - Visit Isle of Man",
+            "uri": "https://www.visitisleofman.com/experience/snaefell-wheel-and-washing-floors-p1335091"
+          }
+        },
+        "id": "auth:im-public:laxey-snaefell-wheel",
+        "location_precision": null,
+        "names": [
+          "拉克西斯奈费尔矿山水轮"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -4.4052659,
+          54.2334139
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The former Snaefell mining wheel was rebuilt at Valley Gardens in Laxey in 2006.",
+            "id": "auth:im-public:laxey-snaefell-wheel:source-1",
+            "license": null,
+            "publisher": "Visit Isle of Man",
+            "revision": "Public record. Original SHA-256 41c6864cd4532e1b0cb2c866a041a136ccbb4fb48510ea3e61c41a75095747e7.",
+            "title": "Snaefell Wheel and Washing Floors - Visit Isle of Man",
+            "uri": "https://www.visitisleofman.com/experience/snaefell-wheel-and-washing-floors-p1335091"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Snaefell Mine Waterwheel, way 335683665.",
+            "id": "auth:im-public:laxey-snaefell-wheel:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2022-08-01T11:54:33Z Original SHA-256 7b1ac0d4bdff55b9c12a77b4f85e115e89841f01f8781027b611078fb610e10d.",
+            "title": "OpenStreetMap way 335683665 v3 · Snaefell Mine Waterwheel",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/335683665/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Snaefell Mine Waterwheel, way and nodes.",
+            "id": "auth:im-public:laxey-snaefell-wheel:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 3. Original SHA-256 9857af9f5044b386e485e3e002e6d8174183e397321a4bf450a722feb695c626.",
+            "title": "OpenStreetMap way 335683665 v3 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/335683665/full.json"
+          }
+        ],
+        "source_uri": "https://www.visitisleofman.com/experience/snaefell-wheel-and-washing-floors-p1335091",
+        "title": "Snaefell Mine Waterwheel, Laxey",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "monu-2-9.html",
+          "sha256": "41c6864cd4532e1b0cb2c866a041a136ccbb4fb48510ea3e61c41a75095747e7",
+          "uri": "https://www.visitisleofman.com/experience/snaefell-wheel-and-washing-floors-p1335091"
+        },
+        {
+          "filename": "osm-w335683665-v3.json",
+          "sha256": "7b1ac0d4bdff55b9c12a77b4f85e115e89841f01f8781027b611078fb610e10d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/335683665/3.json"
+        },
+        {
+          "filename": "osm-w335683665-geom.json",
+          "sha256": "9857af9f5044b386e485e3e002e6d8174183e397321a4bf450a722feb695c626",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/335683665/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 499612356（版本 7）内的代表点。",
+        "point": [
+          -2.250101,
+          49.1798388
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/499612356/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Visit Jersey原件，核实灯塔外观、方位和堤道。校验 OSM way 499612356 v7 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 499612356（版本 7）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Jersey",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A causeway reaches this white lighthouse off the rocky southwestern end of Jersey.",
+        "description_zh": "泽西岛西南端的白色灯塔，由堤道与岸边相连。",
+        "details": "泽西岛西南端的白色灯塔，由堤道与岸边相连。",
+        "geography": {
+          "authority_id": "supplement:auth:je-public:corbiere-lighthouse",
+          "countries": [
+            "JE"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 499612356（版本 7）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "A causeway reaches this white lighthouse off the rocky southwestern end of Jersey.",
+            "id": "auth:je-public:corbiere-lighthouse:source-1",
+            "license": null,
+            "publisher": "Visit Jersey",
+            "revision": "Public record. Original SHA-256 c53f68ece3d8f5be757596838a08d1b9c879851883d23dab48218573515ff2bf.",
+            "title": "La Corbière Lighthouse | Attraction | Visit Jersey",
+            "uri": "https://www.jersey.com/things-to-do/attractions/listings/la-corbiere-lighthouse/"
+          }
+        },
+        "id": "auth:je-public:corbiere-lighthouse",
+        "location_precision": null,
+        "names": [
+          "泽西岛科比埃尔灯塔",
+          "Corbière Lighthouse"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.250101,
+          49.1798388
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "A causeway reaches this white lighthouse off the rocky southwestern end of Jersey.",
+            "id": "auth:je-public:corbiere-lighthouse:source-1",
+            "license": null,
+            "publisher": "Visit Jersey",
+            "revision": "Public record. Original SHA-256 c53f68ece3d8f5be757596838a08d1b9c879851883d23dab48218573515ff2bf.",
+            "title": "La Corbière Lighthouse | Attraction | Visit Jersey",
+            "uri": "https://www.jersey.com/things-to-do/attractions/listings/la-corbiere-lighthouse/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Corbière Lighthouse, way 499612356.",
+            "id": "auth:je-public:corbiere-lighthouse:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-05-17T16:46:12Z Original SHA-256 1f1be51173e2ebf728d75d61399fed6601657414dc0dd2b394576ec3e21f803f.",
+            "title": "OpenStreetMap way 499612356 v7 · Corbière Lighthouse",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/499612356/7.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Corbière Lighthouse, way and nodes.",
+            "id": "auth:je-public:corbiere-lighthouse:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 7. Original SHA-256 fbecf4a1085112dd8e8459c798ff01d1b67ca0ccf8c0194219b7df4aab4f151e.",
+            "title": "OpenStreetMap way 499612356 v7 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/499612356/full.json"
+          }
+        ],
+        "source_uri": "https://www.jersey.com/things-to-do/attractions/listings/la-corbiere-lighthouse/",
+        "title": "La Corbière Lighthouse",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mvje-12.html",
+          "sha256": "c53f68ece3d8f5be757596838a08d1b9c879851883d23dab48218573515ff2bf",
+          "uri": "https://www.jersey.com/things-to-do/attractions/listings/la-corbiere-lighthouse/"
+        },
+        {
+          "filename": "osm-w499612356-v7.json",
+          "sha256": "1f1be51173e2ebf728d75d61399fed6601657414dc0dd2b394576ec3e21f803f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/499612356/7.json"
+        },
+        {
+          "filename": "osm-w499612356-geom.json",
+          "sha256": "fbecf4a1085112dd8e8459c798ff01d1b67ca0ccf8c0194219b7df4aab4f151e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/499612356/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 1778144763（版本 7）的位置。",
+        "point": [
+          -2.1097799,
+          49.1815754
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1778144763/7.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Jersey Heritage原件，核实航海史及战时壁毯展厅，与原有商人故居区分。校验 OSM node 1778144763 v7 名称、类别，核实节点经纬度，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 1778144763（版本 7）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Jersey Heritage",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The museum and its tapestry gallery explore Jersey’s seafaring past and wartime occupation.",
+        "description_zh": "泽西岛海事博物馆与壁毯展厅展示航海史和第二次世界大战期间岛上的经历。",
+        "details": "泽西岛海事博物馆与壁毯展厅展示航海史和第二次世界大战期间岛上的经历。",
+        "geography": {
+          "authority_id": "supplement:auth:je-public:jersey-maritime",
+          "countries": [
+            "JE"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 1778144763（版本 7）的位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum and its tapestry gallery explore Jersey’s seafaring past and wartime occupation.",
+            "id": "auth:je-public:jersey-maritime:source-1",
+            "license": null,
+            "publisher": "Jersey Heritage",
+            "revision": "Public record. Original SHA-256 1a885525196def48c40421a6d5ae907148f0cea67cbeae993b4bba2773c8f7fa.",
+            "title": "Maritime Museum And Occupation Tapestry Gallery | Jersey Heritage",
+            "uri": "https://www.jerseyheritage.org/visit/places-to-visit/maritime-museum-occupation-tapestry/"
+          }
+        },
+        "id": "auth:je-public:jersey-maritime",
+        "location_precision": null,
+        "names": [
+          "泽西岛海事博物馆",
+          "Maritime Museum and Occupation Tapestry Gallery"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.1097799,
+          49.1815754
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum and its tapestry gallery explore Jersey’s seafaring past and wartime occupation.",
+            "id": "auth:je-public:jersey-maritime:source-1",
+            "license": null,
+            "publisher": "Jersey Heritage",
+            "revision": "Public record. Original SHA-256 1a885525196def48c40421a6d5ae907148f0cea67cbeae993b4bba2773c8f7fa.",
+            "title": "Maritime Museum And Occupation Tapestry Gallery | Jersey Heritage",
+            "uri": "https://www.jerseyheritage.org/visit/places-to-visit/maritime-museum-occupation-tapestry/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Maritime Museum, node 1778144763.",
+            "id": "auth:je-public:jersey-maritime:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2022-08-14T01:04:03Z Original SHA-256 b5fedd37d071b7df7fcb2660bd700b70df0676fb5461cc5ff43d6102faac3d1a.",
+            "title": "OpenStreetMap node 1778144763 v7 · Maritime Museum",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1778144763/7.json"
+          }
+        ],
+        "source_uri": "https://www.jerseyheritage.org/visit/places-to-visit/maritime-museum-occupation-tapestry/",
+        "title": "Maritime Museum, Jersey",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "monu-16-4.html",
+          "sha256": "1a885525196def48c40421a6d5ae907148f0cea67cbeae993b4bba2773c8f7fa",
+          "uri": "https://www.jerseyheritage.org/visit/places-to-visit/maritime-museum-occupation-tapestry/"
+        },
+        {
+          "filename": "osm-n1778144763-v7.json",
+          "sha256": "b5fedd37d071b7df7fcb2660bd700b70df0676fb5461cc5ff43d6102faac3d1a",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1778144763/7.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 1787228884（版本 5）的位置。",
+        "point": [
+          -2.2526707,
+          49.2475671
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1787228884/5.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Visit Jersey原件，核实考古发掘所列四个时期。校验 OSM node 1787228884 v5 名称、类别，核实节点经纬度，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 1787228884（版本 5）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Jersey",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Excavations at Le Pinacle documented Neolithic, Bronze Age, Iron Age and Roman activity.",
+        "description_zh": "泽西岛勒皮纳克尔岩峰一带的发掘揭示新石器、青铜、铁器及罗马时期的人类活动。",
+        "details": "泽西岛勒皮纳克尔岩峰一带的发掘揭示新石器、青铜、铁器及罗马时期的人类活动。",
+        "geography": {
+          "authority_id": "supplement:auth:je-public:le-pinacle",
+          "countries": [
+            "JE"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 1787228884（版本 5）的位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Excavations at Le Pinacle documented Neolithic, Bronze Age, Iron Age and Roman activity.",
+            "id": "auth:je-public:le-pinacle:source-1",
+            "license": null,
+            "publisher": "Visit Jersey",
+            "revision": "Public record. Original SHA-256 a4c066b20ae534aa59fac9352edfa4ef781145c3edae98ca2348caf339b66d84.",
+            "title": "Le Pinacle | Sights & Landmarks | Visit Jersey",
+            "uri": "https://www.jersey.com/things-to-do/points-of-interest/listings/le-pinacle/"
+          }
+        },
+        "id": "auth:je-public:le-pinacle",
+        "location_precision": null,
+        "names": [
+          "泽西岛勒皮纳克尔遗址",
+          "Le Pinacle"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.2526707,
+          49.2475671
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Excavations at Le Pinacle documented Neolithic, Bronze Age, Iron Age and Roman activity.",
+            "id": "auth:je-public:le-pinacle:source-1",
+            "license": null,
+            "publisher": "Visit Jersey",
+            "revision": "Public record. Original SHA-256 a4c066b20ae534aa59fac9352edfa4ef781145c3edae98ca2348caf339b66d84.",
+            "title": "Le Pinacle | Sights & Landmarks | Visit Jersey",
+            "uri": "https://www.jersey.com/things-to-do/points-of-interest/listings/le-pinacle/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Le Pinacle, node 1787228884.",
+            "id": "auth:je-public:le-pinacle:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2022-07-28T10:35:49Z Original SHA-256 58c9969f7e810564254475256cb589b1377910ce485ffed74fd9c17f7721870a.",
+            "title": "OpenStreetMap node 1787228884 v5 · Le Pinacle",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1787228884/5.json"
+          }
+        ],
+        "source_uri": "https://www.jersey.com/things-to-do/points-of-interest/listings/le-pinacle/",
+        "title": "Le Pinacle archaeological site",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mvje-16.html",
+          "sha256": "a4c066b20ae534aa59fac9352edfa4ef781145c3edae98ca2348caf339b66d84",
+          "uri": "https://www.jersey.com/things-to-do/points-of-interest/listings/le-pinacle/"
+        },
+        {
+          "filename": "osm-n1787228884-v5.json",
+          "sha256": "58c9969f7e810564254475256cb589b1377910ce485ffed74fd9c17f7721870a",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1787228884/5.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 299591976（版本 6）内的代表点。",
+        "point": [
+          9.496915,
+          47.0602629
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/299591976/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Amt für Kultur, Fürstentum Liechtenstein原件，核实名录第1页梅尔斯圣彼得街门牌。校验 OSM way 299591976 v6 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 299591976（版本 6）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Amt für Kultur, Fürstentum Liechtenstein",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Balzers heritage register lists the chapel at St. Peter 2 in Mäls.",
+        "description_zh": "巴尔采斯受保护文化财产名录收录梅尔斯的圣彼得礼拜堂，地址为圣彼得街2号。",
+        "details": "巴尔采斯受保护文化财产名录收录梅尔斯的圣彼得礼拜堂，地址为圣彼得街2号。",
+        "geography": {
+          "authority_id": "supplement:auth:li-public:mals-st-peter",
+          "countries": [
+            "LI"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 299591976（版本 6）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Balzers heritage register lists the chapel at St. Peter 2 in Mäls.",
+            "id": "auth:li-public:mals-st-peter:source-1",
+            "license": null,
+            "publisher": "Amt für Kultur, Fürstentum Liechtenstein",
+            "revision": "Municipal register, 2020, PDF p. 1. Original SHA-256 d7abd59de2aeeacc25576da480953de581b35d4921b62b63e6abb48e55bf26f3.",
+            "title": "Verzeichnis der geschützten Kulturgüter im Fürstentum Liechtenstein · Balzers · 2020 · S. 1",
+            "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_balzers_2020.pdf#page=1"
+          }
+        },
+        "id": "auth:li-public:mals-st-peter",
+        "location_precision": null,
+        "names": [
+          "梅尔斯圣彼得礼拜堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.496915,
+          47.0602629
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Balzers heritage register lists the chapel at St. Peter 2 in Mäls.",
+            "id": "auth:li-public:mals-st-peter:source-1",
+            "license": null,
+            "publisher": "Amt für Kultur, Fürstentum Liechtenstein",
+            "revision": "Municipal register, 2020, PDF p. 1. Original SHA-256 d7abd59de2aeeacc25576da480953de581b35d4921b62b63e6abb48e55bf26f3.",
+            "title": "Verzeichnis der geschützten Kulturgüter im Fürstentum Liechtenstein · Balzers · 2020 · S. 1",
+            "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_balzers_2020.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kapelle St. Peter, way 299591976.",
+            "id": "auth:li-public:mals-st-peter:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-05-09T18:52:09Z Original SHA-256 2bc85f2b39c72a2aa2cf3fd4d2cd3f0a9f4467f3848e3c90ea2eef6e28ef0ad9.",
+            "title": "OpenStreetMap way 299591976 v6 · Kapelle St. Peter",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/299591976/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kapelle St. Peter, way and nodes.",
+            "id": "auth:li-public:mals-st-peter:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 6. Original SHA-256 96c5de687cced98432143f02d3e8da57de41152559a34621a248f976e94672b5.",
+            "title": "OpenStreetMap way 299591976 v6 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/299591976/full.json"
+          }
+        ],
+        "source_uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_balzers_2020.pdf#page=1",
+        "title": "Kapelle St. Peter, Mäls",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kultur-Balzers.pdf",
+          "sha256": "d7abd59de2aeeacc25576da480953de581b35d4921b62b63e6abb48e55bf26f3",
+          "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_balzers_2020.pdf#page=1"
+        },
+        {
+          "filename": "osm-w299591976-v6.json",
+          "sha256": "2bc85f2b39c72a2aa2cf3fd4d2cd3f0a9f4467f3848e3c90ea2eef6e28ef0ad9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/299591976/6.json"
+        },
+        {
+          "filename": "osm-w299591976-geom.json",
+          "sha256": "96c5de687cced98432143f02d3e8da57de41152559a34621a248f976e94672b5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/299591976/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 220893974（版本 4）内的代表点。",
+        "point": [
+          9.544837,
+          47.1992526
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/220893974/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Amt für Kultur, Fürstentum Liechtenstein原件，核实名录第9页地名、设计者和建成年份。校验 OSM way 220893974 v4 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 220893974（版本 4）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Amt für Kultur, Fürstentum Liechtenstein",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The chapel at Sebastianstrasse 9 was built in 1935 to a design by Josef Steiner.",
+        "description_zh": "嫩德恩这座礼拜堂依约瑟夫·施泰纳的设计于1935年建成。",
+        "details": "嫩德恩这座礼拜堂依约瑟夫·施泰纳的设计于1935年建成。",
+        "geography": {
+          "authority_id": "supplement:auth:li-public:nendeln-kapelle",
+          "countries": [
+            "LI"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 220893974（版本 4）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The chapel at Sebastianstrasse 9 was built in 1935 to a design by Josef Steiner.",
+            "id": "auth:li-public:nendeln-kapelle:source-1",
+            "license": null,
+            "publisher": "Amt für Kultur, Fürstentum Liechtenstein",
+            "revision": "Municipal register, 2020, PDF p. 9. Original SHA-256 96106a2c912693da2fa48054b1484adcd6c12e856eae58e742b96037c6beda65.",
+            "title": "Verzeichnis der geschützten Kulturgüter im Fürstentum Liechtenstein · Eschen-Nendeln · 2020 · S. 9",
+            "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_eschen_2020.pdf#page=9"
+          }
+        },
+        "id": "auth:li-public:nendeln-kapelle",
+        "location_precision": null,
+        "names": [
+          "嫩德恩圣塞巴斯蒂安与圣罗赫礼拜堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.544837,
+          47.1992526
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The chapel at Sebastianstrasse 9 was built in 1935 to a design by Josef Steiner.",
+            "id": "auth:li-public:nendeln-kapelle:source-1",
+            "license": null,
+            "publisher": "Amt für Kultur, Fürstentum Liechtenstein",
+            "revision": "Municipal register, 2020, PDF p. 9. Original SHA-256 96106a2c912693da2fa48054b1484adcd6c12e856eae58e742b96037c6beda65.",
+            "title": "Verzeichnis der geschützten Kulturgüter im Fürstentum Liechtenstein · Eschen-Nendeln · 2020 · S. 9",
+            "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_eschen_2020.pdf#page=9"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Sankt Sebastian und Rochus, way 220893974.",
+            "id": "auth:li-public:nendeln-kapelle:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2022-07-14T21:34:11Z Original SHA-256 481195e8a1135119270260cdc2ab670a55f5ab050224fa5e90c4ea1e05f9bb58.",
+            "title": "OpenStreetMap way 220893974 v4 · Sankt Sebastian und Rochus",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/220893974/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Sankt Sebastian und Rochus, way and nodes.",
+            "id": "auth:li-public:nendeln-kapelle:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 4. Original SHA-256 5b00c00f9176a809216512009fc4e4cebefe14a1f371a3e488c5308006844f87.",
+            "title": "OpenStreetMap way 220893974 v4 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/220893974/full.json"
+          }
+        ],
+        "source_uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_eschen_2020.pdf#page=9",
+        "title": "Kapelle St. Sebastian und Rochus, Nendeln",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kultur-Eschen-Nendeln.pdf",
+          "sha256": "96106a2c912693da2fa48054b1484adcd6c12e856eae58e742b96037c6beda65",
+          "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_eschen_2020.pdf#page=9"
+        },
+        {
+          "filename": "osm-w220893974-v4.json",
+          "sha256": "481195e8a1135119270260cdc2ab670a55f5ab050224fa5e90c4ea1e05f9bb58",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/220893974/4.json"
+        },
+        {
+          "filename": "osm-w220893974-geom.json",
+          "sha256": "5b00c00f9176a809216512009fc4e4cebefe14a1f371a3e488c5308006844f87",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/220893974/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 47307298（版本 9）内的代表点。",
+        "point": [
+          9.5119209,
+          47.1664537
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/47307298/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Amt für Kultur, Fürstentum Liechtenstein原件，核实名录第3页1888年奠基及相对旧址方位。校验 OSM way 47307298 v9 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 47307298（版本 9）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Amt für Kultur, Fürstentum Liechtenstein",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The foundation stone of the new parish church on Reberastrasse was laid in 1888.",
+        "description_zh": "沙恩新教区教堂于1888年奠基，现址在原教堂以南。",
+        "details": "沙恩新教区教堂于1888年奠基，现址在原教堂以南。",
+        "geography": {
+          "authority_id": "supplement:auth:li-public:schaan-laurentius",
+          "countries": [
+            "LI"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 47307298（版本 9）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The foundation stone of the new parish church on Reberastrasse was laid in 1888.",
+            "id": "auth:li-public:schaan-laurentius:source-1",
+            "license": null,
+            "publisher": "Amt für Kultur, Fürstentum Liechtenstein",
+            "revision": "Municipal register, 2020, PDF p. 3. Original SHA-256 d1a5822caa44a3127dff32c20779f7ac58af87d3ace42d400e09d4e88dccefe2.",
+            "title": "Verzeichnis der geschützten Kulturgüter im Fürstentum Liechtenstein · Schaan · 2020 · S. 3",
+            "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_schaan_2020_.pdf#page=3"
+          }
+        },
+        "id": "auth:li-public:schaan-laurentius",
+        "location_precision": null,
+        "names": [
+          "沙恩圣劳伦蒂乌斯教区教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.5119209,
+          47.1664537
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The foundation stone of the new parish church on Reberastrasse was laid in 1888.",
+            "id": "auth:li-public:schaan-laurentius:source-1",
+            "license": null,
+            "publisher": "Amt für Kultur, Fürstentum Liechtenstein",
+            "revision": "Municipal register, 2020, PDF p. 3. Original SHA-256 d1a5822caa44a3127dff32c20779f7ac58af87d3ace42d400e09d4e88dccefe2.",
+            "title": "Verzeichnis der geschützten Kulturgüter im Fürstentum Liechtenstein · Schaan · 2020 · S. 3",
+            "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_schaan_2020_.pdf#page=3"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "St. Laurentiuskirche, way 47307298.",
+            "id": "auth:li-public:schaan-laurentius:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2025-06-30T12:23:27Z Original SHA-256 549064a6dab9c62badc83cd51c6de008a9309398d951705c58a1592a3d22ec1e.",
+            "title": "OpenStreetMap way 47307298 v9 · St. Laurentiuskirche",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/47307298/9.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "St. Laurentiuskirche, way and nodes.",
+            "id": "auth:li-public:schaan-laurentius:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 9. Original SHA-256 2765ed5f69b424f478f35f8dc67e2634b372828bd266b8de92b8c855271de69e.",
+            "title": "OpenStreetMap way 47307298 v9 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/47307298/full.json"
+          }
+        ],
+        "source_uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_schaan_2020_.pdf#page=3",
+        "title": "Pfarrkirche St. Laurentius, Schaan",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kultur-Schaan.pdf",
+          "sha256": "d1a5822caa44a3127dff32c20779f7ac58af87d3ace42d400e09d4e88dccefe2",
+          "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_schaan_2020_.pdf#page=3"
+        },
+        {
+          "filename": "osm-w47307298-v9.json",
+          "sha256": "549064a6dab9c62badc83cd51c6de008a9309398d951705c58a1592a3d22ec1e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/47307298/9.json"
+        },
+        {
+          "filename": "osm-w47307298-geom.json",
+          "sha256": "2765ed5f69b424f478f35f8dc67e2634b372828bd266b8de92b8c855271de69e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/47307298/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 44932036（版本 9）内的代表点。",
+        "point": [
+          9.5302943,
+          47.1062797
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/44932036/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Amt für Kultur, Fürstentum Liechtenstein原件，核实受保护名录第1页名称与门牌号，与圣马默尔图斯礼拜堂区分。校验 OSM way 44932036 v9 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 44932036（版本 9）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Amt für Kultur, Fürstentum Liechtenstein",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The protected Triesen parish church stands at Dorfstrasse 60.",
+        "description_zh": "列支敦士登受保护文化财产名录收录特里森村街60号的圣加卢斯教区教堂。",
+        "details": "列支敦士登受保护文化财产名录收录特里森村街60号的圣加卢斯教区教堂。",
+        "geography": {
+          "authority_id": "supplement:auth:li-public:triesen-gallus",
+          "countries": [
+            "LI"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 44932036（版本 9）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The protected Triesen parish church stands at Dorfstrasse 60.",
+            "id": "auth:li-public:triesen-gallus:source-1",
+            "license": null,
+            "publisher": "Amt für Kultur, Fürstentum Liechtenstein",
+            "revision": "Municipal register, 2020, PDF p. 1. Original SHA-256 1f5248191651c0a7a6369ca0873ff2106f2c97c7b87600bc2806117bd7aa2d88.",
+            "title": "Verzeichnis der geschützten Kulturgüter im Fürstentum Liechtenstein · Triesen · 2020 · S. 1",
+            "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_triesen_2020.pdf#page=1"
+          }
+        },
+        "id": "auth:li-public:triesen-gallus",
+        "location_precision": null,
+        "names": [
+          "特里森圣加卢斯教区教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.5302943,
+          47.1062797
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The protected Triesen parish church stands at Dorfstrasse 60.",
+            "id": "auth:li-public:triesen-gallus:source-1",
+            "license": null,
+            "publisher": "Amt für Kultur, Fürstentum Liechtenstein",
+            "revision": "Municipal register, 2020, PDF p. 1. Original SHA-256 1f5248191651c0a7a6369ca0873ff2106f2c97c7b87600bc2806117bd7aa2d88.",
+            "title": "Verzeichnis der geschützten Kulturgüter im Fürstentum Liechtenstein · Triesen · 2020 · S. 1",
+            "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_triesen_2020.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Pfarkirche Triesen, way 44932036.",
+            "id": "auth:li-public:triesen-gallus:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-05-11T14:25:43Z Original SHA-256 89026cac9b46601a5e1d20ebeff27d219cb5fc1912ce0ec23355438d7cfc0bff.",
+            "title": "OpenStreetMap way 44932036 v9 · Pfarkirche Triesen",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44932036/9.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Pfarkirche Triesen, way and nodes.",
+            "id": "auth:li-public:triesen-gallus:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 9. Original SHA-256 71b9170ae570e13172798e08aa7c85c6eeef59d91550a3275c0468416832c4e7.",
+            "title": "OpenStreetMap way 44932036 v9 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44932036/full.json"
+          }
+        ],
+        "source_uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_triesen_2020.pdf#page=1",
+        "title": "Pfarrkirche St. Gallus, Triesen",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kultur-Triesen.pdf",
+          "sha256": "1f5248191651c0a7a6369ca0873ff2106f2c97c7b87600bc2806117bd7aa2d88",
+          "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_triesen_2020.pdf#page=1"
+        },
+        {
+          "filename": "osm-w44932036-v9.json",
+          "sha256": "89026cac9b46601a5e1d20ebeff27d219cb5fc1912ce0ec23355438d7cfc0bff",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44932036/9.json"
+        },
+        {
+          "filename": "osm-w44932036-geom.json",
+          "sha256": "71b9170ae570e13172798e08aa7c85c6eeef59d91550a3275c0468416832c4e7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44932036/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 44963485（版本 8）内的代表点。",
+        "point": [
+          9.5260353,
+          47.1081967
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/44963485/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Amt für Kultur, Fürstentum Liechtenstein原件，核实名录第3页旧厂房下缓坡、单中殿和礼拜堂名称。校验 OSM way 44963485 v8 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 44963485（版本 8）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Amt für Kultur, Fürstentum Liechtenstein",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Triesen register describes a single-nave chapel on a slope below a former factory.",
+        "description_zh": "特里森的单中殿礼拜堂坐落在旧厂房下方缓坡上，见当地文保名录。",
+        "details": "特里森的单中殿礼拜堂坐落在旧厂房下方缓坡上，见当地文保名录。",
+        "geography": {
+          "authority_id": "supplement:auth:li-public:triesen-sta-maria",
+          "countries": [
+            "LI"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 44963485（版本 8）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Triesen register describes a single-nave chapel on a slope below a former factory.",
+            "id": "auth:li-public:triesen-sta-maria:source-1",
+            "license": null,
+            "publisher": "Amt für Kultur, Fürstentum Liechtenstein",
+            "revision": "Municipal register, 2020, PDF p. 3. Original SHA-256 1f5248191651c0a7a6369ca0873ff2106f2c97c7b87600bc2806117bd7aa2d88.",
+            "title": "Verzeichnis der geschützten Kulturgüter im Fürstentum Liechtenstein · Triesen · 2020 · S. 3",
+            "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_triesen_2020.pdf#page=3"
+          }
+        },
+        "id": "auth:li-public:triesen-sta-maria",
+        "location_precision": null,
+        "names": [
+          "特里森圣玛利亚礼拜堂",
+          "Kapelle St. Maria, Triesen"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.5260353,
+          47.1081967
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Triesen register describes a single-nave chapel on a slope below a former factory.",
+            "id": "auth:li-public:triesen-sta-maria:source-1",
+            "license": null,
+            "publisher": "Amt für Kultur, Fürstentum Liechtenstein",
+            "revision": "Municipal register, 2020, PDF p. 3. Original SHA-256 1f5248191651c0a7a6369ca0873ff2106f2c97c7b87600bc2806117bd7aa2d88.",
+            "title": "Verzeichnis der geschützten Kulturgüter im Fürstentum Liechtenstein · Triesen · 2020 · S. 3",
+            "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_triesen_2020.pdf#page=3"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kapelle St. Maria, way 44963485.",
+            "id": "auth:li-public:triesen-sta-maria:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-11-17T19:36:21Z Original SHA-256 c3fc7435dee2070bf0505661706c205d553a8e52f3b354716cbcd5688e501399.",
+            "title": "OpenStreetMap way 44963485 v8 · Kapelle St. Maria",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44963485/8.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kapelle St. Maria, way and nodes.",
+            "id": "auth:li-public:triesen-sta-maria:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 8. Original SHA-256 821f429301c9f71b497999201375a386979fac5a460b450e49a608a8798ff701.",
+            "title": "OpenStreetMap way 44963485 v8 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44963485/full.json"
+          }
+        ],
+        "source_uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_triesen_2020.pdf#page=3",
+        "title": "Kapelle Sta. Maria, Triesen",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kultur-Triesen.pdf",
+          "sha256": "1f5248191651c0a7a6369ca0873ff2106f2c97c7b87600bc2806117bd7aa2d88",
+          "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturguterverzeichnis_triesen_2020.pdf#page=3"
+        },
+        {
+          "filename": "osm-w44963485-v8.json",
+          "sha256": "c3fc7435dee2070bf0505661706c205d553a8e52f3b354716cbcd5688e501399",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44963485/8.json"
+        },
+        {
+          "filename": "osm-w44963485-geom.json",
+          "sha256": "821f429301c9f71b497999201375a386979fac5a460b450e49a608a8798ff701",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44963485/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 330503932（版本 8）内的代表点。",
+        "point": [
+          9.5438415,
+          47.1179991
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/330503932/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Amt für Kultur, Fürstentum Liechtenstein原件，核实名录第1页镇中心高台与教堂名称异写。校验 OSM way 330503932 v8 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 330503932（版本 8）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Amt für Kultur, Fürstentum Liechtenstein",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This heritage-listed parish church stands on an elevated terrace in central Triesenberg.",
+        "description_zh": "特里森贝格镇中心高台上的教区教堂，见当地文化财产名录。",
+        "details": "特里森贝格镇中心高台上的教区教堂，见当地文化财产名录。",
+        "geography": {
+          "authority_id": "supplement:auth:li-public:triesenberg-joseph",
+          "countries": [
+            "LI"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 330503932（版本 8）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This heritage-listed parish church stands on an elevated terrace in central Triesenberg.",
+            "id": "auth:li-public:triesenberg-joseph:source-1",
+            "license": null,
+            "publisher": "Amt für Kultur, Fürstentum Liechtenstein",
+            "revision": "Municipal register, 2023, PDF p. 1. Original SHA-256 0511367fea38013b2db7d76b34e713e8ad8d6a849f78347c9baf5be0d5f04d98.",
+            "title": "Verzeichnis der geschützten Kulturgüter im Fürstentum Liechtenstein · Triesenberg · 2023 · S. 1",
+            "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturgueterverzeichnis_triesenberg_2023.pdf#page=1"
+          }
+        },
+        "id": "auth:li-public:triesenberg-joseph",
+        "location_precision": null,
+        "names": [
+          "特里森贝格圣约瑟夫教区教堂",
+          "Pfarrkirche Sankt Josef, Triesenberg"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.5438415,
+          47.1179991
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This heritage-listed parish church stands on an elevated terrace in central Triesenberg.",
+            "id": "auth:li-public:triesenberg-joseph:source-1",
+            "license": null,
+            "publisher": "Amt für Kultur, Fürstentum Liechtenstein",
+            "revision": "Municipal register, 2023, PDF p. 1. Original SHA-256 0511367fea38013b2db7d76b34e713e8ad8d6a849f78347c9baf5be0d5f04d98.",
+            "title": "Verzeichnis der geschützten Kulturgüter im Fürstentum Liechtenstein · Triesenberg · 2023 · S. 1",
+            "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturgueterverzeichnis_triesenberg_2023.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Pfarrkirche Sankt Josef, way 330503932.",
+            "id": "auth:li-public:triesenberg-joseph:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-07-21T08:44:05Z Original SHA-256 05464e1f922159d6d3827c3897dd03bc07c0f1cea4ce2092ed4e91493c6d5372.",
+            "title": "OpenStreetMap way 330503932 v8 · Pfarrkirche Sankt Josef",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/330503932/8.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Pfarrkirche Sankt Josef, way and nodes.",
+            "id": "auth:li-public:triesenberg-joseph:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 8. Original SHA-256 51486c8deb2df962e3efb360ac4f2cd97b81ad49d5d3d0a8d95adf02b6f555ff.",
+            "title": "OpenStreetMap way 330503932 v8 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/330503932/full.json"
+          }
+        ],
+        "source_uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturgueterverzeichnis_triesenberg_2023.pdf#page=1",
+        "title": "Pfarrkirche St. Joseph, Triesenberg",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kultur-Triesenberg.pdf",
+          "sha256": "0511367fea38013b2db7d76b34e713e8ad8d6a849f78347c9baf5be0d5f04d98",
+          "uri": "https://www.llv.li/serviceportal2/amtsstellen/amt-fuer-kultur/denkmalpflege/pdf-dateien/verzeichnis-der-geschuetzten-kulturgueter-im-fuerstentum-liechtenstein/kulturgueterverzeichnis_triesenberg_2023.pdf#page=1"
+        },
+        {
+          "filename": "osm-w330503932-v8.json",
+          "sha256": "05464e1f922159d6d3827c3897dd03bc07c0f1cea4ce2092ed4e91493c6d5372",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/330503932/8.json"
+        },
+        {
+          "filename": "osm-w330503932-geom.json",
+          "sha256": "51486c8deb2df962e3efb360ac4f2cd97b81ad49d5d3d0a8d95adf02b6f555ff",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/330503932/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 243623706（版本 10）内的代表点。",
+        "point": [
+          6.2172799,
+          49.7025826
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/243623706/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Institut national pour le patrimoine architectural, Luxembourg原件，核实主堡、岩石和北侧下堡。校验 OSM way 243623706 v10 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 243623706（版本 10）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Institut national pour le patrimoine architectural, Luxembourg",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Bourglinster’s main castle overlooks the village. A lower enclosure occupied its northern side.",
+        "description_zh": "布尔格林斯特主堡建于村庄上方的岩石上，下堡位于北侧。",
+        "details": "布尔格林斯特主堡建于村庄上方的岩石上，下堡位于北侧。",
+        "geography": {
+          "authority_id": "supplement:auth:lu-public:chateau-bourglinster",
+          "countries": [
+            "LU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 243623706（版本 10）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Bourglinster’s main castle overlooks the village. A lower enclosure occupied its northern side.",
+            "id": "auth:lu-public:chateau-bourglinster:source-1",
+            "license": null,
+            "publisher": "Institut national pour le patrimoine architectural, Luxembourg",
+            "revision": "Public record. Original SHA-256 152be375281cf273272faaf83e52d015c64d5857eb50a23e96c43b8a7f44165f.",
+            "title": "Château fort de Bourglinster - Patrimoine - Institut national pour le patrimoine architectural - INPA (anc. Service des sites et monuments nationaux)",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/bourglinster.html"
+          }
+        },
+        "id": "auth:lu-public:chateau-bourglinster",
+        "location_precision": null,
+        "names": [
+          "布尔格林斯特城堡",
+          "Château de Bourglinster"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          6.2172799,
+          49.7025826
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bourglinster’s main castle overlooks the village. A lower enclosure occupied its northern side.",
+            "id": "auth:lu-public:chateau-bourglinster:source-1",
+            "license": null,
+            "publisher": "Institut national pour le patrimoine architectural, Luxembourg",
+            "revision": "Public record. Original SHA-256 152be375281cf273272faaf83e52d015c64d5857eb50a23e96c43b8a7f44165f.",
+            "title": "Château fort de Bourglinster - Patrimoine - Institut national pour le patrimoine architectural - INPA (anc. Service des sites et monuments nationaux)",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/bourglinster.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bourglinster Castle, way 243623706.",
+            "id": "auth:lu-public:chateau-bourglinster:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2022-02-16T10:20:31Z Original SHA-256 406505e0044a490e98adbd05f5482d4c8bd35617a7515043940e965576b9759a.",
+            "title": "OpenStreetMap way 243623706 v10 · Bourglinster Castle",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/243623706/10.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bourglinster Castle, way and nodes.",
+            "id": "auth:lu-public:chateau-bourglinster:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 10. Original SHA-256 57119c399131b018f4ebf58ce0b54a87d6cf46241663016c99c6b9455cdb330c.",
+            "title": "OpenStreetMap way 243623706 v10 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/243623706/full.json"
+          }
+        ],
+        "source_uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/bourglinster.html",
+        "title": "Château fort de Bourglinster",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "monu-4-21.html",
+          "sha256": "152be375281cf273272faaf83e52d015c64d5857eb50a23e96c43b8a7f44165f",
+          "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/bourglinster.html"
+        },
+        {
+          "filename": "osm-w243623706-v10.json",
+          "sha256": "406505e0044a490e98adbd05f5482d4c8bd35617a7515043940e965576b9759a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/243623706/10.json"
+        },
+        {
+          "filename": "osm-w243623706-geom.json",
+          "sha256": "57119c399131b018f4ebf58ce0b54a87d6cf46241663016c99c6b9455cdb330c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/243623706/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 426571991（版本 9）内的代表点。",
+        "point": [
+          5.8258484,
+          49.7594209
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/426571991/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Visit Luxembourg原件，核实19世纪末画家夫妇与夏季居所。校验 OSM way 426571991 v9 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 426571991（版本 9）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Luxembourg",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "In the late nineteenth century painter Munkácsy and his wife spent summers at Colpach Castle.",
+        "description_zh": "19世纪末，匈牙利画家蒙卡奇夫妇将这座城堡用作夏季居所。",
+        "details": "19世纪末，匈牙利画家蒙卡奇夫妇将这座城堡用作夏季居所。",
+        "geography": {
+          "authority_id": "supplement:auth:lu-public:chateau-colpach",
+          "countries": [
+            "LU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 426571991（版本 9）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "In the late nineteenth century painter Munkácsy and his wife spent summers at Colpach Castle.",
+            "id": "auth:lu-public:chateau-colpach:source-1",
+            "license": null,
+            "publisher": "Visit Luxembourg",
+            "revision": "Public record. Original SHA-256 e4474ba19fc075b467afc05bda398774f6e14873961e6021728b9d5ee121dd7b.",
+            "title": "Colpach Castle - Visit Luxembourg",
+            "uri": "https://www.visitluxembourg.com/place/colpach-castle"
+          }
+        },
+        "id": "auth:lu-public:chateau-colpach",
+        "location_precision": null,
+        "names": [
+          "科尔帕赫城堡",
+          "Colpach Castle"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          5.8258484,
+          49.7594209
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "In the late nineteenth century painter Munkácsy and his wife spent summers at Colpach Castle.",
+            "id": "auth:lu-public:chateau-colpach:source-1",
+            "license": null,
+            "publisher": "Visit Luxembourg",
+            "revision": "Public record. Original SHA-256 e4474ba19fc075b467afc05bda398774f6e14873961e6021728b9d5ee121dd7b.",
+            "title": "Colpach Castle - Visit Luxembourg",
+            "uri": "https://www.visitluxembourg.com/place/colpach-castle"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Château de Colpach, way 426571991.",
+            "id": "auth:lu-public:chateau-colpach:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2020-12-08T08:53:43Z Original SHA-256 95840b7b9342e90cd5990d6ddda08bd4c68f5cdf901a8107a2be83b54392ae35.",
+            "title": "OpenStreetMap way 426571991 v9 · Château de Colpach",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/426571991/9.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Château de Colpach, way and nodes.",
+            "id": "auth:lu-public:chateau-colpach:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 9. Original SHA-256 bfee12ff6159a2e0d9169bf9bf8515bee1ed7da3904f7cda911294b0da7164f8.",
+            "title": "OpenStreetMap way 426571991 v9 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/426571991/full.json"
+          }
+        ],
+        "source_uri": "https://www.visitluxembourg.com/place/colpach-castle",
+        "title": "Château de Colpach",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "monu-9-16.html",
+          "sha256": "e4474ba19fc075b467afc05bda398774f6e14873961e6021728b9d5ee121dd7b",
+          "uri": "https://www.visitluxembourg.com/place/colpach-castle"
+        },
+        {
+          "filename": "osm-w426571991-v9.json",
+          "sha256": "95840b7b9342e90cd5990d6ddda08bd4c68f5cdf901a8107a2be83b54392ae35",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/426571991/9.json"
+        },
+        {
+          "filename": "osm-w426571991-geom.json",
+          "sha256": "bfee12ff6159a2e0d9169bf9bf8515bee1ed7da3904f7cda911294b0da7164f8",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/426571991/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 121112291（版本 9）内的代表点。",
+        "point": [
+          5.9343948,
+          49.9110663
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/121112291/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Institut national pour le patrimoine architectural, Luxembourg原件，核实叙尔河谷上方的方形主塔与旧墙遗存。校验 OSM way 121112291 v9 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 121112291（版本 9）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Institut national pour le patrimoine architectural, Luxembourg",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The remains above the Sûre valley include a square keep and parts of the original walls.",
+        "description_zh": "叙尔河谷上方的城堡遗址保留方形主塔与早期墙体残段。",
+        "details": "叙尔河谷上方的城堡遗址保留方形主塔与早期墙体残段。",
+        "geography": {
+          "authority_id": "supplement:auth:lu-public:chateau-esch-sur-sure",
+          "countries": [
+            "LU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 121112291（版本 9）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The remains above the Sûre valley include a square keep and parts of the original walls.",
+            "id": "auth:lu-public:chateau-esch-sur-sure:source-1",
+            "license": null,
+            "publisher": "Institut national pour le patrimoine architectural, Luxembourg",
+            "revision": "Public record. Original SHA-256 94581568fe268b09c3e09b2adf0528574da2f52ea5bd2eab48964ff38ed182fb.",
+            "title": "Château fort d'Esch-sur-Sûre - Patrimoine - Institut national pour le patrimoine architectural - INPA (anc. Service des sites et monuments nationaux)",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/esch_sur_sure.html"
+          }
+        },
+        "id": "auth:lu-public:chateau-esch-sur-sure",
+        "location_precision": null,
+        "names": [
+          "叙尔河畔埃施城堡遗址",
+          "Château d'Esch-sur-Sûre"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          5.9343948,
+          49.9110663
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The remains above the Sûre valley include a square keep and parts of the original walls.",
+            "id": "auth:lu-public:chateau-esch-sur-sure:source-1",
+            "license": null,
+            "publisher": "Institut national pour le patrimoine architectural, Luxembourg",
+            "revision": "Public record. Original SHA-256 94581568fe268b09c3e09b2adf0528574da2f52ea5bd2eab48964ff38ed182fb.",
+            "title": "Château fort d'Esch-sur-Sûre - Patrimoine - Institut national pour le patrimoine architectural - INPA (anc. Service des sites et monuments nationaux)",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/esch_sur_sure.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Château d'Esch-sur-Sûre, way 121112291.",
+            "id": "auth:lu-public:chateau-esch-sur-sure:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2022-05-31T16:03:21Z Original SHA-256 8dbc34a250d09e734438c0ee32947e9b077d0faaf9d3ce051616d36e61d5a671.",
+            "title": "OpenStreetMap way 121112291 v9 · Château d'Esch-sur-Sûre",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/121112291/9.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Château d'Esch-sur-Sûre, way and nodes.",
+            "id": "auth:lu-public:chateau-esch-sur-sure:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 9. Original SHA-256 8d03018b47ac93d8b445997c0a8363e2094e14f47a9a6907439a8174611e5dbb.",
+            "title": "OpenStreetMap way 121112291 v9 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/121112291/full.json"
+          }
+        ],
+        "source_uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/esch_sur_sure.html",
+        "title": "Château fort d’Esch-sur-Sûre",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "monu-4-26.html",
+          "sha256": "94581568fe268b09c3e09b2adf0528574da2f52ea5bd2eab48964ff38ed182fb",
+          "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/esch_sur_sure.html"
+        },
+        {
+          "filename": "osm-w121112291-v9.json",
+          "sha256": "8dbc34a250d09e734438c0ee32947e9b077d0faaf9d3ce051616d36e61d5a671",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/121112291/9.json"
+        },
+        {
+          "filename": "osm-w121112291-geom.json",
+          "sha256": "8d03018b47ac93d8b445997c0a8363e2094e14f47a9a6907439a8174611e5dbb",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/121112291/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 165276719（版本 13）内的代表点。",
+        "point": [
+          6.0516165,
+          49.7121193
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/165276719/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Institut national pour le patrimoine architectural, Luxembourg原件，核实突出岩脊与河谷。校验 OSM way 165276719 v13 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 165276719（版本 13）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Institut national pour le patrimoine architectural, Luxembourg",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The castle at Hollenfels stands on a rocky spur overlooking the valley.",
+        "description_zh": "霍伦费尔斯城堡建在俯瞰河谷的突出岩脊上。",
+        "details": "霍伦费尔斯城堡建在俯瞰河谷的突出岩脊上。",
+        "geography": {
+          "authority_id": "supplement:auth:lu-public:chateau-hollenfels",
+          "countries": [
+            "LU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 165276719（版本 13）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The castle at Hollenfels stands on a rocky spur overlooking the valley.",
+            "id": "auth:lu-public:chateau-hollenfels:source-1",
+            "license": null,
+            "publisher": "Institut national pour le patrimoine architectural, Luxembourg",
+            "revision": "Public record. Original SHA-256 94b6bb499bb495d0772dfe6da41ba3c2d5445683b246a430b0ed22fc9553b305.",
+            "title": "Château fort de Hollenfels - Patrimoine - Institut national pour le patrimoine architectural - INPA (anc. Service des sites et monuments nationaux)",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/hollenfels.html"
+          }
+        },
+        "id": "auth:lu-public:chateau-hollenfels",
+        "location_precision": null,
+        "names": [
+          "霍伦费尔斯城堡",
+          "Château de Hollenfels"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          6.0516165,
+          49.7121193
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The castle at Hollenfels stands on a rocky spur overlooking the valley.",
+            "id": "auth:lu-public:chateau-hollenfels:source-1",
+            "license": null,
+            "publisher": "Institut national pour le patrimoine architectural, Luxembourg",
+            "revision": "Public record. Original SHA-256 94b6bb499bb495d0772dfe6da41ba3c2d5445683b246a430b0ed22fc9553b305.",
+            "title": "Château fort de Hollenfels - Patrimoine - Institut national pour le patrimoine architectural - INPA (anc. Service des sites et monuments nationaux)",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/hollenfels.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Château de Hollenfels, way 165276719.",
+            "id": "auth:lu-public:chateau-hollenfels:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2022-02-10T18:37:53Z Original SHA-256 3bfcaa4e464011621d3f29195136579bed0b1e70f3f69c0bce1688bdaee119fe.",
+            "title": "OpenStreetMap way 165276719 v13 · Château de Hollenfels",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/165276719/13.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Château de Hollenfels, way and nodes.",
+            "id": "auth:lu-public:chateau-hollenfels:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 13. Original SHA-256 9d12127a2b06b8983aa4bccaba111608c79d69f0c0e791e381f14620bbb4f661.",
+            "title": "OpenStreetMap way 165276719 v13 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/165276719/full.json"
+          }
+        ],
+        "source_uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/hollenfels.html",
+        "title": "Château fort de Hollenfels",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "monu-4-28.html",
+          "sha256": "94b6bb499bb495d0772dfe6da41ba3c2d5445683b246a430b0ed22fc9553b305",
+          "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/hollenfels.html"
+        },
+        {
+          "filename": "osm-w165276719-v13.json",
+          "sha256": "3bfcaa4e464011621d3f29195136579bed0b1e70f3f69c0bce1688bdaee119fe",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/165276719/13.json"
+        },
+        {
+          "filename": "osm-w165276719-geom.json",
+          "sha256": "9d12127a2b06b8983aa4bccaba111608c79d69f0c0e791e381f14620bbb4f661",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/165276719/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 439354564（版本 12）内的代表点。",
+        "point": [
+          6.0932624,
+          49.7196417
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/439354564/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Institut national pour le patrimoine architectural, Luxembourg原件，核实马默水系旁塔楼和已不可见的中世纪要塞。校验 OSM way 439354564 v12 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 439354564（版本 12）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Institut national pour le patrimoine architectural, Luxembourg",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This site near the Mamer stream has a tower but no visible remains of the medieval stronghold.",
+        "description_zh": "舍恩费尔斯城堡位于马默水系沿岸，现有塔楼，原中世纪要塞已无可见遗存。",
+        "details": "舍恩费尔斯城堡位于马默水系沿岸，现有塔楼，原中世纪要塞已无可见遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:lu-public:chateau-schoenfels",
+          "countries": [
+            "LU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 439354564（版本 12）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This site near the Mamer stream has a tower but no visible remains of the medieval stronghold.",
+            "id": "auth:lu-public:chateau-schoenfels:source-1",
+            "license": null,
+            "publisher": "Institut national pour le patrimoine architectural, Luxembourg",
+            "revision": "Public record. Original SHA-256 e3d51f999e492b6858c8b7cfea4cf5c444dd9ea100c78315332897eae1cadd8b.",
+            "title": "Château fort de Schoenfels - Patrimoine - Institut national pour le patrimoine architectural - INPA (anc. Service des sites et monuments nationaux)",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/schoenfels.html"
+          }
+        },
+        "id": "auth:lu-public:chateau-schoenfels",
+        "location_precision": null,
+        "names": [
+          "舍恩费尔斯城堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          6.0932624,
+          49.7196417
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This site near the Mamer stream has a tower but no visible remains of the medieval stronghold.",
+            "id": "auth:lu-public:chateau-schoenfels:source-1",
+            "license": null,
+            "publisher": "Institut national pour le patrimoine architectural, Luxembourg",
+            "revision": "Public record. Original SHA-256 e3d51f999e492b6858c8b7cfea4cf5c444dd9ea100c78315332897eae1cadd8b.",
+            "title": "Château fort de Schoenfels - Patrimoine - Institut national pour le patrimoine architectural - INPA (anc. Service des sites et monuments nationaux)",
+            "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/schoenfels.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Château de Schoenfels, way 439354564.",
+            "id": "auth:lu-public:chateau-schoenfels:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2022-08-30T11:09:40Z Original SHA-256 987fea0ec67697bd40b52be449b6ea81b1a809337538bf36f3ec0e6495970f84.",
+            "title": "OpenStreetMap way 439354564 v12 · Château de Schoenfels",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/439354564/12.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Château de Schoenfels, way and nodes.",
+            "id": "auth:lu-public:chateau-schoenfels:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 12. Original SHA-256 44895242be2244b4b246ca6923ff4c63a393d062f22343b667a6c646d179433d.",
+            "title": "OpenStreetMap way 439354564 v12 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/439354564/full.json"
+          }
+        ],
+        "source_uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/schoenfels.html",
+        "title": "Château de Schoenfels",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "monu-4-33.html",
+          "sha256": "e3d51f999e492b6858c8b7cfea4cf5c444dd9ea100c78315332897eae1cadd8b",
+          "uri": "https://inpa.public.lu/fr/patrimoine/feodal_fortifie/schoenfels.html"
+        },
+        {
+          "filename": "osm-w439354564-v12.json",
+          "sha256": "987fea0ec67697bd40b52be449b6ea81b1a809337538bf36f3ec0e6495970f84",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/439354564/12.json"
+        },
+        {
+          "filename": "osm-w439354564-geom.json",
+          "sha256": "44895242be2244b4b246ca6923ff4c63a393d062f22343b667a6c646d179433d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/439354564/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 153629463（版本 10）内的代表点。",
+        "point": [
+          5.9385669,
+          49.966465
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/153629463/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Visit Luxembourg原件，核实现存城堡内两座博物馆，与初建地点区分。校验 OSM way 153629463 v10 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 153629463（版本 10）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Luxembourg",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The present Wiltz Castle houses museums on brewing and the Battle of the Bulge.",
+        "description_zh": "维尔茨现存城堡内设酿造工艺和突出部战役主题博物馆。",
+        "details": "维尔茨现存城堡内设酿造工艺和突出部战役主题博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:lu-public:chateau-wiltz",
+          "countries": [
+            "LU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 153629463（版本 10）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The present Wiltz Castle houses museums on brewing and the Battle of the Bulge.",
+            "id": "auth:lu-public:chateau-wiltz:source-1",
+            "license": null,
+            "publisher": "Visit Luxembourg",
+            "revision": "Public record. Original SHA-256 f99196ccde36c3668f3624a6d8ef9037a5aca8d4ecb2281695015392ca389cbe.",
+            "title": "Wiltz Castle - Visit Luxembourg",
+            "uri": "https://www.visitluxembourg.com/place/wiltz-castle"
+          }
+        },
+        "id": "auth:lu-public:chateau-wiltz",
+        "location_precision": null,
+        "names": [
+          "维尔茨城堡",
+          "Wiltz Castle"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          5.9385669,
+          49.966465
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The present Wiltz Castle houses museums on brewing and the Battle of the Bulge.",
+            "id": "auth:lu-public:chateau-wiltz:source-1",
+            "license": null,
+            "publisher": "Visit Luxembourg",
+            "revision": "Public record. Original SHA-256 f99196ccde36c3668f3624a6d8ef9037a5aca8d4ecb2281695015392ca389cbe.",
+            "title": "Wiltz Castle - Visit Luxembourg",
+            "uri": "https://www.visitluxembourg.com/place/wiltz-castle"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Château de Wiltz, way 153629463.",
+            "id": "auth:lu-public:chateau-wiltz:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2023-12-14T11:42:13Z Original SHA-256 42c7d7220565f453682a0755069e68c99538239382ae441910cb9c3667fe3756.",
+            "title": "OpenStreetMap way 153629463 v10 · Château de Wiltz",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/153629463/10.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Château de Wiltz, way and nodes.",
+            "id": "auth:lu-public:chateau-wiltz:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 10. Original SHA-256 949a00714daaf041f620b3cdea6bfbafb0b14471a4672bfdd77635a15011b431.",
+            "title": "OpenStreetMap way 153629463 v10 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/153629463/full.json"
+          }
+        ],
+        "source_uri": "https://www.visitluxembourg.com/place/wiltz-castle",
+        "title": "Château de Wiltz",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "monu-9-13.html",
+          "sha256": "f99196ccde36c3668f3624a6d8ef9037a5aca8d4ecb2281695015392ca389cbe",
+          "uri": "https://www.visitluxembourg.com/place/wiltz-castle"
+        },
+        {
+          "filename": "osm-w153629463-v10.json",
+          "sha256": "42c7d7220565f453682a0755069e68c99538239382ae441910cb9c3667fe3756",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/153629463/10.json"
+        },
+        {
+          "filename": "osm-w153629463-geom.json",
+          "sha256": "949a00714daaf041f620b3cdea6bfbafb0b14471a4672bfdd77635a15011b431",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/153629463/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 9653074（版本 27）内的代表点。",
+        "point": [
+          6.1329321,
+          49.610988
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/9653074/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅Visit Luxembourg原件，核实大公市内官邸与16世纪立面，区分古城区整体。校验 OSM way 9653074 v27 名称、类别，复原闭合轮廓和代表点，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 9653074（版本 27）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Visit Luxembourg",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Grand Duke’s city residence features a sixteenth-century Flemish Renaissance façade.",
+        "description_zh": "卢森堡大公的市内官邸保留16世纪佛兰德文艺复兴风格立面。",
+        "details": "卢森堡大公的市内官邸保留16世纪佛兰德文艺复兴风格立面。",
+        "geography": {
+          "authority_id": "supplement:auth:lu-public:palais-grand-ducal",
+          "countries": [
+            "LU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 9653074（版本 27）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Grand Duke’s city residence features a sixteenth-century Flemish Renaissance façade.",
+            "id": "auth:lu-public:palais-grand-ducal:source-1",
+            "license": null,
+            "publisher": "Visit Luxembourg",
+            "revision": "Public record. Original SHA-256 51258011b6feccf0e558a063884314f662fc055bb82a17dbdf7d704046bc1199.",
+            "title": "Grand Ducal Palace - Visit Luxembourg",
+            "uri": "https://www.visitluxembourg.com/place/palace-of-the-grand-dukes"
+          }
+        },
+        "id": "auth:lu-public:palais-grand-ducal",
+        "location_precision": null,
+        "names": [
+          "卢森堡大公宫",
+          "Grand Ducal Palace"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          6.1329321,
+          49.610988
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Grand Duke’s city residence features a sixteenth-century Flemish Renaissance façade.",
+            "id": "auth:lu-public:palais-grand-ducal:source-1",
+            "license": null,
+            "publisher": "Visit Luxembourg",
+            "revision": "Public record. Original SHA-256 51258011b6feccf0e558a063884314f662fc055bb82a17dbdf7d704046bc1199.",
+            "title": "Grand Ducal Palace - Visit Luxembourg",
+            "uri": "https://www.visitluxembourg.com/place/palace-of-the-grand-dukes"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grand Ducal Palace, way 9653074.",
+            "id": "auth:lu-public:palais-grand-ducal:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-11-27T10:54:52Z Original SHA-256 bd1a88b7f07cf0c1364249402453d3161d56301cce9f3dfe27e65d3eedc0e5b8.",
+            "title": "OpenStreetMap way 9653074 v27 · Grand Ducal Palace",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/9653074/27.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grand Ducal Palace, way and nodes.",
+            "id": "auth:lu-public:palais-grand-ducal:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 27. Original SHA-256 90570baa4b35cd40cad3147bb06279b9302a43482d355741ca3a6791598ec653.",
+            "title": "OpenStreetMap way 9653074 v27 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/9653074/full.json"
+          }
+        ],
+        "source_uri": "https://www.visitluxembourg.com/place/palace-of-the-grand-dukes",
+        "title": "Palais grand-ducal, Luxembourg",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "monu-9-2.html",
+          "sha256": "51258011b6feccf0e558a063884314f662fc055bb82a17dbdf7d704046bc1199",
+          "uri": "https://www.visitluxembourg.com/place/palace-of-the-grand-dukes"
+        },
+        {
+          "filename": "osm-w9653074-v27.json",
+          "sha256": "bd1a88b7f07cf0c1364249402453d3161d56301cce9f3dfe27e65d3eedc0e5b8",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/9653074/27.json"
+        },
+        {
+          "filename": "osm-w9653074-geom.json",
+          "sha256": "90570baa4b35cd40cad3147bb06279b9302a43482d355741ca3a6791598ec653",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/9653074/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 1247058232（版本 7）的位置。",
+        "point": [
+          73.5109611,
+          4.1780097
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1247058232/7.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅PSM News, Maldives原件，核实胜利日纪念活动，区分同城邻近清真寺。校验 OSM node 1247058232 v7 名称、类别，核实节点经纬度，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 1247058232（版本 7）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "PSM News, Maldives",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The November 3 Memorial hosts a flag ceremony for Victory Day.",
+        "description_zh": "马累十一月三日纪念碑是胜利日升旗纪念仪式的举办地。",
+        "details": "马累十一月三日纪念碑是胜利日升旗纪念仪式的举办地。",
+        "geography": {
+          "authority_id": "supplement:auth:mv-public:male-november-third",
+          "countries": [
+            "MV"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 1247058232（版本 7）的位置。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The November 3 Memorial hosts a flag ceremony for Victory Day.",
+            "id": "auth:mv-public:male-november-third:source-1",
+            "license": null,
+            "publisher": "PSM News, Maldives",
+            "revision": "Public record. Original SHA-256 7e8cffd82d9392a3d11ebba1549b5cc7e752ae4de0473d7087f5522bdee943e1.",
+            "title": "MNDF holds flag raising and guard mounting ceremony at Victory Day memorial",
+            "uri": "https://psmnews.mv/en/146844"
+          }
+        },
+        "id": "auth:mv-public:male-november-third",
+        "location_precision": null,
+        "names": [
+          "马累十一月三日纪念碑",
+          "November 3rd Memorial"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          73.5109611,
+          4.1780097
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The November 3 Memorial hosts a flag ceremony for Victory Day.",
+            "id": "auth:mv-public:male-november-third:source-1",
+            "license": null,
+            "publisher": "PSM News, Maldives",
+            "revision": "Public record. Original SHA-256 7e8cffd82d9392a3d11ebba1549b5cc7e752ae4de0473d7087f5522bdee943e1.",
+            "title": "MNDF holds flag raising and guard mounting ceremony at Victory Day memorial",
+            "uri": "https://psmnews.mv/en/146844"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "November 3rd Memorial, node 1247058232.",
+            "id": "auth:mv-public:male-november-third:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-08-09T10:31:30Z Original SHA-256 a00fb7f7350864ce85ed4c3a97c9541206b6b6ffaac307aabba6d221fb39213b.",
+            "title": "OpenStreetMap node 1247058232 v7 · November 3rd Memorial",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1247058232/7.json"
+          }
+        ],
+        "source_uri": "https://psmnews.mv/en/146844",
+        "title": "November 3 Memorial, Malé",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "newmv-5.html",
+          "sha256": "7e8cffd82d9392a3d11ebba1549b5cc7e752ae4de0473d7087f5522bdee943e1",
+          "uri": "https://psmnews.mv/en/146844"
+        },
+        {
+          "filename": "osm-n1247058232-v7.json",
+          "sha256": "a00fb7f7350864ce85ed4c3a97c9541206b6b6ffaac307aabba6d221fb39213b",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1247058232/7.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 5724073222（版本 1）的位置。",
+        "point": [
+          73.5010886,
+          4.1715635
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/5724073222/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅MMTV, Maldives原件，核实2004年海啸纪念主题和迁建报道。校验 OSM node 5724073222 v1 名称、类别，核实节点经纬度，排查附近同名记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 5724073222（版本 1）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "MMTV, Maldives",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Malé’s monument commemorates victims of the 2004 Indian Ocean tsunami. The memorial has moved since its construction.",
+        "description_zh": "马累纪念2004年印度洋海啸遇难者的纪念碑，代表点取迁建后的现址。",
+        "details": "马累纪念2004年印度洋海啸遇难者的纪念碑，代表点取迁建后的现址。",
+        "geography": {
+          "authority_id": "supplement:auth:mv-public:male-tsunami-monument",
+          "countries": [
+            "MV"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 5724073222（版本 1）的位置。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Malé’s monument commemorates victims of the 2004 Indian Ocean tsunami. The memorial has moved since its construction.",
+            "id": "auth:mv-public:male-tsunami-monument:source-1",
+            "license": null,
+            "publisher": "MMTV, Maldives",
+            "revision": "Public record. Original SHA-256 be65a069b566e4f144c78f96494bf1e8a87e286043505c9e8c606c3d52b8cec7.",
+            "title": "MTCC completes redevelopment of Tsunami Monument area in Malé",
+            "uri": "https://en.mmtv.mv/9331"
+          }
+        },
+        "id": "auth:mv-public:male-tsunami-monument",
+        "location_precision": null,
+        "names": [
+          "马累海啸纪念碑"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          73.5010886,
+          4.1715635
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Malé’s monument commemorates victims of the 2004 Indian Ocean tsunami. The memorial has moved since its construction.",
+            "id": "auth:mv-public:male-tsunami-monument:source-1",
+            "license": null,
+            "publisher": "MMTV, Maldives",
+            "revision": "Public record. Original SHA-256 be65a069b566e4f144c78f96494bf1e8a87e286043505c9e8c606c3d52b8cec7.",
+            "title": "MTCC completes redevelopment of Tsunami Monument area in Malé",
+            "uri": "https://en.mmtv.mv/9331"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Tsunami Monument, node 5724073222.",
+            "id": "auth:mv-public:male-tsunami-monument:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2018-06-27T20:43:19Z Original SHA-256 827466f388a8e27238c0663549e8ce2fa431899470121aba8e81a3b465dc96d4.",
+            "title": "OpenStreetMap node 5724073222 v1 · Tsunami Monument",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/5724073222/1.json"
+          }
+        ],
+        "source_uri": "https://en.mmtv.mv/9331",
+        "title": "Tsunami Monument, Malé",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "newmv-1.html",
+          "sha256": "be65a069b566e4f144c78f96494bf1e8a87e286043505c9e8c606c3d52b8cec7",
+          "uri": "https://en.mmtv.mv/9331"
+        },
+        {
+          "filename": "osm-n5724073222-v1.json",
+          "sha256": "827466f388a8e27238c0663549e8ce2fa431899470121aba8e81a3b465dc96d4",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/5724073222/1.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "欧洲小国、马恩岛、泽西岛与马尔代夫的文化遗产和纪念地"
+}

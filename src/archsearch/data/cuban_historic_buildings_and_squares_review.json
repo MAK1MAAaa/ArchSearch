@@ -1,0 +1,2502 @@
+{
+  "base_count": 12182,
+  "base_ids_sha256": "bb01bed0d5c7fe4704a0532f8fe20a967062ac9b43dd35a0baea352e5ef070c3",
+  "base_sites_sha256": "fdb9d65a70b16aa88396b1c38242475f4d6db44afdb1578ceac1aea49e3edfa8",
+  "cohort_version": "cuban-historic-buildings-and-squares-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 402270481（版本 3）内的代表点。",
+        "point": [
+          -76.6498272,
+          20.373992
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/402270481/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Museo Casa Natal de Carlos Manuel de Céspedes 的身份和史实。校验 OSM way 402270481 v3 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 402270481（版本 3）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Granma city guide includes the birthplace museum of Carlos Manuel de Céspedes on its Bayamo route.",
+        "description_zh": "格拉玛省的巴亚莫城市游览路线列有卡洛斯·曼努埃尔·德·塞斯佩德斯诞生地博物馆。",
+        "details": "格拉玛省的巴亚莫城市游览路线列有卡洛斯·曼努埃尔·德·塞斯佩德斯诞生地博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:bayamo-cespedes",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 402270481（版本 3）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Granma city guide includes the birthplace museum of Carlos Manuel de Céspedes on its Bayamo route.",
+            "id": "auth:cu-public:bayamo-cespedes:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo Casa Natal de Carlos Manuel de Céspedes Original SHA-256 c5fc47aa8a07e71037cf1ca86929287c767a9025b9e3038c5442deed2b041ddd.",
+            "title": "Turismo en Granma | Granma Ciudad | Cuba Travel · Museo Casa Natal de Carlos Manuel de Céspedes",
+            "uri": "https://www.cuba.travel/destinos/granma/ciudad"
+          }
+        },
+        "id": "auth:cu-public:bayamo-cespedes",
+        "location_precision": null,
+        "names": [
+          "卡洛斯·曼努埃尔·德·塞斯佩德斯诞生地博物馆",
+          "Museo Casa Natal de Carlos Manuel de Céspedes",
+          "Museum Birth place Carlos Manuel de Céspedes"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -76.6498272,
+          20.373992
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Granma city guide includes the birthplace museum of Carlos Manuel de Céspedes on its Bayamo route.",
+            "id": "auth:cu-public:bayamo-cespedes:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo Casa Natal de Carlos Manuel de Céspedes Original SHA-256 c5fc47aa8a07e71037cf1ca86929287c767a9025b9e3038c5442deed2b041ddd.",
+            "title": "Turismo en Granma | Granma Ciudad | Cuba Travel · Museo Casa Natal de Carlos Manuel de Céspedes",
+            "uri": "https://www.cuba.travel/destinos/granma/ciudad"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Museum Birth place Carlos Manuel de Céspedes, way 402270481.",
+            "id": "auth:cu-public:bayamo-cespedes:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2025-12-19T01:34:32Z Original SHA-256 2bf0e5a11b0bc939267f4d828e15c4f37fbca3d9ba5b5aef8777650ac8e10479.",
+            "title": "OpenStreetMap way 402270481 v3 · Museum Birth place Carlos Manuel de Céspedes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/402270481/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Museum Birth place Carlos Manuel de Céspedes, way and nodes.",
+            "id": "auth:cu-public:bayamo-cespedes:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 3. Original SHA-256 5f7442b2d56b76150782a476e0b4f3552ff329ce25fff0398d90027758202cac.",
+            "title": "OpenStreetMap way 402270481 v3 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/402270481/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/granma/ciudad",
+        "title": "Museo Casa Natal de Carlos Manuel de Céspedes, Bayamo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-19.html",
+          "sha256": "c5fc47aa8a07e71037cf1ca86929287c767a9025b9e3038c5442deed2b041ddd",
+          "uri": "https://www.cuba.travel/destinos/granma/ciudad"
+        },
+        {
+          "filename": "osm-w402270481-v3.json",
+          "sha256": "2bf0e5a11b0bc939267f4d828e15c4f37fbca3d9ba5b5aef8777650ac8e10479",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/402270481/3.json"
+        },
+        {
+          "filename": "osm-w402270481-geom.json",
+          "sha256": "5f7442b2d56b76150782a476e0b4f3552ff329ce25fff0398d90027758202cac",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/402270481/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 159705430（版本 3）内的代表点。",
+        "point": [
+          -76.6503811,
+          20.3733792
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/159705430/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Catedral San Salvador de Bayamo 的身份和史实。校验 OSM way 159705430 v3 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 159705430（版本 3）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Granma heritage guide places an early chapel on the cathedral site in 1514.",
+        "description_zh": "格拉玛省旅游资料记载，早在1514年，巴亚莫现今主教座堂的位置就有一座小礼拜堂。",
+        "details": "格拉玛省旅游资料记载，早在1514年，巴亚莫现今主教座堂的位置就有一座小礼拜堂。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:bayamo-salvador",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 159705430（版本 3）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Granma heritage guide places an early chapel on the cathedral site in 1514.",
+            "id": "auth:cu-public:bayamo-salvador:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Catedral San Salvador de Bayamo Original SHA-256 c5fc47aa8a07e71037cf1ca86929287c767a9025b9e3038c5442deed2b041ddd.",
+            "title": "Turismo en Granma | Granma Ciudad | Cuba Travel · Catedral San Salvador de Bayamo",
+            "uri": "https://www.cuba.travel/destinos/granma/ciudad"
+          }
+        },
+        "id": "auth:cu-public:bayamo-salvador",
+        "location_precision": null,
+        "names": [
+          "巴亚莫圣萨尔瓦多主教座堂",
+          "Catedral San Salvador de Bayamo",
+          "Catedral del Santísimo Salvador de Bayamo-Manzanillo"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -76.6503811,
+          20.3733792
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Granma heritage guide places an early chapel on the cathedral site in 1514.",
+            "id": "auth:cu-public:bayamo-salvador:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Catedral San Salvador de Bayamo Original SHA-256 c5fc47aa8a07e71037cf1ca86929287c767a9025b9e3038c5442deed2b041ddd.",
+            "title": "Turismo en Granma | Granma Ciudad | Cuba Travel · Catedral San Salvador de Bayamo",
+            "uri": "https://www.cuba.travel/destinos/granma/ciudad"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Catedral del Santísimo Salvador de Bayamo-Manzanillo, way 159705430.",
+            "id": "auth:cu-public:bayamo-salvador:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2019-07-01T20:40:55Z Original SHA-256 4e234a0fc01f2faa0229f5c35b10d5f4650fe1a89d6f4682f62e3d1897825c3f.",
+            "title": "OpenStreetMap way 159705430 v3 · Catedral del Santísimo Salvador de Bayamo-Manzanillo",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/159705430/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Catedral del Santísimo Salvador de Bayamo-Manzanillo, way and nodes.",
+            "id": "auth:cu-public:bayamo-salvador:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 3. Original SHA-256 34144bb887f714da581a6640815506d2e75fc89ee7594ac4aec53dc236256fcf.",
+            "title": "OpenStreetMap way 159705430 v3 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/159705430/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/granma/ciudad",
+        "title": "Catedral San Salvador de Bayamo, Bayamo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-19.html",
+          "sha256": "c5fc47aa8a07e71037cf1ca86929287c767a9025b9e3038c5442deed2b041ddd",
+          "uri": "https://www.cuba.travel/destinos/granma/ciudad"
+        },
+        {
+          "filename": "osm-w159705430-v3.json",
+          "sha256": "4e234a0fc01f2faa0229f5c35b10d5f4650fe1a89d6f4682f62e3d1897825c3f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/159705430/3.json"
+        },
+        {
+          "filename": "osm-w159705430-geom.json",
+          "sha256": "34144bb887f714da581a6640815506d2e75fc89ee7594ac4aec53dc236256fcf",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/159705430/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 414755868（版本 4）内的代表点。",
+        "point": [
+          -76.2588969,
+          20.8862341
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/414755868/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Teatro principal Eddy Suñol 的身份和史实。校验 OSM way 414755868 v4 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 414755868（版本 4）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This theatre in central Holguín has three halls.",
+        "description_zh": "剧院位于奥尔金市中心，设有三个厅。",
+        "details": "剧院位于奥尔金市中心，设有三个厅。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:holguin-eddy",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 414755868（版本 4）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This theatre in central Holguín has three halls.",
+            "id": "auth:cu-public:holguin-eddy:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Teatro principal Eddy Suñol Original SHA-256 33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a.",
+            "title": "Turismo en Holguín | Ciudad de Holguín | Cuba Travel · Teatro principal Eddy Suñol",
+            "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+          }
+        },
+        "id": "auth:cu-public:holguin-eddy",
+        "location_precision": null,
+        "names": [
+          "奥尔金埃迪·苏尼奥尔剧院",
+          "Teatro Eddy Suñol"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -76.2588969,
+          20.8862341
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This theatre in central Holguín has three halls.",
+            "id": "auth:cu-public:holguin-eddy:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Teatro principal Eddy Suñol Original SHA-256 33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a.",
+            "title": "Turismo en Holguín | Ciudad de Holguín | Cuba Travel · Teatro principal Eddy Suñol",
+            "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Teatro Eddy Suñol, way 414755868.",
+            "id": "auth:cu-public:holguin-eddy:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2025-02-12T11:07:26Z Original SHA-256 74e4dbd2243d8c633556138ac9f5b1616fcaff5f4e50d37284777c25037f52a5.",
+            "title": "OpenStreetMap way 414755868 v4 · Teatro Eddy Suñol",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/414755868/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Teatro Eddy Suñol, way and nodes.",
+            "id": "auth:cu-public:holguin-eddy:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 4. Original SHA-256 d47671d6817b48180f31b74a790fd497f48921a1088fae3da28589208743927d.",
+            "title": "OpenStreetMap way 414755868 v4 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/414755868/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/holguin/ciudad",
+        "title": "Teatro Eddy Suñol, Holguín",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-15.html",
+          "sha256": "33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a",
+          "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+        },
+        {
+          "filename": "osm-w414755868-v4.json",
+          "sha256": "74e4dbd2243d8c633556138ac9f5b1616fcaff5f4e50d37284777c25037f52a5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/414755868/4.json"
+        },
+        {
+          "filename": "osm-w414755868-geom.json",
+          "sha256": "d47671d6817b48180f31b74a790fd497f48921a1088fae3da28589208743927d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/414755868/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 382247799（版本 6）内的代表点。",
+        "point": [
+          -76.2576971,
+          20.8854706
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/382247799/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Catedral de San Isidoro 的身份和史实。校验 OSM way 382247799 v6 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 382247799（版本 6）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This eighteenth-century church was consecrated as Holguín’s cathedral in 1979.",
+        "description_zh": "这座18世纪教堂于1979年祝圣为奥尔金主教座堂。",
+        "details": "这座18世纪教堂于1979年祝圣为奥尔金主教座堂。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:holguin-isidoro",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 382247799（版本 6）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This eighteenth-century church was consecrated as Holguín’s cathedral in 1979.",
+            "id": "auth:cu-public:holguin-isidoro:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Catedral de San Isidoro Original SHA-256 33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a.",
+            "title": "Turismo en Holguín | Ciudad de Holguín | Cuba Travel · Catedral de San Isidoro",
+            "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+          }
+        },
+        "id": "auth:cu-public:holguin-isidoro",
+        "location_precision": null,
+        "names": [
+          "奥尔金圣伊西多罗主教座堂",
+          "Catedral de San Isidoro",
+          "San Isidoro"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -76.2576971,
+          20.8854706
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This eighteenth-century church was consecrated as Holguín’s cathedral in 1979.",
+            "id": "auth:cu-public:holguin-isidoro:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Catedral de San Isidoro Original SHA-256 33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a.",
+            "title": "Turismo en Holguín | Ciudad de Holguín | Cuba Travel · Catedral de San Isidoro",
+            "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "San Isidoro, way 382247799.",
+            "id": "auth:cu-public:holguin-isidoro:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2025-05-13T12:24:41Z Original SHA-256 084136585b847319f498ca209de24f73f08afe2bd76653b181ae7adc3b14393d.",
+            "title": "OpenStreetMap way 382247799 v6 · San Isidoro",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/382247799/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "San Isidoro, way and nodes.",
+            "id": "auth:cu-public:holguin-isidoro:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 6. Original SHA-256 9349f6d82a2e439a09fa11b9e5f2ea694c2ad0cd6117af002ac804cc0ced81c3.",
+            "title": "OpenStreetMap way 382247799 v6 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/382247799/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/holguin/ciudad",
+        "title": "Catedral de San Isidoro, Holguín",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-15.html",
+          "sha256": "33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a",
+          "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+        },
+        {
+          "filename": "osm-w382247799-v6.json",
+          "sha256": "084136585b847319f498ca209de24f73f08afe2bd76653b181ae7adc3b14393d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/382247799/6.json"
+        },
+        {
+          "filename": "osm-w382247799-geom.json",
+          "sha256": "9349f6d82a2e439a09fa11b9e5f2ea694c2ad0cd6117af002ac804cc0ced81c3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/382247799/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 71407446（版本 10）内的代表点。",
+        "point": [
+          -76.2600912,
+          20.8896102
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/71407446/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Iglesia San José 的身份和史实。校验 OSM way 71407446 v10 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 71407446（版本 10）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The church was completed in 1815. Later work gave it a more pronounced neoclassical character.",
+        "description_zh": "圣何塞教堂于1815年建成，历次改建使其新古典主义特征更加鲜明。",
+        "details": "圣何塞教堂于1815年建成，历次改建使其新古典主义特征更加鲜明。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:holguin-jose",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 71407446（版本 10）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The church was completed in 1815. Later work gave it a more pronounced neoclassical character.",
+            "id": "auth:cu-public:holguin-jose:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Iglesia San José Original SHA-256 33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a.",
+            "title": "Turismo en Holguín | Ciudad de Holguín | Cuba Travel · Iglesia San José",
+            "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+          }
+        },
+        "id": "auth:cu-public:holguin-jose",
+        "location_precision": null,
+        "names": [
+          "奥尔金圣何塞教堂",
+          "Iglesia San José",
+          "Parroquia San José"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -76.2600912,
+          20.8896102
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The church was completed in 1815. Later work gave it a more pronounced neoclassical character.",
+            "id": "auth:cu-public:holguin-jose:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Iglesia San José Original SHA-256 33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a.",
+            "title": "Turismo en Holguín | Ciudad de Holguín | Cuba Travel · Iglesia San José",
+            "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Parroquia San José, way 71407446.",
+            "id": "auth:cu-public:holguin-jose:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2025-10-06T23:18:59Z Original SHA-256 a364b6ef08a5359b71a8a794b897a10f90ad8f02634bd9c5c9d55001bd58aa6a.",
+            "title": "OpenStreetMap way 71407446 v10 · Parroquia San José",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/71407446/10.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Parroquia San José, way and nodes.",
+            "id": "auth:cu-public:holguin-jose:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 10. Original SHA-256 1223056a2b10bc62bc8b11c6c60d6e2ef1d61ec5fcaea4464245302fcdb75f03.",
+            "title": "OpenStreetMap way 71407446 v10 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/71407446/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/holguin/ciudad",
+        "title": "Iglesia San José, Holguín",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-15.html",
+          "sha256": "33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a",
+          "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+        },
+        {
+          "filename": "osm-w71407446-v10.json",
+          "sha256": "a364b6ef08a5359b71a8a794b897a10f90ad8f02634bd9c5c9d55001bd58aa6a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/71407446/10.json"
+        },
+        {
+          "filename": "osm-w71407446-geom.json",
+          "sha256": "1223056a2b10bc62bc8b11c6c60d6e2ef1d61ec5fcaea4464245302fcdb75f03",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/71407446/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 3210015348（版本 12）的位置。",
+        "point": [
+          -76.2656127,
+          20.9000037
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/3210015348/12.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Loma de la Cruz 的身份和史实。校验 OSM node 3210015348 v12 地物名称、类别，核实节点经纬度，与邻近记录区分。采用观景山顶，排除同名餐馆。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 3210015348（版本 12）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This viewpoint was known as Cerro del Bayado before a cross was erected there in 1790.",
+        "description_zh": "奥尔金这座山旧称 Cerro del Bayado，1790年山上竖起十字架，此后改称十字架山。",
+        "details": "奥尔金这座山旧称 Cerro del Bayado，1790年山上竖起十字架，此后改称十字架山。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:holguin-loma-cruz",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 3210015348（版本 12）的位置。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This viewpoint was known as Cerro del Bayado before a cross was erected there in 1790.",
+            "id": "auth:cu-public:holguin-loma-cruz:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Loma de la Cruz Original SHA-256 33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a.",
+            "title": "Turismo en Holguín | Ciudad de Holguín | Cuba Travel · Loma de la Cruz",
+            "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+          }
+        },
+        "id": "auth:cu-public:holguin-loma-cruz",
+        "location_precision": null,
+        "names": [
+          "奥尔金十字架山",
+          "Loma de la Cruz",
+          "Loma de La Cruz"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -76.2656127,
+          20.9000037
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This viewpoint was known as Cerro del Bayado before a cross was erected there in 1790.",
+            "id": "auth:cu-public:holguin-loma-cruz:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Loma de la Cruz Original SHA-256 33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a.",
+            "title": "Turismo en Holguín | Ciudad de Holguín | Cuba Travel · Loma de la Cruz",
+            "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Loma de La Cruz, node 3210015348.",
+            "id": "auth:cu-public:holguin-loma-cruz:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-06-21T01:18:08Z Original SHA-256 dee83e1b709336b5f60dfff06aa707d128928aab67b48b61e63e7d391e73ed21.",
+            "title": "OpenStreetMap node 3210015348 v12 · Loma de La Cruz",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/3210015348/12.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/holguin/ciudad",
+        "title": "Loma de la Cruz, Holguín",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-15.html",
+          "sha256": "33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a",
+          "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+        },
+        {
+          "filename": "osm-n3210015348-v12.json",
+          "sha256": "dee83e1b709336b5f60dfff06aa707d128928aab67b48b61e63e7d391e73ed21",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/3210015348/12.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 4735219523（版本 2）的位置。",
+        "point": [
+          -76.2595744,
+          20.887672
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4735219523/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 La Periquera 的身份和史实。校验 OSM node 4735219523 v2 地物名称、类别，核实节点经纬度，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 4735219523（版本 2）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A former residence of Francisco Roldán houses this museum devoted to the history of Holguín.",
+        "description_zh": "原属弗朗西斯科·罗尔丹的住宅现为博物馆，展示奥尔金地区的历史。",
+        "details": "原属弗朗西斯科·罗尔丹的住宅现为博物馆，展示奥尔金地区的历史。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:holguin-periquera",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 4735219523（版本 2）的位置。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "A former residence of Francisco Roldán houses this museum devoted to the history of Holguín.",
+            "id": "auth:cu-public:holguin-periquera:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo Provincial de Historia la Periquera Original SHA-256 33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a.",
+            "title": "Turismo en Holguín | Ciudad de Holguín | Cuba Travel · Museo Provincial de Historia la Periquera",
+            "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+          }
+        },
+        "id": "auth:cu-public:holguin-periquera",
+        "location_precision": null,
+        "names": [
+          "奥尔金佩里克拉省历史博物馆",
+          "Museo Provincial de Historia La Periquera",
+          "La Periquera"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -76.2595744,
+          20.887672
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "A former residence of Francisco Roldán houses this museum devoted to the history of Holguín.",
+            "id": "auth:cu-public:holguin-periquera:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo Provincial de Historia la Periquera Original SHA-256 33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a.",
+            "title": "Turismo en Holguín | Ciudad de Holguín | Cuba Travel · Museo Provincial de Historia la Periquera",
+            "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "La Periquera, node 4735219523.",
+            "id": "auth:cu-public:holguin-periquera:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2018-05-02T04:36:36Z Original SHA-256 3e863c565b5204111b0e5cb36d6d11ddf8940ac4a66f1010d9d55b850f6a76b4.",
+            "title": "OpenStreetMap node 4735219523 v2 · La Periquera",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4735219523/2.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/holguin/ciudad",
+        "title": "Museo Provincial de Historia La Periquera, Holguín",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-15.html",
+          "sha256": "33215a76e79bcc262e2c475a86ff0dba5356e86f764461040b2de1af4a61628a",
+          "uri": "https://www.cuba.travel/destinos/holguin/ciudad"
+        },
+        {
+          "filename": "osm-n4735219523-v2.json",
+          "sha256": "3e863c565b5204111b0e5cb36d6d11ddf8940ac4a66f1010d9d55b850f6a76b4",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4735219523/2.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 1598197737（版本 2）的位置。",
+        "point": [
+          -79.4438542,
+          21.9246116
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1598197737/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 1744 por la familia Reyes Castillo 的身份和史实。校验 OSM node 1598197737 v2 地物名称、类别，核实节点经纬度，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 1598197737（版本 2）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Reyes Castillo family built this house in 1744. It opened as a museum of colonial art in 1967.",
+        "description_zh": "雷耶斯·卡斯蒂略家族于1744年建造这座住宅。1967年，这里作为殖民艺术博物馆对外开放。",
+        "details": "雷耶斯·卡斯蒂略家族于1744年建造这座住宅。1967年，这里作为殖民艺术博物馆对外开放。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:sancti-colonial",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 1598197737（版本 2）的位置。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Reyes Castillo family built this house in 1744. It opened as a museum of colonial art in 1967.",
+            "id": "auth:cu-public:sancti-colonial:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo de Arte Colonial: Original SHA-256 f5ae6be1cf939e26fedf30e8e4d78582e96ea3e624d9d30a9c8d5f682eb3ff25.",
+            "title": "Cultura en Trinidad y Sancti Spíritus/ Cuba · Museo de Arte Colonial:",
+            "uri": "https://www.cuba.travel/destinos/trinidad/cultura"
+          }
+        },
+        "id": "auth:cu-public:sancti-colonial",
+        "location_precision": null,
+        "names": [
+          "圣斯皮里图斯殖民艺术博物馆",
+          "Museo de Arte Colonial",
+          "Museo Arte Colonial"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -79.4438542,
+          21.9246116
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Reyes Castillo family built this house in 1744. It opened as a museum of colonial art in 1967.",
+            "id": "auth:cu-public:sancti-colonial:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo de Arte Colonial: Original SHA-256 f5ae6be1cf939e26fedf30e8e4d78582e96ea3e624d9d30a9c8d5f682eb3ff25.",
+            "title": "Cultura en Trinidad y Sancti Spíritus/ Cuba · Museo de Arte Colonial:",
+            "uri": "https://www.cuba.travel/destinos/trinidad/cultura"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Museo Arte Colonial, node 1598197737.",
+            "id": "auth:cu-public:sancti-colonial:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2014-11-19T15:54:18Z Original SHA-256 bb9d0e1b810384d65f7cf969d21c2e55a391bcfd4f19e3dc18aa1dad8931e6fa.",
+            "title": "OpenStreetMap node 1598197737 v2 · Museo Arte Colonial",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1598197737/2.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/trinidad/cultura",
+        "title": "Museo de Arte Colonial, Sancti Spíritus",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-17.html",
+          "sha256": "f5ae6be1cf939e26fedf30e8e4d78582e96ea3e624d9d30a9c8d5f682eb3ff25",
+          "uri": "https://www.cuba.travel/destinos/trinidad/cultura"
+        },
+        {
+          "filename": "osm-n1598197737-v2.json",
+          "sha256": "bb9d0e1b810384d65f7cf969d21c2e55a391bcfd4f19e3dc18aa1dad8931e6fa",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1598197737/2.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 210277611（版本 4）内的代表点。",
+        "point": [
+          -79.4437201,
+          21.9235139
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/210277611/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 La Casa de la Guayabera 的身份和史实。校验 OSM way 210277611 v4 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 210277611（版本 4）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The collection near the Yayabo Bridge is devoted to the guayabera shirt.",
+        "description_zh": "这处展馆位于亚亚沃桥附近，专门收藏瓜亚贝拉衬衫。",
+        "details": "这处展馆位于亚亚沃桥附近，专门收藏瓜亚贝拉衬衫。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:sancti-guayabera",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 210277611（版本 4）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The collection near the Yayabo Bridge is devoted to the guayabera shirt.",
+            "id": "auth:cu-public:sancti-guayabera:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "La Casa de la Guayabera: Original SHA-256 f5ae6be1cf939e26fedf30e8e4d78582e96ea3e624d9d30a9c8d5f682eb3ff25.",
+            "title": "Cultura en Trinidad y Sancti Spíritus/ Cuba · La Casa de la Guayabera:",
+            "uri": "https://www.cuba.travel/destinos/trinidad/cultura"
+          }
+        },
+        "id": "auth:cu-public:sancti-guayabera",
+        "location_precision": null,
+        "names": [
+          "圣斯皮里图斯瓜亚贝拉衬衫馆",
+          "Casa de la Guayabera",
+          "Quinta Santa Elena. Casa de la Guayabera"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -79.4437201,
+          21.9235139
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The collection near the Yayabo Bridge is devoted to the guayabera shirt.",
+            "id": "auth:cu-public:sancti-guayabera:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "La Casa de la Guayabera: Original SHA-256 f5ae6be1cf939e26fedf30e8e4d78582e96ea3e624d9d30a9c8d5f682eb3ff25.",
+            "title": "Cultura en Trinidad y Sancti Spíritus/ Cuba · La Casa de la Guayabera:",
+            "uri": "https://www.cuba.travel/destinos/trinidad/cultura"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Quinta Santa Elena. Casa de la Guayabera, way 210277611.",
+            "id": "auth:cu-public:sancti-guayabera:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2019-07-11T16:21:09Z Original SHA-256 783a0a146860ca31540dd0eb2463bb712169ff9ffa469e48ed63319d22f0cf3d.",
+            "title": "OpenStreetMap way 210277611 v4 · Quinta Santa Elena. Casa de la Guayabera",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/210277611/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Quinta Santa Elena. Casa de la Guayabera, way and nodes.",
+            "id": "auth:cu-public:sancti-guayabera:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 4. Original SHA-256 1876d7206e831e7ad4f3d31ebec8f97620b602b90a87dff76308930a3043deea.",
+            "title": "OpenStreetMap way 210277611 v4 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/210277611/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/trinidad/cultura",
+        "title": "Casa de la Guayabera, Sancti Spíritus",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-17.html",
+          "sha256": "f5ae6be1cf939e26fedf30e8e4d78582e96ea3e624d9d30a9c8d5f682eb3ff25",
+          "uri": "https://www.cuba.travel/destinos/trinidad/cultura"
+        },
+        {
+          "filename": "osm-w210277611-v4.json",
+          "sha256": "783a0a146860ca31540dd0eb2463bb712169ff9ffa469e48ed63319d22f0cf3d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/210277611/4.json"
+        },
+        {
+          "filename": "osm-w210277611-geom.json",
+          "sha256": "1876d7206e831e7ad4f3d31ebec8f97620b602b90a87dff76308930a3043deea",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/210277611/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 7729484283（版本 2）的位置。",
+        "point": [
+          -79.4433993,
+          21.9304711
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/7729484283/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Casa Natal Serafín Sánchez 的身份和史实。校验 OSM node 7729484283 v2 地物名称、类别，核实节点经纬度，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 7729484283（版本 2）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This house, built between 1825 and 1830, preserves objects and documents associated with the Sánchez Valdivia family.",
+        "description_zh": "这座住宅建于1825至1830年间，保存有桑切斯·巴尔迪维亚家族的物件和文献。",
+        "details": "这座住宅建于1825至1830年间，保存有桑切斯·巴尔迪维亚家族的物件和文献。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:sancti-serafin",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 7729484283（版本 2）的位置。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This house, built between 1825 and 1830, preserves objects and documents associated with the Sánchez Valdivia family.",
+            "id": "auth:cu-public:sancti-serafin:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo Casa Natal Serafín Sánchez: Original SHA-256 f5ae6be1cf939e26fedf30e8e4d78582e96ea3e624d9d30a9c8d5f682eb3ff25.",
+            "title": "Cultura en Trinidad y Sancti Spíritus/ Cuba · Museo Casa Natal Serafín Sánchez:",
+            "uri": "https://www.cuba.travel/destinos/trinidad/cultura"
+          }
+        },
+        "id": "auth:cu-public:sancti-serafin",
+        "location_precision": null,
+        "names": [
+          "塞拉芬·桑切斯诞生地",
+          "Casa Natal de Serafín Sánchez"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -79.4433993,
+          21.9304711
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This house, built between 1825 and 1830, preserves objects and documents associated with the Sánchez Valdivia family.",
+            "id": "auth:cu-public:sancti-serafin:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo Casa Natal Serafín Sánchez: Original SHA-256 f5ae6be1cf939e26fedf30e8e4d78582e96ea3e624d9d30a9c8d5f682eb3ff25.",
+            "title": "Cultura en Trinidad y Sancti Spíritus/ Cuba · Museo Casa Natal Serafín Sánchez:",
+            "uri": "https://www.cuba.travel/destinos/trinidad/cultura"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Casa Natal de Serafín Sánchez, node 7729484283.",
+            "id": "auth:cu-public:sancti-serafin:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2024-04-18T04:34:17Z Original SHA-256 09e287981e4f6435c58129bb83cf5c706f39e2e06cb8936d7bf7af6767263aa1.",
+            "title": "OpenStreetMap node 7729484283 v2 · Casa Natal de Serafín Sánchez",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/7729484283/2.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/trinidad/cultura",
+        "title": "Casa Natal de Serafín Sánchez, Sancti Spíritus",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-17.html",
+          "sha256": "f5ae6be1cf939e26fedf30e8e4d78582e96ea3e624d9d30a9c8d5f682eb3ff25",
+          "uri": "https://www.cuba.travel/destinos/trinidad/cultura"
+        },
+        {
+          "filename": "osm-n7729484283-v2.json",
+          "sha256": "09e287981e4f6435c58129bb83cf5c706f39e2e06cb8936d7bf7af6767263aa1",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/7729484283/2.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 39075239（版本 9）内的代表点。",
+        "point": [
+          -75.8278546,
+          20.0215148
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/39075239/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Municipal, hoy Museo Provincial Emilio Bacardí 的身份和史实。校验 OSM way 39075239 v9 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 39075239（版本 9）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The institution began as the city’s municipal museum in 1899 and later became a provincial museum.",
+        "description_zh": "博物馆前身为1899年开放的古巴圣地亚哥市立博物馆，后改为省立博物馆。",
+        "details": "博物馆前身为1899年开放的古巴圣地亚哥市立博物馆，后改为省立博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:santiago-bacardi",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 39075239（版本 9）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The institution began as the city’s municipal museum in 1899 and later became a provincial museum.",
+            "id": "auth:cu-public:santiago-bacardi:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo Bacardí Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Museo Bacardí",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          }
+        },
+        "id": "auth:cu-public:santiago-bacardi",
+        "location_precision": null,
+        "names": [
+          "埃米利奥·巴卡尔迪·莫罗省立博物馆",
+          "Museo Provincial Emilio Bacardí Moreau"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -75.8278546,
+          20.0215148
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The institution began as the city’s municipal museum in 1899 and later became a provincial museum.",
+            "id": "auth:cu-public:santiago-bacardi:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo Bacardí Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Museo Bacardí",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Museo Provincial Emilio Bacardí Moreau, way 39075239.",
+            "id": "auth:cu-public:santiago-bacardi:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-07-20T19:54:59Z Original SHA-256 34ce179988c4d369fd14767caa7350aad513334772eac3ef350d11611bc27c61.",
+            "title": "OpenStreetMap way 39075239 v9 · Museo Provincial Emilio Bacardí Moreau",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/39075239/9.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Museo Provincial Emilio Bacardí Moreau, way and nodes.",
+            "id": "auth:cu-public:santiago-bacardi:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 9. Original SHA-256 2bc4e06bcf04294b82782a3ae8246f233011977762f9f41570f6b615bc695296.",
+            "title": "OpenStreetMap way 39075239 v9 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/39075239/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes",
+        "title": "Museo Provincial Emilio Bacardí Moreau, Santiago de Cuba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-9.html",
+          "sha256": "554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b",
+          "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+        },
+        {
+          "filename": "osm-w39075239-v9.json",
+          "sha256": "34ce179988c4d369fd14767caa7350aad513334772eac3ef350d11611bc27c61",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/39075239/9.json"
+        },
+        {
+          "filename": "osm-w39075239-geom.json",
+          "sha256": "2bc4e06bcf04294b82782a3ae8246f233011977762f9f41570f6b615bc695296",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/39075239/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 582995745（版本 1）内的代表点。",
+        "point": [
+          -75.8274696,
+          20.0211267
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/582995745/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Museo del Carnaval 的身份和史实。校验 OSM way 582995745 v1 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 582995745（版本 1）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The museum opened in June 1983 to present the history of Santiago’s carnival.",
+        "description_zh": "博物馆于1983年6月开放，介绍古巴圣地亚哥狂欢节在各阶段的发展。",
+        "details": "博物馆于1983年6月开放，介绍古巴圣地亚哥狂欢节在各阶段的发展。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:santiago-carnaval",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 582995745（版本 1）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum opened in June 1983 to present the history of Santiago’s carnival.",
+            "id": "auth:cu-public:santiago-carnaval:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo del Carnaval Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Museo del Carnaval",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          }
+        },
+        "id": "auth:cu-public:santiago-carnaval",
+        "location_precision": null,
+        "names": [
+          "古巴圣地亚哥狂欢节博物馆",
+          "Museo del Carnaval"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -75.8274696,
+          20.0211267
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum opened in June 1983 to present the history of Santiago’s carnival.",
+            "id": "auth:cu-public:santiago-carnaval:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo del Carnaval Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Museo del Carnaval",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Museo del Carnaval, way 582995745.",
+            "id": "auth:cu-public:santiago-carnaval:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2018-04-23T18:28:54Z Original SHA-256 9d9afddc0a07c34b9db3c2bef875a382c9288d34407fa92347f620a35bb50625.",
+            "title": "OpenStreetMap way 582995745 v1 · Museo del Carnaval",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/582995745/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Museo del Carnaval, way and nodes.",
+            "id": "auth:cu-public:santiago-carnaval:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 1. Original SHA-256 dc95e346e351c31b5d5a224e845a80289d04cb9e9423de7f315cb01ccdb42475.",
+            "title": "OpenStreetMap way 582995745 v1 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/582995745/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes",
+        "title": "Museo del Carnaval, Santiago de Cuba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-9.html",
+          "sha256": "554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b",
+          "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+        },
+        {
+          "filename": "osm-w582995745-v1.json",
+          "sha256": "9d9afddc0a07c34b9db3c2bef875a382c9288d34407fa92347f620a35bb50625",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/582995745/1.json"
+        },
+        {
+          "filename": "osm-w582995745-geom.json",
+          "sha256": "dc95e346e351c31b5d5a224e845a80289d04cb9e9423de7f315cb01ccdb42475",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/582995745/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 89944227（版本 10）内的代表点。",
+        "point": [
+          -75.8289783,
+          20.0212655
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/89944227/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Hotel Casa Granda 的身份和史实。校验 OSM way 89944227 v10 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。核对当地具名旅宿建筑及地址。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 89944227（版本 10）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The hotel celebrated its centenary in 2014. A residence of the Fernández de Granda family once occupied the site.",
+        "description_zh": "这里原为费尔南德斯·德·格兰达家族的住宅。酒店于2014年迎来百年纪念。",
+        "details": "这里原为费尔南德斯·德·格兰达家族的住宅。酒店于2014年迎来百年纪念。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:santiago-casa-granda",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 89944227（版本 10）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The hotel celebrated its centenary in 2014. A residence of the Fernández de Granda family once occupied the site.",
+            "id": "auth:cu-public:santiago-casa-granda:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Hotel Casa Granda Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Hotel Casa Granda",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          }
+        },
+        "id": "auth:cu-public:santiago-casa-granda",
+        "location_precision": null,
+        "names": [
+          "古巴圣地亚哥格兰达大酒店",
+          "Hotel Casa Granda",
+          "Casa Granda"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -75.8289783,
+          20.0212655
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The hotel celebrated its centenary in 2014. A residence of the Fernández de Granda family once occupied the site.",
+            "id": "auth:cu-public:santiago-casa-granda:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Hotel Casa Granda Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Hotel Casa Granda",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Casa Granda, way 89944227.",
+            "id": "auth:cu-public:santiago-casa-granda:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2025-02-12T11:08:12Z Original SHA-256 decd45e8f526d31221c521fa5438958f762e3b5b57575dba703f06b2961f35fb.",
+            "title": "OpenStreetMap way 89944227 v10 · Casa Granda",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/89944227/10.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Casa Granda, way and nodes.",
+            "id": "auth:cu-public:santiago-casa-granda:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 10. Original SHA-256 903e9564a1dabaa4693fff49a5237a8ac3b48687b369d25b735513bb21da6b43.",
+            "title": "OpenStreetMap way 89944227 v10 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/89944227/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes",
+        "title": "Hotel Casa Granda, Santiago de Cuba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-9.html",
+          "sha256": "554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b",
+          "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+        },
+        {
+          "filename": "osm-w89944227-v10.json",
+          "sha256": "decd45e8f526d31221c521fa5438958f762e3b5b57575dba703f06b2961f35fb",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/89944227/10.json"
+        },
+        {
+          "filename": "osm-w89944227-geom.json",
+          "sha256": "903e9564a1dabaa4693fff49a5237a8ac3b48687b369d25b735513bb21da6b43",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/89944227/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 39075144（版本 11）内的代表点。",
+        "point": [
+          -75.8295069,
+          20.0208602
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/39075144/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Catedral Metropolitana 的身份和史实。校验 OSM way 39075144 v11 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 39075144（版本 11）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Carlos Segrera’s 1922 alterations to the cathedral included raising its towers.",
+        "description_zh": "1922年，建筑师卡洛斯·塞格雷拉整修古巴圣地亚哥都主教座堂，加高了塔楼。",
+        "details": "1922年，建筑师卡洛斯·塞格雷拉整修古巴圣地亚哥都主教座堂，加高了塔楼。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:santiago-catedral",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 39075144（版本 11）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Carlos Segrera’s 1922 alterations to the cathedral included raising its towers.",
+            "id": "auth:cu-public:santiago-catedral:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Catedral Metropolitana de Santiago de Cuba Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Catedral Metropolitana de Santiago de Cuba",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          }
+        },
+        "id": "auth:cu-public:santiago-catedral",
+        "location_precision": null,
+        "names": [
+          "古巴圣地亚哥都主教座堂",
+          "Catedral Metropolitana",
+          "Catedral basílica de Nuestra Señora de la Asunción"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -75.8295069,
+          20.0208602
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Carlos Segrera’s 1922 alterations to the cathedral included raising its towers.",
+            "id": "auth:cu-public:santiago-catedral:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Catedral Metropolitana de Santiago de Cuba Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Catedral Metropolitana de Santiago de Cuba",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Catedral basílica de Nuestra Señora de la Asunción, way 39075144.",
+            "id": "auth:cu-public:santiago-catedral:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-07-13T00:49:51Z Original SHA-256 428b69bcd17d6eebf214a04cfb006d22e250f680d9d90e6b3e5c67f0601f533f.",
+            "title": "OpenStreetMap way 39075144 v11 · Catedral basílica de Nuestra Señora de la Asunción",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/39075144/11.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Catedral basílica de Nuestra Señora de la Asunción, way and nodes.",
+            "id": "auth:cu-public:santiago-catedral:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 11. Original SHA-256 1bfdb53d48efc7e679647095aded1b4abe7b902cb6f55aaff6c40ef67508fcb0.",
+            "title": "OpenStreetMap way 39075144 v11 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/39075144/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes",
+        "title": "Catedral Metropolitana, Santiago de Cuba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-9.html",
+          "sha256": "554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b",
+          "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+        },
+        {
+          "filename": "osm-w39075144-v11.json",
+          "sha256": "428b69bcd17d6eebf214a04cfb006d22e250f680d9d90e6b3e5c67f0601f533f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/39075144/11.json"
+        },
+        {
+          "filename": "osm-w39075144-geom.json",
+          "sha256": "1bfdb53d48efc7e679647095aded1b4abe7b902cb6f55aaff6c40ef67508fcb0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/39075144/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 39075162（版本 8）内的代表点。",
+        "point": [
+          -75.8261216,
+          20.0217784
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/39075162/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Dolores 的身份和史实。校验 OSM way 39075162 v8 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 39075162（版本 8）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Colonial houses surround the square. A statue of Francisco Vicente Aguilera stands at its centre.",
+        "description_zh": "多洛雷斯广场周围分布着殖民时期的住宅，中央立有弗朗西斯科·比森特·阿吉莱拉塑像。",
+        "details": "多洛雷斯广场周围分布着殖民时期的住宅，中央立有弗朗西斯科·比森特·阿吉莱拉塑像。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:santiago-dolores",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 39075162（版本 8）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Colonial houses surround the square. A statue of Francisco Vicente Aguilera stands at its centre.",
+            "id": "auth:cu-public:santiago-dolores:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Plaza Dolores Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Plaza Dolores",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          }
+        },
+        "id": "auth:cu-public:santiago-dolores",
+        "location_precision": null,
+        "names": [
+          "古巴圣地亚哥多洛雷斯广场",
+          "Plaza Dolores"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -75.8261216,
+          20.0217784
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Colonial houses surround the square. A statue of Francisco Vicente Aguilera stands at its centre.",
+            "id": "auth:cu-public:santiago-dolores:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Plaza Dolores Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Plaza Dolores",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Plaza Dolores, way 39075162.",
+            "id": "auth:cu-public:santiago-dolores:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2025-02-12T11:08:15Z Original SHA-256 906a7319ab8f7950ab2f7c0fd6ea904d69f120434e284cbe166eccaeefc8946b.",
+            "title": "OpenStreetMap way 39075162 v8 · Plaza Dolores",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/39075162/8.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Plaza Dolores, way and nodes.",
+            "id": "auth:cu-public:santiago-dolores:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 8. Original SHA-256 1752abe8761fe6b0ddaa526fd7cac119dc5c931f292ac932c30566732d5de7ad.",
+            "title": "OpenStreetMap way 39075162 v8 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/39075162/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes",
+        "title": "Plaza Dolores, Santiago de Cuba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-9.html",
+          "sha256": "554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b",
+          "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+        },
+        {
+          "filename": "osm-w39075162-v8.json",
+          "sha256": "906a7319ab8f7950ab2f7c0fd6ea904d69f120434e284cbe166eccaeefc8946b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/39075162/8.json"
+        },
+        {
+          "filename": "osm-w39075162-geom.json",
+          "sha256": "1752abe8761fe6b0ddaa526fd7cac119dc5c931f292ac932c30566732d5de7ad",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/39075162/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 571121870（版本 2）内的代表点。",
+        "point": [
+          -75.8282001,
+          20.0209646
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/571121870/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Casa Natal José María Heredia 的身份和史实。校验 OSM way 571121870 v2 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 571121870（版本 2）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This house preserves the birthplace of José María Heredia and an example of Santiago’s colonial architecture.",
+        "description_zh": "何塞·马里亚·埃雷迪亚出生在这座住宅，它也是古巴圣地亚哥殖民时期建筑的实例。",
+        "details": "何塞·马里亚·埃雷迪亚出生在这座住宅，它也是古巴圣地亚哥殖民时期建筑的实例。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:santiago-heredia",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 571121870（版本 2）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This house preserves the birthplace of José María Heredia and an example of Santiago’s colonial architecture.",
+            "id": "auth:cu-public:santiago-heredia:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Casa Natal José María Heredia Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Casa Natal José María Heredia",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          }
+        },
+        "id": "auth:cu-public:santiago-heredia",
+        "location_precision": null,
+        "names": [
+          "何塞·马里亚·埃雷迪亚诞生地",
+          "Casa Natal de José María Heredia"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -75.8282001,
+          20.0209646
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This house preserves the birthplace of José María Heredia and an example of Santiago’s colonial architecture.",
+            "id": "auth:cu-public:santiago-heredia:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Casa Natal José María Heredia Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Casa Natal José María Heredia",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Casa Natal de José María Heredia, way 571121870.",
+            "id": "auth:cu-public:santiago-heredia:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2025-11-23T02:30:34Z Original SHA-256 5fb9c757c72a634dfce9db7127aa3894b449bf93f58c5aff2219b83e6bbb5fd1.",
+            "title": "OpenStreetMap way 571121870 v2 · Casa Natal de José María Heredia",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/571121870/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Casa Natal de José María Heredia, way and nodes.",
+            "id": "auth:cu-public:santiago-heredia:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 2. Original SHA-256 f299f37bad6d331a18dc0cf7f6a1ec64004da7130fbed3d57e4f5e360e1a7762.",
+            "title": "OpenStreetMap way 571121870 v2 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/571121870/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes",
+        "title": "Casa Natal de José María Heredia, Santiago de Cuba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-9.html",
+          "sha256": "554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b",
+          "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+        },
+        {
+          "filename": "osm-w571121870-v2.json",
+          "sha256": "5fb9c757c72a634dfce9db7127aa3894b449bf93f58c5aff2219b83e6bbb5fd1",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/571121870/2.json"
+        },
+        {
+          "filename": "osm-w571121870-geom.json",
+          "sha256": "f299f37bad6d331a18dc0cf7f6a1ec64004da7130fbed3d57e4f5e360e1a7762",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/571121870/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 571102574（版本 5）内的代表点。",
+        "point": [
+          -75.8324631,
+          20.0192336
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/571102574/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Museo de la Lucha Clandestina 的身份和史实。校验 OSM way 571102574 v5 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 571102574（版本 5）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The museum on Loma del Intendente in El Tivolí documents clandestine resistance to the Batista regime.",
+        "description_zh": "博物馆位于蒂沃利街区的山坡上，记录当地反对巴蒂斯塔政权的地下活动。",
+        "details": "博物馆位于蒂沃利街区的山坡上，记录当地反对巴蒂斯塔政权的地下活动。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:santiago-lucha-clandestina",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 571102574（版本 5）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum on Loma del Intendente in El Tivolí documents clandestine resistance to the Batista regime.",
+            "id": "auth:cu-public:santiago-lucha-clandestina:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo de la Lucha Clandestina Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Museo de la Lucha Clandestina",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          }
+        },
+        "id": "auth:cu-public:santiago-lucha-clandestina",
+        "location_precision": null,
+        "names": [
+          "古巴圣地亚哥地下斗争博物馆",
+          "Museo de la Lucha Clandestina"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -75.8324631,
+          20.0192336
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum on Loma del Intendente in El Tivolí documents clandestine resistance to the Batista regime.",
+            "id": "auth:cu-public:santiago-lucha-clandestina:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Museo de la Lucha Clandestina Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Museo de la Lucha Clandestina",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Museo de la Lucha Clandestina, way 571102574.",
+            "id": "auth:cu-public:santiago-lucha-clandestina:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2024-09-20T02:26:15Z Original SHA-256 14b46911ea6981575ebd1fa98c4de5a31a62e69eba4ab778f3e4a6895a6c62d2.",
+            "title": "OpenStreetMap way 571102574 v5 · Museo de la Lucha Clandestina",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/571102574/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Museo de la Lucha Clandestina, way and nodes.",
+            "id": "auth:cu-public:santiago-lucha-clandestina:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 5. Original SHA-256 1aa0548f746b0e3cedfe6a2f34ccf2db754faf3c6d464d35ae59c9034aeccc3f.",
+            "title": "OpenStreetMap way 571102574 v5 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/571102574/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes",
+        "title": "Museo de la Lucha Clandestina, Santiago de Cuba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-9.html",
+          "sha256": "554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b",
+          "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+        },
+        {
+          "filename": "osm-w571102574-v5.json",
+          "sha256": "14b46911ea6981575ebd1fa98c4de5a31a62e69eba4ab778f3e4a6895a6c62d2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/571102574/5.json"
+        },
+        {
+          "filename": "osm-w571102574-geom.json",
+          "sha256": "1aa0548f746b0e3cedfe6a2f34ccf2db754faf3c6d464d35ae59c9034aeccc3f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/571102574/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 581371954（版本 7）内的代表点。",
+        "point": [
+          -75.8193542,
+          20.0267035
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/581371954/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Cuartel Moncada 的身份和史实。校验 OSM way 581371954 v7 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。核实学校校址的旧称。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 581371954（版本 7）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The former Moncada barracks in Santiago de Cuba now houses the Ciudad Escolar 26 de Julio and a museum.",
+        "description_zh": "古巴圣地亚哥的蒙卡达兵营旧址现为七二六学校，院内另有一座博物馆。",
+        "details": "古巴圣地亚哥的蒙卡达兵营旧址现为七二六学校，院内另有一座博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:santiago-moncada",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 581371954（版本 7）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The former Moncada barracks in Santiago de Cuba now houses the Ciudad Escolar 26 de Julio and a museum.",
+            "id": "auth:cu-public:santiago-moncada:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Cuartel Moncada Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Cuartel Moncada",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          }
+        },
+        "id": "auth:cu-public:santiago-moncada",
+        "location_precision": null,
+        "names": [
+          "古巴圣地亚哥蒙卡达兵营旧址",
+          "Cuartel Moncada",
+          "Ciudad Escolar 26 de Julio"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -75.8193542,
+          20.0267035
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The former Moncada barracks in Santiago de Cuba now houses the Ciudad Escolar 26 de Julio and a museum.",
+            "id": "auth:cu-public:santiago-moncada:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Cuartel Moncada Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Cuartel Moncada",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Ciudad Escolar 26 de Julio, way 581371954.",
+            "id": "auth:cu-public:santiago-moncada:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2024-05-18T03:51:58Z Original SHA-256 abab6af7adb4efa6185f1dbc2c1943f24ce65de80a543eb274c502dd2b077b23.",
+            "title": "OpenStreetMap way 581371954 v7 · Ciudad Escolar 26 de Julio",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/581371954/7.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Ciudad Escolar 26 de Julio, way and nodes.",
+            "id": "auth:cu-public:santiago-moncada:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 7. Original SHA-256 37c5d20ebb0d480496448857c6913d0e344822e33e41b525619cf02edc4d0503.",
+            "title": "OpenStreetMap way 581371954 v7 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/581371954/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes",
+        "title": "Cuartel Moncada, Santiago de Cuba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-9.html",
+          "sha256": "554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b",
+          "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+        },
+        {
+          "filename": "osm-w581371954-v7.json",
+          "sha256": "abab6af7adb4efa6185f1dbc2c1943f24ce65de80a543eb274c502dd2b077b23",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/581371954/7.json"
+        },
+        {
+          "filename": "osm-w581371954-geom.json",
+          "sha256": "37c5d20ebb0d480496448857c6913d0e344822e33e41b525619cf02edc4d0503",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/581371954/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 39075566（版本 11）内的代表点。",
+        "point": [
+          -75.8218249,
+          20.0222429
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/39075566/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Plaza de Marte 的身份和史实。校验 OSM way 39075566 v11 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 39075566（版本 11）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This central square dates to the late eighteenth century and commemorates Cuban independence.",
+        "description_zh": "古巴圣地亚哥中心区的马尔特广场形成于18世纪末，后成为纪念古巴独立的公共空间。",
+        "details": "古巴圣地亚哥中心区的马尔特广场形成于18世纪末，后成为纪念古巴独立的公共空间。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:santiago-plaza-marte",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 39075566（版本 11）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This central square dates to the late eighteenth century and commemorates Cuban independence.",
+            "id": "auth:cu-public:santiago-plaza-marte:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Plaza de Marte Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Plaza de Marte",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          }
+        },
+        "id": "auth:cu-public:santiago-plaza-marte",
+        "location_precision": null,
+        "names": [
+          "古巴圣地亚哥马尔特广场",
+          "Plaza de Marte"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -75.8218249,
+          20.0222429
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This central square dates to the late eighteenth century and commemorates Cuban independence.",
+            "id": "auth:cu-public:santiago-plaza-marte:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Plaza de Marte Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Plaza de Marte",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Plaza de Marte, way 39075566.",
+            "id": "auth:cu-public:santiago-plaza-marte:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2025-02-12T11:08:11Z Original SHA-256 f1c249e6f36a7cf671211b8313c945b03f679883b55e7bd2519a2ca4dbef555c.",
+            "title": "OpenStreetMap way 39075566 v11 · Plaza de Marte",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/39075566/11.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Plaza de Marte, way and nodes.",
+            "id": "auth:cu-public:santiago-plaza-marte:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 11. Original SHA-256 b5d684bef65ae79dd61b6fe6dcceefa57b52fe1aa3b1b956fb6f0783d001e9ff.",
+            "title": "OpenStreetMap way 39075566 v11 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/39075566/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes",
+        "title": "Plaza de Marte, Santiago de Cuba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-9.html",
+          "sha256": "554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b",
+          "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+        },
+        {
+          "filename": "osm-w39075566-v11.json",
+          "sha256": "f1c249e6f36a7cf671211b8313c945b03f679883b55e7bd2519a2ca4dbef555c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/39075566/11.json"
+        },
+        {
+          "filename": "osm-w39075566-geom.json",
+          "sha256": "b5d684bef65ae79dd61b6fe6dcceefa57b52fe1aa3b1b956fb6f0783d001e9ff",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/39075566/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 252552281（版本 8）内的代表点。",
+        "point": [
+          -75.830717,
+          20.0206557
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/252552281/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立调阅 Cuba Travel 城市原文，核实 Balcón de Velázquez 的身份和史实。校验 OSM way 252552281 v8 地物名称、类别，复原闭合轮廓和代表点，与邻近记录区分。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 252552281（版本 8）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cuba Travel, Ministerio de Turismo de Cuba",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The city approved this terrace project in January 1950 to honour the founder of Santiago de Cuba.",
+        "description_zh": "古巴圣地亚哥市政当局于1950年1月批准了纪念城市创立者的观景台项目。",
+        "details": "古巴圣地亚哥市政当局于1950年1月批准了纪念城市创立者的观景台项目。",
+        "geography": {
+          "authority_id": "supplement:auth:cu-public:santiago-velazquez",
+          "countries": [
+            "CU"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 252552281（版本 8）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The city approved this terrace project in January 1950 to honour the founder of Santiago de Cuba.",
+            "id": "auth:cu-public:santiago-velazquez:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Balcón de Velázquez Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Balcón de Velázquez",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          }
+        },
+        "id": "auth:cu-public:santiago-velazquez",
+        "location_precision": null,
+        "names": [
+          "古巴圣地亚哥贝拉斯克斯观景台",
+          "Balcón de Velázquez"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -75.830717,
+          20.0206557
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The city approved this terrace project in January 1950 to honour the founder of Santiago de Cuba.",
+            "id": "auth:cu-public:santiago-velazquez:source-1",
+            "license": null,
+            "publisher": "Cuba Travel, Ministerio de Turismo de Cuba",
+            "revision": "Balcón de Velázquez Original SHA-256 554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b.",
+            "title": "Santiago de Cuba | Lugares de Interés | Cuba Travel · Balcón de Velázquez",
+            "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Balcón de Velázquez, way 252552281.",
+            "id": "auth:cu-public:santiago-velazquez:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2024-04-06T23:18:40Z Original SHA-256 f6d88b3461fb48ffa8a9f2552f22211c4e55684b0ebda3714794e342b368a955.",
+            "title": "OpenStreetMap way 252552281 v8 · Balcón de Velázquez",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/252552281/8.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Balcón de Velázquez, way and nodes.",
+            "id": "auth:cu-public:santiago-velazquez:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 8. Original SHA-256 4f356e3a56b62cee1edf03d2371e9894d2e198a8a7ab8972c18f7c858d70a1d8.",
+            "title": "OpenStreetMap way 252552281 v8 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/252552281/full.json"
+          }
+        ],
+        "source_uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes",
+        "title": "Balcón de Velázquez, Santiago de Cuba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cru-9.html",
+          "sha256": "554856c3afb41d939025a731bbb68c6c8489f67381ec7a34cd21ef1bafeaa83b",
+          "uri": "https://www.cuba.travel/destinos/santiago-de-cuba/lugares-de-interes"
+        },
+        {
+          "filename": "osm-w252552281-v8.json",
+          "sha256": "f6d88b3461fb48ffa8a9f2552f22211c4e55684b0ebda3714794e342b368a955",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/252552281/8.json"
+        },
+        {
+          "filename": "osm-w252552281-geom.json",
+          "sha256": "4f356e3a56b62cee1edf03d2371e9894d2e198a8a7ab8972c18f7c858d70a1d8",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/252552281/full.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "古巴四城的历史建筑与广场"
+}

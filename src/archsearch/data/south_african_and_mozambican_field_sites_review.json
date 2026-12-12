@@ -1,0 +1,2006 @@
+{
+  "base_count": 12267,
+  "base_ids_sha256": "d0cf86082456f0e8e8d068d054096a185cbf84fc0a5daf8e29a5296855fd7395",
+  "base_sites_sha256": "2efe5f1217555f6b2ffffb1c92a4223b07202724756dfbd19a273b34ce45a47f",
+  "cohort_version": "south-african-and-mozambican-field-sites-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          32.07,
+          -23.9
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1436",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 1436 行，核对 Massingir、Pta-1640、遗址类型和经纬度字段，按 morais1987efc 匹配文献表第 203 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Massingir as a settlement in Mozambique. The sample listed under Pta-1640 is charcoal.",
+        "description_zh": "莫桑比克的马辛吉尔聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-1640。档案将测年材料记作木炭。",
+        "details": "莫桑比克的马辛吉尔聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-1640。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:mz-public:sard-massingir",
+          "countries": [
+            "MZ"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Massingir, Mozambique: settlement. Record Pta-1640, source key morais1987efc.",
+            "id": "auth:mz-public:sard-massingir:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1436, Pta-1640. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Massingir · Pta-1640",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1436"
+          }
+        },
+        "id": "auth:mz-public:sard-massingir",
+        "location_precision": null,
+        "names": [
+          "马辛吉尔聚落遗址",
+          "Massingir"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.07,
+          -23.9
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Massingir, Mozambique: settlement. Record Pta-1640, source key morais1987efc.",
+            "id": "auth:mz-public:sard-massingir:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1436, Pta-1640. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Massingir · Pta-1640",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1436"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for morais1987efc under Morais (1987).",
+            "id": "auth:mz-public:sard-massingir:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 203, morais1987efc. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · morais1987efc",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=203"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1436",
+        "title": "Massingir Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1436"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=203"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          32.47,
+          -25.93
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1470",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 1470 行，核对 Matola、R-1327、遗址类型和经纬度字段，按 morais1987efc 匹配文献表第 203 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Matola as a settlement in Mozambique. The sample listed under R-1327 is charcoal.",
+        "description_zh": "莫桑比克的马托拉聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 R-1327。档案将测年材料记作木炭。",
+        "details": "莫桑比克的马托拉聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 R-1327。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:mz-public:sard-matola",
+          "countries": [
+            "MZ"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Matola, Mozambique: settlement. Record R-1327, source key morais1987efc.",
+            "id": "auth:mz-public:sard-matola:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1470, R-1327. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Matola · R-1327",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1470"
+          }
+        },
+        "id": "auth:mz-public:sard-matola",
+        "location_precision": null,
+        "names": [
+          "马托拉聚落遗址",
+          "Matola"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.47,
+          -25.93
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Matola, Mozambique: settlement. Record R-1327, source key morais1987efc.",
+            "id": "auth:mz-public:sard-matola:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1470, R-1327. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Matola · R-1327",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1470"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for morais1987efc under Morais (1987).",
+            "id": "auth:mz-public:sard-matola:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 203, morais1987efc. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · morais1987efc",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=203"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1470",
+        "title": "Matola Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1470"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=203"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          32.85,
+          -26.77
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=2679",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 2679 行，核对 Zitundo、St-8909、遗址类型和经纬度字段，按 morais1987efc 匹配文献表第 203 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Zitundo as a settlement in Mozambique. The sample listed under St-8909 is charcoal.",
+        "description_zh": "莫桑比克的济通杜聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 St-8909。档案将测年材料记作木炭。",
+        "details": "莫桑比克的济通杜聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 St-8909。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:mz-public:sard-zitundo",
+          "countries": [
+            "MZ"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Zitundo, Mozambique: settlement. Record St-8909, source key morais1987efc.",
+            "id": "auth:mz-public:sard-zitundo:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 2679, St-8909. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Zitundo · St-8909",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=2679"
+          }
+        },
+        "id": "auth:mz-public:sard-zitundo",
+        "location_precision": null,
+        "names": [
+          "济通杜聚落遗址",
+          "Zitundo"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.85,
+          -26.77
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Zitundo, Mozambique: settlement. Record St-8909, source key morais1987efc.",
+            "id": "auth:mz-public:sard-zitundo:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 2679, St-8909. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Zitundo · St-8909",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=2679"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for morais1987efc under Morais (1987).",
+            "id": "auth:mz-public:sard-zitundo:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 203, morais1987efc. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · morais1987efc",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=203"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=2679",
+        "title": "Zitundo Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=2679"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=203"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          22.183,
+          -33.383
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=191",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 191 行，核对 Boomplaas、OxA-33812、遗址类型和经纬度字段，按 pargeter2018bsa 匹配文献表第 235 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Boomplaas as a rock shelter in South Africa. The sample listed under OxA-33812 is charcoal.",
+        "description_zh": "南非的布姆普拉斯岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 OxA-33812。档案将测年材料记作木炭。",
+        "details": "南非的布姆普拉斯岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 OxA-33812。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-boomplaas",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Boomplaas, South Africa: rock shelter. Record OxA-33812, source key pargeter2018bsa.",
+            "id": "auth:za-public:sard-boomplaas:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 191, OxA-33812. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Boomplaas · OxA-33812",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=191"
+          }
+        },
+        "id": "auth:za-public:sard-boomplaas",
+        "location_precision": null,
+        "names": [
+          "布姆普拉斯岩棚遗址",
+          "Boomplaas"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          22.183,
+          -33.383
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Boomplaas, South Africa: rock shelter. Record OxA-33812, source key pargeter2018bsa.",
+            "id": "auth:za-public:sard-boomplaas:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 191, OxA-33812. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Boomplaas · OxA-33812",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=191"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for pargeter2018bsa under Pargeter (2017).",
+            "id": "auth:za-public:sard-boomplaas:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 235, pargeter2018bsa. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · pargeter2018bsa",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=235"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=191",
+        "title": "Boomplaas Rock Shelter",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=191"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=235"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          31.983,
+          -27.017
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=225",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 225 行，核对 Border Cave、ANUA-15805、遗址类型和经纬度字段，按 villa2012bbl 匹配文献表第 322 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Border Cave as a rock shelter in South Africa. The sample listed under ANUA-15805 is charcoal.",
+        "description_zh": "南非的博德洞岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 ANUA-15805。档案将测年材料记作木炭。",
+        "details": "南非的博德洞岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 ANUA-15805。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-border-cave",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Border Cave, South Africa: rock shelter. Record ANUA-15805, source key villa2012bbl.",
+            "id": "auth:za-public:sard-border-cave:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 225, ANUA-15805. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Border Cave · ANUA-15805",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=225"
+          }
+        },
+        "id": "auth:za-public:sard-border-cave",
+        "location_precision": null,
+        "names": [
+          "博德洞岩棚遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          31.983,
+          -27.017
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Border Cave, South Africa: rock shelter. Record ANUA-15805, source key villa2012bbl.",
+            "id": "auth:za-public:sard-border-cave:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 225, ANUA-15805. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Border Cave · ANUA-15805",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=225"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for villa2012bbl under Villa (2012).",
+            "id": "auth:za-public:sard-border-cave:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 322, villa2012bbl. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · villa2012bbl",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=322"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=225",
+        "title": "Border Cave",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=225"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=322"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          21.867,
+          -33.667
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=363",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 363 行，核对 Buffelskloof、Pta-1481、遗址类型和经纬度字段，按 opperman1978ebs 匹配文献表第 215 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Buffelskloof as a rock shelter in South Africa. Its sample Pta-1481 links to the Opperman (1978) entry in the bibliography.",
+        "description_zh": "南非的布费尔斯克卢夫岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-1481。参考文献表中的对应条目为 Opperman（1978）。",
+        "details": "南非的布费尔斯克卢夫岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-1481。参考文献表中的对应条目为 Opperman（1978）。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-buffelskloof",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Buffelskloof, South Africa: rock shelter. Record Pta-1481, source key opperman1978ebs.",
+            "id": "auth:za-public:sard-buffelskloof:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 363, Pta-1481. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Buffelskloof · Pta-1481",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=363"
+          }
+        },
+        "id": "auth:za-public:sard-buffelskloof",
+        "location_precision": null,
+        "names": [
+          "布费尔斯克卢夫岩棚遗址",
+          "Buffelskloof"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          21.867,
+          -33.667
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Buffelskloof, South Africa: rock shelter. Record Pta-1481, source key opperman1978ebs.",
+            "id": "auth:za-public:sard-buffelskloof:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 363, Pta-1481. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Buffelskloof · Pta-1481",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=363"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for opperman1978ebs under Opperman (1978).",
+            "id": "auth:za-public:sard-buffelskloof:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 215, opperman1978ebs. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · opperman1978ebs",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=215"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=363",
+        "title": "Buffelskloof Rock Shelter",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=363"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=215"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          29.316,
+          -29.021
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=485",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 485 行，核对 Clarke's Shelter、Pta-2971、遗址类型和经纬度字段，按 mazel1984dcs 匹配文献表第 177 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Clarke's Shelter as a rock shelter in South Africa. The sample listed under Pta-2971 is charcoal.",
+        "description_zh": "南非的克拉克岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-2971。档案将测年材料记作木炭。",
+        "details": "南非的克拉克岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-2971。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-clarke-s-shelter",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Clarke's Shelter, South Africa: rock shelter. Record Pta-2971, source key mazel1984dcs.",
+            "id": "auth:za-public:sard-clarke-s-shelter:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 485, Pta-2971. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Clarke's Shelter · Pta-2971",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=485"
+          }
+        },
+        "id": "auth:za-public:sard-clarke-s-shelter",
+        "location_precision": null,
+        "names": [
+          "克拉克岩棚遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          29.316,
+          -29.021
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Clarke's Shelter, South Africa: rock shelter. Record Pta-2971, source key mazel1984dcs.",
+            "id": "auth:za-public:sard-clarke-s-shelter:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 485, Pta-2971. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Clarke's Shelter · Pta-2971",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=485"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for mazel1984dcs under Mazel (1984).",
+            "id": "auth:za-public:sard-clarke-s-shelter:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 177, mazel1984dcs. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · mazel1984dcs",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=177"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=485",
+        "title": "Clarke's Shelter",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=485"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=177"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          18.867,
+          -32.083333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=508",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 508 行，核对 De Hangen、Pta-125、遗址类型和经纬度字段，按 parkington1971eh 匹配文献表第 236 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies De Hangen as a rock shelter in South Africa. The sample listed under Pta-125 is charcoal.",
+        "description_zh": "南非的德汉亨岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-125。档案将测年材料记作木炭。",
+        "details": "南非的德汉亨岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-125。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-de-hangen",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "De Hangen, South Africa: rock shelter. Record Pta-125, source key parkington1971eh.",
+            "id": "auth:za-public:sard-de-hangen:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 508, Pta-125. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · De Hangen · Pta-125",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=508"
+          }
+        },
+        "id": "auth:za-public:sard-de-hangen",
+        "location_precision": null,
+        "names": [
+          "德汉亨岩棚遗址",
+          "De Hangen"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          18.867,
+          -32.083333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "De Hangen, South Africa: rock shelter. Record Pta-125, source key parkington1971eh.",
+            "id": "auth:za-public:sard-de-hangen:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 508, Pta-125. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · De Hangen · Pta-125",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=508"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for parkington1971eh under Parkington (1971).",
+            "id": "auth:za-public:sard-de-hangen:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 236, parkington1971eh. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · parkington1971eh",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=236"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=508",
+        "title": "De Hangen Rock Shelter",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=508"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=236"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          30.15,
+          -22.867
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=623",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 623 行，核对 Dzata、Wits-1599、遗址类型和经纬度字段，按 huffman2007h 匹配文献表第 114 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Dzata as a settlement in South Africa. Its sample Wits-1599 links to the Huffman (2007) entry in the bibliography.",
+        "description_zh": "南非的扎塔聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Wits-1599。参考文献表中的对应条目为 Huffman（2007）。",
+        "details": "南非的扎塔聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Wits-1599。参考文献表中的对应条目为 Huffman（2007）。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-dzata",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Dzata, South Africa: settlement. Record Wits-1599, source key huffman2007h.",
+            "id": "auth:za-public:sard-dzata:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 623, Wits-1599. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Dzata · Wits-1599",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=623"
+          }
+        },
+        "id": "auth:za-public:sard-dzata",
+        "location_precision": null,
+        "names": [
+          "扎塔聚落遗址",
+          "Dzata"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          30.15,
+          -22.867
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Dzata, South Africa: settlement. Record Wits-1599, source key huffman2007h.",
+            "id": "auth:za-public:sard-dzata:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 623, Wits-1599. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Dzata · Wits-1599",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=623"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for huffman2007h under Huffman (2007).",
+            "id": "auth:za-public:sard-dzata:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 114, huffman2007h. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · huffman2007h",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=114"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=623",
+        "title": "Dzata Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=623"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=114"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          26.85,
+          -31.567
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=794",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 794 行，核对 Grassridge、UCI-209041、遗址类型和经纬度字段，按 ames2020csf 匹配文献表第 3 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Grassridge as a rock shelter in South Africa. The sample listed under UCI-209041 is charcoal.",
+        "description_zh": "南非的格拉斯里奇岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 UCI-209041。档案将测年材料记作木炭。",
+        "details": "南非的格拉斯里奇岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 UCI-209041。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-grassridge",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Grassridge, South Africa: rock shelter. Record UCI-209041, source key ames2020csf.",
+            "id": "auth:za-public:sard-grassridge:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 794, UCI-209041. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Grassridge · UCI-209041",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=794"
+          }
+        },
+        "id": "auth:za-public:sard-grassridge",
+        "location_precision": null,
+        "names": [
+          "格拉斯里奇岩棚遗址",
+          "Grassridge"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.85,
+          -31.567
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Grassridge, South Africa: rock shelter. Record UCI-209041, source key ames2020csf.",
+            "id": "auth:za-public:sard-grassridge:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 794, UCI-209041. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Grassridge · UCI-209041",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=794"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for ames2020csf under Ames (2020).",
+            "id": "auth:za-public:sard-grassridge:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 3, ames2020csf. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · ames2020csf",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=3"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=794",
+        "title": "Grassridge Rock Shelter",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=794"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=3"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          29.72,
+          -23.03
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=912",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 912 行，核对 Happy Rest、Pta-2414、遗址类型和经纬度字段，按 huffman2007h 匹配文献表第 114 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Happy Rest as a settlement in South Africa. The sample listed under Pta-2414 is charcoal.",
+        "description_zh": "南非的哈皮雷斯特聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-2414。档案将测年材料记作木炭。",
+        "details": "南非的哈皮雷斯特聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-2414。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-happy-rest",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Happy Rest, South Africa: settlement. Record Pta-2414, source key huffman2007h.",
+            "id": "auth:za-public:sard-happy-rest:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 912, Pta-2414. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Happy Rest · Pta-2414",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=912"
+          }
+        },
+        "id": "auth:za-public:sard-happy-rest",
+        "location_precision": null,
+        "names": [
+          "哈皮雷斯特聚落遗址",
+          "Happy Rest"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          29.72,
+          -23.03
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Happy Rest, South Africa: settlement. Record Pta-2414, source key huffman2007h.",
+            "id": "auth:za-public:sard-happy-rest:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 912, Pta-2414. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Happy Rest · Pta-2414",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=912"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for huffman2007h under Huffman (2007).",
+            "id": "auth:za-public:sard-happy-rest:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 114, huffman2007h. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · huffman2007h",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=114"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=912",
+        "title": "Happy Rest Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=912"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=114"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          27.25,
+          -25.75
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1205",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 1205 行，核对 Kruger Cave、KRU-1、遗址类型和经纬度字段，按 mason1988kop 匹配文献表第 176 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Kruger Cave as a rock shelter in South Africa. Its sample KRU-1 links to the Mason (1988) entry in the bibliography.",
+        "description_zh": "南非的克鲁格洞岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 KRU-1。参考文献表中的对应条目为 Mason（1988）。",
+        "details": "南非的克鲁格洞岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 KRU-1。参考文献表中的对应条目为 Mason（1988）。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-kruger-cave",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Kruger Cave, South Africa: rock shelter. Record KRU-1, source key mason1988kop.",
+            "id": "auth:za-public:sard-kruger-cave:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1205, KRU-1. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Kruger Cave · KRU-1",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1205"
+          }
+        },
+        "id": "auth:za-public:sard-kruger-cave",
+        "location_precision": null,
+        "names": [
+          "克鲁格洞岩棚遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.25,
+          -25.75
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kruger Cave, South Africa: rock shelter. Record KRU-1, source key mason1988kop.",
+            "id": "auth:za-public:sard-kruger-cave:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1205, KRU-1. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Kruger Cave · KRU-1",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1205"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for mason1988kop under Mason (1988).",
+            "id": "auth:za-public:sard-kruger-cave:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 176, mason1988kop. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · mason1988kop",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=176"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1205",
+        "title": "Kruger Cave",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1205"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=176"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          30.836,
+          -29.679
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1222",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 1222 行，核对 KwaGandaganda、Wits-1918、遗址类型和经纬度字段，按 whitelaw1994ksp 匹配文献表第 362 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies KwaGandaganda as a settlement in South Africa. The sample listed under Wits-1918 is charcoal.",
+        "description_zh": "南非的夸甘达甘达聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Wits-1918。档案将测年材料记作木炭。",
+        "details": "南非的夸甘达甘达聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Wits-1918。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-kwagandaganda",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KwaGandaganda, South Africa: settlement. Record Wits-1918, source key whitelaw1994ksp.",
+            "id": "auth:za-public:sard-kwagandaganda:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1222, Wits-1918. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · KwaGandaganda · Wits-1918",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1222"
+          }
+        },
+        "id": "auth:za-public:sard-kwagandaganda",
+        "location_precision": null,
+        "names": [
+          "夸甘达甘达聚落遗址",
+          "KwaGandaganda"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          30.836,
+          -29.679
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KwaGandaganda, South Africa: settlement. Record Wits-1918, source key whitelaw1994ksp.",
+            "id": "auth:za-public:sard-kwagandaganda:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1222, Wits-1918. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · KwaGandaganda · Wits-1918",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1222"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for whitelaw1994ksp under Whitelaw (1994).",
+            "id": "auth:za-public:sard-kwagandaganda:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 362, whitelaw1994ksp. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · whitelaw1994ksp",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=362"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1222",
+        "title": "KwaGandaganda Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1222"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=362"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          30.49,
+          -25.11
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1353",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 1353 行，核对 Lydenburg Heads、Pta-1634、遗址类型和经纬度字段，按 evers1982elh 匹配文献表第 79 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Lydenburg Heads as a settlement in South Africa. The sample listed under Pta-1634 is charcoal.",
+        "description_zh": "南非的莱登堡头像出土区聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-1634。档案将测年材料记作木炭。",
+        "details": "南非的莱登堡头像出土区聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-1634。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-lydenburg-heads",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Lydenburg Heads, South Africa: settlement. Record Pta-1634, source key evers1982elh.",
+            "id": "auth:za-public:sard-lydenburg-heads:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1353, Pta-1634. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Lydenburg Heads · Pta-1634",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1353"
+          }
+        },
+        "id": "auth:za-public:sard-lydenburg-heads",
+        "location_precision": null,
+        "names": [
+          "莱登堡头像出土区聚落遗址",
+          "Lydenburg Heads"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          30.49,
+          -25.11
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Lydenburg Heads, South Africa: settlement. Record Pta-1634, source key evers1982elh.",
+            "id": "auth:za-public:sard-lydenburg-heads:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1353, Pta-1634. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Lydenburg Heads · Pta-1634",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1353"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for evers1982elh under Evers (1982).",
+            "id": "auth:za-public:sard-lydenburg-heads:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 79, evers1982elh. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · evers1982elh",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=79"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1353",
+        "title": "Lydenburg Heads Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1353"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=79"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          29.617,
+          -22.733
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1359",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 1359 行，核对 Machemma Ruins、Pta-3248、遗址类型和经纬度字段，按 vogel2000rds 匹配文献表第 332 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Machemma Ruins as a settlement in South Africa. The sample listed under Pta-3248 is charcoal.",
+        "description_zh": "南非的马切马聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-3248。档案将测年材料记作木炭。",
+        "details": "南非的马切马聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-3248。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-machemma-ruins",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Machemma Ruins, South Africa: settlement. Record Pta-3248, source key vogel2000rds.",
+            "id": "auth:za-public:sard-machemma-ruins:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1359, Pta-3248. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Machemma Ruins · Pta-3248",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1359"
+          }
+        },
+        "id": "auth:za-public:sard-machemma-ruins",
+        "location_precision": null,
+        "names": [
+          "马切马聚落遗址",
+          "Machemma Ruins"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          29.617,
+          -22.733
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Machemma Ruins, South Africa: settlement. Record Pta-3248, source key vogel2000rds.",
+            "id": "auth:za-public:sard-machemma-ruins:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1359, Pta-3248. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Machemma Ruins · Pta-3248",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1359"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for vogel2000rds under Vogel (2000).",
+            "id": "auth:za-public:sard-machemma-ruins:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 332, vogel2000rds. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · vogel2000rds",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=332"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1359",
+        "title": "Machemma Ruins Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1359"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=332"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          25.283,
+          -33.317
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1528",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 1528 行，核对 Melkhoutboom、GaK-1538、遗址类型和经纬度字段，按 deacon1976whg 匹配文献表第 57 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Melkhoutboom as a rock shelter in South Africa. Its sample GaK-1538 links to the Deacon (1976) entry in the bibliography.",
+        "description_zh": "南非的梅尔克豪特布姆岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 GaK-1538。参考文献表中的对应条目为 Deacon（1976）。",
+        "details": "南非的梅尔克豪特布姆岩棚遗址见于非洲南部考古测年数据库（SARD），对应样本为 GaK-1538。参考文献表中的对应条目为 Deacon（1976）。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-melkhoutboom",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Melkhoutboom, South Africa: rock shelter. Record GaK-1538, source key deacon1976whg.",
+            "id": "auth:za-public:sard-melkhoutboom:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1528, GaK-1538. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Melkhoutboom · GaK-1538",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1528"
+          }
+        },
+        "id": "auth:za-public:sard-melkhoutboom",
+        "location_precision": null,
+        "names": [
+          "梅尔克豪特布姆岩棚遗址",
+          "Melkhoutboom"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.283,
+          -33.317
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Melkhoutboom, South Africa: rock shelter. Record GaK-1538, source key deacon1976whg.",
+            "id": "auth:za-public:sard-melkhoutboom:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1528, GaK-1538. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Melkhoutboom · GaK-1538",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1528"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for deacon1976whg under Deacon (1976).",
+            "id": "auth:za-public:sard-melkhoutboom:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 57, deacon1976whg. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · deacon1976whg",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=57"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1528",
+        "title": "Melkhoutboom Rock Shelter",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1528"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=57"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          28.004,
+          -26.168
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1536",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 1536 行，核对 Melville Koppies、Y-1338、遗址类型和经纬度字段，按 mason1964rds 匹配文献表第 172 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Melville Koppies as a settlement in South Africa. The sample listed under Y-1338 is charcoal.",
+        "description_zh": "南非的梅尔维尔丘陵聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Y-1338。档案将测年材料记作木炭。",
+        "details": "南非的梅尔维尔丘陵聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Y-1338。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-melville-koppies",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Melville Koppies, South Africa: settlement. Record Y-1338, source key mason1964rds.",
+            "id": "auth:za-public:sard-melville-koppies:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1536, Y-1338. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Melville Koppies · Y-1338",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1536"
+          }
+        },
+        "id": "auth:za-public:sard-melville-koppies",
+        "location_precision": null,
+        "names": [
+          "梅尔维尔丘陵聚落遗址",
+          "Melville Koppies"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.004,
+          -26.168
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Melville Koppies, South Africa: settlement. Record Y-1338, source key mason1964rds.",
+            "id": "auth:za-public:sard-melville-koppies:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1536, Y-1338. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Melville Koppies · Y-1338",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1536"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for mason1964rds under Mason (1964).",
+            "id": "auth:za-public:sard-melville-koppies:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 172, mason1964rds. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · mason1964rds",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=172"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1536",
+        "title": "Melville Koppies Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1536"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=172"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+        "point": [
+          29.809,
+          -29.073
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1633",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立读取 SARD 固定快照的 14C 原表第 1633 行，核对 Moor Park、Pta-849、遗址类型和经纬度字段，按 davies1974ewe 匹配文献表第 52 行，排查既有代表点及子点重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Emma Loftus et al. · Southern African Radiocarbon Database"
+        ],
+        "description": "The Southern African Radiocarbon Database identifies Moor Park as a settlement in South Africa. The sample listed under Pta-849 is charcoal.",
+        "description_zh": "南非的穆尔帕克聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-849。档案将测年材料记作木炭。",
+        "details": "南非的穆尔帕克聚落遗址见于非洲南部考古测年数据库（SARD），对应样本为 Pta-849。档案将测年材料记作木炭。",
+        "geography": {
+          "authority_id": "supplement:auth:za-public:sard-moor-park",
+          "countries": [
+            "ZA"
+          ],
+          "note": "采用 SARD 的公开代表点，按原表十进制度字段 DecdegE、DecdegS 对应经纬度。该位置不标示具体探方，测年样本不用于推定遗址存续年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Moor Park, South Africa: settlement. Record Pta-849, source key davies1974ewe.",
+            "id": "auth:za-public:sard-moor-park:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1633, Pta-849. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Moor Park · Pta-849",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1633"
+          }
+        },
+        "id": "auth:za-public:sard-moor-park",
+        "location_precision": null,
+        "names": [
+          "穆尔帕克聚落遗址",
+          "Moor Park"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          29.809,
+          -29.073
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Moor Park, South Africa: settlement. Record Pta-849, source key davies1974ewe.",
+            "id": "auth:za-public:sard-moor-park:source-1",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, 14C table row 1633, Pta-849. Original SHA-256 bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123.",
+            "title": "SARD · Moor Park · Pta-849",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1633"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bibliographic entry for davies1974ewe under Davies (1974).",
+            "id": "auth:za-public:sard-moor-park:source-2",
+            "license": null,
+            "publisher": "Emma Loftus et al. · Southern African Radiocarbon Database",
+            "revision": "SARD March 2021, commit 4e8e72118b704c3e97acbdba11c508527bb1c984, references table row 52, davies1974ewe. Original SHA-256 3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9.",
+            "title": "SARD reference table · davies1974ewe",
+            "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=52"
+          }
+        ],
+        "source_uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1633",
+        "title": "Moor Park Settlement",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sard-SARD_Mar2021_14C.csv",
+          "sha256": "bbd511ec732f15f0b552f5ac3d80c2ea731c8769f9908a7e37e90762a927e123",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_14C.csv#row=1633"
+        },
+        {
+          "filename": "sard-SARD_Mar2021_references.csv",
+          "sha256": "3d1509ebb4c3c22e0fc8eb6a415acae9aea4c04b791886b72218ab1c83a0a7f9",
+          "uri": "https://raw.githubusercontent.com/emmaloftus/Southern-African-Radiocarbon-Database/4e8e72118b704c3e97acbdba11c508527bb1c984/SARD_Mar2021_references.csv#row=52"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "南非与莫桑比克的聚落和岩棚考古记录"
+}

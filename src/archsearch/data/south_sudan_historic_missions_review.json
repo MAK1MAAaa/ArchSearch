@@ -1,0 +1,1034 @@
+{
+  "base_count": 11595,
+  "base_ids_sha256": "11afdab949debb7c03d5c528feea258a9fe315acdae883e48c07ef31fcf8f339",
+  "base_sites_sha256": "d9e0553e94235e2ecf6b7a359dd936e018e1773ed50ab603a5101aff3e0580eb",
+  "cohort_version": "south-sudan-historic-missions-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 371357（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+        "point": [
+          31.95975,
+          3.80658
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/371357/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "查阅教会史原件 PDF 第 110 页 Loa 的机构与辖区，独立核对 GeoNames Loa 的具名聚落及原始经纬度，仅定位历史聚落。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 371357（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Francesco Chemello · Comboni Missionaries",
+          "GeoNames"
+        ],
+        "description": "The mission at Loa appears in the regional register of the former Bahr el Gebel vicariate.",
+        "description_zh": "旧教区的历史名录记载了洛阿聚落的传教站。",
+        "details": "旧教区的历史名录记载了洛阿聚落的传教站。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:loa-mission",
+          "countries": [
+            "SS"
+          ],
+          "note": "采用 GeoNames 地名条目 371357（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Loa.",
+            "id": "auth:ss-public:loa-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 110. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Loa",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=110"
+          }
+        },
+        "id": "auth:ss-public:loa-mission",
+        "location_precision": null,
+        "names": [
+          "洛阿传教站历史聚落",
+          "Loa"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          31.95975,
+          3.80658
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Loa.",
+            "id": "auth:ss-public:loa-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 110. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Loa",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=110"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "P.PPL, SS. Named feature and published representative coordinates.",
+            "id": "auth:ss-public:loa-mission:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 371357, modified 2012-01-19. Original SHA-256 98a9eedf8ce0aec06600ddf39599ff2a5f62c24efb561d8cf02fff39e304ab9e.",
+            "title": "Loa · GeoNames 371357",
+            "uri": "https://sws.geonames.org/371357/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=110",
+        "title": "Loa Historic Mission Settlement",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-comboni.pdf",
+          "sha256": "900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c",
+          "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=110"
+        },
+        {
+          "filename": "ss-loa.rdf",
+          "sha256": "98a9eedf8ce0aec06600ddf39599ff2a5f62c24efb561d8cf02fff39e304ab9e",
+          "uri": "https://sws.geonames.org/371357/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GCatholic 所载位置码 6GXHGMC5+W6，按 Open Location Code 规范解码，取该公开网格的中心为代表点。",
+        "point": [
+          31.6580625,
+          9.5223125
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://gcatholic.org/churches/africa/5267",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对照地方教会报导与 GCatholic 的主教座堂名及所在城市，独立解码 6GXHGMC5+W6，核对网格中心坐标。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GCatholic 所载位置码 6GXHGMC5+W6，按 Open Location Code 规范解码，取该公开网格的中心为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Catholic Radio Network",
+          "GCatholic"
+        ],
+        "description": "Catholic Radio Network records events at St Joseph Cathedral in Malakal following the death of retired bishop Vincent Mojwok Nyiker.",
+        "description_zh": "当地天主教广播电台在有关荣休主教文森特·莫杰沃克·尼克尔身后的报道中，记录了马拉卡勒圣若瑟主教座堂。",
+        "details": "当地天主教广播电台在有关荣休主教文森特·莫杰沃克·尼克尔身后的报道中，记录了马拉卡勒圣若瑟主教座堂。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:malakal-st-joseph",
+          "countries": [
+            "SS"
+          ],
+          "note": "采用 GCatholic 所载位置码 6GXHGMC5+W6，按 Open Location Code 规范解码，取该公开网格的中心为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Catholic Radio Network records events at St Joseph Cathedral in Malakal following the death of retired bishop Vincent Mojwok Nyiker.",
+            "id": "auth:ss-public:malakal-st-joseph:source-1",
+            "license": null,
+            "publisher": "Catholic Radio Network",
+            "revision": "Published 2018-01-15. Original SHA-256 4208845c0911d76146baf57d3b381038ebea7ddf2b738fb2f7c7e8125ea873c9.",
+            "title": "Wau Diocesan Administrator returns home from Malakal",
+            "uri": "https://catholicradionetwork.org/2018/01/15/wau-diocesan-administrator-returns-home-from-malakal/"
+          }
+        },
+        "id": "auth:ss-public:malakal-st-joseph",
+        "location_precision": null,
+        "names": [
+          "马拉卡勒圣若瑟主教座堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          31.6580625,
+          9.5223125
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Catholic Radio Network records events at St Joseph Cathedral in Malakal following the death of retired bishop Vincent Mojwok Nyiker.",
+            "id": "auth:ss-public:malakal-st-joseph:source-1",
+            "license": null,
+            "publisher": "Catholic Radio Network",
+            "revision": "Published 2018-01-15. Original SHA-256 4208845c0911d76146baf57d3b381038ebea7ddf2b738fb2f7c7e8125ea873c9.",
+            "title": "Wau Diocesan Administrator returns home from Malakal",
+            "uri": "https://catholicradionetwork.org/2018/01/15/wau-diocesan-administrator-returns-home-from-malakal/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The church directory locates this cathedral in Malakal using Open Location Code 6GXHGMC5+W6.",
+            "id": "auth:ss-public:malakal-st-joseph:source-2",
+            "license": null,
+            "publisher": "GCatholic",
+            "revision": "GCatholic Church ID 5267, accessed on 2026-12-12. Original SHA-256 0cc02bd90a7693537f8a992916f9c8f42e40ac5a6ff60514c7630278844bb4d0.",
+            "title": "Saint Joseph Cathedral, Malakal · GCatholic 5267",
+            "uri": "https://gcatholic.org/churches/africa/5267"
+          }
+        ],
+        "source_uri": "https://catholicradionetwork.org/2018/01/15/wau-diocesan-administrator-returns-home-from-malakal/",
+        "title": "Saint Joseph Cathedral, Malakal",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-malakal.html",
+          "sha256": "4208845c0911d76146baf57d3b381038ebea7ddf2b738fb2f7c7e8125ea873c9",
+          "uri": "https://catholicradionetwork.org/2018/01/15/wau-diocesan-administrator-returns-home-from-malakal/"
+        },
+        {
+          "filename": "gcath-5267.html",
+          "sha256": "0cc02bd90a7693537f8a992916f9c8f42e40ac5a6ff60514c7630278844bb4d0",
+          "uri": "https://gcatholic.org/churches/africa/5267"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 370528（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+        "point": [
+          27.66667,
+          5.46667
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/370528/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "查阅教会史原件 PDF 第 111 页 Mupoi 的机构与辖区，独立核对 GeoNames Mapoi 的具名聚落及原始经纬度，仅定位历史聚落。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 370528（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Francesco Chemello · Comboni Missionaries",
+          "GeoNames"
+        ],
+        "description": "The mission history names Mupoi as the residence of the local apostolic prefecture.",
+        "description_zh": "南苏丹教会史料记载了马波伊作为当地教务辖区驻地的历史。",
+        "details": "南苏丹教会史料记载了马波伊作为当地教务辖区驻地的历史。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:mapoi-mission",
+          "countries": [
+            "SS"
+          ],
+          "note": "采用 GeoNames 地名条目 370528（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Mupoi.",
+            "id": "auth:ss-public:mapoi-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 111. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Mupoi",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=111"
+          }
+        },
+        "id": "auth:ss-public:mapoi-mission",
+        "location_precision": null,
+        "names": [
+          "马波伊旧教务驻地",
+          "Mapoi",
+          "Mupoi"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.66667,
+          5.46667
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Mupoi.",
+            "id": "auth:ss-public:mapoi-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 111. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Mupoi",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=111"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "P.PPL, SS. Named feature and published representative coordinates.",
+            "id": "auth:ss-public:mapoi-mission:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 370528, modified 2012-01-19. Original SHA-256 7fa1621f0fec3a3ec734a5029353f26cf909de0c583ce1e194d64e8fb445c7b5.",
+            "title": "Mapoi · GeoNames 370528",
+            "uri": "https://sws.geonames.org/370528/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=111",
+        "title": "Mapoi Historic Mission Residence Locality",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-comboni.pdf",
+          "sha256": "900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c",
+          "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=111"
+        },
+        {
+          "filename": "ss-mapoi.rdf",
+          "sha256": "7fa1621f0fec3a3ec734a5029353f26cf909de0c583ce1e194d64e8fb445c7b5",
+          "uri": "https://sws.geonames.org/370528/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 370263（S.MSSN）的代表位置。仅标示具名传教站地段，未据此推定建筑边界或保存状况。",
+        "point": [
+          27.70926,
+          7.65081
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/370263/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "查阅教会史原件 PDF 第 109 页 Mboro 的机构与辖区，独立核对 GeoNames Mboro 的具名聚落及原始经纬度，仅定位历史聚落。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 370263（S.MSSN）的代表位置。仅标示具名传教站地段，未据此推定建筑边界或保存状况。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Francesco Chemello · Comboni Missionaries",
+          "GeoNames"
+        ],
+        "description": "The historical directory of missions in Bahr el Ghazal records Mboro among its early stations.",
+        "description_zh": "加扎勒河地区的历史名录收录了姆博罗早期传教站。",
+        "details": "加扎勒河地区的历史名录收录了姆博罗早期传教站。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:mboro-mission",
+          "countries": [
+            "SS"
+          ],
+          "note": "采用 GeoNames 地名条目 370263（S.MSSN）的代表位置。仅标示具名传教站地段，未据此推定建筑边界或保存状况。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Mboro.",
+            "id": "auth:ss-public:mboro-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 109. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Mboro",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=109"
+          }
+        },
+        "id": "auth:ss-public:mboro-mission",
+        "location_precision": null,
+        "names": [
+          "姆博罗历史传教站",
+          "Mboro"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.70926,
+          7.65081
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Mboro.",
+            "id": "auth:ss-public:mboro-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 109. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Mboro",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=109"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "S.MSSN, SS. Named feature and published representative coordinates.",
+            "id": "auth:ss-public:mboro-mission:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 370263, modified 2011-11-06. Original SHA-256 30025a99c0e36b08e4c31dd16d256be70c28ccbc7ae156d03b137bc34fb31ae3.",
+            "title": "Mboro · GeoNames 370263",
+            "uri": "https://sws.geonames.org/370263/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=109",
+        "title": "Historic Mboro Mission",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-comboni.pdf",
+          "sha256": "900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c",
+          "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=109"
+        },
+        {
+          "filename": "ss-mboro.rdf",
+          "sha256": "30025a99c0e36b08e4c31dd16d256be70c28ccbc7ae156d03b137bc34fb31ae3",
+          "uri": "https://sws.geonames.org/370263/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 368812（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+        "point": [
+          32.16765,
+          4.49047
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/368812/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "查阅教会史原件 PDF 第 110 页 Okaru 的机构与辖区，独立核对 GeoNames Okaru 的具名聚落及原始经纬度，仅定位历史聚落。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 368812（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Francesco Chemello · Comboni Missionaries",
+          "GeoNames"
+        ],
+        "description": "Okaru was the location of a junior seminary used for the education of local clergy.",
+        "description_zh": "奥卡鲁设有一所培养本地教士的小修院，教会史资料保存着早期办学记录。",
+        "details": "奥卡鲁设有一所培养本地教士的小修院，教会史资料保存着早期办学记录。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:okaru-mission",
+          "countries": [
+            "SS"
+          ],
+          "note": "采用 GeoNames 地名条目 368812（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Okaru.",
+            "id": "auth:ss-public:okaru-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 110. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Okaru",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=110"
+          }
+        },
+        "id": "auth:ss-public:okaru-mission",
+        "location_precision": null,
+        "names": [
+          "奥卡鲁旧修院所在地",
+          "Okaru"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.16765,
+          4.49047
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Okaru.",
+            "id": "auth:ss-public:okaru-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 110. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Okaru",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=110"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Okaru.",
+            "id": "auth:ss-public:okaru-mission:source-2",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 2. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Okaru",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=2"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "P.PPL, SS. Named feature and published representative coordinates.",
+            "id": "auth:ss-public:okaru-mission:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 368812, modified 2013-12-13. Original SHA-256 1b8e9cdcd9b17d849134f41acaa6b2784fe49377c2deeef7ea6d5fe790ffe862.",
+            "title": "Okaru · GeoNames 368812",
+            "uri": "https://sws.geonames.org/368812/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=110",
+        "title": "Okaru Historic Seminary Locality",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-comboni.pdf",
+          "sha256": "900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c",
+          "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=110"
+        },
+        {
+          "filename": "ss-comboni.pdf",
+          "sha256": "900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c",
+          "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=2"
+        },
+        {
+          "filename": "ss-okaru.rdf",
+          "sha256": "1b8e9cdcd9b17d849134f41acaa6b2784fe49377c2deeef7ea6d5fe790ffe862",
+          "uri": "https://sws.geonames.org/368812/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 368249（P.PPL）的代表位置。仅标示具名传教站地段，未据此推定建筑边界或保存状况。",
+        "point": [
+          27.96181,
+          6.88005
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/368249/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "查阅教会史原件 PDF 第 109 页 Raffili 的机构与辖区，独立核对 GeoNames Raffili Mission 的具名聚落及原始经纬度，仅定位历史聚落。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 368249（P.PPL）的代表位置。仅标示具名传教站地段，未据此推定建筑边界或保存状况。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Francesco Chemello · Comboni Missionaries",
+          "GeoNames"
+        ],
+        "description": "The mission settlement at Raffili is associated with the founding of the Brothers of St Joseph institution in Bahr el Ghazal.",
+        "description_zh": "加扎勒河地区教会史资料记载了拉菲利传教站的圣若瑟修士机构。",
+        "details": "加扎勒河地区教会史资料记载了拉菲利传教站的圣若瑟修士机构。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:raffili-mission",
+          "countries": [
+            "SS"
+          ],
+          "note": "采用 GeoNames 地名条目 368249（P.PPL）的代表位置。仅标示具名传教站地段，未据此推定建筑边界或保存状况。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Raffili.",
+            "id": "auth:ss-public:raffili-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 109. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Raffili",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=109"
+          }
+        },
+        "id": "auth:ss-public:raffili-mission",
+        "location_precision": null,
+        "names": [
+          "拉菲利传教站聚落",
+          "Raffili Mission",
+          "Raffili"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.96181,
+          6.88005
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Raffili.",
+            "id": "auth:ss-public:raffili-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 109. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Raffili",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=109"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "P.PPL, SS. Named feature and published representative coordinates.",
+            "id": "auth:ss-public:raffili-mission:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 368249, modified 2011-10-02. Original SHA-256 9037e789c2b4c46690cbf0daed5541fb12b517bc1aa1f5872756ce34354d1c64.",
+            "title": "Raffili Mission · GeoNames 368249",
+            "uri": "https://sws.geonames.org/368249/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=109",
+        "title": "Raffili Mission Settlement",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-comboni.pdf",
+          "sha256": "900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c",
+          "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=109"
+        },
+        {
+          "filename": "ss-raffili.rdf",
+          "sha256": "9037e789c2b4c46690cbf0daed5541fb12b517bc1aa1f5872756ce34354d1c64",
+          "uri": "https://sws.geonames.org/368249/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 368205（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+        "point": [
+          31.59034,
+          4.74952
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/368205/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "查阅教会史原件 PDF 第 110 页 Rejaf 的机构与辖区，独立核对 GeoNames Rejaf 的具名聚落及原始经纬度，仅定位历史聚落。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 368205（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Francesco Chemello · Comboni Missionaries",
+          "GeoNames"
+        ],
+        "description": "The church history of southern Sudan records Rejaf as one of the early mission stations of Bahr el Gebel.",
+        "description_zh": "南苏丹教会史资料将雷贾夫列为白尼罗河上游地区的早期传教站之一。",
+        "details": "南苏丹教会史资料将雷贾夫列为白尼罗河上游地区的早期传教站之一。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:rejaf-mission",
+          "countries": [
+            "SS"
+          ],
+          "note": "采用 GeoNames 地名条目 368205（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Rejaf.",
+            "id": "auth:ss-public:rejaf-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 110. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Rejaf",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=110"
+          }
+        },
+        "id": "auth:ss-public:rejaf-mission",
+        "location_precision": null,
+        "names": [
+          "雷贾夫传教站历史聚落",
+          "Rejaf"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          31.59034,
+          4.74952
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Rejaf.",
+            "id": "auth:ss-public:rejaf-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 110. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Rejaf",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=110"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "P.PPL, SS. Named feature and published representative coordinates.",
+            "id": "auth:ss-public:rejaf-mission:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 368205, modified 2022-01-10. Original SHA-256 39eed13e220c3aafda65c8a70259544cea3e252d3e524a3468ca36168a65ca7e.",
+            "title": "Rejaf · GeoNames 368205",
+            "uri": "https://sws.geonames.org/368205/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=110",
+        "title": "Rejaf Historic Mission Settlement",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-comboni.pdf",
+          "sha256": "900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c",
+          "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=110"
+        },
+        {
+          "filename": "ss-rejaf.rdf",
+          "sha256": "39eed13e220c3aafda65c8a70259544cea3e252d3e524a3468ca36168a65ca7e",
+          "uri": "https://sws.geonames.org/368205/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 10342748（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+        "point": [
+          28.5895,
+          4.71082
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/10342748/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "查阅教会史原件 PDF 第 111 页 Rimenze 的机构与辖区，独立核对 GeoNames Rimenze 的具名聚落及原始经纬度，仅定位历史聚落。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 10342748（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Francesco Chemello · Comboni Missionaries",
+          "GeoNames"
+        ],
+        "description": "The Comboni history identifies Rimenze among the mission stations of the former Mupoi prefecture.",
+        "description_zh": "传教会史料记载了穆波伊旧教务辖区内里门泽聚落的传教站。",
+        "details": "传教会史料记载了穆波伊旧教务辖区内里门泽聚落的传教站。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:rimenze-mission",
+          "countries": [
+            "SS"
+          ],
+          "note": "采用 GeoNames 地名条目 10342748（P.PPL）的代表位置。按传教站所在聚落定位，不确定单体建筑的准确位置或保存状况。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Rimenze.",
+            "id": "auth:ss-public:rimenze-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 111. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Rimenze",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=111"
+          }
+        },
+        "id": "auth:ss-public:rimenze-mission",
+        "location_precision": null,
+        "names": [
+          "里门泽传教站历史聚落",
+          "Rimenze"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.5895,
+          4.71082
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account records the mission locality at Rimenze.",
+            "id": "auth:ss-public:rimenze-mission:source-1",
+            "license": null,
+            "publisher": "Francesco Chemello · Comboni Missionaries",
+            "revision": "Fondazione Nigrizia, Juba, PDF page 111. Original SHA-256 900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c.",
+            "title": "An Outline History · South Sudan Province · Rimenze",
+            "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=111"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "P.PPL, SS. Named feature and published representative coordinates.",
+            "id": "auth:ss-public:rimenze-mission:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 10342748, modified 2020-07-14. Original SHA-256 b114b1b467bae3de25725fbf9e3ef83c47c72b048056c31b0444000266dfd363.",
+            "title": "Rimenze · GeoNames 10342748",
+            "uri": "https://sws.geonames.org/10342748/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=111",
+        "title": "Rimenze Historic Mission Settlement",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-comboni.pdf",
+          "sha256": "900a254364c50694f21e86e16a3dc225534380965d7cea7d1c5a1261257f6d9c",
+          "uri": "https://www.comboni.org/app-data/files/allegati/1563.pdf#page=111"
+        },
+        {
+          "filename": "ss-rimenze.rdf",
+          "sha256": "b114b1b467bae3de25725fbf9e3ef83c47c72b048056c31b0444000266dfd363",
+          "uri": "https://sws.geonames.org/10342748/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GCatholic 所载位置码 6GPG3MRP+5W，按 Open Location Code 规范解码，取该公开网格的中心为代表点。",
+        "point": [
+          30.6873125,
+          4.0904375
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://gcatholic.org/churches/africa/5268",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对照地方教会报导与 GCatholic 的主教座堂名及所在城市，独立解码 6GPG3MRP+5W，核对网格中心坐标。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GCatholic 所载位置码 6GPG3MRP+5W，按 Open Location Code 规范解码，取该公开网格的中心为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Association of Member Episcopal Conferences in Eastern Africa",
+          "GCatholic"
+        ],
+        "description": "The diocese marked its thirtieth anniversary with a thanksgiving service at Christ the King Cathedral in Yei.",
+        "description_zh": "耶伊教区在基督君王主教座堂举行感恩礼，纪念教区成立三十周年。",
+        "details": "耶伊教区在基督君王主教座堂举行感恩礼，纪念教区成立三十周年。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:yei-christ-the-king",
+          "countries": [
+            "SS"
+          ],
+          "note": "采用 GCatholic 所载位置码 6GPG3MRP+5W，按 Open Location Code 规范解码，取该公开网格的中心为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The diocese marked its thirtieth anniversary with a thanksgiving service at Christ the King Cathedral in Yei.",
+            "id": "auth:ss-public:yei-christ-the-king:source-1",
+            "license": null,
+            "publisher": "Association of Member Episcopal Conferences in Eastern Africa",
+            "revision": "Published 2016-12-02. Original SHA-256 434a155a79833d6c9384023da0681c4f796dc377ab35cc5d908ad5ed2b17df4f.",
+            "title": "South Sudan · Catholic Diocese of Yei turns 30",
+            "uri": "https://communications.amecea.org/index.php/2016/12/02/south-sudan-catholic-diocese-of-yei-turns-30/"
+          }
+        },
+        "id": "auth:ss-public:yei-christ-the-king",
+        "location_precision": null,
+        "names": [
+          "耶伊基督君王主教座堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          30.6873125,
+          4.0904375
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The diocese marked its thirtieth anniversary with a thanksgiving service at Christ the King Cathedral in Yei.",
+            "id": "auth:ss-public:yei-christ-the-king:source-1",
+            "license": null,
+            "publisher": "Association of Member Episcopal Conferences in Eastern Africa",
+            "revision": "Published 2016-12-02. Original SHA-256 434a155a79833d6c9384023da0681c4f796dc377ab35cc5d908ad5ed2b17df4f.",
+            "title": "South Sudan · Catholic Diocese of Yei turns 30",
+            "uri": "https://communications.amecea.org/index.php/2016/12/02/south-sudan-catholic-diocese-of-yei-turns-30/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The church directory locates this cathedral in Yei using Open Location Code 6GPG3MRP+5W.",
+            "id": "auth:ss-public:yei-christ-the-king:source-2",
+            "license": null,
+            "publisher": "GCatholic",
+            "revision": "GCatholic Church ID 5268, accessed on 2026-12-12. Original SHA-256 d61d044a86016d21404606cc94867ba0fcd3afd5a71df8c1532d2e15c2fd3777.",
+            "title": "Christ the King Cathedral, Yei · GCatholic 5268",
+            "uri": "https://gcatholic.org/churches/africa/5268"
+          }
+        ],
+        "source_uri": "https://communications.amecea.org/index.php/2016/12/02/south-sudan-catholic-diocese-of-yei-turns-30/",
+        "title": "Christ the King Cathedral, Yei",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-yei-amecea.html",
+          "sha256": "434a155a79833d6c9384023da0681c4f796dc377ab35cc5d908ad5ed2b17df4f",
+          "uri": "https://communications.amecea.org/index.php/2016/12/02/south-sudan-catholic-diocese-of-yei-turns-30/"
+        },
+        {
+          "filename": "gcath-5268.html",
+          "sha256": "d61d044a86016d21404606cc94867ba0fcd3afd5a71df8c1532d2e15c2fd3777",
+          "uri": "https://gcatholic.org/churches/africa/5268"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "南苏丹历史传教站聚落与教堂"
+}

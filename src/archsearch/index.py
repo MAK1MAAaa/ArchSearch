@@ -6,11 +6,13 @@ import hashlib
 import json
 import os
 import re
+import sys
 import threading
-from collections.abc import Sequence
+from collections.abc import Callable, Sequence
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import Any, NamedTuple
+from zipfile import BadZipFile
 
 import numpy as np
 from filelock import FileLock
@@ -21,6 +23,7 @@ from archsearch.corpus import build_document
 from archsearch.domain import Site
 
 DIMENSIONS = 384
+_BATCH_SIZE = 32
 QUERY_PREFIX = "query: "
 PASSAGE_PREFIX = "passage: "
 REQUIRED_MODEL_FILES = (
@@ -35,15 +38,21 @@ REQUIRED_MODEL_FILES = (
     "1_Pooling/config.json",
 )
 MODEL_MARKER = "archsearch-model.json"
-_RESOURCE_ERRORS = (OSError, ValueError, KeyError, TypeError, IndexError, EOFError)
+_RESOURCE_ERRORS = (OSError, ValueError, KeyError, TypeError, IndexError, EOFError, BadZipFile)
 _RESOURCES_CHANGING = "本地模型或索引正在更新，请稍后重试。"
 _ENCODER_FAILURE = "本地模型加载或编码失败，请重新运行 prepare 修复模型和索引。"
 type _FileSignature = tuple[str, int, int, int] | tuple[str]
+type _Documents = list[tuple[str, str]]
 
 
 class _ResourceSignature(NamedTuple):
     model_and_manifest: tuple[_FileSignature, ...]
     vectors: _FileSignature
+
+
+class _CachedIndex(NamedTuple):
+    manifest: dict[str, Any]
+    vectors: NDArray[np.float32]
 
 
 class IndexUnavailable(RuntimeError):
@@ -70,8 +79,25 @@ def _file_signature(path: Path) -> _FileSignature:
         return (str(path),)
 
 
+def _model_and_manifest_signature(home: Path) -> tuple[_FileSignature, ...]:
+    paths = [
+        *(home / "model" / filename for filename in REQUIRED_MODEL_FILES),
+        home / "model" / MODEL_MARKER,
+        home / "index" / "manifest.json",
+    ]
+    return tuple(_file_signature(path) for path in paths)
+
+
+def _snapshot(sites: list[Site]) -> _Documents:
+    """Keep prefix verification, encoding and publication on the same input."""
+    return [(site.id, build_document(site)) for site in sites]
+
+
 def document_contract(sites: list[Site]) -> dict[str, Any]:
-    documents = [build_document(site) for site in sites]
+    return _contract(_snapshot(sites))
+
+
+def _contract(documents: _Documents) -> dict[str, Any]:
     return {
         "schema_version": 1,
         "model_id": MODEL_ID,
@@ -81,9 +107,9 @@ def document_contract(sites: list[Site]) -> dict[str, Any]:
         "query_prefix": QUERY_PREFIX,
         "passage_prefix": PASSAGE_PREFIX,
         "normalized": True,
-        "site_ids": [site.id for site in sites],
+        "site_ids": [site_id for site_id, _ in documents],
         "documents_sha256": hashlib.sha256(
-            json.dumps(documents, ensure_ascii=False).encode("utf-8")
+            json.dumps([text for _, text in documents], ensure_ascii=False).encode("utf-8")
         ).hexdigest(),
     }
 
@@ -121,6 +147,57 @@ def _validate_vectors(vectors: NDArray[Any], rows: int) -> NDArray[np.float32]:
     return np.asarray(vectors, dtype=np.float32)
 
 
+def _read_index(index_dir: Path) -> tuple[dict[str, Any], Path]:
+    meta = json.loads((index_dir / "manifest.json").read_text("utf-8"))
+    if not isinstance(meta, dict):
+        raise IndexUnavailable("索引清单格式无效。")
+    if "embeddings_file" not in meta:
+        return meta, index_dir / "embeddings.npy"
+    digest = meta.get("embeddings_sha256")
+    if (not isinstance(digest, str) or re.fullmatch(r"[0-9a-f]{64}", digest) is None
+            or meta["embeddings_file"] != _embeddings_filename(digest)):
+        raise IndexUnavailable("向量文件名与索引清单校验值不匹配。")
+    return meta, index_dir / _embeddings_filename(digest)
+
+
+def _load_vectors(
+    documents: _Documents, meta: dict[str, Any], path: Path, model_manifest_hash: str,
+) -> NDArray[np.float32]:
+    for key, value in _contract(documents).items():
+        if meta.get(key) != value:
+            raise IndexUnavailable("索引与语料、模型或文本构造版本不匹配。")
+    if model_manifest_hash != meta["model_manifest_sha256"]:
+        raise IndexUnavailable("索引与本地模型文件清单不匹配。")
+    if sha256(path) != meta["embeddings_sha256"]:
+        raise IndexUnavailable("向量文件校验失败。")
+    loaded = np.load(path, allow_pickle=False)
+    if not isinstance(loaded, np.ndarray):
+        if hasattr(loaded, "close"):
+            loaded.close()
+        raise IndexUnavailable("向量文件必须是 NumPy 数组。")
+    vectors = _validate_vectors(loaded, len(documents))
+    vectors.setflags(write=False)
+    return vectors
+
+
+def _verified_prefix(
+    documents: _Documents, index_dir: Path, model_manifest_hash: str,
+) -> _CachedIndex | None:
+    """The v1 manifest proves an ordered prefix only, not arbitrary individual rows."""
+    try:
+        meta, path = _read_index(index_dir)
+        ids = meta["site_ids"]
+        if not isinstance(ids, list) or not 0 < len(ids) <= len(documents):
+            return None
+        signature = _file_signature(path)
+        vectors = _load_vectors(documents[:len(ids)], meta, path, model_manifest_hash)
+    except (*_RESOURCE_ERRORS, IndexUnavailable):
+        return None
+    if signature != _file_signature(path):
+        raise IndexUnavailable(_RESOURCES_CHANGING)
+    return _CachedIndex(meta, vectors)
+
+
 class LocalEncoder:
     """One CPU encoder whose inference calls are serialized across request threads."""
 
@@ -136,38 +213,46 @@ class LocalEncoder:
 
     def encode(self, texts: list[str]) -> NDArray[np.float32]:
         with self.lock:
+            interactive = sys.stderr is not None and sys.stderr.isatty()
             vectors = np.asarray(
                 self.model.encode(
                     texts,
-                    batch_size=32,
+                    batch_size=_BATCH_SIZE,
                     normalize_embeddings=True,
                     convert_to_numpy=True,
-                    show_progress_bar=False,
+                    show_progress_bar=interactive and len(texts) > _BATCH_SIZE,
                 ),
                 dtype=np.float32,
             )
         return _validate_vectors(vectors, len(texts))
 
 
-def prepare_index(sites: list[Site], home: Path = DEFAULT_HOME) -> dict[str, Any]:
-    """Download a fixed snapshot explicitly, then publish its validated local index."""
+def prepare_index(
+    sites: list[Site], home: Path = DEFAULT_HOME, *, force: bool = False,
+    progress: Callable[[int, int], None] | None = None,
+) -> dict[str, Any]:
+    """Report reused and total passage counts once, then encode any remaining passages."""
     home = Path(home)
     home.mkdir(parents=True, exist_ok=True)
     with FileLock(home / ".prepare-index.lock"):
-        return _prepare_index(sites, home)
+        return _prepare_index(sites, home, force=force, progress=progress)
 
 
-def _prepare_index(sites: list[Site], home: Path) -> dict[str, Any]:
+def _prepare_index(
+    sites: list[Site], home: Path, *, force: bool, progress: Callable[[int, int], None] | None,
+) -> dict[str, Any]:
     model_dir = home / "model"
     index_dir = home / "index"
     model_dir.mkdir(parents=True, exist_ok=True)
     index_dir.mkdir(parents=True, exist_ok=True)
     marker = model_dir / MODEL_MARKER
+    initial = _model_and_manifest_signature(home)
     try:
         _validate_model(model_dir)
     except (*_RESOURCE_ERRORS, IndexUnavailable):
         from huggingface_hub import snapshot_download
 
+        force = True
         os.environ.setdefault("HF_HUB_DISABLE_XET", "1")
         snapshot_download(
             repo_id=MODEL_ID,
@@ -190,10 +275,20 @@ def _prepare_index(sites: list[Site], home: Path) -> dict[str, Any]:
             marker_temp.write_text(json.dumps(model_meta, sort_keys=True), "utf-8")
             marker_temp.replace(marker)
     model_manifest_hash = sha256(marker)
+    documents = _snapshot(sites)
+    cached = None if force else _verified_prefix(documents, index_dir, model_manifest_hash)
+    if cached is not None and initial != _model_and_manifest_signature(home):
+        raise IndexUnavailable(_RESOURCES_CHANGING)
+    offset = len(cached.vectors) if cached is not None else 0
+    if progress is not None:
+        progress(offset, len(documents))
+    if cached is not None and offset == len(documents):
+        return cached.manifest
     encoder = LocalEncoder(model_dir)
-    vectors = _validate_vectors(
-        encoder.encode([PASSAGE_PREFIX + build_document(site) for site in sites]), len(sites)
-    )
+    passages = [PASSAGE_PREFIX + text for _, text in documents[offset:]]
+    vectors = _validate_vectors(encoder.encode(passages), len(passages))
+    if cached is not None:
+        vectors = np.concatenate((cached.vectors, vectors), axis=0)
     _validate_model(model_dir)
     if sha256(marker) != model_manifest_hash:
         raise IndexUnavailable(_RESOURCES_CHANGING)
@@ -204,7 +299,7 @@ def _prepare_index(sites: list[Site], home: Path) -> dict[str, Any]:
         np.save(next_vectors, vectors, allow_pickle=False)
         embeddings_hash = sha256(next_vectors)
         filename = _embeddings_filename(embeddings_hash)
-        manifest = document_contract(sites) | {
+        manifest = _contract(documents) | {
             "embeddings_sha256": embeddings_hash,
             "embeddings_file": filename,
             "model_manifest_sha256": model_manifest_hash,
@@ -232,13 +327,8 @@ class SemanticIndex:
         self._refresh()
 
     def _resource_signature(self, vectors_path: Path | None = None) -> _ResourceSignature:
-        paths = [
-            *(self.home / "model" / filename for filename in REQUIRED_MODEL_FILES),
-            self.home / "model" / MODEL_MARKER,
-            self.home / "index" / "manifest.json",
-        ]
         return _ResourceSignature(
-            tuple(_file_signature(path) for path in paths),
+            _model_and_manifest_signature(self.home),
             _file_signature(vectors_path or self._vectors_path),
         )
 
@@ -253,14 +343,14 @@ class SemanticIndex:
         self.vectors = None
         self.reason = None
         try:
-            index_dir = self.home / "index"
-            meta = json.loads((index_dir / "manifest.json").read_text("utf-8"))
-            if not isinstance(meta, dict):
-                raise IndexUnavailable("索引清单格式无效。")
-            vectors_path = index_dir / self._read_embeddings_filename(meta)
+            meta, vectors_path = _read_index(self.home / "index")
             signature = self._resource_signature(vectors_path)
             if signature.model_and_manifest == initial.model_and_manifest:
-                self.vectors = self._validate(meta, vectors_path)
+                model_dir = self.home / "model"
+                _validate_model(model_dir)
+                self.vectors = _load_vectors(
+                    _snapshot(self.sites), meta, vectors_path, sha256(model_dir / MODEL_MARKER)
+                )
         except (*_RESOURCE_ERRORS, IndexUnavailable) as error:
             self.reason = f"{error} 请运行 uv run archsearch prepare 修复本地模型和索引。"
         self._vectors_path = vectors_path
@@ -270,36 +360,6 @@ class SemanticIndex:
             self.vectors = None
             self.reason = _RESOURCES_CHANGING
             self._signature = None
-
-    @staticmethod
-    def _read_embeddings_filename(meta: dict[str, Any]) -> str:
-        if "embeddings_file" not in meta:
-            return "embeddings.npy"
-        name = meta["embeddings_file"]
-        digest = meta.get("embeddings_sha256")
-        if (not isinstance(digest, str) or re.fullmatch(r"[0-9a-f]{64}", digest) is None
-                or name != _embeddings_filename(digest)):
-            raise IndexUnavailable("向量文件名与索引清单校验值不匹配。")
-        return _embeddings_filename(digest)
-
-    def _validate(self, meta: dict[str, Any], path: Path) -> NDArray[np.float32]:
-        model_dir = self.home / "model"
-        _validate_model(model_dir)
-        for key, value in document_contract(self.sites).items():
-            if meta.get(key) != value:
-                raise IndexUnavailable("索引与语料、模型或文本构造版本不匹配。")
-        if sha256(model_dir / MODEL_MARKER) != meta["model_manifest_sha256"]:
-            raise IndexUnavailable("索引与本地模型文件清单不匹配。")
-        if sha256(path) != meta["embeddings_sha256"]:
-            raise IndexUnavailable("向量文件校验失败。")
-        loaded = np.load(path, allow_pickle=False)
-        if not isinstance(loaded, np.ndarray):
-            if hasattr(loaded, "close"):
-                loaded.close()
-            raise IndexUnavailable("向量文件必须是 NumPy 数组。")
-        vectors = _validate_vectors(loaded, len(self.sites))
-        vectors.setflags(write=False)
-        return vectors
 
     def status(self) -> tuple[bool, str | None]:
         """Read verified resource readiness without waiting for inference."""

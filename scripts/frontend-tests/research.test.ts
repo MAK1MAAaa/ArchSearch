@@ -129,6 +129,7 @@ interface ResearchHelpers {
   parseBrowse(url: URL): { state: BrowseState; error: string | null };
   parseComparison(url: URL): { state: ComparisonState; error: string | null };
   descriptionLabel(site: { id: string; source_kind: string; source_refs?: { id: string }[] }, language: 'en' | 'zh'): string;
+  searchPhrases(query: string): string[];
   createExampleIntent(): { invalidate(): void; run(prepare: () => Promise<void>, ready: () => boolean, submit: () => void, error: (value: unknown) => void): Promise<void> };
   buildLink(base: URL, request: SearchSpec | null, view?: HistoryView | null, selection?: { site: string | null; phase: string | null }, browse?: BrowseState | null, comparison?: ComparisonState | null): string;
   createExport<T>(request: SearchSpec, response: SearchResponse<T>, exportedAt: string, view?: HistoryView | null, selection?: { site: string | null; phase: string | null }, selectedSite?: unknown, browse?: BrowseState | null, spatial?: ExportResult<T>['spatial'], registeredAreas?: RegisteredAreaSnapshot | null, currentCorpusVersion?: string | null, currentRegisteredAreasVersion?: string | null, comparison?: ComparisonSnapshot | null): ExportResult<T>;
@@ -1396,6 +1397,27 @@ test('editorial supplement summaries are not labelled as official original text'
   assert.equal(helpers.descriptionLabel(generic, 'en'), '英文描述（出处见来源）');
   assert.equal(helpers.descriptionLabel({ id: 'wd:Q100', source_kind: 'supplement', source_refs: [{ id: 'translation:wikidata:Q100' }] }, 'zh'), '中文译文（据 Wikidata 英文）');
   assert.match(helpers.descriptionLabel({ id: 'auth:sg-nhb:original', source_kind: 'supplement' }, 'en'), /NHB/u);
+});
+
+test('search animation preserves names and only echoes the current question', () => {
+  assert.deepEqual([...helpers.searchPhrases('请帮我寻找古代丝绸之路上的佛教石窟遗址？')], [
+    '古代丝绸之路上的佛教石窟遗址', '古代丝绸之路', '佛教石窟遗址',
+  ]);
+  assert.deepEqual([...helpers.searchPhrases('寻找 Monte Verde 的考古遗址')], [
+    'Monte Verde 的考古遗址', 'Monte Verde', '考古遗址',
+  ]);
+  assert.deepEqual([...helpers.searchPhrases('   ')], []);
+  assert.deepEqual([...helpers.searchPhrases('秦')], ['秦']);
+  assert.deepEqual([...helpers.searchPhrases('  Rome  ')], ['Rome']);
+});
+
+test('animation phrases are deduplicated, bounded and never used to expand a query', () => {
+  for (const text of ['寻找罗马浴场', '古都、古都、石窟、寺院、港口、寺庙、聚落', 'A'.repeat(500)]) {
+    const words = helpers.searchPhrases(text);
+    assert.ok(words.length > 0 && words.length <= 5);
+    assert.equal(words.length, new Set(words).size);
+    assert.ok(words.every(word => word.length > 0 && text.includes(word)));
+  }
 });
 
 test('a late global example cannot overwrite a newer typed query or region intent', async () => {

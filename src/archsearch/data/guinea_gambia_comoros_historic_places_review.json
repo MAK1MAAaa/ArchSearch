@@ -1,0 +1,1722 @@
+{
+  "base_count": 12688,
+  "base_ids_sha256": "ca1e6ef8c3d661fa626a9ef79f9da5a21ccad61aca6f59cb7e5958f586935298",
+  "base_sites_sha256": "0f026f36ebc9c5db945f54ca0edf936eaa306f2895ec5d5d784d6b7b1dca9707",
+  "cohort_version": "guinea-gambia-comoros-historic-places-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 1494698207（版本 2）的内部代表点。使用校园轮廓，不将学校创办日期视为现存校舍的建造日期。",
+        "point": [
+          -14.7675819,
+          13.5418886
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1494698207/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核校友报道的乔治敦学校，区分岛内其他历史地物。核实 OSM way 1494698207 v2 具名地物、闭合轮廓及复算面内点，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 1494698207（版本 2）的内部代表点。使用校园轮廓，不将学校创办日期视为现存校舍的建造日期。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "The Point, The Gambia",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A school reunion account dates the founding of Armitage School in Georgetown, now Janjanbureh, to January 1927.",
+        "description_zh": "据校友活动报道，阿米蒂奇学校于1927年1月在乔治敦创建，该城今称詹詹布雷。",
+        "details": "据校友活动报道，阿米蒂奇学校于1927年1月在乔治敦创建，该城今称詹詹布雷。",
+        "geography": {
+          "authority_id": "supplement:auth:gm-public:armitage-school",
+          "countries": [
+            "GM"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 1494698207（版本 2）的内部代表点。使用校园轮廓，不将学校创办日期视为现存校舍的建造日期。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The report traces Armitage School to January 1927 in Georgetown.",
+            "id": "auth:gm-public:armitage-school:source-1",
+            "license": null,
+            "publisher": "The Point, The Gambia",
+            "revision": "Public record accessed on 2026-12-12. Original SHA-256 c99eb0fe52aeb4152da1c8dfc0eb5bedfff9c0e1e0e4a48f7ca9f477d0d3df27.",
+            "title": "ARMEXSA organizes forum to remember Armitage memories",
+            "uri": "https://thepoint.gm/africa/gambia/article/armexsa-organizes-forum-to-remember-armitage-memories"
+          }
+        },
+        "id": "auth:gm-public:armitage-school",
+        "location_precision": null,
+        "names": [
+          "詹詹布雷阿米蒂奇学校",
+          "Armitage Upper Basic School"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -14.7675819,
+          13.5418886
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The report traces Armitage School to January 1927 in Georgetown.",
+            "id": "auth:gm-public:armitage-school:source-1",
+            "license": null,
+            "publisher": "The Point, The Gambia",
+            "revision": "Public record accessed on 2026-12-12. Original SHA-256 c99eb0fe52aeb4152da1c8dfc0eb5bedfff9c0e1e0e4a48f7ca9f477d0d3df27.",
+            "title": "ARMEXSA organizes forum to remember Armitage memories",
+            "uri": "https://thepoint.gm/africa/gambia/article/armexsa-organizes-forum-to-remember-armitage-memories"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Armitage Upper Basic School.",
+            "id": "auth:gm-public:armitage-school:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1494698207 v2, 2026-07-21. Original SHA-256 da911547f3bba983ad28b957b298a5ab3ad57e312619f5bf644614836679f204.",
+            "title": "Armitage Upper Basic School · OpenStreetMap way 1494698207 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1494698207/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:gm-public:armitage-school:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 1494698207 v2. Original SHA-256 fb780b300d66dcbc27761a44b61847b9f88284fb48ea2059a2ba85bdb8b19703.",
+            "title": "Armitage Upper Basic School · OpenStreetMap way 1494698207 v2 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1494698207/full.json"
+          }
+        ],
+        "source_uri": "https://thepoint.gm/africa/gambia/article/armexsa-organizes-forum-to-remember-armitage-memories",
+        "title": "Armitage School, Janjanbureh",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gm-arma.html",
+          "sha256": "c99eb0fe52aeb4152da1c8dfc0eb5bedfff9c0e1e0e4a48f7ca9f477d0d3df27",
+          "uri": "https://thepoint.gm/africa/gambia/article/armexsa-organizes-forum-to-remember-armitage-memories"
+        },
+        {
+          "filename": "gm-arma-v2.json",
+          "sha256": "da911547f3bba983ad28b957b298a5ab3ad57e312619f5bf644614836679f204",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1494698207/2.json"
+        },
+        {
+          "filename": "gm-arma-full.json",
+          "sha256": "fb780b300d66dcbc27761a44b61847b9f88284fb48ea2059a2ba85bdb8b19703",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1494698207/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 243107254（版本 3）的内部代表点。所述时间为机构启用时间，不用于推定现存建筑年代。",
+        "point": [
+          -14.6660335,
+          13.4449083
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/243107254/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核院方陈述的1938年启用及地区转诊服务。核实 OSM way 243107254 v3 具名地物、闭合轮廓及复算面内点，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 243107254（版本 3）的内部代表点。所述时间为机构启用时间，不用于推定现存建筑年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "The Point, The Gambia",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "An institutional account reports that Bansang Hospital opened in April 1938 and subsequently served as a regional referral centre.",
+        "description_zh": "据医院沿革介绍，班桑医院于1938年4月启用，后来承担地区转诊工作。",
+        "details": "据医院沿革介绍，班桑医院于1938年4月启用，后来承担地区转诊工作。",
+        "geography": {
+          "authority_id": "supplement:auth:gm-public:bansang-hospital",
+          "countries": [
+            "GM"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 243107254（版本 3）的内部代表点。所述时间为机构启用时间，不用于推定现存建筑年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The report dates the hospital’s opening to 11 April 1938.",
+            "id": "auth:gm-public:bansang-hospital:source-1",
+            "license": null,
+            "publisher": "The Point, The Gambia",
+            "revision": "Public record accessed on 2026-12-12. Original SHA-256 aa51cba20cbcefda451346cb623bf56cad854d3913740bca0e3070effc43fd5f.",
+            "title": "Bansang Hospital holds 2nd annual awards and statistics review",
+            "uri": "https://thepoint.gm/africa/gambia/article/bansang-hospital-holds-2nd-annual-awards-and-statistics-review"
+          }
+        },
+        "id": "auth:gm-public:bansang-hospital",
+        "location_precision": null,
+        "names": [
+          "班桑历史医院",
+          "Bansang Hospital"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -14.6660335,
+          13.4449083
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The report dates the hospital’s opening to 11 April 1938.",
+            "id": "auth:gm-public:bansang-hospital:source-1",
+            "license": null,
+            "publisher": "The Point, The Gambia",
+            "revision": "Public record accessed on 2026-12-12. Original SHA-256 aa51cba20cbcefda451346cb623bf56cad854d3913740bca0e3070effc43fd5f.",
+            "title": "Bansang Hospital holds 2nd annual awards and statistics review",
+            "uri": "https://thepoint.gm/africa/gambia/article/bansang-hospital-holds-2nd-annual-awards-and-statistics-review"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Bansang Hospital.",
+            "id": "auth:gm-public:bansang-hospital:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 243107254 v3, 2021-12-09. Original SHA-256 2bf75787d2f471d3c3c3d727c59906ac92f979089a75f681625874e85b58a8f5.",
+            "title": "Bansang Hospital · OpenStreetMap way 243107254 v3",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/243107254/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:gm-public:bansang-hospital:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 243107254 v3. Original SHA-256 7046856913a15d6e95fb07263cd8a03e38280827728623b934370e15d293af73.",
+            "title": "Bansang Hospital · OpenStreetMap way 243107254 v3 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/243107254/full.json"
+          }
+        ],
+        "source_uri": "https://thepoint.gm/africa/gambia/article/bansang-hospital-holds-2nd-annual-awards-and-statistics-review",
+        "title": "Historic Bansang Hospital",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gm-hosp.html",
+          "sha256": "aa51cba20cbcefda451346cb623bf56cad854d3913740bca0e3070effc43fd5f",
+          "uri": "https://thepoint.gm/africa/gambia/article/bansang-hospital-holds-2nd-annual-awards-and-statistics-review"
+        },
+        {
+          "filename": "gm-hosp-v3.json",
+          "sha256": "2bf75787d2f471d3c3c3d727c59906ac92f979089a75f681625874e85b58a8f5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/243107254/3.json"
+        },
+        {
+          "filename": "gm-hosp-full.json",
+          "sha256": "7046856913a15d6e95fb07263cd8a03e38280827728623b934370e15d293af73",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/243107254/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 2413419（P.PPL）的代表位置。使用孔博南部同名城镇的代表位置。",
+        "point": [
+          -16.73389,
+          13.20194
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/2413419/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核历史词典第153页孔博南部地域与19世纪宗教史。复算 GeoNames 2413419（P.PPL）Gunjur 的公开代表点，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 2413419（P.PPL）的代表位置。使用孔博南部同名城镇的代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Arnold Hughes and David Perfect, Scarecrow Press",
+          "GeoNames"
+        ],
+        "description": "The dictionary describes Gunjur in southern Kombo as a major centre for the Marabouts from the 1850s.",
+        "description_zh": "《冈比亚历史词典》记载，自19世纪50年代起，孔博南部的贡朱尔是当地穆斯林宗教领袖的重要据点。",
+        "details": "《冈比亚历史词典》记载，自19世纪50年代起，孔博南部的贡朱尔是当地穆斯林宗教领袖的重要据点。",
+        "geography": {
+          "authority_id": "supplement:auth:gm-public:gunjur-kombo",
+          "countries": [
+            "GM"
+          ],
+          "note": "采用 GeoNames 地名条目 2413419（P.PPL）的代表位置。使用孔博南部同名城镇的代表位置。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Gunjur in southern Kombo was a Marabout stronghold in the nineteenth century.",
+            "id": "auth:gm-public:gunjur-kombo:source-1",
+            "license": null,
+            "publisher": "Arnold Hughes and David Perfect, Scarecrow Press",
+            "revision": "Fourth edition, 2008. Entry Gunjur, PDF page 153. Original SHA-256 e0a1177f9db0c1aa13586e579fd807ffd3fce0b4354d6d920b81a29f3e9918ed.",
+            "title": "Historical Dictionary of The Gambia · Gunjur",
+            "uri": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf#page=153"
+          }
+        },
+        "id": "auth:gm-public:gunjur-kombo",
+        "location_precision": null,
+        "names": [
+          "孔博贡朱尔历史城镇",
+          "Gunjur"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -16.73389,
+          13.20194
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Gunjur in southern Kombo was a Marabout stronghold in the nineteenth century.",
+            "id": "auth:gm-public:gunjur-kombo:source-1",
+            "license": null,
+            "publisher": "Arnold Hughes and David Perfect, Scarecrow Press",
+            "revision": "Fourth edition, 2008. Entry Gunjur, PDF page 153. Original SHA-256 e0a1177f9db0c1aa13586e579fd807ffd3fce0b4354d6d920b81a29f3e9918ed.",
+            "title": "Historical Dictionary of The Gambia · Gunjur",
+            "uri": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf#page=153"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "P.PPL, GM. Named feature and published representative coordinates.",
+            "id": "auth:gm-public:gunjur-kombo:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 2413419, modified 2023-12-01. Original SHA-256 46a7c1859c22d0b51c86e50ddf4ddc535c9541b8411fe1130aa03389a757ef1b.",
+            "title": "Gunjur · GeoNames 2413419",
+            "uri": "https://sws.geonames.org/2413419/about.rdf"
+          }
+        ],
+        "source_uri": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf#page=153",
+        "title": "Historic Town of Gunjur, Kombo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gm-hist2.pdf",
+          "sha256": "e0a1177f9db0c1aa13586e579fd807ffd3fce0b4354d6d920b81a29f3e9918ed",
+          "uri": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf#page=153"
+        },
+        {
+          "filename": "gm-gunjur.rdf",
+          "sha256": "46a7c1859c22d0b51c86e50ddf4ddc535c9541b8411fe1130aa03389a757ef1b",
+          "uri": "https://sws.geonames.org/2413419/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 3181881789（版本 1）的代表位置。按城镇定位，不定位具体码头。",
+        "point": [
+          -15.333881,
+          13.7021775
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/3181881789/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核历史词典第189页河岸贸易与花生出口。核实 OSM node 3181881789 v1 具名地物、节点坐标，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 3181881789（版本 1）的代表位置。按城镇定位，不定位具体码头。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Arnold Hughes and David Perfect, Scarecrow Press",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Kaur developed from a trading post on the middle Gambia River into a port for exporting groundnuts.",
+        "description_zh": "考尔起初是冈比亚河中游的一处贸易站，后来发展成为花生出口港。",
+        "details": "考尔起初是冈比亚河中游的一处贸易站，后来发展成为花生出口港。",
+        "geography": {
+          "authority_id": "supplement:auth:gm-public:kaur-trading-settlement",
+          "countries": [
+            "GM"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 3181881789（版本 1）的代表位置。按城镇定位，不定位具体码头。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The entry describes a trading post and later groundnut export port on the middle Gambia River.",
+            "id": "auth:gm-public:kaur-trading-settlement:source-1",
+            "license": null,
+            "publisher": "Arnold Hughes and David Perfect, Scarecrow Press",
+            "revision": "Fourth edition, 2008. Entry Kaur, PDF page 189. Original SHA-256 e0a1177f9db0c1aa13586e579fd807ffd3fce0b4354d6d920b81a29f3e9918ed.",
+            "title": "Historical Dictionary of The Gambia · Kaur",
+            "uri": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf#page=189"
+          }
+        },
+        "id": "auth:gm-public:kaur-trading-settlement",
+        "location_precision": null,
+        "names": [
+          "考尔历史河港聚落",
+          "Kaur"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -15.333881,
+          13.7021775
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The entry describes a trading post and later groundnut export port on the middle Gambia River.",
+            "id": "auth:gm-public:kaur-trading-settlement:source-1",
+            "license": null,
+            "publisher": "Arnold Hughes and David Perfect, Scarecrow Press",
+            "revision": "Fourth edition, 2008. Entry Kaur, PDF page 189. Original SHA-256 e0a1177f9db0c1aa13586e579fd807ffd3fce0b4354d6d920b81a29f3e9918ed.",
+            "title": "Historical Dictionary of The Gambia · Kaur",
+            "uri": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf#page=189"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named node for Kaur.",
+            "id": "auth:gm-public:kaur-trading-settlement:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 3181881789 v1, 2014-11-11. Original SHA-256 390a82a1af065b4eecb7d027a22ee90534f46ea94c48c28ebaedf9614b49f3f6.",
+            "title": "Kaur · OpenStreetMap node 3181881789 v1",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/3181881789/1.json"
+          }
+        ],
+        "source_uri": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf#page=189",
+        "title": "Kaur Historic River Trading Settlement",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gm-hist2.pdf",
+          "sha256": "e0a1177f9db0c1aa13586e579fd807ffd3fce0b4354d6d920b81a29f3e9918ed",
+          "uri": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf#page=189"
+        },
+        {
+          "filename": "gm-kaur-n-v1.json",
+          "sha256": "390a82a1af065b4eecb7d027a22ee90534f46ea94c48c28ebaedf9614b49f3f6",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/3181881789/1.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 2412992（P.PPLA）的代表位置。城镇代表位置不对应某处政府建筑。",
+        "point": [
+          -16.08879,
+          13.4898
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/2412992/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核历史词典第191页行政中心变迁。复算 GeoNames 2412992（P.PPLA）Kerewan 的公开代表点，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 2412992（P.PPLA）的代表位置。城镇代表位置不对应某处政府建筑。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Arnold Hughes and David Perfect, Scarecrow Press",
+          "GeoNames"
+        ],
+        "description": "Kerewan served as the administrative centre of North Bank Province from 1931 to 1947.",
+        "description_zh": "1931年至1947年间，凯雷万曾是冈比亚北岸省的行政中心。",
+        "details": "1931年至1947年间，凯雷万曾是冈比亚北岸省的行政中心。",
+        "geography": {
+          "authority_id": "supplement:auth:gm-public:kerewan-historic-center",
+          "countries": [
+            "GM"
+          ],
+          "note": "采用 GeoNames 地名条目 2412992（P.PPLA）的代表位置。城镇代表位置不对应某处政府建筑。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The entry identifies Kerewan as the seat of North Bank Province in 1931–1947.",
+            "id": "auth:gm-public:kerewan-historic-center:source-1",
+            "license": null,
+            "publisher": "Arnold Hughes and David Perfect, Scarecrow Press",
+            "revision": "Fourth edition, 2008. Entry Kerewan, PDF page 191. Original SHA-256 e0a1177f9db0c1aa13586e579fd807ffd3fce0b4354d6d920b81a29f3e9918ed.",
+            "title": "Historical Dictionary of The Gambia · Kerewan",
+            "uri": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf#page=191"
+          }
+        },
+        "id": "auth:gm-public:kerewan-historic-center",
+        "location_precision": null,
+        "names": [
+          "凯雷万历史行政中心",
+          "Kerewan"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -16.08879,
+          13.4898
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The entry identifies Kerewan as the seat of North Bank Province in 1931–1947.",
+            "id": "auth:gm-public:kerewan-historic-center:source-1",
+            "license": null,
+            "publisher": "Arnold Hughes and David Perfect, Scarecrow Press",
+            "revision": "Fourth edition, 2008. Entry Kerewan, PDF page 191. Original SHA-256 e0a1177f9db0c1aa13586e579fd807ffd3fce0b4354d6d920b81a29f3e9918ed.",
+            "title": "Historical Dictionary of The Gambia · Kerewan",
+            "uri": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf#page=191"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "P.PPLA, GM. Named feature and published representative coordinates.",
+            "id": "auth:gm-public:kerewan-historic-center:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 2412992, modified 2023-12-01. Original SHA-256 b2c542ba65b50d70d4fd29be41b94936b414416c554ee5a1274d78e3d729aab8.",
+            "title": "Kerewan · GeoNames 2412992",
+            "uri": "https://sws.geonames.org/2412992/about.rdf"
+          }
+        ],
+        "source_uri": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf#page=191",
+        "title": "Kerewan Historic Administrative Centre",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gm-hist2.pdf",
+          "sha256": "e0a1177f9db0c1aa13586e579fd807ffd3fce0b4354d6d920b81a29f3e9918ed",
+          "uri": "https://shcas.shnu.edu.cn/_upload/article/files/ef/50/e9a759614ebc8a2e8ed4d65d787f/63510482-553c-4a2d-8aaf-1d4b49ef00bf.pdf#page=191"
+        },
+        {
+          "filename": "gm-kere.rdf",
+          "sha256": "b2c542ba65b50d70d4fd29be41b94936b414416c554ee5a1274d78e3d729aab8",
+          "uri": "https://sws.geonames.org/2412992/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 2505451843（版本 1）的代表位置。邮局单体与乔治敦历史街区分别定位。",
+        "point": [
+          -14.7643801,
+          13.5426468
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2505451843/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核预备名单所列邮局与电话交换局双重用途，区分同城学校和商行。核实 OSM node 2505451843 v1 具名地物、节点坐标，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 2505451843（版本 1）的代表位置。邮局单体与乔治敦历史街区分别定位。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "UNESCO World Heritage Centre, The Gambia",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Gambian tentative list notes that Georgetown’s colonial post office also served as a telephone exchange.",
+        "description_zh": "冈比亚提交的预备名单提到，乔治敦殖民时期的邮局还曾兼作电话交换局。",
+        "details": "冈比亚提交的预备名单提到，乔治敦殖民时期的邮局还曾兼作电话交换局。",
+        "geography": {
+          "authority_id": "supplement:auth:gm-public:mccarthy-island-post-office",
+          "countries": [
+            "GM"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 2505451843（版本 1）的代表位置。邮局单体与乔治敦历史街区分别定位。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The post office formerly doubled as a telephone exchange.",
+            "id": "auth:gm-public:mccarthy-island-post-office:source-1",
+            "license": null,
+            "publisher": "UNESCO World Heritage Centre, The Gambia",
+            "revision": "Tentative List 6064, Description. Original SHA-256 b5bb74297e049fb01948beaff38c46ad61dad01f9139ee69da4d55c597888ef4.",
+            "title": "Historic Georgetown",
+            "uri": "https://whc.unesco.org/en/tentativelists/6064/"
+          }
+        },
+        "id": "auth:gm-public:mccarthy-island-post-office",
+        "location_precision": null,
+        "names": [
+          "詹詹布雷麦卡锡岛邮局",
+          "McCarthy Island Post Office"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -14.7643801,
+          13.5426468
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The post office formerly doubled as a telephone exchange.",
+            "id": "auth:gm-public:mccarthy-island-post-office:source-1",
+            "license": null,
+            "publisher": "UNESCO World Heritage Centre, The Gambia",
+            "revision": "Tentative List 6064, Description. Original SHA-256 b5bb74297e049fb01948beaff38c46ad61dad01f9139ee69da4d55c597888ef4.",
+            "title": "Historic Georgetown",
+            "uri": "https://whc.unesco.org/en/tentativelists/6064/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named node for McCarthy Island Post Office.",
+            "id": "auth:gm-public:mccarthy-island-post-office:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 2505451843 v1, 2013-10-23. Original SHA-256 965ee82f5844b30514eecc65736a8173e9b0e3b2aa6f3254a817caeeaf9f8882.",
+            "title": "McCarthy Island Post Office · OpenStreetMap node 2505451843 v1",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2505451843/1.json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6064/",
+        "title": "McCarthy Island Post Office, Janjanbureh",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gm-george.html",
+          "sha256": "b5bb74297e049fb01948beaff38c46ad61dad01f9139ee69da4d55c597888ef4",
+          "uri": "https://whc.unesco.org/en/tentativelists/6064/"
+        },
+        {
+          "filename": "gm-post-v1.json",
+          "sha256": "965ee82f5844b30514eecc65736a8173e9b0e3b2aa6f3254a817caeeaf9f8882",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2505451843/1.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 777668511（版本 1）的内部代表点。所述创建年份来自访问记述，不作现存建筑的断代。",
+        "point": [
+          -13.7085248,
+          9.5089844
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/777668511/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核卡卢姆区清真寺的采访原文及1919年说法。核实 OSM way 777668511 v1 具名地物、闭合轮廓及复算面内点，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 777668511（版本 1）的内部代表点。所述创建年份来自访问记述，不作现存建筑的断代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "EnQuête+",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "An interview about this Kaloum mosque credits its foundation in 1919 to El Hadj Ibrahima Seck and his companions.",
+        "description_zh": "据受访者讲述，易卜拉欣·塞克和同伴于1919年在科纳克里卡卢姆创建了这座清真寺。",
+        "details": "据受访者讲述，易卜拉欣·塞克和同伴于1919年在科纳克里卡卢姆创建了这座清真寺。",
+        "geography": {
+          "authority_id": "supplement:auth:gn-public:conakry-mosquee-senegalaise",
+          "countries": [
+            "GN"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 777668511（版本 1）的内部代表点。所述创建年份来自访问记述，不作现存建筑的断代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The interview recounts a 1919 foundation by Ibrahima Seck and companions.",
+            "id": "auth:gn-public:conakry-mosquee-senegalaise:source-1",
+            "license": null,
+            "publisher": "EnQuête+",
+            "revision": "Public record accessed on 2026-12-12. Original SHA-256 baac762ff372142db7175ff9db927e6b13891b163109d75e6097dfcc7468c3b5.",
+            "title": "Guinée, l’histoire agitée de la Mosquée sénégalaise de Conakry",
+            "uri": "https://www.enqueteplus.com/node/48881"
+          }
+        },
+        "id": "auth:gn-public:conakry-mosquee-senegalaise",
+        "location_precision": null,
+        "names": [
+          "科纳克里塞内加尔清真寺",
+          "Mosquée Sénégalaise"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -13.7085248,
+          9.5089844
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The interview recounts a 1919 foundation by Ibrahima Seck and companions.",
+            "id": "auth:gn-public:conakry-mosquee-senegalaise:source-1",
+            "license": null,
+            "publisher": "EnQuête+",
+            "revision": "Public record accessed on 2026-12-12. Original SHA-256 baac762ff372142db7175ff9db927e6b13891b163109d75e6097dfcc7468c3b5.",
+            "title": "Guinée, l’histoire agitée de la Mosquée sénégalaise de Conakry",
+            "uri": "https://www.enqueteplus.com/node/48881"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Mosquée Sénégalaise.",
+            "id": "auth:gn-public:conakry-mosquee-senegalaise:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 777668511 v1, 2020-03-02. Original SHA-256 2c2c4aa69bdcde88f38a18b4672d206fc4d8650da7a88bc99b6135e08b0f380a.",
+            "title": "Mosquée Sénégalaise · OpenStreetMap way 777668511 v1",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/777668511/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:gn-public:conakry-mosquee-senegalaise:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 777668511 v1. Original SHA-256 2a8a0d70992d142b00333e22c07c5f7d24c7b16db07ba39365cb31ad059beedf.",
+            "title": "Mosquée Sénégalaise · OpenStreetMap way 777668511 v1 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/777668511/full.json"
+          }
+        ],
+        "source_uri": "https://www.enqueteplus.com/node/48881",
+        "title": "Senegalese Mosque of Conakry",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gn-mosque.html",
+          "sha256": "baac762ff372142db7175ff9db927e6b13891b163109d75e6097dfcc7468c3b5",
+          "uri": "https://www.enqueteplus.com/node/48881"
+        },
+        {
+          "filename": "gn-sene-v1.json",
+          "sha256": "2c2c4aa69bdcde88f38a18b4672d206fc4d8650da7a88bc99b6135e08b0f380a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/777668511/1.json"
+        },
+        {
+          "filename": "gn-sene-full.json",
+          "sha256": "2a8a0d70992d142b00333e22c07c5f7d24c7b16db07ba39365cb31ad059beedf",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/777668511/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 2421742（P.PPL）的代表位置。仅定位同名聚落，不指代原码头的具体位置。",
+        "point": [
+          -14.01667,
+          10.2
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/2421742/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核旅游目录与当地报道所列贸易站及其地名异写，标注聚落而非码头。复算 GeoNames 2421742（P.PPL）Domingya 的公开代表点，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 2421742（P.PPL）的代表位置。仅定位同名聚落，不指代原码头的具体位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ministère de la Culture, du Tourisme et de l’Artisanat, République de Guinée",
+          "Guinéenews",
+          "GeoNames"
+        ],
+        "description": "The community of Dominghia near Boffa preserves the memory of a port linked to the transatlantic slave trade.",
+        "description_zh": "博法附近的多明吉亚聚落保留着与跨大西洋奴隶贸易有关的港口历史记忆。",
+        "details": "博法附近的多明吉亚聚落保留着与跨大西洋奴隶贸易有关的港口历史记忆。",
+        "geography": {
+          "authority_id": "supplement:auth:gn-public:dominghia-boffa",
+          "countries": [
+            "GN"
+          ],
+          "note": "采用 GeoNames 地名条目 2421742（P.PPL）的代表位置。仅定位同名聚落，不指代原码头的具体位置。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The catalogue identifies Dominya in Boffa as a trading post linked to the slave trade.",
+            "id": "auth:gn-public:dominghia-boffa:source-1",
+            "license": null,
+            "publisher": "Ministère de la Culture, du Tourisme et de l’Artisanat, République de Guinée",
+            "revision": "Tourism project catalogue, cultural heritage, PDF page 21. Original SHA-256 b67b9c4c34c76bf23877320a87f59c654a05ded562cd7d1abcc6e591453ac427.",
+            "title": "Catalogue des projets phares · Un potentiel culturel considérable",
+            "uri": "https://tourisme.gov.gn/storage/2023/02/CATALOGUE-OFFICE-TOURISME-fini.pdf#page=21"
+          }
+        },
+        "id": "auth:gn-public:dominghia-boffa",
+        "location_precision": null,
+        "names": [
+          "博法多明吉亚历史港口聚落",
+          "Domingya",
+          "Dominghia",
+          "Dominya"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -14.01667,
+          10.2
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The catalogue identifies Dominya in Boffa as a trading post linked to the slave trade.",
+            "id": "auth:gn-public:dominghia-boffa:source-1",
+            "license": null,
+            "publisher": "Ministère de la Culture, du Tourisme et de l’Artisanat, République de Guinée",
+            "revision": "Tourism project catalogue, cultural heritage, PDF page 21. Original SHA-256 b67b9c4c34c76bf23877320a87f59c654a05ded562cd7d1abcc6e591453ac427.",
+            "title": "Catalogue des projets phares · Un potentiel culturel considérable",
+            "uri": "https://tourisme.gov.gn/storage/2023/02/CATALOGUE-OFFICE-TOURISME-fini.pdf#page=21"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The account places the former port of Dominghia near Boffa.",
+            "id": "auth:gn-public:dominghia-boffa:source-2",
+            "license": null,
+            "publisher": "Guinéenews",
+            "revision": "Public record accessed on 2026-12-12. Original SHA-256 6b3cfe18976df7ced029e77920211017c34bb3a895a011f88aadb32349b135f2.",
+            "title": "Boffa, à la découverte du port négrier de Dominghia",
+            "uri": "https://guineenews.org/2019/01/04/boffa-a-la-decouverte-du-port-negrier-de-dominghia/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "P.PPL, GN. Named feature and published representative coordinates.",
+            "id": "auth:gn-public:dominghia-boffa:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 2421742, modified 2012-06-14. Original SHA-256 e7128cf7e49cffb3f822a5294f8953f53af52539c828ed99282d5d2e8b74438c.",
+            "title": "Domingya · GeoNames 2421742",
+            "uri": "https://sws.geonames.org/2421742/about.rdf"
+          }
+        ],
+        "source_uri": "https://tourisme.gov.gn/storage/2023/02/CATALOGUE-OFFICE-TOURISME-fini.pdf#page=21",
+        "title": "Dominghia Historic Port Settlement, Boffa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gn-cat.pdf",
+          "sha256": "b67b9c4c34c76bf23877320a87f59c654a05ded562cd7d1abcc6e591453ac427",
+          "uri": "https://tourisme.gov.gn/storage/2023/02/CATALOGUE-OFFICE-TOURISME-fini.pdf#page=21"
+        },
+        {
+          "filename": "gn-dom.html",
+          "sha256": "6b3cfe18976df7ced029e77920211017c34bb3a895a011f88aadb32349b135f2",
+          "uri": "https://guineenews.org/2019/01/04/boffa-a-la-decouverte-du-port-negrier-de-dominghia/"
+        },
+        {
+          "filename": "gn-dom.rdf",
+          "sha256": "e7128cf7e49cffb3f822a5294f8953f53af52539c828ed99282d5d2e8b74438c",
+          "uri": "https://sws.geonames.org/2421742/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 929003247（版本 1）的内部代表点。",
+        "point": [
+          -13.8032093,
+          9.5034278
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/929003247/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核几内亚旅游目录第21页福托巴旧监狱，另取 GeoNames 2420958 核对，距福托巴村代表点约338米。核实 OSM way 929003247 v1 具名地物、闭合轮廓及复算面内点，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 929003247（版本 1）的内部代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ministère de la Culture, du Tourisme et de l’Artisanat, République de Guinée",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Guinea’s cultural heritage survey includes the former penitentiary at Fotoba in the Îles de Los.",
+        "description_zh": "几内亚文化旅游部门的资料将洛斯群岛福托巴的旧监狱列作当地历史遗存。",
+        "details": "几内亚文化旅游部门的资料将洛斯群岛福托巴的旧监狱列作当地历史遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:gn-public:fotoba-penitentiary",
+          "countries": [
+            "GN"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 929003247（版本 1）的内部代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The cultural heritage survey records the Fotoba penitentiary in the Îles de Loos.",
+            "id": "auth:gn-public:fotoba-penitentiary:source-1",
+            "license": null,
+            "publisher": "Ministère de la Culture, du Tourisme et de l’Artisanat, République de Guinée",
+            "revision": "Tourism project catalogue, cultural heritage, PDF page 21. Original SHA-256 b67b9c4c34c76bf23877320a87f59c654a05ded562cd7d1abcc6e591453ac427.",
+            "title": "Catalogue des projets phares · Un potentiel culturel considérable",
+            "uri": "https://tourisme.gov.gn/storage/2023/02/CATALOGUE-OFFICE-TOURISME-fini.pdf#page=21"
+          }
+        },
+        "id": "auth:gn-public:fotoba-penitentiary",
+        "location_precision": null,
+        "names": [
+          "洛斯群岛福托巴旧监狱遗址",
+          "Ancienne prison",
+          "Pénitencier de Fotoba"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -13.8032093,
+          9.5034278
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The cultural heritage survey records the Fotoba penitentiary in the Îles de Loos.",
+            "id": "auth:gn-public:fotoba-penitentiary:source-1",
+            "license": null,
+            "publisher": "Ministère de la Culture, du Tourisme et de l’Artisanat, République de Guinée",
+            "revision": "Tourism project catalogue, cultural heritage, PDF page 21. Original SHA-256 b67b9c4c34c76bf23877320a87f59c654a05ded562cd7d1abcc6e591453ac427.",
+            "title": "Catalogue des projets phares · Un potentiel culturel considérable",
+            "uri": "https://tourisme.gov.gn/storage/2023/02/CATALOGUE-OFFICE-TOURISME-fini.pdf#page=21"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Ancienne prison.",
+            "id": "auth:gn-public:fotoba-penitentiary:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 929003247 v1, 2021-04-10. Original SHA-256 e1633c2db8dfd2ae255ec5594f646af903261247b59eba0b05bd908e7c8e0c71.",
+            "title": "Ancienne prison · OpenStreetMap way 929003247 v1",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/929003247/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:gn-public:fotoba-penitentiary:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 929003247 v1. Original SHA-256 9b10b93a266e44acca08b5fa0c44f5df3422b0e9c3fda42df82383f7e50927da.",
+            "title": "Ancienne prison · OpenStreetMap way 929003247 v1 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/929003247/full.json"
+          }
+        ],
+        "source_uri": "https://tourisme.gov.gn/storage/2023/02/CATALOGUE-OFFICE-TOURISME-fini.pdf#page=21",
+        "title": "Former Penitentiary of Fotoba, Îles de Los",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gn-cat.pdf",
+          "sha256": "b67b9c4c34c76bf23877320a87f59c654a05ded562cd7d1abcc6e591453ac427",
+          "uri": "https://tourisme.gov.gn/storage/2023/02/CATALOGUE-OFFICE-TOURISME-fini.pdf#page=21"
+        },
+        {
+          "filename": "gn-prison-v1.json",
+          "sha256": "e1633c2db8dfd2ae255ec5594f646af903261247b59eba0b05bd908e7c8e0c71",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/929003247/1.json"
+        },
+        {
+          "filename": "gn-prison-full.json",
+          "sha256": "9b10b93a266e44acca08b5fa0c44f5df3422b0e9c3fda42df82383f7e50927da",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/929003247/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 2419992（P.PPLA）的代表位置。采用城市级代表点，口述的建村时间不用于确定村址范围或建筑年代。",
+        "point": [
+          -9.30568,
+          10.38542
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/2419992/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核康康村创建者与建村年份均按口述资料表述。复算 GeoNames 2419992（P.PPLA）Kankan 的公开代表点，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 2419992（P.PPLA）的代表位置。采用城市级代表点，口述的建村时间不用于确定村址范围或建筑年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Guinéenews",
+          "GeoNames"
+        ],
+        "description": "A published oral account of Kankan’s settlement attributes the village’s foundation in 1690 to Daouda Kaba.",
+        "description_zh": "据当地关于康康聚落沿革的口述记录，达乌达·卡巴于1690年创建了这里的村落。",
+        "details": "据当地关于康康聚落沿革的口述记录，达乌达·卡巴于1690年创建了这里的村落。",
+        "geography": {
+          "authority_id": "supplement:auth:gn-public:kankan-historic-settlement",
+          "countries": [
+            "GN"
+          ],
+          "note": "采用 GeoNames 地名条目 2419992（P.PPLA）的代表位置。采用城市级代表点，口述的建村时间不用于确定村址范围或建筑年代。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The account attributes Kankan’s foundation to Daouda Kaba in 1690.",
+            "id": "auth:gn-public:kankan-historic-settlement:source-1",
+            "license": null,
+            "publisher": "Guinéenews",
+            "revision": "Public record accessed on 2026-12-12. Original SHA-256 9dfd2edef4344dc13659b849a22e1dc57034e0ed542e4b828cd5e1784eb1206b.",
+            "title": "L’histoire du peuplement de Kankan, sa création et son organisation sociale",
+            "uri": "https://guineenews.org/2022/10/06/societe-lhistoire-du-peuplement-de-kankan-sa-creation-et-son-organisation-sociale-reportage/"
+          }
+        },
+        "id": "auth:gn-public:kankan-historic-settlement",
+        "location_precision": null,
+        "names": [
+          "康康历史聚落",
+          "Kankan"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -9.30568,
+          10.38542
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The account attributes Kankan’s foundation to Daouda Kaba in 1690.",
+            "id": "auth:gn-public:kankan-historic-settlement:source-1",
+            "license": null,
+            "publisher": "Guinéenews",
+            "revision": "Public record accessed on 2026-12-12. Original SHA-256 9dfd2edef4344dc13659b849a22e1dc57034e0ed542e4b828cd5e1784eb1206b.",
+            "title": "L’histoire du peuplement de Kankan, sa création et son organisation sociale",
+            "uri": "https://guineenews.org/2022/10/06/societe-lhistoire-du-peuplement-de-kankan-sa-creation-et-son-organisation-sociale-reportage/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "P.PPLA, GN. Named feature and published representative coordinates.",
+            "id": "auth:gn-public:kankan-historic-settlement:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 2419992, modified 2023-12-20. Original SHA-256 bf2c4a38bbec44ba35b495a72b1de6effd3e83836bd43a2561998cd12fea448c.",
+            "title": "Kankan · GeoNames 2419992",
+            "uri": "https://sws.geonames.org/2419992/about.rdf"
+          }
+        ],
+        "source_uri": "https://guineenews.org/2022/10/06/societe-lhistoire-du-peuplement-de-kankan-sa-creation-et-son-organisation-sociale-reportage/",
+        "title": "Historic Settlement of Kankan",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gn-kha.html",
+          "sha256": "9dfd2edef4344dc13659b849a22e1dc57034e0ed542e4b828cd5e1784eb1206b",
+          "uri": "https://guineenews.org/2022/10/06/societe-lhistoire-du-peuplement-de-kankan-sa-creation-et-son-organisation-sociale-reportage/"
+        },
+        {
+          "filename": "gn-kankan.rdf",
+          "sha256": "bf2c4a38bbec44ba35b495a72b1de6effd3e83836bd43a2561998cd12fea448c",
+          "uri": "https://sws.geonames.org/2419992/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 2417225（P.PPLA3）的代表位置。仅定位传承村落，不指示实物或保管建筑。",
+        "point": [
+          -9.11667,
+          12.31667
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/2417225/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核联合国教科文组织的木琴和传承村落记录，不定位保存室。复算 GeoNames 2417225（P.PPLA3）Nyagassola 的公开代表点，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 2417225（P.PPLA3）的代表位置。仅定位传承村落，不指示实物或保管建筑。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "UNESCO Intangible Cultural Heritage",
+          "GeoNames"
+        ],
+        "description": "UNESCO describes the village of Nyagassola as the home of the sacred Sosso-Bala balafon and associated historical objects.",
+        "description_zh": "联合国教科文组织介绍，尼亚加索拉村保存着被视为圣物的索索巴拉木琴及相关历史物件。",
+        "details": "联合国教科文组织介绍，尼亚加索拉村保存着被视为圣物的索索巴拉木琴及相关历史物件。",
+        "geography": {
+          "authority_id": "supplement:auth:gn-public:nyagassola-sosso-bala",
+          "countries": [
+            "GN"
+          ],
+          "note": "采用 GeoNames 地名条目 2417225（P.PPLA3）的代表位置。仅定位传承村落，不指示实物或保管建筑。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The account places the sacred balafon and associated historical objects in Nyagassola.",
+            "id": "auth:gn-public:nyagassola-sosso-bala:source-1",
+            "license": null,
+            "publisher": "UNESCO Intangible Cultural Heritage",
+            "revision": "Cultural space of Sosso-Bala, file 00009. Original SHA-256 c49b99c6640240fdfcee11571581076c8833aab02220f49e59a2a35bb399a51b.",
+            "title": "Cultural space of Sosso-Bala",
+            "uri": "https://ich.unesco.org/en/RL/cultural-space-of-sosso-bala-00009"
+          }
+        },
+        "id": "auth:gn-public:nyagassola-sosso-bala",
+        "location_precision": null,
+        "names": [
+          "尼亚加索拉索索巴拉文化空间",
+          "Nyagassola",
+          "Niagassola"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -9.11667,
+          12.31667
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The account places the sacred balafon and associated historical objects in Nyagassola.",
+            "id": "auth:gn-public:nyagassola-sosso-bala:source-1",
+            "license": null,
+            "publisher": "UNESCO Intangible Cultural Heritage",
+            "revision": "Cultural space of Sosso-Bala, file 00009. Original SHA-256 c49b99c6640240fdfcee11571581076c8833aab02220f49e59a2a35bb399a51b.",
+            "title": "Cultural space of Sosso-Bala",
+            "uri": "https://ich.unesco.org/en/RL/cultural-space-of-sosso-bala-00009"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "P.PPLA3, GN. Named feature and published representative coordinates.",
+            "id": "auth:gn-public:nyagassola-sosso-bala:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 2417225, modified 2023-04-02. Original SHA-256 544644a01fd3dca72976efb9199ff30a5a384f28e3bb5308df5611807595adb0.",
+            "title": "Nyagassola · GeoNames 2417225",
+            "uri": "https://sws.geonames.org/2417225/about.rdf"
+          }
+        ],
+        "source_uri": "https://ich.unesco.org/en/RL/cultural-space-of-sosso-bala-00009",
+        "title": "Historic Cultural Space of Sosso-Bala, Nyagassola",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gn-sosso-canon.html",
+          "sha256": "c49b99c6640240fdfcee11571581076c8833aab02220f49e59a2a35bb399a51b",
+          "uri": "https://ich.unesco.org/en/RL/cultural-space-of-sosso-bala-00009"
+        },
+        {
+          "filename": "gn-nyag.rdf",
+          "sha256": "544644a01fd3dca72976efb9199ff30a5a384f28e3bb5308df5611807595adb0",
+          "uri": "https://sws.geonames.org/2417225/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 6052584589（版本 2）的代表位置。",
+        "point": [
+          44.5300885,
+          -12.2603676
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/6052584589/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核多莫尼陵墓的公开纪念活动和纪念对象。核实 OSM node 6052584589 v2 具名地物、节点坐标，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 6052584589（版本 2）的代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "La Gazette des Comores",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A public commemoration of former Comorian president Ahmed Abdallah Abderemane was held at his mausoleum in Domoni on Anjouan.",
+        "description_zh": "科摩罗前总统艾哈迈德·阿卜杜拉的纪念仪式曾在昂儒昂岛多莫尼的这座陵墓举行。",
+        "details": "科摩罗前总统艾哈迈德·阿卜杜拉的纪念仪式曾在昂儒昂岛多莫尼的这座陵墓举行。",
+        "geography": {
+          "authority_id": "supplement:auth:km-public:domoni-abdallah-mausoleum",
+          "countries": [
+            "KM"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 6052584589（版本 2）的代表位置。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The report identifies the mausoleum in Domoni as the venue of a memorial ceremony.",
+            "id": "auth:km-public:domoni-abdallah-mausoleum:source-1",
+            "license": null,
+            "publisher": "La Gazette des Comores",
+            "revision": "Public record accessed on 2026-12-12. Original SHA-256 a90e03cbda7184839d58127874d8cefdc367c5c63aeef4127eb3d39a0fe61b8f.",
+            "title": "Cela fait 32 ans disparaissait le président Ahmed Abdallah Abderemane",
+            "uri": "https://lagazettedescomores.com/soci%C3%A9t%C3%A9/cela-fait-32-ans-disparaissait-le-pr%C3%A9sident-ahmed-abdallah-abderemane-.html"
+          }
+        },
+        "id": "auth:km-public:domoni-abdallah-mausoleum",
+        "location_precision": null,
+        "names": [
+          "多莫尼艾哈迈德·阿卜杜拉纪念陵",
+          "Mausolée Ahmed Abdallah Abderemane"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          44.5300885,
+          -12.2603676
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The report identifies the mausoleum in Domoni as the venue of a memorial ceremony.",
+            "id": "auth:km-public:domoni-abdallah-mausoleum:source-1",
+            "license": null,
+            "publisher": "La Gazette des Comores",
+            "revision": "Public record accessed on 2026-12-12. Original SHA-256 a90e03cbda7184839d58127874d8cefdc367c5c63aeef4127eb3d39a0fe61b8f.",
+            "title": "Cela fait 32 ans disparaissait le président Ahmed Abdallah Abderemane",
+            "uri": "https://lagazettedescomores.com/soci%C3%A9t%C3%A9/cela-fait-32-ans-disparaissait-le-pr%C3%A9sident-ahmed-abdallah-abderemane-.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named node for Mausolée Ahmed Abdallah Abderemane.",
+            "id": "auth:km-public:domoni-abdallah-mausoleum:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 6052584589 v2, 2026-11-09. Original SHA-256 3e30803dfcfa9dca896c05d4367a8b69a72b7391ac8129b94148364e68c3157e.",
+            "title": "Mausolée Ahmed Abdallah Abderemane · OpenStreetMap node 6052584589 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/6052584589/2.json"
+          }
+        ],
+        "source_uri": "https://lagazettedescomores.com/soci%C3%A9t%C3%A9/cela-fait-32-ans-disparaissait-le-pr%C3%A9sident-ahmed-abdallah-abderemane-.html",
+        "title": "Ahmed Abdallah Abderemane Mausoleum, Domoni",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "km-maus.html",
+          "sha256": "a90e03cbda7184839d58127874d8cefdc367c5c63aeef4127eb3d39a0fe61b8f",
+          "uri": "https://lagazettedescomores.com/soci%C3%A9t%C3%A9/cela-fait-32-ans-disparaissait-le-pr%C3%A9sident-ahmed-abdallah-abderemane-.html"
+        },
+        {
+          "filename": "km-tomb-v2.json",
+          "sha256": "3e30803dfcfa9dca896c05d4367a8b69a72b7391ac8129b94148364e68c3157e",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/6052584589/2.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 299306689（版本 2）的内部代表点。单独定位王宫遗迹，区别于伊科尼历史城区的整体代表位置。",
+        "point": [
+          43.2325412,
+          -11.7433629
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/299306689/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核ICOMOS 第34页残损券廊及房间，核实当地王宫异写与历任统治者住所记载。核实 OSM way 299306689 v2 具名地物、闭合轮廓及复算面内点，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 299306689（版本 2）的内部代表点。单独定位王宫遗迹，区别于伊科尼历史城区的整体代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "ICOMOS, UNESCO World Heritage Centre",
+          "La Gazette des Comores",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The remains of a former royal residence at Ikoni include arcades and rooms in ruins.",
+        "description_zh": "伊科尼的这处王宫曾是多位统治者的住所，现存券廊和房间遗迹。",
+        "details": "伊科尼的这处王宫曾是多位统治者的住所，现存券廊和房间遗迹。",
+        "geography": {
+          "authority_id": "supplement:auth:km-public:ikoni-kapviridjewo",
+          "countries": [
+            "KM"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 299306689（版本 2）的内部代表点。单独定位王宫遗迹，区别于伊科尼历史城区的整体代表位置。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The evaluation describes damaged arcades and ruined rooms at Kapviridjewo Palace in Ikoni.",
+            "id": "auth:km-public:ikoni-kapviridjewo:source-1",
+            "license": null,
+            "publisher": "ICOMOS, UNESCO World Heritage Centre",
+            "revision": "WHC/26/48.COM/INF.8B1, 2026. Comoros, PDF page 34. Original SHA-256 8ee8481062299d2df51b3662ad628b0526ff6cea799450e0ee00761c3ee3bd36.",
+            "title": "Evaluations of Nominations of Cultural and Mixed Properties · The Medinas of the Historic Sultanates of the Comoros",
+            "uri": "https://whc.unesco.org/archive/2026/whc26-48com-inf8B1-en.pdf#page=34"
+          }
+        },
+        "id": "auth:km-public:ikoni-kapviridjewo",
+        "location_precision": null,
+        "names": [
+          "伊科尼卡普维里杰沃王宫遗址",
+          "Ruines du Palais de Kavhiridjewo (XVIe siècle)",
+          "Palais royal Kaphviri Djéwé"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          43.2325412,
+          -11.7433629
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The evaluation describes damaged arcades and ruined rooms at Kapviridjewo Palace in Ikoni.",
+            "id": "auth:km-public:ikoni-kapviridjewo:source-1",
+            "license": null,
+            "publisher": "ICOMOS, UNESCO World Heritage Centre",
+            "revision": "WHC/26/48.COM/INF.8B1, 2026. Comoros, PDF page 34. Original SHA-256 8ee8481062299d2df51b3662ad628b0526ff6cea799450e0ee00761c3ee3bd36.",
+            "title": "Evaluations of Nominations of Cultural and Mixed Properties · The Medinas of the Historic Sultanates of the Comoros",
+            "uri": "https://whc.unesco.org/archive/2026/whc26-48com-inf8B1-en.pdf#page=34"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The report identifies the Kaphviri Djéwé palace as a former residence of several rulers in Iconi.",
+            "id": "auth:km-public:ikoni-kapviridjewo:source-2",
+            "license": null,
+            "publisher": "La Gazette des Comores",
+            "revision": "Public record accessed on 2026-12-12. Original SHA-256 84e63c150f0d0261be3741667d27130028f195a02710261a61dc4ed0fd9b3bee.",
+            "title": "ALIPH et l’UNESCO inspectent les sites candidats au patrimoine",
+            "uri": "https://lagazettedescomores.com/soci%C3%A9t%C3%A9/patrimoine-culturel-aliph-et-l%E2%80%99unesco-inspectent-les-sites-candidats-au-patrimoine-mondial-.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Ruines du Palais de Kavhiridjewo (XVIe siècle).",
+            "id": "auth:km-public:ikoni-kapviridjewo:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 299306689 v2, 2016-05-22. Original SHA-256 a2b4ef27ee217058c9c6fbf9d09bb33070039cde23c14ff2a40fcd46030cfbea.",
+            "title": "Ruines du Palais de Kavhiridjewo (XVIe siècle) · OpenStreetMap way 299306689 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/299306689/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:km-public:ikoni-kapviridjewo:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 299306689 v2. Original SHA-256 1bfe4e29f501e62d0cf2048cf1403c4a95205937cc2c2b3ec0abaed2d205f415.",
+            "title": "Ruines du Palais de Kavhiridjewo (XVIe siècle) · OpenStreetMap way 299306689 v2 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/299306689/full.json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/archive/2026/whc26-48com-inf8B1-en.pdf#page=34",
+        "title": "Kapviridjewo Palace Ruins, Ikoni",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "km-whc.pdf",
+          "sha256": "8ee8481062299d2df51b3662ad628b0526ff6cea799450e0ee00761c3ee3bd36",
+          "uri": "https://whc.unesco.org/archive/2026/whc26-48com-inf8B1-en.pdf#page=34"
+        },
+        {
+          "filename": "km-aliph.html",
+          "sha256": "84e63c150f0d0261be3741667d27130028f195a02710261a61dc4ed0fd9b3bee",
+          "uri": "https://lagazettedescomores.com/soci%C3%A9t%C3%A9/patrimoine-culturel-aliph-et-l%E2%80%99unesco-inspectent-les-sites-candidats-au-patrimoine-mondial-.html"
+        },
+        {
+          "filename": "km-iko-v2.json",
+          "sha256": "a2b4ef27ee217058c9c6fbf9d09bb33070039cde23c14ff2a40fcd46030cfbea",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/299306689/2.json"
+        },
+        {
+          "filename": "km-iko-full.json",
+          "sha256": "1bfe4e29f501e62d0cf2048cf1403c4a95205937cc2c2b3ec0abaed2d205f415",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/299306689/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名闭合轮廓 687340577（版本 3）的内部代表点。单独定位城堡，不用该点代替整座老城。",
+        "point": [
+          44.3970977,
+          -12.1670426
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/687340577/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立获取相关原件，复核ICOMOS 评估第32页穆察穆杜山丘城堡及当地报道。核实 OSM way 687340577 v3 具名地物、闭合轮廓及复算面内点，比对附近既有地点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent Codex source and coordinate reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名闭合轮廓 687340577（版本 3）的内部代表点。单独定位城堡，不用该点代替整座老城。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "ICOMOS, UNESCO World Heritage Centre",
+          "La Gazette des Comores",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The ICOMOS evaluation identifies a hilltop citadel among the historical structures of Mutsamudu on Anjouan.",
+        "description_zh": "国际古迹遗址理事会的评估报告将穆察穆杜山丘上的城堡列作昂儒昂岛这座古城的历史建筑。",
+        "details": "国际古迹遗址理事会的评估报告将穆察穆杜山丘上的城堡列作昂儒昂岛这座古城的历史建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:km-public:mutsamudu-citadel",
+          "countries": [
+            "KM"
+          ],
+          "note": "取 OpenStreetMap 具名闭合轮廓 687340577（版本 3）的内部代表点。单独定位城堡，不用该点代替整座老城。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Mutsamudu component includes a citadel on a hill.",
+            "id": "auth:km-public:mutsamudu-citadel:source-1",
+            "license": null,
+            "publisher": "ICOMOS, UNESCO World Heritage Centre",
+            "revision": "WHC/26/48.COM/INF.8B1, 2026. Comoros, PDF page 32. Original SHA-256 8ee8481062299d2df51b3662ad628b0526ff6cea799450e0ee00761c3ee3bd36.",
+            "title": "Evaluations of Nominations of Cultural and Mixed Properties · The Medinas of the Historic Sultanates of the Comoros",
+            "uri": "https://whc.unesco.org/archive/2026/whc26-48com-inf8B1-en.pdf#page=32"
+          }
+        },
+        "id": "auth:km-public:mutsamudu-citadel",
+        "location_precision": null,
+        "names": [
+          "昂儒昂岛穆察穆杜城堡",
+          "Citadel"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          44.3970977,
+          -12.1670426
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Mutsamudu component includes a citadel on a hill.",
+            "id": "auth:km-public:mutsamudu-citadel:source-1",
+            "license": null,
+            "publisher": "ICOMOS, UNESCO World Heritage Centre",
+            "revision": "WHC/26/48.COM/INF.8B1, 2026. Comoros, PDF page 32. Original SHA-256 8ee8481062299d2df51b3662ad628b0526ff6cea799450e0ee00761c3ee3bd36.",
+            "title": "Evaluations of Nominations of Cultural and Mixed Properties · The Medinas of the Historic Sultanates of the Comoros",
+            "uri": "https://whc.unesco.org/archive/2026/whc26-48com-inf8B1-en.pdf#page=32"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The report identifies the citadel of Mutsamudu as a cultural venue.",
+            "id": "auth:km-public:mutsamudu-citadel:source-2",
+            "license": null,
+            "publisher": "La Gazette des Comores",
+            "revision": "Public record accessed on 2026-12-12. Original SHA-256 c5812851beb5adc6a9980dd604fd2467821d6adb7e409cfd7cac71aadd76762b.",
+            "title": "La Citadelle de Mutsamudu a célébré la culture lors de la 5e kermesse",
+            "uri": "https://www.lagazettedescomores.com/soci%C3%A9t%C3%A9/ushe-wa-raha-la-citadelle-de-mutsamudu-a-c%C3%A9l%C3%A9br%C3%A9-la-culture-lors-de-la-5e-kermesse-.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named way for Citadel.",
+            "id": "auth:km-public:mutsamudu-citadel:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 687340577 v3, 2026-11-09. Original SHA-256 5a853d08912631f43a95b1486ce5e27e99aa5912d603ac0061d6d2743491637d.",
+            "title": "Citadel · OpenStreetMap way 687340577 v3",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/687340577/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The full outline provides the ordered nodes required to check the interior point.",
+            "id": "auth:km-public:mutsamudu-citadel:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry and node snapshot for OpenStreetMap way 687340577 v3. Original SHA-256 cf8f1345bcd0a1ad831095e5abbc573f9ce5454334ee2076049cb14991488930.",
+            "title": "Citadel · OpenStreetMap way 687340577 v3 with member nodes",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/687340577/full.json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/archive/2026/whc26-48com-inf8B1-en.pdf#page=32",
+        "title": "Citadel of Mutsamudu, Anjouan",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "km-whc.pdf",
+          "sha256": "8ee8481062299d2df51b3662ad628b0526ff6cea799450e0ee00761c3ee3bd36",
+          "uri": "https://whc.unesco.org/archive/2026/whc26-48com-inf8B1-en.pdf#page=32"
+        },
+        {
+          "filename": "km-cit.html",
+          "sha256": "c5812851beb5adc6a9980dd604fd2467821d6adb7e409cfd7cac71aadd76762b",
+          "uri": "https://www.lagazettedescomores.com/soci%C3%A9t%C3%A9/ushe-wa-raha-la-citadelle-de-mutsamudu-a-c%C3%A9l%C3%A9br%C3%A9-la-culture-lors-de-la-5e-kermesse-.html"
+        },
+        {
+          "filename": "km-cts-v3.json",
+          "sha256": "5a853d08912631f43a95b1486ce5e27e99aa5912d603ac0061d6d2743491637d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/687340577/3.json"
+        },
+        {
+          "filename": "km-cts-full.json",
+          "sha256": "cf8f1345bcd0a1ad831095e5abbc573f9ce5454334ee2076049cb14991488930",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/687340577/full.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "几内亚、冈比亚和科摩罗的历史聚落与文化遗存"
+}

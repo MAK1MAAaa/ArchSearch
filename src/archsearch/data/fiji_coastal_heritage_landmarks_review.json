@@ -1,0 +1,626 @@
+{
+  "base_count": 12971,
+  "base_ids_sha256": "e94ea353b4dfc0c4d457d7a65f7cd91bcc9b1efe70fb7f26fcdfdb245893a159",
+  "base_sites_sha256": "6dc09cb83a14f9c4247f1fa83bf1c0a430d780864fe1b15072f1058d7e54c015",
+  "cohort_version": "fiji-coastal-heritage-landmarks-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 6883869774（版本 2）的位置。",
+        "point": [
+          178.8333611,
+          -17.6813988
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/6883869774/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对照莱武卡申遗原件 PDF 第99至100页及图46，核对亨宁斯街会堂、2000年火灾与残存地基墙体，区分早期会议借址及历史城镇整体。核对 OpenStreetMap node 6883869774 v2 具名节点坐标，检查原件校验值及已有点位。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 6883869774（版本 2）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Fiji · UNESCO World Heritage Centre",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Hennings Street lodge burned in 2000, leaving portions of its foundations and walls.",
+        "description_zh": "莱武卡亨宁斯街的共济会会堂于2000年遭火灾，申遗材料记载仍有地基与墙体残存。",
+        "details": "莱武卡亨宁斯街的共济会会堂于2000年遭火灾，申遗材料记载仍有地基与墙体残存。",
+        "geography": {
+          "authority_id": "supplement:auth:fj-public:levuka-masonic-hall",
+          "countries": [
+            "FJ"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 6883869774（版本 2）的位置。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Hennings Street lodge burned in 2000, leaving portions of its foundations and walls.",
+            "id": "auth:fj-public:levuka-masonic-hall:source-1",
+            "license": null,
+            "publisher": "Fiji · UNESCO World Heritage Centre",
+            "revision": "Nomination dossier 1399, Lodge Polynesia Masonic Hall. Original SHA-256 b194f5f66566b6cb8d4df6934cca52185ebdfe5286e5ec45e28e021840a40cea.",
+            "title": "Levuka Historical Port Town, nomination dossier, pp. 99–100 (PDF)",
+            "uri": "https://whc.unesco.org/uploads/nominations/1399.pdf#page=99"
+          }
+        },
+        "id": "auth:fj-public:levuka-masonic-hall",
+        "location_precision": null,
+        "names": [
+          "莱武卡波利尼西亚共济会会堂遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          178.8333611,
+          -17.6813988
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Hennings Street lodge burned in 2000, leaving portions of its foundations and walls.",
+            "id": "auth:fj-public:levuka-masonic-hall:source-1",
+            "license": null,
+            "publisher": "Fiji · UNESCO World Heritage Centre",
+            "revision": "Nomination dossier 1399, Lodge Polynesia Masonic Hall. Original SHA-256 b194f5f66566b6cb8d4df6934cca52185ebdfe5286e5ec45e28e021840a40cea.",
+            "title": "Levuka Historical Port Town, nomination dossier, pp. 99–100 (PDF)",
+            "uri": "https://whc.unesco.org/uploads/nominations/1399.pdf#page=99"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Masonic Lodge, node 6883869774.",
+            "id": "auth:fj-public:levuka-masonic-hall:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2021-02-01T13:18:11Z Original SHA-256 4d5d68012f0a6505b32317229a3bdd25a0ee72162c46e86c249e75b8079ffe55.",
+            "title": "OpenStreetMap node 6883869774 v2 · Masonic Lodge",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/6883869774/2.json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/uploads/nominations/1399.pdf#page=99",
+        "title": "Lodge Polynesia Masonic Hall Ruins, Levuka",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "levuka1399.pdf",
+          "sha256": "b194f5f66566b6cb8d4df6934cca52185ebdfe5286e5ec45e28e021840a40cea",
+          "uri": "https://whc.unesco.org/uploads/nominations/1399.pdf#page=99"
+        },
+        {
+          "filename": "osm-n6883869774-v2.json",
+          "sha256": "4d5d68012f0a6505b32317229a3bdd25a0ee72162c46e86c249e75b8079ffe55",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/6883869774/2.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 7314312085（版本 1）的位置。",
+        "point": [
+          178.8345649,
+          -17.6782619
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/7314312085/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对照《斐济时报》纽卡贝山正文，明确纪念一战中去世的莱武卡英国居民。核对 Niukabe 与地物名 Niukaube 的拼写差异、山名及纪念物类型。核对 OpenStreetMap node 7314312085 v1 具名节点坐标，检查原件校验值及已有点位。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 7314312085（版本 1）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "The Fiji Times",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Niukabe Hill memorial commemorates British residents of Levuka who died in the First World War.",
+        "description_zh": "莱武卡纽卡贝山上的纪念碑，纪念第一次世界大战中去世的当地英国居民。",
+        "details": "莱武卡纽卡贝山上的纪念碑，纪念第一次世界大战中去世的当地英国居民。",
+        "geography": {
+          "authority_id": "supplement:auth:fj-public:levuka-niukabe-hill",
+          "countries": [
+            "FJ"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 7314312085（版本 1）的位置。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Niukabe Hill memorial commemorates British residents of Levuka who died in the First World War.",
+            "id": "auth:fj-public:levuka-niukabe-hill:source-1",
+            "license": null,
+            "publisher": "The Fiji Times",
+            "revision": "Public record. Original SHA-256 1cab892946fddd626504afc62fcc78b8f8c33f35ab22b0c24b5dbec3f267b455.",
+            "title": "Fiji’s most ‘powerful’ hill in the 1800s",
+            "uri": "https://www.fijitimes.com.fj/fijis-most-powerful-hill-in-the-1800s/"
+          }
+        },
+        "id": "auth:fj-public:levuka-niukabe-hill",
+        "location_precision": null,
+        "names": [
+          "莱武卡纽卡贝山纪念碑"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          178.8345649,
+          -17.6782619
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Niukabe Hill memorial commemorates British residents of Levuka who died in the First World War.",
+            "id": "auth:fj-public:levuka-niukabe-hill:source-1",
+            "license": null,
+            "publisher": "The Fiji Times",
+            "revision": "Public record. Original SHA-256 1cab892946fddd626504afc62fcc78b8f8c33f35ab22b0c24b5dbec3f267b455.",
+            "title": "Fiji’s most ‘powerful’ hill in the 1800s",
+            "uri": "https://www.fijitimes.com.fj/fijis-most-powerful-hill-in-the-1800s/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Niukaube Hill War Memorial, node 7314312085.",
+            "id": "auth:fj-public:levuka-niukabe-hill:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2020-03-21T04:00:35Z Original SHA-256 e71ef7c12d1c65fe5949996e5c38c8397ff875ebc6497a70cea82422ac3f5ed4.",
+            "title": "OpenStreetMap node 7314312085 v1 · Niukaube Hill War Memorial",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/7314312085/1.json"
+          }
+        ],
+        "source_uri": "https://www.fijitimes.com.fj/fijis-most-powerful-hill-in-the-1800s/",
+        "title": "European War Memorial, Niukabe Hill, Levuka",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fjsupp-43.html",
+          "sha256": "1cab892946fddd626504afc62fcc78b8f8c33f35ab22b0c24b5dbec3f267b455",
+          "uri": "https://www.fijitimes.com.fj/fijis-most-powerful-hill-in-the-1800s/"
+        },
+        {
+          "filename": "osm-n7314312085-v1.json",
+          "sha256": "e71ef7c12d1c65fe5949996e5c38c8397ff875ebc6497a70cea82422ac3f5ed4",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/7314312085/1.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 968015602（版本 4）内的代表点。",
+        "point": [
+          177.4150723,
+          -17.8072711
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/968015602/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对照《斐济时报》社团百年报道，核对活动既在原址也在新庙举办。以楠迪同名印度教神庙轮廓定位新庙，区分原址和复建物。核对 OpenStreetMap way 968015602 v4 具名闭合轮廓，复算并验证面内质心，检查原件校验值及已有点位。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 968015602（版本 4）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "The Fiji Times",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The present temple in Nadi was among the venues for celebrations of the centenary of TISI Sangam.",
+        "description_zh": "楠迪现存神庙是当地社团百年纪念活动的场所之一，代表点取新庙，不代指社团成立时的旧址。",
+        "details": "楠迪现存神庙是当地社团百年纪念活动的场所之一，代表点取新庙，不代指社团成立时的旧址。",
+        "geography": {
+          "authority_id": "supplement:auth:fj-public:nadi-sri-siva",
+          "countries": [
+            "FJ"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 968015602（版本 4）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The present temple in Nadi was among the venues for celebrations of the centenary of TISI Sangam.",
+            "id": "auth:fj-public:nadi-sri-siva:source-1",
+            "license": null,
+            "publisher": "The Fiji Times",
+            "revision": "Public record. Original SHA-256 5e5c873b21a59b766f02019f87c81a986ac06736738e3d22e428ccacb09806b7.",
+            "title": "Honouring a century of legacy, service - The Fiji Times",
+            "uri": "https://www.fijitimes.com.fj/honouring-a-century-of-legacy-service/"
+          }
+        },
+        "id": "auth:fj-public:nadi-sri-siva",
+        "location_precision": null,
+        "names": [
+          "楠迪斯里希瓦苏布拉马尼亚神庙"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          177.4150723,
+          -17.8072711
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The present temple in Nadi was among the venues for celebrations of the centenary of TISI Sangam.",
+            "id": "auth:fj-public:nadi-sri-siva:source-1",
+            "license": null,
+            "publisher": "The Fiji Times",
+            "revision": "Public record. Original SHA-256 5e5c873b21a59b766f02019f87c81a986ac06736738e3d22e428ccacb09806b7.",
+            "title": "Honouring a century of legacy, service - The Fiji Times",
+            "uri": "https://www.fijitimes.com.fj/honouring-a-century-of-legacy-service/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Sri Siva Subramaniya Swami Temple, way 968015602.",
+            "id": "auth:fj-public:nadi-sri-siva:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-06-12T20:59:03Z Original SHA-256 0ae5e8d8d720edc45754e08630f5648f0740ebbaadb79ffc9592e5b8a01ab6f6.",
+            "title": "OpenStreetMap way 968015602 v4 · Sri Siva Subramaniya Swami Temple",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/968015602/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Sri Siva Subramaniya Swami Temple, way and nodes.",
+            "id": "auth:fj-public:nadi-sri-siva:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 4. Original SHA-256 4e503ecccb2940f6c6f1356893e7cd3b637a8ec104b1646701533c5df1901c2c.",
+            "title": "OpenStreetMap way 968015602 v4 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/968015602/full.json"
+          }
+        ],
+        "source_uri": "https://www.fijitimes.com.fj/honouring-a-century-of-legacy-service/",
+        "title": "Sri Siva Subramaniya Swami Temple, Nadi",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fjsupp-24.html",
+          "sha256": "5e5c873b21a59b766f02019f87c81a986ac06736738e3d22e428ccacb09806b7",
+          "uri": "https://www.fijitimes.com.fj/honouring-a-century-of-legacy-service/"
+        },
+        {
+          "filename": "osm-w968015602-v4.json",
+          "sha256": "0ae5e8d8d720edc45754e08630f5648f0740ebbaadb79ffc9592e5b8a01ab6f6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/968015602/4.json"
+        },
+        {
+          "filename": "osm-w968015602-geom.json",
+          "sha256": "4e503ecccb2940f6c6f1356893e7cd3b637a8ec104b1646701533c5df1901c2c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/968015602/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 13290160001（版本 1）的位置。",
+        "point": [
+          178.1417042,
+          -17.3739773
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/13290160001/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对照《斐济时报》关于酋长墓址及遗骸归返的两篇报道。区分国王路旁的墓址与数公里外的旧村，核对 Udre Udre 和 Udre-Udre 两种拼写。核对 OpenStreetMap node 13290160001 v1 具名节点坐标，检查原件校验值及已有点位。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 13290160001（版本 1）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "The Fiji Times",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "An account of the chief Udre Udre places his grave beside Kings Road in the Rakiraki area.",
+        "description_zh": "拉奇拉奇一带的乌德雷乌德雷酋长墓址，地方报道将其位置记为国王路旁。",
+        "details": "拉奇拉奇一带的乌德雷乌德雷酋长墓址，地方报道将其位置记为国王路旁。",
+        "geography": {
+          "authority_id": "supplement:auth:fj-public:rakiraki-udre-udre",
+          "countries": [
+            "FJ"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 13290160001（版本 1）的位置。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "An account of the chief Udre Udre places his grave beside Kings Road in the Rakiraki area.",
+            "id": "auth:fj-public:rakiraki-udre-udre:source-1",
+            "license": null,
+            "publisher": "The Fiji Times",
+            "revision": "Public record. Original SHA-256 f451da6837bac22ae97210f4f1a88fa47ba78c2f9a8a6635774ddefc15dc2a7b.",
+            "title": "Mystery surrounds Udre Udre's victim count - The Fiji Times",
+            "uri": "https://www.fijitimes.com.fj/mystery-surrounds-udre-udres-victim-count/"
+          }
+        },
+        "id": "auth:fj-public:rakiraki-udre-udre",
+        "location_precision": null,
+        "names": [
+          "拉奇拉奇乌德雷乌德雷墓址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          178.1417042,
+          -17.3739773
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "An account of the chief Udre Udre places his grave beside Kings Road in the Rakiraki area.",
+            "id": "auth:fj-public:rakiraki-udre-udre:source-1",
+            "license": null,
+            "publisher": "The Fiji Times",
+            "revision": "Public record. Original SHA-256 f451da6837bac22ae97210f4f1a88fa47ba78c2f9a8a6635774ddefc15dc2a7b.",
+            "title": "Mystery surrounds Udre Udre's victim count - The Fiji Times",
+            "uri": "https://www.fijitimes.com.fj/mystery-surrounds-udre-udres-victim-count/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The report recounts the opening of the tomb and later return of the chief’s remains.",
+            "id": "auth:fj-public:rakiraki-udre-udre:source-2",
+            "license": null,
+            "publisher": "The Fiji Times",
+            "revision": "Public record. Original SHA-256 81847440fe70112ab155d342493f264bc5649524de40576e01c7fc2fd1c9af98.",
+            "title": "Historic homecoming - Udre Udre’s remains return to Rakiraki after 86 years - The Fiji Times",
+            "uri": "https://www.fijitimes.com.fj/historic-homecoming-udre-udres-remains-return-to-rakiraki-after-86-years/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Udre-Udre Tomb, node 13290160001.",
+            "id": "auth:fj-public:rakiraki-udre-udre:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2025-11-09T04:39:07Z Original SHA-256 4d4eaabd7e22802c2ab99bb602fa4e541ea61cc4ae31dcd1e3c0b440313036b5.",
+            "title": "OpenStreetMap node 13290160001 v1 · Udre-Udre Tomb",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/13290160001/1.json"
+          }
+        ],
+        "source_uri": "https://www.fijitimes.com.fj/mystery-surrounds-udre-udres-victim-count/",
+        "title": "Udre Udre Tomb, Rakiraki",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fjsupp-19.html",
+          "sha256": "f451da6837bac22ae97210f4f1a88fa47ba78c2f9a8a6635774ddefc15dc2a7b",
+          "uri": "https://www.fijitimes.com.fj/mystery-surrounds-udre-udres-victim-count/"
+        },
+        {
+          "filename": "fjsupp-17.html",
+          "sha256": "81847440fe70112ab155d342493f264bc5649524de40576e01c7fc2fd1c9af98",
+          "uri": "https://www.fijitimes.com.fj/historic-homecoming-udre-udres-remains-return-to-rakiraki-after-86-years/"
+        },
+        {
+          "filename": "osm-n13290160001-v1.json",
+          "sha256": "4d4eaabd7e22802c2ab99bb602fa4e541ea61cc4ae31dcd1e3c0b440313036b5",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/13290160001/1.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 656339144（版本 2）内的代表点。",
+        "point": [
+          178.5525427,
+          -18.1045333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/656339144/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对照《斐济时报》两篇专题核对雷瓦河畔奈利利利村、鲁吉耶神父主持建堂与石料水运记录，轮廓为同名天主教主教座堂。核对 OpenStreetMap way 656339144 v2 具名闭合轮廓，复算并验证面内质心，检查原件校验值及已有点位。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 656339144（版本 2）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "The Fiji Times",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Father Emmanuel Rougier oversaw the construction of the Catholic cathedral in the riverside village of Naililili.",
+        "description_zh": "天主教神父埃马纽埃尔·鲁吉耶主持修建雷瓦河畔奈利利利村的主教座堂。",
+        "details": "天主教神父埃马纽埃尔·鲁吉耶主持修建雷瓦河畔奈利利利村的主教座堂。",
+        "geography": {
+          "authority_id": "supplement:auth:fj-public:rewa-naililili",
+          "countries": [
+            "FJ"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 656339144（版本 2）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Father Emmanuel Rougier oversaw the construction of the Catholic cathedral in the riverside village of Naililili.",
+            "id": "auth:fj-public:rewa-naililili:source-1",
+            "license": null,
+            "publisher": "The Fiji Times",
+            "revision": "Public record. Original SHA-256 25ddff7daabef49a9122b2c61a945abeb028fe83778547ba12246cdeb58d1f6d.",
+            "title": "DISCOVERING FIJI | From glory to ruin? Fiji’s 120-year-old cathedral needs restoration",
+            "uri": "https://www.fijitimes.com.fj/discovering-fiji-from-glory-to-ruin-fijis-120-year-old-cathedral-needs-restoration/"
+          }
+        },
+        "id": "auth:fj-public:rewa-naililili",
+        "location_precision": null,
+        "names": [
+          "雷瓦奈利利利主教座堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          178.5525427,
+          -18.1045333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Father Emmanuel Rougier oversaw the construction of the Catholic cathedral in the riverside village of Naililili.",
+            "id": "auth:fj-public:rewa-naililili:source-1",
+            "license": null,
+            "publisher": "The Fiji Times",
+            "revision": "Public record. Original SHA-256 25ddff7daabef49a9122b2c61a945abeb028fe83778547ba12246cdeb58d1f6d.",
+            "title": "DISCOVERING FIJI | From glory to ruin? Fiji’s 120-year-old cathedral needs restoration",
+            "uri": "https://www.fijitimes.com.fj/discovering-fiji-from-glory-to-ruin-fijis-120-year-old-cathedral-needs-restoration/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The account describes stone transported along the Rewa River for the cathedral.",
+            "id": "auth:fj-public:rewa-naililili:source-2",
+            "license": null,
+            "publisher": "The Fiji Times",
+            "revision": "Public record. Original SHA-256 732861eb2cefedd298ff5f63fe5c41ba67f748e2590b9f8604a91f39af5e5f45.",
+            "title": "DISCOVERING FIJI | From glory to ruin? - The Fiji Times",
+            "uri": "https://www.fijitimes.com.fj/discovering-fiji-from-glory-to-ruin/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Naililili Cathedral, way 656339144.",
+            "id": "auth:fj-public:rewa-naililili:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2021-02-11T01:36:06Z Original SHA-256 df584f5a19022e8844a962d3c177bcd6bcf2a64f934fef37a399ea5d0a4a3cb6.",
+            "title": "OpenStreetMap way 656339144 v2 · Naililili Cathedral",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/656339144/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Naililili Cathedral, way and nodes.",
+            "id": "auth:fj-public:rewa-naililili:source-4",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 2. Original SHA-256 b12ce16d233ebca0a67416ad0d66abd6c75fb178fb700893e0e46259459e42e8.",
+            "title": "OpenStreetMap way 656339144 v2 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/656339144/full.json"
+          }
+        ],
+        "source_uri": "https://www.fijitimes.com.fj/discovering-fiji-from-glory-to-ruin-fijis-120-year-old-cathedral-needs-restoration/",
+        "title": "Naililili Cathedral, Rewa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "fjsupp-30.html",
+          "sha256": "25ddff7daabef49a9122b2c61a945abeb028fe83778547ba12246cdeb58d1f6d",
+          "uri": "https://www.fijitimes.com.fj/discovering-fiji-from-glory-to-ruin-fijis-120-year-old-cathedral-needs-restoration/"
+        },
+        {
+          "filename": "fjsupp-28.html",
+          "sha256": "732861eb2cefedd298ff5f63fe5c41ba67f748e2590b9f8604a91f39af5e5f45",
+          "uri": "https://www.fijitimes.com.fj/discovering-fiji-from-glory-to-ruin/"
+        },
+        {
+          "filename": "osm-w656339144-v2.json",
+          "sha256": "df584f5a19022e8844a962d3c177bcd6bcf2a64f934fef37a399ea5d0a4a3cb6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/656339144/2.json"
+        },
+        {
+          "filename": "osm-w656339144-geom.json",
+          "sha256": "b12ce16d233ebca0a67416ad0d66abd6c75fb178fb700893e0e46259459e42e8",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/656339144/full.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "斐济莱武卡、雷瓦、楠迪与拉奇拉奇的历史地标"
+}

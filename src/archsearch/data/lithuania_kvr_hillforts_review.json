@@ -1,0 +1,2533 @@
+{
+  "base_count": 12629,
+  "base_ids_sha256": "4aabb3acec221ec0a703f3d988a686ff760f60ef4a446ea57bd1d02175ca6f4a",
+  "base_sites_sha256": "0e146ce98c727a57fc76b37dfd0fce19e58667efa6b551004b0155fdd5bd4721",
+  "cohort_version": "lithuania-kvr-hillforts-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 12070 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          25.402328,
+          55.3401717
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=12070",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 12070 的唯一对应。核实 Karališkių piliakalnio su gyvenviete piliakalnis、Molėtų r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 12070 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Molėtų r. sav. Its national register number is 12070.",
+        "description_zh": "立陶宛文化遗产登记号 12070 对应卡拉利什基艾山堡，属于山堡与聚落遗址群。名录所列市镇为 Molėtų r. sav.",
+        "details": "立陶宛文化遗产登记号 12070 对应卡拉利什基艾山堡，属于山堡与聚落遗址群。名录所列市镇为 Molėtų r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:12070",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 12070 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Karališkių piliakalnio su gyvenviete piliakalnis. Molėtų r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:12070:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 12070. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=12070 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 12070 · Karališkių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=12070"
+          }
+        },
+        "id": "auth:lt-kvr:12070",
+        "location_precision": null,
+        "names": [
+          "卡拉利什基艾山堡遗址",
+          "Karališkių piliakalnio su gyvenviete piliakalnis",
+          "Karališkių piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.402328,
+          55.3401717
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Karališkių piliakalnio su gyvenviete piliakalnis. Molėtų r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:12070:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 12070. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=12070 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 12070 · Karališkių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=12070"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=12070",
+        "title": "Karališkių Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=12070"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 12096 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          26.1928292,
+          55.0797366
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=12096",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 12096 的唯一对应。核实 Kavalčiukų piliakalnio su gyvenviete piliakalnis、Švenčionių r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 12096 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Švenčionių r. sav. Its national register number is 12096.",
+        "description_zh": "立陶宛文化遗产登记号 12096 对应卡瓦尔丘凯山堡，属于山堡与聚落遗址群。名录所列市镇为 Švenčionių r. sav.",
+        "details": "立陶宛文化遗产登记号 12096 对应卡瓦尔丘凯山堡，属于山堡与聚落遗址群。名录所列市镇为 Švenčionių r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:12096",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 12096 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Kavalčiukų piliakalnio su gyvenviete piliakalnis. Švenčionių r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:12096:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 12096. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=12096 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 12096 · Kavalčiukų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=12096"
+          }
+        },
+        "id": "auth:lt-kvr:12096",
+        "location_precision": null,
+        "names": [
+          "卡瓦尔丘凯山堡遗址",
+          "Kavalčiukų piliakalnio su gyvenviete piliakalnis",
+          "Kavalčiukų piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.1928292,
+          55.0797366
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kavalčiukų piliakalnio su gyvenviete piliakalnis. Švenčionių r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:12096:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 12096. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=12096 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 12096 · Kavalčiukų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=12096"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=12096",
+        "title": "Kavalčiukų Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=12096"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 16218 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          25.5032479,
+          55.8379734
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16218",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 16218 的唯一对应。核实 Rudžių piliakalnio su gyvenviete piliakalnis、Rokiškio r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 16218 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Rokiškio r. sav. Its national register number is 16218.",
+        "description_zh": "立陶宛文化遗产登记号 16218 对应鲁贾伊山堡，属于山堡与聚落遗址群。名录所列市镇为 Rokiškio r. sav.",
+        "details": "立陶宛文化遗产登记号 16218 对应鲁贾伊山堡，属于山堡与聚落遗址群。名录所列市镇为 Rokiškio r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:16218",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 16218 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Rudžių piliakalnio su gyvenviete piliakalnis. Rokiškio r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:16218:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 16218. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=16218 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 16218 · Rudžių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16218"
+          }
+        },
+        "id": "auth:lt-kvr:16218",
+        "location_precision": null,
+        "names": [
+          "鲁贾伊山堡遗址",
+          "Rudžių piliakalnio su gyvenviete piliakalnis",
+          "Rudžių piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.5032479,
+          55.8379734
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Rudžių piliakalnio su gyvenviete piliakalnis. Rokiškio r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:16218:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 16218. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=16218 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 16218 · Rudžių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16218"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16218",
+        "title": "Rudžių Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16218"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 16273 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          23.5970736,
+          54.3716483
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16273",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 16273 的唯一对应。核实 Giluičių piliakalnio su gyvenviete piliakalnis、Alytaus r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 16273 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Alytaus r. sav. Its national register number is 16273.",
+        "description_zh": "立陶宛文化遗产登记号 16273 对应吉卢恰伊山堡，属于山堡与聚落遗址群。名录所列市镇为 Alytaus r. sav.",
+        "details": "立陶宛文化遗产登记号 16273 对应吉卢恰伊山堡，属于山堡与聚落遗址群。名录所列市镇为 Alytaus r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:16273",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 16273 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Giluičių piliakalnio su gyvenviete piliakalnis. Alytaus r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:16273:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 16273. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=16273 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 16273 · Giluičių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16273"
+          }
+        },
+        "id": "auth:lt-kvr:16273",
+        "location_precision": null,
+        "names": [
+          "吉卢恰伊山堡遗址",
+          "Giluičių piliakalnio su gyvenviete piliakalnis",
+          "Giluičių piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.5970736,
+          54.3716483
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Giluičių piliakalnio su gyvenviete piliakalnis. Alytaus r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:16273:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 16273. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=16273 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 16273 · Giluičių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16273"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16273",
+        "title": "Giluičių Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16273"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 16309 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          21.7774175,
+          55.8871935
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16309",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 16309 的唯一对应。核实 Varkalių piliakalnio su gyvenviete piliakalnis、Plungės r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 16309 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Plungės r. sav. Its national register number is 16309.",
+        "description_zh": "立陶宛文化遗产登记号 16309 对应瓦尔卡利艾山堡，属于山堡与聚落遗址群。名录所列市镇为 Plungės r. sav.",
+        "details": "立陶宛文化遗产登记号 16309 对应瓦尔卡利艾山堡，属于山堡与聚落遗址群。名录所列市镇为 Plungės r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:16309",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 16309 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Varkalių piliakalnio su gyvenviete piliakalnis. Plungės r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:16309:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 16309. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=16309 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 16309 · Varkalių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16309"
+          }
+        },
+        "id": "auth:lt-kvr:16309",
+        "location_precision": null,
+        "names": [
+          "瓦尔卡利艾山堡遗址",
+          "Varkalių piliakalnio su gyvenviete piliakalnis",
+          "Varkalių piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          21.7774175,
+          55.8871935
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Varkalių piliakalnio su gyvenviete piliakalnis. Plungės r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:16309:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 16309. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=16309 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 16309 · Varkalių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16309"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16309",
+        "title": "Varkalių Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16309"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 16322 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          24.7008744,
+          54.6391977
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16322",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 16322 的唯一对应。核实 Bagdononių piliakalnio su gyvenviete piliakalnis、Trakų r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 16322 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Trakų r. sav. Its national register number is 16322.",
+        "description_zh": "立陶宛文化遗产登记号 16322 对应巴格多诺尼斯山堡，属于山堡与聚落遗址群。名录所列市镇为 Trakų r. sav.",
+        "details": "立陶宛文化遗产登记号 16322 对应巴格多诺尼斯山堡，属于山堡与聚落遗址群。名录所列市镇为 Trakų r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:16322",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 16322 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Bagdononių piliakalnio su gyvenviete piliakalnis. Trakų r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:16322:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 16322. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=16322 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 16322 · Bagdononių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16322"
+          }
+        },
+        "id": "auth:lt-kvr:16322",
+        "location_precision": null,
+        "names": [
+          "巴格多诺尼斯山堡遗址",
+          "Bagdononių piliakalnio su gyvenviete piliakalnis",
+          "Bagdononių piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          24.7008744,
+          54.6391977
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Bagdononių piliakalnio su gyvenviete piliakalnis. Trakų r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:16322:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 16322. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=16322 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 16322 · Bagdononių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16322"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16322",
+        "title": "Bagdononių Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=16322"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 1821 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          22.7842426,
+          56.1495679
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1821",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 1821 的唯一对应。核实 Papilės piliakalnio su gyvenviete piliakalnis、Akmenės r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 1821 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Akmenės r. sav. Its national register number is 1821.",
+        "description_zh": "立陶宛文化遗产登记号 1821 对应帕皮莱山堡，属于山堡与聚落遗址群。名录所列市镇为 Akmenės r. sav.",
+        "details": "立陶宛文化遗产登记号 1821 对应帕皮莱山堡，属于山堡与聚落遗址群。名录所列市镇为 Akmenės r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:1821",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 1821 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Papilės piliakalnio su gyvenviete piliakalnis. Akmenės r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:1821:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 1821. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=1821 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 1821 · Papilės piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1821"
+          }
+        },
+        "id": "auth:lt-kvr:1821",
+        "location_precision": null,
+        "names": [
+          "帕皮莱山堡遗址",
+          "Papilės piliakalnio su gyvenviete piliakalnis",
+          "Papilės piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          22.7842426,
+          56.1495679
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Papilės piliakalnio su gyvenviete piliakalnis. Akmenės r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:1821:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 1821. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=1821 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 1821 · Papilės piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1821"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1821",
+        "title": "Papilės Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1821"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 1938 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          24.9305522,
+          54.3232473
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1938",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 1938 的唯一对应。核实 Kiaulėkų piliakalnio su gyvenviete piliakalnis、Šalčininkų r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 1938 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Šalčininkų r. sav. Its national register number is 1938.",
+        "description_zh": "立陶宛文化遗产登记号 1938 对应基奥莱凯山堡，属于山堡与聚落遗址群。名录所列市镇为 Šalčininkų r. sav.",
+        "details": "立陶宛文化遗产登记号 1938 对应基奥莱凯山堡，属于山堡与聚落遗址群。名录所列市镇为 Šalčininkų r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:1938",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 1938 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Kiaulėkų piliakalnio su gyvenviete piliakalnis. Šalčininkų r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:1938:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 1938. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=1938 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 1938 · Kiaulėkų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1938"
+          }
+        },
+        "id": "auth:lt-kvr:1938",
+        "location_precision": null,
+        "names": [
+          "基奥莱凯山堡遗址",
+          "Kiaulėkų piliakalnio su gyvenviete piliakalnis",
+          "Kiaulėkų piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          24.9305522,
+          54.3232473
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kiaulėkų piliakalnio su gyvenviete piliakalnis. Šalčininkų r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:1938:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 1938. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=1938 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 1938 · Kiaulėkų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1938"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1938",
+        "title": "Kiaulėkų Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1938"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 1990 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          24.3270761,
+          55.0954812
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1990",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 1990 的唯一对应。核实 Gudžionių piliakalnio su gyvenviete piliakalnis、Jonavos r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 1990 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Jonavos r. sav. Its national register number is 1990.",
+        "description_zh": "立陶宛文化遗产登记号 1990 对应古焦尼斯山堡，属于山堡与聚落遗址群。名录所列市镇为 Jonavos r. sav.",
+        "details": "立陶宛文化遗产登记号 1990 对应古焦尼斯山堡，属于山堡与聚落遗址群。名录所列市镇为 Jonavos r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:1990",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 1990 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Gudžionių piliakalnio su gyvenviete piliakalnis. Jonavos r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:1990:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 1990. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=1990 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 1990 · Gudžionių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1990"
+          }
+        },
+        "id": "auth:lt-kvr:1990",
+        "location_precision": null,
+        "names": [
+          "古焦尼斯山堡遗址",
+          "Gudžionių piliakalnio su gyvenviete piliakalnis",
+          "Gudžionių piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          24.3270761,
+          55.0954812
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Gudžionių piliakalnio su gyvenviete piliakalnis. Jonavos r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:1990:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 1990. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=1990 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 1990 · Gudžionių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1990"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1990",
+        "title": "Gudžionių Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=1990"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 23855 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          23.5555308,
+          56.2468866
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=23855",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 23855 的唯一对应。核实 Kalnelio piliakalnio su gyvenviete piliakalnis、Joniškio r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 23855 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Joniškio r. sav. Its national register number is 23855.",
+        "description_zh": "立陶宛文化遗产登记号 23855 对应卡尔内利斯山堡，属于山堡与聚落遗址群。名录所列市镇为 Joniškio r. sav.",
+        "details": "立陶宛文化遗产登记号 23855 对应卡尔内利斯山堡，属于山堡与聚落遗址群。名录所列市镇为 Joniškio r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:23855",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 23855 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Kalnelio piliakalnio su gyvenviete piliakalnis. Joniškio r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:23855:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 23855. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=23855 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 23855 · Kalnelio piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=23855"
+          }
+        },
+        "id": "auth:lt-kvr:23855",
+        "location_precision": null,
+        "names": [
+          "卡尔内利斯山堡遗址",
+          "Kalnelio piliakalnio su gyvenviete piliakalnis",
+          "Kalnelio piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.5555308,
+          56.2468866
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kalnelio piliakalnio su gyvenviete piliakalnis. Joniškio r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:23855:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 23855. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=23855 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 23855 · Kalnelio piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=23855"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=23855",
+        "title": "Kalnelio Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=23855"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 3595 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          25.4434422,
+          55.4003871
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3595",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 3595 的唯一对应。核实 Vitkūnų piliakalnio su gyvenviete piliakalnis、Utenos r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 3595 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Utenos r. sav. Its national register number is 3595.",
+        "description_zh": "立陶宛文化遗产登记号 3595 对应维特库奈山堡，属于山堡与聚落遗址群。名录所列市镇为 Utenos r. sav.",
+        "details": "立陶宛文化遗产登记号 3595 对应维特库奈山堡，属于山堡与聚落遗址群。名录所列市镇为 Utenos r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:3595",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 3595 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Vitkūnų piliakalnio su gyvenviete piliakalnis. Utenos r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:3595:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 3595. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=3595 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 3595 · Vitkūnų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3595"
+          }
+        },
+        "id": "auth:lt-kvr:3595",
+        "location_precision": null,
+        "names": [
+          "维特库奈山堡遗址",
+          "Vitkūnų piliakalnio su gyvenviete piliakalnis",
+          "Vitkūnų piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.4434422,
+          55.4003871
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Vitkūnų piliakalnio su gyvenviete piliakalnis. Utenos r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:3595:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 3595. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=3595 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 3595 · Vitkūnų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3595"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3595",
+        "title": "Vitkūnų Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3595"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 3663 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          24.0331712,
+          54.1302222
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3663",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 3663 的唯一对应。核实 Radyščiaus piliakalnio su gyvenviete piliakalnis、Varėnos r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 3663 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Varėnos r. sav. Its national register number is 3663.",
+        "description_zh": "立陶宛文化遗产登记号 3663 对应拉迪什丘斯山堡，属于山堡与聚落遗址群。名录所列市镇为 Varėnos r. sav.",
+        "details": "立陶宛文化遗产登记号 3663 对应拉迪什丘斯山堡，属于山堡与聚落遗址群。名录所列市镇为 Varėnos r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:3663",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 3663 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Radyščiaus piliakalnio su gyvenviete piliakalnis. Varėnos r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:3663:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 3663. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=3663 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 3663 · Radyščiaus piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3663"
+          }
+        },
+        "id": "auth:lt-kvr:3663",
+        "location_precision": null,
+        "names": [
+          "拉迪什丘斯山堡遗址",
+          "Radyščiaus piliakalnio su gyvenviete piliakalnis",
+          "Radyščiaus piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          24.0331712,
+          54.1302222
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Radyščiaus piliakalnio su gyvenviete piliakalnis. Varėnos r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:3663:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 3663. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=3663 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 3663 · Radyščiaus piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3663"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3663",
+        "title": "Radyščiaus Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3663"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 3697 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          22.7833775,
+          54.4792986
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3697",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 3697 的唯一对应。核实 Dabravolės piliakalnio su gyvenviete piliakalnis、Vilkaviškio r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 3697 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Vilkaviškio r. sav. Its national register number is 3697.",
+        "description_zh": "立陶宛文化遗产登记号 3697 对应达布拉沃莱山堡，属于山堡与聚落遗址群。名录所列市镇为 Vilkaviškio r. sav.",
+        "details": "立陶宛文化遗产登记号 3697 对应达布拉沃莱山堡，属于山堡与聚落遗址群。名录所列市镇为 Vilkaviškio r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:3697",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 3697 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Dabravolės piliakalnio su gyvenviete piliakalnis. Vilkaviškio r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:3697:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 3697. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=3697 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 3697 · Dabravolės piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3697"
+          }
+        },
+        "id": "auth:lt-kvr:3697",
+        "location_precision": null,
+        "names": [
+          "达布拉沃莱山堡遗址",
+          "Dabravolės piliakalnio su gyvenviete piliakalnis",
+          "Dabravolės piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          22.7833775,
+          54.4792986
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Dabravolės piliakalnio su gyvenviete piliakalnis. Vilkaviškio r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:3697:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 3697. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=3697 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 3697 · Dabravolės piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3697"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3697",
+        "title": "Dabravolės Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=3697"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 5003 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          24.268366,
+          54.8003473
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5003",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 5003 的唯一对应。核实 Maisiejūnų piliakalnio su gyvenviete piliakalnis、Kaišiadorių r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 5003 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Kaišiadorių r. sav. Its national register number is 5003.",
+        "description_zh": "立陶宛文化遗产登记号 5003 对应迈谢尤奈山堡，属于山堡与聚落遗址群。名录所列市镇为 Kaišiadorių r. sav.",
+        "details": "立陶宛文化遗产登记号 5003 对应迈谢尤奈山堡，属于山堡与聚落遗址群。名录所列市镇为 Kaišiadorių r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:5003",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 5003 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Maisiejūnų piliakalnio su gyvenviete piliakalnis. Kaišiadorių r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5003:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5003. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5003 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5003 · Maisiejūnų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5003"
+          }
+        },
+        "id": "auth:lt-kvr:5003",
+        "location_precision": null,
+        "names": [
+          "迈谢尤奈山堡遗址",
+          "Maisiejūnų piliakalnio su gyvenviete piliakalnis",
+          "Maisiejūnų piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          24.268366,
+          54.8003473
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Maisiejūnų piliakalnio su gyvenviete piliakalnis. Kaišiadorių r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5003:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5003. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5003 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5003 · Maisiejūnų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5003"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5003",
+        "title": "Maisiejūnų Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5003"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 5082 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          23.6889577,
+          54.5540015
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5082",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 5082 的唯一对应。核实 Šakališkių piliakalnio su gyvenviete piliakalnis、Marijampolės sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 5082 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Marijampolės sav. Its national register number is 5082.",
+        "description_zh": "立陶宛文化遗产登记号 5082 对应沙卡利什凯山堡，属于山堡与聚落遗址群。名录所列市镇为 Marijampolės sav.",
+        "details": "立陶宛文化遗产登记号 5082 对应沙卡利什凯山堡，属于山堡与聚落遗址群。名录所列市镇为 Marijampolės sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:5082",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 5082 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Šakališkių piliakalnio su gyvenviete piliakalnis. Marijampolės sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5082:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5082. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5082 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5082 · Šakališkių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5082"
+          }
+        },
+        "id": "auth:lt-kvr:5082",
+        "location_precision": null,
+        "names": [
+          "沙卡利什凯山堡遗址",
+          "Šakališkių piliakalnio su gyvenviete piliakalnis",
+          "Šakališkių piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.6889577,
+          54.5540015
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Šakališkių piliakalnio su gyvenviete piliakalnis. Marijampolės sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5082:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5082. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5082 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5082 · Šakališkių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5082"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5082",
+        "title": "Šakališkių Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5082"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 5083 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          23.1259083,
+          54.4327852
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5083",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 5083 的唯一对应。核实 Menkupių piliakalnio su gyvenviete piliakalnis、Kalvarijos sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 5083 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Kalvarijos sav. Its national register number is 5083.",
+        "description_zh": "立陶宛文化遗产登记号 5083 对应门库皮艾山堡，属于山堡与聚落遗址群。名录所列市镇为 Kalvarijos sav.",
+        "details": "立陶宛文化遗产登记号 5083 对应门库皮艾山堡，属于山堡与聚落遗址群。名录所列市镇为 Kalvarijos sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:5083",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 5083 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Menkupių piliakalnio su gyvenviete piliakalnis. Kalvarijos sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5083:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5083. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5083 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5083 · Menkupių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5083"
+          }
+        },
+        "id": "auth:lt-kvr:5083",
+        "location_precision": null,
+        "names": [
+          "门库皮艾山堡遗址",
+          "Menkupių piliakalnio su gyvenviete piliakalnis",
+          "Menkupių piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.1259083,
+          54.4327852
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Menkupių piliakalnio su gyvenviete piliakalnis. Kalvarijos sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5083:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5083. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5083 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5083 · Menkupių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5083"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5083",
+        "title": "Menkupių Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5083"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 5188 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          21.1379939,
+          55.7706968
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5188",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 5188 的唯一对应。核实 Purmalių piliakalnio su gyvenviete piliakalnis、Klaipėdos m. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 5188 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Klaipėdos m. sav. Its national register number is 5188.",
+        "description_zh": "立陶宛文化遗产登记号 5188 对应普尔马利艾山堡，属于山堡与聚落遗址群。名录所列市镇为 Klaipėdos m. sav.",
+        "details": "立陶宛文化遗产登记号 5188 对应普尔马利艾山堡，属于山堡与聚落遗址群。名录所列市镇为 Klaipėdos m. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:5188",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 5188 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Purmalių piliakalnio su gyvenviete piliakalnis. Klaipėdos m. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5188:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5188. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5188 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5188 · Purmalių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5188"
+          }
+        },
+        "id": "auth:lt-kvr:5188",
+        "location_precision": null,
+        "names": [
+          "普尔马利艾山堡遗址",
+          "Purmalių piliakalnio su gyvenviete piliakalnis",
+          "Purmalių piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          21.1379939,
+          55.7706968
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Purmalių piliakalnio su gyvenviete piliakalnis. Klaipėdos m. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5188:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5188. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5188 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5188 · Purmalių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5188"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5188",
+        "title": "Purmalių Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5188"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 5226 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          21.4946552,
+          55.9411443
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5226",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 5226 的唯一对应。核实 Martynaičių piliakalnio su gyvenviete piliakalnis、Kretingos r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 5226 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Kretingos r. sav. Its national register number is 5226.",
+        "description_zh": "立陶宛文化遗产登记号 5226 对应马尔蒂奈恰伊山堡，属于山堡与聚落遗址群。名录所列市镇为 Kretingos r. sav.",
+        "details": "立陶宛文化遗产登记号 5226 对应马尔蒂奈恰伊山堡，属于山堡与聚落遗址群。名录所列市镇为 Kretingos r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:5226",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 5226 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Martynaičių piliakalnio su gyvenviete piliakalnis. Kretingos r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5226:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5226. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5226 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5226 · Martynaičių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5226"
+          }
+        },
+        "id": "auth:lt-kvr:5226",
+        "location_precision": null,
+        "names": [
+          "马尔蒂奈恰伊山堡遗址",
+          "Martynaičių piliakalnio su gyvenviete piliakalnis",
+          "Martynaičių piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          21.4946552,
+          55.9411443
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Martynaičių piliakalnio su gyvenviete piliakalnis. Kretingos r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5226:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5226. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5226 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5226 · Martynaičių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5226"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5226",
+        "title": "Martynaičių Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5226"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 5287 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          25.2781837,
+          55.8468694
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5287",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 5287 的唯一对应。核实 Vaduvų piliakalnio su gyvenviete piliakalnis、Kupiškio r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 5287 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Kupiškio r. sav. Its national register number is 5287.",
+        "description_zh": "立陶宛文化遗产登记号 5287 对应瓦杜沃斯山堡，属于山堡与聚落遗址群。名录所列市镇为 Kupiškio r. sav.",
+        "details": "立陶宛文化遗产登记号 5287 对应瓦杜沃斯山堡，属于山堡与聚落遗址群。名录所列市镇为 Kupiškio r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:5287",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 5287 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Vaduvų piliakalnio su gyvenviete piliakalnis. Kupiškio r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5287:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5287. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5287 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5287 · Vaduvų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5287"
+          }
+        },
+        "id": "auth:lt-kvr:5287",
+        "location_precision": null,
+        "names": [
+          "瓦杜沃斯山堡遗址",
+          "Vaduvų piliakalnio su gyvenviete piliakalnis",
+          "Vaduvų piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.2781837,
+          55.8468694
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Vaduvų piliakalnio su gyvenviete piliakalnis. Kupiškio r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5287:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5287. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5287 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5287 · Vaduvų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5287"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5287",
+        "title": "Vaduvų Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5287"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 5294 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          23.6071325,
+          54.0750855
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5294",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 5294 的唯一对应。核实 Paveisininkų piliakalnio su gyvenviete piliakalnis、Lazdijų r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 5294 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Lazdijų r. sav. Its national register number is 5294.",
+        "description_zh": "立陶宛文化遗产登记号 5294 对应帕韦西宁凯山堡，属于山堡与聚落遗址群。名录所列市镇为 Lazdijų r. sav.",
+        "details": "立陶宛文化遗产登记号 5294 对应帕韦西宁凯山堡，属于山堡与聚落遗址群。名录所列市镇为 Lazdijų r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:5294",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 5294 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Paveisininkų piliakalnio su gyvenviete piliakalnis. Lazdijų r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5294:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5294. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5294 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5294 · Paveisininkų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5294"
+          }
+        },
+        "id": "auth:lt-kvr:5294",
+        "location_precision": null,
+        "names": [
+          "帕韦西宁凯山堡遗址",
+          "Paveisininkų piliakalnio su gyvenviete piliakalnis",
+          "Paveisininkų piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.6071325,
+          54.0750855
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Paveisininkų piliakalnio su gyvenviete piliakalnis. Lazdijų r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5294:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5294. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5294 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5294 · Paveisininkų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5294"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5294",
+        "title": "Paveisininkų Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5294"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 5301 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          23.8671551,
+          54.0702081
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5301",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 5301 的唯一对应。核实 Černiauskų piliakalnio su gyvenviete piliakalnis、Druskininkų sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 5301 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Druskininkų sav. Its national register number is 5301.",
+        "description_zh": "立陶宛文化遗产登记号 5301 对应切尔尼奥斯凯山堡，属于山堡与聚落遗址群。名录所列市镇为 Druskininkų sav.",
+        "details": "立陶宛文化遗产登记号 5301 对应切尔尼奥斯凯山堡，属于山堡与聚落遗址群。名录所列市镇为 Druskininkų sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:5301",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 5301 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Černiauskų piliakalnio su gyvenviete piliakalnis. Druskininkų sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5301:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5301. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5301 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5301 · Černiauskų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5301"
+          }
+        },
+        "id": "auth:lt-kvr:5301",
+        "location_precision": null,
+        "names": [
+          "切尔尼奥斯凯山堡遗址",
+          "Černiauskų piliakalnio su gyvenviete piliakalnis",
+          "Černiauskų piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.8671551,
+          54.0702081
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Černiauskų piliakalnio su gyvenviete piliakalnis. Druskininkų sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5301:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5301. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5301 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5301 · Černiauskų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5301"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5301",
+        "title": "Černiauskų Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5301"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 5337 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          22.3033269,
+          56.2889702
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5337",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 5337 的唯一对应。核实 Daubarių piliakalnio su gyvenviete piliakalnis、Mažeikių r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 5337 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Mažeikių r. sav. Its national register number is 5337.",
+        "description_zh": "立陶宛文化遗产登记号 5337 对应道巴里艾山堡，属于山堡与聚落遗址群。名录所列市镇为 Mažeikių r. sav.",
+        "details": "立陶宛文化遗产登记号 5337 对应道巴里艾山堡，属于山堡与聚落遗址群。名录所列市镇为 Mažeikių r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:5337",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 5337 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Daubarių piliakalnio su gyvenviete piliakalnis. Mažeikių r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5337:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5337. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5337 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5337 · Daubarių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5337"
+          }
+        },
+        "id": "auth:lt-kvr:5337",
+        "location_precision": null,
+        "names": [
+          "道巴里艾山堡遗址",
+          "Daubarių piliakalnio su gyvenviete piliakalnis",
+          "Daubarių piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          22.3033269,
+          56.2889702
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Daubarių piliakalnio su gyvenviete piliakalnis. Mažeikių r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5337:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5337. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5337 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5337 · Daubarių piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5337"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5337",
+        "title": "Daubarių Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5337"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 5448 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          24.4597383,
+          56.1234674
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5448",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 5448 的唯一对应。核实 Ąžuolpamūšės piliakalnio su gyvenviete piliakalnis、Pasvalio r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 5448 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Pasvalio r. sav. Its national register number is 5448.",
+        "description_zh": "立陶宛文化遗产登记号 5448 对应阿茹奥尔帕穆谢山堡，属于山堡与聚落遗址群。名录所列市镇为 Pasvalio r. sav.",
+        "details": "立陶宛文化遗产登记号 5448 对应阿茹奥尔帕穆谢山堡，属于山堡与聚落遗址群。名录所列市镇为 Pasvalio r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:5448",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 5448 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Ąžuolpamūšės piliakalnio su gyvenviete piliakalnis. Pasvalio r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5448:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5448. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5448 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5448 · Ąžuolpamūšės piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5448"
+          }
+        },
+        "id": "auth:lt-kvr:5448",
+        "location_precision": null,
+        "names": [
+          "阿茹奥尔帕穆谢山堡遗址",
+          "Ąžuolpamūšės piliakalnio su gyvenviete piliakalnis",
+          "Ąžuolpamūšės piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          24.4597383,
+          56.1234674
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Ąžuolpamūšės piliakalnio su gyvenviete piliakalnis. Pasvalio r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5448:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5448. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5448 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5448 · Ąžuolpamūšės piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5448"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5448",
+        "title": "Ąžuolpamūšės Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5448"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 5505 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          24.0299323,
+          54.6656704
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5505",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 5505 的唯一对应。核实 Pagaršvio piliakalnio su gyvenviete piliakalnis、Prienų r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 5505 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Prienų r. sav. Its national register number is 5505.",
+        "description_zh": "立陶宛文化遗产登记号 5505 对应帕加尔什维斯山堡，属于山堡与聚落遗址群。名录所列市镇为 Prienų r. sav.",
+        "details": "立陶宛文化遗产登记号 5505 对应帕加尔什维斯山堡，属于山堡与聚落遗址群。名录所列市镇为 Prienų r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:5505",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 5505 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Pagaršvio piliakalnio su gyvenviete piliakalnis. Prienų r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5505:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5505. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5505 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5505 · Pagaršvio piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5505"
+          }
+        },
+        "id": "auth:lt-kvr:5505",
+        "location_precision": null,
+        "names": [
+          "帕加尔什维斯山堡遗址",
+          "Pagaršvio piliakalnio su gyvenviete piliakalnis",
+          "Pagaršvio piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          24.0299323,
+          54.6656704
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Pagaršvio piliakalnio su gyvenviete piliakalnis. Prienų r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5505:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5505. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5505 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5505 · Pagaršvio piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5505"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5505",
+        "title": "Pagaršvio Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5505"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 5657 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          24.9403679,
+          54.8221623
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5657",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 5657 的唯一对应。核实 Buivydų piliakalnio su gyvenviete piliakalnis、Vilniaus r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 5657 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Vilniaus r. sav. Its national register number is 5657.",
+        "description_zh": "立陶宛文化遗产登记号 5657 对应布伊维代山堡，属于山堡与聚落遗址群。名录所列市镇为 Vilniaus r. sav.",
+        "details": "立陶宛文化遗产登记号 5657 对应布伊维代山堡，属于山堡与聚落遗址群。名录所列市镇为 Vilniaus r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:5657",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 5657 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Buivydų piliakalnio su gyvenviete piliakalnis. Vilniaus r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5657:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5657. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5657 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5657 · Buivydų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5657"
+          }
+        },
+        "id": "auth:lt-kvr:5657",
+        "location_precision": null,
+        "names": [
+          "布伊维代山堡遗址",
+          "Buivydų piliakalnio su gyvenviete piliakalnis",
+          "Buivydų piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          24.9403679,
+          54.8221623
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Buivydų piliakalnio su gyvenviete piliakalnis. Vilniaus r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5657:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5657. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5657 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5657 · Buivydų piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5657"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5657",
+        "title": "Buivydų Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5657"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用立陶宛文化遗产登记 KVR 第 5688 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+        "point": [
+          25.889781,
+          55.6448582
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5688",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对 KVR 公开考古点原件、经纬度及 unikalus_kodas 5688 的唯一对应。核实 Verslavos piliakalnio su gyvenviete piliakalnis、Zarasų r. sav.、piliakalnis 组分类别、国家级和公开标记。署名及许可字段与已有同一图层的 LITHUANIA-PUBLIC-LICENSE 一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用立陶宛文化遗产登记 KVR 第 5688 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra"
+        ],
+        "description": "Lithuania’s register records this hillfort as a component of a hillfort and settlement complex in Zarasų r. sav. Its national register number is 5688.",
+        "description_zh": "立陶宛文化遗产登记号 5688 对应韦尔斯拉瓦山堡，属于山堡与聚落遗址群。名录所列市镇为 Zarasų r. sav.",
+        "details": "立陶宛文化遗产登记号 5688 对应韦尔斯拉瓦山堡，属于山堡与聚落遗址群。名录所列市镇为 Zarasų r. sav.",
+        "geography": {
+          "authority_id": "supplement:auth:lt-kvr:5688",
+          "countries": [
+            "LT"
+          ],
+          "note": "采用立陶宛文化遗产登记 KVR 第 5688 号公开点位，仅标示山堡这一组分，不据此定位周围聚落或确定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Verslavos piliakalnio su gyvenviete piliakalnis. Zarasų r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5688:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5688. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5688 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5688 · Verslavos piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5688"
+          }
+        },
+        "id": "auth:lt-kvr:5688",
+        "location_precision": null,
+        "names": [
+          "韦尔斯拉瓦山堡遗址",
+          "Verslavos piliakalnio su gyvenviete piliakalnis",
+          "Verslavos piliakalnis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.889781,
+          55.6448582
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Verslavos piliakalnio su gyvenviete piliakalnis. Zarasų r. sav., Paminklas, Nacionalinis.",
+            "id": "auth:lt-kvr:5688:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Kultūros paveldo departamentas prie Kultūros ministerijos / Valstybės duomenų agentūra",
+            "revision": "KVR unikalus_kodas 5688. Public archaeology point layer kvr_taskai_enriched. https://kvr.kpd.lt/heritage/Pages/KVRDetail.aspx?MC=5688 Original SHA-256 8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82.",
+            "title": "KVR 5688 · Verslavos piliakalnio su gyvenviete piliakalnis",
+            "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5688"
+          }
+        ],
+        "source_uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5688",
+        "title": "Verslavos Hillfort",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lt-arch-sites.json",
+          "sha256": "8e123a2c210875f762c7d6ea3115401b8b9e352f94b4e150dc8285edf2fe4b82",
+          "uri": "https://osp-sdg.stat.gov.lt/arcgis/rest/services/KPD/kvr_taskai_enriched/FeatureServer/0/query?where=archeologinis%3D1+AND+viesas%3D1&outFields=unikalus_kodas%2Cpavadinimas%2Cklasifikatorius%2Cstatusas%2Cadresas%2Ctipas%2Creiksmingumas%2Cviesas%2Cnuoroda%2Csav_pav%2Carcheologinis&outSR=4326&returnGeometry=true&orderByFields=unikalus_kodas&f=geojson#MC=5688"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "立陶宛山堡与聚落遗址群的山堡组分"
+}

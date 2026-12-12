@@ -712,6 +712,34 @@ const ArchSearchResearch = (() => {
             provenance: exportProvenance(true),
         };
     }
+    /** Only echo words from the submitted query. They are not matches or model output. */
+    function searchPhrases(query) {
+        const text = query.trim().replace(/\s+/gu, " ");
+        if (!text)
+            return [];
+        const subject = text.replace(/^(?:请)?(?:帮我)?(?:寻找|检索|搜索|查找|查询)\s*/u, "")
+            .replace(/[？?。！!]+$/u, "").trim() || text;
+        const phrases = new Set([subject]);
+        // Prefer whole clauses, keeping names such as 丝绸之路 and Monte Verde intact.
+        const parts = subject.split(/上的|的|以及|[，,、；;。？！!?]|\s+and\s+/iu)
+            .map(part => part.trim()).filter(part => part.length >= 2);
+        if (parts.length > 1) {
+            return [subject, ...new Set(parts)].slice(0, 5);
+        }
+        if (typeof Intl.Segmenter === "function") {
+            const words = new Intl.Segmenter("zh", { granularity: "word" }).segment(subject);
+            for (const { segment, isWordLike } of words) {
+                if (!isWordLike || segment.length < 2)
+                    continue;
+                if (/^(?:哪些|什么|有关|关于|以及|附近|遗址|the|of|and|in|for)$/iu.test(segment))
+                    continue;
+                phrases.add(segment);
+                if (phrases.size === 5)
+                    break;
+            }
+        }
+        return [...phrases];
+    }
     function createExampleIntent() {
         let sequence = 0;
         return {
@@ -733,6 +761,6 @@ const ArchSearchResearch = (() => {
             },
         };
     }
-    return { parseLink, parseView, parseBrowse, parseComparison, buildLink, createExport, createSiteExport, selectSearchExportEvidence, descriptionLabel, createExampleIntent, validYear, automaticPhaseYear, normalizeBBox, parseBBox, normalizeSubdivision, validateSubdivisionResponse, validateEnhancement, parseMinasSource, minasSourceFields, parseMerimeeSource, merimeeSourceFields };
+    return { parseLink, parseView, parseBrowse, parseComparison, buildLink, createExport, createSiteExport, selectSearchExportEvidence, descriptionLabel, searchPhrases, createExampleIntent, validYear, automaticPhaseYear, normalizeBBox, parseBBox, normalizeSubdivision, validateSubdivisionResponse, validateEnhancement, parseMinasSource, minasSourceFields, parseMerimeeSource, merimeeSourceFields };
 })();
 //# sourceMappingURL=research.js.map

@@ -1,0 +1,140 @@
+{
+  "base_count": 11072,
+  "base_ids_sha256": "4a3a9442b9443e0e2d094f4475cf30d74fd19518f669962ecdc834145f112b2f",
+  "base_sites_sha256": "f0c5536fa49d83478096e0589970eba2c62e7b22f6acedac38c7d66d91c8299f",
+  "cohort_version": "bouvet-meteor-research-landscape-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用挪威极地研究所公布的海角代表点，经纬度各保留三位小数。仅标示历史科学考察区，未定位具体采样点或建筑。",
+        "point": [
+          3.433,
+          -54.422
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.npolar.no/placename/87edc431-3caf-5b03-8add-851403ee4571",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取挪威极地研究所 Skrifter 175 印刷页 45、58、64、68 的 Kapp Meteor 熔岩古地磁研究及原文献，核对官方地名编号、三位小数坐标和最东端海角说明，排除南侧 1966 年建站考察区同址。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用挪威极地研究所公布的海角代表点，经纬度各保留三位小数。仅标示历史科学考察区，未定位具体采样点或建筑。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Tore Prestvik & Thore S. Winsnes · Norwegian Polar Institute",
+          "Norwegian Polar Institute",
+          "Norwegian Polar Institute · data.norge.no"
+        ],
+        "description": "The Norwegian Polar Institute’s 1981 expedition volume reviews a palaeomagnetic study of the lava sequence at Kapp Meteor, the easternmost cape of Bouvet Island.",
+        "description_zh": "挪威极地研究所1981年出版的考察报告回顾了布韦岛最东端梅特奥尔角的古地磁研究。考察对象为海角出露的熔岩层。",
+        "details": "挪威极地研究所1981年出版的考察报告回顾了布韦岛最东端梅特奥尔角的古地磁研究。考察对象为海角出露的熔岩层。",
+        "geography": {
+          "authority_id": "supplement:auth:bv-public:kapp-meteor-survey",
+          "countries": [
+            "BV"
+          ],
+          "note": "采用挪威极地研究所公布的海角代表点，经纬度各保留三位小数。仅标示历史科学考察区，未定位具体采样点或建筑。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The survey reviews a study of volcanic rocks at Kapp Meteor and cites the work by Løvlie and Furnes.",
+            "id": "auth:bv-public:kapp-meteor-survey:source-1",
+            "license": null,
+            "publisher": "Tore Prestvik & Thore S. Winsnes · Norwegian Polar Institute",
+            "revision": "NVA · Skrifter175.pdf, 1981, pp. 45, 58, 64, 68 (PDF pages 47, 60, 66, 70). Original SHA-256 e1eef30e7e905ec045619b6a5205e6596ff6ca96d9cc45c068f9dbe52caf934e.",
+            "title": "Geology of Bouvetøya, South Atlantic · Skrifter 175",
+            "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+          }
+        },
+        "id": "auth:bv-public:kapp-meteor-survey",
+        "location_precision": null,
+        "names": [
+          "布韦岛梅特奥尔角历史地质考察区",
+          "Cape Meteor",
+          "Kapp Meteor"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          3.433,
+          -54.422
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The survey reviews a study of volcanic rocks at Kapp Meteor and cites the work by Løvlie and Furnes.",
+            "id": "auth:bv-public:kapp-meteor-survey:source-1",
+            "license": null,
+            "publisher": "Tore Prestvik & Thore S. Winsnes · Norwegian Polar Institute",
+            "revision": "NVA · Skrifter175.pdf, 1981, pp. 45, 58, 64, 68 (PDF pages 47, 60, 66, 70). Original SHA-256 e1eef30e7e905ec045619b6a5205e6596ff6ca96d9cc45c068f9dbe52caf934e.",
+            "title": "Geology of Bouvetøya, South Atlantic · Skrifter 175",
+            "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official entry identifies the easternmost cape on the island, north of Svartstranda.",
+            "id": "auth:bv-public:kapp-meteor-survey:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "Norwegian Polar Institute",
+            "revision": "Official cape record, 2017-02-10 revision. Coordinate rounded to 0.001 degrees. Original SHA-256 c3b8a4ed0deb5a5a6e4f00294c9978379d02cdcd8b9eb5f400f0d0e14fc127ca.",
+            "title": "Kapp Meteor · B0 Stedsnavn, Bouvetøya",
+            "uri": "https://api.npolar.no/placename/87edc431-3caf-5b03-8add-851403ee4571"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The national catalogue confirms attribution terms for the place-name dataset.",
+            "id": "auth:bv-public:kapp-meteor-survey:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "Norwegian Polar Institute · data.norge.no",
+            "revision": "National data catalogue snapshot. Original SHA-256 8414b5391dcb5dfe191c35ccd3569d033724011ba212f642018aaa521da9ca2f.",
+            "title": "B0 Stedsnavn (Bouvetøya)",
+            "uri": "https://data.norge.no/en/datasets/37b6dd78-cd94-31ee-bf0c-9a4bf6a56a1e/b0-stedsnavn-bouvetoya"
+          }
+        ],
+        "source_uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928",
+        "title": "Kapp Meteor Historic Geological Survey Area, Bouvet Island",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bv-Skrifter175.pdf",
+          "sha256": "e1eef30e7e905ec045619b6a5205e6596ff6ca96d9cc45c068f9dbe52caf934e",
+          "uri": "https://nva.sikt.no/registration/01993e446085-41608a77-d338-47f2-b54b-a839fe1ed928"
+        },
+        {
+          "filename": "bv-meteor.json",
+          "sha256": "c3b8a4ed0deb5a5a6e4f00294c9978379d02cdcd8b9eb5f400f0d0e14fc127ca",
+          "uri": "https://api.npolar.no/placename/87edc431-3caf-5b03-8add-851403ee4571"
+        },
+        {
+          "filename": "bv-npi-license.html",
+          "sha256": "8414b5391dcb5dfe191c35ccd3569d033724011ba212f642018aaa521da9ca2f",
+          "uri": "https://data.norge.no/en/datasets/37b6dd78-cd94-31ee-bf0c-9a4bf6a56a1e/b0-stedsnavn-bouvetoya"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "布韦岛梅特奥尔角历史地质考察区"
+}

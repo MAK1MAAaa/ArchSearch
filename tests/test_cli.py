@@ -13,6 +13,28 @@ from archsearch import api, cli
 from archsearch.history import HistoryUnavailable
 
 
+@pytest.mark.parametrize(("flags", "reused"), [([], 3), ([], 1), (["--force"], 0)])
+def test_prepare_reports_reuse_separately_from_json(
+    flags: list[str], reused: int, tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    sites = ["a", "b", "c"]
+    prepare = Mock(return_value={"site_ids": sites})
+    monkeypatch.setattr(cli, "load_corpus", Mock(return_value=sites))
+    monkeypatch.setattr(cli, "prepare_index", prepare)
+    monkeypatch.setattr("sys.argv", ["archsearch", "--home", str(tmp_path), "prepare", *flags])
+    cli.main()
+    prepare.assert_called_once_with(sites, tmp_path, force=bool(flags), progress=cli._report_reuse)
+    prepare.call_args.kwargs["progress"](reused, len(sites))
+    captured = capsys.readouterr()
+    assert json.loads(captured.out) == {"ready": True, "count": 3}
+    if reused == len(sites):
+        assert "复用全部 3 条向量" in captured.err
+    else:
+        assert f"复用 {reused} 条向量" in captured.err
+        assert f"为 {3 - reused} 条资料生成向量" in captured.err
+
+
 def test_prepare_history_uses_home_without_loading_corpus_or_model(
     tmp_path: Path,
     monkeypatch: pytest.MonkeyPatch,

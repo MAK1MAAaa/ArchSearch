@@ -1,0 +1,3285 @@
+{
+  "base_count": 10415,
+  "base_ids_sha256": "e62805af314e5facb325d997d40470e1d31400f1905f7f16d46b4d160781fc32",
+  "base_sites_sha256": "1036a3919940e9141d762beeab9768e438320413f46a45d4797e3cb58ab3b699",
+  "cohort_version": "nicaraguan-leon-heritage-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "仅定位小堂，未单独增加学校点位。代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.878937,
+          12.434362
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/305062460/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第6页第21项，核对 Colegio y Capilla de la Asunción 对应条目。复建具名 OSM 轮廓 305062460 v4（Capilla La Asunción），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "仅定位小堂，未单独增加学校点位。代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The León inventory lists the chapel and school of La Asunción together. This point marks the chapel within that group.",
+        "description_zh": "莱昂文化名录将圣母升天小堂和学校合并登记，本条选取其中的小堂标示建筑群的位置。",
+        "details": "莱昂文化名录将圣母升天小堂和学校合并登记，本条选取其中的小堂标示建筑群的位置。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-asuncion-chapel",
+          "countries": [
+            "NI"
+          ],
+          "note": "仅定位小堂，未单独增加学校点位。代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Colegio y Capilla de la Asunción on page 6 as entry 21.",
+            "id": "auth:ni-public:leon-asuncion-chapel:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 6, entry 21. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+          }
+        },
+        "id": "auth:ni-public:leon-asuncion-chapel",
+        "location_precision": null,
+        "names": [
+          "Colegio y Capilla de la Asunción",
+          "尼加拉瓜莱昂圣母升天小堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.878937,
+          12.434362
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Colegio y Capilla de la Asunción on page 6 as entry 21.",
+            "id": "auth:ni-public:leon-asuncion-chapel:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 6, entry 21. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 305062460 and its member nodes map the extent associated with Capilla La Asunción.",
+            "id": "auth:ni-public:leon-asuncion-chapel:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 305062460, revision 4, complete geometry snapshot. Original SHA-256 adcc7dd714792444b3530b9f4f18ac02f91d110a9d5c323257d59da673b28b2e.",
+            "title": "OpenStreetMap · Capilla La Asunción · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/305062460/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Capilla La Asunción.",
+            "id": "auth:ni-public:leon-asuncion-chapel:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 4, 2020-03-01. Original SHA-256 f1daf96e262d6b425e265c92f7f1cfa5b3d006db2e19e67dcc194132d24e029b.",
+            "title": "OpenStreetMap · Capilla La Asunción · way 305062460",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/305062460/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-asuncion-chapel:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6",
+        "title": "La Asunción Chapel, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+        },
+        {
+          "filename": "osm-way-305062460.json",
+          "sha256": "adcc7dd714792444b3530b9f4f18ac02f91d110a9d5c323257d59da673b28b2e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/305062460/full.json"
+        },
+        {
+          "filename": "osm-way-305062460-4.json",
+          "sha256": "f1daf96e262d6b425e265c92f7f1cfa5b3d006db2e19e67dcc194132d24e029b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/305062460/4.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+        "point": [
+          -86.8738463956413,
+          12.4357030117156
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第5页第7项，核对 Iglesia de El Calvario 对应条目。以莱昂遗产图层 FID 5 的名称 IGLESIA EL CALVARIO 复核 Point 几何及经纬顺序。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "gustavoromanill_ucmadrid"
+        ],
+        "description": "The inventory lists El Calvario as a historic church in León, with a separate entry for the parish house.",
+        "description_zh": "莱昂加尔瓦略教堂及其司铎住宅分别登记在文化名录中，本条标示教堂。",
+        "details": "莱昂加尔瓦略教堂及其司铎住宅分别登记在文化名录中，本条标示教堂。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-calvario",
+          "countries": [
+            "NI"
+          ],
+          "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de El Calvario on page 5 as entry 7.",
+            "id": "auth:ni-public:leon-calvario:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 7. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          }
+        },
+        "id": "auth:ni-public:leon-calvario",
+        "location_precision": null,
+        "names": [
+          "Iglesia de El Calvario",
+          "尼加拉瓜莱昂加尔瓦略教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.8738463956413,
+          12.4357030117156
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de El Calvario on page 5 as entry 7.",
+            "id": "auth:ni-public:leon-calvario:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 7. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The named feature corresponds to Iglesia de El Calvario in León.",
+            "id": "auth:ni-public:leon-calvario:source-2",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Patrimonio_Iglesias_y_Ermitas, FID 5, geographic coordinates in EPSG:4326. Original SHA-256 b410f34af76aa2a3029541ebeb05e3e0aae345c6ea012bbe99ee464d4204f883.",
+            "title": "León · Patrimonio Iglesias y Ermitas · FID 5",
+            "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The item tags identify the city as León in Nicaragua.",
+            "id": "auth:ni-public:leon-calvario:source-3",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Service item 538822854dc64cc4b29526dbb3805ed2, published in 2015. Original SHA-256 5f6a5aa1b95ffa5c3f113ca373dda73a99e471266ee443220f02a61f68a07587.",
+            "title": "ArcGIS · Patrimonio Iglesias y Ermitas · León, Nicaragua",
+            "uri": "https://www.arcgis.com/sharing/rest/content/items/538822854dc64cc4b29526dbb3805ed2?f=pjson"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5",
+        "title": "El Calvario Church, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+        },
+        {
+          "filename": "a10-9-all.geojson",
+          "sha256": "b410f34af76aa2a3029541ebeb05e3e0aae345c6ea012bbe99ee464d4204f883",
+          "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+        },
+        {
+          "filename": "ni-9-item.json",
+          "sha256": "5f6a5aa1b95ffa5c3f113ca373dda73a99e471266ee443220f02a61f68a07587",
+          "uri": "https://www.arcgis.com/sharing/rest/content/items/538822854dc64cc4b29526dbb3805ed2?f=pjson"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.880664,
+          12.433709
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/312932871/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第9页第6项，核对 Teatro Municipal José de la Cruz Mena 对应条目。复建具名 OSM 轮廓 312932871 v4（Teatro Municipal José de la Cruz Mena），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The José de la Cruz Mena Municipal Theatre is recorded among León’s civic buildings in the national cultural heritage inventory.",
+        "description_zh": "莱昂市立何塞·德拉克鲁斯·梅纳剧院是尼加拉瓜文化机构列入莱昂公共建筑清单的剧场。",
+        "details": "莱昂市立何塞·德拉克鲁斯·梅纳剧院是尼加拉瓜文化机构列入莱昂公共建筑清单的剧场。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-cruz-mena-theatre",
+          "countries": [
+            "NI"
+          ],
+          "note": "代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Teatro Municipal José de la Cruz Mena on page 9 as entry 6.",
+            "id": "auth:ni-public:leon-cruz-mena-theatre:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 9, entry 6. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9"
+          }
+        },
+        "id": "auth:ni-public:leon-cruz-mena-theatre",
+        "location_precision": null,
+        "names": [
+          "Teatro Municipal José de la Cruz Mena",
+          "尼加拉瓜莱昂何塞·德拉克鲁斯·梅纳市立剧院"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.880664,
+          12.433709
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Teatro Municipal José de la Cruz Mena on page 9 as entry 6.",
+            "id": "auth:ni-public:leon-cruz-mena-theatre:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 9, entry 6. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 312932871 and its member nodes map the extent associated with Teatro Municipal José de la Cruz Mena.",
+            "id": "auth:ni-public:leon-cruz-mena-theatre:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 312932871, revision 4, complete geometry snapshot. Original SHA-256 48ec934c74ef89646bb04ebf0c0166ff20829aabc73a0d0d0ad155b7d0d9b834.",
+            "title": "OpenStreetMap · Teatro Municipal José de la Cruz Mena · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/312932871/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Teatro Municipal José de la Cruz Mena.",
+            "id": "auth:ni-public:leon-cruz-mena-theatre:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 4, 2025-07-27. Original SHA-256 ff66bae7304c99f6801d4f94a1023c3486c87dba1b31d9ff6a0d87cc4f2dab7c.",
+            "title": "OpenStreetMap · Teatro Municipal José de la Cruz Mena · way 312932871",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/312932871/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-cruz-mena-theatre:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9",
+        "title": "José de la Cruz Mena Municipal Theatre, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9"
+        },
+        {
+          "filename": "osm-way-312932871.json",
+          "sha256": "48ec934c74ef89646bb04ebf0c0166ff20829aabc73a0d0d0ad155b7d0d9b834",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/312932871/full.json"
+        },
+        {
+          "filename": "osm-way-312932871-4.json",
+          "sha256": "ff66bae7304c99f6801d4f94a1023c3486c87dba1b31d9ff6a0d87cc4f2dab7c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/312932871/4.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用圣堂院区范围。代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.877869,
+          12.426919
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/462827962/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第5页第11项，核对 Iglesia de Guadalupe 对应条目。另按国家旅游指南核对建筑、名称或区位说明。复建具名 OSM 轮廓 462827962 v2（Iglesia Guadalupe），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用圣堂院区范围。代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "Mapa Nacional de Turismo de Nicaragua",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Guadalupe sanctuary is in the neighbourhood of the same name, south of León’s central park.",
+        "description_zh": "瓜达卢佩圣堂位于莱昂中央公园以南的瓜达卢佩街区。名录将教堂与该地的桥梁和墓园分别登记。",
+        "details": "瓜达卢佩圣堂位于莱昂中央公园以南的瓜达卢佩街区。名录将教堂与该地的桥梁和墓园分别登记。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-guadalupe",
+          "countries": [
+            "NI"
+          ],
+          "note": "采用圣堂院区范围。代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de Guadalupe on page 5 as entry 11.",
+            "id": "auth:ni-public:leon-guadalupe:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 11. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          }
+        },
+        "id": "auth:ni-public:leon-guadalupe",
+        "location_precision": null,
+        "names": [
+          "Iglesia de Guadalupe",
+          "尼加拉瓜莱昂瓜达卢佩圣堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.877869,
+          12.426919
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de Guadalupe on page 5 as entry 11.",
+            "id": "auth:ni-public:leon-guadalupe:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 11. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The sanctuary is in the Guadalupe district south of Parque Central.",
+            "id": "auth:ni-public:leon-guadalupe:source-2",
+            "license": null,
+            "publisher": "Mapa Nacional de Turismo de Nicaragua",
+            "revision": "City guide, León. Santuario Nuestra Señora de Guadalupe. Original SHA-256 0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56.",
+            "title": "Municipio de León",
+            "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 462827962 and its member nodes map the extent associated with Iglesia Guadalupe.",
+            "id": "auth:ni-public:leon-guadalupe:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 462827962, revision 2, complete geometry snapshot. Original SHA-256 8379830cac667a1737e5411727d673d2ecf701d677bf846af9cfd4abd2ccab44.",
+            "title": "OpenStreetMap · Iglesia Guadalupe · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/462827962/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Iglesia Guadalupe.",
+            "id": "auth:ni-public:leon-guadalupe:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2022-03-13. Original SHA-256 e2aa2a36365c3ba27795f83e78b1fa5cc68fc755833fc0923cfb6f5599b3f221.",
+            "title": "OpenStreetMap · Iglesia Guadalupe · way 462827962",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/462827962/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-guadalupe:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5",
+        "title": "Guadalupe Sanctuary, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+        },
+        {
+          "filename": "ni-leon.html",
+          "sha256": "0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56",
+          "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+        },
+        {
+          "filename": "osm-way-462827962.json",
+          "sha256": "8379830cac667a1737e5411727d673d2ecf701d677bf846af9cfd4abd2ccab44",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/462827962/full.json"
+        },
+        {
+          "filename": "osm-way-462827962-2.json",
+          "sha256": "e2aa2a36365c3ba27795f83e78b1fa5cc68fc755833fc0923cfb6f5599b3f221",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/462827962/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+        "point": [
+          -86.8781821647846,
+          12.4302820036294
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Institucional/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第10页第17项，核对 Puente de Guadalupe 对应条目。以莱昂遗产图层 FID 20 的名称 PUENTE GUADALUPE 复核 Point 几何及经纬顺序。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "gustavoromanill_ucmadrid"
+        ],
+        "description": "Guadalupe Bridge is listed as a historic crossing in León, distinct from the cemetery walls of the same neighbourhood.",
+        "description_zh": "莱昂瓜达卢佩桥与同名墓园的残墙分别登记在文化名录的相邻条目中。",
+        "details": "莱昂瓜达卢佩桥与同名墓园的残墙分别登记在文化名录的相邻条目中。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-guadalupe-bridge",
+          "countries": [
+            "NI"
+          ],
+          "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Puente de Guadalupe on page 10 as entry 17.",
+            "id": "auth:ni-public:leon-guadalupe-bridge:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 10, entry 17. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=10"
+          }
+        },
+        "id": "auth:ni-public:leon-guadalupe-bridge",
+        "location_precision": null,
+        "names": [
+          "Puente de Guadalupe",
+          "尼加拉瓜莱昂瓜达卢佩桥"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.8781821647846,
+          12.4302820036294
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Puente de Guadalupe on page 10 as entry 17.",
+            "id": "auth:ni-public:leon-guadalupe-bridge:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 10, entry 17. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=10"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The named feature corresponds to Puente de Guadalupe in León.",
+            "id": "auth:ni-public:leon-guadalupe-bridge:source-2",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Patrimonio_Institucional, FID 20, geographic coordinates in EPSG:4326. Original SHA-256 a723bd8f19e75e7568bdecb15ea0aac07a7efbc76de0e9ad5001b4fa236a762e.",
+            "title": "León · Patrimonio Institucional · FID 20",
+            "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Institucional/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The item tags identify the city as León in Nicaragua.",
+            "id": "auth:ni-public:leon-guadalupe-bridge:source-3",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Service item 2b1c0d4fa27846338aff22f8a5f69033, published in 2015. Original SHA-256 be1037b2721117c5f642f41e3e0b7d5e2a4754b30641414b57ed43c73cec845b.",
+            "title": "ArcGIS · Patrimonio Institucional · León, Nicaragua",
+            "uri": "https://www.arcgis.com/sharing/rest/content/items/2b1c0d4fa27846338aff22f8a5f69033?f=pjson"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=10",
+        "title": "Guadalupe Bridge, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=10"
+        },
+        {
+          "filename": "a10-5-all.geojson",
+          "sha256": "a723bd8f19e75e7568bdecb15ea0aac07a7efbc76de0e9ad5001b4fa236a762e",
+          "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Institucional/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+        },
+        {
+          "filename": "ni-5-item.json",
+          "sha256": "be1037b2721117c5f642f41e3e0b7d5e2a4754b30641414b57ed43c73cec845b",
+          "uri": "https://www.arcgis.com/sharing/rest/content/items/2b1c0d4fa27846338aff22f8a5f69033?f=pjson"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+        "point": [
+          -86.8781262306466,
+          12.4227532437511
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Institucional/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第10页第16项，核对 Cementerio y restos de la Muralla de Guadalupe 对应条目。以莱昂遗产图层 FID 21 的名称 RUINAS DE MURALLA DEL CEMENTERIO GUADALUPE 复核 Point 几何及经纬顺序。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "gustavoromanill_ucmadrid"
+        ],
+        "description": "The cultural inventory lists Guadalupe Cemetery together with surviving portions of its perimeter wall.",
+        "description_zh": "莱昂文化名录将瓜达卢佩墓园及其围墙遗迹列为一项，本条采用残墙的代表点。",
+        "details": "莱昂文化名录将瓜达卢佩墓园及其围墙遗迹列为一项，本条采用残墙的代表点。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-guadalupe-walls",
+          "countries": [
+            "NI"
+          ],
+          "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Cementerio y restos de la Muralla de Guadalupe on page 10 as entry 16.",
+            "id": "auth:ni-public:leon-guadalupe-walls:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 10, entry 16. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=10"
+          }
+        },
+        "id": "auth:ni-public:leon-guadalupe-walls",
+        "location_precision": null,
+        "names": [
+          "Cementerio y restos de la Muralla de Guadalupe",
+          "尼加拉瓜莱昂瓜达卢佩墓园残墙"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.8781262306466,
+          12.4227532437511
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Cementerio y restos de la Muralla de Guadalupe on page 10 as entry 16.",
+            "id": "auth:ni-public:leon-guadalupe-walls:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 10, entry 16. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=10"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The named feature corresponds to Cementerio y restos de la Muralla de Guadalupe in León.",
+            "id": "auth:ni-public:leon-guadalupe-walls:source-2",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Patrimonio_Institucional, FID 21, geographic coordinates in EPSG:4326. Original SHA-256 a723bd8f19e75e7568bdecb15ea0aac07a7efbc76de0e9ad5001b4fa236a762e.",
+            "title": "León · Patrimonio Institucional · FID 21",
+            "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Institucional/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The item tags identify the city as León in Nicaragua.",
+            "id": "auth:ni-public:leon-guadalupe-walls:source-3",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Service item 2b1c0d4fa27846338aff22f8a5f69033, published in 2015. Original SHA-256 be1037b2721117c5f642f41e3e0b7d5e2a4754b30641414b57ed43c73cec845b.",
+            "title": "ArcGIS · Patrimonio Institucional · León, Nicaragua",
+            "uri": "https://www.arcgis.com/sharing/rest/content/items/2b1c0d4fa27846338aff22f8a5f69033?f=pjson"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=10",
+        "title": "Guadalupe Cemetery Wall Remains, León, Nicaragua",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=10"
+        },
+        {
+          "filename": "a10-5-all.geojson",
+          "sha256": "a723bd8f19e75e7568bdecb15ea0aac07a7efbc76de0e9ad5001b4fa236a762e",
+          "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Institucional/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+        },
+        {
+          "filename": "ni-5-item.json",
+          "sha256": "be1037b2721117c5f642f41e3e0b7d5e2a4754b30641414b57ed43c73cec845b",
+          "uri": "https://www.arcgis.com/sharing/rest/content/items/2b1c0d4fa27846338aff22f8a5f69033?f=pjson"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.878829,
+          12.432042
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/312935994/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第9页第13项，核对 Antigua Cárcel de la 21 对应条目。另按国家旅游指南核对建筑、名称或区位说明。复建具名 OSM 轮廓 312935994 v3（Museo de Leyendas y Tradiciones），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "Mapa Nacional de Turismo de Nicaragua",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The former prison known as La 21 became a museum of traditions and legends. The city guide describes surviving cells and walls.",
+        "description_zh": "莱昂二十一号旧监狱改作民间传说博物馆。国家旅游资料指出，旧牢房和部分围墙仍可辨认。",
+        "details": "莱昂二十一号旧监狱改作民间传说博物馆。国家旅游资料指出，旧牢房和部分围墙仍可辨认。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-la-21",
+          "countries": [
+            "NI"
+          ],
+          "note": "代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Antigua Cárcel de la 21 on page 9 as entry 13.",
+            "id": "auth:ni-public:leon-la-21:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 9, entry 13. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9"
+          }
+        },
+        "id": "auth:ni-public:leon-la-21",
+        "location_precision": null,
+        "names": [
+          "Antigua Cárcel de la 21",
+          "尼加拉瓜莱昂二十一号旧监狱与传说博物馆"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.878829,
+          12.432042
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Antigua Cárcel de la 21 on page 9 as entry 13.",
+            "id": "auth:ni-public:leon-la-21:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 9, entry 13. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum occupies the former prison and preserves some of its cells and walls.",
+            "id": "auth:ni-public:leon-la-21:source-2",
+            "license": null,
+            "publisher": "Mapa Nacional de Turismo de Nicaragua",
+            "revision": "City guide, León. Cárcel La 21. Original SHA-256 0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56.",
+            "title": "Municipio de León",
+            "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 312935994 and its member nodes map the extent associated with Museo de Leyendas y Tradiciones.",
+            "id": "auth:ni-public:leon-la-21:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 312935994, revision 3, complete geometry snapshot. Original SHA-256 f6f24a599a4d9461e0b3a9351479e8b03d3412d81129e1389d885dea94eddbf4.",
+            "title": "OpenStreetMap · Museo de Leyendas y Tradiciones · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/312935994/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Museo de Leyendas y Tradiciones.",
+            "id": "auth:ni-public:leon-la-21:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2024-05-18. Original SHA-256 4b60db445d5571adef25441c9a8ee81c7e892491c8e13f2a984e3b1942f65058.",
+            "title": "OpenStreetMap · Museo de Leyendas y Tradiciones · way 312935994",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/312935994/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-la-21:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9",
+        "title": "La 21 Former Prison and Museum, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9"
+        },
+        {
+          "filename": "ni-leon.html",
+          "sha256": "0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56",
+          "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+        },
+        {
+          "filename": "osm-way-312935994.json",
+          "sha256": "f6f24a599a4d9461e0b3a9351479e8b03d3412d81129e1389d885dea94eddbf4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/312935994/full.json"
+        },
+        {
+          "filename": "osm-way-312935994-3.json",
+          "sha256": "4b60db445d5571adef25441c9a8ee81c7e892491c8e13f2a984e3b1942f65058",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/312935994/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.878988,
+          12.43647
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/305067006/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第5页第5项，核对 Iglesia de La Merced 对应条目。另按国家旅游指南核对建筑、名称或区位说明。复建具名 OSM 轮廓 305067006 v2（Iglesia de la Merced），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "Mapa Nacional de Turismo de Nicaragua",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The tower of the León sanctuary of Nuestra Señora de la Merced was rebuilt in the late nineteenth century.",
+        "description_zh": "莱昂梅尔塞德教堂的塔楼在19世纪末重建。尼加拉瓜文化机构将它列入莱昂历史建筑名录。",
+        "details": "莱昂梅尔塞德教堂的塔楼在19世纪末重建。尼加拉瓜文化机构将它列入莱昂历史建筑名录。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-la-merced",
+          "countries": [
+            "NI"
+          ],
+          "note": "代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de La Merced on page 5 as entry 5.",
+            "id": "auth:ni-public:leon-la-merced:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 5. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          }
+        },
+        "id": "auth:ni-public:leon-la-merced",
+        "location_precision": null,
+        "names": [
+          "Iglesia de La Merced",
+          "尼加拉瓜莱昂梅尔塞德教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.878988,
+          12.43647
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de La Merced on page 5 as entry 5.",
+            "id": "auth:ni-public:leon-la-merced:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 5. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The guide describes the reconstruction of the church tower.",
+            "id": "auth:ni-public:leon-la-merced:source-2",
+            "license": null,
+            "publisher": "Mapa Nacional de Turismo de Nicaragua",
+            "revision": "City guide, León. Nuestra Señora de la Merced. Original SHA-256 0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56.",
+            "title": "Municipio de León",
+            "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 305067006 and its member nodes map the extent associated with Iglesia de la Merced.",
+            "id": "auth:ni-public:leon-la-merced:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 305067006, revision 2, complete geometry snapshot. Original SHA-256 d7ca8e1c9bbdc084735d20cead892dab61ce152302e8bb502e808c53ca6b2adf.",
+            "title": "OpenStreetMap · Iglesia de la Merced · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/305067006/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Iglesia de la Merced.",
+            "id": "auth:ni-public:leon-la-merced:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2024-05-18. Original SHA-256 d30fec7587c7673f39bd7e2d01e6b7bfcc63aac051f0f0d7b2e467e22375f96e.",
+            "title": "OpenStreetMap · Iglesia de la Merced · way 305067006",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/305067006/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-la-merced:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5",
+        "title": "La Merced Church, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+        },
+        {
+          "filename": "ni-leon.html",
+          "sha256": "0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56",
+          "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+        },
+        {
+          "filename": "osm-way-305067006.json",
+          "sha256": "d7ca8e1c9bbdc084735d20cead892dab61ce152302e8bb502e808c53ca6b2adf",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/305067006/full.json"
+        },
+        {
+          "filename": "osm-way-305067006-2.json",
+          "sha256": "d30fec7587c7673f39bd7e2d01e6b7bfcc63aac051f0f0d7b2e467e22375f96e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/305067006/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.883105,
+          12.432015
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/529864264/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第5页第12项，核对 Iglesia del Laborío 对应条目。另按国家旅游指南核对建筑、名称或区位说明。复建具名 OSM 轮廓 529864264 v3（Iglesia El Laborío），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "Mapa Nacional de Turismo de Nicaragua",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The parish church of San Nicolás de Tolentino in El Laborío is listed in the city inventory under its neighbourhood name.",
+        "description_zh": "这座圣尼古拉斯教堂坐落在莱昂拉沃里奥街区，文化名录用街区名称登记教堂，国家旅游资料补充了教堂全名。",
+        "details": "这座圣尼古拉斯教堂坐落在莱昂拉沃里奥街区，文化名录用街区名称登记教堂，国家旅游资料补充了教堂全名。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-laborio",
+          "countries": [
+            "NI"
+          ],
+          "note": "代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia del Laborío on page 5 as entry 12.",
+            "id": "auth:ni-public:leon-laborio:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 12. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          }
+        },
+        "id": "auth:ni-public:leon-laborio",
+        "location_precision": null,
+        "names": [
+          "Iglesia del Laborío",
+          "尼加拉瓜莱昂拉沃里奥圣尼古拉斯教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.883105,
+          12.432015
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia del Laborío on page 5 as entry 12.",
+            "id": "auth:ni-public:leon-laborio:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 12. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The city guide gives the full church name and its neighbourhood.",
+            "id": "auth:ni-public:leon-laborio:source-2",
+            "license": null,
+            "publisher": "Mapa Nacional de Turismo de Nicaragua",
+            "revision": "City guide, León. San Nicolas de Tolentino, Laborío. Original SHA-256 0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56.",
+            "title": "Municipio de León",
+            "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 529864264 and its member nodes map the extent associated with Iglesia El Laborío.",
+            "id": "auth:ni-public:leon-laborio:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 529864264, revision 3, complete geometry snapshot. Original SHA-256 71363528099de66cd16785a97558ac7c691b9c7e434dfea2e2ceb5de2b75d5db.",
+            "title": "OpenStreetMap · Iglesia El Laborío · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/529864264/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Iglesia El Laborío.",
+            "id": "auth:ni-public:leon-laborio:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2021-08-27. Original SHA-256 a0667fdf226d6ac318f427b4c7b65512620de79253bce85ee7f0be589103fcae.",
+            "title": "OpenStreetMap · Iglesia El Laborío · way 529864264",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/529864264/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-laborio:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5",
+        "title": "San Nicolás de Tolentino Church in El Laborío, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+        },
+        {
+          "filename": "ni-leon.html",
+          "sha256": "0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56",
+          "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+        },
+        {
+          "filename": "osm-way-529864264.json",
+          "sha256": "71363528099de66cd16785a97558ac7c691b9c7e434dfea2e2ceb5de2b75d5db",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/529864264/full.json"
+        },
+        {
+          "filename": "osm-way-529864264-3.json",
+          "sha256": "a0667fdf226d6ac318f427b4c7b65512620de79253bce85ee7f0be589103fcae",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/529864264/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.878411,
+          12.435487
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/462881887/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第17页第9项，核对 Mausoleo a los Héroes y Mártires de la Revolución 对应条目。复建具名 OSM 轮廓 462881887 v1（Mausoleo Heroes y Mártires de la Revolución），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The mausoleum commemorating revolutionary heroes and martyrs is included in the León inventory of historic sites.",
+        "description_zh": "莱昂革命英雄与烈士纪念陵是纪念性建筑，尼加拉瓜文化机构将它列入省内重要历史地点。",
+        "details": "莱昂革命英雄与烈士纪念陵是纪念性建筑，尼加拉瓜文化机构将它列入省内重要历史地点。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-martyrs-mausoleum",
+          "countries": [
+            "NI"
+          ],
+          "note": "代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Mausoleo a los Héroes y Mártires de la Revolución on page 17 as entry 9.",
+            "id": "auth:ni-public:leon-martyrs-mausoleum:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 17, entry 9. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=17"
+          }
+        },
+        "id": "auth:ni-public:leon-martyrs-mausoleum",
+        "location_precision": null,
+        "names": [
+          "Mausoleo a los Héroes y Mártires de la Revolución",
+          "尼加拉瓜莱昂革命英雄与烈士纪念陵"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.878411,
+          12.435487
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Mausoleo a los Héroes y Mártires de la Revolución on page 17 as entry 9.",
+            "id": "auth:ni-public:leon-martyrs-mausoleum:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 17, entry 9. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=17"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 462881887 and its member nodes map the extent associated with Mausoleo Heroes y Mártires de la Revolución.",
+            "id": "auth:ni-public:leon-martyrs-mausoleum:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 462881887, revision 1, complete geometry snapshot. Original SHA-256 e3f4939cb786fd48fb268cbe49654da10ebf42533db59dbaf7ffe46f6c9be16e.",
+            "title": "OpenStreetMap · Mausoleo Heroes y Mártires de la Revolución · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/462881887/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Mausoleo Heroes y Mártires de la Revolución.",
+            "id": "auth:ni-public:leon-martyrs-mausoleum:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 1, 2016-12-31. Original SHA-256 5bafe90d5bac0e100ce2415e04cd765162ce6fa25dce97e00abe77f896d25cd5.",
+            "title": "OpenStreetMap · Mausoleo Heroes y Mártires de la Revolución · way 462881887",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/462881887/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-martyrs-mausoleum:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=17",
+        "title": "Mausoleum of the Heroes and Martyrs of the Revolution, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=17"
+        },
+        {
+          "filename": "osm-way-462881887.json",
+          "sha256": "e3f4939cb786fd48fb268cbe49654da10ebf42533db59dbaf7ffe46f6c9be16e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/462881887/full.json"
+        },
+        {
+          "filename": "osm-way-462881887-1.json",
+          "sha256": "5bafe90d5bac0e100ce2415e04cd765162ce6fa25dce97e00abe77f896d25cd5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/462881887/1.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.873503,
+          12.44154
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/463534652/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第9页第12项，核对 Antigua Estación del Ferrocarril 对应条目。复建具名 OSM 轮廓 463534652 v4（Antigua Estación de Trenes），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The March 2023 inventory identifies the former León railway station as the site of the municipal music school.",
+        "description_zh": "2023年3月的莱昂文化名录将市立音乐学校的所在地记为旧火车站。",
+        "details": "2023年3月的莱昂文化名录将市立音乐学校的所在地记为旧火车站。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-railway-station",
+          "countries": [
+            "NI"
+          ],
+          "note": "代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Antigua Estación del Ferrocarril on page 9 as entry 12.",
+            "id": "auth:ni-public:leon-railway-station:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 9, entry 12. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9"
+          }
+        },
+        "id": "auth:ni-public:leon-railway-station",
+        "location_precision": null,
+        "names": [
+          "Antigua Estación del Ferrocarril",
+          "尼加拉瓜莱昂旧火车站"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.873503,
+          12.44154
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Antigua Estación del Ferrocarril on page 9 as entry 12.",
+            "id": "auth:ni-public:leon-railway-station:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 9, entry 12. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 463534652 and its member nodes map the extent associated with Antigua Estación de Trenes.",
+            "id": "auth:ni-public:leon-railway-station:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 463534652, revision 4, complete geometry snapshot. Original SHA-256 2472f957af4c17bb63c203c30678e977dfaa746a4dcb3e806bf9c9bc408be2ef.",
+            "title": "OpenStreetMap · Antigua Estación de Trenes · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/463534652/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Antigua Estación de Trenes.",
+            "id": "auth:ni-public:leon-railway-station:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 4, 2023-05-14. Original SHA-256 ddc4750e42c98a4455200331164e9108cb13667e98dfdab421d2f75363d7f025.",
+            "title": "OpenStreetMap · Antigua Estación de Trenes · way 463534652",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/463534652/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-railway-station:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9",
+        "title": "Former Railway Station, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9"
+        },
+        {
+          "filename": "osm-way-463534652.json",
+          "sha256": "2472f957af4c17bb63c203c30678e977dfaa746a4dcb3e806bf9c9bc408be2ef",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/463534652/full.json"
+        },
+        {
+          "filename": "osm-way-463534652-4.json",
+          "sha256": "ddc4750e42c98a4455200331164e9108cb13667e98dfdab421d2f75363d7f025",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/463534652/4.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.880334,
+          12.442101
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/336866331/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第5页第9项，核对 Iglesia de San Felipe 对应条目。另按国家旅游指南核对建筑、名称或区位说明。复建具名 OSM 轮廓 336866331 v5（Iglesia San Felipe），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "Mapa Nacional de Turismo de Nicaragua",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Recorded in the León heritage inventory, the church stands in the San Felipe district north of the centre.",
+        "description_zh": "圣费利佩教堂位于莱昂市中心以北的同名街区，列入尼加拉瓜文化机构的莱昂遗产名录。",
+        "details": "圣费利佩教堂位于莱昂市中心以北的同名街区，列入尼加拉瓜文化机构的莱昂遗产名录。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-san-felipe",
+          "countries": [
+            "NI"
+          ],
+          "note": "代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de San Felipe on page 5 as entry 9.",
+            "id": "auth:ni-public:leon-san-felipe:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 9. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          }
+        },
+        "id": "auth:ni-public:leon-san-felipe",
+        "location_precision": null,
+        "names": [
+          "Iglesia de San Felipe",
+          "尼加拉瓜莱昂圣费利佩教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.880334,
+          12.442101
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de San Felipe on page 5 as entry 9.",
+            "id": "auth:ni-public:leon-san-felipe:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 9. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The church is in the district that bears its name, north of the city centre.",
+            "id": "auth:ni-public:leon-san-felipe:source-2",
+            "license": null,
+            "publisher": "Mapa Nacional de Turismo de Nicaragua",
+            "revision": "City guide, León. San Felipe Apóstol. Original SHA-256 0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56.",
+            "title": "Municipio de León",
+            "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 336866331 and its member nodes map the extent associated with Iglesia San Felipe.",
+            "id": "auth:ni-public:leon-san-felipe:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 336866331, revision 5, complete geometry snapshot. Original SHA-256 6e031c74c667922fd4659172d4f947987a36db1684e538c2483d893117c760a3.",
+            "title": "OpenStreetMap · Iglesia San Felipe · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/336866331/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Iglesia San Felipe.",
+            "id": "auth:ni-public:leon-san-felipe:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 5, 2023-09-22. Original SHA-256 15a13ee0fd4693aa3c75062a3600458efb7100ece2cd0adb5fd930931be0c65b.",
+            "title": "OpenStreetMap · Iglesia San Felipe · way 336866331",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/336866331/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-san-felipe:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5",
+        "title": "San Felipe Church, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+        },
+        {
+          "filename": "ni-leon.html",
+          "sha256": "0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56",
+          "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+        },
+        {
+          "filename": "osm-way-336866331.json",
+          "sha256": "6e031c74c667922fd4659172d4f947987a36db1684e538c2483d893117c760a3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/336866331/full.json"
+        },
+        {
+          "filename": "osm-way-336866331-5.json",
+          "sha256": "15a13ee0fd4693aa3c75062a3600458efb7100ece2cd0adb5fd930931be0c65b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/336866331/5.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用圣何塞教堂宗教用地范围。代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.879153,
+          12.440895
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/464985984/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第5页第15项，核对 Iglesia de San José 对应条目。复建具名 OSM 轮廓 464985984 v2（Iglesia San José），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用圣何塞教堂宗教用地范围。代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The church of San José is a separately listed religious property in the León inventory of national cultural heritage.",
+        "description_zh": "莱昂圣何塞教堂是尼加拉瓜文化机构登记的宗教建筑，列于莱昂全国文化遗产清单的教堂组。",
+        "details": "莱昂圣何塞教堂是尼加拉瓜文化机构登记的宗教建筑，列于莱昂全国文化遗产清单的教堂组。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-san-jose",
+          "countries": [
+            "NI"
+          ],
+          "note": "采用圣何塞教堂宗教用地范围。代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de San José on page 5 as entry 15.",
+            "id": "auth:ni-public:leon-san-jose:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 15. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          }
+        },
+        "id": "auth:ni-public:leon-san-jose",
+        "location_precision": null,
+        "names": [
+          "Iglesia de San José",
+          "尼加拉瓜莱昂圣何塞教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.879153,
+          12.440895
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de San José on page 5 as entry 15.",
+            "id": "auth:ni-public:leon-san-jose:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 15. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 464985984 and its member nodes map the extent associated with Iglesia San José.",
+            "id": "auth:ni-public:leon-san-jose:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 464985984, revision 2, complete geometry snapshot. Original SHA-256 a766b79726faeb56f3edc2fa190706220fc6ccc9356e05f8e8e861143a473611.",
+            "title": "OpenStreetMap · Iglesia San José · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/464985984/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Iglesia San José.",
+            "id": "auth:ni-public:leon-san-jose:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2019-01-03. Original SHA-256 b1202c9fd077b63d519cc2fe2ce976a9e24eac2da7bac3926ce1f5d67d88e9ba.",
+            "title": "OpenStreetMap · Iglesia San José · way 464985984",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/464985984/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-san-jose:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5",
+        "title": "San José Church, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+        },
+        {
+          "filename": "osm-way-464985984.json",
+          "sha256": "a766b79726faeb56f3edc2fa190706220fc6ccc9356e05f8e8e861143a473611",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/464985984/full.json"
+        },
+        {
+          "filename": "osm-way-464985984-2.json",
+          "sha256": "b1202c9fd077b63d519cc2fe2ce976a9e24eac2da7bac3926ce1f5d67d88e9ba",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/464985984/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.881471,
+          12.434051
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/388108882/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第5页第10项，核对 Iglesia de San Juan de Dios 对应条目。另按国家旅游指南核对建筑、名称或区位说明。复建具名 OSM 轮廓 388108882 v2（Iglesia San Juan de Dios），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "Mapa Nacional de Turismo de Nicaragua",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The city guide places this historic church in El Sagrario, two blocks west of the central park.",
+        "description_zh": "圣胡安德迪奥斯教堂位于莱昂埃尔萨格拉里奥街区，在中央公园以西两个街区。",
+        "details": "圣胡安德迪奥斯教堂位于莱昂埃尔萨格拉里奥街区，在中央公园以西两个街区。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-san-juan-de-dios",
+          "countries": [
+            "NI"
+          ],
+          "note": "代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de San Juan de Dios on page 5 as entry 10.",
+            "id": "auth:ni-public:leon-san-juan-de-dios:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 10. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          }
+        },
+        "id": "auth:ni-public:leon-san-juan-de-dios",
+        "location_precision": null,
+        "names": [
+          "Iglesia de San Juan de Dios",
+          "尼加拉瓜莱昂圣胡安德迪奥斯教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.881471,
+          12.434051
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de San Juan de Dios on page 5 as entry 10.",
+            "id": "auth:ni-public:leon-san-juan-de-dios:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 10. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The city guide places the church west of Parque Central.",
+            "id": "auth:ni-public:leon-san-juan-de-dios:source-2",
+            "license": null,
+            "publisher": "Mapa Nacional de Turismo de Nicaragua",
+            "revision": "City guide, León. Iglesia San Juan de Dios. Original SHA-256 0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56.",
+            "title": "Municipio de León",
+            "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 388108882 and its member nodes map the extent associated with Iglesia San Juan de Dios.",
+            "id": "auth:ni-public:leon-san-juan-de-dios:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 388108882, revision 2, complete geometry snapshot. Original SHA-256 fa688985e919a3e4b2cb15aa7639f82bbc24b43cef8df6e2476583d51a50b27b.",
+            "title": "OpenStreetMap · Iglesia San Juan de Dios · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/388108882/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Iglesia San Juan de Dios.",
+            "id": "auth:ni-public:leon-san-juan-de-dios:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2016-05-02. Original SHA-256 8d04ea53a061dc1d9e1d1fd667d94a0127486184a089ed292911bedf7fa88825.",
+            "title": "OpenStreetMap · Iglesia San Juan de Dios · way 388108882",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/388108882/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-san-juan-de-dios:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5",
+        "title": "San Juan de Dios Church, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+        },
+        {
+          "filename": "ni-leon.html",
+          "sha256": "0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56",
+          "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+        },
+        {
+          "filename": "osm-way-388108882.json",
+          "sha256": "fa688985e919a3e4b2cb15aa7639f82bbc24b43cef8df6e2476583d51a50b27b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/388108882/full.json"
+        },
+        {
+          "filename": "osm-way-388108882-2.json",
+          "sha256": "8d04ea53a061dc1d9e1d1fd667d94a0127486184a089ed292911bedf7fa88825",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/388108882/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用教堂遗址轮廓，区别于邻近的在用教堂。代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.878506,
+          12.431388
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/236903163/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第5页第13项，核对 Ruinas de la Iglesia de San Sebastián 对应条目。复建具名 OSM 轮廓 236903163 v2（Ruinas de Iglesia San Sebastián），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "采用教堂遗址轮廓，区别于邻近的在用教堂。代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The León register distinguishes the ruined church of San Sebastián from the similarly named hermitage in Sutiaba.",
+        "description_zh": "莱昂圣塞瓦斯蒂安教堂遗址与苏蒂亚瓦同名小堂遗址分别列在文化名录第5页和第6页。",
+        "details": "莱昂圣塞瓦斯蒂安教堂遗址与苏蒂亚瓦同名小堂遗址分别列在文化名录第5页和第6页。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-san-sebastian-ruins",
+          "countries": [
+            "NI"
+          ],
+          "note": "采用教堂遗址轮廓，区别于邻近的在用教堂。代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Ruinas de la Iglesia de San Sebastián on page 5 as entry 13.",
+            "id": "auth:ni-public:leon-san-sebastian-ruins:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 13. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          }
+        },
+        "id": "auth:ni-public:leon-san-sebastian-ruins",
+        "location_precision": null,
+        "names": [
+          "Ruinas de la Iglesia de San Sebastián",
+          "尼加拉瓜莱昂圣塞瓦斯蒂安教堂遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.878506,
+          12.431388
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Ruinas de la Iglesia de San Sebastián on page 5 as entry 13.",
+            "id": "auth:ni-public:leon-san-sebastian-ruins:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 13. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 236903163 and its member nodes map the extent associated with Ruinas de Iglesia San Sebastián.",
+            "id": "auth:ni-public:leon-san-sebastian-ruins:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 236903163, revision 2, complete geometry snapshot. Original SHA-256 42173d6777e8169beceaf08fe5df57b7e1d5a18cd41ffcac5848a27e95f7a5da.",
+            "title": "OpenStreetMap · Ruinas de Iglesia San Sebastián · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/236903163/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Ruinas de Iglesia San Sebastián.",
+            "id": "auth:ni-public:leon-san-sebastian-ruins:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2020-03-09. Original SHA-256 98dc05faf9c42c62d2542d8fc798ed0ea5f23d255de6623526e11716f0f65de9.",
+            "title": "OpenStreetMap · Ruinas de Iglesia San Sebastián · way 236903163",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/236903163/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-san-sebastian-ruins:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5",
+        "title": "Ruins of San Sebastián Church, León, Nicaragua",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+        },
+        {
+          "filename": "osm-way-236903163.json",
+          "sha256": "42173d6777e8169beceaf08fe5df57b7e1d5a18cd41ffcac5848a27e95f7a5da",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/236903163/full.json"
+        },
+        {
+          "filename": "osm-way-236903163-2.json",
+          "sha256": "98dc05faf9c42c62d2542d8fc798ed0ea5f23d255de6623526e11716f0f65de9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/236903163/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+        "point": [
+          -86.8987123298373,
+          12.4289109234963
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第6页第18项，核对 Ruinas de Ermita San Andrés 对应条目。以莱昂遗产图层 FID 19 的名称 RUINAS ERMITA SAN ANDRÉS 复核 Point 几何及经纬顺序。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "gustavoromanill_ucmadrid"
+        ],
+        "description": "The ruins of the San Andrés hermitage in Sutiaba have their own entry in the inventory of historic properties in León.",
+        "description_zh": "苏蒂亚瓦的圣安德烈斯小堂遗址收录于莱昂文化遗产名录，见宗教建筑清单第18项。",
+        "details": "苏蒂亚瓦的圣安德烈斯小堂遗址收录于莱昂文化遗产名录，见宗教建筑清单第18项。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-sutiaba-andres",
+          "countries": [
+            "NI"
+          ],
+          "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Ruinas de Ermita San Andrés on page 6 as entry 18.",
+            "id": "auth:ni-public:leon-sutiaba-andres:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 6, entry 18. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+          }
+        },
+        "id": "auth:ni-public:leon-sutiaba-andres",
+        "location_precision": null,
+        "names": [
+          "Ruinas de Ermita San Andrés",
+          "尼加拉瓜莱昂苏蒂亚瓦圣安德烈斯小堂遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.8987123298373,
+          12.4289109234963
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Ruinas de Ermita San Andrés on page 6 as entry 18.",
+            "id": "auth:ni-public:leon-sutiaba-andres:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 6, entry 18. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The named feature corresponds to Ruinas de Ermita San Andrés in León.",
+            "id": "auth:ni-public:leon-sutiaba-andres:source-2",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Patrimonio_Iglesias_y_Ermitas, FID 19, geographic coordinates in EPSG:4326. Original SHA-256 b410f34af76aa2a3029541ebeb05e3e0aae345c6ea012bbe99ee464d4204f883.",
+            "title": "León · Patrimonio Iglesias y Ermitas · FID 19",
+            "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The item tags identify the city as León in Nicaragua.",
+            "id": "auth:ni-public:leon-sutiaba-andres:source-3",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Service item 538822854dc64cc4b29526dbb3805ed2, published in 2015. Original SHA-256 5f6a5aa1b95ffa5c3f113ca373dda73a99e471266ee443220f02a61f68a07587.",
+            "title": "ArcGIS · Patrimonio Iglesias y Ermitas · León, Nicaragua",
+            "uri": "https://www.arcgis.com/sharing/rest/content/items/538822854dc64cc4b29526dbb3805ed2?f=pjson"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6",
+        "title": "Ruins of the San Andrés Hermitage in Sutiaba, León, Nicaragua",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+        },
+        {
+          "filename": "a10-9-all.geojson",
+          "sha256": "b410f34af76aa2a3029541ebeb05e3e0aae345c6ea012bbe99ee464d4204f883",
+          "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+        },
+        {
+          "filename": "ni-9-item.json",
+          "sha256": "5f6a5aa1b95ffa5c3f113ca373dda73a99e471266ee443220f02a61f68a07587",
+          "uri": "https://www.arcgis.com/sharing/rest/content/items/538822854dc64cc4b29526dbb3805ed2?f=pjson"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "定位苏蒂亚瓦的教堂，与车站街区同名教堂分列。代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.89491,
+          12.433604
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/202900221/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第5页第3项，核对 Iglesia de San Juan Bautista de Sutiaba 对应条目。另按国家旅游指南核对建筑、名称或区位说明。复建具名 OSM 轮廓 202900221 v5（Iglesia de San Juan Bautista de Sutiava），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "定位苏蒂亚瓦的教堂，与车站街区同名教堂分列。代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "Mapa Nacional de Turismo de Nicaragua",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The church in Sutiaba is distinguished by its Baroque-influenced façade, with niches and engaged columns.",
+        "description_zh": "苏蒂亚瓦施洗圣约翰教堂正立面带有巴洛克风格，分层设置壁龛和附墙柱。",
+        "details": "苏蒂亚瓦施洗圣约翰教堂正立面带有巴洛克风格，分层设置壁龛和附墙柱。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-sutiaba-san-juan",
+          "countries": [
+            "NI"
+          ],
+          "note": "定位苏蒂亚瓦的教堂，与车站街区同名教堂分列。代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de San Juan Bautista de Sutiaba on page 5 as entry 3.",
+            "id": "auth:ni-public:leon-sutiaba-san-juan:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 3. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          }
+        },
+        "id": "auth:ni-public:leon-sutiaba-san-juan",
+        "location_precision": null,
+        "names": [
+          "Iglesia de San Juan Bautista de Sutiaba",
+          "尼加拉瓜莱昂苏蒂亚瓦施洗圣约翰教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.89491,
+          12.433604
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de San Juan Bautista de Sutiaba on page 5 as entry 3.",
+            "id": "auth:ni-public:leon-sutiaba-san-juan:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 3. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The guide describes the niches, attached columns and Baroque influence on the façade.",
+            "id": "auth:ni-public:leon-sutiaba-san-juan:source-2",
+            "license": null,
+            "publisher": "Mapa Nacional de Turismo de Nicaragua",
+            "revision": "City guide, León. Iglesia San Juan Bautista de Sutiaba. Original SHA-256 0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56.",
+            "title": "Municipio de León",
+            "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 202900221 and its member nodes map the extent associated with Iglesia de San Juan Bautista de Sutiava.",
+            "id": "auth:ni-public:leon-sutiaba-san-juan:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 202900221, revision 5, complete geometry snapshot. Original SHA-256 a96a35a3f0ccb8f14d7f0ca44594e7a5a7bf285159df29062b279d40b08627b2.",
+            "title": "OpenStreetMap · Iglesia de San Juan Bautista de Sutiava · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/202900221/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Iglesia de San Juan Bautista de Sutiava.",
+            "id": "auth:ni-public:leon-sutiaba-san-juan:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 5, 2025-01-06. Original SHA-256 1122d71707dd713b6fd9299077e9e25c75291e0aaf978d0f8580a8dda7617ca6.",
+            "title": "OpenStreetMap · Iglesia de San Juan Bautista de Sutiava · way 202900221",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/202900221/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-sutiaba-san-juan:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5",
+        "title": "San Juan Bautista Church in Sutiaba, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+        },
+        {
+          "filename": "ni-leon.html",
+          "sha256": "0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56",
+          "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+        },
+        {
+          "filename": "osm-way-202900221.json",
+          "sha256": "a96a35a3f0ccb8f14d7f0ca44594e7a5a7bf285159df29062b279d40b08627b2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/202900221/full.json"
+        },
+        {
+          "filename": "osm-way-202900221-5.json",
+          "sha256": "1122d71707dd713b6fd9299077e9e25c75291e0aaf978d0f8580a8dda7617ca6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/202900221/5.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+        "point": [
+          -86.8917306069862,
+          12.4333016123309
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第6页第17项，核对 Ermita San Pedro 对应条目。以莱昂遗产图层 FID 15 的名称 ERMITA DE SAN PEDRO 复核 Point 几何及经纬顺序。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "gustavoromanill_ucmadrid"
+        ],
+        "description": "The León register identifies the San Pedro hermitage among the religious buildings of Sutiaba.",
+        "description_zh": "圣佩德罗小堂是苏蒂亚瓦的宗教建筑，尼加拉瓜文化名录将其与邻近的几处小堂遗址分别登记。",
+        "details": "圣佩德罗小堂是苏蒂亚瓦的宗教建筑，尼加拉瓜文化名录将其与邻近的几处小堂遗址分别登记。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-sutiaba-san-pedro",
+          "countries": [
+            "NI"
+          ],
+          "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Ermita San Pedro on page 6 as entry 17.",
+            "id": "auth:ni-public:leon-sutiaba-san-pedro:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 6, entry 17. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+          }
+        },
+        "id": "auth:ni-public:leon-sutiaba-san-pedro",
+        "location_precision": null,
+        "names": [
+          "Ermita San Pedro",
+          "尼加拉瓜莱昂苏蒂亚瓦圣佩德罗小堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.8917306069862,
+          12.4333016123309
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Ermita San Pedro on page 6 as entry 17.",
+            "id": "auth:ni-public:leon-sutiaba-san-pedro:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 6, entry 17. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The named feature corresponds to Ermita San Pedro in León.",
+            "id": "auth:ni-public:leon-sutiaba-san-pedro:source-2",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Patrimonio_Iglesias_y_Ermitas, FID 15, geographic coordinates in EPSG:4326. Original SHA-256 b410f34af76aa2a3029541ebeb05e3e0aae345c6ea012bbe99ee464d4204f883.",
+            "title": "León · Patrimonio Iglesias y Ermitas · FID 15",
+            "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The item tags identify the city as León in Nicaragua.",
+            "id": "auth:ni-public:leon-sutiaba-san-pedro:source-3",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Service item 538822854dc64cc4b29526dbb3805ed2, published in 2015. Original SHA-256 5f6a5aa1b95ffa5c3f113ca373dda73a99e471266ee443220f02a61f68a07587.",
+            "title": "ArcGIS · Patrimonio Iglesias y Ermitas · León, Nicaragua",
+            "uri": "https://www.arcgis.com/sharing/rest/content/items/538822854dc64cc4b29526dbb3805ed2?f=pjson"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6",
+        "title": "San Pedro Hermitage in Sutiaba, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+        },
+        {
+          "filename": "a10-9-all.geojson",
+          "sha256": "b410f34af76aa2a3029541ebeb05e3e0aae345c6ea012bbe99ee464d4204f883",
+          "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+        },
+        {
+          "filename": "ni-9-item.json",
+          "sha256": "5f6a5aa1b95ffa5c3f113ca373dda73a99e471266ee443220f02a61f68a07587",
+          "uri": "https://www.arcgis.com/sharing/rest/content/items/538822854dc64cc4b29526dbb3805ed2?f=pjson"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+        "point": [
+          -86.8940769822586,
+          12.4353446477803
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第6页第20项，核对 Ruinas de Ermita Santiago 对应条目。以莱昂遗产图层 FID 18 的名称 RUINAS ERMITA SANTIAGO 复核 Point 几何及经纬顺序。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "gustavoromanill_ucmadrid"
+        ],
+        "description": "The ruins of the Santiago hermitage in Sutiaba have their own entry in the inventory of historic properties in León.",
+        "description_zh": "苏蒂亚瓦的圣地亚哥小堂遗址收录于莱昂文化遗产名录，见宗教建筑清单第20项。",
+        "details": "苏蒂亚瓦的圣地亚哥小堂遗址收录于莱昂文化遗产名录，见宗教建筑清单第20项。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-sutiaba-santiago",
+          "countries": [
+            "NI"
+          ],
+          "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Ruinas de Ermita Santiago on page 6 as entry 20.",
+            "id": "auth:ni-public:leon-sutiaba-santiago:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 6, entry 20. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+          }
+        },
+        "id": "auth:ni-public:leon-sutiaba-santiago",
+        "location_precision": null,
+        "names": [
+          "Ruinas de Ermita Santiago",
+          "尼加拉瓜莱昂苏蒂亚瓦圣地亚哥小堂遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.8940769822586,
+          12.4353446477803
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Ruinas de Ermita Santiago on page 6 as entry 20.",
+            "id": "auth:ni-public:leon-sutiaba-santiago:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 6, entry 20. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The named feature corresponds to Ruinas de Ermita Santiago in León.",
+            "id": "auth:ni-public:leon-sutiaba-santiago:source-2",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Patrimonio_Iglesias_y_Ermitas, FID 18, geographic coordinates in EPSG:4326. Original SHA-256 b410f34af76aa2a3029541ebeb05e3e0aae345c6ea012bbe99ee464d4204f883.",
+            "title": "León · Patrimonio Iglesias y Ermitas · FID 18",
+            "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The item tags identify the city as León in Nicaragua.",
+            "id": "auth:ni-public:leon-sutiaba-santiago:source-3",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Service item 538822854dc64cc4b29526dbb3805ed2, published in 2015. Original SHA-256 5f6a5aa1b95ffa5c3f113ca373dda73a99e471266ee443220f02a61f68a07587.",
+            "title": "ArcGIS · Patrimonio Iglesias y Ermitas · León, Nicaragua",
+            "uri": "https://www.arcgis.com/sharing/rest/content/items/538822854dc64cc4b29526dbb3805ed2?f=pjson"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6",
+        "title": "Ruins of the Santiago Hermitage in Sutiaba, León, Nicaragua",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+        },
+        {
+          "filename": "a10-9-all.geojson",
+          "sha256": "b410f34af76aa2a3029541ebeb05e3e0aae345c6ea012bbe99ee464d4204f883",
+          "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+        },
+        {
+          "filename": "ni-9-item.json",
+          "sha256": "5f6a5aa1b95ffa5c3f113ca373dda73a99e471266ee443220f02a61f68a07587",
+          "uri": "https://www.arcgis.com/sharing/rest/content/items/538822854dc64cc4b29526dbb3805ed2?f=pjson"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+        "point": [
+          -86.9025347793216,
+          12.4348795627984
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第6页第19项，核对 Ruinas de Ermita San Sebastián 对应条目。以莱昂遗产图层 FID 20 的名称 RUINAS DE ERMITA SAN SEBASTIÁN 复核 Point 几何及经纬顺序。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "gustavoromanill_ucmadrid"
+        ],
+        "description": "The ruins of the San Sebastián hermitage in Sutiaba have their own entry in the inventory of historic properties in León.",
+        "description_zh": "苏蒂亚瓦的圣塞瓦斯蒂安小堂遗址收录于莱昂文化遗产名录，见宗教建筑清单第19项。",
+        "details": "苏蒂亚瓦的圣塞瓦斯蒂安小堂遗址收录于莱昂文化遗产名录，见宗教建筑清单第19项。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-sutiaba-sebastian",
+          "countries": [
+            "NI"
+          ],
+          "note": "坐标沿用莱昂遗产专题图层的具名代表点，未测绘遗存边界。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Ruinas de Ermita San Sebastián on page 6 as entry 19.",
+            "id": "auth:ni-public:leon-sutiaba-sebastian:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 6, entry 19. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+          }
+        },
+        "id": "auth:ni-public:leon-sutiaba-sebastian",
+        "location_precision": null,
+        "names": [
+          "Ruinas de Ermita San Sebastián",
+          "尼加拉瓜莱昂苏蒂亚瓦圣塞瓦斯蒂安小堂遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.9025347793216,
+          12.4348795627984
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Ruinas de Ermita San Sebastián on page 6 as entry 19.",
+            "id": "auth:ni-public:leon-sutiaba-sebastian:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 6, entry 19. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The named feature corresponds to Ruinas de Ermita San Sebastián in León.",
+            "id": "auth:ni-public:leon-sutiaba-sebastian:source-2",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Patrimonio_Iglesias_y_Ermitas, FID 20, geographic coordinates in EPSG:4326. Original SHA-256 b410f34af76aa2a3029541ebeb05e3e0aae345c6ea012bbe99ee464d4204f883.",
+            "title": "León · Patrimonio Iglesias y Ermitas · FID 20",
+            "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The item tags identify the city as León in Nicaragua.",
+            "id": "auth:ni-public:leon-sutiaba-sebastian:source-3",
+            "license": null,
+            "publisher": "gustavoromanill_ucmadrid",
+            "revision": "Service item 538822854dc64cc4b29526dbb3805ed2, published in 2015. Original SHA-256 5f6a5aa1b95ffa5c3f113ca373dda73a99e471266ee443220f02a61f68a07587.",
+            "title": "ArcGIS · Patrimonio Iglesias y Ermitas · León, Nicaragua",
+            "uri": "https://www.arcgis.com/sharing/rest/content/items/538822854dc64cc4b29526dbb3805ed2?f=pjson"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6",
+        "title": "Ruins of the San Sebastián Hermitage in Sutiaba, León, Nicaragua",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+        },
+        {
+          "filename": "a10-9-all.geojson",
+          "sha256": "b410f34af76aa2a3029541ebeb05e3e0aae345c6ea012bbe99ee464d4204f883",
+          "uri": "https://services1.arcgis.com/wKWg6g7Ozgov9sfw/arcgis/rest/services/Patrimonio_Iglesias_y_Ermitas/FeatureServer/0/query?where=1%3D1&outFields=%2A&returnGeometry=true&outSR=4326&f=geojson&orderByFields=FID"
+        },
+        {
+          "filename": "ni-9-item.json",
+          "sha256": "5f6a5aa1b95ffa5c3f113ca373dda73a99e471266ee443220f02a61f68a07587",
+          "uri": "https://www.arcgis.com/sharing/rest/content/items/538822854dc64cc4b29526dbb3805ed2?f=pjson"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.879029,
+          12.43683
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/236903147/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第9页第8项，核对 Sede Central de la UNAN-León 对应条目。复建具名 OSM 轮廓 236903147 v5（Edificio Central UNAN-León），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The UNAN-León central building has a separate inventory entry from the university’s law faculty.",
+        "description_zh": "尼加拉瓜国立自治大学莱昂校区主楼和法学院在文化名录中分别登记，本条标示主楼。",
+        "details": "尼加拉瓜国立自治大学莱昂校区主楼和法学院在文化名录中分别登记，本条标示主楼。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-unan-central",
+          "countries": [
+            "NI"
+          ],
+          "note": "代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Sede Central de la UNAN-León on page 9 as entry 8.",
+            "id": "auth:ni-public:leon-unan-central:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 9, entry 8. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9"
+          }
+        },
+        "id": "auth:ni-public:leon-unan-central",
+        "location_precision": null,
+        "names": [
+          "Sede Central de la UNAN-León",
+          "尼加拉瓜莱昂国立自治大学莱昂校区主楼"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.879029,
+          12.43683
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Sede Central de la UNAN-León on page 9 as entry 8.",
+            "id": "auth:ni-public:leon-unan-central:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 9, entry 8. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 236903147 and its member nodes map the extent associated with Edificio Central UNAN-León.",
+            "id": "auth:ni-public:leon-unan-central:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 236903147, revision 5, complete geometry snapshot. Original SHA-256 cf264b15636af4383c39dffdca1fed2d5bc51bd0cf322122f485efabc46ace62.",
+            "title": "OpenStreetMap · Edificio Central UNAN-León · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/236903147/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Edificio Central UNAN-León.",
+            "id": "auth:ni-public:leon-unan-central:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 5, 2024-05-18. Original SHA-256 4d57d272ef85f5e85a55d794219f668fb92e42045c50089b8c980aff3a5c5044.",
+            "title": "OpenStreetMap · Edificio Central UNAN-León · way 236903147",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/236903147/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-unan-central:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9",
+        "title": "UNAN Central Building, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=9"
+        },
+        {
+          "filename": "osm-way-236903147.json",
+          "sha256": "cf264b15636af4383c39dffdca1fed2d5bc51bd0cf322122f485efabc46ace62",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/236903147/full.json"
+        },
+        {
+          "filename": "osm-way-236903147-5.json",
+          "sha256": "4d57d272ef85f5e85a55d794219f668fb92e42045c50089b8c980aff3a5c5044",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/236903147/5.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "依据同名遗迹地图节点标示遗址。",
+        "point": [
+          -86.897003,
+          12.4327097
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/5315723254/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第6页第16项，核对 Ruinas de la Iglesia de Veracruz 对应条目。核对 OSM 节点 5315723254 v2（Iglesia Veracruz）的遗址标签与经纬度。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "依据同名遗迹地图节点标示遗址。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Veracruz church ruins are listed among the historic religious sites of Sutiaba in León.",
+        "description_zh": "这处韦拉克鲁斯教堂遗址位于莱昂苏蒂亚瓦。尼加拉瓜文化机构将其单独列在当地宗教遗存清单中。",
+        "details": "这处韦拉克鲁斯教堂遗址位于莱昂苏蒂亚瓦。尼加拉瓜文化机构将其单独列在当地宗教遗存清单中。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-veracruz-ruins",
+          "countries": [
+            "NI"
+          ],
+          "note": "依据同名遗迹地图节点标示遗址。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Ruinas de la Iglesia de Veracruz on page 6 as entry 16.",
+            "id": "auth:ni-public:leon-veracruz-ruins:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 6, entry 16. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+          }
+        },
+        "id": "auth:ni-public:leon-veracruz-ruins",
+        "location_precision": null,
+        "names": [
+          "Ruinas de la Iglesia de Veracruz",
+          "尼加拉瓜莱昂苏蒂亚瓦韦拉克鲁斯教堂遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.897003,
+          12.4327097
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Ruinas de la Iglesia de Veracruz on page 6 as entry 16.",
+            "id": "auth:ni-public:leon-veracruz-ruins:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 6, entry 16. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped node named Iglesia Veracruz.",
+            "id": "auth:ni-public:leon-veracruz-ruins:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2026-07-19. Original SHA-256 d791e5f6301e45cea9080a3490efcac8abfc54b0cbe86b5a10a5a26cfe981f0e.",
+            "title": "OpenStreetMap · Iglesia Veracruz · node 5315723254",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/5315723254/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-veracruz-ruins:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6",
+        "title": "Veracruz Church Ruins in Sutiaba, León, Nicaragua",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=6"
+        },
+        {
+          "filename": "osm-node-5315723254-2.json",
+          "sha256": "d791e5f6301e45cea9080a3490efcac8abfc54b0cbe86b5a10a5a26cfe981f0e",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/5315723254/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表点取自所列地图要素的闭合轮廓内部。",
+        "point": [
+          -86.884603,
+          12.43699
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/387958232/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重读尼加拉瓜文化机构《莱昂文化遗产地图》第5页第14项，核对 Iglesia de Zaragoza 对应条目。另按国家旅游指南核对建筑、名称或区位说明。复建具名 OSM 轮廓 387958232 v3（Iglesia Nuestra Señora del Pilar de Zaragoza），闭合面内部代表点复算一致。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "代表点取自所列地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto Nicaragüense de Cultura",
+          "Mapa Nacional de Turismo de Nicaragua",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The city guide records the construction of the Zaragoza church between 1884 and 1934 and describes its mix of architectural styles.",
+        "description_zh": "萨拉戈萨街区的皮拉尔圣母教堂融合多种建筑风格。尼加拉瓜国家旅游资料将其营建时间记为1884至1934年。",
+        "details": "萨拉戈萨街区的皮拉尔圣母教堂融合多种建筑风格。尼加拉瓜国家旅游资料将其营建时间记为1884至1934年。",
+        "geography": {
+          "authority_id": "supplement:auth:ni-public:leon-zaragoza",
+          "countries": [
+            "NI"
+          ],
+          "note": "代表点取自所列地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de Zaragoza on page 5 as entry 14.",
+            "id": "auth:ni-public:leon-zaragoza:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 14. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          }
+        },
+        "id": "auth:ni-public:leon-zaragoza",
+        "location_precision": null,
+        "names": [
+          "Iglesia de Zaragoza",
+          "尼加拉瓜莱昂萨拉戈萨皮拉尔圣母教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -86.884603,
+          12.43699
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The León inventory identifies Iglesia de Zaragoza on page 5 as entry 14.",
+            "id": "auth:ni-public:leon-zaragoza:source-1",
+            "license": null,
+            "publisher": "Instituto Nicaragüense de Cultura",
+            "revision": "March 2023, p. 5, entry 14. Original SHA-256 d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c.",
+            "title": "Mapa de patrimonios artísticos y culturales del departamento de León",
+            "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The guide identifies the Zaragoza church and its construction interval.",
+            "id": "auth:ni-public:leon-zaragoza:source-2",
+            "license": null,
+            "publisher": "Mapa Nacional de Turismo de Nicaragua",
+            "revision": "City guide, León. Nuestra Señora del Pilar, Zaragoza. Original SHA-256 0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56.",
+            "title": "Municipio de León",
+            "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 387958232 and its member nodes map the extent associated with Iglesia Nuestra Señora del Pilar de Zaragoza.",
+            "id": "auth:ni-public:leon-zaragoza:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 387958232, revision 3, complete geometry snapshot. Original SHA-256 7e9369ac052764b075216581847438f776b4a518b3c79ef19fd7731b95f62d76.",
+            "title": "OpenStreetMap · Iglesia Nuestra Señora del Pilar de Zaragoza · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/387958232/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named Iglesia Nuestra Señora del Pilar de Zaragoza.",
+            "id": "auth:ni-public:leon-zaragoza:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2016-05-19. Original SHA-256 74bba20d8dabae4e37aeddb8f9837b1511d35c03da435a7e14a0bebdde30abbd.",
+            "title": "OpenStreetMap · Iglesia Nuestra Señora del Pilar de Zaragoza · way 387958232",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/387958232/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:ni-public:leon-zaragoza:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5",
+        "title": "Nuestra Señora del Pilar Church in Zaragoza, León, Nicaragua",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ni-leon.pdf",
+          "sha256": "d7b2313141b476316b44ea496f610e2df137c3706cdd996901e3437fabff945c",
+          "uri": "https://www.inc.gob.ni/wp-content/uploads/2023/03/LEO%CC%81N-31-03-2023.pdf#page=5"
+        },
+        {
+          "filename": "ni-leon.html",
+          "sha256": "0bbe59da2890856e93abe42f3e1798973487245f5297e8a742f53c54a171ed56",
+          "uri": "https://www.mapanicaragua.com/municipio-de-leon/"
+        },
+        {
+          "filename": "osm-way-387958232.json",
+          "sha256": "7e9369ac052764b075216581847438f776b4a518b3c79ef19fd7731b95f62d76",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/387958232/full.json"
+        },
+        {
+          "filename": "osm-way-387958232-3.json",
+          "sha256": "74bba20d8dabae4e37aeddb8f9837b1511d35c03da435a7e14a0bebdde30abbd",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/387958232/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "尼加拉瓜莱昂历史建筑与宗教遗址"
+}

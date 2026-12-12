@@ -56,10 +56,10 @@ def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(
 ) -> None:
     with TestClient(create_app(home=tmp_path, sites=shipped_corpus)) as client:
         coverage = client.get("/api/coverage").json()
-        assert coverage["total"] == 9334 and coverage["corpus_version"] == "global-v29"
+        assert coverage["total"] == 12980 and coverage["corpus_version"] == "global-v30"
         assert len(coverage["countries"]) == 248 and len(coverage["regions"]) == 7
         countries = {row["id"]: row["count"] for row in coverage["countries"]}
-        assert countries["AU"] == 113 and countries["NF"] == 16
+        assert countries["AU"] == 113 and countries["NF"] == 22
         nf = client.get("/api/sites", params={"country": "NF"}).json()
         mapped_ids = {
             "auth:nf-public:Q103403723", "auth:nf-public:Q85806395",
@@ -74,8 +74,14 @@ def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(
             "auth:nf-public:kingston-salt-house-ruins",
             "auth:nf-public:anson-bay-historic-pacific-cable-landing-locality",
             "auth:nf-public:bailey-family-historic-homestead-pitcairn-settlers-village",
+            "auth:nf-public:kingston-civil-hospital",
+            "auth:nf-public:kingston-surgeons-quarters",
+            "auth:nf-public:kingston-guard-house",
+            "auth:nf-public:kingston-engineers-office",
+            "auth:nf-public:kingston-flaghouse",
+            "auth:nf-public:arthurs-vale-watermill",
         }
-        assert nf["total"] == 16 and {row["id"] for row in nf["sites"]} == {
+        assert nf["total"] == 22 and {row["id"] for row in nf["sites"]} == {
             *mapped_ids, "auth:au-nhl:106167",
         }
         sirius = client.get("/api/sites/auth:au-nhl:106167").json()
@@ -84,7 +90,7 @@ def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(
         mapped = client.get("/api/sites", params={
             "country": "NF", "bbox": "-180,-90,180,90",
         }).json()
-        assert mapped["total"] == 15 and {row["id"] for row in mapped["sites"]} == mapped_ids
+        assert mapped["total"] == 21 and {row["id"] for row in mapped["sites"]} == mapped_ids
         areas = client.get("/api/sites/auth:au-nhl:106167/areas").json()
         assert areas["ready"] and areas["features"] and areas["label"] == "现代遗产登记范围"
         assert "不是古代遗址轮廓" in areas["note"]
@@ -112,7 +118,7 @@ def test_multistate_original_features_and_all_source_rings_survive_the_api(
     with TestClient(create_app(home=tmp_path, sites=shipped_corpus, areas=index)) as client:
         for identifier in ["auth:au-nhl:106061", "auth:au-nhl:105919"]:
             body = client.get("/api/sites/" + identifier + "/areas").json()
-            expected = index.response(identifier, "global-v29").model_dump(mode="json")
+            expected = index.response(identifier, "global-v30").model_dump(mode="json")
             assert body == expected
             assert [row["provider_object_id"] for row in body["features"]] == (
                 records[identifier].registered_range.feature_ids

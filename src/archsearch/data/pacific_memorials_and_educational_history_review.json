@@ -1,0 +1,696 @@
+{
+  "base_count": 12711,
+  "base_ids_sha256": "602b2ecfdff34e8ec93c1f108bd5feb8780707a9d7c450412f06aac8c2331ea0",
+  "base_sites_sha256": "1883d5a1fb705c0daefc11b72449649ea20fb273ac3697c86657c47200d96273",
+  "cohort_version": "pacific-memorials-and-educational-history-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以乌利加校区的学生服务和教务建筑表示校区，不定位纪念堂本体。1993年为机构独立时间。代表点取自具名地图要素的闭合轮廓内部。",
+        "point": [
+          171.378308,
+          7.102694
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/259721840/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立核验乌利加主校区及独立办学年份、教务楼与纪念堂的区别，核实OSM way 259721840 版本 5的地物类别并复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以乌利加校区的学生服务和教务建筑表示校区，不定位纪念堂本体。1993年为机构独立时间。代表点取自具名地图要素的闭合轮廓内部。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "College of the Marshall Islands",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The College of the Marshall Islands became an independent institution in 1993. Its main campus in Uliga on Majuro Atoll includes Oscar deBrum Memorial Hall, named in honour of the first board chair.",
+        "description_zh": "马绍尔群岛学院于1993年成为独立办学机构。位于马朱罗环礁乌利加的主校区设有奥斯卡·德布鲁姆纪念堂，以纪念首任校董会主席。",
+        "details": "马绍尔群岛学院于1993年成为独立办学机构。位于马朱罗环礁乌利加的主校区设有奥斯卡·德布鲁姆纪念堂，以纪念首任校董会主席。",
+        "geography": {
+          "authority_id": "supplement:auth:mh-public:uliga-college-campus",
+          "countries": [
+            "MH"
+          ],
+          "note": "以乌利加校区的学生服务和教务建筑表示校区，不定位纪念堂本体。1993年为机构独立时间。代表点取自具名地图要素的闭合轮廓内部。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Uliga is the college’s main campus, with a memorial hall dedicated to its first board chair and a college library.",
+            "id": "auth:mh-public:uliga-college-campus:source-1",
+            "license": null,
+            "publisher": "College of the Marshall Islands",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 1c195d1b696720f91600bcf44d5bb62add1ebd7245d3ca6a5b742597b4d994fc.",
+            "title": "Campuses and Centers · Uliga",
+            "uri": "https://www.cmi.edu/academic-catalog/campuses-and-distance-education-centers/"
+          }
+        },
+        "id": "auth:mh-public:uliga-college-campus",
+        "location_precision": null,
+        "names": [
+          "马绍尔群岛学院乌利加校区",
+          "College of the Marshall Islands (CMI)",
+          "Uliga Campus"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          171.378308,
+          7.102694
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Uliga is the college’s main campus, with a memorial hall dedicated to its first board chair and a college library.",
+            "id": "auth:mh-public:uliga-college-campus:source-1",
+            "license": null,
+            "publisher": "College of the Marshall Islands",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 1c195d1b696720f91600bcf44d5bb62add1ebd7245d3ca6a5b742597b4d994fc.",
+            "title": "Campuses and Centers · Uliga",
+            "uri": "https://www.cmi.edu/academic-catalog/campuses-and-distance-education-centers/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The college became an independent institution with its own board in April 1993.",
+            "id": "auth:mh-public:uliga-college-campus:source-2",
+            "license": null,
+            "publisher": "College of the Marshall Islands",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 27760c53f16dc79a3b3e5e25be297fbf4b06f64ac16030a9a2e59b4e1f7ed432.",
+            "title": "History",
+            "uri": "https://www.cmi.edu/mh/history/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 259721840 and its member nodes map the extent associated with College of the Marshall Islands (CMI).",
+            "id": "auth:mh-public:uliga-college-campus:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 259721840, revision 5, complete geometry snapshot. Original SHA-256 6fda45ffab7486df2f8150abf800b66408c7d411a46393c2cf2fed8cc700fead.",
+            "title": "OpenStreetMap · College of the Marshall Islands (CMI) · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/259721840/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way named College of the Marshall Islands (CMI).",
+            "id": "auth:mh-public:uliga-college-campus:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 5, 2022-01-25. Original SHA-256 dc0e95dd674ab8128a39cddd32e45ca3cf8ef8ff19392c7c37d99360cdca4cc7.",
+            "title": "OpenStreetMap · College of the Marshall Islands (CMI) · way 259721840",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/259721840/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:mh-public:uliga-college-campus:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.cmi.edu/academic-catalog/campuses-and-distance-education-centers/",
+        "title": "College of the Marshall Islands, Uliga Campus",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pac27-0.html",
+          "sha256": "1c195d1b696720f91600bcf44d5bb62add1ebd7245d3ca6a5b742597b4d994fc",
+          "uri": "https://www.cmi.edu/academic-catalog/campuses-and-distance-education-centers/"
+        },
+        {
+          "filename": "pac27-1.html",
+          "sha256": "27760c53f16dc79a3b3e5e25be297fbf4b06f64ac16030a9a2e59b4e1f7ed432",
+          "uri": "https://www.cmi.edu/mh/history/"
+        },
+        {
+          "filename": "osm-way-259721840.json",
+          "sha256": "6fda45ffab7486df2f8150abf800b66408c7d411a46393c2cf2fed8cc700fead",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/259721840/full.json"
+        },
+        {
+          "filename": "osm-way-259721840-5.json",
+          "sha256": "dc0e95dd674ab8128a39cddd32e45ca3cf8ef8ff19392c7c37d99360cdca4cc7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/259721840/5.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "按名录和公开导览定位墓地。地图中另有紧邻的 Masol 异写标签，仅保留一条。采用地图上的具名节点作为代表点。",
+        "point": [
+          134.481979,
+          7.4333955
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/7141296686/3.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立核验艾梅利克登记表第 1 页与导览第 18 页中的 Elechui，核实OSM node 7141296686 版本 3的地物类别并复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "按名录和公开导览定位墓地。地图中另有紧邻的 Masol 异写标签，仅保留一条。采用地图上的具名节点作为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Bureau of Cultural and Historical Preservation, Palau",
+          "Palau Visitors Authority",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Palau register lists Debellel a Malsol among the burial sites of Aimeliik. The national visitor guide locates the monument in Elechui village.",
+        "description_zh": "帕劳历史遗址名录在艾梅利克州登记了马尔索尔墓。当地旅游指南将其位置列在埃莱丘伊村。",
+        "details": "帕劳历史遗址名录在艾梅利克州登记了马尔索尔墓。当地旅游指南将其位置列在埃莱丘伊村。",
+        "geography": {
+          "authority_id": "supplement:auth:pw-public:elechui-malsol-tomb",
+          "countries": [
+            "PW"
+          ],
+          "note": "按名录和公开导览定位墓地。地图中另有紧邻的 Masol 异写标签，仅保留一条。采用地图上的具名节点作为代表点。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The register lists Debellel a Malsol as a burial site at Elechui in Aimeliik.",
+            "id": "auth:pw-public:elechui-malsol-tomb:source-1",
+            "license": null,
+            "publisher": "Bureau of Cultural and Historical Preservation, Palau",
+            "revision": "Published document, PDF page 1. Original SHA-256 bfd86010a41ef7fea013433d0aca1993cbd1e0c06dd045eab1c84a11c9bc2667.",
+            "title": "Palau National Register of Historic Places · Aimeliik · B:IM-2:1 f17",
+            "uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/List-of-Palau-Register-of-Historic-Places-Updated-March-09-2022.pdf#page=1"
+          }
+        },
+        "id": "auth:pw-public:elechui-malsol-tomb",
+        "location_precision": null,
+        "names": [
+          "帕劳埃莱丘伊马尔索尔墓",
+          "Debellel a Malsol",
+          "Tomb Malsol",
+          "Malsol’s Tomb"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          134.481979,
+          7.4333955
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The register lists Debellel a Malsol as a burial site at Elechui in Aimeliik.",
+            "id": "auth:pw-public:elechui-malsol-tomb:source-1",
+            "license": null,
+            "publisher": "Bureau of Cultural and Historical Preservation, Palau",
+            "revision": "Published document, PDF page 1. Original SHA-256 bfd86010a41ef7fea013433d0aca1993cbd1e0c06dd045eab1c84a11c9bc2667.",
+            "title": "Palau National Register of Historic Places · Aimeliik · B:IM-2:1 f17",
+            "uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/List-of-Palau-Register-of-Historic-Places-Updated-March-09-2022.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The public guide identifies Malsol’s Tomb in Elechui village.",
+            "id": "auth:pw-public:elechui-malsol-tomb:source-2",
+            "license": null,
+            "publisher": "Palau Visitors Authority",
+            "revision": "Published document, PDF page 18. Original SHA-256 53f5aed22cac81d83f5c554eb85c85aae537492c131a87ee58f030ade959d0fb.",
+            "title": "Alii Palau · Babeldaob · Aimeliik State",
+            "uri": "https://pristineparadisepalau.com/wp-content/uploads/2018/11/Alii-Palau-English.pdf#page=18"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped node named Tomb Malsol.",
+            "id": "auth:pw-public:elechui-malsol-tomb:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2020-01-19. Original SHA-256 12bfc45b85b2b5596135075104bfad18b52c4486ec6733adc42908094e86114c.",
+            "title": "OpenStreetMap · Tomb Malsol · node 7141296686",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/7141296686/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:pw-public:elechui-malsol-tomb:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/List-of-Palau-Register-of-Historic-Places-Updated-March-09-2022.pdf#page=1",
+        "title": "Malsol’s Tomb, Elechui",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pw4-0.pdf",
+          "sha256": "bfd86010a41ef7fea013433d0aca1993cbd1e0c06dd045eab1c84a11c9bc2667",
+          "uri": "https://ministryofhrctd.pw/wp-content/uploads/2020/07/List-of-Palau-Register-of-Historic-Places-Updated-March-09-2022.pdf#page=1"
+        },
+        {
+          "filename": "pw8-2.pdf",
+          "sha256": "53f5aed22cac81d83f5c554eb85c85aae537492c131a87ee58f030ade959d0fb",
+          "uri": "https://pristineparadisepalau.com/wp-content/uploads/2018/11/Alii-Palau-English.pdf#page=18"
+        },
+        {
+          "filename": "osm-node-7141296686-3.json",
+          "sha256": "12bfc45b85b2b5596135075104bfad18b52c4486ec6733adc42908094e86114c",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/7141296686/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "代表霍尼亚拉校区，与马莱塔岛上的早期校址区分。采用地图上的具名节点作为代表点。",
+        "point": [
+          160.0169121,
+          -9.4268275
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1958150207/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立核验学校校史中的迁址及 1966 年 1 月启用信息，核实OSM node 1958150207 版本 1的地物类别并复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "代表霍尼亚拉校区，与马莱塔岛上的早期校址区分。采用地图上的具名节点作为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Solomon Islands Historical Encyclopaedia, 1893–1978",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "King George VI School moved to Honiara at the end of 1965. Its new campus near the British Solomons Training College officially opened in January 1966.",
+        "description_zh": "乔治六世学校于1965年底迁至霍尼亚拉。设在当时的英属所罗门培训学院附近的新校区于1966年1月正式启用。",
+        "details": "乔治六世学校于1965年底迁至霍尼亚拉。设在当时的英属所罗门培训学院附近的新校区于1966年1月正式启用。",
+        "geography": {
+          "authority_id": "supplement:auth:sb-public:honiara-king-george-school",
+          "countries": [
+            "SB"
+          ],
+          "note": "代表霍尼亚拉校区，与马莱塔岛上的早期校址区分。采用地图上的具名节点作为代表点。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The school moved to Honiara in late 1965 and its new campus opened in January 1966.",
+            "id": "auth:sb-public:honiara-king-george-school:source-1",
+            "license": null,
+            "publisher": "Solomon Islands Historical Encyclopaedia, 1893–1978",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 7113ea9ed5a9ec227acffcbb8d1665384015e9d8b7e6b1b42e7d9be962352828.",
+            "title": "King George VI School · Corporate entry",
+            "uri": "https://mail.solomonencyclopaedia.net/biogs/E000154b.htm"
+          }
+        },
+        "id": "auth:sb-public:honiara-king-george-school",
+        "location_precision": null,
+        "names": [
+          "所罗门群岛霍尼亚拉乔治六世学校",
+          "King George VI National High School"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          160.0169121,
+          -9.4268275
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The school moved to Honiara in late 1965 and its new campus opened in January 1966.",
+            "id": "auth:sb-public:honiara-king-george-school:source-1",
+            "license": null,
+            "publisher": "Solomon Islands Historical Encyclopaedia, 1893–1978",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 7113ea9ed5a9ec227acffcbb8d1665384015e9d8b7e6b1b42e7d9be962352828.",
+            "title": "King George VI School · Corporate entry",
+            "uri": "https://mail.solomonencyclopaedia.net/biogs/E000154b.htm"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped node named King George VI National High School.",
+            "id": "auth:sb-public:honiara-king-george-school:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 1, 2012-10-11. Original SHA-256 b12221f4ce3c0950b0796c23568aca23703c7a0d4a282441c595b28eeb5933a3.",
+            "title": "OpenStreetMap · King George VI National High School · node 1958150207",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1958150207/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sb-public:honiara-king-george-school:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://mail.solomonencyclopaedia.net/biogs/E000154b.htm",
+        "title": "King George VI School, Honiara",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pac25-2.html",
+          "sha256": "7113ea9ed5a9ec227acffcbb8d1665384015e9d8b7e6b1b42e7d9be962352828",
+          "uri": "https://mail.solomonencyclopaedia.net/biogs/E000154b.htm"
+        },
+        {
+          "filename": "osm-node-1958150207-1.json",
+          "sha256": "b12221f4ce3c0950b0796c23568aca23703c7a0d4a282441c595b28eeb5933a3",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1958150207/1.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用校区代表点，仅标示滨海种植园所在区域。山坡上的传教站建筑并不在这一点。采用地图上的具名节点作为代表点。",
+        "point": [
+          159.6252887,
+          -9.2872956
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/9925083989/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立核验沿海种植园与 Selwyn College 同址的文献记录，核实OSM node 9925083989 版本 1的地物类别并复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用校区代表点，仅标示滨海种植园所在区域。山坡上的传教站建筑并不在这一点。采用地图上的具名节点作为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Solomon Islands Historical Encyclopaedia, 1893–1978",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Maravovo mission station in northwestern Guadalcanal included a plantation by the sea. The historical encyclopaedia identifies the grounds of Selwyn College as the site of that plantation.",
+        "description_zh": "瓜达尔卡纳尔岛西北部的马拉沃沃传教站曾经营一处滨海种植园。所罗门群岛历史百科将其位置对应到塞尔温学院校址。",
+        "details": "瓜达尔卡纳尔岛西北部的马拉沃沃传教站曾经营一处滨海种植园。所罗门群岛历史百科将其位置对应到塞尔温学院校址。",
+        "geography": {
+          "authority_id": "supplement:auth:sb-public:maravovo-mission-plantation",
+          "countries": [
+            "SB"
+          ],
+          "note": "采用校区代表点，仅标示滨海种植园所在区域。山坡上的传教站建筑并不在这一点。采用地图上的具名节点作为代表点。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The coastal plantation of the Maravovo mission station occupied the site now used by Selwyn College.",
+            "id": "auth:sb-public:maravovo-mission-plantation:source-1",
+            "license": null,
+            "publisher": "Solomon Islands Historical Encyclopaedia, 1893–1978",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 5adeffb808d91bcbd4d04f952f06778342dfa3f35ee3f2b7efced40e0c9565af.",
+            "title": "Maravovo School, Guadalcanal Island · Corporate entry",
+            "uri": "https://www.solomonencyclopaedia.net/biogs/E000186b.htm"
+          }
+        },
+        "id": "auth:sb-public:maravovo-mission-plantation",
+        "location_precision": null,
+        "names": [
+          "所罗门群岛马拉沃沃传教站种植园旧址",
+          "Selwyn College"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          159.6252887,
+          -9.2872956
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The coastal plantation of the Maravovo mission station occupied the site now used by Selwyn College.",
+            "id": "auth:sb-public:maravovo-mission-plantation:source-1",
+            "license": null,
+            "publisher": "Solomon Islands Historical Encyclopaedia, 1893–1978",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 5adeffb808d91bcbd4d04f952f06778342dfa3f35ee3f2b7efced40e0c9565af.",
+            "title": "Maravovo School, Guadalcanal Island · Corporate entry",
+            "uri": "https://www.solomonencyclopaedia.net/biogs/E000186b.htm"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped node named Selwyn College.",
+            "id": "auth:sb-public:maravovo-mission-plantation:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 1, 2022-08-01. Original SHA-256 5814ef7b7aed4616932cd36281c8aa8257fd3252accd50d20eed819ccfb5919c.",
+            "title": "OpenStreetMap · Selwyn College · node 9925083989",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/9925083989/1.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:sb-public:maravovo-mission-plantation:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://www.solomonencyclopaedia.net/biogs/E000186b.htm",
+        "title": "Maravovo Mission Plantation Site, Guadalcanal",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "pac14-0.html",
+          "sha256": "5adeffb808d91bcbd4d04f952f06778342dfa3f35ee3f2b7efced40e0c9565af",
+          "uri": "https://www.solomonencyclopaedia.net/biogs/E000186b.htm"
+        },
+        {
+          "filename": "osm-node-9925083989-1.json",
+          "sha256": "5814ef7b7aed4616932cd36281c8aa8257fd3252accd50d20eed819ccfb5919c",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/9925083989/1.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "1929年指报纸刊期。地图名称为 World War Memorial，法语铭文提及新赫布里底。相邻同址标记不另计。采用地图上的具名节点作为代表点。",
+        "point": [
+          168.3155228,
+          -17.7359209
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1211001210/4.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立核验档案史料的 1929 年报刊期次与纪念碑名称，核实OSM node 1211001210 版本 4的地物类别并复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "1929年指报纸刊期。地图名称为 World War Memorial，法语铭文提及新赫布里底。相邻同址标记不另计。采用地图上的具名节点作为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Vanuatu National Archives and Library",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Vanuatu archives report that a 1929 issue of Le Néo-Hébridais describes the construction of the Port Vila War Memorial and records speeches from its unveiling.",
+        "description_zh": "瓦努阿图国家档案与图书机构介绍，1929年一期《新赫布里底人报》记载了维拉港战争纪念碑的修建过程与揭幕仪式上的致辞。",
+        "details": "瓦努阿图国家档案与图书机构介绍，1929年一期《新赫布里底人报》记载了维拉港战争纪念碑的修建过程与揭幕仪式上的致辞。",
+        "geography": {
+          "authority_id": "supplement:auth:vu-public:port-vila-war-memorial",
+          "countries": [
+            "VU"
+          ],
+          "note": "1929年指报纸刊期。地图名称为 World War Memorial，法语铭文提及新赫布里底。相邻同址标记不另计。采用地图上的具名节点作为代表点。",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "A digitised 1929 newspaper describes the construction and unveiling of the Port Vila War Memorial.",
+            "id": "auth:vu-public:port-vila-war-memorial:source-1",
+            "license": null,
+            "publisher": "Vanuatu National Archives and Library",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 f3203feb59b347175fde9da51f24eabdc2b2d2806d492e6be832dad873a1ac2b.",
+            "title": "Extraordinary archives added to National Library",
+            "uri": "https://nationalarchives.gov.vu/index.php/press-releases/extraordinary-archives-added-to-national-library"
+          }
+        },
+        "id": "auth:vu-public:port-vila-war-memorial",
+        "location_precision": null,
+        "names": [
+          "瓦努阿图维拉港战争纪念碑",
+          "World War Memorial",
+          "Port Vila War Memorial"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          168.3155228,
+          -17.7359209
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "A digitised 1929 newspaper describes the construction and unveiling of the Port Vila War Memorial.",
+            "id": "auth:vu-public:port-vila-war-memorial:source-1",
+            "license": null,
+            "publisher": "Vanuatu National Archives and Library",
+            "revision": "Institutional website. Archived page snapshot. Original SHA-256 f3203feb59b347175fde9da51f24eabdc2b2d2806d492e6be832dad873a1ac2b.",
+            "title": "Extraordinary archives added to National Library",
+            "uri": "https://nationalarchives.gov.vu/index.php/press-releases/extraordinary-archives-added-to-national-library"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped node named World War Memorial.",
+            "id": "auth:vu-public:port-vila-war-memorial:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 4, 2026-01-28. Original SHA-256 f969eb18b7a5cb5cc2d05d79fc94d5b86a906d7164a54ae424e424b072c2fd47.",
+            "title": "OpenStreetMap · World War Memorial · node 1211001210",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1211001210/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:vu-public:port-vila-war-memorial:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://nationalarchives.gov.vu/index.php/press-releases/extraordinary-archives-added-to-national-library",
+        "title": "Port Vila War Memorial, Vanuatu",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "vu21-0.html",
+          "sha256": "f3203feb59b347175fde9da51f24eabdc2b2d2806d492e6be832dad873a1ac2b",
+          "uri": "https://nationalarchives.gov.vu/index.php/press-releases/extraordinary-archives-added-to-national-library"
+        },
+        {
+          "filename": "osm-node-1211001210-4.json",
+          "sha256": "f969eb18b7a5cb5cc2d05d79fc94d5b86a906d7164a54ae424e424b072c2fd47",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1211001210/4.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "太平洋岛屿纪念地与教育史旧址"
+}

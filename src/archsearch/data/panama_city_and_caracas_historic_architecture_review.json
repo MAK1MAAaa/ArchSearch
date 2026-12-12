@@ -1,0 +1,1221 @@
+{
+  "base_count": 10891,
+  "base_ids_sha256": "bc7ad30c6cc4be231c02cefabb034970379c3e20412e5033630946fd53eb2941",
+  "base_sites_sha256": "144ec3eda0dd3d0706676dbe3b3e04364d617f9bd6c23f128a04b9fcad9605cd",
+  "cohort_version": "panama-city-and-caracas-historic-architecture-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 301268840（版本 10）内的代表点。代表扁拱所在的教堂遗迹。",
+        "point": [
+          -79.5333609,
+          8.9516883
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/301268840/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对巴拿马旅游局指南第 52 页 中圣多明各教堂、修道院和扁拱遗迹，复核 OSM way 301268840 v10 的闭合轮廓面内质心和对象名称，排查附近同名点与街区级记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 301268840（版本 10）内的代表点。代表扁拱所在的教堂遗迹。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Autoridad de Turismo de Panamá",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A distinctive low arch gave its name to the ruined Santo Domingo complex, which included a church, convent and chapel.",
+        "description_zh": "圣多明各建筑群原有教堂、修道院及附属礼拜堂，低矮的拱券是这里最有辨识度的遗迹。",
+        "details": "圣多明各建筑群原有教堂、修道院及附属礼拜堂，低矮的拱券是这里最有辨识度的遗迹。",
+        "geography": {
+          "authority_id": "supplement:auth:pa-public:casco-arco-chato",
+          "countries": [
+            "PA"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 301268840（版本 10）内的代表点。代表扁拱所在的教堂遗迹。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "A distinctive low arch gave its name to the ruined Santo Domingo complex, which included a church, convent and chapel.",
+            "id": "auth:pa-public:casco-arco-chato:source-1",
+            "license": null,
+            "publisher": "Autoridad de Turismo de Panamá",
+            "revision": "Guía de estudio, p. 52. Original SHA-256 c4f58ee7201d85084dfbf223b7875be68675adae2f610b14f95fe581ac0917a9.",
+            "title": "Manual de estudio · Arco Chato",
+            "uri": "https://www.atp.gob.pa/wp-content/uploads/2024/02/MANUAL-DE-ESTUDIO-pag.pdf#page=52"
+          }
+        },
+        "id": "auth:pa-public:casco-arco-chato",
+        "location_precision": null,
+        "names": [
+          "巴拿马城圣多明各教堂扁拱遗址",
+          "Arco Chato"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -79.5333609,
+          8.9516883
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "A distinctive low arch gave its name to the ruined Santo Domingo complex, which included a church, convent and chapel.",
+            "id": "auth:pa-public:casco-arco-chato:source-1",
+            "license": null,
+            "publisher": "Autoridad de Turismo de Panamá",
+            "revision": "Guía de estudio, p. 52. Original SHA-256 c4f58ee7201d85084dfbf223b7875be68675adae2f610b14f95fe581ac0917a9.",
+            "title": "Manual de estudio · Arco Chato",
+            "uri": "https://www.atp.gob.pa/wp-content/uploads/2024/02/MANUAL-DE-ESTUDIO-pag.pdf#page=52"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Arco Chato, way 301268840.",
+            "id": "auth:pa-public:casco-arco-chato:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-12-07T00:45:56Z Original SHA-256 db92c1fcc3e4260d9e65c592dc79baa4f8674a765f8520808d6c36d2f5752e7c.",
+            "title": "OpenStreetMap way 301268840 v10 · Arco Chato",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/301268840/10.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Arco Chato, way and nodes.",
+            "id": "auth:pa-public:casco-arco-chato:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 10. Original SHA-256 9b80a51cdfd68666327dfa17bd8004af25500f7bbd323e68109e6078e7513e8b.",
+            "title": "OpenStreetMap way 301268840 v10 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/301268840/full.json"
+          }
+        ],
+        "source_uri": "https://www.atp.gob.pa/wp-content/uploads/2024/02/MANUAL-DE-ESTUDIO-pag.pdf#page=52",
+        "title": "Arco Chato, Santo Domingo Church Ruins",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "panama.pdf",
+          "sha256": "c4f58ee7201d85084dfbf223b7875be68675adae2f610b14f95fe581ac0917a9",
+          "uri": "https://www.atp.gob.pa/wp-content/uploads/2024/02/MANUAL-DE-ESTUDIO-pag.pdf#page=52"
+        },
+        {
+          "filename": "osm-w301268840-v10.json",
+          "sha256": "db92c1fcc3e4260d9e65c592dc79baa4f8674a765f8520808d6c36d2f5752e7c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/301268840/10.json"
+        },
+        {
+          "filename": "osm-w301268840-geom.json",
+          "sha256": "9b80a51cdfd68666327dfa17bd8004af25500f7bbd323e68109e6078e7513e8b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/301268840/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 666335620（版本 13）内的代表点。定位耶稣会教堂遗迹，不据大学办学时间推断教堂年代。",
+        "point": [
+          -79.535211,
+          8.9517909
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/666335620/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对巴拿马旅游局指南第 52 页 中耶稣会教堂和圣哈维尔大学办学时间，复核 OSM way 666335620 v13 的闭合轮廓面内质心和对象名称，排查附近同名点与街区级记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 666335620（版本 13）内的代表点。定位耶稣会教堂遗迹，不据大学办学时间推断教堂年代。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Autoridad de Turismo de Panamá",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Jesuit complex accommodated the University of San Javier, which operated from 1749 to 1767.",
+        "description_zh": "耶稣会建筑群曾设有圣哈维尔大学，该校于1749年至1767年在此办学。",
+        "details": "耶稣会建筑群曾设有圣哈维尔大学，该校于1749年至1767年在此办学。",
+        "geography": {
+          "authority_id": "supplement:auth:pa-public:casco-jesuits",
+          "countries": [
+            "PA"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 666335620（版本 13）内的代表点。定位耶稣会教堂遗迹，不据大学办学时间推断教堂年代。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Jesuit complex accommodated the University of San Javier, which operated from 1749 to 1767.",
+            "id": "auth:pa-public:casco-jesuits:source-1",
+            "license": null,
+            "publisher": "Autoridad de Turismo de Panamá",
+            "revision": "Guía de estudio, p. 52. Original SHA-256 c4f58ee7201d85084dfbf223b7875be68675adae2f610b14f95fe581ac0917a9.",
+            "title": "Manual de estudio · Iglesia de la Compañía de Jesús",
+            "uri": "https://www.atp.gob.pa/wp-content/uploads/2024/02/MANUAL-DE-ESTUDIO-pag.pdf#page=52"
+          }
+        },
+        "id": "auth:pa-public:casco-jesuits",
+        "location_precision": null,
+        "names": [
+          "巴拿马城耶稣会教堂遗址",
+          "Iglesia de la Compañía de Jesús"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -79.535211,
+          8.9517909
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Jesuit complex accommodated the University of San Javier, which operated from 1749 to 1767.",
+            "id": "auth:pa-public:casco-jesuits:source-1",
+            "license": null,
+            "publisher": "Autoridad de Turismo de Panamá",
+            "revision": "Guía de estudio, p. 52. Original SHA-256 c4f58ee7201d85084dfbf223b7875be68675adae2f610b14f95fe581ac0917a9.",
+            "title": "Manual de estudio · Iglesia de la Compañía de Jesús",
+            "uri": "https://www.atp.gob.pa/wp-content/uploads/2024/02/MANUAL-DE-ESTUDIO-pag.pdf#page=52"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Iglesia de la Compañía de Jesús, way 666335620.",
+            "id": "auth:pa-public:casco-jesuits:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-12-10T15:14:10Z Original SHA-256 4a2fc9ff7aae8c17489c205b32b0e80b3b3dac4f4e98d99980fe4dfbfb8a30cf.",
+            "title": "OpenStreetMap way 666335620 v13 · Iglesia de la Compañía de Jesús",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/666335620/13.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Iglesia de la Compañía de Jesús, way and nodes.",
+            "id": "auth:pa-public:casco-jesuits:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 13. Original SHA-256 c989dbcea2224a0bec119edb64bf7ca3ea562d1fa26d2d6bfe49d126faac67c6.",
+            "title": "OpenStreetMap way 666335620 v13 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/666335620/full.json"
+          }
+        ],
+        "source_uri": "https://www.atp.gob.pa/wp-content/uploads/2024/02/MANUAL-DE-ESTUDIO-pag.pdf#page=52",
+        "title": "Jesuit Church Ruins, Panama City",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "panama.pdf",
+          "sha256": "c4f58ee7201d85084dfbf223b7875be68675adae2f610b14f95fe581ac0917a9",
+          "uri": "https://www.atp.gob.pa/wp-content/uploads/2024/02/MANUAL-DE-ESTUDIO-pag.pdf#page=52"
+        },
+        {
+          "filename": "osm-w666335620-v13.json",
+          "sha256": "4a2fc9ff7aae8c17489c205b32b0e80b3b3dac4f4e98d99980fe4dfbfb8a30cf",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/666335620/13.json"
+        },
+        {
+          "filename": "osm-w666335620-geom.json",
+          "sha256": "c989dbcea2224a0bec119edb64bf7ca3ea562d1fa26d2d6bfe49d126faac67c6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/666335620/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 14292072420（版本 1）的位置。以街区内具名剧院单独定位。",
+        "point": [
+          -79.533103,
+          8.9528501
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/14292072420/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对巴拿马旅游局指南第 51 页 中国家剧院与建筑师署名，复核 OSM node 14292072420 v1 的具名节点经纬度和对象名称，排查附近同名点与街区级记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 14292072420（版本 1）的位置。以街区内具名剧院单独定位。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Autoridad de Turismo de Panamá",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The tourism authority lists the National Theatre among the historic district buildings designed by Genaro Ruggieri.",
+        "description_zh": "巴拿马旅游局的历史街区建筑名录将国家剧院列为建筑师赫纳罗·鲁杰里的设计作品。",
+        "details": "巴拿马旅游局的历史街区建筑名录将国家剧院列为建筑师赫纳罗·鲁杰里的设计作品。",
+        "geography": {
+          "authority_id": "supplement:auth:pa-public:panama-national-theatre",
+          "countries": [
+            "PA"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 14292072420（版本 1）的位置。以街区内具名剧院单独定位。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The tourism authority lists the National Theatre among the historic district buildings designed by Genaro Ruggieri.",
+            "id": "auth:pa-public:panama-national-theatre:source-1",
+            "license": null,
+            "publisher": "Autoridad de Turismo de Panamá",
+            "revision": "Guía de estudio, p. 51. Original SHA-256 c4f58ee7201d85084dfbf223b7875be68675adae2f610b14f95fe581ac0917a9.",
+            "title": "Manual de estudio · Teatro Nacional",
+            "uri": "https://www.atp.gob.pa/wp-content/uploads/2024/02/MANUAL-DE-ESTUDIO-pag.pdf#page=51"
+          }
+        },
+        "id": "auth:pa-public:panama-national-theatre",
+        "location_precision": null,
+        "names": [
+          "巴拿马城国家剧院",
+          "Teatro Nacional"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -79.533103,
+          8.9528501
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The tourism authority lists the National Theatre among the historic district buildings designed by Genaro Ruggieri.",
+            "id": "auth:pa-public:panama-national-theatre:source-1",
+            "license": null,
+            "publisher": "Autoridad de Turismo de Panamá",
+            "revision": "Guía de estudio, p. 51. Original SHA-256 c4f58ee7201d85084dfbf223b7875be68675adae2f610b14f95fe581ac0917a9.",
+            "title": "Manual de estudio · Teatro Nacional",
+            "uri": "https://www.atp.gob.pa/wp-content/uploads/2024/02/MANUAL-DE-ESTUDIO-pag.pdf#page=51"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Teatro Nacional, node 14292072420.",
+            "id": "auth:pa-public:panama-national-theatre:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-10-17T04:06:50Z Original SHA-256 3b7a22bf35adaf2f8fc17ed447f9ff772ff4081885ceb292d653daf0b332ee73.",
+            "title": "OpenStreetMap node 14292072420 v1 · Teatro Nacional",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/14292072420/1.json"
+          }
+        ],
+        "source_uri": "https://www.atp.gob.pa/wp-content/uploads/2024/02/MANUAL-DE-ESTUDIO-pag.pdf#page=51",
+        "title": "National Theatre of Panama, Panama City",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "panama.pdf",
+          "sha256": "c4f58ee7201d85084dfbf223b7875be68675adae2f610b14f95fe581ac0917a9",
+          "uri": "https://www.atp.gob.pa/wp-content/uploads/2024/02/MANUAL-DE-ESTUDIO-pag.pdf#page=51"
+        },
+        {
+          "filename": "osm-n14292072420-v1.json",
+          "sha256": "3b7a22bf35adaf2f8fc17ed447f9ff772ff4081885ceb292d653daf0b332ee73",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/14292072420/1.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 5718119322（版本 5）的位置。仅标示广场上的方尖碑。",
+        "point": [
+          -79.5320252,
+          8.9493863
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/5718119322/5.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对Ministerio de Cultura de Panamá 专页 中法国广场的运河纪念方尖碑，复核 OSM node 5718119322 v5 的具名节点经纬度和对象名称，排查附近同名点与街区级记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 5718119322（版本 5）的位置。仅标示广场上的方尖碑。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ministerio de Cultura de Panamá",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "An obelisk crowned with a rooster stands in a square commemorating French lives lost during early canal construction.",
+        "description_zh": "法国广场纪念法国修建运河期间的遇难者，广场上矗立着一座顶饰雄鸡的方尖碑。",
+        "details": "法国广场纪念法国修建运河期间的遇难者，广场上矗立着一座顶饰雄鸡的方尖碑。",
+        "geography": {
+          "authority_id": "supplement:auth:pa-public:plaza-francia-obelisk",
+          "countries": [
+            "PA"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 5718119322（版本 5）的位置。仅标示广场上的方尖碑。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "An obelisk crowned with a rooster stands in a square commemorating French lives lost during early canal construction.",
+            "id": "auth:pa-public:plaza-francia-obelisk:source-1",
+            "license": null,
+            "publisher": "Ministerio de Cultura de Panamá",
+            "revision": "Public record. Original SHA-256 e06177b47f75c6d3653ee09fe5e55d9a5b2ed9550a4083632f307e995ebd8f56.",
+            "title": "Conmemoran centenario de la Plaza de Francia – Ministerio de Cultura de Panamá",
+            "uri": "https://micultura.gob.pa/2023/12/05/conmemoran-centenario-de-la-plaza-de-francia/"
+          }
+        },
+        "id": "auth:pa-public:plaza-francia-obelisk",
+        "location_precision": null,
+        "names": [
+          "巴拿马城法国广场运河纪念碑",
+          "Monumento al Canal de Panamá"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -79.5320252,
+          8.9493863
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "An obelisk crowned with a rooster stands in a square commemorating French lives lost during early canal construction.",
+            "id": "auth:pa-public:plaza-francia-obelisk:source-1",
+            "license": null,
+            "publisher": "Ministerio de Cultura de Panamá",
+            "revision": "Public record. Original SHA-256 e06177b47f75c6d3653ee09fe5e55d9a5b2ed9550a4083632f307e995ebd8f56.",
+            "title": "Conmemoran centenario de la Plaza de Francia – Ministerio de Cultura de Panamá",
+            "uri": "https://micultura.gob.pa/2023/12/05/conmemoran-centenario-de-la-plaza-de-francia/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Panama Canal Memorial, node 5718119322.",
+            "id": "auth:pa-public:plaza-francia-obelisk:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2025-10-20T09:43:57Z Original SHA-256 b53e7186a0fe6c862303b2ecc8b54ffd1818759e94ea10719f738c31bc1f653c.",
+            "title": "OpenStreetMap node 5718119322 v5 · Panama Canal Memorial",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/5718119322/5.json"
+          }
+        ],
+        "source_uri": "https://micultura.gob.pa/2023/12/05/conmemoran-centenario-de-la-plaza-de-francia/",
+        "title": "Plaza de Francia Canal Memorial, Panama City",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "vencar-6.html",
+          "sha256": "e06177b47f75c6d3653ee09fe5e55d9a5b2ed9550a4083632f307e995ebd8f56",
+          "uri": "https://micultura.gob.pa/2023/12/05/conmemoran-centenario-de-la-plaza-de-francia/"
+        },
+        {
+          "filename": "osm-n5718119322-v5.json",
+          "sha256": "b53e7186a0fe6c862303b2ecc8b54ffd1818759e94ea10719f738c31bc1f653c",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/5718119322/5.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 252684695（版本 9）内的代表点。",
+        "point": [
+          -66.9042214,
+          10.5053568
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/252684695/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对IAM Venezuela 专页 中坎德拉里亚圣母教堂名录年代及所在城市，复核 OSM way 252684695 v9 的闭合轮廓面内质心和对象名称，排查附近同名点与街区级记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 252684695（版本 9）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "IAM Venezuela",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Caracas architectural inventory associates the church of La Candelaria with the year 1708.",
+        "description_zh": "文保资料将坎德拉里亚圣母教堂登记为加拉加斯建筑遗产，年代栏记作1708年。",
+        "details": "文保资料将坎德拉里亚圣母教堂登记为加拉加斯建筑遗产，年代栏记作1708年。",
+        "geography": {
+          "authority_id": "supplement:auth:ve-public:caracas-candelaria-church",
+          "countries": [
+            "VE"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 252684695（版本 9）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Caracas architectural inventory associates the church of La Candelaria with the year 1708.",
+            "id": "auth:ve-public:caracas-candelaria-church:source-1",
+            "license": null,
+            "publisher": "IAM Venezuela",
+            "revision": "Public record. Original SHA-256 36b6ed1e614c6dba75bfe01c875ce416d153c57958acd9d664b99b3f7c2d1142.",
+            "title": "Iglesia Nuestra Señora de La Candelaria, Caracas - IAM Venezuela",
+            "uri": "https://iamvenezuela.org/2015/07/iglesia-nuestra-senora-de-la-candelaria/"
+          }
+        },
+        "id": "auth:ve-public:caracas-candelaria-church",
+        "location_precision": null,
+        "names": [
+          "加拉加斯坎德拉里亚圣母教堂",
+          "Iglesia de Nuestra Señora de la Candelaria"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -66.9042214,
+          10.5053568
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Caracas architectural inventory associates the church of La Candelaria with the year 1708.",
+            "id": "auth:ve-public:caracas-candelaria-church:source-1",
+            "license": null,
+            "publisher": "IAM Venezuela",
+            "revision": "Public record. Original SHA-256 36b6ed1e614c6dba75bfe01c875ce416d153c57958acd9d664b99b3f7c2d1142.",
+            "title": "Iglesia Nuestra Señora de La Candelaria, Caracas - IAM Venezuela",
+            "uri": "https://iamvenezuela.org/2015/07/iglesia-nuestra-senora-de-la-candelaria/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Iglesia La Candelaria, way 252684695.",
+            "id": "auth:ve-public:caracas-candelaria-church:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-09-07T19:09:03Z Original SHA-256 c8af48711d955472102e476cdb178003bb4c556cfc8235cf223b55aec2e68d59.",
+            "title": "OpenStreetMap way 252684695 v9 · Iglesia La Candelaria",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/252684695/9.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Iglesia La Candelaria, way and nodes.",
+            "id": "auth:ve-public:caracas-candelaria-church:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 9. Original SHA-256 003f2e99f6285b939457d2563cf2eb93f954a75a0dbd3d968ddf222d8e913d10.",
+            "title": "OpenStreetMap way 252684695 v9 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/252684695/full.json"
+          }
+        ],
+        "source_uri": "https://iamvenezuela.org/2015/07/iglesia-nuestra-senora-de-la-candelaria/",
+        "title": "Nuestra Señora de la Candelaria Church, Caracas",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "vencar-10.html",
+          "sha256": "36b6ed1e614c6dba75bfe01c875ce416d153c57958acd9d664b99b3f7c2d1142",
+          "uri": "https://iamvenezuela.org/2015/07/iglesia-nuestra-senora-de-la-candelaria/"
+        },
+        {
+          "filename": "osm-w252684695-v9.json",
+          "sha256": "c8af48711d955472102e476cdb178003bb4c556cfc8235cf223b55aec2e68d59",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/252684695/9.json"
+        },
+        {
+          "filename": "osm-w252684695-geom.json",
+          "sha256": "003f2e99f6285b939457d2563cf2eb93f954a75a0dbd3d968ddf222d8e913d10",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/252684695/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 2303138554（版本 9）的位置。",
+        "point": [
+          -66.921008,
+          10.5060759
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2303138554/9.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对Ministerio del Poder Popular para la Cultura · Venezuela 专页 中联邦拱门落成日及纪念对象，复核 OSM node 2303138554 v9 的具名节点经纬度和对象名称，排查附近同名点与街区级记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 2303138554（版本 9）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ministerio del Poder Popular para la Cultura · Venezuela",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The arch was inaugurated on 28 October 1895 in commemoration of the Venezuelan Federal War.",
+        "description_zh": "加拉加斯联邦拱门于1895年10月28日落成，用以纪念委内瑞拉联邦战争。",
+        "details": "加拉加斯联邦拱门于1895年10月28日落成，用以纪念委内瑞拉联邦战争。",
+        "geography": {
+          "authority_id": "supplement:auth:ve-public:caracas-federation-arch",
+          "countries": [
+            "VE"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 2303138554（版本 9）的位置。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The arch was inaugurated on 28 October 1895 in commemoration of the Venezuelan Federal War.",
+            "id": "auth:ve-public:caracas-federation-arch:source-1",
+            "license": null,
+            "publisher": "Ministerio del Poder Popular para la Cultura · Venezuela",
+            "revision": "Public record. Original SHA-256 2f6042eb5dac5a6151e8938bb4c0fade4cac7815b8b465896ff6680d050115b2.",
+            "title": "28 de octubre: Se inaugura el Arco de la Federación en Caracas – Ministerio del Poder Popular para la Cultura",
+            "uri": "https://www.mincultura.gob.ve/eventos/28-de-octubre-se-inaugura-el-arco-de-la-federacion-en-caracas/"
+          }
+        },
+        "id": "auth:ve-public:caracas-federation-arch",
+        "location_precision": null,
+        "names": [
+          "加拉加斯联邦拱门",
+          "Arco de la Federación"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -66.921008,
+          10.5060759
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The arch was inaugurated on 28 October 1895 in commemoration of the Venezuelan Federal War.",
+            "id": "auth:ve-public:caracas-federation-arch:source-1",
+            "license": null,
+            "publisher": "Ministerio del Poder Popular para la Cultura · Venezuela",
+            "revision": "Public record. Original SHA-256 2f6042eb5dac5a6151e8938bb4c0fade4cac7815b8b465896ff6680d050115b2.",
+            "title": "28 de octubre: Se inaugura el Arco de la Federación en Caracas – Ministerio del Poder Popular para la Cultura",
+            "uri": "https://www.mincultura.gob.ve/eventos/28-de-octubre-se-inaugura-el-arco-de-la-federacion-en-caracas/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Arco de la Federación, node 2303138554.",
+            "id": "auth:ve-public:caracas-federation-arch:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-09-07T19:09:03Z Original SHA-256 b3ed763994bc5405b3b0adde8d4633652a754d60ce83dec6e7c06337262c3fa3.",
+            "title": "OpenStreetMap node 2303138554 v9 · Arco de la Federación",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2303138554/9.json"
+          }
+        ],
+        "source_uri": "https://www.mincultura.gob.ve/eventos/28-de-octubre-se-inaugura-el-arco-de-la-federacion-en-caracas/",
+        "title": "Federation Arch, Caracas",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "vencar-1.html",
+          "sha256": "2f6042eb5dac5a6151e8938bb4c0fade4cac7815b8b465896ff6680d050115b2",
+          "uri": "https://www.mincultura.gob.ve/eventos/28-de-octubre-se-inaugura-el-arco-de-la-federacion-en-caracas/"
+        },
+        {
+          "filename": "osm-n2303138554-v9.json",
+          "sha256": "b3ed763994bc5405b3b0adde8d4633652a754d60ce83dec6e7c06337262c3fa3",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2303138554/9.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 253794052（版本 8）内的代表点。定位现代馆单体，未将相邻新古典主义旧馆的位置合入。",
+        "point": [
+          -66.8962367,
+          10.5003426
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/253794052/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对IAM Venezuela 专页 中现代馆与相邻新古典主义旧馆、设计者和登记年代，复核 OSM way 253794052 v8 的闭合轮廓面内质心和对象名称，排查附近同名点与街区级记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 253794052（版本 8）内的代表点。定位现代馆单体，未将相邻新古典主义旧馆的位置合入。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "IAM Venezuela",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Carlos Raúl Villanueva designed the Caracas museum’s modern building, dated to 1973 in the architectural catalogue.",
+        "description_zh": "建筑名录将加拉加斯美术馆现代馆的年代记为1973年，设计者为卡洛斯·劳尔·比利亚努埃瓦。",
+        "details": "建筑名录将加拉加斯美术馆现代馆的年代记为1973年，设计者为卡洛斯·劳尔·比利亚努埃瓦。",
+        "geography": {
+          "authority_id": "supplement:auth:ve-public:caracas-fine-arts-modern",
+          "countries": [
+            "VE"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 253794052（版本 8）内的代表点。定位现代馆单体，未将相邻新古典主义旧馆的位置合入。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Carlos Raúl Villanueva designed the Caracas museum’s modern building, dated to 1973 in the architectural catalogue.",
+            "id": "auth:ve-public:caracas-fine-arts-modern:source-1",
+            "license": null,
+            "publisher": "IAM Venezuela",
+            "revision": "Public record. Original SHA-256 1ace0a8ebc35c6f62dfbdf9e3bb5239b610e7be6b1a5519986a632bca2f8f382.",
+            "title": "Museo de Bellas Artes de Caracas (MBA) - IAM Venezuela",
+            "uri": "https://iamvenezuela.org/2015/04/museo-de-bellas-artes-de-caracas/"
+          }
+        },
+        "id": "auth:ve-public:caracas-fine-arts-modern",
+        "location_precision": null,
+        "names": [
+          "加拉加斯美术馆现代馆",
+          "Museo de Bellas Artes de Caracas"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -66.8962367,
+          10.5003426
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Carlos Raúl Villanueva designed the Caracas museum’s modern building, dated to 1973 in the architectural catalogue.",
+            "id": "auth:ve-public:caracas-fine-arts-modern:source-1",
+            "license": null,
+            "publisher": "IAM Venezuela",
+            "revision": "Public record. Original SHA-256 1ace0a8ebc35c6f62dfbdf9e3bb5239b610e7be6b1a5519986a632bca2f8f382.",
+            "title": "Museo de Bellas Artes de Caracas (MBA) - IAM Venezuela",
+            "uri": "https://iamvenezuela.org/2015/04/museo-de-bellas-artes-de-caracas/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Museo de Bellas Artes de Caracas, way 253794052.",
+            "id": "auth:ve-public:caracas-fine-arts-modern:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-03-16T00:54:42Z Original SHA-256 aee2394f38b7a9e79e70c06231023d5bb3535fc3a12dc20ab3274bd868d449a9.",
+            "title": "OpenStreetMap way 253794052 v8 · Museo de Bellas Artes de Caracas",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/253794052/8.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Museo de Bellas Artes de Caracas, way and nodes.",
+            "id": "auth:ve-public:caracas-fine-arts-modern:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 8. Original SHA-256 5ecff4245d11d22a7b2ae0b352872fe47dcb63e033686fbb3a2a5351e0389608.",
+            "title": "OpenStreetMap way 253794052 v8 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/253794052/full.json"
+          }
+        ],
+        "source_uri": "https://iamvenezuela.org/2015/04/museo-de-bellas-artes-de-caracas/",
+        "title": "Museum of Fine Arts, Caracas, Modern Building",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "vencar-9.html",
+          "sha256": "1ace0a8ebc35c6f62dfbdf9e3bb5239b610e7be6b1a5519986a632bca2f8f382",
+          "uri": "https://iamvenezuela.org/2015/04/museo-de-bellas-artes-de-caracas/"
+        },
+        {
+          "filename": "osm-w253794052-v8.json",
+          "sha256": "aee2394f38b7a9e79e70c06231023d5bb3535fc3a12dc20ab3274bd868d449a9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/253794052/8.json"
+        },
+        {
+          "filename": "osm-w253794052-geom.json",
+          "sha256": "5ecff4245d11d22a7b2ae0b352872fe47dcb63e033686fbb3a2a5351e0389608",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/253794052/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 213199021（版本 14）内的代表点。",
+        "point": [
+          -66.9145517,
+          10.5075518
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/213199021/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对IAM Venezuela 专页 中古斯曼·布兰科时期圣礼拜堂建设记载，复核 OSM way 213199021 v14 的闭合轮廓面内质心和对象名称，排查附近同名点与街区级记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 213199021（版本 14）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "IAM Venezuela",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The historic centre inventory associates Santa Capilla with the building projects of Antonio Guzmán Blanco in Caracas.",
+        "description_zh": "加拉加斯历史中心的文保资料将圣礼拜堂列入古斯曼·布兰科时期的城市建设项目。",
+        "details": "加拉加斯历史中心的文保资料将圣礼拜堂列入古斯曼·布兰科时期的城市建设项目。",
+        "geography": {
+          "authority_id": "supplement:auth:ve-public:caracas-santa-capilla",
+          "countries": [
+            "VE"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 213199021（版本 14）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The historic centre inventory associates Santa Capilla with the building projects of Antonio Guzmán Blanco in Caracas.",
+            "id": "auth:ve-public:caracas-santa-capilla:source-1",
+            "license": null,
+            "publisher": "IAM Venezuela",
+            "revision": "Public record. Original SHA-256 fbd782a0ae9b0f269fa8e17f10ed2f9c47776fc289fb30c552635473c14a911a.",
+            "title": "Centro Histórico de Caracas - IAM Venezuela",
+            "uri": "https://iamvenezuela.org/2026/06/centro-historico-de-caracas/"
+          }
+        },
+        "id": "auth:ve-public:caracas-santa-capilla",
+        "location_precision": null,
+        "names": [
+          "加拉加斯圣礼拜堂",
+          "Iglesia Santa Capilla"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -66.9145517,
+          10.5075518
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historic centre inventory associates Santa Capilla with the building projects of Antonio Guzmán Blanco in Caracas.",
+            "id": "auth:ve-public:caracas-santa-capilla:source-1",
+            "license": null,
+            "publisher": "IAM Venezuela",
+            "revision": "Public record. Original SHA-256 fbd782a0ae9b0f269fa8e17f10ed2f9c47776fc289fb30c552635473c14a911a.",
+            "title": "Centro Histórico de Caracas - IAM Venezuela",
+            "uri": "https://iamvenezuela.org/2026/06/centro-historico-de-caracas/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Iglesia Santa Capilla, way 213199021.",
+            "id": "auth:ve-public:caracas-santa-capilla:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-09-07T19:09:03Z Original SHA-256 7b90c68efe909f8e99faa0da833921f972eb1ac115e1987006da1db747506759.",
+            "title": "OpenStreetMap way 213199021 v14 · Iglesia Santa Capilla",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/213199021/14.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Iglesia Santa Capilla, way and nodes.",
+            "id": "auth:ve-public:caracas-santa-capilla:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 14. Original SHA-256 896992c32264eee747c676a89eaed05036d8999b9730168eead0a4078145beb6.",
+            "title": "OpenStreetMap way 213199021 v14 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/213199021/full.json"
+          }
+        ],
+        "source_uri": "https://iamvenezuela.org/2026/06/centro-historico-de-caracas/",
+        "title": "Santa Capilla Church, Caracas",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ccs.html",
+          "sha256": "fbd782a0ae9b0f269fa8e17f10ed2f9c47776fc289fb30c552635473c14a911a",
+          "uri": "https://iamvenezuela.org/2026/06/centro-historico-de-caracas/"
+        },
+        {
+          "filename": "osm-w213199021-v14.json",
+          "sha256": "7b90c68efe909f8e99faa0da833921f972eb1ac115e1987006da1db747506759",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/213199021/14.json"
+        },
+        {
+          "filename": "osm-w213199021-geom.json",
+          "sha256": "896992c32264eee747c676a89eaed05036d8999b9730168eead0a4078145beb6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/213199021/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名轮廓 216619661（版本 13）内的代表点。",
+        "point": [
+          -66.9154606,
+          10.5017375
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/216619661/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对IAM Venezuela 专页 中圣特雷莎大教堂落成月份，复核 OSM way 216619661 v13 的闭合轮廓面内质心和对象名称，排查附近同名点与街区级记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名轮廓 216619661（版本 13）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "IAM Venezuela",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Caracas basilica, inaugurated in October 1881, is recorded as an architectural heritage property.",
+        "description_zh": "据建筑遗产资料，加拉加斯圣特雷莎大教堂于1881年10月举行落成仪式。",
+        "details": "据建筑遗产资料，加拉加斯圣特雷莎大教堂于1881年10月举行落成仪式。",
+        "geography": {
+          "authority_id": "supplement:auth:ve-public:caracas-teresa-basilica",
+          "countries": [
+            "VE"
+          ],
+          "note": "采用 OpenStreetMap 具名轮廓 216619661（版本 13）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Caracas basilica, inaugurated in October 1881, is recorded as an architectural heritage property.",
+            "id": "auth:ve-public:caracas-teresa-basilica:source-1",
+            "license": null,
+            "publisher": "IAM Venezuela",
+            "revision": "Public record. Original SHA-256 ca551e4e468731e83814039ee675e65b26fbb8217c6d49c6653d3aa3b9130bd2.",
+            "title": "Basílica Santa Teresa - IAM Venezuela",
+            "uri": "https://iamvenezuela.org/2016/07/basilica-santa-teresa/"
+          }
+        },
+        "id": "auth:ve-public:caracas-teresa-basilica",
+        "location_precision": null,
+        "names": [
+          "加拉加斯圣特雷莎大教堂",
+          "Basílica de Santa Teresa"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -66.9154606,
+          10.5017375
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Caracas basilica, inaugurated in October 1881, is recorded as an architectural heritage property.",
+            "id": "auth:ve-public:caracas-teresa-basilica:source-1",
+            "license": null,
+            "publisher": "IAM Venezuela",
+            "revision": "Public record. Original SHA-256 ca551e4e468731e83814039ee675e65b26fbb8217c6d49c6653d3aa3b9130bd2.",
+            "title": "Basílica Santa Teresa - IAM Venezuela",
+            "uri": "https://iamvenezuela.org/2016/07/basilica-santa-teresa/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basílica de Santa Teresa, way 216619661.",
+            "id": "auth:ve-public:caracas-teresa-basilica:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-09-07T19:09:03Z Original SHA-256 251fc8319ffc085151ed4330d179c20e0d86ab2305fb54187abb5b371deff52d.",
+            "title": "OpenStreetMap way 216619661 v13 · Basílica de Santa Teresa",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/216619661/13.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basílica de Santa Teresa, way and nodes.",
+            "id": "auth:ve-public:caracas-teresa-basilica:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Geometry snapshot of way version 13. Original SHA-256 0718405a48c570e777227fb898cb96e360ac411fb062d635abc230aa2d6df6f3.",
+            "title": "OpenStreetMap way 216619661 v13 · geometry",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/216619661/full.json"
+          }
+        ],
+        "source_uri": "https://iamvenezuela.org/2016/07/basilica-santa-teresa/",
+        "title": "Santa Teresa Basilica, Caracas",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "stteresa.html",
+          "sha256": "ca551e4e468731e83814039ee675e65b26fbb8217c6d49c6653d3aa3b9130bd2",
+          "uri": "https://iamvenezuela.org/2016/07/basilica-santa-teresa/"
+        },
+        {
+          "filename": "osm-w216619661-v13.json",
+          "sha256": "251fc8319ffc085151ed4330d179c20e0d86ab2305fb54187abb5b371deff52d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/216619661/13.json"
+        },
+        {
+          "filename": "osm-w216619661-geom.json",
+          "sha256": "0718405a48c570e777227fb898cb96e360ac411fb062d635abc230aa2d6df6f3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/216619661/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 1364825183（版本 10）的位置。",
+        "point": [
+          -66.9140718,
+          10.5053472
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1364825183/10.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对Ministerio del Poder Popular para el Turismo · Venezuela 专页 中委内瑞拉独立运动与十八世纪殖民住宅，复核 OSM node 1364825183 v10 的具名节点经纬度和对象名称，排查附近同名点与街区级记录。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 1364825183（版本 10）的位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ministerio del Poder Popular para el Turismo · Venezuela",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This eighteenth-century house in Caracas preserves Spanish colonial architecture associated with Venezuelan independence.",
+        "description_zh": "这栋十八世纪住宅是加拉加斯西班牙殖民时期的建筑，与委内瑞拉独立运动相关。",
+        "details": "这栋十八世纪住宅是加拉加斯西班牙殖民时期的建筑，与委内瑞拉独立运动相关。",
+        "geography": {
+          "authority_id": "supplement:auth:ve-public:caracas-vinculo",
+          "countries": [
+            "VE"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 1364825183（版本 10）的位置。",
+          "point_count": 1,
+          "regions": [
+            "latin-america-caribbean"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This eighteenth-century house in Caracas preserves Spanish colonial architecture associated with Venezuelan independence.",
+            "id": "auth:ve-public:caracas-vinculo:source-1",
+            "license": null,
+            "publisher": "Ministerio del Poder Popular para el Turismo · Venezuela",
+            "revision": "Public record. Original SHA-256 35c99fe9728f7afb57068bf14e2ccafb8ebcee2fbd541c43e2be92ec84f7d775.",
+            "title": "MINTUR - Noticia Centro Histórico Patrimonial de Caracas: una puerta hacia el pasado",
+            "uri": "https://www.mintur.gob.ve/news/9f479a03-e4e0-4878-9ccf-08c62121b3ef"
+          }
+        },
+        "id": "auth:ve-public:caracas-vinculo",
+        "location_precision": null,
+        "names": [
+          "加拉加斯维恩库洛历史住宅",
+          "Casa del Vínculo y del Retorno"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -66.9140718,
+          10.5053472
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This eighteenth-century house in Caracas preserves Spanish colonial architecture associated with Venezuelan independence.",
+            "id": "auth:ve-public:caracas-vinculo:source-1",
+            "license": null,
+            "publisher": "Ministerio del Poder Popular para el Turismo · Venezuela",
+            "revision": "Public record. Original SHA-256 35c99fe9728f7afb57068bf14e2ccafb8ebcee2fbd541c43e2be92ec84f7d775.",
+            "title": "MINTUR - Noticia Centro Histórico Patrimonial de Caracas: una puerta hacia el pasado",
+            "uri": "https://www.mintur.gob.ve/news/9f479a03-e4e0-4878-9ccf-08c62121b3ef"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Casa del Vínculo y del Retorno, node 1364825183.",
+            "id": "auth:ve-public:caracas-vinculo:source-2",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "2026-09-07T19:09:03Z Original SHA-256 05db05b9eff4e038a4104ad179130b833aefb0b0f5d4a1a4b024ef11d0ad2dd1.",
+            "title": "OpenStreetMap node 1364825183 v10 · Casa del Vínculo y del Retorno",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1364825183/10.json"
+          }
+        ],
+        "source_uri": "https://www.mintur.gob.ve/news/9f479a03-e4e0-4878-9ccf-08c62121b3ef",
+        "title": "Casa del Vínculo y del Retorno, Caracas",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "vencar-11.html",
+          "sha256": "35c99fe9728f7afb57068bf14e2ccafb8ebcee2fbd541c43e2be92ec84f7d775",
+          "uri": "https://www.mintur.gob.ve/news/9f479a03-e4e0-4878-9ccf-08c62121b3ef"
+        },
+        {
+          "filename": "osm-n1364825183-v10.json",
+          "sha256": "05db05b9eff4e038a4104ad179130b833aefb0b0f5d4a1a4b024ef11d0ad2dd1",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1364825183/10.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "巴拿马城与加拉加斯的历史建筑、遗迹及纪念物"
+}

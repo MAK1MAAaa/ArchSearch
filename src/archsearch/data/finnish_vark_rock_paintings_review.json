@@ -1,0 +1,2603 @@
+{
+  "base_count": 12589,
+  "base_ids_sha256": "a2c6336381da07fca945d13c7078b3dd06d95764625610fb51a3957e856748d3",
+  "base_sites_sha256": "aa7a263b3b4619237e99a0987f1c13dfbf7162f98aac11093861c425d27ff043",
+  "cohort_version": "finnish-vark-rock-paintings-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100543，古迹登记编号 257010057。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          24.52225831,
+          60.18555307
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100543",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100543 对应单个 Mj_tunnus 257010057，核对 Vitträsk, Kirkkonummi、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen, pronssikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100543，古迹登记编号 257010057。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Vitträsk in Kirkkonummi as a rock painting site. The register associates the site with the Stone Age and Bronze Age.",
+        "description_zh": "芬兰国家遗产局把 Kirkkonummi 的维特雷斯克岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "details": "芬兰国家遗产局把 Kirkkonummi 的维特雷斯克岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100543",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100543，古迹登记编号 257010057。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Vitträsk · kalliomaalaukset · Kirkkonummi · VARK 100543 · 257010057",
+            "id": "auth:fi-vark:100543:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100543. Mj_tunnus=257010057. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Vitträsk, Kirkkonummi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100543"
+          }
+        },
+        "id": "auth:fi-vark:100543",
+        "location_precision": null,
+        "names": [
+          "维特雷斯克岩画遗址",
+          "Vitträsk"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          24.52225831,
+          60.18555307
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Vitträsk · kalliomaalaukset · Kirkkonummi · VARK 100543 · 257010057",
+            "id": "auth:fi-vark:100543:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100543. Mj_tunnus=257010057. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Vitträsk, Kirkkonummi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100543"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100543",
+        "title": "Vitträsk, Kirkkonummi",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100543"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100553，古迹登记编号 489010031。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          27.68653311,
+          60.79296018
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100553",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100553 对应单个 Mj_tunnus 489010031，核对 Ristniemenvuori, Miehikkälä、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100553，古迹登记编号 489010031。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Ristniemenvuori in Miehikkälä as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Miehikkälä 的里斯特涅门沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Miehikkälä 的里斯特涅门沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100553",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100553，古迹登记编号 489010031。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Ristniemenvuori · kalliomaalaukset · Miehikkälä · VARK 100553 · 489010031",
+            "id": "auth:fi-vark:100553:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100553. Mj_tunnus=489010031. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Ristniemenvuori, Miehikkälä",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100553"
+          }
+        },
+        "id": "auth:fi-vark:100553",
+        "location_precision": null,
+        "names": [
+          "里斯特涅门沃里岩画遗址",
+          "Ristniemenvuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.68653311,
+          60.79296018
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Ristniemenvuori · kalliomaalaukset · Miehikkälä · VARK 100553 · 489010031",
+            "id": "auth:fi-vark:100553:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100553. Mj_tunnus=489010031. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Ristniemenvuori, Miehikkälä",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100553"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100553",
+        "title": "Ristniemenvuori, Miehikkälä",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100553"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100605，古迹登记编号 180010005。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          25.81282263,
+          62.36974739
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100605",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100605 对应单个 Mj_tunnus 180010005，核对 Halsvuori, Jyväskylä、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100605，古迹登记编号 180010005。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Halsvuori in Jyväskylä as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Jyväskylä 的哈尔斯沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Jyväskylä 的哈尔斯沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100605",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100605，古迹登记编号 180010005。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Halsvuori · kalliomaalaukset · Jyväskylä · VARK 100605 · 180010005",
+            "id": "auth:fi-vark:100605:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100605. Mj_tunnus=180010005. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Halsvuori, Jyväskylä",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100605"
+          }
+        },
+        "id": "auth:fi-vark:100605",
+        "location_precision": null,
+        "names": [
+          "哈尔斯沃里岩画遗址",
+          "Halsvuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.81282263,
+          62.36974739
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Halsvuori · kalliomaalaukset · Jyväskylä · VARK 100605 · 180010005",
+            "id": "auth:fi-vark:100605:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100605. Mj_tunnus=180010005. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Halsvuori, Jyväskylä",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100605"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100605",
+        "title": "Halsvuori, Jyväskylä",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100605"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100618，古迹登记编号 305010116。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          29.32657901,
+          65.54379989
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100618",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100618 对应单个 Mj_tunnus 305010116，核对 Julma-Ölkky, Kuusamo、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100618，古迹登记编号 305010116。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Julma-Ölkky in Kuusamo as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Kuusamo 的尤尔马厄尔屈岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Kuusamo 的尤尔马厄尔屈岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100618",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100618，古迹登记编号 305010116。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Julma-Ölkky · kalliomaalaukset · Kuusamo · VARK 100618 · 305010116",
+            "id": "auth:fi-vark:100618:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100618. Mj_tunnus=305010116. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Julma-Ölkky, Kuusamo",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100618"
+          }
+        },
+        "id": "auth:fi-vark:100618",
+        "location_precision": null,
+        "names": [
+          "尤尔马厄尔屈岩画遗址",
+          "Julma-Ölkky"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          29.32657901,
+          65.54379989
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Julma-Ölkky · kalliomaalaukset · Kuusamo · VARK 100618 · 305010116",
+            "id": "auth:fi-vark:100618:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100618. Mj_tunnus=305010116. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Julma-Ölkky, Kuusamo",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100618"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100618",
+        "title": "Julma-Ölkky, Kuusamo",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100618"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100623，古迹登记编号 410010004。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          25.99973321,
+          62.41675787
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100623",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100623 对应单个 Mj_tunnus 410010004，核对 Saraakallio I ja II, Laukaa、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen, pronssikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100623，古迹登记编号 410010004。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Saraakallio I ja II in Laukaa as a rock painting site. The register associates the site with the Stone Age and Bronze Age.",
+        "description_zh": "芬兰国家遗产局把 Laukaa 的萨拉卡利奥一、二号岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "details": "芬兰国家遗产局把 Laukaa 的萨拉卡利奥一、二号岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100623",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100623，古迹登记编号 410010004。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Saraakallio I ja II · kalliomaalaukset · Laukaa · VARK 100623 · 410010004",
+            "id": "auth:fi-vark:100623:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100623. Mj_tunnus=410010004. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Saraakallio I ja II, Laukaa",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100623"
+          }
+        },
+        "id": "auth:fi-vark:100623",
+        "location_precision": null,
+        "names": [
+          "萨拉卡利奥一、二号岩画遗址",
+          "Saraakallio I ja II"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.99973321,
+          62.41675787
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Saraakallio I ja II · kalliomaalaukset · Laukaa · VARK 100623 · 410010004",
+            "id": "auth:fi-vark:100623:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100623. Mj_tunnus=410010004. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Saraakallio I ja II, Laukaa",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100623"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100623",
+        "title": "Saraakallio I ja II, Laukaa",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100623"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100624，古迹登记编号 416010004。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          27.7863129,
+          61.03611637
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100624",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100624 对应单个 Mj_tunnus 416010004，核对 Ruominkapia, Lemi、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen, pronssikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100624，古迹登记编号 416010004。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Ruominkapia in Lemi as a rock painting site. The register associates the site with the Stone Age and Bronze Age.",
+        "description_zh": "芬兰国家遗产局把 Lemi 的鲁奥明卡皮亚岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "details": "芬兰国家遗产局把 Lemi 的鲁奥明卡皮亚岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100624",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100624，古迹登记编号 416010004。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Ruominkapia · kalliomaalaukset · Lemi · VARK 100624 · 416010004",
+            "id": "auth:fi-vark:100624:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100624. Mj_tunnus=416010004. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Ruominkapia, Lemi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100624"
+          }
+        },
+        "id": "auth:fi-vark:100624",
+        "location_precision": null,
+        "names": [
+          "鲁奥明卡皮亚岩画遗址",
+          "Ruominkapia"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.7863129,
+          61.03611637
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Ruominkapia · kalliomaalaukset · Lemi · VARK 100624 · 416010004",
+            "id": "auth:fi-vark:100624:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100624. Mj_tunnus=416010004. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Ruominkapia, Lemi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100624"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100624",
+        "title": "Ruominkapia, Lemi",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100624"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100635，古迹登记编号 700010016。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          28.62754518,
+          61.27088492
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100635",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100635 对应单个 Mj_tunnus 700010016，核对 Kolmiköytisienvuori, Ruokolahti、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen, pronssikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100635，古迹登记编号 700010016。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Kolmiköytisienvuori in Ruokolahti as a rock painting site. The register associates the site with the Stone Age and Bronze Age.",
+        "description_zh": "芬兰国家遗产局把 Ruokolahti 的科尔米克于蒂西恩沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "details": "芬兰国家遗产局把 Ruokolahti 的科尔米克于蒂西恩沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100635",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100635，古迹登记编号 700010016。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Kolmiköytisienvuori · kalliomaalaukset · Ruokolahti · VARK 100635 · 700010016",
+            "id": "auth:fi-vark:100635:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100635. Mj_tunnus=700010016. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Kolmiköytisienvuori, Ruokolahti",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100635"
+          }
+        },
+        "id": "auth:fi-vark:100635",
+        "location_precision": null,
+        "names": [
+          "科尔米克于蒂西恩沃里岩画遗址",
+          "Kolmiköytisienvuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.62754518,
+          61.27088492
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kolmiköytisienvuori · kalliomaalaukset · Ruokolahti · VARK 100635 · 700010016",
+            "id": "auth:fi-vark:100635:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100635. Mj_tunnus=700010016. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Kolmiköytisienvuori, Ruokolahti",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100635"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100635",
+        "title": "Kolmiköytisienvuori, Ruokolahti",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100635"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100690，古迹登记编号 441010003。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          27.37362099,
+          61.0214857
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100690",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100690 对应单个 Mj_tunnus 441010003，核对 Kalamaniemi 2, Luumäki、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100690，古迹登记编号 441010003。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Kalamaniemi 2 in Luumäki as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Luumäki 的卡拉马涅米二号岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Luumäki 的卡拉马涅米二号岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100690",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100690，古迹登记编号 441010003。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Kalamaniemi 2 · kalliomaalaukset · Luumäki · VARK 100690 · 441010003",
+            "id": "auth:fi-vark:100690:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100690. Mj_tunnus=441010003. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Kalamaniemi 2, Luumäki",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100690"
+          }
+        },
+        "id": "auth:fi-vark:100690",
+        "location_precision": null,
+        "names": [
+          "卡拉马涅米二号岩画遗址",
+          "Kalamaniemi 2"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.37362099,
+          61.0214857
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kalamaniemi 2 · kalliomaalaukset · Luumäki · VARK 100690 · 441010003",
+            "id": "auth:fi-vark:100690:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100690. Mj_tunnus=441010003. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Kalamaniemi 2, Luumäki",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100690"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100690",
+        "title": "Kalamaniemi 2, Luumäki",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100690"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100706，古迹登记编号 623010006。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          28.493899,
+          61.52581699
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100706",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100706 对应单个 Mj_tunnus 623010006，核对 Maksasaarenselkä, Puumala、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100706，古迹登记编号 623010006。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Maksasaarenselkä in Puumala as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Puumala 的马克萨萨伦塞尔凯岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Puumala 的马克萨萨伦塞尔凯岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100706",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100706，古迹登记编号 623010006。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Maksasaarenselkä · kalliomaalaukset · Puumala · VARK 100706 · 623010006",
+            "id": "auth:fi-vark:100706:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100706. Mj_tunnus=623010006. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Maksasaarenselkä, Puumala",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100706"
+          }
+        },
+        "id": "auth:fi-vark:100706",
+        "location_precision": null,
+        "names": [
+          "马克萨萨伦塞尔凯岩画遗址",
+          "Maksasaarenselkä"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.493899,
+          61.52581699
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Maksasaarenselkä · kalliomaalaukset · Puumala · VARK 100706 · 623010006",
+            "id": "auth:fi-vark:100706:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100706. Mj_tunnus=623010006. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Maksasaarenselkä, Puumala",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100706"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100706",
+        "title": "Maksasaarenselkä, Puumala",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100706"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100711，古迹登记编号 696010006。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          27.37489938,
+          61.45708904
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100711",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100711 对应单个 Mj_tunnus 696010006，核对 Uittamonsalmi, Mikkeli、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100711，古迹登记编号 696010006。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Uittamonsalmi in Mikkeli as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Mikkeli 的乌伊塔蒙萨尔米岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Mikkeli 的乌伊塔蒙萨尔米岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100711",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100711，古迹登记编号 696010006。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Uittamonsalmi · kalliomaalaukset · Mikkeli · VARK 100711 · 696010006",
+            "id": "auth:fi-vark:100711:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100711. Mj_tunnus=696010006. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Uittamonsalmi, Mikkeli",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100711"
+          }
+        },
+        "id": "auth:fi-vark:100711",
+        "location_precision": null,
+        "names": [
+          "乌伊塔蒙萨尔米岩画遗址",
+          "Uittamonsalmi"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.37489938,
+          61.45708904
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Uittamonsalmi · kalliomaalaukset · Mikkeli · VARK 100711 · 696010006",
+            "id": "auth:fi-vark:100711:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100711. Mj_tunnus=696010006. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Uittamonsalmi, Mikkeli",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100711"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100711",
+        "title": "Uittamonsalmi, Mikkeli",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100711"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100750，古迹登记编号 89010006。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          26.14993305,
+          61.29298225
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100750",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100750 对应单个 Mj_tunnus 89010006，核对 Lusi/Ala-Rieveli, Heinola、双语地名、类别 kalliomaalaukset、Ajoitus 分期 esihistoriallinen, kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100750，古迹登记编号 89010006。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Lusi/Ala-Rieveli in Heinola as a rock painting site. The register associates the site with the prehistoric period and Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Heinola 的卢西下里耶韦利岩画遗址列为国家重要考古遗址，分期栏标注为史前时期、石器时代。",
+        "details": "芬兰国家遗产局把 Heinola 的卢西下里耶韦利岩画遗址列为国家重要考古遗址，分期栏标注为史前时期、石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100750",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100750，古迹登记编号 89010006。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Lusi/Ala-Rieveli · kalliomaalaukset · Heinola · VARK 100750 · 89010006",
+            "id": "auth:fi-vark:100750:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100750. Mj_tunnus=89010006. Alatyyppi=kalliomaalaukset. Ajoitus=esihistoriallinen, kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Lusi/Ala-Rieveli, Heinola",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100750"
+          }
+        },
+        "id": "auth:fi-vark:100750",
+        "location_precision": null,
+        "names": [
+          "卢西下里耶韦利岩画遗址",
+          "Lusi/Ala-Rieveli"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.14993305,
+          61.29298225
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Lusi/Ala-Rieveli · kalliomaalaukset · Heinola · VARK 100750 · 89010006",
+            "id": "auth:fi-vark:100750:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100750. Mj_tunnus=89010006. Alatyyppi=kalliomaalaukset. Ajoitus=esihistoriallinen, kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Lusi/Ala-Rieveli, Heinola",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100750"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100750",
+        "title": "Lusi/Ala-Rieveli, Heinola",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100750"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100781，古迹登记编号 46010003。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          28.92865519,
+          62.14352802
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100781",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100781 对应单个 Mj_tunnus 46010003，核对 Kurtinvuori, Enonkoski、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100781，古迹登记编号 46010003。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Kurtinvuori in Enonkoski as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Enonkoski 的库尔廷沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Enonkoski 的库尔廷沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100781",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100781，古迹登记编号 46010003。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Kurtinvuori · kalliomaalaukset · Enonkoski · VARK 100781 · 46010003",
+            "id": "auth:fi-vark:100781:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100781. Mj_tunnus=46010003. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Kurtinvuori, Enonkoski",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100781"
+          }
+        },
+        "id": "auth:fi-vark:100781",
+        "location_precision": null,
+        "names": [
+          "库尔廷沃里岩画遗址",
+          "Kurtinvuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.92865519,
+          62.14352802
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kurtinvuori · kalliomaalaukset · Enonkoski · VARK 100781 · 46010003",
+            "id": "auth:fi-vark:100781:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100781. Mj_tunnus=46010003. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Kurtinvuori, Enonkoski",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100781"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100781",
+        "title": "Kurtinvuori, Enonkoski",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100781"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100827，古迹登记编号 142010042。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          26.18920067,
+          61.12399804
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100827",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100827 对应单个 Mj_tunnus 142010042，核对 Kelloniemi Haukkavuori, Iitti、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100827，古迹登记编号 142010042。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Kelloniemi Haukkavuori in Iitti as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Iitti 的凯洛涅米豪卡沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Iitti 的凯洛涅米豪卡沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100827",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100827，古迹登记编号 142010042。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Kelloniemi Haukkavuori · kalliomaalaukset · Iitti · VARK 100827 · 142010042",
+            "id": "auth:fi-vark:100827:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100827. Mj_tunnus=142010042. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Kelloniemi Haukkavuori, Iitti",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100827"
+          }
+        },
+        "id": "auth:fi-vark:100827",
+        "location_precision": null,
+        "names": [
+          "凯洛涅米豪卡沃里岩画遗址",
+          "Kelloniemi Haukkavuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.18920067,
+          61.12399804
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kelloniemi Haukkavuori · kalliomaalaukset · Iitti · VARK 100827 · 142010042",
+            "id": "auth:fi-vark:100827:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100827. Mj_tunnus=142010042. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Kelloniemi Haukkavuori, Iitti",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100827"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100827",
+        "title": "Kelloniemi Haukkavuori, Iitti",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100827"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100856，古迹登记编号 97010004。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          26.4562005,
+          61.83024714
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100856",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100856 对应单个 Mj_tunnus 97010004，核对 Hahlavuori, Hirvensalmi、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100856，古迹登记编号 97010004。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Hahlavuori in Hirvensalmi as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Hirvensalmi 的哈赫拉沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Hirvensalmi 的哈赫拉沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100856",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100856，古迹登记编号 97010004。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Hahlavuori · kalliomaalaukset · Hirvensalmi · VARK 100856 · 97010004",
+            "id": "auth:fi-vark:100856:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100856. Mj_tunnus=97010004. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Hahlavuori, Hirvensalmi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100856"
+          }
+        },
+        "id": "auth:fi-vark:100856",
+        "location_precision": null,
+        "names": [
+          "哈赫拉沃里岩画遗址",
+          "Hahlavuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.4562005,
+          61.83024714
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Hahlavuori · kalliomaalaukset · Hirvensalmi · VARK 100856 · 97010004",
+            "id": "auth:fi-vark:100856:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100856. Mj_tunnus=97010004. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Hahlavuori, Hirvensalmi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100856"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100856",
+        "title": "Hahlavuori, Hirvensalmi",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100856"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100863，古迹登记编号 257010029。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          24.42674144,
+          60.18681362
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100863",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100863 对应单个 Mj_tunnus 257010029，核对 Juusjärvi, Kirkkonummi、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen, pronssikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100863，古迹登记编号 257010029。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Juusjärvi in Kirkkonummi as a rock painting site. The register associates the site with the Stone Age and Bronze Age.",
+        "description_zh": "芬兰国家遗产局把 Kirkkonummi 的尤斯耶尔维岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "details": "芬兰国家遗产局把 Kirkkonummi 的尤斯耶尔维岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100863",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100863，古迹登记编号 257010029。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Juusjärvi · kalliomaalaukset · Kirkkonummi · VARK 100863 · 257010029",
+            "id": "auth:fi-vark:100863:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100863. Mj_tunnus=257010029. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Juusjärvi, Kirkkonummi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100863"
+          }
+        },
+        "id": "auth:fi-vark:100863",
+        "location_precision": null,
+        "names": [
+          "尤斯耶尔维岩画遗址",
+          "Juusjärvi"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          24.42674144,
+          60.18681362
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Juusjärvi · kalliomaalaukset · Kirkkonummi · VARK 100863 · 257010029",
+            "id": "auth:fi-vark:100863:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100863. Mj_tunnus=257010029. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Juusjärvi, Kirkkonummi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100863"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100863",
+        "title": "Juusjärvi, Kirkkonummi",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100863"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100888，古迹登记编号 740010140。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          28.64130737,
+          61.83947536
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100888",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100888 对应单个 Mj_tunnus 740010140，核对 Rapakko Saunalahdenniemi, Savonlinna、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100888，古迹登记编号 740010140。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Rapakko Saunalahdenniemi in Savonlinna as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Savonlinna 的拉帕科绍纳拉赫登涅米岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Savonlinna 的拉帕科绍纳拉赫登涅米岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100888",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100888，古迹登记编号 740010140。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Rapakko Saunalahdenniemi · kalliomaalaukset · Savonlinna · VARK 100888 · 740010140",
+            "id": "auth:fi-vark:100888:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100888. Mj_tunnus=740010140. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Rapakko Saunalahdenniemi, Savonlinna",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100888"
+          }
+        },
+        "id": "auth:fi-vark:100888",
+        "location_precision": null,
+        "names": [
+          "拉帕科绍纳拉赫登涅米岩画遗址",
+          "Rapakko Saunalahdenniemi"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.64130737,
+          61.83947536
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Rapakko Saunalahdenniemi · kalliomaalaukset · Savonlinna · VARK 100888 · 740010140",
+            "id": "auth:fi-vark:100888:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100888. Mj_tunnus=740010140. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Rapakko Saunalahdenniemi, Savonlinna",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100888"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100888",
+        "title": "Rapakko Saunalahdenniemi, Savonlinna",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100888"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100910，古迹登记编号 507010002。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          26.77374895,
+          61.3335862
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100910",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100910 对应单个 Mj_tunnus 507010002，核对 Haukkavuori, Mäntyharju、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100910，古迹登记编号 507010002。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Haukkavuori in Mäntyharju as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Mäntyharju 的曼蒂哈尔尤豪卡沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Mäntyharju 的曼蒂哈尔尤豪卡沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100910",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100910，古迹登记编号 507010002。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Haukkavuori · kalliomaalaukset · Mäntyharju · VARK 100910 · 507010002",
+            "id": "auth:fi-vark:100910:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100910. Mj_tunnus=507010002. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Haukkavuori, Mäntyharju",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100910"
+          }
+        },
+        "id": "auth:fi-vark:100910",
+        "location_precision": null,
+        "names": [
+          "曼蒂哈尔尤豪卡沃里岩画遗址",
+          "Haukkavuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.77374895,
+          61.3335862
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Haukkavuori · kalliomaalaukset · Mäntyharju · VARK 100910 · 507010002",
+            "id": "auth:fi-vark:100910:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100910. Mj_tunnus=507010002. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Haukkavuori, Mäntyharju",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100910"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100910",
+        "title": "Haukkavuori, Mäntyharju",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100910"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100921，古迹登记编号 777010100。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          29.30257304,
+          65.51425931
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100921",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100921 对应单个 Mj_tunnus 777010100，核对 Värikallio, Suomussalmi、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100921，古迹登记编号 777010100。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Värikallio in Suomussalmi as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Suomussalmi 的韦里卡利奥岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Suomussalmi 的韦里卡利奥岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100921",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100921，古迹登记编号 777010100。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Värikallio · kalliomaalaukset · Suomussalmi · VARK 100921 · 777010100",
+            "id": "auth:fi-vark:100921:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100921. Mj_tunnus=777010100. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Värikallio, Suomussalmi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100921"
+          }
+        },
+        "id": "auth:fi-vark:100921",
+        "location_precision": null,
+        "names": [
+          "韦里卡利奥岩画遗址",
+          "Värikallio"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          29.30257304,
+          65.51425931
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Värikallio · kalliomaalaukset · Suomussalmi · VARK 100921 · 777010100",
+            "id": "auth:fi-vark:100921:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100921. Mj_tunnus=777010100. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Värikallio, Suomussalmi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100921"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100921",
+        "title": "Värikallio, Suomussalmi",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100921"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 100977，古迹登记编号 142010020。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          26.20624536,
+          60.9933235
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100977",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 100977 对应单个 Mj_tunnus 142010020，核对 Haukkavuori, Iitti、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen, varhaismetallikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 100977，古迹登记编号 142010020。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Haukkavuori in Iitti as a rock painting site. The register associates the site with the Stone Age and Early Metal Age.",
+        "description_zh": "芬兰国家遗产局把 Iitti 的伊蒂豪卡沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、早期金属时代。",
+        "details": "芬兰国家遗产局把 Iitti 的伊蒂豪卡沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、早期金属时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:100977",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 100977，古迹登记编号 142010020。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Haukkavuori · kalliomaalaukset · Iitti · VARK 100977 · 142010020",
+            "id": "auth:fi-vark:100977:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100977. Mj_tunnus=142010020. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, varhaismetallikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Haukkavuori, Iitti",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100977"
+          }
+        },
+        "id": "auth:fi-vark:100977",
+        "location_precision": null,
+        "names": [
+          "伊蒂豪卡沃里岩画遗址",
+          "Haukkavuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.20624536,
+          60.9933235
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Haukkavuori · kalliomaalaukset · Iitti · VARK 100977 · 142010020",
+            "id": "auth:fi-vark:100977:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=100977. Mj_tunnus=142010020. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, varhaismetallikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Haukkavuori, Iitti",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100977"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100977",
+        "title": "Haukkavuori, Iitti",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=100977"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101159，古迹登记编号 1000002774。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          26.78840794,
+          62.54647837
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101159",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101159 对应单个 Mj_tunnus 1000002774，核对 Toussunlinna, Rautalampi、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101159，古迹登记编号 1000002774。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Toussunlinna in Rautalampi as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Rautalampi 的托乌松林纳岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Rautalampi 的托乌松林纳岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101159",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101159，古迹登记编号 1000002774。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Toussunlinna · kalliomaalaukset · Rautalampi · VARK 101159 · 1000002774",
+            "id": "auth:fi-vark:101159:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101159. Mj_tunnus=1000002774. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Toussunlinna, Rautalampi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101159"
+          }
+        },
+        "id": "auth:fi-vark:101159",
+        "location_precision": null,
+        "names": [
+          "托乌松林纳岩画遗址",
+          "Toussunlinna"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.78840794,
+          62.54647837
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Toussunlinna · kalliomaalaukset · Rautalampi · VARK 101159 · 1000002774",
+            "id": "auth:fi-vark:101159:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101159. Mj_tunnus=1000002774. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Toussunlinna, Rautalampi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101159"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101159",
+        "title": "Toussunlinna, Rautalampi",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101159"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101181，古迹登记编号 1000031394。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          23.46000607,
+          60.13417852
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101181",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101181 对应单个 Mj_tunnus 1000031394，核对 Lammasjärvi, Raasepori、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101181，古迹登记编号 1000031394。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Lammasjärvi in Raasepori as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Raasepori 的兰马斯耶尔维岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Raasepori 的兰马斯耶尔维岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101181",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101181，古迹登记编号 1000031394。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Lammasjärvi · kalliomaalaukset · Raasepori · VARK 101181 · 1000031394",
+            "id": "auth:fi-vark:101181:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101181. Mj_tunnus=1000031394. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Lammasjärvi, Raasepori",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101181"
+          }
+        },
+        "id": "auth:fi-vark:101181",
+        "location_precision": null,
+        "names": [
+          "兰马斯耶尔维岩画遗址",
+          "Lammasjärvi"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.46000607,
+          60.13417852
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Lammasjärvi · kalliomaalaukset · Raasepori · VARK 101181 · 1000031394",
+            "id": "auth:fi-vark:101181:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101181. Mj_tunnus=1000031394. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Lammasjärvi, Raasepori",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101181"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101181",
+        "title": "Lammasjärvi, Raasepori",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101181"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101196，古迹登记编号 1000001370。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          25.77568189,
+          61.22174089
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101196",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101196 对应单个 Mj_tunnus 1000001370，核对 Huonpohjanvuori, Asikkala、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101196，古迹登记编号 1000001370。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Huonpohjanvuori in Asikkala as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Asikkala 的胡翁波赫扬沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Asikkala 的胡翁波赫扬沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101196",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101196，古迹登记编号 1000001370。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Huonpohjanvuori · kalliomaalaukset · Asikkala · VARK 101196 · 1000001370",
+            "id": "auth:fi-vark:101196:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101196. Mj_tunnus=1000001370. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Huonpohjanvuori, Asikkala",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101196"
+          }
+        },
+        "id": "auth:fi-vark:101196",
+        "location_precision": null,
+        "names": [
+          "胡翁波赫扬沃里岩画遗址",
+          "Huonpohjanvuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.77568189,
+          61.22174089
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Huonpohjanvuori · kalliomaalaukset · Asikkala · VARK 101196 · 1000001370",
+            "id": "auth:fi-vark:101196:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101196. Mj_tunnus=1000001370. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Huonpohjanvuori, Asikkala",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101196"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101196",
+        "title": "Huonpohjanvuori, Asikkala",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101196"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101256，古迹登记编号 90010003。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          28.75185893,
+          62.31769289
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101256",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101256 对应单个 Mj_tunnus 90010003，核对 Vierunvuori, Heinävesi、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101256，古迹登记编号 90010003。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Vierunvuori in Heinävesi as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Heinävesi 的维耶伦沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Heinävesi 的维耶伦沃里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101256",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101256，古迹登记编号 90010003。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Vierunvuori · kalliomaalaukset · Heinävesi · VARK 101256 · 90010003",
+            "id": "auth:fi-vark:101256:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101256. Mj_tunnus=90010003. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Vierunvuori, Heinävesi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101256"
+          }
+        },
+        "id": "auth:fi-vark:101256",
+        "location_precision": null,
+        "names": [
+          "维耶伦沃里岩画遗址",
+          "Vierunvuori"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.75185893,
+          62.31769289
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Vierunvuori · kalliomaalaukset · Heinävesi · VARK 101256 · 90010003",
+            "id": "auth:fi-vark:101256:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101256. Mj_tunnus=90010003. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Vierunvuori, Heinävesi",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101256"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101256",
+        "title": "Vierunvuori, Heinävesi",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101256"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101277，古迹登记编号 1000001369。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          25.7265133,
+          61.21357606
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101277",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101277 对应单个 Mj_tunnus 1000001369，核对 Patalahti, Asikkala、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101277，古迹登记编号 1000001369。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Patalahti in Asikkala as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Asikkala 的帕塔拉赫蒂岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Asikkala 的帕塔拉赫蒂岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101277",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101277，古迹登记编号 1000001369。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Patalahti · kalliomaalaukset · Asikkala · VARK 101277 · 1000001369",
+            "id": "auth:fi-vark:101277:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101277. Mj_tunnus=1000001369. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Patalahti, Asikkala",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101277"
+          }
+        },
+        "id": "auth:fi-vark:101277",
+        "location_precision": null,
+        "names": [
+          "帕塔拉赫蒂岩画遗址",
+          "Patalahti"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.7265133,
+          61.21357606
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Patalahti · kalliomaalaukset · Asikkala · VARK 101277 · 1000001369",
+            "id": "auth:fi-vark:101277:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101277. Mj_tunnus=1000001369. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Patalahti, Asikkala",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101277"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101277",
+        "title": "Patalahti, Asikkala",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101277"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101307，古迹登记编号 831010012。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          27.91075075,
+          61.1486671
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101307",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101307 对应单个 Mj_tunnus 831010012，核对 Valkeisaari, Taipalsaari、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen, pronssikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101307，古迹登记编号 831010012。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Valkeisaari in Taipalsaari as a rock painting site. The register associates the site with the Stone Age and Bronze Age.",
+        "description_zh": "芬兰国家遗产局把 Taipalsaari 的瓦尔凯萨里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "details": "芬兰国家遗产局把 Taipalsaari 的瓦尔凯萨里岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101307",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101307，古迹登记编号 831010012。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Valkeisaari · kalliomaalaukset · Taipalsaari · VARK 101307 · 831010012",
+            "id": "auth:fi-vark:101307:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101307. Mj_tunnus=831010012. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Valkeisaari, Taipalsaari",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101307"
+          }
+        },
+        "id": "auth:fi-vark:101307",
+        "location_precision": null,
+        "names": [
+          "瓦尔凯萨里岩画遗址",
+          "Valkeisaari"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.91075075,
+          61.1486671
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Valkeisaari · kalliomaalaukset · Taipalsaari · VARK 101307 · 831010012",
+            "id": "auth:fi-vark:101307:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101307. Mj_tunnus=831010012. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Valkeisaari, Taipalsaari",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101307"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101307",
+        "title": "Valkeisaari, Taipalsaari",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101307"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101322，古迹登记编号 291010014。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          25.47446254,
+          61.64169291
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101322",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101322 对应单个 Mj_tunnus 291010014，核对 Pyhänpää, Kuhmoinen、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101322，古迹登记编号 291010014。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Pyhänpää in Kuhmoinen as a rock painting site. The register associates the site with the Stone Age.",
+        "description_zh": "芬兰国家遗产局把 Kuhmoinen 的皮海恩派岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "details": "芬兰国家遗产局把 Kuhmoinen 的皮海恩派岩画遗址列为国家重要考古遗址，分期栏标注为石器时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101322",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101322，古迹登记编号 291010014。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Pyhänpää · kalliomaalaukset · Kuhmoinen · VARK 101322 · 291010014",
+            "id": "auth:fi-vark:101322:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101322. Mj_tunnus=291010014. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Pyhänpää, Kuhmoinen",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101322"
+          }
+        },
+        "id": "auth:fi-vark:101322",
+        "location_precision": null,
+        "names": [
+          "皮海恩派岩画遗址",
+          "Pyhänpää"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.47446254,
+          61.64169291
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Pyhänpää · kalliomaalaukset · Kuhmoinen · VARK 101322 · 291010014",
+            "id": "auth:fi-vark:101322:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101322. Mj_tunnus=291010014. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Pyhänpää, Kuhmoinen",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101322"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101322",
+        "title": "Pyhänpää, Kuhmoinen",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101322"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "芬兰国家遗产局 VARK 点图层编号 101333，古迹登记编号 439010028。采用原始点的经纬度作为遗址代表位置。",
+        "point": [
+          24.72296518,
+          61.34306067
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101333",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立复核芬兰国家遗产局 VARK 官方说明、CC BY 4.0 许可和点图层原件。VARK_ID 101333 对应单个 Mj_tunnus 439010028，核对 Salminkallio, Pälkäne、双语地名、类别 kalliomaalaukset、Ajoitus 分期 kivikautinen, pronssikautinen 及 EPSG 4326 代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer (v30_africa)",
+        "status": "approved"
+      },
+      "scope_note": "芬兰国家遗产局 VARK 点图层编号 101333，古迹登记编号 439010028。采用原始点的经纬度作为遗址代表位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Finnish Heritage Agency · Museovirasto"
+        ],
+        "description": "The Finnish Heritage Agency lists Salminkallio in Pälkäne as a rock painting site. The register associates the site with the Stone Age and Bronze Age.",
+        "description_zh": "芬兰国家遗产局把 Pälkäne 的萨尔明卡利奥岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "details": "芬兰国家遗产局把 Pälkäne 的萨尔明卡利奥岩画遗址列为国家重要考古遗址，分期栏标注为石器时代、青铜时代。",
+        "geography": {
+          "authority_id": "supplement:auth:fi-vark:101333",
+          "countries": [
+            "FI"
+          ],
+          "note": "芬兰国家遗产局 VARK 点图层编号 101333，古迹登记编号 439010028。采用原始点的经纬度作为遗址代表位置。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Salminkallio · kalliomaalaukset · Pälkäne · VARK 101333 · 439010028",
+            "id": "auth:fi-vark:101333:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101333. Mj_tunnus=439010028. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Salminkallio, Pälkäne",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101333"
+          }
+        },
+        "id": "auth:fi-vark:101333",
+        "location_precision": null,
+        "names": [
+          "萨尔明卡利奥岩画遗址",
+          "Salminkallio"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          24.72296518,
+          61.34306067
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Salminkallio · kalliomaalaukset · Pälkäne · VARK 101333 · 439010028",
+            "id": "auth:fi-vark:101333:source-1",
+            "license": "CC BY 4.0",
+            "publisher": "Finnish Heritage Agency · Museovirasto",
+            "revision": "VARK_ID=101333. Mj_tunnus=439010028. Alatyyppi=kalliomaalaukset. Ajoitus=kivikautinen, pronssikautinen. Original SHA-256 0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770.",
+            "title": "VARK · Salminkallio, Pälkäne",
+            "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101333"
+          }
+        ],
+        "source_uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101333",
+        "title": "Salminkallio, Pälkäne",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "finnish-vark-0.geojson",
+          "sha256": "0bd1625c73f82ffef3be848707cb6942ba76ad9d7875c65b452b65d417ce3770",
+          "uri": "https://geoserver.museovirasto.fi/geoserver/rajapinta_suojellut/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=rajapinta_suojellut%3Avark_pisteet&outputFormat=application%2Fjson&srsName=EPSG%3A4326#VARK_ID=101333"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "芬兰湖区与内陆岩画遗址"
+}

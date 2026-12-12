@@ -1,0 +1,2316 @@
+{
+  "base_count": 11023,
+  "base_ids_sha256": "e60731b40691121692ca3efafaa605d34557c03e7abe4f93f69e2828d4265f1b",
+  "base_sites_sha256": "88e5b6a58c4d37e16c3428314af0d2dbbce55d2d5f9ea3afc626369e8e64315c",
+  "cohort_version": "zambian-national-monuments-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 911202（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+        "point": [
+          26.40086,
+          -12.22133
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/911202/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 32 页 CHIFUBWA STREAM CAVE，核对 Government Notice 454 of 1964 与地物描述，比对 GeoNames 911202 的古迹分类、名称与经纬度。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 911202（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly",
+          "GeoNames"
+        ],
+        "description": "This cave near Solwezi is the central feature of the Chifubwa Stream national monument.",
+        "description_zh": "索尔韦齐附近的这处国家古迹以奇富布瓦溪洞穴为中心。",
+        "details": "索尔韦齐附近的这处国家古迹以奇富布瓦溪洞穴为中心。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:chifubwa-stream-cave",
+          "countries": [
+            "ZM"
+          ],
+          "note": "采用 GeoNames 地名条目 911202（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 454 of 1964.",
+            "id": "auth:zm-public:chifubwa-stream-cave:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 454 of 1964, PDF page 32. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Chifubwa Stream Cave · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=32"
+          }
+        },
+        "id": "auth:zm-public:chifubwa-stream-cave",
+        "location_precision": null,
+        "names": [
+          "奇富布瓦溪洞穴遗址",
+          "Kifubwa Stream Cave"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.40086,
+          -12.22133
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 454 of 1964.",
+            "id": "auth:zm-public:chifubwa-stream-cave:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 454 of 1964, PDF page 32. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Chifubwa Stream Cave · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=32"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "S.MNMT, ZM. Named feature and published representative coordinates.",
+            "id": "auth:zm-public:chifubwa-stream-cave:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 911202, modified 2012-01-17. Original SHA-256 cb754773390f8953c4ad6c57ac6cf04af0ddb25dcd4ac8d0f14b991c5206ec88.",
+            "title": "Kifubwa Stream Cave · GeoNames 911202",
+            "uri": "https://sws.geonames.org/911202/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=32",
+        "title": "Chifubwa Stream Cave",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=32"
+        },
+        {
+          "filename": "zm-kifu.rdf",
+          "sha256": "cb754773390f8953c4ad6c57ac6cf04af0ddb25dcd4ac8d0f14b991c5206ec88",
+          "uri": "https://sws.geonames.org/911202/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 16°23′、东经 27°25′，按度分换算为代表点。",
+        "point": [
+          27.4166667,
+          -16.3833333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=28",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 28 页 FORT MONZE，核对 Government Notice 255 of 1964 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 16°23′、东经 27°25′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly"
+        ],
+        "description": "The historic precinct near Monze includes the former fort and an associated cemetery.",
+        "description_zh": "蒙泽附近列入国家古迹名录的区域包括旧堡和墓地。",
+        "details": "蒙泽附近列入国家古迹名录的区域包括旧堡和墓地。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:fort-monze",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 16°23′、东经 27°25′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 255 of 1964.",
+            "id": "auth:zm-public:fort-monze:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 255 of 1964, PDF page 28. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Fort Monze · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=28"
+          }
+        },
+        "id": "auth:zm-public:fort-monze",
+        "location_precision": null,
+        "names": [
+          "蒙泽旧堡与墓地"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.4166667,
+          -16.3833333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 255 of 1964.",
+            "id": "auth:zm-public:fort-monze:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 255 of 1964, PDF page 28. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Fort Monze · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=28"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=28",
+        "title": "Fort Monze",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=28"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°50′、东经 32°40′，按度分换算为代表点。",
+        "point": [
+          32.6666667,
+          -13.8333333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=29",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 29 页 FORT YOUNG，核对 Government Notice 255 of 1964 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°50′、东经 32°40′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly"
+        ],
+        "description": "The gazetted site south of Chipata preserves the ruins of Fort Young along the Nsadzu–Mpezeni road.",
+        "description_zh": "这处扬堡遗址位于奇帕塔以南，靠近恩萨祖至姆佩泽尼的旧公路。",
+        "details": "这处扬堡遗址位于奇帕塔以南，靠近恩萨祖至姆佩泽尼的旧公路。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:fort-young",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°50′、东经 32°40′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 255 of 1964.",
+            "id": "auth:zm-public:fort-young:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 255 of 1964, PDF page 29. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Fort Young · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=29"
+          }
+        },
+        "id": "auth:zm-public:fort-young",
+        "location_precision": null,
+        "names": [
+          "奇帕塔扬堡遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.6666667,
+          -13.8333333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 255 of 1964.",
+            "id": "auth:zm-public:fort-young:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 255 of 1964, PDF page 29. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Fort Young · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=29"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=29",
+        "title": "Fort Young",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=29"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 14°7′、东经 32°30′，按度分换算为代表点。",
+        "point": [
+          32.5,
+          -14.1166667
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=38",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 38 页 KALEMBA ROCKSHELTER，核对 Statutory Instrument 82 of 1974 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 14°7′、东经 32°30′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly",
+          "Zambia Tourism"
+        ],
+        "description": "The protected rock shelter in Chadiza District preserves rock paintings.",
+        "description_zh": "卡伦巴岩棚位于查迪扎地区，棚内保存了岩画。",
+        "details": "卡伦巴岩棚位于查迪扎地区，棚内保存了岩画。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:kalemba-rockshelter",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 14°7′、东经 32°30′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 82 of 1974.",
+            "id": "auth:zm-public:kalemba-rockshelter:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 82 of 1974, PDF page 38. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Kalemba Rockshelter · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=38"
+          }
+        },
+        "id": "auth:zm-public:kalemba-rockshelter",
+        "location_precision": null,
+        "names": [
+          "卡伦巴岩棚遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.5,
+          -14.1166667
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 82 of 1974.",
+            "id": "auth:zm-public:kalemba-rockshelter:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 82 of 1974, PDF page 38. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Kalemba Rockshelter · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=38"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Kalemba rock shelter appears among the national heritage sites.",
+            "id": "auth:zm-public:kalemba-rockshelter:source-2",
+            "license": null,
+            "publisher": "Zambia Tourism",
+            "revision": "Section on Kalemba rock shelter, accessed on 2026-12-12. Original SHA-256 99a1bb44bfa040f57873b7f5846e47e1415a1e6eb190c8a8ba8a11754e877081.",
+            "title": "Zambia Monuments and Historic Sites",
+            "uri": "https://www.zambiatourism.com/monuments/"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=38",
+        "title": "Kalemba Rockshelter",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=38"
+        },
+        {
+          "filename": "zm-tour.html",
+          "sha256": "99a1bb44bfa040f57873b7f5846e47e1415a1e6eb190c8a8ba8a11754e877081",
+          "uri": "https://www.zambiatourism.com/monuments/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 921636（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+        "point": [
+          26.48777,
+          -16.98491
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/921636/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 25 页 ADMINISTRATOR'S HOUSE，核对 Government Notice 57 of 1957 与地物描述，比对 GeoNames 921636 的古迹分类、名称与经纬度。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 921636（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly",
+          "GeoNames"
+        ],
+        "description": "The Kalomo house served as the residence of the administrator before the capital moved to Livingstone.",
+        "description_zh": "行政中心迁往利文斯通以前，卡洛莫这处建筑曾是行政长官的官邸。",
+        "details": "行政中心迁往利文斯通以前，卡洛莫这处建筑曾是行政长官的官邸。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:kalomo-administrators-house",
+          "countries": [
+            "ZM"
+          ],
+          "note": "采用 GeoNames 地名条目 921636（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 57 of 1957.",
+            "id": "auth:zm-public:kalomo-administrators-house:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 57 of 1957, PDF page 25. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Administrator's House, Kalomo · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=25"
+          }
+        },
+        "id": "auth:zm-public:kalomo-administrators-house",
+        "location_precision": null,
+        "names": [
+          "卡洛莫旧行政长官官邸",
+          "Administrator’s House"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.48777,
+          -16.98491
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 57 of 1957.",
+            "id": "auth:zm-public:kalomo-administrators-house:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 57 of 1957, PDF page 25. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Administrator's House, Kalomo · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=25"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "S.MNMT, ZM. Named feature and published representative coordinates.",
+            "id": "auth:zm-public:kalomo-administrators-house:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 921636, modified 2011-04-18. Original SHA-256 4a25f47d6bf82f5def98f6568fbcedde8047594d9d64e3ebae7ec10307aefe87.",
+            "title": "Administrator’s House · GeoNames 921636",
+            "uri": "https://sws.geonames.org/921636/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=25",
+        "title": "Administrator's House, Kalomo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=25"
+        },
+        {
+          "filename": "zm-house.rdf",
+          "sha256": "4a25f47d6bf82f5def98f6568fbcedde8047594d9d64e3ebae7ec10307aefe87",
+          "uri": "https://sws.geonames.org/921636/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 915078（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+        "point": [
+          26.53333,
+          -17.05
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/915078/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 25 页 KALOMO MOUND，核对 Government Notice 101 of 1959 与地物描述，比对 GeoNames 915078 的古迹分类、名称与经纬度。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 915078（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly",
+          "GeoNames"
+        ],
+        "description": "The protected mound at Kalomo consists of accumulated traces of earlier habitation.",
+        "description_zh": "卡洛莫遗址的土丘由历次居住活动遗留下来的堆积形成。",
+        "details": "卡洛莫遗址的土丘由历次居住活动遗留下来的堆积形成。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:kalomo-mound",
+          "countries": [
+            "ZM"
+          ],
+          "note": "采用 GeoNames 地名条目 915078（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 101 of 1959.",
+            "id": "auth:zm-public:kalomo-mound:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 101 of 1959, PDF page 25. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Kalomo Mound · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=25"
+          }
+        },
+        "id": "auth:zm-public:kalomo-mound",
+        "location_precision": null,
+        "names": [
+          "卡洛莫聚落堆积丘"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.53333,
+          -17.05
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 101 of 1959.",
+            "id": "auth:zm-public:kalomo-mound:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 101 of 1959, PDF page 25. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Kalomo Mound · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=25"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "S.MNMT, ZM. Named feature and published representative coordinates.",
+            "id": "auth:zm-public:kalomo-mound:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 915078, modified 1994-01-08. Original SHA-256 37b90c8d8af9535a125bf4237245b4180a619a15eb5b81513b3f0a2ebc3e635c.",
+            "title": "Kalomo Mound · GeoNames 915078",
+            "uri": "https://sws.geonames.org/915078/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=25",
+        "title": "Kalomo Mound",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=25"
+        },
+        {
+          "filename": "zm-kalomo.rdf",
+          "sha256": "37b90c8d8af9535a125bf4237245b4180a619a15eb5b81513b3f0a2ebc3e635c",
+          "uri": "https://sws.geonames.org/915078/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 11°20′、东经 29°33′，按度分换算为代表点。",
+        "point": [
+          29.55,
+          -11.3333333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=34",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 34 页 KASAMBA STREAM GRINDING GROOVES，核对 Statutory Instrument 77 of 1966 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 11°20′、东经 29°33′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly"
+        ],
+        "description": "The grinding grooves at Kasamba Stream lie on the western shore of Lake Bangweulu near Samfya.",
+        "description_zh": "卡桑巴溪的岩面磨沟位于班韦乌卢湖西岸，靠近桑菲亚。",
+        "details": "卡桑巴溪的岩面磨沟位于班韦乌卢湖西岸，靠近桑菲亚。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:kasamba-stream",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 11°20′、东经 29°33′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 77 of 1966.",
+            "id": "auth:zm-public:kasamba-stream:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 77 of 1966, PDF page 34. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Kasamba Stream Grinding Grooves, Samfya · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=34"
+          }
+        },
+        "id": "auth:zm-public:kasamba-stream",
+        "location_precision": null,
+        "names": [
+          "桑菲亚卡桑巴溪磨沟遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          29.55,
+          -11.3333333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 77 of 1966.",
+            "id": "auth:zm-public:kasamba-stream:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 77 of 1966, PDF page 34. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Kasamba Stream Grinding Grooves, Samfya · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=34"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=34",
+        "title": "Kasamba Stream Grinding Grooves, Samfya",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=34"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 9°13′、东经 29°19′，按度分换算为代表点。",
+        "point": [
+          29.3166667,
+          -9.2166667
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=31",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 31 页 KUNDABWIKA FALLS AND ROCK PAINTINGS，核对 Government Notice 255 of 1964 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 9°13′、东经 29°19′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly"
+        ],
+        "description": "The listed landscape extends from Kundabwika Falls to an outcrop bearing rock paintings.",
+        "description_zh": "保护范围从昆达布维卡瀑布延伸至绘有岩画的岩体。",
+        "details": "保护范围从昆达布维卡瀑布延伸至绘有岩画的岩体。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:kundabwika-rock-paintings",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 9°13′、东经 29°19′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 255 of 1964.",
+            "id": "auth:zm-public:kundabwika-rock-paintings:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 255 of 1964, PDF page 31. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Kundabwika Falls and Rock Paintings · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=31"
+          }
+        },
+        "id": "auth:zm-public:kundabwika-rock-paintings",
+        "location_precision": null,
+        "names": [
+          "昆达布维卡瀑布岩画遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          29.3166667,
+          -9.2166667
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 255 of 1964.",
+            "id": "auth:zm-public:kundabwika-rock-paintings:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 255 of 1964, PDF page 31. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Kundabwika Falls and Rock Paintings · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=31"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=31",
+        "title": "Kundabwika Falls and Rock Paintings",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=31"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 910719（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+        "point": [
+          28.69898,
+          -15.6048
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/910719/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 32 页 LEOPARD'S HILL CAVE，核对 Government Notice 454 of 1964 与地物描述，比对 GeoNames 910719 的古迹分类、名称与经纬度。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 910719（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly",
+          "GeoNames"
+        ],
+        "description": "The gazetted cave site lies on Leopard’s Hill Ranch in the Lusaka District.",
+        "description_zh": "国家古迹公告将卢萨卡地区豹山牧场的洞穴及周边地带列为保护对象。",
+        "details": "国家古迹公告将卢萨卡地区豹山牧场的洞穴及周边地带列为保护对象。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:leopards-hill-cave",
+          "countries": [
+            "ZM"
+          ],
+          "note": "采用 GeoNames 地名条目 910719（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 454 of 1964.",
+            "id": "auth:zm-public:leopards-hill-cave:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 454 of 1964, PDF page 32. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Leopard's Hill Cave · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=32"
+          }
+        },
+        "id": "auth:zm-public:leopards-hill-cave",
+        "location_precision": null,
+        "names": [
+          "豹山洞穴遗址",
+          "Leopards Hill Cave"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.69898,
+          -15.6048
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 454 of 1964.",
+            "id": "auth:zm-public:leopards-hill-cave:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 454 of 1964, PDF page 32. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Leopard's Hill Cave · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=32"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "S.MNMT, ZM. Named feature and published representative coordinates.",
+            "id": "auth:zm-public:leopards-hill-cave:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 910719, modified 2012-01-17. Original SHA-256 9a6787d22fd29c0212fa24c9bdb59816419837dbe39353d2a86aa2640be14cb9.",
+            "title": "Leopards Hill Cave · GeoNames 910719",
+            "uri": "https://sws.geonames.org/910719/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=32",
+        "title": "Leopard's Hill Cave",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=32"
+        },
+        {
+          "filename": "zm-leo.rdf",
+          "sha256": "9a6787d22fd29c0212fa24c9bdb59816419837dbe39353d2a86aa2640be14cb9",
+          "uri": "https://sws.geonames.org/910719/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 910104（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+        "point": [
+          30.29077,
+          -12.30016
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/910104/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 27 页 DAVID LIVINGSTONE MEMORIAL，核对 Government Notice 16 of 1962 与地物描述，比对 GeoNames 910104 的古迹分类、名称与经纬度。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 910104（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly",
+          "GeoNames"
+        ],
+        "description": "The monument commemorating David Livingstone forms the centre of the protected area at Chitambo.",
+        "description_zh": "奇坦博的保护地以纪念戴维·利文斯通的纪念碑为中心。",
+        "details": "奇坦博的保护地以纪念戴维·利文斯通的纪念碑为中心。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:livingstone-chitambo",
+          "countries": [
+            "ZM"
+          ],
+          "note": "采用 GeoNames 地名条目 910104（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 16 of 1962.",
+            "id": "auth:zm-public:livingstone-chitambo:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 16 of 1962, PDF page 27. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "David Livingstone Memorial, Chitambo · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=27"
+          }
+        },
+        "id": "auth:zm-public:livingstone-chitambo",
+        "location_precision": null,
+        "names": [
+          "奇坦博戴维·利文斯通纪念地",
+          "Livingstone Memorial"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          30.29077,
+          -12.30016
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 16 of 1962.",
+            "id": "auth:zm-public:livingstone-chitambo:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 16 of 1962, PDF page 27. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "David Livingstone Memorial, Chitambo · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=27"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "S.MNMT, ZM. Named feature and published representative coordinates.",
+            "id": "auth:zm-public:livingstone-chitambo:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 910104, modified 2012-01-17. Original SHA-256 ebad60371b1feced8959f71959f51975b59486ab8ad42067c7dd5be139f3e8c4.",
+            "title": "Livingstone Memorial · GeoNames 910104",
+            "uri": "https://sws.geonames.org/910104/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=27",
+        "title": "David Livingstone Memorial, Chitambo",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=27"
+        },
+        {
+          "filename": "zm-liv.rdf",
+          "sha256": "ebad60371b1feced8959f71959f51975b59486ab8ad42067c7dd5be139f3e8c4",
+          "uri": "https://sws.geonames.org/910104/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 10°35′、东经 32°1′，按度分换算为代表点。",
+        "point": [
+          32.0166667,
+          -10.5833333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=40",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 40 页 LUBWA HOUSE OF DR KENNETH DAVID KAUNDA，核对 Statutory Instrument 121 of 1976 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 10°35′、东经 32°1′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly"
+        ],
+        "description": "Kenneth Kaunda’s former house stands in the Lubwa Mission precinct in Chinsali District.",
+        "description_zh": "肯尼思·卡翁达故居位于钦萨利地区的卢布瓦传教站。",
+        "details": "肯尼思·卡翁达故居位于钦萨利地区的卢布瓦传教站。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:lubwa-house",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 10°35′、东经 32°1′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 121 of 1976.",
+            "id": "auth:zm-public:lubwa-house:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 121 of 1976, PDF page 40. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Lubwa House of Dr Kenneth David Kaunda · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=40"
+          }
+        },
+        "id": "auth:zm-public:lubwa-house",
+        "location_precision": null,
+        "names": [
+          "卢布瓦肯尼思·卡翁达故居"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.0166667,
+          -10.5833333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 121 of 1976.",
+            "id": "auth:zm-public:lubwa-house:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 121 of 1976, PDF page 40. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Lubwa House of Dr Kenneth David Kaunda · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=40"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=40",
+        "title": "Lubwa House of Dr Kenneth David Kaunda",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=40"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 907612（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+        "point": [
+          25.86667,
+          -17.83333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/907612/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 22 页 MARAMBA QUARRY SITE，核对 Government Notice 236 of 1952 与地物描述，比对 GeoNames 907612 的古迹分类、名称与经纬度。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 907612（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly",
+          "GeoNames"
+        ],
+        "description": "The gazetted former quarry near Livingstone preserves stratified deposits on Maramba Farm.",
+        "description_zh": "赞比亚国家古迹公告记录了利文斯通附近马兰巴农场旧采石场的考古地层。",
+        "details": "赞比亚国家古迹公告记录了利文斯通附近马兰巴农场旧采石场的考古地层。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:maramba-quarry",
+          "countries": [
+            "ZM"
+          ],
+          "note": "采用 GeoNames 地名条目 907612（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 236 of 1952.",
+            "id": "auth:zm-public:maramba-quarry:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 236 of 1952, PDF page 22. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Maramba Quarry Site · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=22"
+          }
+        },
+        "id": "auth:zm-public:maramba-quarry",
+        "location_precision": null,
+        "names": [
+          "马兰巴采石场考古遗址",
+          "Maramba Quarry"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.86667,
+          -17.83333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 236 of 1952.",
+            "id": "auth:zm-public:maramba-quarry:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 236 of 1952, PDF page 22. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Maramba Quarry Site · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=22"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "S.MNMT, ZM. Named feature and published representative coordinates.",
+            "id": "auth:zm-public:maramba-quarry:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 907612, modified 1994-01-08. Original SHA-256 7235fc80045ca1a4f1227683239dd2163f52f2869f091d4da0a10c2efd18bc70.",
+            "title": "Maramba Quarry · GeoNames 907612",
+            "uri": "https://sws.geonames.org/907612/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=22",
+        "title": "Maramba Quarry Site",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=22"
+        },
+        {
+          "filename": "zm-maram.rdf",
+          "sha256": "7235fc80045ca1a4f1227683239dd2163f52f2869f091d4da0a10c2efd18bc70",
+          "uri": "https://sws.geonames.org/907612/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°54′、东经 32°12′，按度分换算为代表点。",
+        "point": [
+          32.2,
+          -13.9
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 36 页 MKOMA ROCK SHELTER，核对 Statutory Instrument 347 of 1967 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°54′、东经 32°12′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly"
+        ],
+        "description": "The Mkoma shelter was gazetted within a farm in Chipata District in eastern Zambia.",
+        "description_zh": "姆科马岩棚位于赞比亚东部奇帕塔地区的农场内，岩棚及周边列入国家古迹名录。",
+        "details": "姆科马岩棚位于赞比亚东部奇帕塔地区的农场内，岩棚及周边列入国家古迹名录。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:mkoma-rock-shelter",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°54′、东经 32°12′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 347 of 1967.",
+            "id": "auth:zm-public:mkoma-rock-shelter:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 347 of 1967, PDF page 36. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Mkoma Rock Shelter · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36"
+          }
+        },
+        "id": "auth:zm-public:mkoma-rock-shelter",
+        "location_precision": null,
+        "names": [
+          "姆科马岩棚遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.2,
+          -13.9
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 347 of 1967.",
+            "id": "auth:zm-public:mkoma-rock-shelter:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 347 of 1967, PDF page 36. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Mkoma Rock Shelter · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36",
+        "title": "Mkoma Rock Shelter",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°31′、东经 28°9′，按度分换算为代表点。",
+        "point": [
+          28.15,
+          -13.5166667
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=41",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 41 页 MPONGWE FORTIFIED CAMP，核对 Statutory Instrument 136 of 1976 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°31′、东经 28°9′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly"
+        ],
+        "description": "Banks and a ditch mark the historic enclosure on the north bank of Mpongwe Stream.",
+        "description_zh": "姆蓬圭溪北岸的旧营地遗址保留着土垣和壕沟。",
+        "details": "姆蓬圭溪北岸的旧营地遗址保留着土垣和壕沟。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:mpongwe-camp",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°31′、东经 28°9′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 136 of 1976.",
+            "id": "auth:zm-public:mpongwe-camp:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 136 of 1976, PDF page 41. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Mpongwe Fortified Camp · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=41"
+          }
+        },
+        "id": "auth:zm-public:mpongwe-camp",
+        "location_precision": null,
+        "names": [
+          "姆蓬圭旧营地遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.15,
+          -13.5166667
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 136 of 1976.",
+            "id": "auth:zm-public:mpongwe-camp:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 136 of 1976, PDF page 41. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Mpongwe Fortified Camp · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=41"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=41",
+        "title": "Mpongwe Fortified Camp",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=41"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 14°59′、东经 27°2′，按度分换算为代表点。",
+        "point": [
+          27.0333333,
+          -14.9833333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=30",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 30 页 MUMBWA CAVE，核对 Government Notice 255 of 1964 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 14°59′、东经 27°2′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly",
+          "Zambia Tourism"
+        ],
+        "description": "The protected cave west of Mumbwa is associated with burials and evidence of iron smelting.",
+        "description_zh": "蒙布瓦以西的洞穴遗址保存了墓葬和冶铁活动的证据。",
+        "details": "蒙布瓦以西的洞穴遗址保存了墓葬和冶铁活动的证据。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:mumbwa-cave",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 14°59′、东经 27°2′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 255 of 1964.",
+            "id": "auth:zm-public:mumbwa-cave:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 255 of 1964, PDF page 30. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Mumbwa Cave · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=30"
+          }
+        },
+        "id": "auth:zm-public:mumbwa-cave",
+        "location_precision": null,
+        "names": [
+          "蒙布瓦洞穴遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.0333333,
+          -14.9833333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 255 of 1964.",
+            "id": "auth:zm-public:mumbwa-cave:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 255 of 1964, PDF page 30. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Mumbwa Cave · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=30"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mumbwa Caves appears among the national heritage sites.",
+            "id": "auth:zm-public:mumbwa-cave:source-2",
+            "license": null,
+            "publisher": "Zambia Tourism",
+            "revision": "Section on Mumbwa Caves, accessed on 2026-12-12. Original SHA-256 99a1bb44bfa040f57873b7f5846e47e1415a1e6eb190c8a8ba8a11754e877081.",
+            "title": "Zambia Monuments and Historic Sites",
+            "uri": "https://www.zambiatourism.com/monuments/"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=30",
+        "title": "Mumbwa Cave",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=30"
+        },
+        {
+          "filename": "zm-tour.html",
+          "sha256": "99a1bb44bfa040f57873b7f5846e47e1415a1e6eb190c8a8ba8a11754e877081",
+          "uri": "https://www.zambiatourism.com/monuments/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°32′、东经 28°59′，按度分换算为代表点。",
+        "point": [
+          28.9833333,
+          -13.5333333
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=31",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 31 页 NACHITALO HILL，核对 Government Notice 255 of 1964 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°32′、东经 28°59′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly",
+          "Zambia Tourism"
+        ],
+        "description": "The monument near Msofu Mission in Mkushi District encompasses a hill with rock art.",
+        "description_zh": "姆库希地区姆索富传教站附近的纳奇塔洛山保存了岩画。",
+        "details": "姆库希地区姆索富传教站附近的纳奇塔洛山保存了岩画。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:nachitalo-hill",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°32′、东经 28°59′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 255 of 1964.",
+            "id": "auth:zm-public:nachitalo-hill:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 255 of 1964, PDF page 31. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Nachitalo Hill · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=31"
+          }
+        },
+        "id": "auth:zm-public:nachitalo-hill",
+        "location_precision": null,
+        "names": [
+          "纳奇塔洛山岩画遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.9833333,
+          -13.5333333
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 255 of 1964.",
+            "id": "auth:zm-public:nachitalo-hill:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 255 of 1964, PDF page 31. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Nachitalo Hill · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=31"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Nachitalo Hill appears among the national heritage sites.",
+            "id": "auth:zm-public:nachitalo-hill:source-2",
+            "license": null,
+            "publisher": "Zambia Tourism",
+            "revision": "Section on Nachitalo Hill, accessed on 2026-12-12. Original SHA-256 99a1bb44bfa040f57873b7f5846e47e1415a1e6eb190c8a8ba8a11754e877081.",
+            "title": "Zambia Monuments and Historic Sites",
+            "uri": "https://www.zambiatourism.com/monuments/"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=31",
+        "title": "Nachitalo Hill",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=31"
+        },
+        {
+          "filename": "zm-tour.html",
+          "sha256": "99a1bb44bfa040f57873b7f5846e47e1415a1e6eb190c8a8ba8a11754e877081",
+          "uri": "https://www.zambiatourism.com/monuments/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 12°40′、东经 30°45′，按度分换算为代表点。",
+        "point": [
+          30.75,
+          -12.6666667
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=30",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 30 页 NSALU HILL，核对 Government Notice 255 of 1964 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 12°40′、东经 30°45′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly",
+          "Zambia Tourism"
+        ],
+        "description": "The protected area centres on Nsalu Hill in Serenje District, known for the paintings in its cave.",
+        "description_zh": "塞伦杰地区的国家古迹以恩萨卢山为中心，山中洞穴以岩画闻名。",
+        "details": "塞伦杰地区的国家古迹以恩萨卢山为中心，山中洞穴以岩画闻名。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:nsalu-hill",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 12°40′、东经 30°45′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 255 of 1964.",
+            "id": "auth:zm-public:nsalu-hill:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 255 of 1964, PDF page 30. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Nsalu Hill · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=30"
+          }
+        },
+        "id": "auth:zm-public:nsalu-hill",
+        "location_precision": null,
+        "names": [
+          "恩萨卢山岩画遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          30.75,
+          -12.6666667
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 255 of 1964.",
+            "id": "auth:zm-public:nsalu-hill:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 255 of 1964, PDF page 30. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Nsalu Hill · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=30"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Nsalu Cave appears among the national heritage sites.",
+            "id": "auth:zm-public:nsalu-hill:source-2",
+            "license": null,
+            "publisher": "Zambia Tourism",
+            "revision": "Section on Nsalu Cave, accessed on 2026-12-12. Original SHA-256 99a1bb44bfa040f57873b7f5846e47e1415a1e6eb190c8a8ba8a11754e877081.",
+            "title": "Zambia Monuments and Historic Sites",
+            "uri": "https://www.zambiatourism.com/monuments/"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=30",
+        "title": "Nsalu Hill",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=30"
+        },
+        {
+          "filename": "zm-tour.html",
+          "sha256": "99a1bb44bfa040f57873b7f5846e47e1415a1e6eb190c8a8ba8a11754e877081",
+          "uri": "https://www.zambiatourism.com/monuments/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 12°24′、东经 33°22′，按度分换算为代表点。",
+        "point": [
+          33.3666667,
+          -12.4
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=41",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 41 页 NTEMBWE OF MWASE LUNDAZI，核对 Statutory Instrument 122 of 1976 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 12°24′、东经 33°22′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly"
+        ],
+        "description": "An earthwork enclosure near Ntembwe village is recorded in the national monuments schedule.",
+        "description_zh": "伦达济地区恩滕布韦村附近留有一处土垣围合的遗址。",
+        "details": "伦达济地区恩滕布韦村附近留有一处土垣围合的遗址。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:ntembwe-earthworks",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 12°24′、东经 33°22′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 122 of 1976.",
+            "id": "auth:zm-public:ntembwe-earthworks:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 122 of 1976, PDF page 41. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Ntembwe of Mwase Lundazi · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=41"
+          }
+        },
+        "id": "auth:zm-public:ntembwe-earthworks",
+        "location_precision": null,
+        "names": [
+          "伦达济恩滕布韦土垣遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          33.3666667,
+          -12.4
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 122 of 1976.",
+            "id": "auth:zm-public:ntembwe-earthworks:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 122 of 1976, PDF page 41. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Ntembwe of Mwase Lundazi · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=41"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=41",
+        "title": "Ntembwe of Mwase Lundazi",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=41"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 12°、东经 25°10′，按度分换算为代表点。",
+        "point": [
+          25.1666667,
+          -12.0
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=33",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 33 页 NYAMBWEZU ROCK SHELTER AREA，核对 Statutory Instrument 137 of 1965 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 12°、东经 25°10′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly",
+          "Zambia Tourism"
+        ],
+        "description": "The national monument at Nyambwezu Falls includes a rock shelter with paintings.",
+        "description_zh": "尼扬布韦祖瀑布的国家古迹包括一处保存岩画的岩棚。",
+        "details": "尼扬布韦祖瀑布的国家古迹包括一处保存岩画的岩棚。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:nyambwezu-rock-shelter",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 12°、东经 25°10′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 137 of 1965.",
+            "id": "auth:zm-public:nyambwezu-rock-shelter:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 137 of 1965, PDF page 33. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Nyambwezu Rock Shelter Area · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=33"
+          }
+        },
+        "id": "auth:zm-public:nyambwezu-rock-shelter",
+        "location_precision": null,
+        "names": [
+          "尼扬布韦祖岩棚遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.1666667,
+          -12.0
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 137 of 1965.",
+            "id": "auth:zm-public:nyambwezu-rock-shelter:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 137 of 1965, PDF page 33. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Nyambwezu Rock Shelter Area · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=33"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Nyambwezu rock shelter appears among the national heritage sites.",
+            "id": "auth:zm-public:nyambwezu-rock-shelter:source-2",
+            "license": null,
+            "publisher": "Zambia Tourism",
+            "revision": "Section on Nyambwezu rock shelter, accessed on 2026-12-12. Original SHA-256 99a1bb44bfa040f57873b7f5846e47e1415a1e6eb190c8a8ba8a11754e877081.",
+            "title": "Zambia Monuments and Historic Sites",
+            "uri": "https://www.zambiatourism.com/monuments/"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=33",
+        "title": "Nyambwezu Rock Shelter Area",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=33"
+        },
+        {
+          "filename": "zm-tour.html",
+          "sha256": "99a1bb44bfa040f57873b7f5846e47e1415a1e6eb190c8a8ba8a11754e877081",
+          "uri": "https://www.zambiatourism.com/monuments/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 899001（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+        "point": [
+          27.23333,
+          -16.0
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/899001/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 36 页 SEBANZI HILL，核对 Statutory Instrument 206 of 1966 与地物描述，比对 GeoNames 899001 的古迹分类、名称与经纬度。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 899001（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly",
+          "GeoNames"
+        ],
+        "description": "Archaeological excavations on Sebanzi Hill near Monze investigated an Iron Age village.",
+        "description_zh": "考古工作者在蒙泽附近的塞班齐山发掘了铁器时代村落遗迹。",
+        "details": "考古工作者在蒙泽附近的塞班齐山发掘了铁器时代村落遗迹。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:sebanzi-hill",
+          "countries": [
+            "ZM"
+          ],
+          "note": "采用 GeoNames 地名条目 899001（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 206 of 1966.",
+            "id": "auth:zm-public:sebanzi-hill:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 206 of 1966, PDF page 36. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Sebanzi Hill, Lochinvar Ranch, Monze · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36"
+          }
+        },
+        "id": "auth:zm-public:sebanzi-hill",
+        "location_precision": null,
+        "names": [
+          "塞班齐山聚落遗址",
+          "Sebanzi Hill"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.23333,
+          -16.0
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 206 of 1966.",
+            "id": "auth:zm-public:sebanzi-hill:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 206 of 1966, PDF page 36. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Sebanzi Hill, Lochinvar Ranch, Monze · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "S.MNMT, ZM. Named feature and published representative coordinates.",
+            "id": "auth:zm-public:sebanzi-hill:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 899001, modified 1994-01-08. Original SHA-256 096944000874f301e24632f95bb52afc476d12a52b2e2f4410e6e6911f6e0703.",
+            "title": "Sebanzi Hill · GeoNames 899001",
+            "uri": "https://sws.geonames.org/899001/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36",
+        "title": "Sebanzi Hill, Lochinvar Ranch, Monze",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36"
+        },
+        {
+          "filename": "zm-seba.rdf",
+          "sha256": "096944000874f301e24632f95bb52afc476d12a52b2e2f4410e6e6911f6e0703",
+          "uri": "https://sws.geonames.org/899001/about.rdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°49′、东经 32°28′，按度分换算为代表点。",
+        "point": [
+          32.4666667,
+          -13.8166667
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 36 页 THANDWE ROCK SHELTER，核对 Statutory Instrument 267 of 1967 与地物描述，按公告南纬、东经的度分复算代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°49′、东经 32°28′，按度分换算为代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly"
+        ],
+        "description": "The protected shelter lies in Chief Nzamane’s area of Chipata District.",
+        "description_zh": "坦德韦岩棚位于奇帕塔地区恩扎马内酋长辖区，赞比亚国家古迹公告划出了周围的保护范围。",
+        "details": "坦德韦岩棚位于奇帕塔地区恩扎马内酋长辖区，赞比亚国家古迹公告划出了周围的保护范围。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:thandwe-rock-shelter",
+          "countries": [
+            "ZM"
+          ],
+          "note": "取赞比亚国家古迹公告所载概略位置。原文为南纬 13°49′、东经 32°28′，按度分换算为代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 267 of 1967.",
+            "id": "auth:zm-public:thandwe-rock-shelter:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 267 of 1967, PDF page 36. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Thandwe Rock Shelter · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36"
+          }
+        },
+        "id": "auth:zm-public:thandwe-rock-shelter",
+        "location_precision": null,
+        "names": [
+          "坦德韦岩棚遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.4666667,
+          -13.8166667
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Statutory Instrument 267 of 1967.",
+            "id": "auth:zm-public:thandwe-rock-shelter:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Statutory Instrument 267 of 1967, PDF page 36. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Thandwe Rock Shelter · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36",
+        "title": "Thandwe Rock Shelter",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=36"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 GeoNames 地名条目 896454（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+        "point": [
+          28.14805,
+          -15.55738
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sws.geonames.org/896454/about.rdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "独立提取赞比亚议会法案 PDF 第 23 页 TWIN RIVERS KOPJE，核对 Government Notice 344 of 1953 与地物描述，比对 GeoNames 896454 的古迹分类、名称与经纬度。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "采用 GeoNames 地名条目 896454（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of the Republic of Zambia · National Assembly",
+          "GeoNames"
+        ],
+        "description": "The national monument centres on a hill between the historic Ayrshire and Twin Rivers farms.",
+        "description_zh": "这处国家古迹以艾尔郡农场和双河农场相接地带的小丘为中心。",
+        "details": "这处国家古迹以艾尔郡农场和双河农场相接地带的小丘为中心。",
+        "geography": {
+          "authority_id": "supplement:auth:zm-public:twin-rivers-kopje",
+          "countries": [
+            "ZM"
+          ],
+          "note": "采用 GeoNames 地名条目 896454（S.MNMT）的代表位置。地名库仅标示具名古迹，未据此划定保护边界。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 344 of 1953.",
+            "id": "auth:zm-public:twin-rivers-kopje:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 344 of 1953, PDF page 23. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Twin Rivers Kopje · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=23"
+          }
+        },
+        "id": "auth:zm-public:twin-rivers-kopje",
+        "location_precision": null,
+        "names": [
+          "双河小丘遗址",
+          "Twins Rivers Kopje"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          28.14805,
+          -15.55738
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "National Monuments schedule entry. Government Notice 344 of 1953.",
+            "id": "auth:zm-public:twin-rivers-kopje:source-1",
+            "license": null,
+            "publisher": "Government of the Republic of Zambia · National Assembly",
+            "revision": "Section 27, Government Notice 344 of 1953, PDF page 23. Original SHA-256 81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080.",
+            "title": "Twin Rivers Kopje · National Heritage Conservation Commission Act, Cap. 173",
+            "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=23"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "S.MNMT, ZM. Named feature and published representative coordinates.",
+            "id": "auth:zm-public:twin-rivers-kopje:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames 896454, modified 2011-03-06. Original SHA-256 3645ea7aa0c5e95b1d9e0543f45de736c5378caf2726ebc8dda961afb51a1784.",
+            "title": "Twins Rivers Kopje · GeoNames 896454",
+            "uri": "https://sws.geonames.org/896454/about.rdf"
+          }
+        ],
+        "source_uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=23",
+        "title": "Twin Rivers Kopje",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "zm-law.pdf",
+          "sha256": "81e9313b1848c07b13fa86aa13a4a10e15450cef861ce89bbe6d7153338fe080",
+          "uri": "https://www.parliament.gov.zm/sites/default/files/documents/acts/National%20Heritage%20Conservation%20Commission%20Act.pdf#page=23"
+        },
+        {
+          "filename": "zm-twin.rdf",
+          "sha256": "3645ea7aa0c5e95b1d9e0543f45de736c5378caf2726ebc8dda961afb51a1784",
+          "uri": "https://sws.geonames.org/896454/about.rdf"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "赞比亚国家古迹公告中的遗址、历史建筑与纪念地"
+}
