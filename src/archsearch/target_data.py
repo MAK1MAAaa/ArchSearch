@@ -3149,6 +3149,134 @@ TENTATIVE_LIST_SITES_AND_COMPONENTS = NamedPlaceCohort(
     "d13917ade278bd6c17c99d49398f30660e69f617d6d88374aedbccf8badae6ea",
 )
 
+NINGBO_HERITAGE_PLACES = NamedPlaceCohort(
+    "ningbo-heritage-places-v1",
+    "global-v29",
+    "ningbo_heritage_places",
+    "6dccae1ebe372facfe36fb8213e6bed57c233fc37a20063ee86bfd56523ebbbc",
+    "79f485b57df0498c6903a2c053d3716dce67ca9f805a75207fb15b760fe6544d",
+)
+
+SHANXI_HERITAGE_PLACES = NamedPlaceCohort(
+    "shanxi-heritage-places-v1",
+    "global-v29",
+    "shanxi_heritage_places",
+    "a8e4deaf256c717fc8177d67bf6a9dde4801fae17a2a0834aa98c3a232f5226a",
+    "a344d2155fd0f923a61f024719bd3f56add6e7887743271b57704ccd29fbadac",
+)
+
+SHAOXING_HERITAGE_PLACES = NamedPlaceCohort(
+    "shaoxing-heritage-places-v1",
+    "global-v29",
+    "shaoxing_heritage_places",
+    "262f760ef142f950ec2acda5ad892c81c0bf6831d4e892ebfba9a07d11aa5cee",
+    "83e851116f94eb4e0ff627484539d74c65ba2a064aadcac168a6c8fdbebbe80f",
+)
+
+FOUR_CITIES_HERITAGE_PLACES = NamedPlaceCohort(
+    "four-cities-heritage-places-v1",
+    "global-v29",
+    "four_cities_heritage_places",
+    "e1fb63208652f9d6b593e040bd53a8fb5c3a90fa568833f0003f28936230a177",
+    "f0daf3eda0f2e7bb3a7cc8a7b92f837745dffb33c0d993f17bf491fc56870a25",
+)
+
+AFRICAN_URBAN_LANDMARKS_AND_MONUMENTS = NamedPlaceCohort(
+    "african-urban-landmarks-and-monuments-v1",
+    "global-v29",
+    "african_urban_landmarks_and_monuments",
+    "613999f24bbec9230b610a93481d22195807bf6de5d31e05a76ea870b4260d75",
+    "7d65c1088dce5f1e6a1653cf204ff0d0621c26fe778c5b5c09d70db7c6bceb87",
+)
+
+AFRICAN_ARCHITECTURE_AND_MUSEUMS = NamedPlaceCohort(
+    "african-architecture-and-museums-v1",
+    "global-v29",
+    "african_architecture_and_museums",
+    "8a9ae5f40661a909f9a86c0a9da3ac3ad418f6ab1331ae8d660bd326547b3988",
+    "5f759cec2b8e8d561b2d034e36672cd9f199c63c293fc71925c821dc00bfee07",
+)
+
+CARIBBEAN_REGISTER_LANDMARKS = NamedPlaceCohort(
+    "caribbean-register-landmarks-v1",
+    "global-v29",
+    "caribbean_register_landmarks",
+    "a3929a30d38c756913d8a3918c850dafa8f3f55ceeb231e026c4fefbfbeea0d5",
+    "ce0bec70516302c738f82adb314e35304eab16f86ee2d429b62aa0284ff88b6c",
+)
+
+CURACAO_PLANTATION_HOUSES = NamedPlaceCohort(
+    "curacao-plantation-houses-v1",
+    "global-v29",
+    "curacao_plantation_houses",
+    "550ef84ea8f8c5b74920d7e5406ac9a51c755678215b46ee7afaa8eb3e3b3910",
+    "4d6be2dbcfaab9414db06184873b7283ae1b3a285208a582f40ec4a02d870d7c",
+)
+
+ISLAND_AND_COASTAL_LANDMARKS = NamedPlaceCohort(
+    "island-and-coastal-landmarks-v1",
+    "global-v29",
+    "island_and_coastal_landmarks",
+    "d1148f405a958599c08f82ed7d23bd27dd19cbfa30c46d1d9abb3ac3143c6f92",
+    "e6d260ddf4ecc31e8c44408876e8f89315a2ae02bac3fbaffa890f1144287181",
+)
+
+FAROESE_CHURCHES = NamedPlaceCohort(
+    "faroese-churches-v1",
+    "global-v29",
+    "faroese_churches",
+    "6efa7f79d3be2cba0900d86ca03a5b2142a2b6483b433256fdf71d781aba0858",
+    "bee7ed65dabc8ec655a0167cd1cd18b4d70abf76c6212c78610e6d40243d5ba7",
+)
+
+HISTORIC_PLACES_AND_PUBLIC_MONUMENTS = NamedPlaceCohort(
+    "historic-places-and-public-monuments-v1",
+    "global-v29",
+    "historic_places_and_public_monuments",
+    "cc12cebfae6bcb893e4800aeb2cc90a8ca8e679299a6d8e9113ab0cad57568cd",
+    "21874359386f0cf8e0a8618dd574eb894aa2e5c2334c39730ed506d07bb704a2",
+)
+
+HISTORIC_EXPEDITION_AND_PLANTATION_AREAS = NamedPlaceCohort(
+    "historic-expedition-and-plantation-areas-v1",
+    "global-v29",
+    "historic_expedition_and_plantation_areas",
+    "67bff4c0887b4ee3960b12526b4c7eecb072b490fe5c823c8ac50d6f50d4799c",
+    "cfd9a52af50892ae9b5feac541cb254b300c273d823cd53aa29cd2718156cc87",
+)
+
+ANDORRAN_DUTCH_MANX_HERITAGE = NamedPlaceCohort(
+    "andorran-dutch-manx-heritage-v1",
+    "global-v29",
+    "andorran_dutch_manx_heritage",
+    "d6ca0fafde5e9beaa207ec6807926635a3ef7992b1476e7bca3b51fc2d17a689",
+    "c816cd97743467646a368df4b7753802b838c25248757d2cb32e6ed1e8308310",
+)
+
+ASIAN_TENTATIVE_HERITAGE_PLACES = NamedPlaceCohort(
+    "asian-tentative-heritage-places-v1",
+    "global-v29",
+    "asian_tentative_heritage_places",
+    "b8f6dc7f63bf468a81e76378d67a1ca1eee873a961697a3daa81e7ee94bad932",
+    "a8fad246fa1202b804f31c5d34462d520e54f10d8153befff2cc6046cef3cef9",
+)
+
+AFRICAN_HISTORIC_BUILDINGS_AND_SITES = NamedPlaceCohort(
+    "african-historic-buildings-and-sites-v1",
+    "global-v29",
+    "african_historic_buildings_and_sites",
+    "9b2ae29536d7992c9d482b04820dc8f96a23812edc96fa329fe42570a4798a4f",
+    "a4720ef94b311b292a58bb3d6031a64b3d831c1b59acebfdf7e6ef4e14459d0b",
+)
+
+CARIBBEAN_AND_PACIFIC_HISTORIC_PLACES = NamedPlaceCohort(
+    "caribbean-and-pacific-historic-places-v1",
+    "global-v29",
+    "caribbean_and_pacific_historic_places",
+    "027e534b601f0fd0787624002affc825d60af3ad0d67e83d646b57a9c3719a3a",
+    "e90ed55eee574a2b5840f455c5c3f8cfa703a3875da390a04dc5aed9c45c8d66",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -3502,6 +3630,22 @@ POINT_COHORTS = (
     ISLAND_AND_CENTRAL_AMERICAN_HERITAGE,
     SWISS_INVENTORY_HISTORIC_PLACES,
     TENTATIVE_LIST_SITES_AND_COMPONENTS,
+    NINGBO_HERITAGE_PLACES,
+    SHANXI_HERITAGE_PLACES,
+    SHAOXING_HERITAGE_PLACES,
+    FOUR_CITIES_HERITAGE_PLACES,
+    AFRICAN_URBAN_LANDMARKS_AND_MONUMENTS,
+    AFRICAN_ARCHITECTURE_AND_MUSEUMS,
+    CARIBBEAN_REGISTER_LANDMARKS,
+    CURACAO_PLANTATION_HOUSES,
+    ISLAND_AND_COASTAL_LANDMARKS,
+    FAROESE_CHURCHES,
+    HISTORIC_PLACES_AND_PUBLIC_MONUMENTS,
+    HISTORIC_EXPEDITION_AND_PLANTATION_AREAS,
+    ANDORRAN_DUTCH_MANX_HERITAGE,
+    ASIAN_TENTATIVE_HERITAGE_PLACES,
+    AFRICAN_HISTORIC_BUILDINGS_AND_SITES,
+    CARIBBEAN_AND_PACIFIC_HISTORIC_PLACES,
 )
 
 

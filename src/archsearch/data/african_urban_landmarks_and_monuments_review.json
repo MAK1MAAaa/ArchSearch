@@ -1,0 +1,2235 @@
+{
+  "base_count": 9081,
+  "base_ids_sha256": "d75ff2ed3735150d75a61d676e0ac4d75e6ec6f6ddf1e6f1b39e1c311fb6141d",
+  "base_sites_sha256": "b569451fc46efa7fdef5a2a533756d259f881c2f8ad1bd73f661a8c6f61a7415",
+  "cohort_version": "african-urban-landmarks-and-monuments-v1",
+  "corpus_version": "global-v29",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 3430336956（版本 1）的公开位置。仅标示广场纪念地，不代表车站位置。",
+        "point": [
+          -1.5262769,
+          12.3729747
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/3430336956/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "法语资料均描述车站对面手执水器的女性迎客像，按广场定位。已复核来源原件 SHA-256，排查与存量记录的重合。核对固定版本具名 OSM 节点，原经度、纬度逐值匹配。要素 3430336956 v1。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 3430336956（版本 1）的公开位置。仅标示广场纪念地，不代表车站位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "LeFaso.net",
+          "Burkina Tourism",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A figure holding a vessel of water welcomes travellers opposite the railway station in Ouagadougou.",
+        "description_zh": "瓦加杜古火车站对面的纳巴库姆广场上，一尊手捧水器的女性雕像象征对远来旅客的欢迎。",
+        "details": "瓦加杜古火车站对面的纳巴库姆广场上，一尊手捧水器的女性雕像象征对远来旅客的欢迎。",
+        "geography": {
+          "authority_id": "supplement:auth:bf-public:ouagadougou-naaba-koom-square",
+          "countries": [
+            "BF"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 3430336956（版本 1）的公开位置。仅标示广场纪念地，不代表车站位置。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The article locates Square Naba Koom opposite the railway station and describes the woman with a calabash.",
+            "id": "auth:bf-public:ouagadougou-naaba-koom-square:source-1",
+            "license": null,
+            "publisher": "LeFaso.net",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 d4ea1a9cc11d80becdf292f0dd5c3d2bb5b045c448bbc1b5d7fcfe2a62f5a737.",
+            "title": "Au Burkina Faso, des monuments rendent hommage à la femme",
+            "uri": "https://lefaso.net/?id_article=19565&page=impression"
+          }
+        },
+        "id": "auth:bf-public:ouagadougou-naaba-koom-square",
+        "location_precision": null,
+        "names": [
+          "瓦加杜古纳巴库姆广场纪念像",
+          "Square Naba Koom",
+          "Place Naaba Koom"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -1.5262769,
+          12.3729747
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The article locates Square Naba Koom opposite the railway station and describes the woman with a calabash.",
+            "id": "auth:bf-public:ouagadougou-naaba-koom-square:source-1",
+            "license": null,
+            "publisher": "LeFaso.net",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 d4ea1a9cc11d80becdf292f0dd5c3d2bb5b045c448bbc1b5d7fcfe2a62f5a737.",
+            "title": "Au Burkina Faso, des monuments rendent hommage à la femme",
+            "uri": "https://lefaso.net/?id_article=19565&page=impression"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The sculpture offers water to arriving travellers.",
+            "id": "auth:bf-public:ouagadougou-naaba-koom-square:source-2",
+            "license": null,
+            "publisher": "Burkina Tourism",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 ad9a39a199e417cce0137e5425889f84f76405bcec65091dfa9355d9096126ac.",
+            "title": "Monument de la Place NABA KOOM",
+            "uri": "https://www.burkinatourism.com/Monument-de-la-Place-NABA-KOOM.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at -1.5262769, 12.3729747 (longitude, latitude).",
+            "id": "auth:bf-public:ouagadougou-naaba-koom-square:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 3430336956 v1, 2015-04-01. Original SHA-256 302bc3e6d85887dd3301c8ac105388fffc9a85d30dbc5b9e8c1915c01307b8a5.",
+            "title": "Place Naaba Koom · OpenStreetMap node 3430336956 v1",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/3430336956/1.json"
+          }
+        ],
+        "source_uri": "https://lefaso.net/?id_article=19565&page=impression",
+        "title": "Naaba Koom Square Monument, Ouagadougou",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bf-naba-faso.html",
+          "sha256": "d4ea1a9cc11d80becdf292f0dd5c3d2bb5b045c448bbc1b5d7fcfe2a62f5a737",
+          "uri": "https://lefaso.net/?id_article=19565&page=impression"
+        },
+        {
+          "filename": "bf-naba-tour.html",
+          "sha256": "ad9a39a199e417cce0137e5425889f84f76405bcec65091dfa9355d9096126ac",
+          "uri": "https://www.burkinatourism.com/Monument-de-la-Place-NABA-KOOM.html"
+        },
+        {
+          "filename": "bf-naaba-v1.json",
+          "sha256": "302bc3e6d85887dd3301c8ac105388fffc9a85d30dbc5b9e8c1915c01307b8a5",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/3430336956/1.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 3291519935（版本 1）的公开位置。只标示陵墓，不另将附近博物馆计入本点。",
+        "point": [
+          15.2740071,
+          -4.279892
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/3291519935/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对读布拉柴维尔导览第 7 页及当地资料，区分国家陵墓和政治史博物馆。已复核来源原件 SHA-256，排查与存量记录的重合。核对固定版本具名 OSM 节点，原经度、纬度逐值匹配。要素 3291519935 v1。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 3291519935（版本 1）的公开位置。只标示陵墓，不另将附近博物馆计入本点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Myriam Boyer, MICTAL · Expertise France",
+          "Les Dépêches de Brazzaville",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The national mausoleum in Brazzaville commemorates former president Marien Ngouabi. A nearby museum documents political history.",
+        "description_zh": "布拉柴维尔的国家陵墓纪念刚果共和国前总统马里安·恩古瓦比，附近另有记述政治史的博物馆。",
+        "details": "布拉柴维尔的国家陵墓纪念刚果共和国前总统马里安·恩古瓦比，附近另有记述政治史的博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:cg-public:brazzaville-marien-ngouabi-mausoleum",
+          "countries": [
+            "CG"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 3291519935（版本 1）的公开位置。只标示陵墓，不另将附近博物馆计入本点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The guide distinguishes the mausoleum from the museum of national history and politics.",
+            "id": "auth:cg-public:brazzaville-marien-ngouabi-mausoleum:source-1",
+            "license": null,
+            "publisher": "Myriam Boyer, MICTAL · Expertise France",
+            "revision": "Guide for heritage visits, 2024 text, PDF p. 7, names before and after 1991. Original SHA-256 6300d7f44d8aa76724f02273660dc75f201ce87984869eda0302abd68281a2cc.",
+            "title": "Brazzaville, sur les traces de son histoire · Mausolée national",
+            "uri": "https://www.expertisefrance.fr/sites/expertise/files/2026-08/dossier-pour-guides-touristiques-itineraire-patrimoine-de-brazzaville.pdf"
+          }
+        },
+        "id": "auth:cg-public:brazzaville-marien-ngouabi-mausoleum",
+        "location_precision": null,
+        "names": [
+          "布拉柴维尔马里安·恩古瓦比陵墓",
+          "Mausolée Marien Ngouabi",
+          "Mausolée National de Brazzaville"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          15.2740071,
+          -4.279892
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The guide distinguishes the mausoleum from the museum of national history and politics.",
+            "id": "auth:cg-public:brazzaville-marien-ngouabi-mausoleum:source-1",
+            "license": null,
+            "publisher": "Myriam Boyer, MICTAL · Expertise France",
+            "revision": "Guide for heritage visits, 2024 text, PDF p. 7, names before and after 1991. Original SHA-256 6300d7f44d8aa76724f02273660dc75f201ce87984869eda0302abd68281a2cc.",
+            "title": "Brazzaville, sur les traces de son histoire · Mausolée national",
+            "uri": "https://www.expertisefrance.fr/sites/expertise/files/2026-08/dossier-pour-guides-touristiques-itineraire-patrimoine-de-brazzaville.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historical account provides context for the former official residence and memorial.",
+            "id": "auth:cg-public:brazzaville-marien-ngouabi-mausoleum:source-2",
+            "license": null,
+            "publisher": "Les Dépêches de Brazzaville",
+            "revision": "Published 2014-07-21. Original SHA-256 6c911d7a8edcb4a527df967a2a64c5d8cd27b3759ec07ae24164eebdf59b6ab7.",
+            "title": "Histoire · le musée Marien-Ngouabi",
+            "uri": "https://www.adiac-congo.com/content/histoire-le-musee-marien-ngouabi-en-quete-dun-rayonnement-17346"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at 15.2740071, -4.279892 (longitude, latitude).",
+            "id": "auth:cg-public:brazzaville-marien-ngouabi-mausoleum:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 3291519935 v1, 2015-01-16. Original SHA-256 999ce014a13852a2834bcc9a2510d95f136211eeb35d85f2d66519300a111127.",
+            "title": "Mausolée Marien Ngouabi · OpenStreetMap node 3291519935 v1",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/3291519935/1.json"
+          }
+        ],
+        "source_uri": "https://www.expertisefrance.fr/sites/expertise/files/2026-08/dossier-pour-guides-touristiques-itineraire-patrimoine-de-brazzaville.pdf",
+        "title": "Marien Ngouabi Mausoleum, Brazzaville",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cg-guide.pdf",
+          "sha256": "6300d7f44d8aa76724f02273660dc75f201ce87984869eda0302abd68281a2cc",
+          "uri": "https://www.expertisefrance.fr/sites/expertise/files/2026-08/dossier-pour-guides-touristiques-itineraire-patrimoine-de-brazzaville.pdf"
+        },
+        {
+          "filename": "cg-hist.html",
+          "sha256": "6c911d7a8edcb4a527df967a2a64c5d8cd27b3759ec07ae24164eebdf59b6ab7",
+          "uri": "https://www.adiac-congo.com/content/histoire-le-musee-marien-ngouabi-en-quete-dun-rayonnement-17346"
+        },
+        {
+          "filename": "cg-marien-v1.json",
+          "sha256": "999ce014a13852a2834bcc9a2510d95f136211eeb35d85f2d66519300a111127",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/3291519935/1.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 954580000（版本 2）内的代表点。按现有教堂定位，不推定早期民居分布。",
+        "point": [
+          -23.5086342,
+          14.9172761
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/954580000/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核验葡文普拉亚史料中住宅与草屋围绕教堂的记录。已复核来源原件 SHA-256，排查与存量记录的重合。核对具名 OSM 轮廓固定版本，重建全部节点，复算内部代表点。要素 954580000 v2。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 954580000（版本 2）内的代表点。按现有教堂定位，不推定早期民居分布。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Instituto do Património Cultural de Cabo Verde",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Cabo Verde’s cultural heritage institute describes the early dwellings grouped around this church in the historic centre of Praia.",
+        "description_zh": "佛得角文化遗产研究所记载，普拉亚历史城区早期的民居和草屋曾集中在恩宠圣母教堂周围。",
+        "details": "佛得角文化遗产研究所记载，普拉亚历史城区早期的民居和草屋曾集中在恩宠圣母教堂周围。",
+        "geography": {
+          "authority_id": "supplement:auth:cv-public:praia-nossa-senhora-da-graca",
+          "countries": [
+            "CV"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 954580000（版本 2）内的代表点。按现有教堂定位，不推定早期民居分布。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The account of the settlement names the church around which homes were grouped.",
+            "id": "auth:cv-public:praia-nossa-senhora-da-graca:source-1",
+            "license": null,
+            "publisher": "Instituto do Património Cultural de Cabo Verde",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 382ea4638fcc16e66accf9108d34ad6a35a13f28ab883a89500d3a0e5ad53e94.",
+            "title": "Centro Histórico da Praia",
+            "uri": "https://ipc.cv/monumento-e-sitio/centro-historico-da-praia/"
+          }
+        },
+        "id": "auth:cv-public:praia-nossa-senhora-da-graca",
+        "location_precision": null,
+        "names": [
+          "普拉亚恩宠圣母教堂",
+          "Igreja de Nossa Senhora da Graça",
+          "Igreja da Nossa Senhora da Graça"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -23.5086342,
+          14.9172761
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The account of the settlement names the church around which homes were grouped.",
+            "id": "auth:cv-public:praia-nossa-senhora-da-graca:source-1",
+            "license": null,
+            "publisher": "Instituto do Património Cultural de Cabo Verde",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 382ea4638fcc16e66accf9108d34ad6a35a13f28ab883a89500d3a0e5ad53e94.",
+            "title": "Centro Histórico da Praia",
+            "uri": "https://ipc.cv/monumento-e-sitio/centro-historico-da-praia/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 12 sides of its closed ring.",
+            "id": "auth:cv-public:praia-nossa-senhora-da-graca:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 954580000 v2, 2023-09-16. Original SHA-256 dc617437d50211a03c2c769af867d749d66d97ef1709c0080efe863d9abcd04c.",
+            "title": "Igreja de Nossa Senhora da Graça · OpenStreetMap way 954580000 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/954580000/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:cv-public:praia-nossa-senhora-da-graca:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 954580000 v2, including constituent node versions. Original SHA-256 7d46be0a310d2064b415ef362baade7cd786485425bef49b9f83b321a5c64b1d.",
+            "title": "Igreja de Nossa Senhora da Graça · OpenStreetMap way 954580000 v2 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/954580000/full.json"
+          }
+        ],
+        "source_uri": "https://ipc.cv/monumento-e-sitio/centro-historico-da-praia/",
+        "title": "Church of Our Lady of Grace, Praia",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "cv-praia.html",
+          "sha256": "382ea4638fcc16e66accf9108d34ad6a35a13f28ab883a89500d3a0e5ad53e94",
+          "uri": "https://ipc.cv/monumento-e-sitio/centro-historico-da-praia/"
+        },
+        {
+          "filename": "cv-igreja-v2.json",
+          "sha256": "dc617437d50211a03c2c769af867d749d66d97ef1709c0080efe863d9abcd04c",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/954580000/2.json"
+        },
+        {
+          "filename": "cv-igreja-full.json",
+          "sha256": "7d46be0a310d2064b415ef362baade7cd786485425bef49b9f83b321a5c64b1d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/954580000/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 566204183（版本 4）内的代表点。仅表示清真寺主体，不合并为整个附属建筑群。",
+        "point": [
+          43.1419087,
+          11.5931457
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/566204183/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对读土耳其宗教事务基金会两页，核实名称、吉布提所在地及落成仪式。已复核来源原件 SHA-256，排查与存量记录的重合。核对具名 OSM 轮廓固定版本，重建全部节点，复算内部代表点。要素 566204183 v4。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 566204183（版本 4）内的代表点。仅表示清真寺主体，不合并为整个附属建筑群。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Türkiye Diyanet Vakfı",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Türkiye Diyanet Foundation documents the formal opening of the mosque and its associated complex in Djibouti City.",
+        "description_zh": "土耳其宗教事务基金会记载了吉布提市阿卜杜勒哈米德二世清真寺及其附属建筑群的落成仪式。",
+        "details": "土耳其宗教事务基金会记载了吉布提市阿卜杜勒哈米德二世清真寺及其附属建筑群的落成仪式。",
+        "geography": {
+          "authority_id": "supplement:auth:dj-public:djibouti-abdulhamid-ii-mosque",
+          "countries": [
+            "DJ"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 566204183（版本 4）内的代表点。仅表示清真寺主体，不合并为整个附属建筑群。",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The foundation reports the opening of the mosque and complex in Djibouti.",
+            "id": "auth:dj-public:djibouti-abdulhamid-ii-mosque:source-1",
+            "license": null,
+            "publisher": "Türkiye Diyanet Vakfı",
+            "revision": "Announcement dated 2019-11-29. Original SHA-256 2a65fec2ec0ce44be70941d13267090eb336a82b87bdd79636d25c05d8936ec5.",
+            "title": "Cibuti 2. Abdülhamid Han Camii dualarla açıldı",
+            "uri": "https://tdv.org/tr-TR/cibuti-2-abdulhamid-han-camii-dualarla-acildi/"
+          }
+        },
+        "id": "auth:dj-public:djibouti-abdulhamid-ii-mosque",
+        "location_precision": null,
+        "names": [
+          "吉布提市阿卜杜勒哈米德二世清真寺",
+          "Mosquée Abdulhamid Khan à Djibouti",
+          "Cibuti 2. Abdülhamid Han Camii"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          43.1419087,
+          11.5931457
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The foundation reports the opening of the mosque and complex in Djibouti.",
+            "id": "auth:dj-public:djibouti-abdulhamid-ii-mosque:source-1",
+            "license": null,
+            "publisher": "Türkiye Diyanet Vakfı",
+            "revision": "Announcement dated 2019-11-29. Original SHA-256 2a65fec2ec0ce44be70941d13267090eb336a82b87bdd79636d25c05d8936ec5.",
+            "title": "Cibuti 2. Abdülhamid Han Camii dualarla açıldı",
+            "uri": "https://tdv.org/tr-TR/cibuti-2-abdulhamid-han-camii-dualarla-acildi/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Foundation project for the mosque in Djibouti.",
+            "id": "auth:dj-public:djibouti-abdulhamid-ii-mosque:source-2",
+            "license": null,
+            "publisher": "Türkiye Diyanet Vakfı",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 c2c68abaca6d20db39e419662e75b74e0a09f83a8cc1d0bd1bd7af80e51d8cc5.",
+            "title": "Cibuti 2. Abdülhamid Han Camii ve Külliyesi",
+            "uri": "https://tdv.org/tr-TR/proje/cibuti-2-abdulhamid-han-camii-ve-kulliyesi/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 4 sides of its closed ring.",
+            "id": "auth:dj-public:djibouti-abdulhamid-ii-mosque:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 566204183 v4, 2026-09-18. Original SHA-256 d55f771b545e975664a8534351cebe05287d74415a8f2686840f5d8c3f5ee8fa.",
+            "title": "Mosquée Abdulhamid Khan à Djibouti مسجد عبدالحمید خان در جیبوتی · OpenStreetMap way 566204183 v4",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/566204183/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:dj-public:djibouti-abdulhamid-ii-mosque:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 566204183 v4, including constituent node versions. Original SHA-256 6b3a6d521d00356527201796488a5b26361191f27e5d6c4faf5ceeae6d07870b.",
+            "title": "Mosquée Abdulhamid Khan à Djibouti مسجد عبدالحمید خان در جیبوتی · OpenStreetMap way 566204183 v4 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/566204183/full.json"
+          }
+        ],
+        "source_uri": "https://tdv.org/tr-TR/cibuti-2-abdulhamid-han-camii-dualarla-acildi/",
+        "title": "Abdülhamid II Mosque, Djibouti City",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "dj-camii.html",
+          "sha256": "2a65fec2ec0ce44be70941d13267090eb336a82b87bdd79636d25c05d8936ec5",
+          "uri": "https://tdv.org/tr-TR/cibuti-2-abdulhamid-han-camii-dualarla-acildi/"
+        },
+        {
+          "filename": "dj-tdv.html",
+          "sha256": "c2c68abaca6d20db39e419662e75b74e0a09f83a8cc1d0bd1bd7af80e51d8cc5",
+          "uri": "https://tdv.org/tr-TR/proje/cibuti-2-abdulhamid-han-camii-ve-kulliyesi/"
+        },
+        {
+          "filename": "dj-mosque-v4.json",
+          "sha256": "d55f771b545e975664a8534351cebe05287d74415a8f2686840f5d8c3f5ee8fa",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/566204183/4.json"
+        },
+        {
+          "filename": "dj-mosque-full.json",
+          "sha256": "6b3a6d521d00356527201796488a5b26361191f27e5d6c4faf5ceeae6d07870b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/566204183/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 44049494（版本 4）内的代表点。仅标剧院所在的皮亚萨院址，不代表剧团的创立地。",
+        "point": [
+          38.7543972,
+          9.0378623
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/44049494/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "剧院简介确认皮亚萨原址为仓库，后作剧院使用。已复核来源原件 SHA-256，排查与存量记录的重合。核对具名 OSM 轮廓固定版本，重建全部节点，复算内部代表点。要素 44049494 v4。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 44049494（版本 4）内的代表点。仅标剧院所在的皮亚萨院址，不代表剧团的创立地。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ethiopian Business Review",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The theatre in the Piazza district occupies a converted warehouse. It has played a part in the development of modern Ethiopian theatre.",
+        "description_zh": "哈格尔菲基尔剧院位于亚的斯亚贝巴皮亚萨街区，由一处仓库改造而来，曾为埃塞俄比亚现代戏剧培养演艺人才。",
+        "details": "哈格尔菲基尔剧院位于亚的斯亚贝巴皮亚萨街区，由一处仓库改造而来，曾为埃塞俄比亚现代戏剧培养演艺人才。",
+        "geography": {
+          "authority_id": "supplement:auth:et-public:addis-ababa-hager-fikir-theatre",
+          "countries": [
+            "ET"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 44049494（版本 4）内的代表点。仅标剧院所在的皮亚萨院址，不代表剧团的创立地。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The article distinguishes the company’s foundation from its move into the reconstructed Piazza warehouse.",
+            "id": "auth:et-public:addis-ababa-hager-fikir-theatre:source-1",
+            "license": null,
+            "publisher": "Ethiopian Business Review",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 c461a8a1511a1f21497bed9535845c67e9773533c1c0168879b8a48d6ee79d46.",
+            "title": "Hager Fikir",
+            "uri": "https://ethiopianbusinessreview.net/hager-fikir/"
+          }
+        },
+        "id": "auth:et-public:addis-ababa-hager-fikir-theatre",
+        "location_precision": null,
+        "names": [
+          "亚的斯亚贝巴哈格尔菲基尔剧院",
+          "Hager Fiker Theatre",
+          "ሀገር ፍቅር ቲያትር"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          38.7543972,
+          9.0378623
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The article distinguishes the company’s foundation from its move into the reconstructed Piazza warehouse.",
+            "id": "auth:et-public:addis-ababa-hager-fikir-theatre:source-1",
+            "license": null,
+            "publisher": "Ethiopian Business Review",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 c461a8a1511a1f21497bed9535845c67e9773533c1c0168879b8a48d6ee79d46.",
+            "title": "Hager Fikir",
+            "uri": "https://ethiopianbusinessreview.net/hager-fikir/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 4 sides of its closed ring.",
+            "id": "auth:et-public:addis-ababa-hager-fikir-theatre:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 44049494 v4, 2012-05-04. Original SHA-256 c365d2379152298d23f7c177059504a1e1599f6a658fcfd60672e9cd0b16b483.",
+            "title": "Hager Fiker Theatre · OpenStreetMap way 44049494 v4",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44049494/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:et-public:addis-ababa-hager-fikir-theatre:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 44049494 v4, including constituent node versions. Original SHA-256 9d8f21160507f395966f53b926f1939ced80dd6aa4ad4e4c36806f379ec93a74.",
+            "title": "Hager Fiker Theatre · OpenStreetMap way 44049494 v4 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/44049494/full.json"
+          }
+        ],
+        "source_uri": "https://ethiopianbusinessreview.net/hager-fikir/",
+        "title": "Hager Fikir Theatre, Addis Ababa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "et-theatre.html",
+          "sha256": "c461a8a1511a1f21497bed9535845c67e9773533c1c0168879b8a48d6ee79d46",
+          "uri": "https://ethiopianbusinessreview.net/hager-fikir/"
+        },
+        {
+          "filename": "et-theatre-v4.json",
+          "sha256": "c365d2379152298d23f7c177059504a1e1599f6a658fcfd60672e9cd0b16b483",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44049494/4.json"
+        },
+        {
+          "filename": "et-theatre-full.json",
+          "sha256": "9d8f21160507f395966f53b926f1939ced80dd6aa4ad4e4c36806f379ec93a74",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/44049494/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 4550987996（版本 8）的公开位置。",
+        "point": [
+          38.7612266,
+          9.0438387
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4550987996/8.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核验大学报告所列 Yekatit 12 国家纪念物及同名纪念日活动。已复核来源原件 SHA-256，排查与存量记录的重合。核对固定版本具名 OSM 节点，原经度、纬度逐值匹配。要素 4550987996 v8。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 4550987996（版本 8）的公开位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Addis Ababa University Revitalization Study Committee",
+          "Addis Media Network",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A report on the university campus identifies the Yekatit 12 Martyrs Monument as a national memorial in Addis Ababa.",
+        "description_zh": "亚的斯亚贝巴大学的校园研究报告将耶卡蒂特十二日烈士纪念碑列作国家纪念物。当地媒体还记录了同名纪念日的活动。",
+        "details": "亚的斯亚贝巴大学的校园研究报告将耶卡蒂特十二日烈士纪念碑列作国家纪念物。当地媒体还记录了同名纪念日的活动。",
+        "geography": {
+          "authority_id": "supplement:auth:et-public:addis-ababa-yekatit-12-monument",
+          "countries": [
+            "ET"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 4550987996（版本 8）的公开位置。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The report explicitly names the national monument to the martyrs of Yekatit 12.",
+            "id": "auth:et-public:addis-ababa-yekatit-12-monument:source-1",
+            "license": null,
+            "publisher": "Addis Ababa University Revitalization Study Committee",
+            "revision": "July 2020, PDF p. 66. Original SHA-256 863d3686ccffc6228346b1c27ead238fe3e4ef2a6a077bec4ebb080dcf3e9d80.",
+            "title": "Report of the Addis Ababa University Revitalization Study Committee",
+            "uri": "https://moe.gov.et/storage/Books/FINAL%20Main%20AAU%20Revitalization%20Plan.pdf"
+          }
+        },
+        "id": "auth:et-public:addis-ababa-yekatit-12-monument",
+        "location_precision": null,
+        "names": [
+          "亚的斯亚贝巴耶卡蒂特十二日烈士纪念碑",
+          "Yekatit 12 monument",
+          "የካቲት 12 መታሰቢያ ሐውልት"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          38.7612266,
+          9.0438387
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The report explicitly names the national monument to the martyrs of Yekatit 12.",
+            "id": "auth:et-public:addis-ababa-yekatit-12-monument:source-1",
+            "license": null,
+            "publisher": "Addis Ababa University Revitalization Study Committee",
+            "revision": "July 2020, PDF p. 66. Original SHA-256 863d3686ccffc6228346b1c27ead238fe3e4ef2a6a077bec4ebb080dcf3e9d80.",
+            "title": "Report of the Addis Ababa University Revitalization Study Committee",
+            "uri": "https://moe.gov.et/storage/Books/FINAL%20Main%20AAU%20Revitalization%20Plan.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "A commemoration in Addis Ababa recalls the victims.",
+            "id": "auth:et-public:addis-ababa-yekatit-12-monument:source-2",
+            "license": null,
+            "publisher": "Addis Media Network",
+            "revision": "Published 2026-02-19. Original SHA-256 634218eada87d0992468a9754851749235be6dc2922a89e327425c5321317411.",
+            "title": "Yekatit 12 Martyrs’ Memorial Day in Addis Ababa",
+            "uri": "https://www.amn.gov.et/en/yekatit-12-martyrs-memorial-day-is-being-commemorated-in-addis-ababa/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at 38.7612266, 9.0438387 (longitude, latitude).",
+            "id": "auth:et-public:addis-ababa-yekatit-12-monument:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 4550987996 v8, 2026-07-26. Original SHA-256 ab722614433b0b9e8b4a6511aa0e1e0c169ce83b2b71222d6c811464277e13c3.",
+            "title": "Yekatit 12 monument · OpenStreetMap node 4550987996 v8",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4550987996/8.json"
+          }
+        ],
+        "source_uri": "https://moe.gov.et/storage/Books/FINAL%20Main%20AAU%20Revitalization%20Plan.pdf",
+        "title": "Yekatit 12 Martyrs Monument, Addis Ababa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "et-univ.pdf",
+          "sha256": "863d3686ccffc6228346b1c27ead238fe3e4ef2a6a077bec4ebb080dcf3e9d80",
+          "uri": "https://moe.gov.et/storage/Books/FINAL%20Main%20AAU%20Revitalization%20Plan.pdf"
+        },
+        {
+          "filename": "et-press.html",
+          "sha256": "634218eada87d0992468a9754851749235be6dc2922a89e327425c5321317411",
+          "uri": "https://www.amn.gov.et/en/yekatit-12-martyrs-memorial-day-is-being-commemorated-in-addis-ababa/"
+        },
+        {
+          "filename": "et-yekatit-v8.json",
+          "sha256": "ab722614433b0b9e8b4a6511aa0e1e0c169ce83b2b71222d6c811464277e13c3",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4550987996/8.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 255612887（版本 6）内的代表点。只表示现有清真寺，未据此确定前身位置。",
+        "point": [
+          -16.5827546,
+          13.4570704
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/255612887/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核验班珠尔 Boxbar Road 所在寺院、替代旧寺沿革以及长老会的记述。已复核来源原件 SHA-256，排查与存量记录的重合。核对具名 OSM 轮廓固定版本，重建全部节点，复算内部代表点。要素 255612887 v6。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 255612887（版本 6）内的代表点。只表示现有清真寺，未据此确定前身位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "King Fahd Mosque Banjul",
+          "Commonwealth Walkway",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The central mosque on Boxbar Road succeeded an earlier principal mosque in Banjul. Local Muslim elders assumed responsibility for its care.",
+        "description_zh": "班珠尔博克斯巴路的法赫德国王清真寺接替了一座较早的城市主清真寺，落成后由当地穆斯林长老负责照管。",
+        "details": "班珠尔博克斯巴路的法赫德国王清真寺接替了一座较早的城市主清真寺，落成后由当地穆斯林长老负责照管。",
+        "geography": {
+          "authority_id": "supplement:auth:gm-public:banjul-king-fahd-mosque",
+          "countries": [
+            "GM"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 255612887（版本 6）内的代表点。只表示现有清真寺，未据此确定前身位置。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Mosque account recording its address, commissioning and local custodianship.",
+            "id": "auth:gm-public:banjul-king-fahd-mosque:source-1",
+            "license": null,
+            "publisher": "King Fahd Mosque Banjul",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 15211200e3618f18491bdaa28e76f2795b6e03357a7a938725ea94ad970e755f.",
+            "title": "King Fahd Mosque, Banjul · history and location",
+            "uri": "https://kingfahdmosque.gm/"
+          }
+        },
+        "id": "auth:gm-public:banjul-king-fahd-mosque",
+        "location_precision": null,
+        "names": [
+          "班珠尔法赫德国王清真寺",
+          "King Fahad Mosque",
+          "Banjul Central Mosque"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -16.5827546,
+          13.4570704
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mosque account recording its address, commissioning and local custodianship.",
+            "id": "auth:gm-public:banjul-king-fahd-mosque:source-1",
+            "license": null,
+            "publisher": "King Fahd Mosque Banjul",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 15211200e3618f18491bdaa28e76f2795b6e03357a7a938725ea94ad970e755f.",
+            "title": "King Fahd Mosque, Banjul · history and location",
+            "uri": "https://kingfahdmosque.gm/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The heritage walk records the replacement of an older main mosque.",
+            "id": "auth:gm-public:banjul-king-fahd-mosque:source-2",
+            "license": null,
+            "publisher": "Commonwealth Walkway",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 5ab1f9b3e619453c866a690b00c473dab4bedc98ade45ba071c517f821637d56.",
+            "title": "Banjul Central Mosque",
+            "uri": "https://commonwealthwalkway.info/place/banjul-central-mosque/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 18 sides of its closed ring.",
+            "id": "auth:gm-public:banjul-king-fahd-mosque:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 255612887 v6, 2026-03-19. Original SHA-256 76191e57595ad0b4729c9810b46df057d03c0a2bc255174b689f27c4042a1363.",
+            "title": "King Fahad Mosque · OpenStreetMap way 255612887 v6",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/255612887/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:gm-public:banjul-king-fahd-mosque:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 255612887 v6, including constituent node versions. Original SHA-256 5c121e226b3aab0017d68ae6a9f80477f2624965b020b63fd9df39f69ee8ddc9.",
+            "title": "King Fahad Mosque · OpenStreetMap way 255612887 v6 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/255612887/full.json"
+          }
+        ],
+        "source_uri": "https://kingfahdmosque.gm/",
+        "title": "King Fahd Mosque, Banjul",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gm-fahd.html",
+          "sha256": "15211200e3618f18491bdaa28e76f2795b6e03357a7a938725ea94ad970e755f",
+          "uri": "https://kingfahdmosque.gm/"
+        },
+        {
+          "filename": "gm-common.html",
+          "sha256": "5ab1f9b3e619453c866a690b00c473dab4bedc98ade45ba071c517f821637d56",
+          "uri": "https://commonwealthwalkway.info/place/banjul-central-mosque/"
+        },
+        {
+          "filename": "gm-mosque-v6.json",
+          "sha256": "76191e57595ad0b4729c9810b46df057d03c0a2bc255174b689f27c4042a1363",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/255612887/6.json"
+        },
+        {
+          "filename": "gm-mosque-full.json",
+          "sha256": "5c121e226b3aab0017d68ae6a9f80477f2624965b020b63fd9df39f69ee8ddc9",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/255612887/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 549242636（版本 3）内的代表点。以广场为单位，不单列其中的纪念设施。",
+        "point": [
+          -13.714756,
+          9.5091973
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/549242636/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核查总统府独立日献花记录与烈士广场名称，按广场整体定位。已复核来源原件 SHA-256，排查与存量记录的重合。核对具名 OSM 轮廓固定版本，重建全部节点，复算内部代表点。要素 549242636 v3。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 549242636（版本 3）内的代表点。以广场为单位，不单列其中的纪念设施。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Présidence de la République de Guinée",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Guinea’s record of Independence Day describes a wreath laying at this commemorative square in Conakry.",
+        "description_zh": "几内亚独立日的官方活动记录提到在科纳克里卡卢姆烈士广场敬献花圈的纪念仪式。",
+        "details": "几内亚独立日的官方活动记录提到在科纳克里卡卢姆烈士广场敬献花圈的纪念仪式。",
+        "geography": {
+          "authority_id": "supplement:auth:gn-public:conakry-kaloum-place-des-martyrs",
+          "countries": [
+            "GN"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 549242636（版本 3）内的代表点。以广场为单位，不单列其中的纪念设施。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The account identifies the square as a site of commemoration on Independence Day.",
+            "id": "auth:gn-public:conakry-kaloum-place-des-martyrs:source-1",
+            "license": null,
+            "publisher": "Présidence de la République de Guinée",
+            "revision": "Official account dated 2022-10-02. Original SHA-256 ab0cb603a48c151806be47c7cca9dc26dd1acb0df8457da1f64b5697f16583d8.",
+            "title": "Fête de l’indépendance · dépôt de gerbe à la Place des Martyrs",
+            "uri": "https://presidence.gov.gn/fete-de-lindependance-le-president-de-la-transition-le-colonel-mamadi-doumbouya-procede-au-depot-dune-gerbe-de-fleurs-a-la-place-des-martyrs/"
+          }
+        },
+        "id": "auth:gn-public:conakry-kaloum-place-des-martyrs",
+        "location_precision": null,
+        "names": [
+          "科纳克里卡卢姆烈士广场",
+          "Place des Martyrs de Kaloum"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -13.714756,
+          9.5091973
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The account identifies the square as a site of commemoration on Independence Day.",
+            "id": "auth:gn-public:conakry-kaloum-place-des-martyrs:source-1",
+            "license": null,
+            "publisher": "Présidence de la République de Guinée",
+            "revision": "Official account dated 2022-10-02. Original SHA-256 ab0cb603a48c151806be47c7cca9dc26dd1acb0df8457da1f64b5697f16583d8.",
+            "title": "Fête de l’indépendance · dépôt de gerbe à la Place des Martyrs",
+            "uri": "https://presidence.gov.gn/fete-de-lindependance-le-president-de-la-transition-le-colonel-mamadi-doumbouya-procede-au-depot-dune-gerbe-de-fleurs-a-la-place-des-martyrs/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 6 sides of its closed ring.",
+            "id": "auth:gn-public:conakry-kaloum-place-des-martyrs:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 549242636 v3, 2018-01-10. Original SHA-256 0587bf1264fc5c4e66e244417b2b7073b93b463d1308c0320af6292b69d8250d.",
+            "title": "Place des Martyrs · OpenStreetMap way 549242636 v3",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/549242636/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:gn-public:conakry-kaloum-place-des-martyrs:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 549242636 v3, including constituent node versions. Original SHA-256 f784734ec426b7f87efd905326d3885255908f5f0bd729c3a10e1a9fd3bbef6d.",
+            "title": "Place des Martyrs · OpenStreetMap way 549242636 v3 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/549242636/full.json"
+          }
+        ],
+        "source_uri": "https://presidence.gov.gn/fete-de-lindependance-le-president-de-la-transition-le-colonel-mamadi-doumbouya-procede-au-depot-dune-gerbe-de-fleurs-a-la-place-des-martyrs/",
+        "title": "Place des Martyrs, Kaloum, Conakry",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gn-pres.html",
+          "sha256": "ab0cb603a48c151806be47c7cca9dc26dd1acb0df8457da1f64b5697f16583d8",
+          "uri": "https://presidence.gov.gn/fete-de-lindependance-le-president-de-la-transition-le-colonel-mamadi-doumbouya-procede-au-depot-dune-gerbe-de-fleurs-a-la-place-des-martyrs/"
+        },
+        {
+          "filename": "gn-place-v3.json",
+          "sha256": "0587bf1264fc5c4e66e244417b2b7073b93b463d1308c0320af6292b69d8250d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/549242636/3.json"
+        },
+        {
+          "filename": "gn-place-full.json",
+          "sha256": "f784734ec426b7f87efd905326d3885255908f5f0bd729c3a10e1a9fd3bbef6d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/549242636/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 323015479（版本 6）内的代表点。只代表拱门，不用作古城整体位置。",
+        "point": [
+          13.1758252,
+          32.8999278
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/323015479/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "题铭数据库与古迹资料指向同一座四面刻铭的拱门，区别于邻近清真寺。已复核来源原件 SHA-256，排查与存量记录的重合。核对具名 OSM 轮廓固定版本，重建全部节点，复算内部代表点。要素 323015479 v6。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 323015479（版本 6）内的代表点。只代表拱门，不用作古城整体位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Inscriptions of Roman Tripolitania · King’s College London",
+          "Livius.org",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A building inscription on four faces of the Roman arch in ancient Oea names Marcus Aurelius and Lucius Verus. The monument survives in Tripoli.",
+        "description_zh": "古奥埃阿城的罗马拱门留存在今天的的黎波里。四面题铭记录了马可·奥勒留和卢基乌斯·维鲁斯的名字。",
+        "details": "古奥埃阿城的罗马拱门留存在今天的的黎波里。四面题铭记录了马可·奥勒留和卢基乌斯·维鲁斯的名字。",
+        "geography": {
+          "authority_id": "supplement:auth:ly-public:tripoli-oea-marcus-aurelius-arch",
+          "countries": [
+            "LY"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 323015479（版本 6）内的代表点。只代表拱门，不用作古城整体位置。",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Epigraphic record for the inscribed arch at Oea in Tripoli.",
+            "id": "auth:ly-public:tripoli-oea-marcus-aurelius-arch:source-1",
+            "license": null,
+            "publisher": "Inscriptions of Roman Tripolitania · King’s College London",
+            "revision": "IRT 2009 digital edition, inscription 232. Original SHA-256 ab56a9dfc202a032c61363844e6f81d5871a9195f811317ea87e0b3b1c4540e4.",
+            "title": "IRT 232 · Building dedication to Marcus Aurelius and Lucius Verus",
+            "uri": "https://inslib.kcl.ac.uk/irt2009/IRT232.html"
+          }
+        },
+        "id": "auth:ly-public:tripoli-oea-marcus-aurelius-arch",
+        "location_precision": null,
+        "names": [
+          "的黎波里马可·奥勒留拱门",
+          "Oea Arch of Marcus Aurelius",
+          "Marcus Aurelius Arch"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          13.1758252,
+          32.8999278
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Epigraphic record for the inscribed arch at Oea in Tripoli.",
+            "id": "auth:ly-public:tripoli-oea-marcus-aurelius-arch:source-1",
+            "license": null,
+            "publisher": "Inscriptions of Roman Tripolitania · King’s College London",
+            "revision": "IRT 2009 digital edition, inscription 232. Original SHA-256 ab56a9dfc202a032c61363844e6f81d5871a9195f811317ea87e0b3b1c4540e4.",
+            "title": "IRT 232 · Building dedication to Marcus Aurelius and Lucius Verus",
+            "uri": "https://inslib.kcl.ac.uk/irt2009/IRT232.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The ancient city and the surviving Roman arch are placed in modern Tripoli.",
+            "id": "auth:ly-public:tripoli-oea-marcus-aurelius-arch:source-2",
+            "license": null,
+            "publisher": "Livius.org",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 33288bc28c754e062e54fe82f15dbefb8eb5109651089645fe1cd4647ff89b3c.",
+            "title": "Oea, Arch of Marcus Aurelius",
+            "uri": "https://www.livius.org/articles/place/oea-tripoli/oea-arch-of-marcus-aurelius"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 4 sides of its closed ring.",
+            "id": "auth:ly-public:tripoli-oea-marcus-aurelius-arch:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 323015479 v6, 2024-01-22. Original SHA-256 ef93d5a07d51f727c16270756ca4aec6ece7269eb3e20bdb2bb1bad3c402425a.",
+            "title": "Marcus Aurelius Arch · OpenStreetMap way 323015479 v6",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/323015479/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:ly-public:tripoli-oea-marcus-aurelius-arch:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 323015479 v6, including constituent node versions. Original SHA-256 f5e77e029e20d56cc1e421bddc3cd50aa0badc1a104eb79bf689b4c9d98505c0.",
+            "title": "Marcus Aurelius Arch · OpenStreetMap way 323015479 v6 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/323015479/full.json"
+          }
+        ],
+        "source_uri": "https://inslib.kcl.ac.uk/irt2009/IRT232.html",
+        "title": "Arch of Marcus Aurelius, Oea, Tripoli",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ly-irt.html",
+          "sha256": "ab56a9dfc202a032c61363844e6f81d5871a9195f811317ea87e0b3b1c4540e4",
+          "uri": "https://inslib.kcl.ac.uk/irt2009/IRT232.html"
+        },
+        {
+          "filename": "ly-livius.html",
+          "sha256": "33288bc28c754e062e54fe82f15dbefb8eb5109651089645fe1cd4647ff89b3c",
+          "uri": "https://www.livius.org/articles/place/oea-tripoli/oea-arch-of-marcus-aurelius"
+        },
+        {
+          "filename": "ly-arch-v6.json",
+          "sha256": "ef93d5a07d51f727c16270756ca4aec6ece7269eb3e20bdb2bb1bad3c402425a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/323015479/6.json"
+        },
+        {
+          "filename": "ly-arch-full.json",
+          "sha256": "f5e77e029e20d56cc1e421bddc3cd50aa0badc1a104eb79bf689b4c9d98505c0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/323015479/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 2501747953（版本 2）的公开位置。采用纪念塔位置，未将周边雕像另行列点。",
+        "point": [
+          33.7847214,
+          -13.946049
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/2501747953/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "步行指南将塔及雕像记在首都山与第十八区之间的纪念广场。已复核来源原件 SHA-256，排查与存量记录的重合。核对固定版本具名 OSM 节点，原经度、纬度逐值匹配。要素 2501747953 v2。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 2501747953（版本 2）的公开位置。采用纪念塔位置，未将周边雕像另行列点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Commonwealth Walkway",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The memorial tower stands between Capital Hill and the Area 18 neighbourhood of Lilongwe, in a commemorative square.",
+        "description_zh": "利隆圭纪念塔所在的纪念广场位于首都山与第十八区之间。步行遗产指南记录了纪念塔和广场上的雕像。",
+        "details": "利隆圭纪念塔所在的纪念广场位于首都山与第十八区之间。步行遗产指南记录了纪念塔和广场上的雕像。",
+        "geography": {
+          "authority_id": "supplement:auth:mw-public:lilongwe-war-memorial-tower",
+          "countries": [
+            "MW"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 2501747953（版本 2）的公开位置。采用纪念塔位置，未将周边雕像另行列点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The guide describes the setting of the tower and its commemorative square.",
+            "id": "auth:mw-public:lilongwe-war-memorial-tower:source-1",
+            "license": null,
+            "publisher": "Commonwealth Walkway",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 9c43560adaccf6f303b5191f00ca62edbec2e37820a3f3a8da2b319db420b1cc.",
+            "title": "War Memorial, Lilongwe",
+            "uri": "https://commonwealthwalkway.info/place/war-memorial/"
+          }
+        },
+        "id": "auth:mw-public:lilongwe-war-memorial-tower",
+        "location_precision": null,
+        "names": [
+          "利隆圭纪念塔",
+          "Lilongwe War Memorial Tower"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          33.7847214,
+          -13.946049
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The guide describes the setting of the tower and its commemorative square.",
+            "id": "auth:mw-public:lilongwe-war-memorial-tower:source-1",
+            "license": null,
+            "publisher": "Commonwealth Walkway",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 9c43560adaccf6f303b5191f00ca62edbec2e37820a3f3a8da2b319db420b1cc.",
+            "title": "War Memorial, Lilongwe",
+            "uri": "https://commonwealthwalkway.info/place/war-memorial/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at 33.7847214, -13.946049 (longitude, latitude).",
+            "id": "auth:mw-public:lilongwe-war-memorial-tower:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 2501747953 v2, 2014-09-23. Original SHA-256 5ea58d6f9d894c3773f58461682535d59c102fa2a91c9119fa431f058e271952.",
+            "title": "War Memorial Tower · OpenStreetMap node 2501747953 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/2501747953/2.json"
+          }
+        ],
+        "source_uri": "https://commonwealthwalkway.info/place/war-memorial/",
+        "title": "Memorial Tower, Lilongwe",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "walk-10.html",
+          "sha256": "9c43560adaccf6f303b5191f00ca62edbec2e37820a3f3a8da2b319db420b1cc",
+          "uri": "https://commonwealthwalkway.info/place/war-memorial/"
+        },
+        {
+          "filename": "mw-tower-v2.json",
+          "sha256": "5ea58d6f9d894c3773f58461682535d59c102fa2a91c9119fa431f058e271952",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/2501747953/2.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 4623913107（版本 2）的公开位置。",
+        "point": [
+          55.449341,
+          -4.6222035
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/4623913107/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "比对维多利亚导览图第 12 项与当地报道，确认修复后的城市住宅及其画廊用途。已复核来源原件 SHA-256，排查与存量记录的重合。核对固定版本具名 OSM 节点，原经度、纬度逐值匹配。要素 4623913107 v2。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 4623913107（版本 2）的公开位置。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Seychelles Nation",
+          "Seychelles Sustainable Tourism Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A restored Creole townhouse in Victoria houses an art gallery associated with Seychellois artist George Camille.",
+        "description_zh": "维多利亚这座修复后的克里奥尔式城市住宅改作画廊，展出塞舌尔艺术家乔治·卡米耶的作品。",
+        "details": "维多利亚这座修复后的克里奥尔式城市住宅改作画廊，展出塞舌尔艺术家乔治·卡米耶的作品。",
+        "geography": {
+          "authority_id": "supplement:auth:sc-public:victoria-kaz-zanana",
+          "countries": [
+            "SC"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 4623913107（版本 2）的公开位置。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The local newspaper identifies the historic Victoria building and its conversion to an art space.",
+            "id": "auth:sc-public:victoria-kaz-zanana:source-1",
+            "license": null,
+            "publisher": "Seychelles Nation",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 795b9427ae0c99cab839ab695167e404d8d4c90091d0d4aefb67ff72ec980ac0.",
+            "title": "Revamped Kaz Zanana set to be an art haven in Victoria",
+            "uri": "https://www.nation.sc/articles/9787/revamped-kaz-zanana-set-to-be-an-art-haven-in-victoria"
+          }
+        },
+        "id": "auth:sc-public:victoria-kaz-zanana",
+        "location_precision": null,
+        "names": [
+          "维多利亚卡兹扎纳纳旧宅",
+          "Kaz Zanana",
+          "Kas Zanana"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          55.449341,
+          -4.6222035
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The local newspaper identifies the historic Victoria building and its conversion to an art space.",
+            "id": "auth:sc-public:victoria-kaz-zanana:source-1",
+            "license": null,
+            "publisher": "Seychelles Nation",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 795b9427ae0c99cab839ab695167e404d8d4c90091d0d4aefb67ff72ec980ac0.",
+            "title": "Revamped Kaz Zanana set to be an art haven in Victoria",
+            "uri": "https://www.nation.sc/articles/9787/revamped-kaz-zanana-set-to-be-an-art-haven-in-victoria"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The walk identifies the restored Creole townhouse and George Camille’s art.",
+            "id": "auth:sc-public:victoria-kaz-zanana:source-2",
+            "license": null,
+            "publisher": "Seychelles Sustainable Tourism Foundation",
+            "revision": "Heritage map, PDF p. 2, item 12. Original SHA-256 4f13c1b6ecc2e5562950d56ebbb11f7499d4d1adb65757d2325c970121ea2672.",
+            "title": "Hidden History of Victoria · Kas Zanana",
+            "uri": "https://seychellessustainable.org/wp-content/uploads/2019/05/Hidden-History-of-Victoria-Map-final-10th-May-2019-1.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at 55.449341, -4.6222035 (longitude, latitude).",
+            "id": "auth:sc-public:victoria-kaz-zanana:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 4623913107 v2, 2017-01-22. Original SHA-256 8a6d424b4e8bc404c7021cf259c45766473960cddc2575203bb752ca833dd64a.",
+            "title": "Kaz Zanana · OpenStreetMap node 4623913107 v2",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/4623913107/2.json"
+          }
+        ],
+        "source_uri": "https://www.nation.sc/articles/9787/revamped-kaz-zanana-set-to-be-an-art-haven-in-victoria",
+        "title": "Kaz Zanana Historic Townhouse, Victoria",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sc-kaz.html",
+          "sha256": "795b9427ae0c99cab839ab695167e404d8d4c90091d0d4aefb67ff72ec980ac0",
+          "uri": "https://www.nation.sc/articles/9787/revamped-kaz-zanana-set-to-be-an-art-haven-in-victoria"
+        },
+        {
+          "filename": "sc-map.pdf",
+          "sha256": "4f13c1b6ecc2e5562950d56ebbb11f7499d4d1adb65757d2325c970121ea2672",
+          "uri": "https://seychellessustainable.org/wp-content/uploads/2019/05/Hidden-History-of-Victoria-Map-final-10th-May-2019-1.pdf"
+        },
+        {
+          "filename": "sc-kaz-v2.json",
+          "sha256": "8a6d424b4e8bc404c7021cf259c45766473960cddc2575203bb752ca833dd64a",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/4623913107/2.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 446625669（版本 3）内的代表点。",
+        "point": [
+          55.4509823,
+          -4.6194637
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/446625669/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对维多利亚导览图第 15 项及传教士花岗岩住宅描述，与主教座堂分列。已复核来源原件 SHA-256，排查与存量记录的重合。核对具名 OSM 轮廓固定版本，重建全部节点，复算内部代表点。要素 446625669 v3。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 446625669（版本 3）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Commonwealth Walkway",
+          "Seychelles Sustainable Tourism Foundation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This residence in Victoria was built for Swiss Catholic missionaries. Its two storeys were constructed with granite.",
+        "description_zh": "马埃岛维多利亚的拉多穆斯修士楼原供瑞士天主教传教士居住，是一座花岗岩砌成的两层建筑。",
+        "details": "马埃岛维多利亚的拉多穆斯修士楼原供瑞士天主教传教士居住，是一座花岗岩砌成的两层建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:sc-public:victoria-la-domus",
+          "countries": [
+            "SC"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 446625669（版本 3）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "A two-storey granite residence for Swiss missionaries is described in the Victoria heritage walk.",
+            "id": "auth:sc-public:victoria-la-domus:source-1",
+            "license": null,
+            "publisher": "Commonwealth Walkway",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 dc4bfa9b4240eb27b0518460c62a7dd5b1eb50e6c2423cf874245a630b7dd07b.",
+            "title": "La Domus",
+            "uri": "https://commonwealthwalkway.info/place/la-domus/"
+          }
+        },
+        "id": "auth:sc-public:victoria-la-domus",
+        "location_precision": null,
+        "names": [
+          "马埃岛维多利亚拉多穆斯修士楼",
+          "La Domus",
+          "Capuchin House"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          55.4509823,
+          -4.6194637
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "A two-storey granite residence for Swiss missionaries is described in the Victoria heritage walk.",
+            "id": "auth:sc-public:victoria-la-domus:source-1",
+            "license": null,
+            "publisher": "Commonwealth Walkway",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 dc4bfa9b4240eb27b0518460c62a7dd5b1eb50e6c2423cf874245a630b7dd07b.",
+            "title": "La Domus",
+            "uri": "https://commonwealthwalkway.info/place/la-domus/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The self-guided walk identifies La Domus as Capuchin House.",
+            "id": "auth:sc-public:victoria-la-domus:source-2",
+            "license": null,
+            "publisher": "Seychelles Sustainable Tourism Foundation",
+            "revision": "Heritage map, PDF p. 2, item 15. Original SHA-256 4f13c1b6ecc2e5562950d56ebbb11f7499d4d1adb65757d2325c970121ea2672.",
+            "title": "Hidden History of Victoria · La Domus",
+            "uri": "https://seychellessustainable.org/wp-content/uploads/2019/05/Hidden-History-of-Victoria-Map-final-10th-May-2019-1.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 10 sides of its closed ring.",
+            "id": "auth:sc-public:victoria-la-domus:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 446625669 v3, 2018-06-06. Original SHA-256 273a597faafc90703106197bb6608f7df67789fdf563b9fc46f49efc3d7f10bb.",
+            "title": "La Domus · OpenStreetMap way 446625669 v3",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/446625669/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:sc-public:victoria-la-domus:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 446625669 v3, including constituent node versions. Original SHA-256 27bc5135faf7f5374f9f6cbef6aa6e519b456ed9fd11984a4bd78a45e2288745.",
+            "title": "La Domus · OpenStreetMap way 446625669 v3 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/446625669/full.json"
+          }
+        ],
+        "source_uri": "https://commonwealthwalkway.info/place/la-domus/",
+        "title": "La Domus, Victoria, Mahé",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "walk-20.html",
+          "sha256": "dc4bfa9b4240eb27b0518460c62a7dd5b1eb50e6c2423cf874245a630b7dd07b",
+          "uri": "https://commonwealthwalkway.info/place/la-domus/"
+        },
+        {
+          "filename": "sc-map.pdf",
+          "sha256": "4f13c1b6ecc2e5562950d56ebbb11f7499d4d1adb65757d2325c970121ea2672",
+          "uri": "https://seychellessustainable.org/wp-content/uploads/2019/05/Hidden-History-of-Victoria-Map-final-10th-May-2019-1.pdf"
+        },
+        {
+          "filename": "sc-domus-v3.json",
+          "sha256": "273a597faafc90703106197bb6608f7df67789fdf563b9fc46f49efc3d7f10bb",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/446625669/3.json"
+        },
+        {
+          "filename": "sc-domus-full.json",
+          "sha256": "27bc5135faf7f5374f9f6cbef6aa6e519b456ed9fd11984a4bd78a45e2288745",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/446625669/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 275397484（版本 6）内的代表点。",
+        "point": [
+          55.4503121,
+          -4.6214454
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/275397484/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核查神庙名称与五层门塔建造纪事，区分庙宇与后建门塔。已复核来源原件 SHA-256，排查与存量记录的重合。核对具名 OSM 轮廓固定版本，重建全部节点，复算内部代表点。要素 275397484 v6。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 275397484（版本 6）内的代表点。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Seychelles Nation",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Indian community in Seychelles established this Hindu temple in Victoria. A later phase of work added a five-tiered entrance tower.",
+        "description_zh": "塞舌尔印度裔社群在维多利亚建立了这座印度教神庙，后来又修建了五层门塔。",
+        "details": "塞舌尔印度裔社群在维多利亚建立了这座印度教神庙，后来又修建了五层门塔。",
+        "geography": {
+          "authority_id": "supplement:auth:sc-public:victoria-sri-navasakthi-vinayagar-temple",
+          "countries": [
+            "SC"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 275397484（版本 6）内的代表点。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The anniversary report identifies the temple and the five-tiered Rajagopuram.",
+            "id": "auth:sc-public:victoria-sri-navasakthi-vinayagar-temple:source-1",
+            "license": null,
+            "publisher": "Seychelles Nation",
+            "revision": "Published 2022-05-06. Original SHA-256 63bd461b60a02fbcf59636fe22b328294c4679d8068f7ebd02aa14ee6c2213cd.",
+            "title": "Hindu temple in Seychelles celebrates 30th anniversary",
+            "uri": "https://www.nation.sc/articles/13478/-hindu-temple-in-seychelles-celebrates-30thanniversary"
+          }
+        },
+        "id": "auth:sc-public:victoria-sri-navasakthi-vinayagar-temple",
+        "location_precision": null,
+        "names": [
+          "维多利亚斯里纳瓦萨克蒂象神庙",
+          "Sri Navasakthi Vinayagar Temple"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          55.4503121,
+          -4.6214454
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The anniversary report identifies the temple and the five-tiered Rajagopuram.",
+            "id": "auth:sc-public:victoria-sri-navasakthi-vinayagar-temple:source-1",
+            "license": null,
+            "publisher": "Seychelles Nation",
+            "revision": "Published 2022-05-06. Original SHA-256 63bd461b60a02fbcf59636fe22b328294c4679d8068f7ebd02aa14ee6c2213cd.",
+            "title": "Hindu temple in Seychelles celebrates 30th anniversary",
+            "uri": "https://www.nation.sc/articles/13478/-hindu-temple-in-seychelles-celebrates-30thanniversary"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 4 sides of its closed ring.",
+            "id": "auth:sc-public:victoria-sri-navasakthi-vinayagar-temple:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 275397484 v6, 2023-07-12. Original SHA-256 df60da16ca271f0fff43fc7d245b16c1b26648f2ac88c01c0c391f36971bab32.",
+            "title": "Sri Navasakthi Vinayagar Temple · OpenStreetMap way 275397484 v6",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/275397484/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:sc-public:victoria-sri-navasakthi-vinayagar-temple:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 275397484 v6, including constituent node versions. Original SHA-256 01a8aa01efcc230668e33f5cb812e05bf42b8b031dbba9a1de2bc6ff19471a13.",
+            "title": "Sri Navasakthi Vinayagar Temple · OpenStreetMap way 275397484 v6 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/275397484/full.json"
+          }
+        ],
+        "source_uri": "https://www.nation.sc/articles/13478/-hindu-temple-in-seychelles-celebrates-30thanniversary",
+        "title": "Sri Navasakthi Vinayagar Temple, Victoria",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sc-vinaya.html",
+          "sha256": "63bd461b60a02fbcf59636fe22b328294c4679d8068f7ebd02aa14ee6c2213cd",
+          "uri": "https://www.nation.sc/articles/13478/-hindu-temple-in-seychelles-celebrates-30thanniversary"
+        },
+        {
+          "filename": "sc-temple-v6.json",
+          "sha256": "df60da16ca271f0fff43fc7d245b16c1b26648f2ac88c01c0c391f36971bab32",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/275397484/6.json"
+        },
+        {
+          "filename": "sc-temple-full.json",
+          "sha256": "01a8aa01efcc230668e33f5cb812e05bf42b8b031dbba9a1de2bc6ff19471a13",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/275397484/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 518099006（版本 5）内的代表点。按现存建筑定位，不复原早期教堂范围。",
+        "point": [
+          55.4519636,
+          -4.6226461
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/518099006/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对圣公会座堂祝圣纪念记载及历次重建说明，与附近钟塔及法院分列。已复核来源原件 SHA-256，排查与存量记录的重合。核对具名 OSM 轮廓固定版本，重建全部节点，复算内部代表点。要素 518099006 v5。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 518099006（版本 5）内的代表点。按现存建筑定位，不复原早期教堂范围。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Office of the President of the Republic of Seychelles",
+          "Commonwealth Walkway",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Anglican cathedral in Victoria stands on the site of an earlier church. Its architecture has changed over successive alterations.",
+        "description_zh": "塞舌尔维多利亚圣保罗圣公会主教座堂所在地点曾有一座较早的教堂，建筑在历次改造中发生了变化。",
+        "details": "塞舌尔维多利亚圣保罗圣公会主教座堂所在地点曾有一座较早的教堂，建筑在历次改造中发生了变化。",
+        "geography": {
+          "authority_id": "supplement:auth:sc-public:victoria-st-pauls-anglican-cathedral",
+          "countries": [
+            "SC"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 518099006（版本 5）内的代表点。按现存建筑定位，不复原早期教堂范围。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Official message marking the consecration anniversary.",
+            "id": "auth:sc-public:victoria-st-pauls-anglican-cathedral:source-1",
+            "license": null,
+            "publisher": "Office of the President of the Republic of Seychelles",
+            "revision": "Message dated 2010-02-10. Original SHA-256 39dd27d6f8ae8ac66dab73205e345d1a293a993d6c1ccae8431dc1e67b3a2e3a.",
+            "title": "150th anniversary of consecration of St Paul’s Cathedral",
+            "uri": "https://statehouse.gov.sc/messages/277/150th-anniversary-of-consecration-of-st-pauls-cathedral"
+          }
+        },
+        "id": "auth:sc-public:victoria-st-pauls-anglican-cathedral",
+        "location_precision": null,
+        "names": [
+          "维多利亚圣保罗圣公会主教座堂",
+          "St Paul’s Cathedral, Seychelles"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          55.4519636,
+          -4.6226461
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Official message marking the consecration anniversary.",
+            "id": "auth:sc-public:victoria-st-pauls-anglican-cathedral:source-1",
+            "license": null,
+            "publisher": "Office of the President of the Republic of Seychelles",
+            "revision": "Message dated 2010-02-10. Original SHA-256 39dd27d6f8ae8ac66dab73205e345d1a293a993d6c1ccae8431dc1e67b3a2e3a.",
+            "title": "150th anniversary of consecration of St Paul’s Cathedral",
+            "uri": "https://statehouse.gov.sc/messages/277/150th-anniversary-of-consecration-of-st-pauls-cathedral"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The account describes the Anglican church, its earlier building and later changes.",
+            "id": "auth:sc-public:victoria-st-pauls-anglican-cathedral:source-2",
+            "license": null,
+            "publisher": "Commonwealth Walkway",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 6add3b1965425f49381710262069350ce2cf13ef602c1acc5ba44eed493ecc9c.",
+            "title": "St Pauls Cathedral, Victoria",
+            "uri": "https://commonwealthwalkway.info/place/st-pauls-cathedral-2/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 17 sides of its closed ring.",
+            "id": "auth:sc-public:victoria-st-pauls-anglican-cathedral:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 518099006 v5, 2023-07-12. Original SHA-256 d3a4566a04ee855fb7f7f96542443c44fe3ff1d1e63931648415aa7b57fdd475.",
+            "title": "St. Paul's Cathedral · OpenStreetMap way 518099006 v5",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/518099006/5.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:sc-public:victoria-st-pauls-anglican-cathedral:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 518099006 v5, including constituent node versions. Original SHA-256 860efb3e54118143964c08a08737cc639a04e0d4705164a2b60e9bef36e71084.",
+            "title": "St. Paul's Cathedral · OpenStreetMap way 518099006 v5 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/518099006/full.json"
+          }
+        ],
+        "source_uri": "https://statehouse.gov.sc/messages/277/150th-anniversary-of-consecration-of-st-pauls-cathedral",
+        "title": "St Paul’s Cathedral, Victoria, Mahé",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sc-state.html",
+          "sha256": "39dd27d6f8ae8ac66dab73205e345d1a293a993d6c1ccae8431dc1e67b3a2e3a",
+          "uri": "https://statehouse.gov.sc/messages/277/150th-anniversary-of-consecration-of-st-pauls-cathedral"
+        },
+        {
+          "filename": "walk-22.html",
+          "sha256": "6add3b1965425f49381710262069350ce2cf13ef602c1acc5ba44eed493ecc9c",
+          "uri": "https://commonwealthwalkway.info/place/st-pauls-cathedral-2/"
+        },
+        {
+          "filename": "sc-paul-v5.json",
+          "sha256": "d3a4566a04ee855fb7f7f96542443c44fe3ff1d1e63931648415aa7b57fdd475",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/518099006/5.json"
+        },
+        {
+          "filename": "sc-paul-full.json",
+          "sha256": "860efb3e54118143964c08a08737cc639a04e0d4705164a2b60e9bef36e71084",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/518099006/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 3563419693（版本 4）的公开位置。表示历史树址，不推断树冠或原树仍完整存在。",
+        "point": [
+          -13.2356238,
+          8.4871476
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/3563419693/4.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对弗里敦木棉树纪念意义及 2023 年受损记载，树址独立于车站旧址博物馆。已复核来源原件 SHA-256，排查与存量记录的重合。核对固定版本具名 OSM 节点，原经度、纬度逐值匹配。要素 3563419693 v4。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 3563419693（版本 4）的公开位置。表示历史树址，不推断树冠或原树仍完整存在。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ministry of Tourism and Cultural Affairs, Sierra Leone",
+          "Sierra Leone News Agency",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The landmark in central Freetown is associated with the history of freed people. A storm badly damaged the tree in May 2023.",
+        "description_zh": "弗里敦市中心的木棉树与获释奴隶的城市记忆相连。2023 年 5 月的一场风暴严重损坏了这棵树。",
+        "details": "弗里敦市中心的木棉树与获释奴隶的城市记忆相连。2023 年 5 月的一场风暴严重损坏了这棵树。",
+        "geography": {
+          "authority_id": "supplement:auth:sl-public:freetown-historic-cotton-tree-site",
+          "countries": [
+            "SL"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 3563419693（版本 4）的公开位置。表示历史树址，不推断树冠或原树仍完整存在。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The ministry identifies the tree as part of the history of freed people in Freetown.",
+            "id": "auth:sl-public:freetown-historic-cotton-tree-site:source-1",
+            "license": null,
+            "publisher": "Ministry of Tourism and Cultural Affairs, Sierra Leone",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 7f1fd11a84f5474bb3d252137f60d12636b4c9e70bb3375a74c229cab06a6097.",
+            "title": "Cultural Heritage · The Cotton Tree",
+            "uri": "https://tourism.gov.sl/cultural-heritage/"
+          }
+        },
+        "id": "auth:sl-public:freetown-historic-cotton-tree-site",
+        "location_precision": null,
+        "names": [
+          "弗里敦历史木棉树旧址",
+          "The Cotton Tree, Freetown"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -13.2356238,
+          8.4871476
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The ministry identifies the tree as part of the history of freed people in Freetown.",
+            "id": "auth:sl-public:freetown-historic-cotton-tree-site:source-1",
+            "license": null,
+            "publisher": "Ministry of Tourism and Cultural Affairs, Sierra Leone",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 7f1fd11a84f5474bb3d252137f60d12636b4c9e70bb3375a74c229cab06a6097.",
+            "title": "Cultural Heritage · The Cotton Tree",
+            "uri": "https://tourism.gov.sl/cultural-heritage/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The report relates the site to abolition and records storm damage in May 2023.",
+            "id": "auth:sl-public:freetown-historic-cotton-tree-site:source-2",
+            "license": null,
+            "publisher": "Sierra Leone News Agency",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 2b5aa515b5cefe92b90267b531b52842ec50239e398df6f7b1cecef8fed6c5b9.",
+            "title": "Africell and RBG Kew · Freetown Cotton Tree",
+            "uri": "https://www.slena.gov.sl/post/africell-and-rbg-kew-work-togetherto-secure-future-of-freetown-s-iconic-cotton-tree"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at -13.2356238, 8.4871476 (longitude, latitude).",
+            "id": "auth:sl-public:freetown-historic-cotton-tree-site:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 3563419693 v4, 2026-05-29. Original SHA-256 e6dfc3c3515cc9091a6db54945cca7df9eb81ebdc4a42bd395868c4a211a30af.",
+            "title": "The Cotton Tree · OpenStreetMap node 3563419693 v4",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/3563419693/4.json"
+          }
+        ],
+        "source_uri": "https://tourism.gov.sl/cultural-heritage/",
+        "title": "Historic Cotton Tree Site, Freetown",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sl-min.html",
+          "sha256": "7f1fd11a84f5474bb3d252137f60d12636b4c9e70bb3375a74c229cab06a6097",
+          "uri": "https://tourism.gov.sl/cultural-heritage/"
+        },
+        {
+          "filename": "sl-kew.html",
+          "sha256": "2b5aa515b5cefe92b90267b531b52842ec50239e398df6f7b1cecef8fed6c5b9",
+          "uri": "https://www.slena.gov.sl/post/africell-and-rbg-kew-work-togetherto-secure-future-of-freetown-s-iconic-cotton-tree"
+        },
+        {
+          "filename": "sl-cotton-v4.json",
+          "sha256": "e6dfc3c3515cc9091a6db54945cca7df9eb81ebdc4a42bd395868c4a211a30af",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/3563419693/4.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "采用 OpenStreetMap 具名节点 1980036544（版本 7）的公开位置。表示陵墓纪念地，不另计其所在公园。",
+        "point": [
+          31.5823233,
+          4.849815
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/1980036544/7.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "联合国南苏丹特派团报道确认纪念活动地点为加朗陵墓。已复核来源原件 SHA-256，排查与存量记录的重合。核对固定版本具名 OSM 节点，原经度、纬度逐值匹配。要素 1980036544 v7。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "采用 OpenStreetMap 具名节点 1980036544（版本 7）的公开位置。表示陵墓纪念地，不另计其所在公园。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "United Nations Mission in South Sudan",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The United Nations Mission in South Sudan records gatherings at this memorial in Juba on the anniversary of independence.",
+        "description_zh": "联合国南苏丹特派团记载，朱巴的约翰·加朗陵墓曾是南苏丹独立周年纪念活动的举行地点。",
+        "details": "联合国南苏丹特派团记载，朱巴的约翰·加朗陵墓曾是南苏丹独立周年纪念活动的举行地点。",
+        "geography": {
+          "authority_id": "supplement:auth:ss-public:juba-john-garang-mausoleum",
+          "countries": [
+            "SS"
+          ],
+          "note": "采用 OpenStreetMap 具名节点 1980036544（版本 7）的公开位置。表示陵墓纪念地，不另计其所在公园。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The mission names the Dr. John Garang Mausoleum as the gathering place.",
+            "id": "auth:ss-public:juba-john-garang-mausoleum:source-1",
+            "license": null,
+            "publisher": "United Nations Mission in South Sudan",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 a308ad5ceac15f671330954d9b466e27b6435e03fe796561437094a7effcfe5a.",
+            "title": "South Sudan commemorates fourth independence anniversary",
+            "uri": "https://unmiss.unmissions.org/en/news/south-sudan-commemorates-fourth-independence-anniversary"
+          }
+        },
+        "id": "auth:ss-public:juba-john-garang-mausoleum",
+        "location_precision": null,
+        "names": [
+          "朱巴约翰·加朗陵墓",
+          "Dr. John Garang Mausoleum"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          31.5823233,
+          4.849815
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The mission names the Dr. John Garang Mausoleum as the gathering place.",
+            "id": "auth:ss-public:juba-john-garang-mausoleum:source-1",
+            "license": null,
+            "publisher": "United Nations Mission in South Sudan",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 a308ad5ceac15f671330954d9b466e27b6435e03fe796561437094a7effcfe5a.",
+            "title": "South Sudan commemorates fourth independence anniversary",
+            "uri": "https://unmiss.unmissions.org/en/news/south-sudan-commemorates-fourth-independence-anniversary"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the individual mapped landmark at 31.5823233, 4.849815 (longitude, latitude).",
+            "id": "auth:ss-public:juba-john-garang-mausoleum:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 1980036544 v7, 2022-10-14. Original SHA-256 86b74f3fb37562ccebb7785218ba5209f037ee8f93938aade22f8fa94252de67.",
+            "title": "John Garang's Memorial · OpenStreetMap node 1980036544 v7",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/1980036544/7.json"
+          }
+        ],
+        "source_uri": "https://unmiss.unmissions.org/en/news/south-sudan-commemorates-fourth-independence-anniversary",
+        "title": "John Garang Mausoleum, Juba",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ss-un.html",
+          "sha256": "a308ad5ceac15f671330954d9b466e27b6435e03fe796561437094a7effcfe5a",
+          "uri": "https://unmiss.unmissions.org/en/news/south-sudan-commemorates-fourth-independence-anniversary"
+        },
+        {
+          "filename": "ss-garang-v7.json",
+          "sha256": "86b74f3fb37562ccebb7785218ba5209f037ee8f93938aade22f8fa94252de67",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/1980036544/7.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "取 OpenStreetMap 具名轮廓 162203312（版本 4）内的代表点。标示资料所述历史建筑，不推定画廊仍在营业。",
+        "point": [
+          31.1442908,
+          -26.3206391
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/162203312/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "查对画廊资料所述姆巴巴内中心的旧建筑及艺术展览用途。已复核来源原件 SHA-256，排查与存量记录的重合。核对具名 OSM 轮廓固定版本，重建全部节点，复算内部代表点。要素 162203312 v4。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "取 OpenStreetMap 具名轮廓 162203312（版本 4）内的代表点。标示资料所述历史建筑，不推定画廊仍在营业。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Open Africa",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "A historic building in central Mbabane has housed an art gallery promoting work by local and other southern African artists.",
+        "description_zh": "姆巴巴内市中心的一座历史建筑曾用作因丁吉利齐画廊，展出本地和南部非洲其他地区艺术家的作品。",
+        "details": "姆巴巴内市中心的一座历史建筑曾用作因丁吉利齐画廊，展出本地和南部非洲其他地区艺术家的作品。",
+        "geography": {
+          "authority_id": "supplement:auth:sz-public:mbabane-indingilizi-gallery",
+          "countries": [
+            "SZ"
+          ],
+          "note": "取 OpenStreetMap 具名轮廓 162203312（版本 4）内的代表点。标示资料所述历史建筑，不推定画廊仍在营业。",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The entry records exhibitions in a historic building in central Mbabane.",
+            "id": "auth:sz-public:mbabane-indingilizi-gallery:source-1",
+            "license": null,
+            "publisher": "Open Africa",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 30baf478efc59bd60ea4882004ba4b02350346ac61b09bd6d2e5853a104c9c0b.",
+            "title": "Indingilizi Art Gallery and Restaurant",
+            "uri": "https://openafrica.org/participant/indingilizi-art-gallery-and-restaurant/"
+          }
+        },
+        "id": "auth:sz-public:mbabane-indingilizi-gallery",
+        "location_precision": null,
+        "names": [
+          "姆巴巴内因丁吉利齐画廊历史建筑",
+          "Indingilizi Art Gallery",
+          "Indingilizi Art & Craft Gallery"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          31.1442908,
+          -26.3206391
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The entry records exhibitions in a historic building in central Mbabane.",
+            "id": "auth:sz-public:mbabane-indingilizi-gallery:source-1",
+            "license": null,
+            "publisher": "Open Africa",
+            "revision": "Public record captured on 2026-12-12. Original SHA-256 30baf478efc59bd60ea4882004ba4b02350346ac61b09bd6d2e5853a104c9c0b.",
+            "title": "Indingilizi Art Gallery and Restaurant",
+            "uri": "https://openafrica.org/participant/indingilizi-art-gallery-and-restaurant/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the mapped feature and the 11 sides of its closed ring.",
+            "id": "auth:sz-public:mbabane-indingilizi-gallery:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 162203312 v4, 2017-05-08. Original SHA-256 9a75f487013f95fb30e22e2129632593288a0326e777ad9fa5f119f96eb8fc9b.",
+            "title": "Indingilizi Art & Craft Gallery · OpenStreetMap way 162203312 v4",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/162203312/4.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Provides the complete ordered coordinates for checking that the representative lies inside this footprint.",
+            "id": "auth:sz-public:mbabane-indingilizi-gallery:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Complete geometry snapshot of OpenStreetMap way 162203312 v4, including constituent node versions. Original SHA-256 c88e5c059d2122bb817d6e234d13353992842ae93e8752106510a37bf8ba97b7.",
+            "title": "Indingilizi Art & Craft Gallery · OpenStreetMap way 162203312 v4 with node coordinates",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/162203312/full.json"
+          }
+        ],
+        "source_uri": "https://openafrica.org/participant/indingilizi-art-gallery-and-restaurant/",
+        "title": "Indingilizi Gallery Historic Building, Mbabane",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sz-open.html",
+          "sha256": "30baf478efc59bd60ea4882004ba4b02350346ac61b09bd6d2e5853a104c9c0b",
+          "uri": "https://openafrica.org/participant/indingilizi-art-gallery-and-restaurant/"
+        },
+        {
+          "filename": "sz-gallery-v4.json",
+          "sha256": "9a75f487013f95fb30e22e2129632593288a0326e777ad9fa5f119f96eb8fc9b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/162203312/4.json"
+        },
+        {
+          "filename": "sz-gallery-full.json",
+          "sha256": "c88e5c059d2122bb817d6e234d13353992842ae93e8752106510a37bf8ba97b7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/162203312/full.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "非洲城市古迹、历史建筑与纪念地"
+}
