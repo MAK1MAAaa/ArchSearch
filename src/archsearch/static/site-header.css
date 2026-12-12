@@ -12,14 +12,16 @@
 }
 
 .site-header .header-inner {
+  /* Keep the brand and actions anchored when only the landing page needs a scrollbar. */
+  --header-width: min(86rem, 100vw - 2 * clamp(1.25rem, 4.7vw, 5rem));
+  --header-offset: calc((100vw - var(--header-width)) / 2);
   display: grid;
-  width: calc(100% - 2 * clamp(1.25rem, 4.7vw, 5rem));
-  max-width: 86rem;
+  width: min(var(--header-width), 100% - var(--header-offset));
   min-height: 5rem;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   gap: 1.75rem;
-  margin-inline: auto;
+  margin-inline-start: var(--header-offset);
 }
 
 .site-header a {
@@ -161,14 +163,26 @@
   background: rgba(152, 71, 47, .08);
 }
 
+@media (max-width: 820px) {
+  .site-header .header-inner {
+    gap: 1rem;
+  }
+}
+
 @media (max-width: 760px) {
   .site-header .header-inner {
     min-height: 4.25rem;
     grid-template-columns: 1fr auto;
-    gap: 1rem;
   }
 
   .site-header .site-nav {
     display: none;
+  }
+}
+
+@media (max-width: 350px) {
+  .site-header .site-header-action {
+    gap: .5rem;
+    padding-inline: .625rem;
   }
 }

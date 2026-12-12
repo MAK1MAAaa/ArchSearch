@@ -1,6 +1,7 @@
 import re
 from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import parse_qs, urlsplit
 
 from fastapi.testclient import TestClient
 
@@ -12,12 +13,14 @@ class LocalAssets(HTMLParser):
     def __init__(self) -> None:
         super().__init__()
         self.assets: list[str] = []
+        self.elements: list[dict[str, str | None]] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         values = dict(attrs)
+        self.elements.append(values)
         if tag in {"script", "img"} and values.get("src"):
             self.assets.append(str(values["src"]))
-        if tag == "link" and values.get("rel") == "stylesheet":
+        if tag == "link" and values.get("rel") in {"stylesheet", "icon"}:
             self.assets.append(str(values["href"]))
 
 
@@ -31,14 +34,55 @@ def test_frontend_assets_are_served_locally_without_a_model(
             assert "考古图志" in page.text
             assets = LocalAssets()
             assets.feed(page.text)
-            assert assets.assets
+            assert "/static/favicon.ico" in assets.assets
             for uri in assets.assets:
                 assert uri.startswith("/static/")
                 response = client.get(uri)
                 assert response.status_code == 200, uri
                 assert response.content
+        icon = client.get("/favicon.ico", follow_redirects=False)
+        assert icon.status_code == 200 and icon.headers["content-type"] == "image/x-icon"
+        assert icon.content.startswith(b"\x00\x00\x01\x00")
+        assert icon.content == client.get("/static/favicon.ico").content
+        head = client.head("/favicon.ico", follow_redirects=False)
+        assert head.status_code == 200 and not head.content
         assert client.get("/api/status").json()["semantic"]["ready"] is False
         assert client.get("/static/vendor/leaflet/images/marker-icon.png").status_code == 200
+
+
+def test_landing_controls_and_deep_links_resolve(
+    tmp_path: Path, sample_sites: list[Site], shipped_corpus: list[Site],
+) -> None:
+    page = LocalAssets()
+    with TestClient(create_app(home=tmp_path, sites=sample_sites)) as client:
+        page.feed(client.get("/").text)
+
+    ids = [item["id"] for item in page.elements if "id" in item]
+    assert len(ids) == len(set(ids))
+    radios = [item for item in page.elements if item.get("name") == "plate"]
+    assert len(radios) >= 2 and sum("checked" in item for item in radios) == 1
+    assert all(item.get("type") == "radio" and item.get("aria-label") for item in radios)
+    labels = [item["for"] for item in page.elements if "for" in item]
+    assert all(labels.count(item["id"]) == 2 for item in radios)
+    previews = {item["id"] for item in page.elements if "popover" in item}
+    assert previews and previews == {
+        item["popovertarget"] for item in page.elements if "popovertarget" in item
+    }
+
+    sites = {site.id: site for site in shipped_corpus}
+    linked = set()
+    for item in page.elements:
+        url = urlsplit(item.get("href") or "")
+        if not url.netloc and url.fragment:
+            assert url.fragment in ids
+        query = parse_qs(url.query)
+        if url.path == "/explore" and "site" in query:
+            site = sites[query["site"][0]]
+            assert site.repr_point is not None
+            if "phase" in query:
+                assert query["phase"][0] in {phase.id for phase in site.chronology.phases}
+            linked.add(site.id)
+    assert len(linked) >= len(radios)
 
 
 def test_homepage_and_legacy_workbench_links(tmp_path: Path, sample_sites: list[Site]) -> None:

@@ -15,7 +15,7 @@ from urllib.parse import urlsplit
 from fastapi import FastAPI, HTTPException, Query, Request
 from fastapi.exception_handlers import request_validation_exception_handler
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import HTMLResponse, JSONResponse, RedirectResponse
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse, RedirectResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 from starlette.middleware.base import RequestResponseEndpoint
@@ -531,6 +531,10 @@ def create_app(
             raise HTTPException(status_code=404, detail="地点不存在于本演示语料中。")
         response.headers["X-ArchSearch-Corpus-Version"] = CORPUS_VERSION
         return site
+
+    @app.api_route("/favicon.ico", methods=["GET", "HEAD"], include_in_schema=False)
+    def favicon() -> FileResponse:
+        return FileResponse(STATIC_DIR / "favicon.ico", media_type="image/x-icon")
 
     @app.api_route("/static/landing.html", methods=["GET", "HEAD"], include_in_schema=False)
     @app.get("/", include_in_schema=False)
