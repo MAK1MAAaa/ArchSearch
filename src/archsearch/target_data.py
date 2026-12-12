@@ -3277,6 +3277,166 @@ CARIBBEAN_AND_PACIFIC_HISTORIC_PLACES = NamedPlaceCohort(
     "e90ed55eee574a2b5840f455c5c3f8cfa703a3875da390a04dc5aed9c45c8d66",
 )
 
+HEBEI_REGISTERED_HISTORIC_PLACES = NamedPlaceCohort(
+    "hebei-registered-historic-places-v1",
+    "global-v30",
+    "hebei_registered_historic_places",
+    "591b1b770a2e9608d01da06d3866f83f6b016575ea5f65d827fd4b9563839993",
+    "e0fb97df392427fb912f45dcde43602e67b00395fe2ad269b114724cd3228522",
+)
+
+LUAN_HISTORIC_ARCHITECTURE_AND_MONUMENTS = NamedPlaceCohort(
+    "luan-historic-architecture-and-monuments-v1",
+    "global-v30",
+    "luan_historic_architecture_and_monuments",
+    "08c0db970e7d51866b085f80559f31c295ca72a42619c074977f05a49ba880fb",
+    "fd3323a5467c46a8ce228a11f8330c4bacd741d886b7284fec68add2afba13f9",
+)
+
+SHANGHAI_REGISTERED_HISTORIC_BUILDINGS = NamedPlaceCohort(
+    "shanghai-registered-historic-buildings-v1",
+    "global-v30",
+    "shanghai_registered_historic_buildings",
+    "5fbe7cede0e6ef9eb5bb4b3e2e91644d948424b66a93fb2f4cbc3947505100fd",
+    "bcdb4a60d2fc6e6b6344318d6ab68e14d413223c929b4ca76047a2ec20731c15",
+)
+
+ARCHAEOLOGICAL_RECORDS_GANSU_QINGHAI = NamedPlaceCohort(
+    "archaeological-records-gansu-qinghai-v1",
+    "global-v30",
+    "archaeological_records_gansu_qinghai",
+    "bc6318456a330e8712073c2cc81a481ddd969186a7d8118bc4e80cb9d3b7c44c",
+    "e10e53c00bd6309405fb1409339b154c01647cbb278db96bf2632b972c2618af",
+)
+
+ARCHAEOLOGICAL_RECORDS_HENAN_SHANXI = NamedPlaceCohort(
+    "archaeological-records-henan-shanxi-v1",
+    "global-v30",
+    "archaeological_records_henan_shanxi",
+    "55ae922d1b95e5917d3fdefad0ef2327b04eb5a4a206ec03350a81c6b025ce08",
+    "e3411f0702fd1ca872146d2eb1e46a83e53880e6a4475ded18ac23178c7fd0e1",
+)
+
+ARCHAEOLOGICAL_RECORDS_NORTH_NORTHEAST = NamedPlaceCohort(
+    "archaeological-records-north-northeast-v1",
+    "global-v30",
+    "archaeological_records_north_northeast",
+    "bb279bd0b2d4db6075e1cf25d34173f9d2844dbe8ca404f2707c83ae8f8220ba",
+    "fd2694307c11c97615117eb10f14167c440a2a280bd35f94e4f2bf9c0b2f7091",
+)
+
+ARCHAEOLOGICAL_RECORDS_SHAANXI_XINJIANG_NINGXIA = NamedPlaceCohort(
+    "archaeological-records-shaanxi-xinjiang-ningxia-v1",
+    "global-v30",
+    "archaeological_records_shaanxi_xinjiang_ningxia",
+    "e4cf551a14e093f370c92fd791f471bac75e01356e85105d30ea370dc9ee669a",
+    "5f48dbb48fef4117cdc6911cf6e57e16247e78dfa7d9b63edd50a2c8cdd5389f",
+)
+
+ARCHAEOLOGICAL_RECORDS_SOUTH_YANGTZE = NamedPlaceCohort(
+    "archaeological-records-south-yangtze-v1",
+    "global-v30",
+    "archaeological_records_south_yangtze",
+    "2c63bc7b9ded9aa462ca352b3ca6f5cb7b991883a4b56d7952738825533ffba1",
+    "69b211e6f3b76cac0a94ebc7cd7c8214609be0bf33c3d33cbf08dab53886d2f6",
+)
+
+NORWEGIAN_STAVE_CHURCHES = NamedPlaceCohort(
+    "norwegian-stave-churches-v1",
+    "global-v30",
+    "norwegian_stave_churches",
+    "3dadf84f92c296e47c8946963485af969ab2fd7d2cd12a989c8b50ea5a95b366",
+    "143a0ab198d835eb1428c1a038ff849fc14f45e9b3eb954fa4335e4420824613",
+)
+
+CENTRAL_EUROPEAN_RONDELS = NamedPlaceCohort(
+    "central-european-rondels-v1",
+    "global-v30",
+    "central_european_rondels",
+    "c2f359777a8942d4a40cd10136732781ceca43c0aaef8f172d369d242b725c74",
+    "3aabd81a27c528366b38ac369ed12e2ea6016e6b9175c7f837f86550c8327881",
+)
+
+SLOVAK_CASTLES_AND_MANORS = NamedPlaceCohort(
+    "slovak-castles-and-manors-v1",
+    "global-v30",
+    "slovak_castles_and_manors",
+    "67799a6308906842c0fca4cf3e6655638408cc14d55a7543bcddf76f267c6adc",
+    "b414c8aa0ec586d7cb6287e3cb94f99e3a32d45598003dd7ca52507c4ea385e3",
+)
+
+YEMENI_INCENSE_ROUTES_AND_HISTORIC_TOWNS = NamedPlaceCohort(
+    "yemeni-incense-routes-and-historic-towns-v1",
+    "global-v30",
+    "yemeni_incense_routes_and_historic_towns",
+    "19451a7985c49316ab6202a22f60bdb9a2017acaa6557c47d4f73b3684522826",
+    "c43188083aba7632eb34c517b89dc0e4fbbc8410c4efdbb4435555bbaa9d9d8a",
+)
+
+BANGLADESH_DELTA_AND_MUGHAL_SITES = NamedPlaceCohort(
+    "bangladesh-delta-and-mughal-sites-v1",
+    "global-v30",
+    "bangladesh_delta_and_mughal_sites",
+    "c4875e1fc47ec7e8dd0accb2dca478eee731ef558456fd8f18ea8f186b2f78bc",
+    "67bb8baf355d4f1371485a8ab944c38642d20b3c96c478247431d03355044257",
+)
+
+CENTRAL_AFRICAN_EXCAVATION_RECORDS = NamedPlaceCohort(
+    "central-african-excavation-records-v1",
+    "global-v30",
+    "central_african_excavation_records",
+    "9c86fa5daf0f340369b61d63337841c264e24b316b0fe9b77b8d78048aaa1a32",
+    "4c70ca1dd82370463851cc48518dfac904d858d0380a69a72e259d4c23fdbe4b",
+)
+
+NORTH_AFRICA_ANCIENT_PLACES = NamedPlaceCohort(
+    "north-africa-ancient-places-v1",
+    "global-v30",
+    "north_africa_ancient_places",
+    "e3f9cd2be850a68424fe40686e466f376674c351e0d924414b2d7e192f94bf6f",
+    "a8e1808db951f809d5e98795459093b72bd8605b4bb769e08be5553fc9651c5c",
+)
+
+SOUTHERN_AFRICAN_SETTLEMENTS_AND_SHELTERS = NamedPlaceCohort(
+    "southern-african-settlements-and-shelters-v1",
+    "global-v30",
+    "southern_african_settlements_and_shelters",
+    "94c36fa7d078fb34b5d6289616822f533d609c5bc3763adf3ee15a968dfc476d",
+    "c3e67bdb5d8d0bcb51081304da14af7a5a7279583f12e1a437599616399e8e1e",
+)
+
+WEST_AFRICAN_ARCHAEOLOGICAL_RECORDS = NamedPlaceCohort(
+    "west-african-archaeological-records-v1",
+    "global-v30",
+    "west_african_archaeological_records",
+    "227f6f23c1a2c8cba61f11ef3428619debbd3aabd43d44010649f3cd6fcc2245",
+    "a0465740c70a412f7c790566ca022d90e28bc93d338e035789d11ef163db189b",
+)
+
+NICARAGUAN_LEON_HERITAGE = NamedPlaceCohort(
+    "nicaraguan-leon-heritage-v1",
+    "global-v30",
+    "nicaraguan_leon_heritage",
+    "931335830e0fdcac2eb3acaf08d13b7cc3b795ddb4776fdfc5529c6590fbe76d",
+    "bd140a7ffa6c8fd2d30ac3baa20bf9e36826057124572b462e436ae344300172",
+)
+
+GREENLAND_REGISTERED_HISTORIC_BUILDINGS = NamedPlaceCohort(
+    "greenland-registered-historic-buildings-v1",
+    "global-v30",
+    "greenland_registered_historic_buildings",
+    "b697d2939a72a3edb7c6f0e76f5975536a5c8f8b6bf2efab778809f61b40e7a4",
+    "c68b3b573127dbb2a4fead421ef5cd2e8a569df89d8e6fd9686c6a9f8ce4b2e1",
+)
+
+POLYNESIAN_CEREMONIAL_SITES = NamedPlaceCohort(
+    "polynesian-ceremonial-sites-v1",
+    "global-v30",
+    "polynesian_ceremonial_sites",
+    "2449741e5653e7c010c5eef66c613d8674baf8b17b34a0b98a923b36fc9b8691",
+    "b9340a1583278958d5c4f46ad265a9ea44636e9dd91e661dee6fa61c3cc1b1db",
+)
+
 POINT_COHORTS = (
     IRELAND, ANDALUCIA, TAIWAN_ICULTURE, MEXICO_SIC, FINLAND_VARK, WALES_CADW, THAILAND_FAD,
     AFRICA_VISIT, SCOTLAND_HES, CARIBBEAN_NRHP, PERU_PUBLIC, INDIA_ASI, INDIA_ASI_NEXT,
@@ -3646,6 +3806,26 @@ POINT_COHORTS = (
     ASIAN_TENTATIVE_HERITAGE_PLACES,
     AFRICAN_HISTORIC_BUILDINGS_AND_SITES,
     CARIBBEAN_AND_PACIFIC_HISTORIC_PLACES,
+    HEBEI_REGISTERED_HISTORIC_PLACES,
+    LUAN_HISTORIC_ARCHITECTURE_AND_MONUMENTS,
+    SHANGHAI_REGISTERED_HISTORIC_BUILDINGS,
+    ARCHAEOLOGICAL_RECORDS_GANSU_QINGHAI,
+    ARCHAEOLOGICAL_RECORDS_HENAN_SHANXI,
+    ARCHAEOLOGICAL_RECORDS_NORTH_NORTHEAST,
+    ARCHAEOLOGICAL_RECORDS_SHAANXI_XINJIANG_NINGXIA,
+    ARCHAEOLOGICAL_RECORDS_SOUTH_YANGTZE,
+    NORWEGIAN_STAVE_CHURCHES,
+    CENTRAL_EUROPEAN_RONDELS,
+    SLOVAK_CASTLES_AND_MANORS,
+    YEMENI_INCENSE_ROUTES_AND_HISTORIC_TOWNS,
+    BANGLADESH_DELTA_AND_MUGHAL_SITES,
+    CENTRAL_AFRICAN_EXCAVATION_RECORDS,
+    NORTH_AFRICA_ANCIENT_PLACES,
+    SOUTHERN_AFRICAN_SETTLEMENTS_AND_SHELTERS,
+    WEST_AFRICAN_ARCHAEOLOGICAL_RECORDS,
+    NICARAGUAN_LEON_HERITAGE,
+    GREENLAND_REGISTERED_HISTORIC_BUILDINGS,
+    POLYNESIAN_CEREMONIAL_SITES,
 )
 
 

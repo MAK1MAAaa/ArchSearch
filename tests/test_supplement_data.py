@@ -562,7 +562,7 @@ def test_real_api_preserves_source_country_labels_and_independent_supplement_cou
     response = bundled_client.get("/api/coverage")
     assert response.status_code == 200
     coverage = response.json()
-    assert coverage["corpus_version"] == "global-v29" and coverage["total"] == 9334
+    assert coverage["corpus_version"] == "global-v30" and coverage["total"] == 10492
     countries = {row["id"]: row for row in coverage["countries"]}
     assert len(countries) == 248
     labels = supplement.country_labels()
@@ -579,16 +579,16 @@ def test_real_api_preserves_source_country_labels_and_independent_supplement_cou
     assert len(previous["countries"]) == 159
     assert all(countries[row["id"]]["label"] == row["label"] for row in previous["countries"])
     assert {row["id"]: row["count"] for row in coverage["sources"]} == {
-        "pleiades": 500, "global": 100, "unesco": 934, "ats": 91, "supplement": 7709,
+        "pleiades": 500, "global": 100, "unesco": 934, "ats": 91, "supplement": 8867,
     }
-    assert coverage["locations"] == {"mapped": 8938, "polar": 3, "unknown": 393}
+    assert coverage["locations"] == {"mapped": 10096, "polar": 3, "unknown": 393}
     assert coverage["authority"]["covered"] == coverage["authority"]["eligible_total"] == 1033
     assert coverage["polar_authority"]["covered"] == 91
     spatial = coverage["spatial_locations"]
     assert spatial["ready"] and spatial["records"] == 1239 and spatial["points"] == 5851
-    assert spatial["display_points"] == 13341
+    assert spatial["display_points"] == 14499
     status = bundled_client.get("/api/status").json()
-    assert status["corpus"]["count"] == 9334 and status["corpus"]["version"] == "global-v29"
+    assert status["corpus"]["count"] == 10492 and status["corpus"]["version"] == "global-v30"
     assert status["semantic"]["ready"] is False and status["history"]["ready"] is False
 
 

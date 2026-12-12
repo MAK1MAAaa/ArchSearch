@@ -1,0 +1,2299 @@
+{
+  "base_count": 10441,
+  "base_ids_sha256": "73ad056bedd448dcc713bcddb26320c90e9c12d8cc9467e3a159e7d4bdf53976",
+  "base_sites_sha256": "9041a208dfd7ed62a659f435651f587225db45094044b774d28225a507caaca3",
+  "cohort_version": "greenland-registered-historic-buildings-v1",
+  "corpus_version": "global-v30",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-75 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -51.109666,
+          69.219811
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/194459575/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 9 页 Ilulissat 第 75 号用途和日期，匹配同城 B-75 要素 way 194459575 v8，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-75 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Greenland’s protected buildings inventory identifies Zion Church under building number B-75 on Oqaluffiup Aqqutaa in Ilulissat.",
+        "description_zh": "伊卢利萨特的锡安教堂列入格陵兰受保护建筑名录。名录按 B-75 编号单独登记教堂，另列附近的小堂。",
+        "details": "伊卢利萨特的锡安教堂列入格陵兰受保护建筑名录。名录按 B-75 编号单独登记教堂，另列附近的小堂。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:ilulissat-historic-b75",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-75 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Ilulissat inventory identifies B-75 as zion church.",
+            "id": "auth:gl-public:ilulissat-historic-b75:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 9, Ilulissat, B-75, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=9"
+          }
+        },
+        "id": "auth:gl-public:ilulissat-historic-b75",
+        "location_precision": null,
+        "names": [
+          "伊卢利萨特锡安教堂（B-75）",
+          "Ilulissat B-75",
+          "Ilulissat Zionskirken B-75"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -51.109666,
+          69.219811
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Ilulissat inventory identifies B-75 as zion church.",
+            "id": "auth:gl-public:ilulissat-historic-b75:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 9, Ilulissat, B-75, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=9"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 194459575 and its member nodes map the extent associated with B-75.",
+            "id": "auth:gl-public:ilulissat-historic-b75:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 194459575, revision 8, complete geometry snapshot. Original SHA-256 4933b6aa865cee0c715950418d79b1f62b218412226d1428c822900036fb75c5.",
+            "title": "OpenStreetMap · B-75 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/194459575/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-75.",
+            "id": "auth:gl-public:ilulissat-historic-b75:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 8, 2026-06-09. Original SHA-256 a9e8e226e1157a2636814b4eb9192873cfa0cd430c3350da9b259709189f3a17.",
+            "title": "OpenStreetMap · B-75 · way 194459575",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/194459575/8.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:ilulissat-historic-b75:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=9",
+        "title": "Zion Church (B-75), Ilulissat",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=9"
+        },
+        {
+          "filename": "osm-way-194459575.json",
+          "sha256": "4933b6aa865cee0c715950418d79b1f62b218412226d1428c822900036fb75c5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/194459575/full.json"
+        },
+        {
+          "filename": "osm-way-194459575-8.json",
+          "sha256": "a9e8e226e1157a2636814b4eb9192873cfa0cd430c3350da9b259709189f3a17",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/194459575/8.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-16 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -52.88941,
+          65.419576
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/512613766/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 8 页 Maniitsoq 第 16 号用途和日期，匹配同城 B-16 要素 way 512613766 v2，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-16 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The 1844 house on Illunnguit was once a residence for an assistant. The national register lists its subsequent museum use.",
+        "description_zh": "马尼措克的这栋历史住宅建于1844年。保护名录将它的原用途记为助理住所，后来用作博物馆。",
+        "details": "马尼措克的这栋历史住宅建于1844年。保护名录将它的原用途记为助理住所，后来用作博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:maniitsoq-historic-b16",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-16 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Maniitsoq inventory identifies B-16 as former assistant’s residence.",
+            "id": "auth:gl-public:maniitsoq-historic-b16:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 8, Maniitsoq, B-16, listed 19.08.1982. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8"
+          }
+        },
+        "id": "auth:gl-public:maniitsoq-historic-b16",
+        "location_precision": null,
+        "names": [
+          "马尼措克旧助理住宅（B-16）",
+          "Maniitsoq B-16",
+          "Maniitsoq Assistentbolig B-16"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -52.88941,
+          65.419576
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Maniitsoq inventory identifies B-16 as former assistant’s residence.",
+            "id": "auth:gl-public:maniitsoq-historic-b16:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 8, Maniitsoq, B-16, listed 19.08.1982. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 512613766 and its member nodes map the extent associated with B-16.",
+            "id": "auth:gl-public:maniitsoq-historic-b16:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 512613766, revision 2, complete geometry snapshot. Original SHA-256 4e408c6a8604ba57a602207d0d76a6eafa3d5fdb1d707781f2e1c50ac98bc91b.",
+            "title": "OpenStreetMap · B-16 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/512613766/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-16.",
+            "id": "auth:gl-public:maniitsoq-historic-b16:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2025-09-28. Original SHA-256 0c47246049f5ac5e32b4a8e4215788bef1dcdbeb4194ee5e6c52a15561103ed3.",
+            "title": "OpenStreetMap · B-16 · way 512613766",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/512613766/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:maniitsoq-historic-b16:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8",
+        "title": "Former Assistant’s Residence (B-16), Maniitsoq",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8"
+        },
+        {
+          "filename": "osm-way-512613766.json",
+          "sha256": "4e408c6a8604ba57a602207d0d76a6eafa3d5fdb1d707781f2e1c50ac98bc91b",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/512613766/full.json"
+        },
+        {
+          "filename": "osm-way-512613766-2.json",
+          "sha256": "0c47246049f5ac5e32b4a8e4215788bef1dcdbeb4194ee5e6c52a15561103ed3",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/512613766/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-25 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -52.889833,
+          65.419454
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/512613768/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 8 页 Maniitsoq 第 25 号用途和日期，匹配同城 B-25 要素 way 512613768 v2，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-25 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The inventory lists this building of 1850 on Illunnguit as a former shop later used as a public library.",
+        "description_zh": "马尼措克的这座建筑建于1850年。格陵兰保护名录记载它原是商店，后来用于公共图书馆。",
+        "details": "马尼措克的这座建筑建于1850年。格陵兰保护名录记载它原是商店，后来用于公共图书馆。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:maniitsoq-historic-b25",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-25 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Maniitsoq inventory identifies B-25 as former shop and library.",
+            "id": "auth:gl-public:maniitsoq-historic-b25:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 8, Maniitsoq, B-25, listed 19.08.1982. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8"
+          }
+        },
+        "id": "auth:gl-public:maniitsoq-historic-b25",
+        "location_precision": null,
+        "names": [
+          "马尼措克旧商店与图书馆（B-25）",
+          "Maniitsoq B-25",
+          "Maniitsoq Butik B-25"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -52.889833,
+          65.419454
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Maniitsoq inventory identifies B-25 as former shop and library.",
+            "id": "auth:gl-public:maniitsoq-historic-b25:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 8, Maniitsoq, B-25, listed 19.08.1982. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 512613768 and its member nodes map the extent associated with B-25.",
+            "id": "auth:gl-public:maniitsoq-historic-b25:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 512613768, revision 2, complete geometry snapshot. Original SHA-256 7c90d81e1d730fb277d3202726670783a888cb620ec5752183b82b3ff2e46b7a.",
+            "title": "OpenStreetMap · B-25 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/512613768/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-25.",
+            "id": "auth:gl-public:maniitsoq-historic-b25:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2025-09-28. Original SHA-256 8aa9ebeecab56a8e326ec4c8217244012c8c2a0762b0af267d5f6b1938273d5a.",
+            "title": "OpenStreetMap · B-25 · way 512613768",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/512613768/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:maniitsoq-historic-b25:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8",
+        "title": "Former Shop and Library (B-25), Maniitsoq",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8"
+        },
+        {
+          "filename": "osm-way-512613768.json",
+          "sha256": "7c90d81e1d730fb277d3202726670783a888cb620ec5752183b82b3ff2e46b7a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/512613768/full.json"
+        },
+        {
+          "filename": "osm-way-512613768-2.json",
+          "sha256": "8aa9ebeecab56a8e326ec4c8217244012c8c2a0762b0af267d5f6b1938273d5a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/512613768/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-28 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -52.889647,
+          65.41968
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/193194719/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 8 页 Maniitsoq 第 28 号用途和日期，匹配同城 B-28 要素 way 193194719 v2，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-28 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The former cooperage on Illunnguit is a registered historic building dating to 1906. Its subsequent use is recorded as a museum.",
+        "description_zh": "马尼措克的旧制桶工坊建于1906年，格陵兰保护名录记录了这座工坊后来作为博物馆的用途。",
+        "details": "马尼措克的旧制桶工坊建于1906年，格陵兰保护名录记录了这座工坊后来作为博物馆的用途。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:maniitsoq-historic-b28",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-28 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Maniitsoq inventory identifies B-28 as former cooper’s workshop.",
+            "id": "auth:gl-public:maniitsoq-historic-b28:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 8, Maniitsoq, B-28, listed 19.08.1983. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8"
+          }
+        },
+        "id": "auth:gl-public:maniitsoq-historic-b28",
+        "location_precision": null,
+        "names": [
+          "马尼措克旧制桶工坊（B-28）",
+          "Maniitsoq B-28",
+          "Maniitsoq Bødkerværksted B-28"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -52.889647,
+          65.41968
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Maniitsoq inventory identifies B-28 as former cooper’s workshop.",
+            "id": "auth:gl-public:maniitsoq-historic-b28:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 8, Maniitsoq, B-28, listed 19.08.1983. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 193194719 and its member nodes map the extent associated with B-28.",
+            "id": "auth:gl-public:maniitsoq-historic-b28:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 193194719, revision 2, complete geometry snapshot. Original SHA-256 33430ee4b27d105b5bbdc24d3fa33df39821b3e67850c0f043082337216c8f56.",
+            "title": "OpenStreetMap · B-28 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/193194719/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-28.",
+            "id": "auth:gl-public:maniitsoq-historic-b28:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2025-09-28. Original SHA-256 d542554761f785432e4839cf04669bd734687f205f71be8c72fde60bef11e837.",
+            "title": "OpenStreetMap · B-28 · way 193194719",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/193194719/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:maniitsoq-historic-b28:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8",
+        "title": "Former Cooper’s Workshop (B-28), Maniitsoq",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8"
+        },
+        {
+          "filename": "osm-way-193194719.json",
+          "sha256": "33430ee4b27d105b5bbdc24d3fa33df39821b3e67850c0f043082337216c8f56",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/193194719/full.json"
+        },
+        {
+          "filename": "osm-way-193194719-2.json",
+          "sha256": "d542554761f785432e4839cf04669bd734687f205f71be8c72fde60bef11e837",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/193194719/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-56 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -52.889955,
+          65.419576
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/193194734/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 8 页 Maniitsoq 第 56 号用途和日期，匹配同城 B-56 要素 way 193194734 v3，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-56 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The protected building of 1847 first served as a workshop and later as a bakery. The register documents its museum use.",
+        "description_zh": "马尼措克的这座建筑建于1847年，先后用作工坊和面包房，后来成为博物馆建筑。",
+        "details": "马尼措克的这座建筑建于1847年，先后用作工坊和面包房，后来成为博物馆建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:maniitsoq-historic-b56",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-56 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Maniitsoq inventory identifies B-56 as historic workshop and bakery.",
+            "id": "auth:gl-public:maniitsoq-historic-b56:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 8, Maniitsoq, B-56, listed 19.08.1982. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8"
+          }
+        },
+        "id": "auth:gl-public:maniitsoq-historic-b56",
+        "location_precision": null,
+        "names": [
+          "马尼措克旧工坊与面包房（B-56）",
+          "Maniitsoq B-56",
+          "Maniitsoq Værksted B-56"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -52.889955,
+          65.419576
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Maniitsoq inventory identifies B-56 as historic workshop and bakery.",
+            "id": "auth:gl-public:maniitsoq-historic-b56:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 8, Maniitsoq, B-56, listed 19.08.1982. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 193194734 and its member nodes map the extent associated with B-56.",
+            "id": "auth:gl-public:maniitsoq-historic-b56:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 193194734, revision 3, complete geometry snapshot. Original SHA-256 7f766fe0820ebfcc0022694ae159c725d320e87b63e559c3d4d725a1e6e738a0.",
+            "title": "OpenStreetMap · B-56 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/193194734/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-56.",
+            "id": "auth:gl-public:maniitsoq-historic-b56:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2025-09-28. Original SHA-256 f97ee4afa9a476c304b1b21d147f605d1bd9bb9318a0fb49689fe07b54f48367.",
+            "title": "OpenStreetMap · B-56 · way 193194734",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/193194734/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:maniitsoq-historic-b56:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8",
+        "title": "Historic Workshop and Bakery (B-56), Maniitsoq",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=8"
+        },
+        {
+          "filename": "osm-way-193194734.json",
+          "sha256": "7f766fe0820ebfcc0022694ae159c725d320e87b63e559c3d4d725a1e6e738a0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/193194734/full.json"
+        },
+        {
+          "filename": "osm-way-193194734-3.json",
+          "sha256": "f97ee4afa9a476c304b1b21d147f605d1bd9bb9318a0fb49689fe07b54f48367",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/193194734/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-100 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -46.041272,
+          60.719379
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/512048487/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 1 页 Qaqortoq 第 100 号用途和日期，匹配同城 B-100 要素 way 512048487 v3，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-100 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The protected buildings list names Pavia Høegh as the architect of Qaqortoq’s 1937 assembly hall.",
+        "description_zh": "这座卡科尔托克集会厅建于1937年，保护名录将建筑师记为帕维亚·赫格。",
+        "details": "这座卡科尔托克集会厅建于1937年，保护名录将建筑师记为帕维亚·赫格。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:qaqortoq-historic-b100",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-100 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-100 as historic assembly hall.",
+            "id": "auth:gl-public:qaqortoq-historic-b100:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-100, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          }
+        },
+        "id": "auth:gl-public:qaqortoq-historic-b100",
+        "location_precision": null,
+        "names": [
+          "卡科尔托克历史集会厅（B-100）",
+          "Qaqortoq B-100",
+          "Qaqortoq Forsamlingshus B-100"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -46.041272,
+          60.719379
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-100 as historic assembly hall.",
+            "id": "auth:gl-public:qaqortoq-historic-b100:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-100, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 512048487 and its member nodes map the extent associated with B-100.",
+            "id": "auth:gl-public:qaqortoq-historic-b100:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 512048487, revision 3, complete geometry snapshot. Original SHA-256 cf9318af3f610cc56cf969706cfb95e84d8b1abb568b093ba5005cdb650596a5.",
+            "title": "OpenStreetMap · B-100 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/512048487/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-100.",
+            "id": "auth:gl-public:qaqortoq-historic-b100:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2021-11-13. Original SHA-256 c441b8cf607305cddf95a6045682986ebbba83a2a2e2756afe0bdc4cd6af31e4.",
+            "title": "OpenStreetMap · B-100 · way 512048487",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/512048487/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:qaqortoq-historic-b100:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1",
+        "title": "Historic Assembly Hall (B-100), Qaqortoq",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+        },
+        {
+          "filename": "osm-way-512048487.json",
+          "sha256": "cf9318af3f610cc56cf969706cfb95e84d8b1abb568b093ba5005cdb650596a5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/512048487/full.json"
+        },
+        {
+          "filename": "osm-way-512048487-3.json",
+          "sha256": "c441b8cf607305cddf95a6045682986ebbba83a2a2e2756afe0bdc4cd6af31e4",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/512048487/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-103 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -46.04081,
+          60.718014
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/408280116/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 1 页 Qaqortoq 第 103 号用途和日期，匹配同城 B-103 要素 way 408280116 v3，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-103 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The historic clergyman’s residence on Præstebakken is listed separately from the church in Qaqortoq. The inventory dates it to 1872.",
+        "description_zh": "卡科尔托克的牧师住宅建于1872年，格陵兰保护名录将其与教堂分别登记。",
+        "details": "卡科尔托克的牧师住宅建于1872年，格陵兰保护名录将其与教堂分别登记。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:qaqortoq-historic-b103",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-103 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-103 as historic parsonage.",
+            "id": "auth:gl-public:qaqortoq-historic-b103:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-103, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          }
+        },
+        "id": "auth:gl-public:qaqortoq-historic-b103",
+        "location_precision": null,
+        "names": [
+          "卡科尔托克历史牧师住宅（B-103）",
+          "Qaqortoq B-103",
+          "Qaqortoq Præstebolig B-103"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -46.04081,
+          60.718014
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-103 as historic parsonage.",
+            "id": "auth:gl-public:qaqortoq-historic-b103:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-103, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 408280116 and its member nodes map the extent associated with B-103.",
+            "id": "auth:gl-public:qaqortoq-historic-b103:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 408280116, revision 3, complete geometry snapshot. Original SHA-256 d68bf786f296b0cdb81d44cf5461f724e0429413e0ca9fe02f4d3c69c7d63048.",
+            "title": "OpenStreetMap · B-103 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/408280116/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-103.",
+            "id": "auth:gl-public:qaqortoq-historic-b103:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2017-08-12. Original SHA-256 62252fb78508c9cc7a2391ec464ec8b5fe6ee5a5ddccd1a706137aa03e946796.",
+            "title": "OpenStreetMap · B-103 · way 408280116",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/408280116/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:qaqortoq-historic-b103:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1",
+        "title": "Historic Parsonage (B-103), Qaqortoq",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+        },
+        {
+          "filename": "osm-way-408280116.json",
+          "sha256": "d68bf786f296b0cdb81d44cf5461f724e0429413e0ca9fe02f4d3c69c7d63048",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/408280116/full.json"
+        },
+        {
+          "filename": "osm-way-408280116-3.json",
+          "sha256": "62252fb78508c9cc7a2391ec464ec8b5fe6ee5a5ddccd1a706137aa03e946796",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/408280116/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-18 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -46.042066,
+          60.717575
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/351129068/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 1 页 Qaqortoq 第 18 号用途和日期，匹配同城 B-18 要素 way 351129068 v2，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-18 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The protected buildings list identifies this 1883 residence on Vestervej as housing for the district doctor.",
+        "description_zh": "卡科尔托克的这座历史住宅位于韦斯特街。格陵兰保护名录记载其建于1883年，原为区医生住所。",
+        "details": "卡科尔托克的这座历史住宅位于韦斯特街。格陵兰保护名录记载其建于1883年，原为区医生住所。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:qaqortoq-historic-b18",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-18 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-18 as historic district doctor’s residence.",
+            "id": "auth:gl-public:qaqortoq-historic-b18:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-18, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          }
+        },
+        "id": "auth:gl-public:qaqortoq-historic-b18",
+        "location_precision": null,
+        "names": [
+          "卡科尔托克区医生旧宅（B-18）",
+          "Qaqortoq B-18",
+          "Qaqortoq Distrikts‐lægebolig B-18"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -46.042066,
+          60.717575
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-18 as historic district doctor’s residence.",
+            "id": "auth:gl-public:qaqortoq-historic-b18:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-18, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 351129068 and its member nodes map the extent associated with B-18.",
+            "id": "auth:gl-public:qaqortoq-historic-b18:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 351129068, revision 2, complete geometry snapshot. Original SHA-256 ca46d0d80adcd62f03987449225cad5bf8da9228f722640281d29dc83ca6a6b5.",
+            "title": "OpenStreetMap · B-18 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/351129068/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-18.",
+            "id": "auth:gl-public:qaqortoq-historic-b18:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2017-08-04. Original SHA-256 8bfc5ef35b4418be4a6a65d4e82730f61e3179da2e30cd6034f42161ea34fb36.",
+            "title": "OpenStreetMap · B-18 · way 351129068",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/351129068/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:qaqortoq-historic-b18:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1",
+        "title": "Historic District Doctor’s Residence (B-18), Qaqortoq",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+        },
+        {
+          "filename": "osm-way-351129068.json",
+          "sha256": "ca46d0d80adcd62f03987449225cad5bf8da9228f722640281d29dc83ca6a6b5",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/351129068/full.json"
+        },
+        {
+          "filename": "osm-way-351129068-2.json",
+          "sha256": "8bfc5ef35b4418be4a6a65d4e82730f61e3179da2e30cd6034f42161ea34fb36",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/351129068/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-26 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -46.040489,
+          60.719
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/515605210/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 1 页 Qaqortoq 第 26 号用途和日期，匹配同城 B-26 要素 way 515605210 v2，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-26 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This former bathhouse on Storesøvej dates to 1926. The national inventory records its subsequent use as a shop.",
+        "description_zh": "卡科尔托克旧浴场建于1926年。格陵兰保护名录记载，这座建筑后来用作商店。",
+        "details": "卡科尔托克旧浴场建于1926年。格陵兰保护名录记载，这座建筑后来用作商店。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:qaqortoq-historic-b26",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-26 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-26 as former bathhouse.",
+            "id": "auth:gl-public:qaqortoq-historic-b26:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-26, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          }
+        },
+        "id": "auth:gl-public:qaqortoq-historic-b26",
+        "location_precision": null,
+        "names": [
+          "卡科尔托克旧浴场（B-26）",
+          "Qaqortoq B-26",
+          "Qaqortoq Badeanstalten B-26"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -46.040489,
+          60.719
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-26 as former bathhouse.",
+            "id": "auth:gl-public:qaqortoq-historic-b26:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-26, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 515605210 and its member nodes map the extent associated with B-26.",
+            "id": "auth:gl-public:qaqortoq-historic-b26:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 515605210, revision 2, complete geometry snapshot. Original SHA-256 421700c225a26d9471cb9b3fd2e2c5f6abd6bc6f4918b44c1a9226b762a54907.",
+            "title": "OpenStreetMap · B-26 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/515605210/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-26.",
+            "id": "auth:gl-public:qaqortoq-historic-b26:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2018-05-14. Original SHA-256 8341bb2790aa5cea888a2f06a49f50cad88a79910689edd47baaed008a67e9c2.",
+            "title": "OpenStreetMap · B-26 · way 515605210",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/515605210/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:qaqortoq-historic-b26:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1",
+        "title": "Former Bathhouse (B-26), Qaqortoq",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+        },
+        {
+          "filename": "osm-way-515605210.json",
+          "sha256": "421700c225a26d9471cb9b3fd2e2c5f6abd6bc6f4918b44c1a9226b762a54907",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/515605210/full.json"
+        },
+        {
+          "filename": "osm-way-515605210-2.json",
+          "sha256": "8341bb2790aa5cea888a2f06a49f50cad88a79910689edd47baaed008a67e9c2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/515605210/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-27 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -46.038,
+          60.718112
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/394114619/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 1 页 Qaqortoq 第 27 号用途和日期，匹配同城 B-27 要素 way 394114619 v6，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-27 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The former council house on Torvet is a protected building dating to 1859. The register lists its later use as a museum.",
+        "description_zh": "卡科尔托克广场上的旧议事厅建于1859年。保护名录注明它后来用于博物馆，与总管旧宅分列。",
+        "details": "卡科尔托克广场上的旧议事厅建于1859年。保护名录注明它后来用于博物馆，与总管旧宅分列。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:qaqortoq-historic-b27",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-27 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-27 as former council house.",
+            "id": "auth:gl-public:qaqortoq-historic-b27:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-27, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          }
+        },
+        "id": "auth:gl-public:qaqortoq-historic-b27",
+        "location_precision": null,
+        "names": [
+          "卡科尔托克旧议事厅（B-27）",
+          "Qaqortoq B-27",
+          "Qaqortoq Forstanderskabshuset B-27"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -46.038,
+          60.718112
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-27 as former council house.",
+            "id": "auth:gl-public:qaqortoq-historic-b27:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-27, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 394114619 and its member nodes map the extent associated with B-27.",
+            "id": "auth:gl-public:qaqortoq-historic-b27:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 394114619, revision 6, complete geometry snapshot. Original SHA-256 5c320af34f9506d6e634f7c2cae3e3ead185d63b7b5cecd885a3485df7fdbf92.",
+            "title": "OpenStreetMap · B-27 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/394114619/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-27.",
+            "id": "auth:gl-public:qaqortoq-historic-b27:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 6, 2024-02-09. Original SHA-256 d07842b67e867b072de13110e1f40bd9f5b4632a543da83b5640572ba2269115.",
+            "title": "OpenStreetMap · B-27 · way 394114619",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/394114619/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:qaqortoq-historic-b27:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1",
+        "title": "Former Council House (B-27), Qaqortoq",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+        },
+        {
+          "filename": "osm-way-394114619.json",
+          "sha256": "5c320af34f9506d6e634f7c2cae3e3ead185d63b7b5cecd885a3485df7fdbf92",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/394114619/full.json"
+        },
+        {
+          "filename": "osm-way-394114619-6.json",
+          "sha256": "d07842b67e867b072de13110e1f40bd9f5b4632a543da83b5640572ba2269115",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/394114619/6.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-61 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -46.038078,
+          60.718774
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/299654509/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 1 页 Qaqortoq 第 61 号用途和日期，匹配同城 B-61 要素 way 299654509 v6，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-61 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The national inventory traces this museum building on Olesvej back to a smithy built in 1849.",
+        "description_zh": "这座卡科尔托克博物馆建筑的前身是1849年的铁匠铺，名录将其登记在奥勒街。",
+        "details": "这座卡科尔托克博物馆建筑的前身是1849年的铁匠铺，名录将其登记在奥勒街。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:qaqortoq-historic-b61",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-61 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-61 as former smithy.",
+            "id": "auth:gl-public:qaqortoq-historic-b61:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-61, listed 13.01.1983. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          }
+        },
+        "id": "auth:gl-public:qaqortoq-historic-b61",
+        "location_precision": null,
+        "names": [
+          "卡科尔托克旧铁匠铺（B-61）",
+          "Qaqortoq B-61",
+          "Qaqortoq Smedje B-61"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -46.038078,
+          60.718774
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-61 as former smithy.",
+            "id": "auth:gl-public:qaqortoq-historic-b61:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-61, listed 13.01.1983. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 299654509 and its member nodes map the extent associated with B-61.",
+            "id": "auth:gl-public:qaqortoq-historic-b61:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 299654509, revision 6, complete geometry snapshot. Original SHA-256 f6df71c3a839dc3b5156e4cae882079e57d6d1ea895fcf33a6dd9fc79f2171b2.",
+            "title": "OpenStreetMap · B-61 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/299654509/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-61.",
+            "id": "auth:gl-public:qaqortoq-historic-b61:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 6, 2024-02-09. Original SHA-256 d449f7053377276b49e9350b207602e545a5b3890787475f6dbbb34149b18753.",
+            "title": "OpenStreetMap · B-61 · way 299654509",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/299654509/6.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:qaqortoq-historic-b61:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1",
+        "title": "Former Smithy (B-61), Qaqortoq",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+        },
+        {
+          "filename": "osm-way-299654509.json",
+          "sha256": "f6df71c3a839dc3b5156e4cae882079e57d6d1ea895fcf33a6dd9fc79f2171b2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/299654509/full.json"
+        },
+        {
+          "filename": "osm-way-299654509-6.json",
+          "sha256": "d449f7053377276b49e9350b207602e545a5b3890787475f6dbbb34149b18753",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/299654509/6.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-97 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -46.042032,
+          60.718479
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/408280126/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 1 页 Qaqortoq 第 97 号用途和日期，匹配同城 B-97 要素 way 408280126 v3，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-97 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The register identifies this school building on Skolevej, built in 1909, as the Yellow School.",
+        "description_zh": "卡科尔托克学校街的儿童学校建于1909年，保护名录同时记录了“黄校舍”这一称呼。",
+        "details": "卡科尔托克学校街的儿童学校建于1909年，保护名录同时记录了“黄校舍”这一称呼。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:qaqortoq-historic-b97",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-97 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-97 as historic yellow school.",
+            "id": "auth:gl-public:qaqortoq-historic-b97:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-97, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          }
+        },
+        "id": "auth:gl-public:qaqortoq-historic-b97",
+        "location_precision": null,
+        "names": [
+          "卡科尔托克黄校舍（B-97）",
+          "Qaqortoq B-97",
+          "Qaqortoq Børneskole B-97"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -46.042032,
+          60.718479
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qaqortoq inventory identifies B-97 as historic yellow school.",
+            "id": "auth:gl-public:qaqortoq-historic-b97:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qaqortoq, B-97, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 408280126 and its member nodes map the extent associated with B-97.",
+            "id": "auth:gl-public:qaqortoq-historic-b97:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 408280126, revision 3, complete geometry snapshot. Original SHA-256 88d27f09c180aaf3f07b1449185eddd67fbc942ba60fe9afc91c8632a1763848.",
+            "title": "OpenStreetMap · B-97 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/408280126/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-97.",
+            "id": "auth:gl-public:qaqortoq-historic-b97:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2017-09-11. Original SHA-256 9f4e0960dbcf28daca3b138c73a9a6127ca8fb6b3e2caea88bf0fb6d853560a0.",
+            "title": "OpenStreetMap · B-97 · way 408280126",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/408280126/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:qaqortoq-historic-b97:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1",
+        "title": "Historic Yellow School (B-97), Qaqortoq",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+        },
+        {
+          "filename": "osm-way-408280126.json",
+          "sha256": "88d27f09c180aaf3f07b1449185eddd67fbc942ba60fe9afc91c8632a1763848",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/408280126/full.json"
+        },
+        {
+          "filename": "osm-way-408280126-3.json",
+          "sha256": "9f4e0960dbcf28daca3b138c73a9a6127ca8fb6b3e2caea88bf0fb6d853560a0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/408280126/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-313 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -45.518067,
+          61.152563
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/378875504/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 1 页 Qassiarsuk 第 313 号用途和日期，匹配同城 B-313 要素 way 378875504 v3，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-313 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This former sheep barn of 1925 was recorded as a storehouse in the protected buildings inventory.",
+        "description_zh": "卡西瓦尔苏克的这座羊舍建于1925年。保护名录把后来的用途记为仓储，与相邻的另一座羊舍分列。",
+        "details": "卡西瓦尔苏克的这座羊舍建于1925年。保护名录把后来的用途记为仓储，与相邻的另一座羊舍分列。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:qassiarsuk-historic-b313",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-313 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qassiarsuk inventory identifies B-313 as former sheep barn.",
+            "id": "auth:gl-public:qassiarsuk-historic-b313:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qassiarsuk, B-313, listed 12.05.2014. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          }
+        },
+        "id": "auth:gl-public:qassiarsuk-historic-b313",
+        "location_precision": null,
+        "names": [
+          "卡西瓦尔苏克旧羊舍（B-313）",
+          "Qassiarsuk B-313",
+          "Qassiarsuk Fårestald B-313"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -45.518067,
+          61.152563
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qassiarsuk inventory identifies B-313 as former sheep barn.",
+            "id": "auth:gl-public:qassiarsuk-historic-b313:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 1, Qassiarsuk, B-313, listed 12.05.2014. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 378875504 and its member nodes map the extent associated with B-313.",
+            "id": "auth:gl-public:qassiarsuk-historic-b313:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 378875504, revision 3, complete geometry snapshot. Original SHA-256 e3d4a289a8d67a5f60e821c401a43c4c7efb271ee31666b868e53f0166b9a227.",
+            "title": "OpenStreetMap · B-313 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/378875504/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-313.",
+            "id": "auth:gl-public:qassiarsuk-historic-b313:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2017-10-30. Original SHA-256 c6379e9a6a23146fc8b51824bbe19d796cbb0030d7f48df33ffb268a0b10bf69.",
+            "title": "OpenStreetMap · B-313 · way 378875504",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/378875504/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:qassiarsuk-historic-b313:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1",
+        "title": "Former Sheep Barn (B-313), Qassiarsuk",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=1"
+        },
+        {
+          "filename": "osm-way-378875504.json",
+          "sha256": "e3d4a289a8d67a5f60e821c401a43c4c7efb271ee31666b868e53f0166b9a227",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/378875504/full.json"
+        },
+        {
+          "filename": "osm-way-378875504-3.json",
+          "sha256": "c6379e9a6a23146fc8b51824bbe19d796cbb0030d7f48df33ffb268a0b10bf69",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/378875504/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-314 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -45.517225,
+          61.152676
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/378875503/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 2 页 Qassiarsuk 第 314 号用途和日期，匹配同城 B-314 要素 way 378875503 v3，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-314 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Built in 1936, this protected farm building is recorded as a sheep barn under number B-314.",
+        "description_zh": "格陵兰保护名录将这座1936年的农业建筑登记为羊舍，编号 B-314，与邻近的 B-313 旧羊舍分列。",
+        "details": "格陵兰保护名录将这座1936年的农业建筑登记为羊舍，编号 B-314，与邻近的 B-313 旧羊舍分列。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:qassiarsuk-historic-b314",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-314 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qassiarsuk inventory identifies B-314 as historic sheep barn.",
+            "id": "auth:gl-public:qassiarsuk-historic-b314:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 2, Qassiarsuk, B-314, listed 12.05.2014. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=2"
+          }
+        },
+        "id": "auth:gl-public:qassiarsuk-historic-b314",
+        "location_precision": null,
+        "names": [
+          "卡西瓦尔苏克历史羊舍（B-314）",
+          "Qassiarsuk B-314",
+          "Qassiarsuk Fårestald B-314"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -45.517225,
+          61.152676
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qassiarsuk inventory identifies B-314 as historic sheep barn.",
+            "id": "auth:gl-public:qassiarsuk-historic-b314:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 2, Qassiarsuk, B-314, listed 12.05.2014. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=2"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 378875503 and its member nodes map the extent associated with B-314.",
+            "id": "auth:gl-public:qassiarsuk-historic-b314:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 378875503, revision 3, complete geometry snapshot. Original SHA-256 7e2359cc45cb8392d762a31e7ce2719333df5d4cf07c042b46e914d19266597a.",
+            "title": "OpenStreetMap · B-314 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/378875503/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-314.",
+            "id": "auth:gl-public:qassiarsuk-historic-b314:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2017-10-30. Original SHA-256 17364a3a5534c38832fbe3fc2b8babc6750ace388c85ee5b59d999bb3b466bcb.",
+            "title": "OpenStreetMap · B-314 · way 378875503",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/378875503/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:qassiarsuk-historic-b314:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=2",
+        "title": "Historic Sheep Barn (B-314), Qassiarsuk",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=2"
+        },
+        {
+          "filename": "osm-way-378875503.json",
+          "sha256": "7e2359cc45cb8392d762a31e7ce2719333df5d4cf07c042b46e914d19266597a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/378875503/full.json"
+        },
+        {
+          "filename": "osm-way-378875503-3.json",
+          "sha256": "17364a3a5534c38832fbe3fc2b8babc6750ace388c85ee5b59d999bb3b466bcb",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/378875503/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-316 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -45.51653,
+          61.153923
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/182214580/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 2 页 Qassiarsuk 第 316 号用途和日期，匹配同城 B-316 要素 way 182214580 v3，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-316 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The inventory identifies the 1933 Otto Frederiksen House as a former dwelling and meeting place later used as a museum.",
+        "description_zh": "卡西瓦尔苏克的奥托·弗雷德里克森旧居建于1933年，曾用作住宅和集会场所，后来改作博物馆。",
+        "details": "卡西瓦尔苏克的奥托·弗雷德里克森旧居建于1933年，曾用作住宅和集会场所，后来改作博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:qassiarsuk-historic-b316",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-316 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qassiarsuk inventory identifies B-316 as otto frederiksen house.",
+            "id": "auth:gl-public:qassiarsuk-historic-b316:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 2, Qassiarsuk, B-316, listed 12.05.2014. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=2"
+          }
+        },
+        "id": "auth:gl-public:qassiarsuk-historic-b316",
+        "location_precision": null,
+        "names": [
+          "卡西瓦尔苏克奥托·弗雷德里克森故居（B-316）",
+          "Qassiarsuk B-316",
+          "Qassiarsuk Otto Frederiksens hus B-316"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -45.51653,
+          61.153923
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Qassiarsuk inventory identifies B-316 as otto frederiksen house.",
+            "id": "auth:gl-public:qassiarsuk-historic-b316:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 2, Qassiarsuk, B-316, listed 12.05.2014. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=2"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 182214580 and its member nodes map the extent associated with B-316.",
+            "id": "auth:gl-public:qassiarsuk-historic-b316:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 182214580, revision 3, complete geometry snapshot. Original SHA-256 29740641d4e1d5beadb402d0ef231c0d69021125b7d88f3c8612938a41889fc6.",
+            "title": "OpenStreetMap · B-316 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/182214580/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-316.",
+            "id": "auth:gl-public:qassiarsuk-historic-b316:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 3, 2017-10-30. Original SHA-256 f0f8d3f25ba94b5b293a2800efaaa69974e725a64611d8407ff8676c44c1a24e.",
+            "title": "OpenStreetMap · B-316 · way 182214580",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/182214580/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:qassiarsuk-historic-b316:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=2",
+        "title": "Otto Frederiksen House (B-316), Qassiarsuk",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=2"
+        },
+        {
+          "filename": "osm-way-182214580.json",
+          "sha256": "29740641d4e1d5beadb402d0ef231c0d69021125b7d88f3c8612938a41889fc6",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/182214580/full.json"
+        },
+        {
+          "filename": "osm-way-182214580-3.json",
+          "sha256": "f0f8d3f25ba94b5b293a2800efaaa69974e725a64611d8407ff8676c44c1a24e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/182214580/3.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "以名录中的城镇与建筑编号 B-41 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+        "point": [
+          -37.630933,
+          65.614022
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1216448359/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对格陵兰登记名录 PDF 第 7 页 Tasiilaq 第 41 号用途和日期，匹配同城 B-41 要素 way 1216448359 v2，复核完整节点与闭合面内代表点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage source reviewer",
+        "status": "approved"
+      },
+      "scope_note": "以名录中的城镇与建筑编号 B-41 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Grønlands Nationalmuseum og Arkiv",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The protected buildings inventory describes Tasiilaq’s 1908 church as a building subsequently used for museum collections.",
+        "description_zh": "塔西拉克的这座教堂建于1908年。格陵兰保护名录记录了它后来改作博物馆的用途。",
+        "details": "塔西拉克的这座教堂建于1908年。格陵兰保护名录记录了它后来改作博物馆的用途。",
+        "geography": {
+          "authority_id": "supplement:auth:gl-public:tasiilaq-historic-b41",
+          "countries": [
+            "GL"
+          ],
+          "note": "以名录中的城镇与建筑编号 B-41 对照地图标识，代表点取自该栋建筑的轮廓内部。同城其他独立编号另计。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Tasiilaq inventory identifies B-41 as former church and museum.",
+            "id": "auth:gl-public:tasiilaq-historic-b41:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 7, Tasiilaq, B-41, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=7"
+          }
+        },
+        "id": "auth:gl-public:tasiilaq-historic-b41",
+        "location_precision": null,
+        "names": [
+          "塔西拉克旧教堂与博物馆（B-41）",
+          "Tasiilaq B-41",
+          "Tasiilaq Kirke B-41"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -37.630933,
+          65.614022
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Tasiilaq inventory identifies B-41 as former church and museum.",
+            "id": "auth:gl-public:tasiilaq-historic-b41:source-1",
+            "license": null,
+            "publisher": "Grønlands Nationalmuseum og Arkiv",
+            "revision": "National list 2024, p. 7, Tasiilaq, B-41, listed 02.11.1998. Original SHA-256 9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb.",
+            "title": "Fredede bygninger og anden kulturarvsbeskyttelse",
+            "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=7"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Way 1216448359 and its member nodes map the extent associated with B-41.",
+            "id": "auth:gl-public:tasiilaq-historic-b41:source-2",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Way 1216448359, revision 2, complete geometry snapshot. Original SHA-256 eaea629b6259cf8fe0cbd8db6f50d052e7c2e64d0b728e6c362a6299cc1d035f.",
+            "title": "OpenStreetMap · B-41 · building or site outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1216448359/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Mapped way identified by B-41.",
+            "id": "auth:gl-public:tasiilaq-historic-b41:source-3",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Object version 2, 2025-06-23. Original SHA-256 ab470a4acce68be2ddfa6f6cd0bb11d2c363e057a8dcbf2f894f4afae40cc0a2.",
+            "title": "OpenStreetMap · B-41 · way 1216448359",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1216448359/2.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The license page specifies attribution and reuse of OpenStreetMap data.",
+            "id": "auth:gl-public:tasiilaq-historic-b41:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "Public license terms. Original SHA-256 a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5.",
+            "title": "OpenStreetMap · Copyright and license",
+            "uri": "https://www.openstreetmap.org/copyright"
+          }
+        ],
+        "source_uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=7",
+        "title": "Former Church and Museum (B-41), Tasiilaq",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gl-2024.pdf",
+          "sha256": "9eb72acf0c1a7fe959e103f3a2d7771af15f795a50b50b9d154454a31eb930fb",
+          "uri": "https://da.nka.gl/fileadmin/user_upload/documents/NATIONAL_LISTE_Fredede_bygninger_2024.pdf#page=7"
+        },
+        {
+          "filename": "osm-way-1216448359.json",
+          "sha256": "eaea629b6259cf8fe0cbd8db6f50d052e7c2e64d0b728e6c362a6299cc1d035f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1216448359/full.json"
+        },
+        {
+          "filename": "osm-way-1216448359-2.json",
+          "sha256": "ab470a4acce68be2ddfa6f6cd0bb11d2c363e057a8dcbf2f894f4afae40cc0a2",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1216448359/2.json"
+        },
+        {
+          "filename": "osm-licence.html",
+          "sha256": "a6f4fa628770de794ea43a79c3e57a3aa44ad339cd4b86b2b3d7ce0fd9489ea5",
+          "uri": "https://www.openstreetmap.org/copyright"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "格陵兰五地登记历史建筑"
+}

@@ -56,7 +56,7 @@ def test_norfolk_is_additional_source_membership_and_area_is_not_a_point(
 ) -> None:
     with TestClient(create_app(home=tmp_path, sites=shipped_corpus)) as client:
         coverage = client.get("/api/coverage").json()
-        assert coverage["total"] == 9334 and coverage["corpus_version"] == "global-v29"
+        assert coverage["total"] == 10492 and coverage["corpus_version"] == "global-v30"
         assert len(coverage["countries"]) == 248 and len(coverage["regions"]) == 7
         countries = {row["id"]: row["count"] for row in coverage["countries"]}
         assert countries["AU"] == 113 and countries["NF"] == 16
@@ -112,7 +112,7 @@ def test_multistate_original_features_and_all_source_rings_survive_the_api(
     with TestClient(create_app(home=tmp_path, sites=shipped_corpus, areas=index)) as client:
         for identifier in ["auth:au-nhl:106061", "auth:au-nhl:105919"]:
             body = client.get("/api/sites/" + identifier + "/areas").json()
-            expected = index.response(identifier, "global-v29").model_dump(mode="json")
+            expected = index.response(identifier, "global-v30").model_dump(mode="json")
             assert body == expected
             assert [row["provider_object_id"] for row in body["features"]] == (
                 records[identifier].registered_range.feature_ids
