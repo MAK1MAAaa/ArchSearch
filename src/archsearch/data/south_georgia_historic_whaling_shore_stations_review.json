@@ -1,0 +1,641 @@
+{
+  "base_count": 8343,
+  "base_ids_sha256": "7f9e5bfb16d6b81889fc89b2cadf8cf50c26e157b577e509116d91f9c3af76e1",
+  "base_sites_sha256": "626ca5ac5cea1143e9afcfcec7f9cf024859bec67c54dac2f2265332e983cc1b",
+  "cohort_version": "south-georgia-historic-whaling-shore-stations-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Government heritage GIS representative point for the former industrial shore station as a whole.",
+        "point": [
+          -36.7096,
+          -54.1794
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sggis.gov.gs/data/heritage/csv/Whaling_station_locations.csv",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The government station account records shipboard processing before the permanent 1910 shore station. The Husvik gazetteer separately identifies the cemetery (physical PDF page 5, item 78). CSV row 3 and the named KML fields match, within 3.3 metres of the separately encoded point; the existing cemetery marker is 795 metres away. Confirmed hashes of the published source files, required South Georgia GIS, accessed 2026 credit under CC BY 4.0, and no duplicate across existing corpus records and plotted components. The sources publish the historical locations, and the government visitor guide, physical page 20, explicitly restricts public access to these stations.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "Government heritage GIS representative point for the former industrial shore station as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of South Georgia & the South Sandwich Islands",
+          "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)"
+        ],
+        "description": "The Husvik shore station opened in 1910 following use of the harbour by floating factories. The documented industrial ruins and the Husvik cemetery are separate places.",
+        "description_zh": "胡斯维克港曾停泊用于加工鲸脂的船只，1910年建成岸上捕鲸站。官方名录中的加工站遗迹与胡斯维克墓地分别记录。",
+        "details": "胡斯维克港曾停泊用于加工鲸脂的船只，1910年建成岸上捕鲸站。官方名录中的加工站遗迹与胡斯维克墓地分别记录。",
+        "geography": {
+          "authority_id": "supplement:auth:gs-public:husvik-historic-whaling-station",
+          "countries": [
+            "GS"
+          ],
+          "note": "Government heritage GIS representative point for the former industrial shore station as a whole.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The government inventory separately documents the industrial structures and associated wharves of the Husvik station.",
+            "id": "auth:gs-public:husvik-historic-whaling-station:source-1",
+            "license": null,
+            "publisher": "Government of South Georgia & the South Sandwich Islands",
+            "revision": "Published government inventory of historic whaling stations, named entry. Original SHA-256 6bf91b17d682f61e4feec2cc898b1aae2c85a14371ee8c7f227a70f67a64a318.",
+            "title": "Historical government overview of Husvik whaling station",
+            "uri": "https://gov.gs/whaling-stations/"
+          }
+        },
+        "id": "auth:gs-public:husvik-historic-whaling-station",
+        "location_precision": null,
+        "names": [
+          "Husvik Whaling Station",
+          "胡斯维克历史捕鲸站"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -36.7096,
+          -54.1794
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The government inventory separately documents the industrial structures and associated wharves of the Husvik station.",
+            "id": "auth:gs-public:husvik-historic-whaling-station:source-1",
+            "license": null,
+            "publisher": "Government of South Georgia & the South Sandwich Islands",
+            "revision": "Published government inventory of historic whaling stations, named entry. Original SHA-256 6bf91b17d682f61e4feec2cc898b1aae2c85a14371ee8c7f227a70f67a64a318.",
+            "title": "Historical government overview of Husvik whaling station",
+            "uri": "https://gov.gs/whaling-stations/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "British architectural conservation survey recording the structures of the named Husvik shore station.",
+            "id": "auth:gs-public:husvik-historic-whaling-station:source-2",
+            "license": null,
+            "publisher": "Government of South Georgia & the South Sandwich Islands",
+            "revision": "Disused Whaling Stations conservation gazetteer, July 2011. Original SHA-256 eca2d2ad0e01e421aac77004ee1f6071d4da75cab758e8168a14949f6028c7dd.",
+            "title": "Conservation gazetteer for Husvik",
+            "uri": "https://gov.gs/wp-content/uploads/2023/06/Husvik-Gazetteer-July-2011.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official geographic dataset assigns an individual station representative position.",
+            "id": "auth:gs-public:husvik-historic-whaling-station:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)",
+            "revision": "Published named location row 3 (Husvik), WGS84 longitude/latitude fields. Original SHA-256 e6a12b2df523009e0cd2a6ff64164245d33e1e16bd49b9c49f206e0cd150b66d.",
+            "title": "Whaling station locations, source ID 3",
+            "uri": "https://sggis.gov.gs/data/heritage/csv/Whaling_station_locations.csv"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The published KML independently exposes the same named GIS placemark and longitude/latitude values.",
+            "id": "auth:gs-public:husvik-historic-whaling-station:source-4",
+            "license": "CC BY 4.0",
+            "publisher": "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)",
+            "revision": "Official shapefile-derived KML, longitude and latitude read separately from placement geometry. Original SHA-256 d8470d9afee61f29d838c459556d76c70770489d5529057c7aedcebb87b946f3.",
+            "title": "Whaling station locations, official KML",
+            "uri": "https://sggis.gov.gs/data/heritage/kml/Whaling_station_locations.kml"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Heritage files are available under CC BY 4.0 with an accessed-year citation.",
+            "id": "auth:gs-public:husvik-historic-whaling-station:source-5",
+            "license": "CC BY 4.0",
+            "publisher": "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)",
+            "revision": "Official spatial dataset open licensing and acknowledgement. Original SHA-256 6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb.",
+            "title": "South Georgia GIS open data licensing",
+            "uri": "https://sggis.gov.gs/data/README.html"
+          }
+        ],
+        "source_uri": "https://gov.gs/whaling-stations/",
+        "title": "Husvik Historic Whaling Station",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gs-authority-whaling-stations.html",
+          "sha256": "6bf91b17d682f61e4feec2cc898b1aae2c85a14371ee8c7f227a70f67a64a318",
+          "uri": "https://gov.gs/whaling-stations/"
+        },
+        {
+          "filename": "gs-heritage-husvik-gazetteer.pdf",
+          "sha256": "eca2d2ad0e01e421aac77004ee1f6071d4da75cab758e8168a14949f6028c7dd",
+          "uri": "https://gov.gs/wp-content/uploads/2023/06/Husvik-Gazetteer-July-2011.pdf"
+        },
+        {
+          "filename": "gs-whaling-station-location-csv.csv",
+          "sha256": "e6a12b2df523009e0cd2a6ff64164245d33e1e16bd49b9c49f206e0cd150b66d",
+          "uri": "https://sggis.gov.gs/data/heritage/csv/Whaling_station_locations.csv"
+        },
+        {
+          "filename": "gs-whaling-station-location-kml.kml",
+          "sha256": "d8470d9afee61f29d838c459556d76c70770489d5529057c7aedcebb87b946f3",
+          "uri": "https://sggis.gov.gs/data/heritage/kml/Whaling_station_locations.kml"
+        },
+        {
+          "filename": "gs-public-licensed-data-readme.html",
+          "sha256": "6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb",
+          "uri": "https://sggis.gov.gs/data/README.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Government heritage GIS representative point for the former industrial shore station as a whole.",
+        "point": [
+          -36.6874,
+          -54.141
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sggis.gov.gs/data/heritage/csv/Whaling_station_locations.csv",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The government inventory and 2011 Leith Harbour gazetteer document the wharves, industrial buildings and factory of the independent station in Stromness Harbour. CSV row 1 and matching named KML extended-data fields reproduce the candidate; raw KML geometry differs by 4.8 metres. Confirmed hashes of the published source files, required South Georgia GIS, accessed 2026 credit under CC BY 4.0, and no duplicate across existing corpus records and plotted components. The sources publish the historical locations, and the government visitor guide, physical page 20, explicitly restricts public access to these stations.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "Government heritage GIS representative point for the former industrial shore station as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of South Georgia & the South Sandwich Islands",
+          "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)"
+        ],
+        "description": "Leith Harbour was an industrial shore station in Stromness Harbour. The heritage survey documents the remains of its factory, wharves and buildings.",
+        "description_zh": "利斯港曾是斯特罗姆内斯港的一处岸上捕鲸加工站。政府遗产调查记录了厂房、码头和相关建筑遗存。",
+        "details": "利斯港曾是斯特罗姆内斯港的一处岸上捕鲸加工站。政府遗产调查记录了厂房、码头和相关建筑遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:gs-public:leith-harbour-historic-shore-station",
+          "countries": [
+            "GS"
+          ],
+          "note": "Government heritage GIS representative point for the former industrial shore station as a whole.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The 2011 conservation survey identifies the separate station at Leith Harbour and inventories its buildings.",
+            "id": "auth:gs-public:leith-harbour-historic-shore-station:source-1",
+            "license": null,
+            "publisher": "Government of South Georgia & the South Sandwich Islands",
+            "revision": "Published government inventory of historic whaling stations, named entry. Original SHA-256 6bf91b17d682f61e4feec2cc898b1aae2c85a14371ee8c7f227a70f67a64a318.",
+            "title": "Historical government overview of Leith Harbour whaling station",
+            "uri": "https://gov.gs/whaling-stations/"
+          }
+        },
+        "id": "auth:gs-public:leith-harbour-historic-shore-station",
+        "location_precision": null,
+        "names": [
+          "Leith Whaling Station",
+          "Leith Harbour former whaling station",
+          "利斯港历史捕鲸站"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -36.6874,
+          -54.141
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The 2011 conservation survey identifies the separate station at Leith Harbour and inventories its buildings.",
+            "id": "auth:gs-public:leith-harbour-historic-shore-station:source-1",
+            "license": null,
+            "publisher": "Government of South Georgia & the South Sandwich Islands",
+            "revision": "Published government inventory of historic whaling stations, named entry. Original SHA-256 6bf91b17d682f61e4feec2cc898b1aae2c85a14371ee8c7f227a70f67a64a318.",
+            "title": "Historical government overview of Leith Harbour whaling station",
+            "uri": "https://gov.gs/whaling-stations/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "British architectural conservation survey recording the structures of the named Leith Harbour shore station.",
+            "id": "auth:gs-public:leith-harbour-historic-shore-station:source-2",
+            "license": null,
+            "publisher": "Government of South Georgia & the South Sandwich Islands",
+            "revision": "Disused Whaling Stations conservation gazetteer, July 2011. Original SHA-256 66f1851bf2c01526ef884ba52b8a5ec64e6cb939c9dbb497b7b79593d5d01293.",
+            "title": "Conservation gazetteer for Leith Harbour",
+            "uri": "https://gov.gs/wp-content/uploads/2023/06/Leith-Gazetteer-July-2011.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official geographic dataset assigns an individual station representative position.",
+            "id": "auth:gs-public:leith-harbour-historic-shore-station:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)",
+            "revision": "Published named location row 1 (Leith Harbour), WGS84 longitude/latitude fields. Original SHA-256 e6a12b2df523009e0cd2a6ff64164245d33e1e16bd49b9c49f206e0cd150b66d.",
+            "title": "Whaling station locations, source ID 1",
+            "uri": "https://sggis.gov.gs/data/heritage/csv/Whaling_station_locations.csv"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The published KML independently exposes the same named GIS placemark and longitude/latitude values.",
+            "id": "auth:gs-public:leith-harbour-historic-shore-station:source-4",
+            "license": "CC BY 4.0",
+            "publisher": "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)",
+            "revision": "Official shapefile-derived KML, longitude and latitude read separately from placement geometry. Original SHA-256 d8470d9afee61f29d838c459556d76c70770489d5529057c7aedcebb87b946f3.",
+            "title": "Whaling station locations, official KML",
+            "uri": "https://sggis.gov.gs/data/heritage/kml/Whaling_station_locations.kml"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Heritage files are available under CC BY 4.0 with an accessed-year citation.",
+            "id": "auth:gs-public:leith-harbour-historic-shore-station:source-5",
+            "license": "CC BY 4.0",
+            "publisher": "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)",
+            "revision": "Official spatial dataset open licensing and acknowledgement. Original SHA-256 6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb.",
+            "title": "South Georgia GIS open data licensing",
+            "uri": "https://sggis.gov.gs/data/README.html"
+          }
+        ],
+        "source_uri": "https://gov.gs/whaling-stations/",
+        "title": "Leith Harbour Historic Whaling Station",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gs-authority-whaling-stations.html",
+          "sha256": "6bf91b17d682f61e4feec2cc898b1aae2c85a14371ee8c7f227a70f67a64a318",
+          "uri": "https://gov.gs/whaling-stations/"
+        },
+        {
+          "filename": "gs-heritage-leith-gazetteer.pdf",
+          "sha256": "66f1851bf2c01526ef884ba52b8a5ec64e6cb939c9dbb497b7b79593d5d01293",
+          "uri": "https://gov.gs/wp-content/uploads/2023/06/Leith-Gazetteer-July-2011.pdf"
+        },
+        {
+          "filename": "gs-whaling-station-location-csv.csv",
+          "sha256": "e6a12b2df523009e0cd2a6ff64164245d33e1e16bd49b9c49f206e0cd150b66d",
+          "uri": "https://sggis.gov.gs/data/heritage/csv/Whaling_station_locations.csv"
+        },
+        {
+          "filename": "gs-whaling-station-location-kml.kml",
+          "sha256": "d8470d9afee61f29d838c459556d76c70770489d5529057c7aedcebb87b946f3",
+          "uri": "https://sggis.gov.gs/data/heritage/kml/Whaling_station_locations.kml"
+        },
+        {
+          "filename": "gs-public-licensed-data-readme.html",
+          "sha256": "6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb",
+          "uri": "https://sggis.gov.gs/data/README.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Government heritage GIS representative point for the former industrial shore station as a whole.",
+        "point": [
+          -37.1554,
+          -54.0607
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sggis.gov.gs/data/heritage/csv/Whaling_station_locations.csv",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The government station list and the independently commissioned Prince Olav Harbour gazetteer, despite the Olaf spelling in the PDF filename, document a separate shore station and industrial remains. CSV row 7 and named KML fields match the candidate, within 4.1 metres of the separately encoded point. Confirmed hashes of the published source files, required South Georgia GIS, accessed 2026 credit under CC BY 4.0, and no duplicate across existing corpus records and plotted components. The sources publish the historical locations, and the government visitor guide, physical page 20, explicitly restricts public access to these stations.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "Government heritage GIS representative point for the former industrial shore station as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of South Georgia & the South Sandwich Islands",
+          "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)"
+        ],
+        "description": "The former shore station at Prince Olav Harbour preserves industrial remains. A historical site survey distinguishes this station from the other whaling centres on South Georgia.",
+        "description_zh": "奥拉夫王子港的岸上捕鲸站留有历史工业遗迹。政府历史调查将这里和南乔治亚其他几个站点分别登记。",
+        "details": "奥拉夫王子港的岸上捕鲸站留有历史工业遗迹。政府历史调查将这里和南乔治亚其他几个站点分别登记。",
+        "geography": {
+          "authority_id": "supplement:auth:gs-public:prince-olav-harbour-historic-shore-station",
+          "countries": [
+            "GS"
+          ],
+          "note": "Government heritage GIS representative point for the former industrial shore station as a whole.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The survey identifies the historic shore station and surviving named structures at Prince Olav Harbour.",
+            "id": "auth:gs-public:prince-olav-harbour-historic-shore-station:source-1",
+            "license": null,
+            "publisher": "Government of South Georgia & the South Sandwich Islands",
+            "revision": "Published government inventory of historic whaling stations, named entry. Original SHA-256 6bf91b17d682f61e4feec2cc898b1aae2c85a14371ee8c7f227a70f67a64a318.",
+            "title": "Historical government overview of Prince Olav Harbour whaling station",
+            "uri": "https://gov.gs/whaling-stations/"
+          }
+        },
+        "id": "auth:gs-public:prince-olav-harbour-historic-shore-station",
+        "location_precision": null,
+        "names": [
+          "Prince Olav Whaling Station",
+          "Prince Olaf Harbour Station",
+          "奥拉夫王子港历史捕鲸站"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -37.1554,
+          -54.0607
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The survey identifies the historic shore station and surviving named structures at Prince Olav Harbour.",
+            "id": "auth:gs-public:prince-olav-harbour-historic-shore-station:source-1",
+            "license": null,
+            "publisher": "Government of South Georgia & the South Sandwich Islands",
+            "revision": "Published government inventory of historic whaling stations, named entry. Original SHA-256 6bf91b17d682f61e4feec2cc898b1aae2c85a14371ee8c7f227a70f67a64a318.",
+            "title": "Historical government overview of Prince Olav Harbour whaling station",
+            "uri": "https://gov.gs/whaling-stations/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "British architectural conservation survey recording the structures of the named Prince Olav Harbour shore station.",
+            "id": "auth:gs-public:prince-olav-harbour-historic-shore-station:source-2",
+            "license": null,
+            "publisher": "Government of South Georgia & the South Sandwich Islands",
+            "revision": "Disused Whaling Stations conservation gazetteer, July 2011. Original SHA-256 fb792bcd81f1689c3a0b31d2c9b8b2ae96187125583c652df06eebb0979e1695.",
+            "title": "Conservation gazetteer for Prince Olav Harbour",
+            "uri": "https://gov.gs/wp-content/uploads/2023/06/Prince-Olaf-Gazetteer-July-2011.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official geographic dataset assigns an individual station representative position.",
+            "id": "auth:gs-public:prince-olav-harbour-historic-shore-station:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)",
+            "revision": "Published named location row 7 (Prince Olav Harbour), WGS84 longitude/latitude fields. Original SHA-256 e6a12b2df523009e0cd2a6ff64164245d33e1e16bd49b9c49f206e0cd150b66d.",
+            "title": "Whaling station locations, source ID 7",
+            "uri": "https://sggis.gov.gs/data/heritage/csv/Whaling_station_locations.csv"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The published KML independently exposes the same named GIS placemark and longitude/latitude values.",
+            "id": "auth:gs-public:prince-olav-harbour-historic-shore-station:source-4",
+            "license": "CC BY 4.0",
+            "publisher": "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)",
+            "revision": "Official shapefile-derived KML, longitude and latitude read separately from placement geometry. Original SHA-256 d8470d9afee61f29d838c459556d76c70770489d5529057c7aedcebb87b946f3.",
+            "title": "Whaling station locations, official KML",
+            "uri": "https://sggis.gov.gs/data/heritage/kml/Whaling_station_locations.kml"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Heritage files are available under CC BY 4.0 with an accessed-year citation.",
+            "id": "auth:gs-public:prince-olav-harbour-historic-shore-station:source-5",
+            "license": "CC BY 4.0",
+            "publisher": "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)",
+            "revision": "Official spatial dataset open licensing and acknowledgement. Original SHA-256 6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb.",
+            "title": "South Georgia GIS open data licensing",
+            "uri": "https://sggis.gov.gs/data/README.html"
+          }
+        ],
+        "source_uri": "https://gov.gs/whaling-stations/",
+        "title": "Prince Olav Harbour Historic Whaling Station",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gs-authority-whaling-stations.html",
+          "sha256": "6bf91b17d682f61e4feec2cc898b1aae2c85a14371ee8c7f227a70f67a64a318",
+          "uri": "https://gov.gs/whaling-stations/"
+        },
+        {
+          "filename": "gs-heritage-prince-olaf-gazetteer.pdf",
+          "sha256": "fb792bcd81f1689c3a0b31d2c9b8b2ae96187125583c652df06eebb0979e1695",
+          "uri": "https://gov.gs/wp-content/uploads/2023/06/Prince-Olaf-Gazetteer-July-2011.pdf"
+        },
+        {
+          "filename": "gs-whaling-station-location-csv.csv",
+          "sha256": "e6a12b2df523009e0cd2a6ff64164245d33e1e16bd49b9c49f206e0cd150b66d",
+          "uri": "https://sggis.gov.gs/data/heritage/csv/Whaling_station_locations.csv"
+        },
+        {
+          "filename": "gs-whaling-station-location-kml.kml",
+          "sha256": "d8470d9afee61f29d838c459556d76c70770489d5529057c7aedcebb87b946f3",
+          "uri": "https://sggis.gov.gs/data/heritage/kml/Whaling_station_locations.kml"
+        },
+        {
+          "filename": "gs-public-licensed-data-readme.html",
+          "sha256": "6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb",
+          "uri": "https://sggis.gov.gs/data/README.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Government heritage GIS representative point for the former industrial shore station as a whole.",
+        "point": [
+          -36.7115,
+          -54.1593
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://sggis.gov.gs/data/heritage/csv/Whaling_station_locations.csv",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The separate Stromness Harbour gazetteer identifies the station’s subsequent use as a ship-repair base (physical PDF page 7). CSV row 2 and the named KML extended-data fields match, within 5.4 metres of KML placement geometry. The transfer of several buildings from Ocean Harbour does not conflate the two stations. Confirmed hashes of the published source files, required South Georgia GIS, accessed 2026 credit under CC BY 4.0, and no duplicate across existing corpus records and plotted components. The sources publish the historical locations, and the government visitor guide, physical page 20, explicitly restricts public access to these stations.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "Government heritage GIS representative point for the former industrial shore station as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Government of South Georgia & the South Sandwich Islands",
+          "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)"
+        ],
+        "description": "The government’s survey documents a former whaling station and later ship repair yard at Stromness Harbour.",
+        "description_zh": "斯特罗姆内斯港的现存遗迹见证了早期岸上捕鲸加工站与后来的船舶修理场。政府调查对各处建筑作有记录。",
+        "details": "斯特罗姆内斯港的现存遗迹见证了早期岸上捕鲸加工站与后来的船舶修理场。政府调查对各处建筑作有记录。",
+        "geography": {
+          "authority_id": "supplement:auth:gs-public:stromness-historic-whaling-station",
+          "countries": [
+            "GS"
+          ],
+          "note": "Government heritage GIS representative point for the former industrial shore station as a whole.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The 2011 conservation survey separately records the former factory and ship repair premises at Stromness.",
+            "id": "auth:gs-public:stromness-historic-whaling-station:source-1",
+            "license": null,
+            "publisher": "Government of South Georgia & the South Sandwich Islands",
+            "revision": "Published government inventory of historic whaling stations, named entry. Original SHA-256 6bf91b17d682f61e4feec2cc898b1aae2c85a14371ee8c7f227a70f67a64a318.",
+            "title": "Historical government overview of Stromness whaling station",
+            "uri": "https://gov.gs/whaling-stations/"
+          }
+        },
+        "id": "auth:gs-public:stromness-historic-whaling-station",
+        "location_precision": null,
+        "names": [
+          "Stromness Whaling Station",
+          "斯特罗姆内斯历史捕鲸站"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -36.7115,
+          -54.1593
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The 2011 conservation survey separately records the former factory and ship repair premises at Stromness.",
+            "id": "auth:gs-public:stromness-historic-whaling-station:source-1",
+            "license": null,
+            "publisher": "Government of South Georgia & the South Sandwich Islands",
+            "revision": "Published government inventory of historic whaling stations, named entry. Original SHA-256 6bf91b17d682f61e4feec2cc898b1aae2c85a14371ee8c7f227a70f67a64a318.",
+            "title": "Historical government overview of Stromness whaling station",
+            "uri": "https://gov.gs/whaling-stations/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "British architectural conservation survey recording the structures of the named Stromness shore station.",
+            "id": "auth:gs-public:stromness-historic-whaling-station:source-2",
+            "license": null,
+            "publisher": "Government of South Georgia & the South Sandwich Islands",
+            "revision": "Disused Whaling Stations conservation gazetteer, July 2011. Original SHA-256 d6aa2cdfecc97f6c33652ea2106556fae5749e1de4755b664465e9003b8f59cd.",
+            "title": "Conservation gazetteer for Stromness",
+            "uri": "https://gov.gs/wp-content/uploads/2023/06/Stromness-Gazetteer-July-2011.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official geographic dataset assigns an individual station representative position.",
+            "id": "auth:gs-public:stromness-historic-whaling-station:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)",
+            "revision": "Published named location row 2 (Stromness), WGS84 longitude/latitude fields. Original SHA-256 e6a12b2df523009e0cd2a6ff64164245d33e1e16bd49b9c49f206e0cd150b66d.",
+            "title": "Whaling station locations, source ID 2",
+            "uri": "https://sggis.gov.gs/data/heritage/csv/Whaling_station_locations.csv"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The published KML independently exposes the same named GIS placemark and longitude/latitude values.",
+            "id": "auth:gs-public:stromness-historic-whaling-station:source-4",
+            "license": "CC BY 4.0",
+            "publisher": "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)",
+            "revision": "Official shapefile-derived KML, longitude and latitude read separately from placement geometry. Original SHA-256 d8470d9afee61f29d838c459556d76c70770489d5529057c7aedcebb87b946f3.",
+            "title": "Whaling station locations, official KML",
+            "uri": "https://sggis.gov.gs/data/heritage/kml/Whaling_station_locations.kml"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Heritage files are available under CC BY 4.0 with an accessed-year citation.",
+            "id": "auth:gs-public:stromness-historic-whaling-station:source-5",
+            "license": "CC BY 4.0",
+            "publisher": "South Georgia GIS, accessed 2026 (British Antarctic Survey and the Government of South Georgia & the South Sandwich Islands)",
+            "revision": "Official spatial dataset open licensing and acknowledgement. Original SHA-256 6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb.",
+            "title": "South Georgia GIS open data licensing",
+            "uri": "https://sggis.gov.gs/data/README.html"
+          }
+        ],
+        "source_uri": "https://gov.gs/whaling-stations/",
+        "title": "Stromness Historic Whaling Station",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gs-authority-whaling-stations.html",
+          "sha256": "6bf91b17d682f61e4feec2cc898b1aae2c85a14371ee8c7f227a70f67a64a318",
+          "uri": "https://gov.gs/whaling-stations/"
+        },
+        {
+          "filename": "gs-authority-stromness-gazetteer.pdf",
+          "sha256": "d6aa2cdfecc97f6c33652ea2106556fae5749e1de4755b664465e9003b8f59cd",
+          "uri": "https://gov.gs/wp-content/uploads/2023/06/Stromness-Gazetteer-July-2011.pdf"
+        },
+        {
+          "filename": "gs-whaling-station-location-csv.csv",
+          "sha256": "e6a12b2df523009e0cd2a6ff64164245d33e1e16bd49b9c49f206e0cd150b66d",
+          "uri": "https://sggis.gov.gs/data/heritage/csv/Whaling_station_locations.csv"
+        },
+        {
+          "filename": "gs-whaling-station-location-kml.kml",
+          "sha256": "d8470d9afee61f29d838c459556d76c70770489d5529057c7aedcebb87b946f3",
+          "uri": "https://sggis.gov.gs/data/heritage/kml/Whaling_station_locations.kml"
+        },
+        {
+          "filename": "gs-public-licensed-data-readme.html",
+          "sha256": "6380e2f985bf88f85e3062943e7416b68cf58d1a972f71c5910fb72550636dfb",
+          "uri": "https://sggis.gov.gs/data/README.html"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "南乔治亚四处历史捕鲸岸站"
+}

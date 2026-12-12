@@ -1,0 +1,957 @@
+{
+  "base_count": 8139,
+  "base_ids_sha256": "ffbd54821151e7f9d35a3c1921e00c57a9624955a17f39c0ac1cc302c6106d74",
+  "base_sites_sha256": "3e1d70ba3b366b31368fc9674ee910f6aafee897de179446b21730ab240c587d",
+  "cohort_version": "low-coverage-african-built-and-cultural-heritage-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point of the named former fort in the public map, at fort-compound scale.",
+        "point": [
+          -4.38644,
+          5.31757
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/8342302075/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Inspected the 2025 public conference survey locator on PDF page 34, with the independently named fort marked southwest of the main settlement and north of the lagoon. Matched the ground identification and OSM node 8342302075 v2 with rounding difference under one metre.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point of the named former fort in the public map, at fort-compound scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Université de San Pedro research proceedings",
+          "Wiki Kouman, via Wikimedia Commons",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This nineteenth-century colonial fort near the Ébrié Lagoon survives on the southwest side of central Dabou. A conservation survey records its buildings and enclosure.",
+        "description_zh": "这座十九世纪殖民时期的堡垒位于达布城区西南、埃布里耶潟湖附近。保护研究记录了现存建筑和围合范围。",
+        "details": "这座十九世纪殖民时期的堡垒位于达布城区西南、埃布里耶潟湖附近。保护研究记录了现存建筑和围合范围。",
+        "geography": {
+          "authority_id": "supplement:auth:ci-public:dabou-faidherbe-fort",
+          "countries": [
+            "CI"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "A 2025 conservation survey maps the protected fort southwest of central Dabou and documents the surviving compound.",
+            "id": "auth:ci-public:dabou-faidherbe-fort:ci-dabou-heritage-university.pdf",
+            "license": null,
+            "publisher": "Université de San Pedro research proceedings",
+            "revision": "Retrieved public source. Original SHA-256 0ac1e78e949c251e283cd4cb1f2feeb7d6712f3875ee3015fabeac616e59425a.",
+            "title": "Contribution à la sauvegarde numérique du fort de Dabou",
+            "uri": "https://perso.usp.edu.ci/download_txt/910/#page=34"
+          }
+        },
+        "id": "auth:ci-public:dabou-faidherbe-fort",
+        "location_precision": null,
+        "names": [
+          "Fort Faidherbe de Dabou",
+          "达布费代尔布堡",
+          "Fort de Dabou",
+          "Fort Binger"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -4.38644,
+          5.31757
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "A 2025 conservation survey maps the protected fort southwest of central Dabou and documents the surviving compound.",
+            "id": "auth:ci-public:dabou-faidherbe-fort:ci-dabou-heritage-university.pdf",
+            "license": null,
+            "publisher": "Université de San Pedro research proceedings",
+            "revision": "Retrieved public source. Original SHA-256 0ac1e78e949c251e283cd4cb1f2feeb7d6712f3875ee3015fabeac616e59425a.",
+            "title": "Contribution à la sauvegarde numérique du fort de Dabou",
+            "uri": "https://perso.usp.edu.ci/download_txt/910/#page=34"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "A public geocoded photograph identifies the named historic fort near the mapped landmark.",
+            "id": "auth:ci-public:dabou-faidherbe-fort:ci-dabou-source-photo.html",
+            "license": null,
+            "publisher": "Wiki Kouman, via Wikimedia Commons",
+            "revision": "Retrieved public source. Original SHA-256 cb3d0bb590be3cc729a14380d48b759d81c192fab84999e91b3d81b4402990f6.",
+            "title": "Photograph of Fort Faidherbe at Dabou",
+            "uri": "https://commons.wikimedia.org/wiki/File:Le_Fort_de_Dabou_02.jpg"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map node for the named landmark or access point.",
+            "id": "auth:ci-public:dabou-faidherbe-fort:ci-dabou-osm-fixed.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 8342302075 v2. Original SHA-256 796a7d87a0d00c38475d47c7244ee494e2114fa0d0036752c37f59bba97bfe4e.",
+            "title": "Fort Faidherbe named public map node",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/8342302075/2.json"
+          }
+        ],
+        "source_uri": "https://perso.usp.edu.ci/download_txt/910/#page=34",
+        "title": "Fort Faidherbe de Dabou",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ci-dabou-heritage-university.pdf",
+          "sha256": "0ac1e78e949c251e283cd4cb1f2feeb7d6712f3875ee3015fabeac616e59425a",
+          "uri": "https://perso.usp.edu.ci/download_txt/910/#page=34"
+        },
+        {
+          "filename": "ci-dabou-source-photo.html",
+          "sha256": "cb3d0bb590be3cc729a14380d48b759d81c192fab84999e91b3d81b4402990f6",
+          "uri": "https://commons.wikimedia.org/wiki/File:Le_Fort_de_Dabou_02.jpg"
+        },
+        {
+          "filename": "ci-dabou-osm-fixed.json",
+          "sha256": "796a7d87a0d00c38475d47c7244ee494e2114fa0d0036752c37f59bba97bfe4e",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/8342302075/2.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative position within the named parade ground at the scale of the public square.",
+        "point": [
+          -16.57401,
+          13.45431
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/142047060/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "The historical account names the MacCarthy Square independence handover on 18 February 1965 and the government ceremony report records use of the same public square in 2025. Independently confirmed the point is inside named OSM way 142047060 v8. The existing Saint Mary’s Cathedral footprint and older battery are separate.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative position within the named parade ground at the scale of the public square.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Gambia Fire and Rescue Service",
+          "The Point, The Gambia",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The public square in Banjul was the venue of the 1965 independence handover. It continues to host public commemorations.",
+        "description_zh": "班珠尔这处公共广场是1965年冈比亚独立交接仪式举行地，此后继续用于纪念活动。",
+        "details": "班珠尔这处公共广场是1965年冈比亚独立交接仪式举行地，此后继续用于纪念活动。",
+        "geography": {
+          "authority_id": "supplement:auth:gm-public:banjul-maccarthy-independence-square",
+          "countries": [
+            "GM"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "This government report identifies McCarthy Square in Banjul as the venue for the public anniversary event.",
+            "id": "auth:gm-public:banjul-maccarthy-independence-square:gm-banjul-square-gov.html",
+            "license": null,
+            "publisher": "Gambia Fire and Rescue Service",
+            "revision": "Retrieved public source. Original SHA-256 e199c8d4a19c718202b3d0c3ec7e102eb0d688e8c0f481c4e8766dcbf3d841b5.",
+            "title": "Independence anniversary ceremony at McCarthy Square, Banjul",
+            "uri": "https://gfrs.gov.gm/the-gambia-celebrates-silver-jubilee-of-independence-with-grand-ceremony-in-banjul/"
+          }
+        },
+        "id": "auth:gm-public:banjul-maccarthy-independence-square",
+        "location_precision": null,
+        "names": [
+          "Historic MacCarthy Square, Banjul",
+          "班珠尔麦卡锡广场",
+          "McCarthy Square",
+          "MacCarthy Square",
+          "July 22nd Square",
+          "Place MacCarthy"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -16.57401,
+          13.45431
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "This government report identifies McCarthy Square in Banjul as the venue for the public anniversary event.",
+            "id": "auth:gm-public:banjul-maccarthy-independence-square:gm-banjul-square-gov.html",
+            "license": null,
+            "publisher": "Gambia Fire and Rescue Service",
+            "revision": "Retrieved public source. Original SHA-256 e199c8d4a19c718202b3d0c3ec7e102eb0d688e8c0f481c4e8766dcbf3d841b5.",
+            "title": "Independence anniversary ceremony at McCarthy Square, Banjul",
+            "uri": "https://gfrs.gov.gm/the-gambia-celebrates-silver-jubilee-of-independence-with-grand-ceremony-in-banjul/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The public historical account names MacCarthy Square as the venue of the 1965 independence handover and notes its July 22nd Square name.",
+            "id": "auth:gm-public:banjul-maccarthy-independence-square:gm-banjul-square-historical.html",
+            "license": null,
+            "publisher": "The Point, The Gambia",
+            "revision": "Retrieved public source. Original SHA-256 1ec9e0d51f32301b635afc4ec7b85823fd45b627106bb5a8807c4a5f43e3bf5f.",
+            "title": "The Gambia clocks 50: a commentary",
+            "uri": "https://thepoint.gm/africa/gambia/article/the-gambia-clocks-50-a-commentary-5"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:gm-public:banjul-maccarthy-independence-square:gm-banjul-square-geo-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 142047060 v8. Original SHA-256 313990dc0856e2f75ac3817c7e2cb4b0bfc95c8157b35b86f442a50c81f37238.",
+            "title": "McCarthy Square public mapped open-ground extent",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/142047060/full.json"
+          }
+        ],
+        "source_uri": "https://gfrs.gov.gm/the-gambia-celebrates-silver-jubilee-of-independence-with-grand-ceremony-in-banjul/",
+        "title": "Historic MacCarthy Square, Banjul",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gm-banjul-square-gov.html",
+          "sha256": "e199c8d4a19c718202b3d0c3ec7e102eb0d688e8c0f481c4e8766dcbf3d841b5",
+          "uri": "https://gfrs.gov.gm/the-gambia-celebrates-silver-jubilee-of-independence-with-grand-ceremony-in-banjul/"
+        },
+        {
+          "filename": "gm-banjul-square-historical.html",
+          "sha256": "1ec9e0d51f32301b635afc4ec7b85823fd45b627106bb5a8807c4a5f43e3bf5f",
+          "uri": "https://thepoint.gm/africa/gambia/article/the-gambia-clocks-50-a-commentary-5"
+        },
+        {
+          "filename": "gm-banjul-square-geo-osm.json",
+          "sha256": "313990dc0856e2f75ac3817c7e2cb4b0bfc95c8157b35b86f442a50c81f37238",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/142047060/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Approximate representative for the publicly documented group of rocky monuments, rounded to four decimal degrees. The published public map places a second visitor pin nearby.",
+        "point": [
+          -5.7613,
+          11.2562
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/10864456206/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Cross-checked Mali tourism's named Missirikoro rock site near Sikasso and the recorded local observances. Recomputed the four-decimal approximate point from named visitor feature 10864456206 v1. It represents the publicly documented group of rocky monuments at locality scale.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Approximate representative for the publicly documented group of rocky monuments, rounded to four decimal degrees. The published public map places a second visitor pin nearby.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Mali Tourism",
+          "L’Essor, with testimony from the regional cultural directorate",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The sandstone formation near Sikasso is publicly documented as a place of religious observance and local cultural heritage.",
+        "description_zh": "锡卡索附近的这处砂岩地貌见于马里旅游及文化资料，具有宗教活动和地方文化遗产价值。",
+        "details": "锡卡索附近的这处砂岩地貌见于马里旅游及文化资料，具有宗教活动和地方文化遗产价值。",
+        "geography": {
+          "authority_id": "supplement:auth:ml-public:missirikoro-public-cultural-site",
+          "countries": [
+            "ML"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Public visitor listing describes the rocky site and its history as a place of refuge and local religious observance near Sikasso.",
+            "id": "auth:ml-public:missirikoro-public-cultural-site:ml-missirikoro-tourism.html",
+            "license": null,
+            "publisher": "Mali Tourism",
+            "revision": "Retrieved public source. Original SHA-256 7f9c215d692236fd643a354ffaa0553e9dbb2970218725b926361967855202be.",
+            "title": "Grottes de Missirikoro",
+            "uri": "https://malitourisme.com/index.php/decouvrir/sites-attraitstouristiques/sites-attraits-touristiques-de-sikasso/180-grottes-de-missirikoro"
+          }
+        },
+        "id": "auth:ml-public:missirikoro-public-cultural-site",
+        "location_precision": null,
+        "names": [
+          "Missirikoro Caves Cultural Site",
+          "米西里科罗洞穴文化遗址",
+          "Grottes de Missirikoro",
+          "Missirikoro Grotte"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -5.7613,
+          11.2562
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public visitor listing describes the rocky site and its history as a place of refuge and local religious observance near Sikasso.",
+            "id": "auth:ml-public:missirikoro-public-cultural-site:ml-missirikoro-tourism.html",
+            "license": null,
+            "publisher": "Mali Tourism",
+            "revision": "Retrieved public source. Original SHA-256 7f9c215d692236fd643a354ffaa0553e9dbb2970218725b926361967855202be.",
+            "title": "Grottes de Missirikoro",
+            "uri": "https://malitourisme.com/index.php/decouvrir/sites-attraitstouristiques/sites-attraits-touristiques-de-sikasso/180-grottes-de-missirikoro"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The public report distinguishes the visited rock formation and its cultural role from the village of the same name.",
+            "id": "auth:ml-public:missirikoro-public-cultural-site:ml-missirikoro-regional-cultural-director.html",
+            "license": null,
+            "publisher": "L’Essor, with testimony from the regional cultural directorate",
+            "revision": "Retrieved public source. Original SHA-256 3def611641864d16b4b8e73c377ef06db4ca2c9fd867bb54d58a233f190d56c7.",
+            "title": "Sikasso : Les grottes de Missirikoro",
+            "uri": "https://www.journalessor.ml/posts/sikasso-les-grottes-de-missirikoro-entre-legende-et-mysteres-69b129c17d319"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map node for the named landmark or access point.",
+            "id": "auth:ml-public:missirikoro-public-cultural-site:ml-missirikoro-map-fixed-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 10864456206 v1. Original SHA-256 d562cecfc286ab22fe2c489eb505eccd034e2dcb48b02e453d756ee24e472e17.",
+            "title": "Missirikoro named visitor site location",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/10864456206/1.json"
+          }
+        ],
+        "source_uri": "https://malitourisme.com/index.php/decouvrir/sites-attraitstouristiques/sites-attraits-touristiques-de-sikasso/180-grottes-de-missirikoro",
+        "title": "Missirikoro Caves Cultural Site",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ml-missirikoro-tourism.html",
+          "sha256": "7f9c215d692236fd643a354ffaa0553e9dbb2970218725b926361967855202be",
+          "uri": "https://malitourisme.com/index.php/decouvrir/sites-attraitstouristiques/sites-attraits-touristiques-de-sikasso/180-grottes-de-missirikoro"
+        },
+        {
+          "filename": "ml-missirikoro-regional-cultural-director.html",
+          "sha256": "3def611641864d16b4b8e73c377ef06db4ca2c9fd867bb54d58a233f190d56c7",
+          "uri": "https://www.journalessor.ml/posts/sikasso-les-grottes-de-missirikoro-entre-legende-et-mysteres-69b129c17d319"
+        },
+        {
+          "filename": "ml-missirikoro-map-fixed-osm.json",
+          "sha256": "d562cecfc286ab22fe2c489eb505eccd034e2dcb48b02e453d756ee24e472e17",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/10864456206/1.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": "http://www.wikidata.org/entity/Q2",
+        "method": "wikidata",
+        "note": "Published representative point within the Catholic cathedral precinct in Nouakchott.",
+        "point": [
+          -15.9808,
+          18.0949
+        ],
+        "precision": 0.0001,
+        "rank": "normal",
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q16538438.json?revision=2561466489",
+        "statement_id": "Q16538438$68301098-4af7-c0c5-3167-c4dea2150c42"
+      },
+      "independent_review": {
+        "method": "The Nouakchott diocese identifies Saint Joseph and dates the blessing to 1968. Verified the exact Earth P625 statement of Q16538438 at revision 2561466489 and compared the separate mapped cathedral precinct. The museum of Mauritania in the existing dataset is a different building.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Published representative point within the Catholic cathedral precinct in Nouakchott.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Catholic Diocese of Nouakchott",
+          "Wikidata contributors",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The cathedral is a Catholic parish church in Nouakchott. Diocesan accounts document its establishment during the first decade after independence.",
+        "description_zh": "这座天主教主教座堂位于努瓦克肖特。教区史料记载，它在毛里塔尼亚独立后的第一个十年建立。",
+        "details": "这座天主教主教座堂位于努瓦克肖特。教区史料记载，它在毛里塔尼亚独立后的第一个十年建立。",
+        "geography": {
+          "authority_id": "supplement:auth:mr-public:nouakchott-saint-joseph-cathedral",
+          "countries": [
+            "MR"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The diocesan history documents Saint-Joseph Cathedral among the institutions established in the capital after independence.",
+            "id": "auth:mr-public:nouakchott-saint-joseph-cathedral:mr-st-joseph-diocese-history.html",
+            "license": null,
+            "publisher": "Catholic Diocese of Nouakchott",
+            "revision": "Retrieved public source. Original SHA-256 a51f3ddb1b533094424b41598964995e4077ab16a28e42dba4a4f0260d9b1842.",
+            "title": "Six decades of the Diocese of Nouakchott",
+            "uri": "https://evechenkc.org/60ans-anniversaire-du-diocese/"
+          }
+        },
+        "id": "auth:mr-public:nouakchott-saint-joseph-cathedral",
+        "location_precision": null,
+        "names": [
+          "Saint Joseph Cathedral, Nouakchott",
+          "努瓦克肖特圣若瑟主教座堂",
+          "Cathédrale Saint-Joseph de Nouakchott",
+          "Saint Joseph Cathedral",
+          "كاتدرائية نواكشوط"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -15.9808,
+          18.0949
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The diocesan history documents Saint-Joseph Cathedral among the institutions established in the capital after independence.",
+            "id": "auth:mr-public:nouakchott-saint-joseph-cathedral:mr-st-joseph-diocese-history.html",
+            "license": null,
+            "publisher": "Catholic Diocese of Nouakchott",
+            "revision": "Retrieved public source. Original SHA-256 a51f3ddb1b533094424b41598964995e4077ab16a28e42dba4a4f0260d9b1842.",
+            "title": "Six decades of the Diocese of Nouakchott",
+            "uri": "https://evechenkc.org/60ans-anniversaire-du-diocese/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The operator identifies the active parish cathedral in Nouakchott.",
+            "id": "auth:mr-public:nouakchott-saint-joseph-cathedral:mr-st-joseph-directions.html",
+            "license": null,
+            "publisher": "Catholic Diocese of Nouakchott",
+            "revision": "Retrieved public source. Original SHA-256 55ed79fed507c9e4e7a7e8901396bb71a3acaea641202b4eab063441cb96da23.",
+            "title": "Practical information: Cathedral of Saint Joseph",
+            "uri": "https://evechenkc.org/informations-pratiques/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The fixed Wikidata statement supplies a representative coordinate for the named cathedral.",
+            "id": "auth:mr-public:nouakchott-saint-joseph-cathedral:mr-cathedral-wd-fixed.json",
+            "license": "CC0",
+            "publisher": "Wikidata contributors",
+            "revision": "Q16538438 revision 2561466489. Original SHA-256 aed0af50ab8cda222b0b03533e50732dc0ef8e37143e1fe85cc580091c40fb27.",
+            "title": "Saint Joseph Cathedral, Nouakchott public representative point",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q16538438.json?revision=2561466489"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:mr-public:nouakchott-saint-joseph-cathedral:mr-cathedral-precinct-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 227482889 v7. Original SHA-256 fcd1cbf54d6d1507c5cf0d0b0cc03d5bd2ed36751977e4d61088525614bf9b90.",
+            "title": "Catholic church precinct outline, Nouakchott",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/227482889/full.json"
+          }
+        ],
+        "source_uri": "https://evechenkc.org/60ans-anniversaire-du-diocese/",
+        "title": "Saint Joseph Cathedral, Nouakchott",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "mr-st-joseph-diocese-history.html",
+          "sha256": "a51f3ddb1b533094424b41598964995e4077ab16a28e42dba4a4f0260d9b1842",
+          "uri": "https://evechenkc.org/60ans-anniversaire-du-diocese/"
+        },
+        {
+          "filename": "mr-st-joseph-directions.html",
+          "sha256": "55ed79fed507c9e4e7a7e8901396bb71a3acaea641202b4eab063441cb96da23",
+          "uri": "https://evechenkc.org/informations-pratiques/"
+        },
+        {
+          "filename": "mr-cathedral-wd-fixed.json",
+          "sha256": "aed0af50ab8cda222b0b03533e50732dc0ef8e37143e1fe85cc580091c40fb27",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q16538438.json?revision=2561466489"
+        },
+        {
+          "filename": "mr-cathedral-precinct-osm.json",
+          "sha256": "fcd1cbf54d6d1507c5cf0d0b0cc03d5bd2ed36751977e4d61088525614bf9b90",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/227482889/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Approximate representative point within the historically documented former Khalifa residence and museum compound. The point describes the built heritage location.",
+        "point": [
+          32.48829,
+          15.63875
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/192533469/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Compared the Sudan cultural ministry entry and the aerial orthographic compound depiction on ICCROM page 146 with the separate archaeological conservation text. Checked representative point containment inside OSM way 192533469 v3. The description documents historical museum use evidenced by the sources and gives compound-scale location.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Approximate representative point within the historically documented former Khalifa residence and museum compound. The point describes the built heritage location.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Ministry of Culture and Information, Sudan",
+          "ICCROM, National Corporation for Antiquities and Museums and partners",
+          "Sudan Archaeological Research Society",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The former residence of Khalifa Abdallahi in Omdurman was converted into a museum of the Mahdist period. Published conservation studies record the historic buildings in its compound.",
+        "description_zh": "恩图曼这处旧宅曾是哈里发阿卜杜拉希的居所，后作为博物馆介绍马赫迪时期。公开保护研究记录了院内历史建筑。",
+        "details": "恩图曼这处旧宅曾是哈里发阿卜杜拉希的居所，后作为博物馆介绍马赫迪时期。公开保护研究记录了院内历史建筑。",
+        "geography": {
+          "authority_id": "supplement:auth:sd-public:omdurman-khalifa-house-history-museum",
+          "countries": [
+            "SD"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Sudanese ministry identifies the museum in the former residence of the head of the Mahdist State, with collections about that period.",
+            "id": "auth:sd-public:omdurman-khalifa-house-history-museum:sd-khalifa-ministry.html",
+            "license": null,
+            "publisher": "Ministry of Culture and Information, Sudan",
+            "revision": "Retrieved public source. Original SHA-256 880cb621b3c4b80653c0d808a52e2ae5c9586f26cef4fae366ac4b8e208b1225.",
+            "title": "Museums: Khalifa House Museum",
+            "uri": "https://mociat.gov.sd/en/museums/"
+          }
+        },
+        "id": "auth:sd-public:omdurman-khalifa-house-history-museum",
+        "location_precision": null,
+        "names": [
+          "Khalifa House Museum, Omdurman",
+          "恩图曼哈里发故居博物馆",
+          "Beit al-Khalifa",
+          "Khalifa’s House",
+          "متحف بيت الخليفة"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          32.48829,
+          15.63875
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Sudanese ministry identifies the museum in the former residence of the head of the Mahdist State, with collections about that period.",
+            "id": "auth:sd-public:omdurman-khalifa-house-history-museum:sd-khalifa-ministry.html",
+            "license": null,
+            "publisher": "Ministry of Culture and Information, Sudan",
+            "revision": "Retrieved public source. Original SHA-256 880cb621b3c4b80653c0d808a52e2ae5c9586f26cef4fae366ac4b8e208b1225.",
+            "title": "Museums: Khalifa House Museum",
+            "uri": "https://mociat.gov.sd/en/museums/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The conservation publication supplies an orthographic view with the perimeter of the historic residence on the north–south street in Omdurman.",
+            "id": "auth:sd-public:omdurman-khalifa-house-history-museum:sd-khalifa-iccrom.pdf",
+            "license": null,
+            "publisher": "ICCROM, National Corporation for Antiquities and Museums and partners",
+            "revision": "Retrieved public source. Original SHA-256 b4a616cc9fdae33341ff42200150af89e4598fd63bdd546a12953936a258c899.",
+            "title": "Western Sudan Community Museums: Khalifa House aerial study",
+            "uri": "https://www.iccrom.org/sites/default/files/publications/2023-10/western_sudan_community_museums_iccrom_updated_oct2023_compressed.pdf#page=146"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Figures 18 and 19 distinguish the museum complex, historic buildings and adjacent Mahdist places.",
+            "id": "auth:sd-public:omdurman-khalifa-house-history-museum:sd-khalifa-conservation.pdf",
+            "license": null,
+            "publisher": "Sudan Archaeological Research Society",
+            "revision": "Retrieved public source. Original SHA-256 f16418ebef1a0ece6e2bdb8c139058f3bdbd74d980696c6221f57a2777ddb2b5.",
+            "title": "Community Museums of Western Sudan, Sudan & Nubia 24",
+            "uri": "https://www.sudarchrs.org.uk/wp-content/uploads/2021/10/SARS_SN24_Mallinson_et_al.pdf#page=10"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:sd-public:omdurman-khalifa-house-history-museum:sd-khalifa-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 192533469 v3. Original SHA-256 8208ceb97c3e1563959bd8132e7464fd3d5550ac233eba93d664287f2ca4f88d.",
+            "title": "The Khalifa House Museum footprint in Omdurman",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/192533469/full.json"
+          }
+        ],
+        "source_uri": "https://mociat.gov.sd/en/museums/",
+        "title": "Khalifa House Museum, Omdurman",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sd-khalifa-ministry.html",
+          "sha256": "880cb621b3c4b80653c0d808a52e2ae5c9586f26cef4fae366ac4b8e208b1225",
+          "uri": "https://mociat.gov.sd/en/museums/"
+        },
+        {
+          "filename": "sd-khalifa-iccrom.pdf",
+          "sha256": "b4a616cc9fdae33341ff42200150af89e4598fd63bdd546a12953936a258c899",
+          "uri": "https://www.iccrom.org/sites/default/files/publications/2023-10/western_sudan_community_museums_iccrom_updated_oct2023_compressed.pdf#page=146"
+        },
+        {
+          "filename": "sd-khalifa-conservation.pdf",
+          "sha256": "f16418ebef1a0ece6e2bdb8c139058f3bdbd74d980696c6221f57a2777ddb2b5",
+          "uri": "https://www.sudarchrs.org.uk/wp-content/uploads/2021/10/SARS_SN24_Mallinson_et_al.pdf#page=10"
+        },
+        {
+          "filename": "sd-khalifa-osm.json",
+          "sha256": "8208ceb97c3e1563959bd8132e7464fd3d5550ac233eba93d664287f2ca4f88d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/192533469/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative position inside the public building footprint, at the scale of the standing cathedral.",
+        "point": [
+          -13.2332,
+          8.48949
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/177518789/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently read the mission archive's contextual page 43 for the late nineteenth-century cathedral construction and checked the named street-facing facade. Verified containment in OSM way 177518789 v5. The existing St George’s Cathedral on another site is about 284 m away.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative position inside the public building footprint, at the scale of the standing cathedral.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Centro Documentazione Saveriani",
+          "Dan Joseph, via Wikimedia Commons",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Catholic cathedral on Howe Street in Freetown was built and dedicated in the late nineteenth century.",
+        "description_zh": "位于弗里敦豪街的这座天主教主教座堂建于十九世纪末，并于当时举行奉献仪式。",
+        "details": "位于弗里敦豪街的这座天主教主教座堂建于十九世纪末，并于当时举行奉献仪式。",
+        "geography": {
+          "authority_id": "supplement:auth:sl-public:freetown-sacred-heart-cathedral",
+          "countries": [
+            "SL"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The published archive history describes the construction and dedication of the Sacred Heart cathedral on the Howe Street mission property.",
+            "id": "auth:sl-public:freetown-sacred-heart-cathedral:sl-sacredheart-mission-archive.pdf",
+            "license": null,
+            "publisher": "Centro Documentazione Saveriani",
+            "revision": "Retrieved public source. Original SHA-256 97d45084c8e33b4dd5d3f1c1e0fc624a98cd972ede3810831b914cf3322c51b4.",
+            "title": "History of the Catholic Church in Sierra Leone: construction of the cathedral",
+            "uri": "https://centro-documentazione.saveriani.org/images/archivio/caglioni_gerardo/91.pdf#page=43"
+          }
+        },
+        "id": "auth:sl-public:freetown-sacred-heart-cathedral",
+        "location_precision": null,
+        "names": [
+          "Sacred Heart Cathedral, Freetown",
+          "弗里敦圣心主教座堂",
+          "Sacred Heart of Jesus Cathedral",
+          "Sacred Heart Cathedral on Howe Street"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -13.2332,
+          8.48949
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The published archive history describes the construction and dedication of the Sacred Heart cathedral on the Howe Street mission property.",
+            "id": "auth:sl-public:freetown-sacred-heart-cathedral:sl-sacredheart-mission-archive.pdf",
+            "license": null,
+            "publisher": "Centro Documentazione Saveriani",
+            "revision": "Retrieved public source. Original SHA-256 97d45084c8e33b4dd5d3f1c1e0fc624a98cd972ede3810831b914cf3322c51b4.",
+            "title": "History of the Catholic Church in Sierra Leone: construction of the cathedral",
+            "uri": "https://centro-documentazione.saveriani.org/images/archivio/caglioni_gerardo/91.pdf#page=43"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public externally geotagged street view on Howe Street shows the building frontage.",
+            "id": "auth:sl-public:freetown-sacred-heart-cathedral:sl-sacredheart-streetphoto.html",
+            "license": null,
+            "publisher": "Dan Joseph, via Wikimedia Commons",
+            "revision": "Retrieved public source. Original SHA-256 e86e1c17885f8b3ce6c4897b1ff5377beb214d1b7d562380e1d630c549c2dc8e.",
+            "title": "Street photograph of Sacred Heart Cathedral, Freetown",
+            "uri": "https://commons.wikimedia.org/wiki/File:Sacred_Heart_Cathedral,_Freetown,_Sierra_Leone_Mapillary.png"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:sl-public:freetown-sacred-heart-cathedral:sl-sacredheart-footprint-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 177518789 v5. Original SHA-256 a8d7cd7a72f4052aa773c9e1d74f031f7db20c455608e74b71baaa5110209484.",
+            "title": "Sacred Heart Cathedral named public mapped outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/177518789/full.json"
+          }
+        ],
+        "source_uri": "https://centro-documentazione.saveriani.org/images/archivio/caglioni_gerardo/91.pdf#page=43",
+        "title": "Sacred Heart Cathedral, Freetown",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "sl-sacredheart-mission-archive.pdf",
+          "sha256": "97d45084c8e33b4dd5d3f1c1e0fc624a98cd972ede3810831b914cf3322c51b4",
+          "uri": "https://centro-documentazione.saveriani.org/images/archivio/caglioni_gerardo/91.pdf#page=43"
+        },
+        {
+          "filename": "sl-sacredheart-streetphoto.html",
+          "sha256": "e86e1c17885f8b3ce6c4897b1ff5377beb214d1b7d562380e1d630c549c2dc8e",
+          "uri": "https://commons.wikimedia.org/wiki/File:Sacred_Heart_Cathedral,_Freetown,_Sierra_Leone_Mapillary.png"
+        },
+        {
+          "filename": "sl-sacredheart-footprint-osm.json",
+          "sha256": "a8d7cd7a72f4052aa773c9e1d74f031f7db20c455608e74b71baaa5110209484",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/177518789/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative position inside the public mapped footprint of the existing architectural ruins, rounded to five decimal degrees.",
+        "point": [
+          45.34161,
+          2.03578
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/126234890/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked Horn Heritage's documentation of the former Roman Catholic cathedral and its damaged surviving structure. Independently matched the specifically named OSM ruin footprint, way 126234890 v9. The new point falls inside that footprint, separate from the existing Arba’a Rukun Mosque and nearby arch.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative position inside the public mapped footprint of the existing architectural ruins, rounded to five decimal degrees.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Horn Heritage Digital Museum",
+          "GCatholic",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This former Roman Catholic cathedral was built during the Italian colonial period. Surviving parts of the building are documented after damage during the Somali civil war.",
+        "description_zh": "这座旧天主教主教座堂建于意大利殖民时期，在索马里内战期间受损，公开资料记录了仍存的建筑遗迹。",
+        "details": "这座旧天主教主教座堂建于意大利殖民时期，在索马里内战期间受损，公开资料记录了仍存的建筑遗迹。",
+        "geography": {
+          "authority_id": "supplement:auth:so-public:mogadishu-former-catholic-cathedral-ruins",
+          "countries": [
+            "SO"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The heritage publication documents the former Catholic cathedral, its colonial construction and damage in the civil war.",
+            "id": "auth:so-public:mogadishu-former-catholic-cathedral-ruins:so-cathedral-horn-heritage.html",
+            "license": null,
+            "publisher": "Horn Heritage Digital Museum",
+            "revision": "Retrieved public source. Original SHA-256 b1f11d8ffd8d1ac15b1806d7353cd6ec9c1f203e45a6457c727496ca34d9ba98.",
+            "title": "Mogadishu’s Vanishing Heritage",
+            "uri": "https://www.hornheritage.org/mogadishus-vanishing-heritage/"
+          }
+        },
+        "id": "auth:so-public:mogadishu-former-catholic-cathedral-ruins",
+        "location_precision": null,
+        "names": [
+          "Former Mogadishu Cathedral Ruins",
+          "摩加迪沙旧天主教主教座堂遗址",
+          "Cattedrale di Mogadiscio",
+          "Kaniisadda Muqdisho",
+          "كاتدرائية مقديشو"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          45.34161,
+          2.03578
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The heritage publication documents the former Catholic cathedral, its colonial construction and damage in the civil war.",
+            "id": "auth:so-public:mogadishu-former-catholic-cathedral-ruins:so-cathedral-horn-heritage.html",
+            "license": null,
+            "publisher": "Horn Heritage Digital Museum",
+            "revision": "Retrieved public source. Original SHA-256 b1f11d8ffd8d1ac15b1806d7353cd6ec9c1f203e45a6457c727496ca34d9ba98.",
+            "title": "Mogadishu’s Vanishing Heritage",
+            "uri": "https://www.hornheritage.org/mogadishus-vanishing-heritage/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The directory identifies the former cathedral and provides a full location code 6HJ728PR+6M.",
+            "id": "auth:so-public:mogadishu-former-catholic-cathedral-ruins:so-cathedral-identity-atlas.html",
+            "license": null,
+            "publisher": "GCatholic",
+            "revision": "Retrieved public source. Original SHA-256 c92b8e77aa00d9fcabb7b9df00251bd2d27717bb941fe3299414bf7df177ff50.",
+            "title": "Former Cathedral, Mogadishu",
+            "uri": "https://gcatholic.org/churches/africa/5269"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:so-public:mogadishu-former-catholic-cathedral-ruins:so-cathedral-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 126234890 v9. Original SHA-256 bf2b30267dbe5e35888228ce39e6a5274e45d2f696830dff55b3d30cfa6c4b54.",
+            "title": "Mogadishu Cathedral public ruins outline",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/126234890/full.json"
+          }
+        ],
+        "source_uri": "https://www.hornheritage.org/mogadishus-vanishing-heritage/",
+        "title": "Former Mogadishu Cathedral Ruins",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "so-cathedral-horn-heritage.html",
+          "sha256": "b1f11d8ffd8d1ac15b1806d7353cd6ec9c1f203e45a6457c727496ca34d9ba98",
+          "uri": "https://www.hornheritage.org/mogadishus-vanishing-heritage/"
+        },
+        {
+          "filename": "so-cathedral-identity-atlas.html",
+          "sha256": "c92b8e77aa00d9fcabb7b9df00251bd2d27717bb941fe3299414bf7df177ff50",
+          "uri": "https://gcatholic.org/churches/africa/5269"
+        },
+        {
+          "filename": "so-cathedral-osm.json",
+          "sha256": "bf2b30267dbe5e35888228ce39e6a5274e45d2f696830dff55b3d30cfa6c4b54",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/126234890/full.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "非洲低覆盖地区具名建筑与文化地点"
+}

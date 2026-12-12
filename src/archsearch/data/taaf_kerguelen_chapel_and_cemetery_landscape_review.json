@@ -1,0 +1,270 @@
+{
+  "base_count": 8297,
+  "base_ids_sha256": "84081fa657f736b080fad0506d4f05545fd99bba48e88429888a8edbb3d34794",
+  "base_sites_sha256": "6e715e64176992ebd9b49efc1087f940de28a30914cddc42571c711f48291a85",
+  "cohort_version": "taaf-kerguelen-chapel-and-cemetery-landscape-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Published representative location of Île du Cimetière at island scale. Individual graves have no assigned coordinates.",
+        "point": [
+          70.083,
+          -49.494
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://download.geonames.org/export/dump/TF.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "属地文保原始名录把墓地岛、猪岛、猫岛分开，并记录墓碑和石围。独立从GeoNames 1546969原行复算岛尺度坐标。官方WMS图中的投影位置约为像素502,326，位于海图标记的岛内陆地。代表整个有记录的历史墓地岛，没有以可见地形推定单墓位置。 三份原件SHA-256匹配。已与截至8270条的现库名称和ID排重，最近语料点为Île du Chat Historic Maritime Landscape, Kerguelen（约2639米），最近组件约3431.9公里。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Published representative location of Île du Cimetière at island scale. Individual graves have no assigned coordinates.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Terres australes et antarctiques françaises (TAAF)",
+          "GeoNames",
+          "Official Kerguelen public map, TAAF and Service hydrographique et océanographique de la Marine"
+        ],
+        "description": "Île du Cimetière, one of the islands of Port-des-Îles, preserves remains of burials associated with historic sealers and whalers. The territorial heritage inventory documents grave markers and stone outlines.",
+        "description_zh": "墓地岛属于波尔德济勒水域群岛，留有历史上捕海豹和捕鲸船员的墓葬遗迹。属地文保名录记载了墓碑与石围。",
+        "details": "墓地岛属于波尔德济勒水域群岛，留有历史上捕海豹和捕鲸船员的墓葬遗迹。属地文保名录记载了墓碑与石围。",
+        "geography": {
+          "authority_id": "supplement:auth:tf-public:ile-du-cimetiere-historic-cemetery-landscape",
+          "countries": [
+            "TF"
+          ],
+          "note": "Published representative location of Île du Cimetière at island scale. Individual graves have no assigned coordinates.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The government heritage overview describes the surviving grave traces on Île du Cimetière and the separate sealing sites on the neighbouring islands.",
+            "id": "auth:tf-public:ile-du-cimetiere-historic-cemetery-landscape:source-1",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises (TAAF)",
+            "revision": "Public historical sites inventory, section Port-des-Îles. Original SHA-256 bcfaf2b2d2a09153af21df76356c6c606d8a70aa9d323deb09899ffba78a9dab.",
+            "title": "Historic sites of Port-des-Îles",
+            "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+          }
+        },
+        "id": "auth:tf-public:ile-du-cimetiere-historic-cemetery-landscape",
+        "location_precision": null,
+        "names": [
+          "Île du Cimetière",
+          "Grave Island",
+          "Port-des-Îles cemetery island",
+          "凯尔盖朗墓地岛历史景观"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          70.083,
+          -49.494
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The government heritage overview describes the surviving grave traces on Île du Cimetière and the separate sealing sites on the neighbouring islands.",
+            "id": "auth:tf-public:ile-du-cimetiere-historic-cemetery-landscape:source-1",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises (TAAF)",
+            "revision": "Public historical sites inventory, section Port-des-Îles. Original SHA-256 bcfaf2b2d2a09153af21df76356c6c606d8a70aa9d323deb09899ffba78a9dab.",
+            "title": "Historic sites of Port-des-Îles",
+            "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The public gazetteer locates the named island in the Golfe du Morbihan.",
+            "id": "auth:tf-public:ile-du-cimetiere-historic-cemetery-landscape:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "GeoNames",
+            "revision": "GeoNames entry 1546969, updated 2020-06-10, island coordinate 70.0831 E and 49.49382 S. Original SHA-256 70791bb60cec6d2a0271c03d58bae22ca9833bf4ae369d2346966b47d262579d.",
+            "title": "Île du Cimetière gazetteer entry 1546969",
+            "uri": "https://download.geonames.org/export/dump/TF.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The hydrographic chart explicitly labels the island and corroborates the representative point on land.",
+            "id": "auth:tf-public:ile-du-cimetiere-historic-cemetery-landscape:source-3",
+            "license": null,
+            "publisher": "Official Kerguelen public map, TAAF and Service hydrographique et océanographique de la Marine",
+            "revision": "Public WMS layer Golfe du Morbihan – est and official toponymy, read with longitude/latitude order in CRS:84. Original SHA-256 e7380855453b8138867b0bcf7140edf4fe0b8e1f3b50d4edd92c6bf1ccd76515.",
+            "title": "Île du Cimetière official topography",
+            "uri": "https://lizmap.taaf.fr/index.php/lizmap/service/delizmappublic/Kerguelen_lizmap?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&CRS=CRS%3A84&BBOX=70.0644,-49.5008,70.1000,-49.4862&WIDTH=960&HEIGHT=610&LAYERS=Trait_de_cote__polygone__interieur%2CGolfe_du_Morbihan_-_est%2Ctoponyme_district&STYLES=%2C%2C&FORMAT=image%2Fpng"
+          }
+        ],
+        "source_uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/",
+        "title": "Île du Cimetière Historic Cemetery Landscape, Kerguelen",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tf-taaf-principaux-sites-historiques.html",
+          "sha256": "bcfaf2b2d2a09153af21df76356c6c606d8a70aa9d323deb09899ffba78a9dab",
+          "uri": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/"
+        },
+        {
+          "filename": "tf-toponym-geonames.zip",
+          "sha256": "70791bb60cec6d2a0271c03d58bae22ca9833bf4ae369d2346966b47d262579d",
+          "uri": "https://download.geonames.org/export/dump/TF.zip"
+        },
+        {
+          "filename": "tf-proof-cimetiere-wms.png",
+          "sha256": "e7380855453b8138867b0bcf7140edf4fe0b8e1f3b50d4edd92c6bf1ccd76515",
+          "uri": "https://lizmap.taaf.fr/index.php/lizmap/service/delizmappublic/Kerguelen_lizmap?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&CRS=CRS%3A84&BBOX=70.0644,-49.5008,70.1000,-49.4862&WIDTH=960&HEIGHT=610&LAYERS=Trait_de_cote__polygone__interieur%2CGolfe_du_Morbihan_-_est%2Ctoponyme_district&STYLES=%2C%2C&FORMAT=image%2Fpng"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point near the chapel symbol on the published official chart. The adjacent named statue is a distinct feature.",
+        "point": [
+          70.2153,
+          -49.3525
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://www.wikidata.org/wiki/Special:EntityData/Q2744496.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "属地历史遗产原规划§3.1.3.2点名风之圣母小教堂及其面向莫尔比昂湾的位置。独立复算Wikidata固定版本，经WMS CRS:84重新投影，距图上标记在Chapelle旁的十字符号约17.0米，距海岸标记为Statue的符号约68.9米。取近似教堂代表点，未用邻近雕塑或站区中心。 三份原件SHA-256匹配。已与截至8270条的现库名称和ID排重，最近语料点为Île du Chat Historic Maritime Landscape, Kerguelen（约15911米），最近组件约3421.6公里。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Representative point near the chapel symbol on the published official chart. The adjacent named statue is a distinct feature.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Terres australes et antarctiques françaises (TAAF)",
+          "Wikidata contributors",
+          "Official Kerguelen public map, TAAF and Service hydrographique et océanographique de la Marine"
+        ],
+        "description": "The Notre-Dame-du-Vent chapel is a named historic landmark overlooking Port-aux-Français and the Golfe du Morbihan. The territory’s historical heritage strategy identifies the chapel and its view over the gulf.",
+        "description_zh": "风之圣母小教堂位于法兰西港，俯瞰莫尔比昂湾。属地历史遗产规划将该教堂及临湾地段列为历史展示地点。",
+        "details": "风之圣母小教堂位于法兰西港，俯瞰莫尔比昂湾。属地历史遗产规划将该教堂及临湾地段列为历史展示地点。",
+        "geography": {
+          "authority_id": "supplement:auth:tf-public:port-aux-francais-notre-dame-du-vent-chapel",
+          "countries": [
+            "TF"
+          ],
+          "note": "Representative point near the chapel symbol on the published official chart. The adjacent named statue is a distinct feature.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The territory’s historical heritage strategy identifies the Notre-Dame-du-Vent chapel overlooking the Golfe du Morbihan.",
+            "id": "auth:tf-public:port-aux-francais-notre-dame-du-vent-chapel:source-1",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises (TAAF)",
+            "revision": "Heritage master plan, section 3.1.3.2, Notre-Dame-du-Vent chapel. Original SHA-256 defed9df568f6357bd90883b31c26a23dbb9ba06ce8fa76845a68596d391c7f8.",
+            "title": "Historical heritage strategy of the French Southern Territories",
+            "uri": "https://taaf.fr/content/uploads/2023/07/2023_PATRIMOINE_SCHEMADIRECTEUR_VOLET_II_PROPOSITIONS_v2_LT_AP_pref.pdf"
+          }
+        },
+        "id": "auth:tf-public:port-aux-francais-notre-dame-du-vent-chapel",
+        "location_precision": null,
+        "names": [
+          "Notre-Dame des Vents",
+          "Église Notre-Dame-du-Vent",
+          "法兰西港风之圣母小教堂"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          70.2153,
+          -49.3525
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The territory’s historical heritage strategy identifies the Notre-Dame-du-Vent chapel overlooking the Golfe du Morbihan.",
+            "id": "auth:tf-public:port-aux-francais-notre-dame-du-vent-chapel:source-1",
+            "license": null,
+            "publisher": "Terres australes et antarctiques françaises (TAAF)",
+            "revision": "Heritage master plan, section 3.1.3.2, Notre-Dame-du-Vent chapel. Original SHA-256 defed9df568f6357bd90883b31c26a23dbb9ba06ce8fa76845a68596d391c7f8.",
+            "title": "Historical heritage strategy of the French Southern Territories",
+            "uri": "https://taaf.fr/content/uploads/2023/07/2023_PATRIMOINE_SCHEMADIRECTEUR_VOLET_II_PROPOSITIONS_v2_LT_AP_pref.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The structured data entry records the chapel’s representative position at Port-aux-Français.",
+            "id": "auth:tf-public:port-aux-francais-notre-dame-du-vent-chapel:source-2",
+            "license": "CC0 1.0",
+            "publisher": "Wikidata contributors",
+            "revision": "Q2744496, P625 statement Q2744496$80BDD9BC-4C92-4930-AF8C-9599AF7D5A18, revision 2569812089. Original SHA-256 5655bcf01b07d6242496bf80b03d4de28bc6672c6635bdfea634f41484b10b3c.",
+            "title": "Notre-Dame des Vents geographic statement",
+            "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q2744496.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The official nautical and topographic chart names the chapel hill and distinguishes the chapel symbol from the coastal statue.",
+            "id": "auth:tf-public:port-aux-francais-notre-dame-du-vent-chapel:source-3",
+            "license": null,
+            "publisher": "Official Kerguelen public map, TAAF and Service hydrographique et océanographique de la Marine",
+            "revision": "Public WMS chart Port-aux-Français and official toponymy, read in longitude/latitude order in CRS:84. Original SHA-256 773a72d4c1b9634b21be0791cf3767239ee2ec2854140b1ca6f8dbba15d55597.",
+            "title": "Port-aux-Français named chapel on the official chart",
+            "uri": "https://lizmap.taaf.fr/index.php/lizmap/service/delizmappublic/Kerguelen_lizmap?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&CRS=CRS%3A84&BBOX=70.2105,-49.35435,70.2196,-49.3491&WIDTH=1010&HEIGHT=650&LAYERS=Port-aux-Francais%2Cpoi%2Ctoponyme_district&STYLES=%2Cavec%20%C3%A9tiquette%20d%C3%A9taill%C3%A9e%2C&FORMAT=image%2Fpng"
+          }
+        ],
+        "source_uri": "https://taaf.fr/content/uploads/2023/07/2023_PATRIMOINE_SCHEMADIRECTEUR_VOLET_II_PROPOSITIONS_v2_LT_AP_pref.pdf",
+        "title": "Notre-Dame-du-Vent Chapel, Port-aux-Français",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "tf-taaf-history-strategy.pdf",
+          "sha256": "defed9df568f6357bd90883b31c26a23dbb9ba06ce8fa76845a68596d391c7f8",
+          "uri": "https://taaf.fr/content/uploads/2023/07/2023_PATRIMOINE_SCHEMADIRECTEUR_VOLET_II_PROPOSITIONS_v2_LT_AP_pref.pdf"
+        },
+        {
+          "filename": "tf-notre-dame-church-wd.json",
+          "sha256": "5655bcf01b07d6242496bf80b03d4de28bc6672c6635bdfea634f41484b10b3c",
+          "uri": "https://www.wikidata.org/wiki/Special:EntityData/Q2744496.json"
+        },
+        {
+          "filename": "tf-proof-church-wms.png",
+          "sha256": "773a72d4c1b9634b21be0791cf3767239ee2ec2854140b1ca6f8dbba15d55597",
+          "uri": "https://lizmap.taaf.fr/index.php/lizmap/service/delizmappublic/Kerguelen_lizmap?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetMap&CRS=CRS%3A84&BBOX=70.2105,-49.35435,70.2196,-49.3491&WIDTH=1010&HEIGHT=650&LAYERS=Port-aux-Francais%2Cpoi%2Ctoponyme_district&STYLES=%2Cavec%20%C3%A9tiquette%20d%C3%A9taill%C3%A9e%2C&FORMAT=image%2Fpng"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "凯尔盖朗墓地岛和风之圣母小教堂"
+}

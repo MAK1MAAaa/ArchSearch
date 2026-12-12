@@ -1,0 +1,333 @@
+{
+  "base_count": 8763,
+  "base_ids_sha256": "a00c323dd3492ccd85d7f84223630befc87f816e4492cbb1488b8c706450b8b3",
+  "base_sites_sha256": "af7890b2a7e104accf940f7d4ad2cbd3e3078aefd9043d1e0a51f7e7a081d507",
+  "cohort_version": "albania-finiq-hadrianopolis-archaeological-sites-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Park-level representative point within the named public mapped extent on the hill above Finiq.",
+        "point": [
+          20.05675,
+          39.91376
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1047641220/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "逐项重新核算原件 SHA。国家文保机构公布第 396 号法令附件物理第9页，图例区分古城核心 A 与外围考古保护 B。POLIS 研究实际物理第1页（印刷116–117）将山丘、卡奥尼亚历史和罗马时期放在同一古城，已更正页锚。ToposText 具名参考点距本点约20米。核对 OSM 1047641220 v13 固定节点序列及独立完整下载，坐标严格在具名古城图斑内。Barrington Atlas 54 物理第8页把 Finiq 的 Phoinike 1 和 near Mesopotam 的现有 Phoinike 2 分列；全库及已绘组团附点排重通过。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Park-level representative point within the named public mapped extent on the hill above Finiq.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Municipality of Finiq",
+          "Albanian National Institute of Cultural Heritage",
+          "POLIS University Press",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The archaeological park on the hill above Finiq protects the remains of ancient Phoinike, a political centre of the Chaonians. The ruins include fortifications, a theatre and other urban remains.",
+        "description_zh": "菲尼克村上方山丘上的考古公园保护古城菲尼克遗存。该城曾是卡奥尼亚人的政治中心，遗存包括城郭、剧场及其他城市构筑物。",
+        "details": "菲尼克村上方山丘上的考古公园保护古城菲尼克遗存。该城曾是卡奥尼亚人的政治中心，遗存包括城郭、剧场及其他城市构筑物。",
+        "geography": {
+          "authority_id": "supplement:auth:al-public:finiq-phoinike-archaeological-park",
+          "countries": [
+            "AL"
+          ],
+          "note": "Park-level representative point within the named public mapped extent on the hill above Finiq.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The municipality describes the ancient centre and its distinct archaeological remains on the hill.",
+            "id": "auth:al-public:finiq-phoinike-archaeological-park:source-1",
+            "license": null,
+            "publisher": "Municipality of Finiq",
+            "revision": "Municipal public heritage profile. Original SHA-256 fb9b937b041e816e987732ccc97bb80f7b452042df859f2190d9e8332db74e57.",
+            "title": "Parku arkeologjik i Finiqit",
+            "uri": "https://bfiniq.gov.al/parku-arkeologjik-i-finiqit/"
+          }
+        },
+        "id": "auth:al-public:finiq-phoinike-archaeological-park",
+        "location_precision": null,
+        "names": [
+          "菲尼克考古公园",
+          "Parku Arkeologjik i Finiqit",
+          "Phoinike (Finiq)",
+          "Phoenice (Finiq)"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          20.05675,
+          39.91376
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The municipality describes the ancient centre and its distinct archaeological remains on the hill.",
+            "id": "auth:al-public:finiq-phoinike-archaeological-park:source-1",
+            "license": null,
+            "publisher": "Municipality of Finiq",
+            "revision": "Municipal public heritage profile. Original SHA-256 fb9b937b041e816e987732ccc97bb80f7b452042df859f2190d9e8332db74e57.",
+            "title": "Parku arkeologjik i Finiqit",
+            "uri": "https://bfiniq.gov.al/parku-arkeologjik-i-finiqit/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The legal annex maps the ancient fortification zone separately from the wider archaeological protection zone.",
+            "id": "auth:al-public:finiq-phoinike-archaeological-park:source-2",
+            "license": null,
+            "publisher": "Albanian National Institute of Cultural Heritage",
+            "revision": "Decision no. 396 of 31 March 2005, map annex, physical page 9. Original SHA-256 46652a50ad8cd9c439aba53ac357e0a64033bd82eb236aee0023ab3b4fd8add6.",
+            "title": "Decision 396 of 31 March 2005, Finiq archaeological park map",
+            "uri": "https://iktk.gov.al/wp-content/uploads/2021/05/VENDIM-396-date-31.3.2005-Kufijte-dhe-rregullorja-e-administrimit-te-Praqeve-Arkeologjike.pdf#page=9"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Places the ancient urban site on the hill overlooking the present village and discusses its Chaonian and Roman remains.",
+            "id": "auth:al-public:finiq-phoinike-archaeological-park:source-3",
+            "license": null,
+            "publisher": "POLIS University Press",
+            "revision": "DOI 10.37199/o41009108, physical page 1 (printed pp. 116–117). Original SHA-256 a002f5ad33a3cb4b9dffbfcb20a1ce5e1e9a8171a740facd1de8041d92b27bf2.",
+            "title": "Research on the historic landscape of Phoinike",
+            "uri": "https://press.universitetipolis.edu.al/wp-content/uploads/2024/10/4_44_44_4_MPA_MPA_MPA.pdf#page=1"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named public archaeological perimeter with complete member coordinates.",
+            "id": "auth:al-public:finiq-phoinike-archaeological-park:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1047641220 version 13, full geometry. Original SHA-256 c7d00d17aaca975ffd2e739a10ca7f916f73c4fb10e96bbf276218e3a1630429.",
+            "title": "Parku Arkeologjik i Finiqit",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1047641220/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Versioned site name and member sequence for the independently identified location.",
+            "id": "auth:al-public:finiq-phoinike-archaeological-park:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1047641220, fixed version 13. Original SHA-256 d244575f9c1d0ab68ba33f8182df0afa1c120a1e38f2496dcc03700251e1af27.",
+            "title": "Parku Arkeologjik i Finiqit",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1047641220/13.json"
+          }
+        ],
+        "source_uri": "https://bfiniq.gov.al/parku-arkeologjik-i-finiqit/",
+        "title": "Phoinike Archaeological Park, Finiq",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "al-finiq-municipal.html",
+          "sha256": "fb9b937b041e816e987732ccc97bb80f7b452042df859f2190d9e8332db74e57",
+          "uri": "https://bfiniq.gov.al/parku-arkeologjik-i-finiqit/"
+        },
+        {
+          "filename": "al-finiq-protection-2005.pdf",
+          "sha256": "46652a50ad8cd9c439aba53ac357e0a64033bd82eb236aee0023ab3b4fd8add6",
+          "uri": "https://iktk.gov.al/wp-content/uploads/2021/05/VENDIM-396-date-31.3.2005-Kufijte-dhe-rregullorja-e-administrimit-te-Praqeve-Arkeologjike.pdf#page=9"
+        },
+        {
+          "filename": "al-finiq-research.pdf",
+          "sha256": "a002f5ad33a3cb4b9dffbfcb20a1ce5e1e9a8171a740facd1de8041d92b27bf2",
+          "uri": "https://press.universitetipolis.edu.al/wp-content/uploads/2024/10/4_44_44_4_MPA_MPA_MPA.pdf#page=1"
+        },
+        {
+          "filename": "al-finiq-way.json",
+          "sha256": "c7d00d17aaca975ffd2e739a10ca7f916f73c4fb10e96bbf276218e3a1630429",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1047641220/full.json"
+        },
+        {
+          "filename": "al-finiq-fixed.json",
+          "sha256": "d244575f9c1d0ab68ba33f8182df0afa1c120a1e38f2496dcc03700251e1af27",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1047641220/13.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point within the public archaeological site boundary near the theatre and baths.",
+        "point": [
+          20.22471,
+          39.99642
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/541697414/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "重新核实所有来源原件 SHA。马切拉塔大学田野项目及 SOMA 研究物理第2页分别证明更早聚落、罗马城、剧场及浴场，国家旅游机构把 Sofratikë 古剧场列一级文化遗产。独立渲染意大利雅典考古学校原刊物理第31页图27正射图，核对剧场与城市研究平面图。重算 OSM 541697414 v15 全闭合节点，候选点落在具名公开遗址院落图斑范围，距独立具名剧场节点约12米；代表可见考古范围，不当作古城界或墓区点。将英语加热方式收敛为 baths，与文献和中文一致。Omphalion 与同名其他罗马城独立，查全量与组团附点无重复。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point within the public archaeological site boundary near the theatre and baths.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "University of Macerata",
+          "Albanian National Tourism Agency",
+          "Roberto Perna, University of Macerata research repository",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Excavations near Sofratikë identified the Roman town of Hadrianopolis, including a theatre and baths. The town developed over an earlier settlement in the Drino valley.",
+        "description_zh": "索弗拉蒂凯附近的考古发掘确认了罗马城镇哈德里亚诺波利斯，包括剧场和浴场。这座城镇形成于德里诺河谷一处更早的聚落。",
+        "details": "索弗拉蒂凯附近的考古发掘确认了罗马城镇哈德里亚诺波利斯，包括剧场和浴场。这座城镇形成于德里诺河谷一处更早的聚落。",
+        "geography": {
+          "authority_id": "supplement:auth:al-public:sofratike-hadrianopolis-roman-town",
+          "countries": [
+            "AL"
+          ],
+          "note": "Representative point within the public archaeological site boundary near the theatre and baths.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The excavation team identifies the earlier settlement and Roman town, theatre and baths.",
+            "id": "auth:al-public:sofratike-hadrianopolis-roman-town:source-1",
+            "license": null,
+            "publisher": "University of Macerata",
+            "revision": "Public university field project summary. Original SHA-256 67d53aedbec7763cbdd48041be037597ef397be1939b6e5d8ad27d324f0ff614.",
+            "title": "Hadrianopolis field excavation, Sofratikë",
+            "uri": "https://www.unimc.it/it/around_unimc/progetti-scavi-centri-di-ricerca/scavi-ad-hadrianopolis-sofratike-albania"
+          }
+        },
+        "id": "auth:al-public:sofratike-hadrianopolis-roman-town",
+        "location_precision": null,
+        "names": [
+          "索弗拉蒂凯哈德里亚诺波利斯古城",
+          "Adrianopoli",
+          "Andrianopol",
+          "Hadrianopolis (Sofratikë)"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          20.22471,
+          39.99642
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The excavation team identifies the earlier settlement and Roman town, theatre and baths.",
+            "id": "auth:al-public:sofratike-hadrianopolis-roman-town:source-1",
+            "license": null,
+            "publisher": "University of Macerata",
+            "revision": "Public university field project summary. Original SHA-256 67d53aedbec7763cbdd48041be037597ef397be1939b6e5d8ad27d324f0ff614.",
+            "title": "Hadrianopolis field excavation, Sofratikë",
+            "uri": "https://www.unimc.it/it/around_unimc/progetti-scavi-centri-di-ricerca/scavi-ad-hadrianopolis-sofratike-albania"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The national tourism agency locates the publicly listed theatre near Sofratikë in Dropull.",
+            "id": "auth:al-public:sofratike-hadrianopolis-roman-town:source-2",
+            "license": null,
+            "publisher": "Albanian National Tourism Agency",
+            "revision": "Official public archaeology page dated 15 January 2026. Original SHA-256 a03404107ed43eb489ce1b4d2dfab3e2b9c4fc805a9fa65a971aee6667038fa1.",
+            "title": "Andrianopol archaeology and public theatre site",
+            "uri": "https://akt.gov.al/site-arkeologjike/andrianopol/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Summarises archaeological investigations of the Roman town and its earlier occupation.",
+            "id": "auth:al-public:sofratike-hadrianopolis-roman-town:source-3",
+            "license": null,
+            "publisher": "Roberto Perna, University of Macerata research repository",
+            "revision": "SOMA 2012 proceedings, physical page 2. Original SHA-256 a5ef6c9cc1bad4401d4f13ee8034d9623cef591e489860828a5daefb5ef7548d.",
+            "title": "Hadrianopolis: Monumental and Economic Evolution",
+            "uri": "https://u-pad.unimc.it/retrieve/de3e5026-5dbf-83cd-e053-3a05fe0a1d44/Hadrianopolis_Soma.pdf#page=2"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named public archaeological perimeter with complete member coordinates.",
+            "id": "auth:al-public:sofratike-hadrianopolis-roman-town:source-4",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 541697414 version 15, full geometry. Original SHA-256 8c1302d1e6e780c9ef2ade0600723a398a65f61c1077689cdfe18d8a229a8a7a.",
+            "title": "Adrianopoli",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/541697414/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Versioned site name and member sequence for the independently identified location.",
+            "id": "auth:al-public:sofratike-hadrianopolis-roman-town:source-5",
+            "license": "ODbL 1.0, © OpenStreetMap contributors",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 541697414, fixed version 15. Original SHA-256 a317abc84a0e38d09fd387eb43f4b76ff179bf97d75e569d9e21c70e0d5590c8.",
+            "title": "Adrianopoli",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/541697414/15.json"
+          }
+        ],
+        "source_uri": "https://www.unimc.it/it/around_unimc/progetti-scavi-centri-di-ricerca/scavi-ad-hadrianopolis-sofratike-albania",
+        "title": "Hadrianopolis Archaeological Site, Sofratikë",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "al-hadrianopolis-unimc.html",
+          "sha256": "67d53aedbec7763cbdd48041be037597ef397be1939b6e5d8ad27d324f0ff614",
+          "uri": "https://www.unimc.it/it/around_unimc/progetti-scavi-centri-di-ricerca/scavi-ad-hadrianopolis-sofratike-albania"
+        },
+        {
+          "filename": "al-hadrianopolis-tourism.html",
+          "sha256": "a03404107ed43eb489ce1b4d2dfab3e2b9c4fc805a9fa65a971aee6667038fa1",
+          "uri": "https://akt.gov.al/site-arkeologjike/andrianopol/"
+        },
+        {
+          "filename": "al-hadrianopolis-research.pdf",
+          "sha256": "a5ef6c9cc1bad4401d4f13ee8034d9623cef591e489860828a5daefb5ef7548d",
+          "uri": "https://u-pad.unimc.it/retrieve/de3e5026-5dbf-83cd-e053-3a05fe0a1d44/Hadrianopolis_Soma.pdf#page=2"
+        },
+        {
+          "filename": "al-hadrianopolis-way.json",
+          "sha256": "8c1302d1e6e780c9ef2ade0600723a398a65f61c1077689cdfe18d8a229a8a7a",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/541697414/full.json"
+        },
+        {
+          "filename": "al-hadrianopolis-fixed.json",
+          "sha256": "a317abc84a0e38d09fd387eb43f4b76ff179bf97d75e569d9e21c70e0d5590c8",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/541697414/15.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "阿尔巴尼亚菲尼克和哈德里亚诺波利斯考古遗址"
+}

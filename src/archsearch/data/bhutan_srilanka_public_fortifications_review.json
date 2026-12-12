@@ -1,0 +1,527 @@
+{
+  "base_count": 8013,
+  "base_ids_sha256": "9d68b31c0d0ada329012f485e75d921cf0cec621c3264e25fc0d5c638b15b7f7",
+  "base_sites_sha256": "b849e5b8e74d74b0470e918d75f0ca4bf10d6629a12e1b10ccbedfae28ea37ad",
+  "cohort_version": "bhutan-srilanka-public-fortifications-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Compound-level representative point of the named historical fortress in the public government register.",
+        "point": [
+          89.882844,
+          27.07101
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://nsdi.systems.gov.bt/server/rest/services/Hosted/Regsitered_Heritage_sites_of_Bhutan/FeatureServer/0/query?where=1%3D1&outFields=fid%2Cname%2Cdescriptio&outSR=4326&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "NSDI feature 43 geometry matches to six places WGS 84. Dagana guide's printed page 21 confirms the ridge, alias and Daga governor's seat. The 2012 UNESCO submission lists five tentative complexes and gives [89.8797222,27.0700000], about 329 m away. Separately named modern OSM townhall node 6229764636 corroborates the current government compound within 12 m; the implied modern footprint is preferred to the older tentative pin. Checked full names and plotted sidecars.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "Compound-level representative point of the named historical fortress in the public government register.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Bhutan National Commission for UNESCO",
+          "Dagana district tourism guide",
+          "National Spatial Data Infrastructure, Bhutan"
+        ],
+        "description": "This ridge-top fortress above the Dagana valley was the seat of the Daga governors. It appears in Bhutan's tentative World Heritage submission on dzongs.",
+        "description_zh": "达加扎西央孜宗堡建在达加纳山谷上方的山脊。这里曾是不丹达加地方长官驻地，列入不丹宗堡系列的世界遗产预备名录。",
+        "details": "达加扎西央孜宗堡建在达加纳山谷上方的山脊。这里曾是不丹达加地方长官驻地，列入不丹宗堡系列的世界遗产预备名录。",
+        "geography": {
+          "authority_id": "supplement:auth:bt-public:daga-trashiyangtse-dzong",
+          "countries": [
+            "BT"
+          ],
+          "note": "Compound-level representative point of the named historical fortress in the public government register.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The national tentative-list submission names Dagana Dzong as one of five complexes.",
+            "id": "auth:bt-public:daga-trashiyangtse-dzong:source-1",
+            "license": null,
+            "publisher": "Bhutan National Commission for UNESCO",
+            "revision": "Bhutan tentative list, reference 5695, 8 March 2012. Original SHA-256 e10f1bb0e865dabae1d7f8151d96ebf7cf4d7fdd2c10eeec8041595b901a1193.",
+            "title": "Dzongs: the centre of temporal and religious authorities",
+            "uri": "https://whc.unesco.org/en/tentativelists/5695/"
+          }
+        },
+        "id": "auth:bt-public:daga-trashiyangtse-dzong",
+        "location_precision": null,
+        "names": [
+          "Dagana Dzong",
+          "Lho Darkar Trashiyangtse Dzong",
+          "达加扎西央孜宗堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          89.882844,
+          27.07101
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The national tentative-list submission names Dagana Dzong as one of five complexes.",
+            "id": "auth:bt-public:daga-trashiyangtse-dzong:source-1",
+            "license": null,
+            "publisher": "Bhutan National Commission for UNESCO",
+            "revision": "Bhutan tentative list, reference 5695, 8 March 2012. Original SHA-256 e10f1bb0e865dabae1d7f8151d96ebf7cf4d7fdd2c10eeec8041595b901a1193.",
+            "title": "Dzongs: the centre of temporal and religious authorities",
+            "uri": "https://whc.unesco.org/en/tentativelists/5695/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The illustrated guide identifies this fortress on a ridge overlooking the valley as the seat of the Daga governors.",
+            "id": "auth:bt-public:daga-trashiyangtse-dzong:source-2",
+            "license": null,
+            "publisher": "Dagana district tourism guide",
+            "revision": "p. 21, Daga Trashiyangtse Dzong; printed visitor guide reproduced by GRAT. Original SHA-256 4e575a1bad06aee7e36168b99e1ebb0f777b75aa9c639c65c2e4374b854b1fa2.",
+            "title": "Dagana Tourism Attractions",
+            "uri": "https://www.grat.at/wp-content/uploads/2024/10/TAB-Dagana-compressed.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The open dataset identifies feature 43 as Daga Trashiyangtse Dzong.",
+            "id": "auth:bt-public:daga-trashiyangtse-dzong:source-3",
+            "license": null,
+            "publisher": "National Spatial Data Infrastructure, Bhutan",
+            "revision": "Published WGS 84 point, fixed 198-record national service response. This named government point is used in preference to the older tentative-list pin. Original SHA-256 788b46d19265c8b6d8a8a93dbfeb802e457fbc141506e8865fed4c8a317ecff4.",
+            "title": "Registered Heritage sites of Bhutan",
+            "uri": "https://nsdi.systems.gov.bt/server/rest/services/Hosted/Regsitered_Heritage_sites_of_Bhutan/FeatureServer/0/query?where=1%3D1&outFields=fid%2Cname%2Cdescriptio&outSR=4326&f=json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/5695/",
+        "title": "Daga Trashiyangtse Dzong",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bt-dzongs-unesco.html",
+          "sha256": "e10f1bb0e865dabae1d7f8151d96ebf7cf4d7fdd2c10eeec8041595b901a1193",
+          "uri": "https://whc.unesco.org/en/tentativelists/5695/"
+        },
+        {
+          "filename": "bt-dagana-attractions.pdf",
+          "sha256": "4e575a1bad06aee7e36168b99e1ebb0f777b75aa9c639c65c2e4374b854b1fa2",
+          "uri": "https://www.grat.at/wp-content/uploads/2024/10/TAB-Dagana-compressed.pdf"
+        },
+        {
+          "filename": "bt-nsdi-open-points.json",
+          "sha256": "788b46d19265c8b6d8a8a93dbfeb802e457fbc141506e8865fed4c8a317ecff4",
+          "uri": "https://nsdi.systems.gov.bt/server/rest/services/Hosted/Regsitered_Heritage_sites_of_Bhutan/FeatureServer/0/query?where=1%3D1&outFields=fid%2Cname%2Cdescriptio&outSR=4326&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Compound-level representative point of the named historical fortress in the public government register.",
+        "point": [
+          89.727748,
+          27.903923
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://nsdi.systems.gov.bt/server/rest/services/Hosted/Regsitered_Heritage_sites_of_Bhutan/FeatureServer/0/query?where=1%3D1&outFields=fid%2Cname%2Cdescriptio&outSR=4326&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "NSDI feature 45 is the exact Gasa Tashi Thongmen Dzong, not the district centroid. The district page and Bhutan's conservation division report confirm the structure and work on the utse tower and district office wing. The same named public location in the elevation map corroborates the location within 19 m. Some third-party records place the castle roughly 1.6 to 4.2 km west, so the named government feature plus independent nearby mapped place was retained. Checked full names and plotted sidecars.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "Compound-level representative point of the named historical fortress in the public government register.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Gasa Dzongkhag Administration",
+          "Division for Conservation of Heritage Sites, Bhutan",
+          "National Spatial Data Infrastructure, Bhutan"
+        ],
+        "description": "Gasa Dzong is a fortified heritage complex recorded by the district administration. The Bhutanese conservation project documents work on its utse tower and other buildings.",
+        "description_zh": "加萨宗堡是加萨县政府公开列出的历史堡垒建筑群。不丹文物保护项目记载了对中央塔楼等建筑的维修。",
+        "details": "加萨宗堡是加萨县政府公开列出的历史堡垒建筑群。不丹文物保护项目记载了对中央塔楼等建筑的维修。",
+        "geography": {
+          "authority_id": "supplement:auth:bt-public:gasa-tashi-thongmen-dzong",
+          "countries": [
+            "BT"
+          ],
+          "note": "Compound-level representative point of the named historical fortress in the public government register.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The district administration identifies and names the Gasa Dzong site.",
+            "id": "auth:bt-public:gasa-tashi-thongmen-dzong:source-1",
+            "license": null,
+            "publisher": "Gasa Dzongkhag Administration",
+            "revision": "Gasa district government location page. Original SHA-256 6f13ed1f9a21013d695d267cf7a5c2d47fe46222e8fde8d9dd28d6c80059b4b3.",
+            "title": "Gasa Dzong, Bhutan",
+            "uri": "https://gasa.gov.bt/locations/gasa-dzong-bhutan/"
+          }
+        },
+        "id": "auth:bt-public:gasa-tashi-thongmen-dzong",
+        "location_precision": null,
+        "names": [
+          "Gasa Dzong",
+          "Gasa Tashithongmoen Dzong",
+          "加萨扎西通门宗堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          89.727748,
+          27.903923
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The district administration identifies and names the Gasa Dzong site.",
+            "id": "auth:bt-public:gasa-tashi-thongmen-dzong:source-1",
+            "license": null,
+            "publisher": "Gasa Dzongkhag Administration",
+            "revision": "Gasa district government location page. Original SHA-256 6f13ed1f9a21013d695d267cf7a5c2d47fe46222e8fde8d9dd28d6c80059b4b3.",
+            "title": "Gasa Dzong, Bhutan",
+            "uri": "https://gasa.gov.bt/locations/gasa-dzong-bhutan/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The illustrated report records conservation of the utse tower and the district office wing.",
+            "id": "auth:bt-public:gasa-tashi-thongmen-dzong:source-2",
+            "license": null,
+            "publisher": "Division for Conservation of Heritage Sites, Bhutan",
+            "revision": "pp. 5–6; digitised public copy hosted by DocsLib. Original SHA-256 f5afb285b0760decf8e6e39345e3fcf2f97f25d21fd9da8907a97f366d4b3d77.",
+            "title": "Gasa Tashithongmoen Dzong Conservation Project",
+            "uri": "https://docslib.org/doc/889896/gasa-tashithongmoen-dzong-conservation-project"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The open dataset identifies feature 45 as Gasa Tashi Thongmen Dzong.",
+            "id": "auth:bt-public:gasa-tashi-thongmen-dzong:source-3",
+            "license": null,
+            "publisher": "National Spatial Data Infrastructure, Bhutan",
+            "revision": "Published WGS 84 point, fixed 198-record national service response. Original SHA-256 788b46d19265c8b6d8a8a93dbfeb802e457fbc141506e8865fed4c8a317ecff4.",
+            "title": "Registered Heritage sites of Bhutan",
+            "uri": "https://nsdi.systems.gov.bt/server/rest/services/Hosted/Regsitered_Heritage_sites_of_Bhutan/FeatureServer/0/query?where=1%3D1&outFields=fid%2Cname%2Cdescriptio&outSR=4326&f=json"
+          }
+        ],
+        "source_uri": "https://gasa.gov.bt/locations/gasa-dzong-bhutan/",
+        "title": "Gasa Tashi Thongmen Dzong",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bt-gasa-gov.html",
+          "sha256": "6f13ed1f9a21013d695d267cf7a5c2d47fe46222e8fde8d9dd28d6c80059b4b3",
+          "uri": "https://gasa.gov.bt/locations/gasa-dzong-bhutan/"
+        },
+        {
+          "filename": "bt-doc-gasa-mirror.html",
+          "sha256": "f5afb285b0760decf8e6e39345e3fcf2f97f25d21fd9da8907a97f366d4b3d77",
+          "uri": "https://docslib.org/doc/889896/gasa-tashithongmoen-dzong-conservation-project"
+        },
+        {
+          "filename": "bt-nsdi-open-points.json",
+          "sha256": "788b46d19265c8b6d8a8a93dbfeb802e457fbc141506e8865fed4c8a317ecff4",
+          "uri": "https://nsdi.systems.gov.bt/server/rest/services/Hosted/Regsitered_Heritage_sites_of_Bhutan/FeatureServer/0/query?where=1%3D1&outFields=fid%2Cname%2Cdescriptio&outSR=4326&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Compound-level representative point of the named historical fortress in the public government register.",
+        "point": [
+          89.432621,
+          27.856814
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://nsdi.systems.gov.bt/server/rest/services/Hosted/Regsitered_Heritage_sites_of_Bhutan/FeatureServer/0/query?where=1%3D1&outFields=fid%2Cname%2Cdescriptio&outSR=4326&f=json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "NSDI feature 135 matches the named mountain compound. National Museum article describes the 1897 and 2011 damage and explicitly documents post-reconstruction consecration; Bhutan collection item 0061 confirms the alias. The independent geolocated 2009 image object location matches within 5 m. Distinct from Thimphu Tashichho Dzong and similarly transliterated settlements. Checked full names and plotted sidecars.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "Compound-level representative point of the named historical fortress in the public government register.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Museum of Bhutan",
+          "Department of Culture and Dzongkha Development, Bhutan",
+          "National Spatial Data Infrastructure, Bhutan"
+        ],
+        "description": "After damage from successive earthquakes, the Bhutanese conservation project restored this historic mountain fortress. The National Museum records the consecration of the reconstructed dzong.",
+        "description_zh": "不丹林芝玉嘉宗堡是一座山地历史堡垒，曾遭多次地震破坏。不丹国家博物馆记载了修复工程和宗堡复建后的开光仪式。",
+        "details": "不丹林芝玉嘉宗堡是一座山地历史堡垒，曾遭多次地震破坏。不丹国家博物馆记载了修复工程和宗堡复建后的开光仪式。",
+        "geography": {
+          "authority_id": "supplement:auth:bt-public:lingzhi-yugyal-dzong",
+          "countries": [
+            "BT"
+          ],
+          "note": "Compound-level representative point of the named historical fortress in the public government register.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The national museum describes the earthquake damage and the consecration after reconstruction.",
+            "id": "auth:bt-public:lingzhi-yugyal-dzong:source-1",
+            "license": null,
+            "publisher": "National Museum of Bhutan",
+            "revision": "National Museum report, 17 May 2025. Original SHA-256 bce78ec0a9a29c7de38e5f49991cb0054f0d54060c4b4c279e384a0bd7a5fa12.",
+            "title": "Lingzhi Dzong Conservation Project: A Symbol of Bhutan’s Enduring Heritage",
+            "uri": "https://www.museums.gov.bt/news-events/lingzhi-dzong-conservation-project-a-symbol-of-bhutan-s-enduring-heritage"
+          }
+        },
+        "id": "auth:bt-public:lingzhi-yugyal-dzong",
+        "location_precision": null,
+        "names": [
+          "Lingzhi Yugyal Dzong",
+          "Lingzhi Yügyal Dzong",
+          "林芝玉嘉宗堡（不丹）"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          89.432621,
+          27.856814
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The national museum describes the earthquake damage and the consecration after reconstruction.",
+            "id": "auth:bt-public:lingzhi-yugyal-dzong:source-1",
+            "license": null,
+            "publisher": "National Museum of Bhutan",
+            "revision": "National Museum report, 17 May 2025. Original SHA-256 bce78ec0a9a29c7de38e5f49991cb0054f0d54060c4b4c279e384a0bd7a5fa12.",
+            "title": "Lingzhi Dzong Conservation Project: A Symbol of Bhutan’s Enduring Heritage",
+            "uri": "https://www.museums.gov.bt/news-events/lingzhi-dzong-conservation-project-a-symbol-of-bhutan-s-enduring-heritage"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The government heritage collection identifies the mountain dzong by its alternate name and location.",
+            "id": "auth:bt-public:lingzhi-yugyal-dzong:source-2",
+            "license": null,
+            "publisher": "Department of Culture and Dzongkha Development, Bhutan",
+            "revision": "Re-Heritage public collection item 0061. Original SHA-256 b1bbaccbd0e5cf085a639e8568e645cd992f991e1d9e298d6fc1a0694e17759e.",
+            "title": "Lingzhi Yugyal Dzong",
+            "uri": "https://dcdd.moha.gov.bt/collection/lingzhi-yugyal-dzong/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The open dataset identifies feature 135 as Lingzhi Dzong.",
+            "id": "auth:bt-public:lingzhi-yugyal-dzong:source-3",
+            "license": null,
+            "publisher": "National Spatial Data Infrastructure, Bhutan",
+            "revision": "Published WGS 84 point, fixed 198-record national service response. Original SHA-256 788b46d19265c8b6d8a8a93dbfeb802e457fbc141506e8865fed4c8a317ecff4.",
+            "title": "Registered Heritage sites of Bhutan",
+            "uri": "https://nsdi.systems.gov.bt/server/rest/services/Hosted/Regsitered_Heritage_sites_of_Bhutan/FeatureServer/0/query?where=1%3D1&outFields=fid%2Cname%2Cdescriptio&outSR=4326&f=json"
+          }
+        ],
+        "source_uri": "https://www.museums.gov.bt/news-events/lingzhi-dzong-conservation-project-a-symbol-of-bhutan-s-enduring-heritage",
+        "title": "Lingzhi Dzong",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "bt-lingzhi-museum.html",
+          "sha256": "bce78ec0a9a29c7de38e5f49991cb0054f0d54060c4b4c279e384a0bd7a5fa12",
+          "uri": "https://www.museums.gov.bt/news-events/lingzhi-dzong-conservation-project-a-symbol-of-bhutan-s-enduring-heritage"
+        },
+        {
+          "filename": "bt-lingzhi-collection.html",
+          "sha256": "b1bbaccbd0e5cf085a639e8568e645cd992f991e1d9e298d6fc1a0694e17759e",
+          "uri": "https://dcdd.moha.gov.bt/collection/lingzhi-yugyal-dzong/"
+        },
+        {
+          "filename": "bt-nsdi-open-points.json",
+          "sha256": "788b46d19265c8b6d8a8a93dbfeb802e457fbc141506e8865fed4c8a317ecff4",
+          "uri": "https://nsdi.systems.gov.bt/server/rest/services/Hosted/Regsitered_Heritage_sites_of_Bhutan/FeatureServer/0/query?where=1%3D1&outFields=fid%2Cname%2Cdescriptio&outSR=4326&f=json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Mapped representative site within the fortified former capital, covering the archaeological site rather than one excavated find.",
+        "point": [
+          80.311474,
+          7.815971
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/3093899453.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Reconstructed exact OSM v2 named archaeological point [80.311474,7.815971]. National Trust pp. 8–9 independently identify the former capital, surviving concentric ramparts, plateau foundation and Lion Staircase. Parliament-filed archaeology report PDF p. 39 separately lists site maintenance in Kurunegala/Maho and distinguishes museum entries. The Central Cultural Fund's public site listing independently confirms its identity. This is a compound-level point and separate from Dambadeniya, Sigiriya, and any prior Sri Lanka point.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Independent source reviewer /root/china_mainland",
+        "status": "approved"
+      },
+      "scope_note": "Mapped representative site within the fortified former capital, covering the archaeological site rather than one excavated find.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Trust – Sri Lanka",
+          "Department of Archaeology, Sri Lanka",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The fortified former capital includes the remains of ramparts, a palace terrace on the rock and a carved ceremonial stair.",
+        "description_zh": "亚帕胡瓦是斯里兰卡曾经的都城。岩堡有城垣遗迹、位于岩石台地的宫殿基址，以及带石雕的仪式阶梯。",
+        "details": "亚帕胡瓦是斯里兰卡曾经的都城。岩堡有城垣遗迹、位于岩石台地的宫殿基址，以及带石雕的仪式阶梯。",
+        "geography": {
+          "authority_id": "supplement:auth:lk-public:yapahuwa-fortified-capital",
+          "countries": [
+            "LK"
+          ],
+          "note": "Mapped representative site within the fortified former capital, covering the archaeological site rather than one excavated find.",
+          "point_count": 1,
+          "regions": [
+            "asia-pacific"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The National Trust identifies the fortified capital, its rock and palace plateau, and its approach staircase.",
+            "id": "auth:lk-public:yapahuwa-fortified-capital:source-1",
+            "license": null,
+            "publisher": "National Trust – Sri Lanka",
+            "revision": "Public educational guide for 25 August 2007, pp. 8–9. Original SHA-256 f10ccf383639d7673dfec6646f3f4ccce4eb0a592593093c8e46f4b0a5ba77c6.",
+            "title": "Quarterly Tours No. 6: Yapahuwa",
+            "uri": "https://thenationaltrust.lk/wp-content/uploads/2018/06/National-Trust-6-Padeniya.pdf"
+          }
+        },
+        "id": "auth:lk-public:yapahuwa-fortified-capital",
+        "location_precision": null,
+        "names": [
+          "Yapahuwa",
+          "Yapahuwa Citadel",
+          "亚帕胡瓦岩堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          80.311474,
+          7.815971
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The National Trust identifies the fortified capital, its rock and palace plateau, and its approach staircase.",
+            "id": "auth:lk-public:yapahuwa-fortified-capital:source-1",
+            "license": null,
+            "publisher": "National Trust – Sri Lanka",
+            "revision": "Public educational guide for 25 August 2007, pp. 8–9. Original SHA-256 f10ccf383639d7673dfec6646f3f4ccce4eb0a592593093c8e46f4b0a5ba77c6.",
+            "title": "Quarterly Tours No. 6: Yapahuwa",
+            "uri": "https://thenationaltrust.lk/wp-content/uploads/2018/06/National-Trust-6-Padeniya.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The archaeology department lists separate work at Yapahuwa in its published programme.",
+            "id": "auth:lk-public:yapahuwa-fortified-capital:source-2",
+            "license": null,
+            "publisher": "Department of Archaeology, Sri Lanka",
+            "revision": "North Western Province, Kurunegala programme in the departmental report filed in Parliament. Original SHA-256 27856602bfd95f0159ce89667ddec1c6a6e1a34484dd2eed77029f379e54ecb7.",
+            "title": "Annual Performance Report 2024",
+            "uri": "https://www.parliament.lk/uploads/businessdocs/english/23324_english_2026-03-06.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The mapped archaeological feature is separately named Yapahuwa.",
+            "id": "auth:lk-public:yapahuwa-fortified-capital:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 3093899453, version 2. Original SHA-256 80110563f54761d9129d272315ff4ab7d4d3f5713d53208651e24cb1989ac29c.",
+            "title": "Yapahuwa archaeological site",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/3093899453.json"
+          }
+        ],
+        "source_uri": "https://thenationaltrust.lk/wp-content/uploads/2018/06/National-Trust-6-Padeniya.pdf",
+        "title": "Yapahuwa Rock Fortress",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "lk-trust-padeniya.pdf",
+          "sha256": "f10ccf383639d7673dfec6646f3f4ccce4eb0a592593093c8e46f4b0a5ba77c6",
+          "uri": "https://thenationaltrust.lk/wp-content/uploads/2018/06/National-Trust-6-Padeniya.pdf"
+        },
+        {
+          "filename": "lk-parliament-arch2024.pdf",
+          "sha256": "27856602bfd95f0159ce89667ddec1c6a6e1a34484dd2eed77029f379e54ecb7",
+          "uri": "https://www.parliament.lk/uploads/businessdocs/english/23324_english_2026-03-06.pdf"
+        },
+        {
+          "filename": "lk-yapahuwa-osm.json",
+          "sha256": "80110563f54761d9129d272315ff4ab7d4d3f5713d53208651e24cb1989ac29c",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/3093899453.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "不丹宗堡及斯里兰卡亚帕胡瓦遗址"
+}

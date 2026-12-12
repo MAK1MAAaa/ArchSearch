@@ -1,0 +1,267 @@
+{
+  "base_count": 8188,
+  "base_ids_sha256": "f2b98471a35aae2a8ee92ad0bab066ffc883f424cfd4e270adaa319b40091738",
+  "base_sites_sha256": "de43a40ed7f9b5933daba7bc75f5799267bdef1bf8c1effbfe4bfd351771c381",
+  "cohort_version": "netherlands-rce-muiderslot-and-loevestein-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point for the named national monument, converted from the official RD grid.",
+        "point": [
+          5.021501,
+          51.816088
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.cultureelerfgoed.nl/openbaar/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=openbaar%3Arijksmonumentpunten&outputFormat=application%2Fjson&srsName=EPSG%3A28992&CQL_FILTER=rijksmonument_nummer%3D10081",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "荷兰国家文保登记 10081 的 PDF 第1页确认河流交汇处的中世纪城堡、护城河与外侧后建棱堡防御工程，运营方另证正式名称。独立查询 RCE WFS CRS84 的同一 .45606，返回 (5.0215, 51.8161)，离候选约1.34米，符合4位小数取整误差。城堡在荷兰水防线保护范围内。本地8164条及5851附属点无这一城堡点，既有水防线最近附属点 Tiel Inundation Canal 约27.335公里。按单独注册的城堡建筑群解释，复核 WFS CC BY 4.0 署名。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "独立资料复核代理 global_africa_asia",
+        "status": "approved"
+      },
+      "scope_note": "Representative point for the named national monument, converted from the official RD grid.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cultural Heritage Agency of the Netherlands",
+          "Slot Loevestein public castle museum"
+        ],
+        "description": "The moated medieval castle near the meeting of the Maas and Waal is surrounded by later bastioned fortifications.",
+        "description_zh": "卢夫斯泰因城堡建在马斯河和瓦尔河交汇处附近。中世纪城堡外围保留护城河及后来修筑的棱堡式防御设施。",
+        "details": "卢夫斯泰因城堡建在马斯河和瓦尔河交汇处附近。中世纪城堡外围保留护城河及后来修筑的棱堡式防御设施。",
+        "geography": {
+          "authority_id": "supplement:auth:nl-public:loevestein-castle-fortifications",
+          "countries": [
+            "NL"
+          ],
+          "note": "Representative point for the named national monument, converted from the official RD grid.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The national monument record describes the moated castle and later bastioned rampart near the Maas and Waal.",
+            "id": "auth:nl-public:loevestein-castle-fortifications:source-1",
+            "license": null,
+            "publisher": "Cultural Heritage Agency of the Netherlands",
+            "revision": "Official register PDF, item 10081, description on page 1. Original SHA-256 cb46bbc2c423c3b067d0b3e468bfc7859a692cd5199ebdc9bb583c436d25e5b4.",
+            "title": "National monument register no. 10081: Loevestein Castle and Fortifications",
+            "uri": "https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/10081"
+          }
+        },
+        "id": "auth:nl-public:loevestein-castle-fortifications",
+        "location_precision": null,
+        "names": [
+          "Slot Loevestein",
+          "Castle Loevestein",
+          "卢夫斯泰因城堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          5.021501,
+          51.816088
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The national monument record describes the moated castle and later bastioned rampart near the Maas and Waal.",
+            "id": "auth:nl-public:loevestein-castle-fortifications:source-1",
+            "license": null,
+            "publisher": "Cultural Heritage Agency of the Netherlands",
+            "revision": "Official register PDF, item 10081, description on page 1. Original SHA-256 cb46bbc2c423c3b067d0b3e468bfc7859a692cd5199ebdc9bb583c436d25e5b4.",
+            "title": "National monument register no. 10081: Loevestein Castle and Fortifications",
+            "uri": "https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/10081"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The national monument point for item 10081 has been published in Rijksdriehoek grid.",
+            "id": "auth:nl-public:loevestein-castle-fortifications:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "Cultural Heritage Agency of the Netherlands",
+            "revision": "WFS GetFeature rijksmonumentpunten.45606; RD New coordinates 129783.6834, 425337.6362, converted to WGS 84. Original SHA-256 b57da0e3e5220d3cb4df6c6fdbda186964277391c1380a3ac80be23da6a1a727.",
+            "title": "Rijksmonumenten national register points",
+            "uri": "https://data.geo.cultureelerfgoed.nl/openbaar/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=openbaar%3Arijksmonumentpunten&outputFormat=application%2Fjson&srsName=EPSG%3A28992&CQL_FILTER=rijksmonument_nummer%3D10081"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The castle operator confirms the name and public identity of the historic castle.",
+            "id": "auth:nl-public:loevestein-castle-fortifications:source-3",
+            "license": null,
+            "publisher": "Slot Loevestein public castle museum",
+            "revision": "Official castle visitor website. Original SHA-256 0989a0e126ababeeecc815f9cf4937c9aef8af1fa7b0122271cb889d3ae2f2b3.",
+            "title": "Visitor and heritage information: Loevestein Castle and Fortifications",
+            "uri": "https://www.slotloevestein.nl/en/"
+          }
+        ],
+        "source_uri": "https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/10081",
+        "title": "Loevestein Castle and Fortifications",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nl-loevestein-rce.pdf",
+          "sha256": "cb46bbc2c423c3b067d0b3e468bfc7859a692cd5199ebdc9bb583c436d25e5b4",
+          "uri": "https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/10081"
+        },
+        {
+          "filename": "nl-rce-rijksmonumentpunten-10081.json",
+          "sha256": "b57da0e3e5220d3cb4df6c6fdbda186964277391c1380a3ac80be23da6a1a727",
+          "uri": "https://data.geo.cultureelerfgoed.nl/openbaar/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=openbaar%3Arijksmonumentpunten&outputFormat=application%2Fjson&srsName=EPSG%3A28992&CQL_FILTER=rijksmonument_nummer%3D10081"
+        },
+        {
+          "filename": "nl-loevestein-public-museum.html",
+          "sha256": "0989a0e126ababeeecc815f9cf4937c9aef8af1fa7b0122271cb889d3ae2f2b3",
+          "uri": "https://www.slotloevestein.nl/en/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point for the named national monument, converted from the official RD grid.",
+        "point": [
+          5.071307,
+          52.33436
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.cultureelerfgoed.nl/openbaar/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=openbaar%3Arijksmonumentpunten&outputFormat=application%2Fjson&srsName=EPSG%3A28992&CQL_FILTER=rijksmonument_nummer%3D30107",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "荷兰国家文保登记 30107 的原版 PDF 第1页确认穆伊登 Herengracht 1 的方形城堡、圆形角塔和护城河，城堡博物馆另证公开名称。独立向同一 RCE 公开 WFS 请求 CRS84，注册属性及 feature ID .37170 与原 RD New 沿用同值；4位小数输出 (5.0713, 52.3344)，离候选约4.47米，符合取整差。世界遗产图纸明确 Muiderslot 纳入荷兰水防线大范围，馆方亦列为其中的独立城堡。本地8164条记录、5851附属点无此城堡标点，最近水防线点 Fort along the Pampus 是3.387公里外的独立堡垒。复核游览范围与 WFS CC BY 4.0 署名。其单点身份按国家登记项解释。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "独立资料复核代理 global_africa_asia",
+        "status": "approved"
+      },
+      "scope_note": "Representative point for the named national monument, converted from the official RD grid.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cultural Heritage Agency of the Netherlands",
+          "Rijksmuseum Muiderslot"
+        ],
+        "description": "This square medieval castle at Muiden has round corner towers and lies within a fortified setting with moats.",
+        "description_zh": "默伊德古堡位于穆伊登，是一座带圆形角楼的方形中世纪城堡，四周有防御设施和护城河。",
+        "details": "默伊德古堡位于穆伊登，是一座带圆形角楼的方形中世纪城堡，四周有防御设施和护城河。",
+        "geography": {
+          "authority_id": "supplement:auth:nl-public:muiderslot-castle-muiden",
+          "countries": [
+            "NL"
+          ],
+          "note": "Representative point for the named national monument, converted from the official RD grid.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The national monument record describes the square castle, corner towers, moats and fortified setting.",
+            "id": "auth:nl-public:muiderslot-castle-muiden:source-1",
+            "license": null,
+            "publisher": "Cultural Heritage Agency of the Netherlands",
+            "revision": "Official register PDF, item 30107, description on page 1. Original SHA-256 f3e5c6179992113fe83d0aefb4019d9f2b2b71fa6002eb7a1f35fc40cd165a00.",
+            "title": "National monument register no. 30107: Muiderslot Castle, Muiden",
+            "uri": "https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/30107"
+          }
+        },
+        "id": "auth:nl-public:muiderslot-castle-muiden",
+        "location_precision": null,
+        "names": [
+          "Muiderslot",
+          "Het Muiderslot",
+          "默伊登穆伊德城堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          5.071307,
+          52.33436
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The national monument record describes the square castle, corner towers, moats and fortified setting.",
+            "id": "auth:nl-public:muiderslot-castle-muiden:source-1",
+            "license": null,
+            "publisher": "Cultural Heritage Agency of the Netherlands",
+            "revision": "Official register PDF, item 30107, description on page 1. Original SHA-256 f3e5c6179992113fe83d0aefb4019d9f2b2b71fa6002eb7a1f35fc40cd165a00.",
+            "title": "National monument register no. 30107: Muiderslot Castle, Muiden",
+            "uri": "https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/30107"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The national monument point for item 30107 has been published in Rijksdriehoek grid.",
+            "id": "auth:nl-public:muiderslot-castle-muiden:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "Cultural Heritage Agency of the Netherlands",
+            "revision": "WFS GetFeature rijksmonumentpunten.37170; RD New coordinates 133468.7526, 482983.7138, converted to WGS 84. Original SHA-256 90a64f5f6dcd08d01abba1fdab83ca97ed44b062993d392d25ae8d885cfdfdb3.",
+            "title": "Rijksmonumenten national register points",
+            "uri": "https://data.geo.cultureelerfgoed.nl/openbaar/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=openbaar%3Arijksmonumentpunten&outputFormat=application%2Fjson&srsName=EPSG%3A28992&CQL_FILTER=rijksmonument_nummer%3D30107"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The castle operator confirms the name and public identity of the historic castle.",
+            "id": "auth:nl-public:muiderslot-castle-muiden:source-3",
+            "license": null,
+            "publisher": "Rijksmuseum Muiderslot",
+            "revision": "Official castle visitor website. Original SHA-256 c48fb360bf73af8b4da35078e910410f8619249e8924e86783cb7eed4bee401b.",
+            "title": "Visitor and heritage information: Muiderslot Castle, Muiden",
+            "uri": "https://muiderslot.nl/en/"
+          }
+        ],
+        "source_uri": "https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/30107",
+        "title": "Muiderslot Castle, Muiden",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nl-muiderslot-rce.pdf",
+          "sha256": "f3e5c6179992113fe83d0aefb4019d9f2b2b71fa6002eb7a1f35fc40cd165a00",
+          "uri": "https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/30107"
+        },
+        {
+          "filename": "nl-rce-rijksmonumentpunten-30107.json",
+          "sha256": "90a64f5f6dcd08d01abba1fdab83ca97ed44b062993d392d25ae8d885cfdfdb3",
+          "uri": "https://data.geo.cultureelerfgoed.nl/openbaar/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=openbaar%3Arijksmonumentpunten&outputFormat=application%2Fjson&srsName=EPSG%3A28992&CQL_FILTER=rijksmonument_nummer%3D30107"
+        },
+        {
+          "filename": "nl-muiderslot-public-museum.html",
+          "sha256": "c48fb360bf73af8b4da35078e910410f8619249e8924e86783cb7eed4bee401b",
+          "uri": "https://muiderslot.nl/en/"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "荷兰马伊德斯洛特和洛维斯坦城堡"
+}

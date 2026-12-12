@@ -1,0 +1,1076 @@
+{
+  "base_count": 8425,
+  "base_ids_sha256": "6f9e42c5f6dddf34fda819d433c04dc96edd1ca951aa8ff7d9506411aafa7e35",
+  "base_sites_sha256": "d525fd71f70693d379f785dba20d815e0705edf40cce05c0ad4dffff448090be",
+  "cohort_version": "estonia-public-historic-register-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Unaltered official register representative point.",
+        "point": [
+          27.12970679,
+          58.60386602
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Alatskivi%25'",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "登记7158为庄园主楼原点，登记年代1880至1885年。城堡营运原文确认具名庄园主人设计主楼并取材巴尔莫勒尔城堡。 按公开登记EPSG:4326 GeoJSON经度在前读取，原生点数值复算一致。 原件SHA-256匹配，按8355条主库及组件排重，最近已入库地点或组件为DORPAT Tartu Observatory，约34534米。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Unaltered official register representative point.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Alatskivi Castle",
+          "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium"
+        ],
+        "description": "Alatskivi’s late nineteenth-century manor house was designed by its owner, Arved Georg von Nolcken. Its design took inspiration from Balmoral Castle.",
+        "description_zh": "阿拉特斯基维庄园主楼建于19世纪末，由庄园主人阿韦德·格奥尔格·冯·诺尔肯设计，并借鉴了巴尔莫勒尔城堡。",
+        "details": "阿拉特斯基维庄园主楼建于19世纪末，由庄园主人阿韦德·格奥尔格·冯·诺尔肯设计，并借鉴了巴尔莫勒尔城堡。",
+        "geography": {
+          "authority_id": "supplement:auth:ee-public:alatskivi-historic-manor-castle",
+          "countries": [
+            "EE"
+          ],
+          "note": "Unaltered official register representative point.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The operator identifies the nineteenth-century house and describes the Balmoral design influence.",
+            "id": "auth:ee-public:alatskivi-historic-manor-castle:source-1",
+            "license": null,
+            "publisher": "Alatskivi Castle",
+            "revision": "Official castle museum overview. Original SHA-256 8f2a073ad729e43b0ea595ea73961a2f6358d447db45eed6920582c0767bdab4.",
+            "title": "Alatskivi Castle and Estate",
+            "uri": "https://alatskiviloss.ee/"
+          }
+        },
+        "id": "auth:ee-public:alatskivi-historic-manor-castle",
+        "location_precision": null,
+        "names": [
+          "阿拉特斯基维历史庄园城堡",
+          "Alatskivi mõisa peahoone",
+          "Alatskivi loss"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.12970679,
+          58.60386602
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The operator identifies the nineteenth-century house and describes the Balmoral design influence.",
+            "id": "auth:ee-public:alatskivi-historic-manor-castle:source-1",
+            "license": null,
+            "publisher": "Alatskivi Castle",
+            "revision": "Official castle museum overview. Original SHA-256 8f2a073ad729e43b0ea595ea73961a2f6358d447db45eed6920582c0767bdab4.",
+            "title": "Alatskivi Castle and Estate",
+            "uri": "https://alatskiviloss.ee/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Register 7158 identifies Alatskivi mõisa peahoone, 1880-1885. a.. The publicly published register Point provides the representative location for this distinct monument.",
+            "id": "auth:ee-public:alatskivi-historic-manor-castle:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium",
+            "revision": "2026-12-12 snapshot, kpo_malestised_241.8260, monument 7158, EPSG:4326 GeoJSON longitude then latitude. Original SHA-256 2ee3fa3e338c74ceb924464cc8d2e54773ab13c7bd178379fc8f987ba3df6e68.",
+            "title": "Estonian register monument 7158",
+            "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Alatskivi%25'"
+          }
+        ],
+        "source_uri": "https://alatskiviloss.ee/",
+        "title": "Alatskivi Historic Manor Castle",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ee-alatskivi-castle-operator.html",
+          "sha256": "8f2a073ad729e43b0ea595ea73961a2f6358d447db45eed6920582c0767bdab4",
+          "uri": "https://alatskiviloss.ee/"
+        },
+        {
+          "filename": "ee-register-alatskivi-all.json",
+          "sha256": "2ee3fa3e338c74ceb924464cc8d2e54773ab13c7bd178379fc8f987ba3df6e68",
+          "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Alatskivi%25'"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Unaltered official register representative point.",
+        "point": [
+          22.94505889,
+          58.87021223
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=3&CQL_FILTER=vk_registrinumber%3D%2723622%27",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "登记23622为苏雷默伊萨主楼原点，23623另为公园林荫道。希乌马岛旅游介绍与保护法规确认1755至1760年巴洛克主楼历史及其独立身份。 按公开登记EPSG:4326 GeoJSON经度在前读取，原生点数值复算一致。 原件SHA-256匹配，按8355条主库及组件排重，最近已入库地点或组件为Haapsalu Episcopal Castle，约35090米。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Unaltered official register representative point.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hiiumaa visitor authority",
+          "Estonian Ministry of Culture, reproduced by ESTLEX",
+          "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium"
+        ],
+        "description": "The Suuremõisa manor house on Hiiumaa is a protected Baroque building. The heritage listing identifies the main building separately from the park.",
+        "description_zh": "希乌马岛的苏雷默伊萨庄园主楼是一座受保护的巴洛克建筑。文保名录将主楼与园林分开登记。",
+        "details": "希乌马岛的苏雷默伊萨庄园主楼是一座受保护的巴洛克建筑。文保名录将主楼与园林分开登记。",
+        "geography": {
+          "authority_id": "supplement:auth:ee-public:hiiumaa-suuremoisa-historic-manor-house",
+          "countries": [
+            "EE"
+          ],
+          "note": "Unaltered official register representative point.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The local visitor authority documents the Baroque manor at Suuremõisa, Hiiumaa.",
+            "id": "auth:ee-public:hiiumaa-suuremoisa-historic-manor-house:source-1",
+            "license": null,
+            "publisher": "Hiiumaa visitor authority",
+            "revision": "Official destination heritage entry. Original SHA-256 efaac74fb6b342b037b0fa8c3c58feca8d4321f84988e7292793b76a5366ffcc.",
+            "title": "Suuremõisa castle",
+            "uri": "https://hiiumaa.ee/en/object/suuremoisa-castle/"
+          }
+        },
+        "id": "auth:ee-public:hiiumaa-suuremoisa-historic-manor-house",
+        "location_precision": null,
+        "names": [
+          "希乌马岛苏雷默伊萨历史庄园主楼",
+          "Suuremõisa mõisa peahoone",
+          "Hiiu-Suuremõisa"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          22.94505889,
+          58.87021223
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The local visitor authority documents the Baroque manor at Suuremõisa, Hiiumaa.",
+            "id": "auth:ee-public:hiiumaa-suuremoisa-historic-manor-house:source-1",
+            "license": null,
+            "publisher": "Hiiumaa visitor authority",
+            "revision": "Official destination heritage entry. Original SHA-256 efaac74fb6b342b037b0fa8c3c58feca8d4321f84988e7292793b76a5366ffcc.",
+            "title": "Suuremõisa castle",
+            "uri": "https://hiiumaa.ee/en/object/suuremoisa-castle/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The published order identifies the main manor building 23622 and the adjacent park 23623 as distinct registered properties.",
+            "id": "auth:ee-public:hiiumaa-suuremoisa-historic-manor-house:source-2",
+            "license": null,
+            "publisher": "Estonian Ministry of Culture, reproduced by ESTLEX",
+            "revision": "Published legislation, clause on 23622. Original SHA-256 7624baad067f4b2de6673ed8774157701e48cd762860981bf441cfa01a62691a.",
+            "title": "Hiiumaa heritage designation amendments",
+            "uri": "https://estlex.ee/oigusakt/kultuurimalestiseks-olemise-lopetamine-ja-andmete-muutmine-hiiumaa"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Register 23622 identifies Suuremõisa mõisa peahoone. The publicly published register Point provides the representative location for this distinct monument.",
+            "id": "auth:ee-public:hiiumaa-suuremoisa-historic-manor-house:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium",
+            "revision": "2026-12-12 snapshot, kpo_malestised_241.202, monument 23622, EPSG:4326 GeoJSON longitude then latitude. Original SHA-256 a74e1e74a7ed9922df7eb71c149feacd2fc75e6938cef40246e1b852b7648a83.",
+            "title": "Estonian register monument 23622",
+            "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=3&CQL_FILTER=vk_registrinumber%3D%2723622%27"
+          }
+        ],
+        "source_uri": "https://hiiumaa.ee/en/object/suuremoisa-castle/",
+        "title": "Suuremõisa Historic Manor House, Hiiumaa",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ee-hiiumaa-historical-manor.html",
+          "sha256": "efaac74fb6b342b037b0fa8c3c58feca8d4321f84988e7292793b76a5366ffcc",
+          "uri": "https://hiiumaa.ee/en/object/suuremoisa-castle/"
+        },
+        {
+          "filename": "ee-hiiumaa-protection-change-law.html",
+          "sha256": "7624baad067f4b2de6673ed8774157701e48cd762860981bf441cfa01a62691a",
+          "uri": "https://estlex.ee/oigusakt/kultuurimalestiseks-olemise-lopetamine-ja-andmete-muutmine-hiiumaa"
+        },
+        {
+          "filename": "ee-register-hiiumaa-23622.json",
+          "sha256": "a74e1e74a7ed9922df7eb71c149feacd2fc75e6938cef40246e1b852b7648a83",
+          "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=3&CQL_FILTER=vk_registrinumber%3D%2723622%27"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Unaltered official register representative point.",
+        "point": [
+          25.38637923,
+          59.44775539
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Kiiu%25torn%25'%20OR%20nimi%20ILIKE%20'%25Vao%25torn%25'%20OR%20nimi%20ILIKE%20'%25Porkuni%25torn%25'",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "登记2840为具名基尤防御塔单体，营运方公告确认属受保护历史塔且提供历史解说，未将不同史料的初建年代估计混用。 按公开登记EPSG:4326 GeoJSON经度在前读取，原生点数值复算一致。 原件SHA-256匹配，按8355条主库及组件排重，最近已入库地点或组件为Pirita Bridgettine Convent Ruins，约31166米。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Unaltered official register representative point.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kiiu Tower",
+          "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium"
+        ],
+        "description": "The small stone tower in Kiiu is a registered historic defensive building. It now has public historical interpretation.",
+        "description_zh": "基尤的小型石塔是一座登记在册的历史防御建筑，目前设有面向公众的历史解说。",
+        "details": "基尤的小型石塔是一座登记在册的历史防御建筑，目前设有面向公众的历史解说。",
+        "geography": {
+          "authority_id": "supplement:auth:ee-public:kiiu-historic-tower",
+          "countries": [
+            "EE"
+          ],
+          "note": "Unaltered official register representative point.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The tower operator describes the protected building and its return to public display.",
+            "id": "auth:ee-public:kiiu-historic-tower:source-1",
+            "license": null,
+            "publisher": "Kiiu Tower",
+            "revision": "Public tower announcement. Original SHA-256 75d33893a5e79594c9bac4c8c31bb2af700e813584cb480f6592b1fe5b71205d.",
+            "title": "Reopening of the historical Kiiu Tower",
+            "uri": "https://kiiu-tower.com/kiiu-tower-reopens-after-four-years/"
+          }
+        },
+        "id": "auth:ee-public:kiiu-historic-tower",
+        "location_precision": null,
+        "names": [
+          "基尤历史防御塔",
+          "Kiiu tornlinnus",
+          "Kiiu Tower"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.38637923,
+          59.44775539
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The tower operator describes the protected building and its return to public display.",
+            "id": "auth:ee-public:kiiu-historic-tower:source-1",
+            "license": null,
+            "publisher": "Kiiu Tower",
+            "revision": "Public tower announcement. Original SHA-256 75d33893a5e79594c9bac4c8c31bb2af700e813584cb480f6592b1fe5b71205d.",
+            "title": "Reopening of the historical Kiiu Tower",
+            "uri": "https://kiiu-tower.com/kiiu-tower-reopens-after-four-years/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Register 2840 identifies Kiiu tornlinnus, 16. saj.. The publicly published register Point provides the representative location for this distinct monument.",
+            "id": "auth:ee-public:kiiu-historic-tower:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium",
+            "revision": "2026-12-12 snapshot, kpo_malestised_241.1738, monument 2840, EPSG:4326 GeoJSON longitude then latitude. Original SHA-256 0be49de20682ac8e613375e3b0a9ddf455056307ea2fe1b34a8fdfb24a411eec.",
+            "title": "Estonian register monument 2840",
+            "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Kiiu%25torn%25'%20OR%20nimi%20ILIKE%20'%25Vao%25torn%25'%20OR%20nimi%20ILIKE%20'%25Porkuni%25torn%25'"
+          }
+        ],
+        "source_uri": "https://kiiu-tower.com/kiiu-tower-reopens-after-four-years/",
+        "title": "Kiiu Historic Fortified Tower",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ee-kiiu-tower-reopening.html",
+          "sha256": "75d33893a5e79594c9bac4c8c31bb2af700e813584cb480f6592b1fe5b71205d",
+          "uri": "https://kiiu-tower.com/kiiu-tower-reopens-after-four-years/"
+        },
+        {
+          "filename": "ee-register-kiiu-vao-porkuni.json",
+          "sha256": "0be49de20682ac8e613375e3b0a9ddf455056307ea2fe1b34a8fdfb24a411eec",
+          "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Kiiu%25torn%25'%20OR%20nimi%20ILIKE%20'%25Vao%25torn%25'%20OR%20nimi%20ILIKE%20'%25Porkuni%25torn%25'"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Unaltered official register representative point.",
+        "point": [
+          23.8387801,
+          58.69438384
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Vastseliina%25linnus%25'%20OR%20nimi%20ILIKE%20'%25Lihula%25linnus%25'",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "市立博物馆原页列防御壕沟和考古调查的地窖、部分发掘礼拜堂。公示编号15476为历史城堡及壕沟原生点。 按公开登记EPSG:4326 GeoJSON经度在前读取，原生点数值复算一致。 原件SHA-256匹配，按8355条主库及组件排重，最近已入库地点或组件为Haapsalu Episcopal Castle，约33008米。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Unaltered official register representative point.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Lääneranna Muuseumid",
+          "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium"
+        ],
+        "description": "The Lihula castle site preserves medieval masonry and defensive ditches. Excavations studied the cellars and the partly cleared castle chapel.",
+        "description_zh": "利胡拉城堡遗址保留中世纪砌体与防御壕沟。考古工作调查了地窖和部分清理出的城堡礼拜堂。",
+        "details": "利胡拉城堡遗址保留中世纪砌体与防御壕沟。考古工作调查了地窖和部分清理出的城堡礼拜堂。",
+        "geography": {
+          "authority_id": "supplement:auth:ee-public:lihula-medieval-castle-ruins",
+          "countries": [
+            "EE"
+          ],
+          "note": "Unaltered official register representative point.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The municipal museum presents excavated masonry, multiple ditches, and the castle chapel.",
+            "id": "auth:ee-public:lihula-medieval-castle-ruins:source-1",
+            "license": null,
+            "publisher": "Lääneranna Muuseumid",
+            "revision": "Public museum heritage account. Original SHA-256 b08b57100086f0fac35998b565510507f84dabdf0d6de1e1b3c613862bca2be6.",
+            "title": "Lihula castle ruins",
+            "uri": "https://muuseumid.laaneranna.ee/lihula-muuseum/lihula-linnusevaremed/"
+          }
+        },
+        "id": "auth:ee-public:lihula-medieval-castle-ruins",
+        "location_precision": null,
+        "names": [
+          "利胡拉中世纪城堡遗址",
+          "Lihula linnusevaremed",
+          "Lihula linnuse varemed"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.8387801,
+          58.69438384
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The municipal museum presents excavated masonry, multiple ditches, and the castle chapel.",
+            "id": "auth:ee-public:lihula-medieval-castle-ruins:source-1",
+            "license": null,
+            "publisher": "Lääneranna Muuseumid",
+            "revision": "Public museum heritage account. Original SHA-256 b08b57100086f0fac35998b565510507f84dabdf0d6de1e1b3c613862bca2be6.",
+            "title": "Lihula castle ruins",
+            "uri": "https://muuseumid.laaneranna.ee/lihula-muuseum/lihula-linnusevaremed/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Register 15476 identifies Lihula linnuse varemed vallikraavidega. The publicly published register Point provides the representative location for this distinct monument.",
+            "id": "auth:ee-public:lihula-medieval-castle-ruins:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium",
+            "revision": "2026-12-12 snapshot, kpo_malestised_241.596, monument 15476, EPSG:4326 GeoJSON longitude then latitude. Original SHA-256 20826c435cb5b72511dd62ff641ecaaff2f645a0870489ab94620443c6d2d3ac.",
+            "title": "Estonian register monument 15476",
+            "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Vastseliina%25linnus%25'%20OR%20nimi%20ILIKE%20'%25Lihula%25linnus%25'"
+          }
+        ],
+        "source_uri": "https://muuseumid.laaneranna.ee/lihula-muuseum/lihula-linnusevaremed/",
+        "title": "Lihula Medieval Castle Ruins",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ee-lihula-museum.html",
+          "sha256": "b08b57100086f0fac35998b565510507f84dabdf0d6de1e1b3c613862bca2be6",
+          "uri": "https://muuseumid.laaneranna.ee/lihula-muuseum/lihula-linnusevaremed/"
+        },
+        {
+          "filename": "ee-register-vastseliina-lihula.json",
+          "sha256": "20826c435cb5b72511dd62ff641ecaaff2f645a0870489ab94620443c6d2d3ac",
+          "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Vastseliina%25linnus%25'%20OR%20nimi%20ILIKE%20'%25Lihula%25linnus%25'"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Unaltered official register representative point.",
+        "point": [
+          25.95623049,
+          59.51276023
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Palmse%25'",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "登记15893为帕尔姆瑟主楼原点，辅助建筑和公园另册。博物馆主楼栏杆的纪年缩写指1785年一次改建完工。 按公开登记EPSG:4326 GeoJSON经度在前读取，原生点数值复算一致。 原件SHA-256匹配，按8355条主库及组件排重，最近已入库地点或组件为Rakvere Castle Ruins，约28946米。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Unaltered official register representative point.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Virumaa Museums",
+          "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium"
+        ],
+        "description": "The Palmse manor house is part of a historic estate in Lahemaa. Its stair railing records the completion of a reconstruction in 1785.",
+        "description_zh": "帕尔姆瑟庄园主楼属于拉赫马地区的历史庄园。楼梯扶栏铭记了一次于1785年完成的改建。",
+        "details": "帕尔姆瑟庄园主楼属于拉赫马地区的历史庄园。楼梯扶栏铭记了一次于1785年完成的改建。",
+        "geography": {
+          "authority_id": "supplement:auth:ee-public:palmse-historic-manor-house",
+          "countries": [
+            "EE"
+          ],
+          "note": "Unaltered official register representative point.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum identifies the historic manor house and the 1785 stair-rail inscription.",
+            "id": "auth:ee-public:palmse-historic-manor-house:source-1",
+            "license": null,
+            "publisher": "Virumaa Museums",
+            "revision": "Official main building exhibit guide. Original SHA-256 0b91d1085e5966338b4b88e3ac779b1d71842da70b50bf9313770c0eb95e0a98.",
+            "title": "Palmse Manor House",
+            "uri": "https://virumaamuuseumid.ee/en/guide/palmse-manor/manor-house/"
+          }
+        },
+        "id": "auth:ee-public:palmse-historic-manor-house",
+        "location_precision": null,
+        "names": [
+          "帕尔姆瑟历史庄园主楼",
+          "Palmse mõisa peahoone",
+          "Palmse Mõis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          25.95623049,
+          59.51276023
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum identifies the historic manor house and the 1785 stair-rail inscription.",
+            "id": "auth:ee-public:palmse-historic-manor-house:source-1",
+            "license": null,
+            "publisher": "Virumaa Museums",
+            "revision": "Official main building exhibit guide. Original SHA-256 0b91d1085e5966338b4b88e3ac779b1d71842da70b50bf9313770c0eb95e0a98.",
+            "title": "Palmse Manor House",
+            "uri": "https://virumaamuuseumid.ee/en/guide/palmse-manor/manor-house/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Register 15893 identifies Palmse mõisa peahoone. The publicly published register Point provides the representative location for this distinct monument.",
+            "id": "auth:ee-public:palmse-historic-manor-house:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium",
+            "revision": "2026-12-12 snapshot, kpo_malestised_241.1703, monument 15893, EPSG:4326 GeoJSON longitude then latitude. Original SHA-256 74451b4787d1ae5a095f6180bbddaa9ba13b1b3517b1ac4d6b0ba336b01a5d72.",
+            "title": "Estonian register monument 15893",
+            "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Palmse%25'"
+          }
+        ],
+        "source_uri": "https://virumaamuuseumid.ee/en/guide/palmse-manor/manor-house/",
+        "title": "Palmse Historic Manor House",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ee-palmse-manor-operator.html",
+          "sha256": "0b91d1085e5966338b4b88e3ac779b1d71842da70b50bf9313770c0eb95e0a98",
+          "uri": "https://virumaamuuseumid.ee/en/guide/palmse-manor/manor-house/"
+        },
+        {
+          "filename": "ee-register-palmse-all.json",
+          "sha256": "74451b4787d1ae5a095f6180bbddaa9ba13b1b3517b1ac4d6b0ba336b01a5d72",
+          "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Palmse%25'"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point computed within the official mapped protection outline.",
+        "point": [
+          26.19569,
+          59.18759
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Kiiu%25torn%25'%20OR%20nimi%20ILIKE%20'%25Vao%25torn%25'%20OR%20nimi%20ILIKE%20'%25Porkuni%25torn%25'",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "登记15845为现存门塔的独立图斑。石灰岩博物馆史料确认前身主教堡、存留门塔及塔内展陈。 公开图斑经度在前，点在官方图斑内，独立复算舍入差约0.07米。 原件SHA-256匹配，按8355条主库及组件排重，最近已入库地点或组件为WOIBIFER Võivere，约16555米。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Representative point computed within the official mapped protection outline.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Porkuni Paemuuseum",
+          "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium"
+        ],
+        "description": "The surviving gate tower belongs to the former episcopal fortress at Porkuni. A local history collection is housed in the tower.",
+        "description_zh": "门塔是波尔库尼旧主教堡垒留存的建筑，塔内现设地方历史展陈。",
+        "details": "门塔是波尔库尼旧主教堡垒留存的建筑，塔内现设地方历史展陈。",
+        "geography": {
+          "authority_id": "supplement:auth:ee-public:porkuni-episcopal-castle-gate-tower",
+          "countries": [
+            "EE"
+          ],
+          "note": "Representative point computed within the official mapped protection outline.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The local museum distinguishes the surviving gate tower from the lost fortress buildings.",
+            "id": "auth:ee-public:porkuni-episcopal-castle-gate-tower:source-1",
+            "license": null,
+            "publisher": "Porkuni Paemuuseum",
+            "revision": "Official local museum history. Original SHA-256 be84dfbdf1ff79b1fae9f6f6ebf29b791eea7b4411fab2cea62dfcecab4981e7.",
+            "title": "Porkuni linnus",
+            "uri": "https://www.paemuuseum.ee/ajalugu/porkuni-linnus/"
+          }
+        },
+        "id": "auth:ee-public:porkuni-episcopal-castle-gate-tower",
+        "location_precision": null,
+        "names": [
+          "波尔库尼城堡门塔",
+          "Porkuni linnuse väravatorn",
+          "Porkuni Paemuuseum"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.19569,
+          59.18759
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The local museum distinguishes the surviving gate tower from the lost fortress buildings.",
+            "id": "auth:ee-public:porkuni-episcopal-castle-gate-tower:source-1",
+            "license": null,
+            "publisher": "Porkuni Paemuuseum",
+            "revision": "Official local museum history. Original SHA-256 be84dfbdf1ff79b1fae9f6f6ebf29b791eea7b4411fab2cea62dfcecab4981e7.",
+            "title": "Porkuni linnus",
+            "uri": "https://www.paemuuseum.ee/ajalugu/porkuni-linnus/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Register 15845 identifies Porkuni linnuse väravatorn. Point computed within the mapped register outline; the outline itself is not redistributed.",
+            "id": "auth:ee-public:porkuni-episcopal-castle-gate-tower:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium",
+            "revision": "2026-12-12 snapshot, kpo_malestised_241.2908, monument 15845, EPSG:4326 GeoJSON longitude then latitude. Original SHA-256 0be49de20682ac8e613375e3b0a9ddf455056307ea2fe1b34a8fdfb24a411eec.",
+            "title": "Estonian register monument 15845",
+            "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Kiiu%25torn%25'%20OR%20nimi%20ILIKE%20'%25Vao%25torn%25'%20OR%20nimi%20ILIKE%20'%25Porkuni%25torn%25'"
+          }
+        ],
+        "source_uri": "https://www.paemuuseum.ee/ajalugu/porkuni-linnus/",
+        "title": "Porkuni Castle Gate Tower",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ee-porkuni-paemuuseum.html",
+          "sha256": "be84dfbdf1ff79b1fae9f6f6ebf29b791eea7b4411fab2cea62dfcecab4981e7",
+          "uri": "https://www.paemuuseum.ee/ajalugu/porkuni-linnus/"
+        },
+        {
+          "filename": "ee-register-kiiu-vao-porkuni.json",
+          "sha256": "0be49de20682ac8e613375e3b0a9ddf455056307ea2fe1b34a8fdfb24a411eec",
+          "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Kiiu%25torn%25'%20OR%20nimi%20ILIKE%20'%25Vao%25torn%25'%20OR%20nimi%20ILIKE%20'%25Porkuni%25torn%25'"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Unaltered official register representative point.",
+        "point": [
+          26.08401656,
+          59.53687285
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Sagadi%25'",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "登记15928为萨加迪主楼原点。国营林务机构的庄园史确认1749年启动石砌主楼施工，以及1793年起的改扩建。 按公开登记EPSG:4326 GeoJSON经度在前读取，原生点数值复算一致。 原件SHA-256匹配，按8355条主库及组件排重，最近已入库地点或组件为Toolse Order Castle Ruins，约21672米。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Unaltered official register representative point.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "State Forest Management Centre of Estonia",
+          "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium"
+        ],
+        "description": "Work on Sagadi’s stone manor house began in 1749. The main house was later enlarged during an estate reconstruction begun in 1793.",
+        "description_zh": "萨加迪石砌庄园主楼始建于1749年。1793年启动庄园改建后，主楼得到扩建。",
+        "details": "萨加迪石砌庄园主楼始建于1749年。1793年启动庄园改建后，主楼得到扩建。",
+        "geography": {
+          "authority_id": "supplement:auth:ee-public:sagadi-historic-manor-house",
+          "countries": [
+            "EE"
+          ],
+          "note": "Unaltered official register representative point.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The published estate history records the stone house begun in 1749 and the rebuilding begun in 1793.",
+            "id": "auth:ee-public:sagadi-historic-manor-house:source-1",
+            "license": null,
+            "publisher": "State Forest Management Centre of Estonia",
+            "revision": "Official State Forest Management Centre history. Original SHA-256 c1e26f73f2da84403f2bf855dba908ac586311d9854cc44a4a5ae19a85f951d0.",
+            "title": "Sagadi manor history",
+            "uri": "https://rmk.ee/en/sagadi-manor/manor/history/"
+          }
+        },
+        "id": "auth:ee-public:sagadi-historic-manor-house",
+        "location_precision": null,
+        "names": [
+          "萨加迪历史庄园主楼",
+          "Sagadi mõisa peahoone",
+          "Sagadi mõis"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.08401656,
+          59.53687285
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The published estate history records the stone house begun in 1749 and the rebuilding begun in 1793.",
+            "id": "auth:ee-public:sagadi-historic-manor-house:source-1",
+            "license": null,
+            "publisher": "State Forest Management Centre of Estonia",
+            "revision": "Official State Forest Management Centre history. Original SHA-256 c1e26f73f2da84403f2bf855dba908ac586311d9854cc44a4a5ae19a85f951d0.",
+            "title": "Sagadi manor history",
+            "uri": "https://rmk.ee/en/sagadi-manor/manor/history/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Register 15928 identifies Sagadi mõisa peahoone. The publicly published register Point provides the representative location for this distinct monument.",
+            "id": "auth:ee-public:sagadi-historic-manor-house:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium",
+            "revision": "2026-12-12 snapshot, kpo_malestised_241.443, monument 15928, EPSG:4326 GeoJSON longitude then latitude. Original SHA-256 5b6aba950658cc369b649971a83f8e7ea866e7b035d67bf657e1d3a09cd4cb97.",
+            "title": "Estonian register monument 15928",
+            "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Sagadi%25'"
+          }
+        ],
+        "source_uri": "https://rmk.ee/en/sagadi-manor/manor/history/",
+        "title": "Sagadi Historic Manor House",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ee-sagadi-forest-manor-history.html",
+          "sha256": "c1e26f73f2da84403f2bf855dba908ac586311d9854cc44a4a5ae19a85f951d0",
+          "uri": "https://rmk.ee/en/sagadi-manor/manor/history/"
+        },
+        {
+          "filename": "ee-register-sagadi-all.json",
+          "sha256": "5b6aba950658cc369b649971a83f8e7ea866e7b035d67bf657e1d3a09cd4cb97",
+          "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Sagadi%25'"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Unaltered official register representative point.",
+        "point": [
+          26.19325491,
+          59.10075223
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Kiiu%25torn%25'%20OR%20nimi%20ILIKE%20'%25Vao%25torn%25'%20OR%20nimi%20ILIKE%20'%25Porkuni%25torn%25'",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "登记16092为瓦奥塔堡原点，国家博物馆目录描述本地石灰岩建筑，市政目录确认该塔为地方博物馆分馆。 按公开登记EPSG:4326 GeoJSON经度在前读取，原生点数值复算一致。 原件SHA-256匹配，按8355条主库及组件排重，最近已入库地点或组件为WOIBIFER Võivere，约9540米。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Unaltered official register representative point.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Information Centre of Estonian Museums",
+          "Väike-Maarja municipality",
+          "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium"
+        ],
+        "description": "Vao retains a local-limestone medieval tower house. It is now a branch of the municipal museum.",
+        "description_zh": "瓦奥保留一座用本地石灰岩建成的中世纪塔堡，现为地方博物馆的分馆。",
+        "details": "瓦奥保留一座用本地石灰岩建成的中世纪塔堡，现为地方博物馆的分馆。",
+        "geography": {
+          "authority_id": "supplement:auth:ee-public:vao-historic-tower-fortress",
+          "countries": [
+            "EE"
+          ],
+          "note": "Unaltered official register representative point.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The Estonian museum directory describes the medieval limestone tower house.",
+            "id": "auth:ee-public:vao-historic-tower-fortress:source-1",
+            "license": null,
+            "publisher": "Information Centre of Estonian Museums",
+            "revision": "Museum listing 120. Original SHA-256 c719b898fbb6b58727410b3b6cd73dd0c226985de40be5f9b0ffc567894f9655.",
+            "title": "Vao Tower Citadel",
+            "uri": "https://vana.muuseum.ee/en/muuseumid/eesti_muuseumid/by_alphabet0574.html?action=details&museum_id=120"
+          }
+        },
+        "id": "auth:ee-public:vao-historic-tower-fortress",
+        "location_precision": null,
+        "names": [
+          "瓦奥历史塔堡",
+          "Vao tornlinnus",
+          "Vao Tower House"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          26.19325491,
+          59.10075223
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The Estonian museum directory describes the medieval limestone tower house.",
+            "id": "auth:ee-public:vao-historic-tower-fortress:source-1",
+            "license": null,
+            "publisher": "Information Centre of Estonian Museums",
+            "revision": "Museum listing 120. Original SHA-256 c719b898fbb6b58727410b3b6cd73dd0c226985de40be5f9b0ffc567894f9655.",
+            "title": "Vao Tower Citadel",
+            "uri": "https://vana.muuseum.ee/en/muuseumid/eesti_muuseumid/by_alphabet0574.html?action=details&museum_id=120"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The municipal site lists the tower as a location of the Väike-Maarja museum.",
+            "id": "auth:ee-public:vao-historic-tower-fortress:source-2",
+            "license": null,
+            "publisher": "Väike-Maarja municipality",
+            "revision": "Public municipality directory. Original SHA-256 86185ac968e90cc3a13e78f448e884100e8b38bc6bf50b913493cc50c5c3dd7f.",
+            "title": "Vao Tower museum",
+            "uri": "https://www.v-maarja.ee/kultuur-sport-ja-kogukonnad/kultuur/muuseumid"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Register 16092 identifies Vao tornlinnus. The publicly published register Point provides the representative location for this distinct monument.",
+            "id": "auth:ee-public:vao-historic-tower-fortress:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium",
+            "revision": "2026-12-12 snapshot, kpo_malestised_241.2203, monument 16092, EPSG:4326 GeoJSON longitude then latitude. Original SHA-256 0be49de20682ac8e613375e3b0a9ddf455056307ea2fe1b34a8fdfb24a411eec.",
+            "title": "Estonian register monument 16092",
+            "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Kiiu%25torn%25'%20OR%20nimi%20ILIKE%20'%25Vao%25torn%25'%20OR%20nimi%20ILIKE%20'%25Porkuni%25torn%25'"
+          }
+        ],
+        "source_uri": "https://vana.muuseum.ee/en/muuseumid/eesti_muuseumid/by_alphabet0574.html?action=details&museum_id=120",
+        "title": "Vao Historic Tower Fortress",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ee-vao-est-society-museum.html",
+          "sha256": "c719b898fbb6b58727410b3b6cd73dd0c226985de40be5f9b0ffc567894f9655",
+          "uri": "https://vana.muuseum.ee/en/muuseumid/eesti_muuseumid/by_alphabet0574.html?action=details&museum_id=120"
+        },
+        {
+          "filename": "ee-vao-maarja-municipality.html",
+          "sha256": "86185ac968e90cc3a13e78f448e884100e8b38bc6bf50b913493cc50c5c3dd7f",
+          "uri": "https://www.v-maarja.ee/kultuur-sport-ja-kogukonnad/kultuur/muuseumid"
+        },
+        {
+          "filename": "ee-register-kiiu-vao-porkuni.json",
+          "sha256": "0be49de20682ac8e613375e3b0a9ddf455056307ea2fe1b34a8fdfb24a411eec",
+          "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Kiiu%25torn%25'%20OR%20nimi%20ILIKE%20'%25Vao%25torn%25'%20OR%20nimi%20ILIKE%20'%25Porkuni%25torn%25'"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point computed within the official mapped protection outline.",
+        "point": [
+          27.36168,
+          57.73054
+        ],
+        "precision": 1e-05,
+        "rank": null,
+        "source_uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Vastseliina%25linnus%25'%20OR%20nimi%20ILIKE%20'%25Lihula%25linnus%25'",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "公示编号14081为城堡及壕沟独立图斑，与另列的13603文化土层不同。堡垒营运介绍与Internet Archaeology原文确认保留原防御砌体、原圣十字礼拜堂朝圣史，区分覆沙保护的礼拜堂基址、现代礼拜堂和游客建筑。 公开图斑经度在前，点在官方图斑内，独立复算舍入差约0.52米。 原件SHA-256匹配，按8355条主库及组件排重，最近已入库地点或组件为Alūksne Castle Ruins，约38287米。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex global_islands_americas independent agent",
+        "status": "approved"
+      },
+      "scope_note": "Representative point computed within the official mapped protection outline.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Vastseliina Episcopal Castle Centre",
+          "Internet Archaeology",
+          "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium"
+        ],
+        "description": "Vastseliina preserves the defensive masonry of a medieval episcopal castle. The former Chapel of the Holy Cross was a pilgrimage site.",
+        "description_zh": "瓦斯特瑟利纳保留一座中世纪主教城堡的防御性砌体。城堡昔日的圣十字礼拜堂曾是朝圣地。",
+        "details": "瓦斯特瑟利纳保留一座中世纪主教城堡的防御性砌体。城堡昔日的圣十字礼拜堂曾是朝圣地。",
+        "geography": {
+          "authority_id": "supplement:auth:ee-public:vastseliina-medieval-episcopal-castle-ruins",
+          "countries": [
+            "EE"
+          ],
+          "note": "Representative point computed within the official mapped protection outline.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The castle operator describes the medieval fortress and historic pilgrimage to its chapel.",
+            "id": "auth:ee-public:vastseliina-medieval-episcopal-castle-ruins:source-1",
+            "license": null,
+            "publisher": "Vastseliina Episcopal Castle Centre",
+            "revision": "Official castle interpretation. Original SHA-256 de8bf7e98741ca5ed83c3268b7a545ed04faaf1eaa4527d1ad2a86a99dcc373e.",
+            "title": "Vastseliina Episcopal Castle",
+            "uri": "https://vastseliinalinnus.ee/en/vastseliina-episcopal-castle/"
+          }
+        },
+        "id": "auth:ee-public:vastseliina-medieval-episcopal-castle-ruins",
+        "location_precision": null,
+        "names": [
+          "瓦斯特瑟利纳主教城堡遗址",
+          "Vastseliina piiskopilinnus",
+          "Neuhausen Castle"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          27.36168,
+          57.73054
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The castle operator describes the medieval fortress and historic pilgrimage to its chapel.",
+            "id": "auth:ee-public:vastseliina-medieval-episcopal-castle-ruins:source-1",
+            "license": null,
+            "publisher": "Vastseliina Episcopal Castle Centre",
+            "revision": "Official castle interpretation. Original SHA-256 de8bf7e98741ca5ed83c3268b7a545ed04faaf1eaa4527d1ad2a86a99dcc373e.",
+            "title": "Vastseliina Episcopal Castle",
+            "uri": "https://vastseliinalinnus.ee/en/vastseliina-episcopal-castle/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The research article distinguishes excavated chapel foundations and protective measures from modern visitor structures.",
+            "id": "auth:ee-public:vastseliina-medieval-episcopal-castle-ruins:source-2",
+            "license": null,
+            "publisher": "Internet Archaeology",
+            "revision": "Internet Archaeology 54, case study on Vastseliina. Original SHA-256 54b37d7342ff1191197e01d451358e30df19db1ec8793b6f75048f75c83239c5.",
+            "title": "Vastseliina castle chapel archaeological conservation",
+            "uri": "https://intarch.ac.uk/journal/issue54/4/full-text.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Register 14081 identifies Vastseliina piiskopilinnus vallikraaviga. Point computed within the mapped register outline; the outline itself is not redistributed.",
+            "id": "auth:ee-public:vastseliina-medieval-episcopal-castle-ruins:source-3",
+            "license": "CC BY 4.0",
+            "publisher": "Muinsuskaitseamet and Regionaal- ja Põllumajandusministeerium",
+            "revision": "2026-12-12 snapshot, kpo_malestised_241.10561, monument 14081, EPSG:4326 GeoJSON longitude then latitude. Original SHA-256 20826c435cb5b72511dd62ff641ecaaff2f645a0870489ab94620443c6d2d3ac.",
+            "title": "Estonian register monument 14081",
+            "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Vastseliina%25linnus%25'%20OR%20nimi%20ILIKE%20'%25Lihula%25linnus%25'"
+          }
+        ],
+        "source_uri": "https://vastseliinalinnus.ee/en/vastseliina-episcopal-castle/",
+        "title": "Vastseliina Episcopal Castle Ruins",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ee-vastseliina-castle-operator.html",
+          "sha256": "de8bf7e98741ca5ed83c3268b7a545ed04faaf1eaa4527d1ad2a86a99dcc373e",
+          "uri": "https://vastseliinalinnus.ee/en/vastseliina-episcopal-castle/"
+        },
+        {
+          "filename": "ee-vastseliina-chapel-archaeology.html",
+          "sha256": "54b37d7342ff1191197e01d451358e30df19db1ec8793b6f75048f75c83239c5",
+          "uri": "https://intarch.ac.uk/journal/issue54/4/full-text.html"
+        },
+        {
+          "filename": "ee-register-vastseliina-lihula.json",
+          "sha256": "20826c435cb5b72511dd62ff641ecaaff2f645a0870489ab94620443c6d2d3ac",
+          "uri": "https://gsavalik.envir.ee/geoserver/muinsuskaitse/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=muinsuskaitse%3Akpo_malestised_241&srsName=EPSG%3A4326&outputFormat=application%2Fjson&count=80&CQL_FILTER=nimi%20ILIKE%20'%25Vastseliina%25linnus%25'%20OR%20nimi%20ILIKE%20'%25Lihula%25linnus%25'"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "爱沙尼亚国家登记城堡、塔楼和庄园主楼"
+}

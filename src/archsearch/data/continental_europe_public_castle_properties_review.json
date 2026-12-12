@@ -1,0 +1,752 @@
+{
+  "base_count": 8255,
+  "base_ids_sha256": "bfddbd2d6b8ea11fac2436a4824f9c233f7901b836c00fa6b74596dc7dcdf2f8",
+  "base_sites_sha256": "5c662719898d3ed355f8589b942261d30da6952af1c4a20febd4000431be9dc8",
+  "cohort_version": "continental-europe-public-castle-properties-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "The published field reference for the historic complex as a whole, converted from degrees, minutes and seconds.",
+        "point": [
+          18.531156,
+          44.70335
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://ijmrap.com/wp-content/uploads/2022/12/IJMRAP-V5N6P112Y22.pdf",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched Tuzla Canton’s protected historic-area record with the field paper’s first-page DMS pair. Recomputed E18°31′52.16″ and N44°42′12.06″ as [18.531156, 44.703350]. The result is roughly 5.1 metres from the primary named fort enclosure (OSM relation 20681514 v5) and corroborates a complex reference point. Checked against 8,202 corpus records and 5,851 existing plotted components, with no duplicate identity.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "The published field reference for the historic complex as a whole, converted from degrees, minutes and seconds.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Tuzla Canton Institute for the Protection and Use of Cultural-Historical and Natural Heritage",
+          "Ahmet Hadrović, Faculty of Architecture, University of Sarajevo",
+          "City of Srebrenik"
+        ],
+        "description": "The medieval fortress stands on a steep outcrop above the Tinja valley near Gornji Srebrenik. The Tuzla Canton heritage institute records it as a protected historic area.",
+        "description_zh": "斯雷布雷尼克中世纪城堡坐落在廷亚河谷上方的岩丘。图兹拉州文保机构将其登记为历史区域。",
+        "details": "斯雷布雷尼克中世纪城堡坐落在廷亚河谷上方的岩丘。图兹拉州文保机构将其登记为历史区域。",
+        "geography": {
+          "authority_id": "supplement:auth:ba-public:srebrenik-medieval-old-town-fortress",
+          "countries": [
+            "BA"
+          ],
+          "note": "The published field reference for the historic complex as a whole, converted from degrees, minutes and seconds.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The local public heritage office identifies the Old Town fortress as a historic area.",
+            "id": "auth:ba-public:srebrenik-medieval-old-town-fortress:source-1",
+            "license": null,
+            "publisher": "Tuzla Canton Institute for the Protection and Use of Cultural-Historical and Natural Heritage",
+            "revision": "Official protected heritage page with the local place name. Original SHA-256 f0abe6cc60febe6f1953b939954f17c8866acff6fbf6db8fa77d6a75b7a1f091.",
+            "title": "Stari grad Srebrenik – historijsko područje",
+            "uri": "https://bastina.ba/stari-grad-srebrenik-historijsko-podrucje/"
+          }
+        },
+        "id": "auth:ba-public:srebrenik-medieval-old-town-fortress",
+        "location_precision": null,
+        "names": [
+          "Stari grad Srebrenik",
+          "Srebrenik Fortress",
+          "斯雷布雷尼克古城堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          18.531156,
+          44.70335
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The local public heritage office identifies the Old Town fortress as a historic area.",
+            "id": "auth:ba-public:srebrenik-medieval-old-town-fortress:source-1",
+            "license": null,
+            "publisher": "Tuzla Canton Institute for the Protection and Use of Cultural-Historical and Natural Heritage",
+            "revision": "Official protected heritage page with the local place name. Original SHA-256 f0abe6cc60febe6f1953b939954f17c8866acff6fbf6db8fa77d6a75b7a1f091.",
+            "title": "Stari grad Srebrenik – historijsko područje",
+            "uri": "https://bastina.ba/stari-grad-srebrenik-historijsko-podrucje/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The field publication identifies the fortress overlooking the Tinja valley and gives a DMS reference.",
+            "id": "auth:ba-public:srebrenik-medieval-old-town-fortress:source-2",
+            "license": null,
+            "publisher": "Ahmet Hadrović, Faculty of Architecture, University of Sarajevo",
+            "revision": "IJMRAP volume 6, issue 4, physical PDF page 1; 44°42′12.06″ N 18°31′52.16″ E. Original SHA-256 30f714d45655c6295ae142de8dcfacba340a38f5eecbfed991bbb8567fa77a0c.",
+            "title": "Stone on the Stone: The Old Town Srebrenik in Bosnia",
+            "uri": "https://ijmrap.com/wp-content/uploads/2022/12/IJMRAP-V5N6P112Y22.pdf"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The municipal material identifies the Old Town above Gornji Srebrenik.",
+            "id": "auth:ba-public:srebrenik-medieval-old-town-fortress:source-3",
+            "license": null,
+            "publisher": "City of Srebrenik",
+            "revision": "Official city visitor information. Original SHA-256 3757bfd80554784e3a0006282064ccd94f3dcda1d263e9cc212a7eac528f764a.",
+            "title": "Official visitor information for the historic site",
+            "uri": "https://tzsrebrenik.ba/"
+          }
+        ],
+        "source_uri": "https://bastina.ba/stari-grad-srebrenik-historijsko-podrucje/",
+        "title": "Srebrenik Old Town Fortress, Bosnia and Herzegovina",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ba-srebrenik-tuzla-heritage.html",
+          "sha256": "f0abe6cc60febe6f1953b939954f17c8866acff6fbf6db8fa77d6a75b7a1f091",
+          "uri": "https://bastina.ba/stari-grad-srebrenik-historijsko-podrucje/"
+        },
+        {
+          "filename": "ba-srebrenik-survey.pdf",
+          "sha256": "30f714d45655c6295ae142de8dcfacba340a38f5eecbfed991bbb8567fa77a0c",
+          "uri": "https://ijmrap.com/wp-content/uploads/2022/12/IJMRAP-V5N6P112Y22.pdf"
+        },
+        {
+          "filename": "ba-srebrenik-city-heritage.html",
+          "sha256": "3757bfd80554784e3a0006282064ccd94f3dcda1d263e9cc212a7eac528f764a",
+          "uri": "https://tzsrebrenik.ba/"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Illustrated public gazetteer marker for the named Old Castle compound.",
+        "point": [
+          23.823084,
+          53.6772
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://globustut.by/grodno/oldcastle.htm",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Verified the photographed Old Castle gazetteer and its geographic marker after decoding the source’s Cyrillic character encoding. Matched the point to the inside of the named Old Castle enclosure (OSM 18245978 v2). Hrodna State Museum identifies the castle and Batory palace independently. The New Castle across the ravine and the Kalozha church are separate. Checked against 8,202 corpus records and 5,851 existing plotted components, with no duplicate identity.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "Illustrated public gazetteer marker for the named Old Castle compound.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Hrodna State Museum of History and Archaeology",
+          "Globus Belarus illustrated heritage gazetteer"
+        ],
+        "description": "Hrodna’s Old Castle preserves a medieval castle site and a later Renaissance palace associated with Stefan Batory. The museum documents work to restore the castle complex.",
+        "description_zh": "格罗德诺旧城堡包含中世纪城堡遗址及与斯特凡·巴托里有关的文艺复兴宫殿。当地博物馆记载了对这组建筑的修复。",
+        "details": "格罗德诺旧城堡包含中世纪城堡遗址及与斯特凡·巴托里有关的文艺复兴宫殿。当地博物馆记载了对这组建筑的修复。",
+        "geography": {
+          "authority_id": "supplement:auth:by-public:hrodna-medieval-old-castle",
+          "countries": [
+            "BY"
+          ],
+          "note": "Illustrated public gazetteer marker for the named Old Castle compound.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum documents the Gothic castle, the later Renaissance palace and the present restoration.",
+            "id": "auth:by-public:hrodna-medieval-old-castle:source-1",
+            "license": null,
+            "publisher": "Hrodna State Museum of History and Archaeology",
+            "revision": "Official museum description for the Old Castle, separate from its New Castle site. Original SHA-256 4743501ae8e46cc087ddefe12ce839cdbce13bccc4e79ed3c05f80bc6e931533.",
+            "title": "The Old Castle, Hrodna",
+            "uri": "https://grodno-museum.by/en/the-old-castle/"
+          }
+        },
+        "id": "auth:by-public:hrodna-medieval-old-castle",
+        "location_precision": null,
+        "names": [
+          "Stary zamak",
+          "Стары замак",
+          "Старый замок",
+          "格罗德诺旧城堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          23.823084,
+          53.6772
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum documents the Gothic castle, the later Renaissance palace and the present restoration.",
+            "id": "auth:by-public:hrodna-medieval-old-castle:source-1",
+            "license": null,
+            "publisher": "Hrodna State Museum of History and Archaeology",
+            "revision": "Official museum description for the Old Castle, separate from its New Castle site. Original SHA-256 4743501ae8e46cc087ddefe12ce839cdbce13bccc4e79ed3c05f80bc6e931533.",
+            "title": "The Old Castle, Hrodna",
+            "uri": "https://grodno-museum.by/en/the-old-castle/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The illustrated inventory publishes a named Old Castle landmark, separately from its Hrodna city centre entry.",
+            "id": "auth:by-public:hrodna-medieval-old-castle:source-2",
+            "license": null,
+            "publisher": "Globus Belarus illustrated heritage gazetteer",
+            "revision": "Named castle entry marker 53.6772° N, 23.823084° E. Original SHA-256 bf9755c95034649ce75dd6c1177926760c6c010533f409c3e87ef333fc9e09ee.",
+            "title": "Гродно, замок Старый",
+            "uri": "https://globustut.by/grodno/oldcastle.htm"
+          }
+        ],
+        "source_uri": "https://grodno-museum.by/en/the-old-castle/",
+        "title": "Old Castle, Hrodna",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "by-grodno-oldcastle-museum.html",
+          "sha256": "4743501ae8e46cc087ddefe12ce839cdbce13bccc4e79ed3c05f80bc6e931533",
+          "uri": "https://grodno-museum.by/en/the-old-castle/"
+        },
+        {
+          "filename": "by-grodno-oldcastle-globustut.html",
+          "sha256": "bf9755c95034649ce75dd6c1177926760c6c010533f409c3e87ef333fc9e09ee",
+          "uri": "https://globustut.by/grodno/oldcastle.htm"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "District public museum reference for the palace complex as a whole.",
+        "point": [
+          24.895865,
+          52.859934
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://visitpruzhany.by/%D0%B3%D0%B4%D0%B5-%D0%BF%D0%BE%D0%B1%D1%8B%D0%B2%D0%B0%D1%82%D1%8C/%D0%BC%D1%83%D0%B7%D0%B5%D0%B8/document-35853.html",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Read the district museum record, including the coordinate line ordered latitude then longitude and its account of the two wings. The point falls on the mapped historic gateway linked to the museum wings, approximately 148 metres south of the main palace ruin outline, consistent with a complex-scale public museum reference. Checked against 8,202 corpus records and 5,851 existing plotted components, with no duplicate identity.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "District public museum reference for the palace complex as a whole.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Pruzhany District Tourist Information Centre"
+        ],
+        "description": "The Sapieha family’s historic residence survives in the palace complex at Ruzhany. The museum in the entrance wings exhibits materials on the former castle and palace.",
+        "description_zh": "鲁扎内宫殿建筑群曾是萨皮耶哈家族的居所，入口两翼的博物馆展示与城堡及宫殿历史有关的资料。",
+        "details": "鲁扎内宫殿建筑群曾是萨皮耶哈家族的居所，入口两翼的博物馆展示与城堡及宫殿历史有关的资料。",
+        "geography": {
+          "authority_id": "supplement:auth:by-public:ruzhany-sapieha-palace-ruins",
+          "countries": [
+            "BY"
+          ],
+          "note": "District public museum reference for the palace complex as a whole.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The district identifies the Sapieha palace group, describes its exhibitions, and supplies coordinates.",
+            "id": "auth:by-public:ruzhany-sapieha-palace-ruins:source-1",
+            "license": null,
+            "publisher": "Pruzhany District Tourist Information Centre",
+            "revision": "Named public museum record with published latitude and longitude. Original SHA-256 077003d8533595adc9a4f2a1d46af6f964b1376b6e897957b2bb2004dea1d466.",
+            "title": "Ruzhany Palace Complex of the Sapieha Family",
+            "uri": "https://visitpruzhany.by/%D0%B3%D0%B4%D0%B5-%D0%BF%D0%BE%D0%B1%D1%8B%D0%B2%D0%B0%D1%82%D1%8C/%D0%BC%D1%83%D0%B7%D0%B5%D0%B8/document-35853.html"
+          }
+        },
+        "id": "auth:by-public:ruzhany-sapieha-palace-ruins",
+        "location_precision": null,
+        "names": [
+          "Ružany Palace",
+          "Ружанскі палацавы комплекс",
+          "Ружанский дворцовый комплекс рода Сапег",
+          "鲁扎内萨皮耶哈宫殿遗址"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          24.895865,
+          52.859934
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The district identifies the Sapieha palace group, describes its exhibitions, and supplies coordinates.",
+            "id": "auth:by-public:ruzhany-sapieha-palace-ruins:source-1",
+            "license": null,
+            "publisher": "Pruzhany District Tourist Information Centre",
+            "revision": "Named public museum record with published latitude and longitude. Original SHA-256 077003d8533595adc9a4f2a1d46af6f964b1376b6e897957b2bb2004dea1d466.",
+            "title": "Ruzhany Palace Complex of the Sapieha Family",
+            "uri": "https://visitpruzhany.by/%D0%B3%D0%B4%D0%B5-%D0%BF%D0%BE%D0%B1%D1%8B%D0%B2%D0%B0%D1%82%D1%8C/%D0%BC%D1%83%D0%B7%D0%B5%D0%B8/document-35853.html"
+          }
+        ],
+        "source_uri": "https://visitpruzhany.by/%D0%B3%D0%B4%D0%B5-%D0%BF%D0%BE%D0%B1%D1%8B%D0%B2%D0%B0%D1%82%D1%8C/%D0%BC%D1%83%D0%B7%D0%B5%D0%B8/document-35853.html",
+        "title": "Ruzhany Sapieha Palace Complex",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "by-ruzhany-district-museum-office.html",
+          "sha256": "077003d8533595adc9a4f2a1d46af6f964b1376b6e897957b2bb2004dea1d466",
+          "uri": "https://visitpruzhany.by/%D0%B3%D0%B4%D0%B5-%D0%BF%D0%BE%D0%B1%D1%8B%D0%B2%D0%B0%D1%82%D1%8C/%D0%BC%D1%83%D0%B7%D0%B5%D0%B8/document-35853.html"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Published castle-property representative point from the named monument record.",
+        "point": [
+          21.2856,
+          46.6458
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://muemlekem.hu/muemlek/show/2485",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Independently checked the public museum’s identification of the medieval brick castle and catalogue entry 2485. Its expressly labelled Várkastély; Múzeum marker equals the record, 2.8 metres outside the main castle’s mapped southeast rim and inside the surrounding Szent Miklós park. This is a property-scale register point distinct from Almásy Castle. Checked against 8,202 corpus records and 5,851 existing plotted components, with no duplicate identity.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "Published castle-property representative point from the named monument record.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Gyulai vár public castle museum",
+          "Műemlékem public heritage catalogue"
+        ],
+        "description": "The standing brick castle in Gyula survives from the medieval period and now houses the public castle museum.",
+        "description_zh": "久洛城堡保存中世纪的砖砌防御建筑，现设有城堡博物馆。",
+        "details": "久洛城堡保存中世纪的砖砌防御建筑，现设有城堡博物馆。",
+        "geography": {
+          "authority_id": "supplement:auth:hu-public:gyula-medieval-brick-castle",
+          "countries": [
+            "HU"
+          ],
+          "note": "Published castle-property representative point from the named monument record.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum identifies the medieval brick fortress and its surviving historic buildings.",
+            "id": "auth:hu-public:gyula-medieval-brick-castle:source-1",
+            "license": null,
+            "publisher": "Gyulai vár public castle museum",
+            "revision": "Public Castle Museum visitor and historical record. Original SHA-256 72fb6615f246015f572ff7e7b5f95b3a8703efb68ca00186e6315940929a8ba6.",
+            "title": "Gyula Castle",
+            "uri": "https://gyulavara.hu/en/medieval-brick-castle/"
+          }
+        },
+        "id": "auth:hu-public:gyula-medieval-brick-castle",
+        "location_precision": null,
+        "names": [
+          "Gyulai vár",
+          "久洛砖城堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          21.2856,
+          46.6458
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The museum identifies the medieval brick fortress and its surviving historic buildings.",
+            "id": "auth:hu-public:gyula-medieval-brick-castle:source-1",
+            "license": null,
+            "publisher": "Gyulai vár public castle museum",
+            "revision": "Public Castle Museum visitor and historical record. Original SHA-256 72fb6615f246015f572ff7e7b5f95b3a8703efb68ca00186e6315940929a8ba6.",
+            "title": "Gyula Castle",
+            "uri": "https://gyulavara.hu/en/medieval-brick-castle/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The heritage entry explicitly names the Gyula castle museum and marks the castle property in Gyula.",
+            "id": "auth:hu-public:gyula-medieval-brick-castle:source-2",
+            "license": null,
+            "publisher": "Műemlékem public heritage catalogue",
+            "revision": "Public monument catalogue item 2485; directly labelled marker in the entry’s map. Original SHA-256 b562b76705a2ac6e944c9e0c658714fe54e78d61303311ab34ab53854275b0fd.",
+            "title": "Várkastély; Múzeum, Gyula",
+            "uri": "https://muemlekem.hu/muemlek/show/2485"
+          }
+        ],
+        "source_uri": "https://gyulavara.hu/en/medieval-brick-castle/",
+        "title": "Gyula Historic Brick Castle",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "hu-gyula-museum.html",
+          "sha256": "72fb6615f246015f572ff7e7b5f95b3a8703efb68ca00186e6315940929a8ba6",
+          "uri": "https://gyulavara.hu/en/medieval-brick-castle/"
+        },
+        {
+          "filename": "hu-gyula-castle-listed.html",
+          "sha256": "b562b76705a2ac6e944c9e0c658714fe54e78d61303311ab34ab53854275b0fd",
+          "uri": "https://muemlekem.hu/muemlek/show/2485"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "A published representative marker for the castle properties at historic compound scale.",
+        "point": [
+          20.688717,
+          48.098028
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://muemlekem.hu/muemlek/show/2987",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked the Hungarian National Heritage Institute and Miskolc municipality on the royal castle identity and four-tower layout. Re-extracted monument 2987’s named Várrom position. The independent named Diósgyőri vár outline (OSM relation 6746815 v6, way 454611776) contains the point about 12.2 metres inside its outer boundary, supporting the compound-scale interpretation. Checked against 8,202 corpus records and 5,851 existing plotted components, with no duplicate identity.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "A published representative marker for the castle properties at historic compound scale.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "National Heritage Institute of Hungary",
+          "Miskolc Municipal Government",
+          "Műemlékem public heritage catalogue"
+        ],
+        "description": "Diósgyőr Castle in Miskolc preserves a royal castle site. Heritage records identify the medieval layout with four corner towers and the restored remains.",
+        "description_zh": "米什科尔茨的迪欧什哲尔城堡曾为王室使用。文保资料记载了中世纪四角设塔的布局及修复后的遗存。",
+        "details": "米什科尔茨的迪欧什哲尔城堡曾为王室使用。文保资料记载了中世纪四角设塔的布局及修复后的遗存。",
+        "geography": {
+          "authority_id": "supplement:auth:hu-public:miskolc-diosgyor-medieval-royal-castle",
+          "countries": [
+            "HU"
+          ],
+          "note": "A published representative marker for the castle properties at historic compound scale.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The national institution identifies the Diósgyőr Castle with its royal history and the surviving four-tower form.",
+            "id": "auth:hu-public:miskolc-diosgyor-medieval-royal-castle:source-1",
+            "license": null,
+            "publisher": "National Heritage Institute of Hungary",
+            "revision": "Official Historic Memorial Places listing for the castle in Miskolc. Original SHA-256 5e8155047526dc8e556883e27319bf21aadf56d51dd7f4b1500e79ec50a81c5a.",
+            "title": "Diósgyőri vár historic memorial place",
+            "uri": "https://intezet.nori.gov.hu/tortenelmi-emlekhelyek/miskolc/diosgyori-var"
+          }
+        },
+        "id": "auth:hu-public:miskolc-diosgyor-medieval-royal-castle",
+        "location_precision": null,
+        "names": [
+          "Diósgyőri vár",
+          "Castle of Miskolc-Diósgyőr",
+          "米什科尔茨迪欧什哲尔城堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          20.688717,
+          48.098028
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The national institution identifies the Diósgyőr Castle with its royal history and the surviving four-tower form.",
+            "id": "auth:hu-public:miskolc-diosgyor-medieval-royal-castle:source-1",
+            "license": null,
+            "publisher": "National Heritage Institute of Hungary",
+            "revision": "Official Historic Memorial Places listing for the castle in Miskolc. Original SHA-256 5e8155047526dc8e556883e27319bf21aadf56d51dd7f4b1500e79ec50a81c5a.",
+            "title": "Diósgyőri vár historic memorial place",
+            "uri": "https://intezet.nori.gov.hu/tortenelmi-emlekhelyek/miskolc/diosgyori-var"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The municipal visitor information documents the royal castle and public interpretation of the historic site.",
+            "id": "auth:hu-public:miskolc-diosgyor-medieval-royal-castle:source-2",
+            "license": null,
+            "publisher": "Miskolc Municipal Government",
+            "revision": "Official local public visitor and site history. Original SHA-256 fc05d739807f35292348a79c0a11ed206862d0d88b8534566a286b72f4324d2b.",
+            "title": "Castle of Miskolc-Diósgyőr",
+            "uri": "https://miskolc.hu/en/life-city/tourism/get-experience/museums-galleries/castle-miskolc-diosgyor"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The catalogue names the surviving castle in the Diósgyőr district and publishes the point for the property.",
+            "id": "auth:hu-public:miskolc-diosgyor-medieval-royal-castle:source-3",
+            "license": null,
+            "publisher": "Műemlékem public heritage catalogue",
+            "revision": "Public monument catalogue item 2987; directly labelled Várrom location in the entry’s map. Original SHA-256 e22a60c5e2de314207747ea06c6dc540cfb68f5cb93e2f812bdb679d1d69bc47.",
+            "title": "Várrom, Diósgyőr, Miskolc",
+            "uri": "https://muemlekem.hu/muemlek/show/2987"
+          }
+        ],
+        "source_uri": "https://intezet.nori.gov.hu/tortenelmi-emlekhelyek/miskolc/diosgyori-var",
+        "title": "Diósgyőr Historic Castle, Miskolc",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "hu-diosgyor-nori.html",
+          "sha256": "5e8155047526dc8e556883e27319bf21aadf56d51dd7f4b1500e79ec50a81c5a",
+          "uri": "https://intezet.nori.gov.hu/tortenelmi-emlekhelyek/miskolc/diosgyori-var"
+        },
+        {
+          "filename": "hu-diosgyor-miskolc.html",
+          "sha256": "fc05d739807f35292348a79c0a11ed206862d0d88b8534566a286b72f4324d2b",
+          "uri": "https://miskolc.hu/en/life-city/tourism/get-experience/museums-galleries/castle-miskolc-diosgyor"
+        },
+        {
+          "filename": "hu-diosgyor-castle-listed.html",
+          "sha256": "e22a60c5e2de314207747ea06c6dc540cfb68f5cb93e2f812bdb679d1d69bc47",
+          "uri": "https://muemlekem.hu/muemlek/show/2987"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the mapped main castle building tagged with the national register number. The register’s separate approximate point is in the outer estate.",
+        "point": [
+          4.98622,
+          52.12144
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/55299438/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Checked national monument designation 527892 and its historic moated building. Independent CRS84 request returned the more approximate official register feature 74981 at [4.9841, 52.1201], quality globaal. It lies in the named estate park about 186 metres from the building footprint. The revised point now falls in the castle footprint on OSM way 55299438 v16, which carries the same ref:rce=527892 and matches the heritage site's official visitor map. Checked against 8,202 corpus records and 5,851 existing plotted components, with no duplicate identity.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex independent heritage-source reviewer (global_africa_asia)",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the mapped main castle building tagged with the national register number. The register’s separate approximate point is in the outer estate.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Cultural Heritage Agency of the Netherlands",
+          "© OpenStreetMap contributors",
+          "Kasteel de Haar museum"
+        ],
+        "description": "The moated brick castle at Haarzuilens includes medieval fabric and substantial later work. The register documents its restoration and partial rebuilding from 1892 to 1912.",
+        "description_zh": "哈佐伦斯的德哈尔城堡是带护城河的砖砌建筑，保留中世纪遗存。荷兰国家文物名录记载了1892至1912年间的修复和部分重建。",
+        "details": "哈佐伦斯的德哈尔城堡是带护城河的砖砌建筑，保留中世纪遗存。荷兰国家文物名录记载了1892至1912年间的修复和部分重建。",
+        "geography": {
+          "authority_id": "supplement:auth:nl-public:haarzuilens-de-haar-moated-castle",
+          "countries": [
+            "NL"
+          ],
+          "note": "Representative point inside the mapped main castle building tagged with the national register number. The register’s separate approximate point is in the outer estate.",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The registered monument is the moated brick castle with later restoration and partial rebuilding.",
+            "id": "auth:nl-public:haarzuilens-de-haar-moated-castle:source-1",
+            "license": null,
+            "publisher": "Cultural Heritage Agency of the Netherlands",
+            "revision": "National monument register physical page 1, designation 527892. Original SHA-256 f4e3977da1b1658e119952c0cfe37d5c644bcb3e0dbc52bff089c4db285fa650.",
+            "title": "Monument 527892, Kasteel de Haar main building",
+            "uri": "https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/527892"
+          }
+        },
+        "id": "auth:nl-public:haarzuilens-de-haar-moated-castle",
+        "location_precision": null,
+        "names": [
+          "Kasteel de Haar",
+          "Castle de Haar",
+          "德哈尔城堡"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          4.98622,
+          52.12144
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The registered monument is the moated brick castle with later restoration and partial rebuilding.",
+            "id": "auth:nl-public:haarzuilens-de-haar-moated-castle:source-1",
+            "license": null,
+            "publisher": "Cultural Heritage Agency of the Netherlands",
+            "revision": "National monument register physical page 1, designation 527892. Original SHA-256 f4e3977da1b1658e119952c0cfe37d5c644bcb3e0dbc52bff089c4db285fa650.",
+            "title": "Monument 527892, Kasteel de Haar main building",
+            "uri": "https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/527892"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The WFS returns a named register point with geometry quality explicitly recorded as globaal.",
+            "id": "auth:nl-public:haarzuilens-de-haar-moated-castle:source-2",
+            "license": "CC BY 4.0",
+            "publisher": "Cultural Heritage Agency of the Netherlands",
+            "revision": "Rijksdriehoek New point [127394, 459171], quality globaal (approximate), converted to WGS 84. Original SHA-256 3a2bc43ebd7e216029d4c92fa04370e05b1426c03cc0b72ad0714d99c258dfc2.",
+            "title": "Rijksmonumenten national monument point 527892",
+            "uri": "https://data.geo.cultureelerfgoed.nl/openbaar/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=openbaar%3Arijksmonumentpunten&outputFormat=application%2Fjson&srsName=EPSG%3A28992&CQL_FILTER=rijksmonument_nummer%3D527892"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The historic castle building outline carries the same national monument identifier, ref:rce 527892.",
+            "id": "auth:nl-public:haarzuilens-de-haar-moated-castle:source-3",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 55299438 version 16; published polygon with representative point inside the main building. Original SHA-256 bab86b49942f6c2737808a5592b403bc904f1d7211be071bd6cd1ee12354a72f.",
+            "title": "Named De Haar Castle main building footprint",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/55299438/full.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The operator plan distinguishes the individual castle building and gardens in the estate.",
+            "id": "auth:nl-public:haarzuilens-de-haar-moated-castle:source-4",
+            "license": null,
+            "publisher": "Kasteel de Haar museum",
+            "revision": "Official park plan, PDF page 2. Original SHA-256 a3c939758d49c2b0dd9000026677a57ad7f075c6795a2073cec14ae302994ee4.",
+            "title": "Official park and castle plan",
+            "uri": "https://www.kasteeldehaar.nl/wp-content/uploads/2017/08/haar-a3plattegrond-web-2.pdf#page=2"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The public castle operator distinguishes the historic predecessor from later restoration and reconstruction.",
+            "id": "auth:nl-public:haarzuilens-de-haar-moated-castle:source-5",
+            "license": null,
+            "publisher": "Kasteel de Haar museum",
+            "revision": "Official history of the named castle and continuing restoration. Original SHA-256 bef7a33af3ad3401548085c572497016b42dce34b7943eceeb8d1f2360980cb3.",
+            "title": "History and reconstruction of Castle de Haar",
+            "uri": "https://www.kasteeldehaar.nl/en/history-and-reconstruction/"
+          }
+        ],
+        "source_uri": "https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/527892",
+        "title": "De Haar Castle, Haarzuilens",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "nl-kasteel-de-haar-rce.pdf",
+          "sha256": "f4e3977da1b1658e119952c0cfe37d5c644bcb3e0dbc52bff089c4db285fa650",
+          "uri": "https://monumentenregister.cultureelerfgoed.nl/monumenten/pdf/527892"
+        },
+        {
+          "filename": "nl-rce-rijksmonumentpunten-527892.json",
+          "sha256": "3a2bc43ebd7e216029d4c92fa04370e05b1426c03cc0b72ad0714d99c258dfc2",
+          "uri": "https://data.geo.cultureelerfgoed.nl/openbaar/wfs?service=WFS&version=2.0.0&request=GetFeature&typeNames=openbaar%3Arijksmonumentpunten&outputFormat=application%2Fjson&srsName=EPSG%3A28992&CQL_FILTER=rijksmonument_nummer%3D527892"
+        },
+        {
+          "filename": "nl-de-haar-main-castle-osm-full.json",
+          "sha256": "bab86b49942f6c2737808a5592b403bc904f1d7211be071bd6cd1ee12354a72f",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/55299438/full.json"
+        },
+        {
+          "filename": "nl-de-haar-estate-park-map.pdf",
+          "sha256": "a3c939758d49c2b0dd9000026677a57ad7f075c6795a2073cec14ae302994ee4",
+          "uri": "https://www.kasteeldehaar.nl/wp-content/uploads/2017/08/haar-a3plattegrond-web-2.pdf#page=2"
+        },
+        {
+          "filename": "nl-kasteel-de-haar-museum.html",
+          "sha256": "bef7a33af3ad3401548085c572497016b42dce34b7943eceeb8d1f2360980cb3",
+          "uri": "https://www.kasteeldehaar.nl/en/history-and-reconstruction/"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "匈牙利、波黑、白俄罗斯和荷兰公开城堡及宫址"
+}

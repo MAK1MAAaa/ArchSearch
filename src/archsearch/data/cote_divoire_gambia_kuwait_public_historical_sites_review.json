@@ -1,0 +1,1477 @@
+{
+  "base_count": 8609,
+  "base_ids_sha256": "0f96dcff766870062a47742f364bdb29392e61e94d297094f34430d4cf714abc",
+  "base_sites_sha256": "1d429e3f8931fd1c447f0f120df724cdd8d38ba446a3c1bee0f9e85dbe499e32",
+  "cohort_version": "cote-divoire-gambia-kuwait-public-historical-sites-v1",
+  "corpus_version": "global-v26",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point within the mapped museum building, at the former market site.",
+        "point": [
+          -2.7977,
+          8.04141
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/442202358/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "核对项目评估原件物理页100及地方原日报道，两个来源都识别旧市场改作文化博物馆。具名 OSM 442202358 v3 重建闭合面并验证点在里面；它和旧王宫及大巴萨姆的旧市场空间分开。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point within the mapped museum building, at the former market site.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Côte d’Ivoire Énergies",
+          "Journal du Nord-Est ivoirien",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Bondoukou’s former town market was adapted into the Musée des Arts et Traditions. Its historic layout stands at a crossroads and recalls the town’s commercial heritage.",
+        "description_zh": "邦杜库旧市场后来改建为艺术与传统博物馆。建筑位于道路交会处，保留了能够反映这座城市商业历史的传统格局。",
+        "details": "邦杜库旧市场后来改建为艺术与传统博物馆。建筑位于道路交会处，保留了能够反映这座城市商业历史的传统格局。",
+        "geography": {
+          "authority_id": "supplement:auth:ci-public:bondoukou-historic-old-market-arts-museum",
+          "countries": [
+            "CI"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Names the former town market building and describes its conversion to the Musée des Arts et Traditions.",
+            "id": "auth:ci-public:bondoukou-historic-old-market-arts-museum:ci-bondoukou-public-esia.pdf",
+            "license": null,
+            "publisher": "Côte d’Ivoire Énergies",
+            "revision": "PROSER-2 project stakeholder participation plan, physical p. 100. Original SHA-256 afc628cb2e76d7baf1dd16e1a653f2b9142dcdb0b53361099eb5d412c85bda75.",
+            "title": "Bondoukou historic market and museum",
+            "uri": "https://www.cinergies.ci/wp-content/uploads/2025/08/PROSER-2_P3P_web.pdf#page=100"
+          }
+        },
+        "id": "auth:ci-public:bondoukou-historic-old-market-arts-museum",
+        "location_precision": null,
+        "names": [
+          "Historic Old Market and Arts Museum, Bondoukou",
+          "邦杜库旧市场与艺术传统博物馆",
+          "Musée des Arts et Traditions de Bondoukou",
+          "Musée de Bondoukou",
+          "Ancien marché de Bondoukou"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -2.7977,
+          8.04141
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Names the former town market building and describes its conversion to the Musée des Arts et Traditions.",
+            "id": "auth:ci-public:bondoukou-historic-old-market-arts-museum:ci-bondoukou-public-esia.pdf",
+            "license": null,
+            "publisher": "Côte d’Ivoire Énergies",
+            "revision": "PROSER-2 project stakeholder participation plan, physical p. 100. Original SHA-256 afc628cb2e76d7baf1dd16e1a653f2b9142dcdb0b53361099eb5d412c85bda75.",
+            "title": "Bondoukou historic market and museum",
+            "uri": "https://www.cinergies.ci/wp-content/uploads/2025/08/PROSER-2_P3P_web.pdf#page=100"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Reports its earlier market use, the layout at a crossroads and later restoration and museum reuse.",
+            "id": "auth:ci-public:bondoukou-historic-old-market-arts-museum:ci-bondoukou-old-market-journal.html",
+            "license": null,
+            "publisher": "Journal du Nord-Est ivoirien",
+            "revision": "Retrieved public source. Original SHA-256 5abb54dd32c1d429969ca806a35ea8e7534c6c462675939c156effa0a432d654.",
+            "title": "The Bondoukou museum building and first market",
+            "uri": "https://www.zanzan.ci/le-musee-de-bondoukou-un-joyau-architectural-au-coeur-de-la-ville/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:ci-public:bondoukou-historic-old-market-arts-museum:ci-bondoukou-old-market-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 442202358 v3. Original SHA-256 30a5a25ec1f8ac799eba0d58d90a14a023c144a361a2b93189078bbe0627a605.",
+            "title": "Musée de Bondoukou",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/442202358/full.json"
+          }
+        ],
+        "source_uri": "https://www.cinergies.ci/wp-content/uploads/2025/08/PROSER-2_P3P_web.pdf#page=100",
+        "title": "Historic Old Market and Arts Museum, Bondoukou",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ci-bondoukou-public-esia.pdf",
+          "sha256": "afc628cb2e76d7baf1dd16e1a653f2b9142dcdb0b53361099eb5d412c85bda75",
+          "uri": "https://www.cinergies.ci/wp-content/uploads/2025/08/PROSER-2_P3P_web.pdf#page=100"
+        },
+        {
+          "filename": "ci-bondoukou-old-market-journal.html",
+          "sha256": "5abb54dd32c1d429969ca806a35ea8e7534c6c462675939c156effa0a432d654",
+          "uri": "https://www.zanzan.ci/le-musee-de-bondoukou-un-joyau-architectural-au-coeur-de-la-ville/"
+        },
+        {
+          "filename": "ci-bondoukou-old-market-osm.json",
+          "sha256": "30a5a25ec1f8ac799eba0d58d90a14a023c144a361a2b93189078bbe0627a605",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/442202358/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the named mapped building, within the broader designated historic town.",
+        "point": [
+          -3.73805,
+          5.19667
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/440687880/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "世界遗产申报物理页26及文化统计名录物理页33两处直接注明旧 Hôtel de France，2019图物理页10单列第9项。固定 OSM 440687880 v1 闭合建筑验证点在内，与总督府相隔约144米且名称街区不同。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the named mapped building, within the broader designated historic town.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Côte d’Ivoire Ministry of Culture and Francophonie",
+          "Côte d’Ivoire, Ministry of Culture and Francophonie via UNESCO World Heritage Centre",
+          "Côte d’Ivoire, Maison du Patrimoine Culturel via UNESCO World Heritage Centre",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The former Hôtel de France is a documented historic building in the commercial district of Grand-Bassam. The national heritage inventory and local heritage assessment both identify it by name.",
+        "description_zh": "旧法兰西旅馆是大巴萨姆历史商业区的一座建筑。国家遗产名录与当地遗产评估均对它有具名记录。",
+        "details": "旧法兰西旅馆是大巴萨姆历史商业区的一座建筑。国家遗产名录与当地遗产评估均对它有具名记录。",
+        "geography": {
+          "authority_id": "supplement:auth:ci-public:grand-bassam-former-hotel-de-france",
+          "countries": [
+            "CI"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Lists the former Hôtel de France among the historical monuments in Grand-Bassam.",
+            "id": "auth:ci-public:grand-bassam-former-hotel-de-france:ci-culture-stat-2025.pdf",
+            "license": null,
+            "publisher": "Côte d’Ivoire Ministry of Culture and Francophonie",
+            "revision": "Cultural statistics yearbook, public heritage register, physical p. 33. Original SHA-256 3062aec6d9e3c742cc4d06842eb0c75f3007c9d73e73aa89e61aa28acdd94f3f.",
+            "title": "Historic Hôtel de France, Grand-Bassam",
+            "uri": "https://culture.gouv.ci/uploads/publications/177918948235.pdf#page=33"
+          }
+        },
+        "id": "auth:ci-public:grand-bassam-former-hotel-de-france",
+        "location_precision": null,
+        "names": [
+          "Former Hôtel de France, Grand-Bassam",
+          "大巴萨姆旧法兰西旅馆",
+          "Ancien Hôtel de France",
+          "Hôtel de France, Grand-Bassam"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -3.73805,
+          5.19667
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Lists the former Hôtel de France among the historical monuments in Grand-Bassam.",
+            "id": "auth:ci-public:grand-bassam-former-hotel-de-france:ci-culture-stat-2025.pdf",
+            "license": null,
+            "publisher": "Côte d’Ivoire Ministry of Culture and Francophonie",
+            "revision": "Cultural statistics yearbook, public heritage register, physical p. 33. Original SHA-256 3062aec6d9e3c742cc4d06842eb0c75f3007c9d73e73aa89e61aa28acdd94f3f.",
+            "title": "Historic Hôtel de France, Grand-Bassam",
+            "uri": "https://culture.gouv.ci/uploads/publications/177918948235.pdf#page=33"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Names the Hôtel de France as a notable historic building of the commercial district.",
+            "id": "auth:ci-public:grand-bassam-former-hotel-de-france:ci-grand-bassam-whc-rev.pdf",
+            "license": null,
+            "publisher": "Côte d’Ivoire, Ministry of Culture and Francophonie via UNESCO World Heritage Centre",
+            "revision": "Revised World Heritage nomination 1322rev, physical p. 26. Original SHA-256 0276fc60beacf2bee6c257b9acf22cfba5d3f6e86b85b83c785f26657b01f2d3.",
+            "title": "Historic Grand-Bassam commercial district: Hôtel de France",
+            "uri": "https://whc.unesco.org/uploads/nominations/1322rev.pdf#page=26"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Maps the former Hôtel de France independently as item 9 in the commercial district.",
+            "id": "auth:ci-public:grand-bassam-former-hotel-de-france:ci-grand-bassam-flood-assessment.pdf",
+            "license": null,
+            "publisher": "Côte d’Ivoire, Maison du Patrimoine Culturel via UNESCO World Heritage Centre",
+            "revision": "2019 flood assessment, physical p. 10, map in Figure 9. Original SHA-256 16bab9d7dfcefc5f9c126a10279f159a6ad1ef83c45447a41339b0a88dd76844.",
+            "title": "Grand-Bassam heritage map: Ancien Hôtel de France",
+            "uri": "https://whc.unesco.org/document/180604#page=10"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:ci-public:grand-bassam-former-hotel-de-france:ci-hoteldefrance-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 440687880 v1. Original SHA-256 9acc19441e7453274201600a0a84e28c234099081027626b08b4d5aaab44600d.",
+            "title": "Hôtel de France, Grand-Bassam",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/440687880/full.json"
+          }
+        ],
+        "source_uri": "https://culture.gouv.ci/uploads/publications/177918948235.pdf#page=33",
+        "title": "Former Hôtel de France, Grand-Bassam",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ci-culture-stat-2025.pdf",
+          "sha256": "3062aec6d9e3c742cc4d06842eb0c75f3007c9d73e73aa89e61aa28acdd94f3f",
+          "uri": "https://culture.gouv.ci/uploads/publications/177918948235.pdf#page=33"
+        },
+        {
+          "filename": "ci-grand-bassam-whc-rev.pdf",
+          "sha256": "0276fc60beacf2bee6c257b9acf22cfba5d3f6e86b85b83c785f26657b01f2d3",
+          "uri": "https://whc.unesco.org/uploads/nominations/1322rev.pdf#page=26"
+        },
+        {
+          "filename": "ci-grand-bassam-flood-assessment.pdf",
+          "sha256": "16bab9d7dfcefc5f9c126a10279f159a6ad1ef83c45447a41339b0a88dd76844",
+          "uri": "https://whc.unesco.org/document/180604#page=10"
+        },
+        {
+          "filename": "ci-hoteldefrance-osm.json",
+          "sha256": "9acc19441e7453274201600a0a84e28c234099081027626b08b4d5aaab44600d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/440687880/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point for the individually recorded historic house within its independently mapped building outline.",
+        "point": [
+          -3.72816,
+          5.19548
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/5151955122/3.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "复读世界遗产申报物理页27的东部商业区住宅及外饰。2019水患图物理页10第13项独立标名 Maison Ganamet。OSM 具名节点5151955122 v3 与闭合校核面398923558 v1配合，原坐标落下房址，不是整个街区。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point for the individually recorded historic house within its independently mapped building outline.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Côte d’Ivoire, Ministry of Culture and Francophonie via UNESCO World Heritage Centre",
+          "Côte d’Ivoire, Maison du Patrimoine Culturel via UNESCO World Heritage Centre",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Ganamet House was documented on the eastern side of historic Grand-Bassam. The State Party survey describes its neoclassical façade and decorative details.",
+        "description_zh": "加纳梅特宅邸位于大巴萨姆历史城区东侧。国家遗产调查记录了建筑的新古典主义立面及装饰细节。",
+        "details": "加纳梅特宅邸位于大巴萨姆历史城区东侧。国家遗产调查记录了建筑的新古典主义立面及装饰细节。",
+        "geography": {
+          "authority_id": "supplement:auth:ci-public:grand-bassam-ganamet-historic-house",
+          "countries": [
+            "CI"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Shows the street façade and describes the historic house, particularly the architectural proportions and neoclassical ornament.",
+            "id": "auth:ci-public:grand-bassam-ganamet-historic-house:ci-grand-bassam-whc-rev.pdf",
+            "license": null,
+            "publisher": "Côte d’Ivoire, Ministry of Culture and Francophonie via UNESCO World Heritage Centre",
+            "revision": "Revised World Heritage nomination 1322rev, physical p. 27. Original SHA-256 0276fc60beacf2bee6c257b9acf22cfba5d3f6e86b85b83c785f26657b01f2d3.",
+            "title": "Maison Ganamet",
+            "uri": "https://whc.unesco.org/uploads/nominations/1322rev.pdf#page=27"
+          }
+        },
+        "id": "auth:ci-public:grand-bassam-ganamet-historic-house",
+        "location_precision": null,
+        "names": [
+          "Ganamet Historic House, Grand-Bassam",
+          "大巴萨姆加纳梅特历史宅邸",
+          "Maison Ganamet",
+          "La Maison Ganamet",
+          "Casa Ganamet"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -3.72816,
+          5.19548
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Shows the street façade and describes the historic house, particularly the architectural proportions and neoclassical ornament.",
+            "id": "auth:ci-public:grand-bassam-ganamet-historic-house:ci-grand-bassam-whc-rev.pdf",
+            "license": null,
+            "publisher": "Côte d’Ivoire, Ministry of Culture and Francophonie via UNESCO World Heritage Centre",
+            "revision": "Revised World Heritage nomination 1322rev, physical p. 27. Original SHA-256 0276fc60beacf2bee6c257b9acf22cfba5d3f6e86b85b83c785f26657b01f2d3.",
+            "title": "Maison Ganamet",
+            "uri": "https://whc.unesco.org/uploads/nominations/1322rev.pdf#page=27"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Maps item 13 as Maison Ganamet in the eastern part of the protected historic town.",
+            "id": "auth:ci-public:grand-bassam-ganamet-historic-house:ci-grand-bassam-flood-assessment.pdf",
+            "license": null,
+            "publisher": "Côte d’Ivoire, Maison du Patrimoine Culturel via UNESCO World Heritage Centre",
+            "revision": "2019 flood assessment, physical p. 10, map in Figure 9. Original SHA-256 16bab9d7dfcefc5f9c126a10279f159a6ad1ef83c45447a41339b0a88dd76844.",
+            "title": "Grand-Bassam heritage map: Maison Ganamet",
+            "uri": "https://whc.unesco.org/document/180604#page=10"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map node for the named landmark or access point.",
+            "id": "auth:ci-public:grand-bassam-ganamet-historic-house:ci-ganamet-osm-node.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 5151955122 v3. Original SHA-256 71faae18e1efee49c5688472aad707607d0439a884debba5aff6f3649cac3084.",
+            "title": "La Maison Ganamet",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/5151955122/3.json"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:ci-public:grand-bassam-ganamet-historic-house:ci-ganamet-building-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 398923558 v1. Original SHA-256 deb1c95e92d1273b1174c1556a883e7581d84679aa0ac49fd8fa7600b9310d4d.",
+            "title": "Mapped building at the Ganamet House point",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/398923558/full.json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/uploads/nominations/1322rev.pdf#page=27",
+        "title": "Ganamet Historic House, Grand-Bassam",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ci-grand-bassam-whc-rev.pdf",
+          "sha256": "0276fc60beacf2bee6c257b9acf22cfba5d3f6e86b85b83c785f26657b01f2d3",
+          "uri": "https://whc.unesco.org/uploads/nominations/1322rev.pdf#page=27"
+        },
+        {
+          "filename": "ci-grand-bassam-flood-assessment.pdf",
+          "sha256": "16bab9d7dfcefc5f9c126a10279f159a6ad1ef83c45447a41339b0a88dd76844",
+          "uri": "https://whc.unesco.org/document/180604#page=10"
+        },
+        {
+          "filename": "ci-ganamet-osm-node.json",
+          "sha256": "71faae18e1efee49c5688472aad707607d0439a884debba5aff6f3649cac3084",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/5151955122/3.json"
+        },
+        {
+          "filename": "ci-ganamet-building-osm.json",
+          "sha256": "deb1c95e92d1273b1174c1556a883e7581d84679aa0ac49fd8fa7600b9310d4d",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/398923558/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Point inside the named cathedral footprint on Rue du Sacré-Cœur. The nearby episcopal residence is mapped separately.",
+        "point": [
+          -3.73422,
+          5.19575
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/398924414/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "教区历史逐字核对 Sacré-Coeur 堂区与另在建设的 Saint Esprit。论文物理页24照片和正文确认本体烧砖及 Quartier France；论文 UTM 数字与地点不一致，仅用于建筑材料和局部身份。点源取具名 OSM 398924414 v2 轮廓并复算在内，距另入库旧邮局约55米，机构对象不同。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Point inside the named cathedral footprint on Rue du Sacré-Cœur. The nearby episcopal residence is mapped separately.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Diocese of Grand-Bassam",
+          "Journal of Development Studies research article",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "This historic church in Quartier France became the seat of the Grand-Bassam Diocese. The architectural study identifies baked brick in the church fabric.",
+        "description_zh": "这座位于大巴萨姆法国街区的历史教堂后来成为教区主教座堂。建筑研究记录了堂体使用的烧制砖。",
+        "details": "这座位于大巴萨姆法国街区的历史教堂后来成为教区主教座堂。建筑研究记录了堂体使用的烧制砖。",
+        "geography": {
+          "authority_id": "supplement:auth:ci-public:grand-bassam-sacre-coeur-historic-cathedral",
+          "countries": [
+            "CI"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Names the Sacré-Cœur cathedral parish in Grand-Bassam and distinguishes the episcopal seat and related properties.",
+            "id": "auth:ci-public:grand-bassam-sacre-coeur-historic-cathedral:ci-grand-bassam-diocese-history.html",
+            "license": null,
+            "publisher": "Diocese of Grand-Bassam",
+            "revision": "Retrieved public source. Original SHA-256 bb898b60b484fc0523c6e4795ec1e92f2e83609aeb7e3ef16a65cb313cf74317.",
+            "title": "History of the Grand-Bassam Diocese and cathedral parish",
+            "uri": "https://www.test.diocesedegrandbassam.ci/story"
+          }
+        },
+        "id": "auth:ci-public:grand-bassam-sacre-coeur-historic-cathedral",
+        "location_precision": null,
+        "names": [
+          "Sacré-Cœur Historic Cathedral, Grand-Bassam",
+          "大巴萨姆圣心历史主教座堂",
+          "Cathédrale du Sacré-Cœur de Grand-Bassam",
+          "Église du Sacré-Cœur de Grand-Bassam"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -3.73422,
+          5.19575
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Names the Sacré-Cœur cathedral parish in Grand-Bassam and distinguishes the episcopal seat and related properties.",
+            "id": "auth:ci-public:grand-bassam-sacre-coeur-historic-cathedral:ci-grand-bassam-diocese-history.html",
+            "license": null,
+            "publisher": "Diocese of Grand-Bassam",
+            "revision": "Retrieved public source. Original SHA-256 bb898b60b484fc0523c6e4795ec1e92f2e83609aeb7e3ef16a65cb313cf74317.",
+            "title": "History of the Grand-Bassam Diocese and cathedral parish",
+            "uri": "https://www.test.diocesedegrandbassam.ci/story"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes the church in Quartier France and its terracotta-brick construction.",
+            "id": "auth:ci-public:grand-bassam-sacre-coeur-historic-cathedral:ci-grand-bassam-cathedral-research.pdf",
+            "license": null,
+            "publisher": "Journal of Development Studies research article",
+            "revision": "Physical p. 24, historic church profile and Fig. 2. Original SHA-256 350c4ae4df4b8d9285aa5f18fa386dbfe369e9e5b69f1eab9c9c346de72f766d.",
+            "title": "Sacré-Cœur Church of Grand-Bassam architectural account",
+            "uri": "https://revuejds.net/wp-content/uploads/journal/published_paper/volume-2/issue-1/KBcEUvnP.pdf#page=24"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:ci-public:grand-bassam-sacre-coeur-historic-cathedral:ci-grandbassam-cathedral-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 398924414 v2. Original SHA-256 22c9774c820ac13ab8cb9b647c55ce76082aa66fd8c9dad73bbc0a1e6d751c63.",
+            "title": "Cathédrale du Sacré Cœur de Grand-Bassam",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/398924414/full.json"
+          }
+        ],
+        "source_uri": "https://www.test.diocesedegrandbassam.ci/story",
+        "title": "Sacré-Cœur Historic Cathedral, Grand-Bassam",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ci-grand-bassam-diocese-history.html",
+          "sha256": "bb898b60b484fc0523c6e4795ec1e92f2e83609aeb7e3ef16a65cb313cf74317",
+          "uri": "https://www.test.diocesedegrandbassam.ci/story"
+        },
+        {
+          "filename": "ci-grand-bassam-cathedral-research.pdf",
+          "sha256": "350c4ae4df4b8d9285aa5f18fa386dbfe369e9e5b69f1eab9c9c346de72f766d",
+          "uri": "https://revuejds.net/wp-content/uploads/journal/published_paper/volume-2/issue-1/KBcEUvnP.pdf#page=24"
+        },
+        {
+          "filename": "ci-grandbassam-cathedral-osm.json",
+          "sha256": "22c9774c820ac13ab8cb9b647c55ce76082aa66fd8c9dad73bbc0a1e6d751c63",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/398924414/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the independently mapped named building, distinct from the boulevard and separately listed monument with the same name.",
+        "point": [
+          -3.73017,
+          5.19594
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/360969409/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "原世界遗产申报物理页28读得单列住宅、原三角形和商业用途。以固定 OSM 360969409 v2 核对具名形状与面内点，排除同名大道、纪念碑和其他相邻建筑。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the independently mapped named building, distinct from the boulevard and separately listed monument with the same name.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Côte d’Ivoire, Ministry of Culture and Francophonie via UNESCO World Heritage Centre",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The heritage survey describes Treich-Laplène House as a historic building with an originally triangular plan. Later alterations changed the exterior.",
+        "description_zh": "遗产调查记载，特雷什—拉普莱纳宅邸的原始平面呈三角形，外观后来有所改动。",
+        "details": "遗产调查记载，特雷什—拉普莱纳宅邸的原始平面呈三角形，外观后来有所改动。",
+        "geography": {
+          "authority_id": "supplement:auth:ci-public:grand-bassam-treich-laplene-historic-house",
+          "countries": [
+            "CI"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes the named house, its historic triangular plan and later modifications, and supplies a photograph.",
+            "id": "auth:ci-public:grand-bassam-treich-laplene-historic-house:ci-grand-bassam-whc-rev.pdf",
+            "license": null,
+            "publisher": "Côte d’Ivoire, Ministry of Culture and Francophonie via UNESCO World Heritage Centre",
+            "revision": "Revised World Heritage nomination 1322rev, physical p. 28. Original SHA-256 0276fc60beacf2bee6c257b9acf22cfba5d3f6e86b85b83c785f26657b01f2d3.",
+            "title": "Maison Treich-Laplène architectural profile",
+            "uri": "https://whc.unesco.org/uploads/nominations/1322rev.pdf#page=28"
+          }
+        },
+        "id": "auth:ci-public:grand-bassam-treich-laplene-historic-house",
+        "location_precision": null,
+        "names": [
+          "Treich-Laplène Historic House, Grand-Bassam",
+          "大巴萨姆特雷什—拉普莱纳历史宅邸",
+          "Maison Treich-Laplène",
+          "Le Treiche Laplene"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -3.73017,
+          5.19594
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Describes the named house, its historic triangular plan and later modifications, and supplies a photograph.",
+            "id": "auth:ci-public:grand-bassam-treich-laplene-historic-house:ci-grand-bassam-whc-rev.pdf",
+            "license": null,
+            "publisher": "Côte d’Ivoire, Ministry of Culture and Francophonie via UNESCO World Heritage Centre",
+            "revision": "Revised World Heritage nomination 1322rev, physical p. 28. Original SHA-256 0276fc60beacf2bee6c257b9acf22cfba5d3f6e86b85b83c785f26657b01f2d3.",
+            "title": "Maison Treich-Laplène architectural profile",
+            "uri": "https://whc.unesco.org/uploads/nominations/1322rev.pdf#page=28"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:ci-public:grand-bassam-treich-laplene-historic-house:ci-treich-laplene-heritage-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 360969409 v2. Original SHA-256 492b5b66b7c68b377aa8a638b540468fb7e2aa7ee195f724f8a0bcdd14baa7f0.",
+            "title": "Le Treiche Laplene mapped building",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/360969409/full.json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/uploads/nominations/1322rev.pdf#page=28",
+        "title": "Treich-Laplène Historic House, Grand-Bassam",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ci-grand-bassam-whc-rev.pdf",
+          "sha256": "0276fc60beacf2bee6c257b9acf22cfba5d3f6e86b85b83c785f26657b01f2d3",
+          "uri": "https://whc.unesco.org/uploads/nominations/1322rev.pdf#page=28"
+        },
+        {
+          "filename": "ci-treich-laplene-heritage-osm.json",
+          "sha256": "492b5b66b7c68b377aa8a638b540468fb7e2aa7ee195f724f8a0bcdd14baa7f0",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/360969409/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point within the named cathedral outline on Hagan Street, separate from the Anglican cathedral in Banjul.",
+        "point": [
+          -16.57441,
+          13.45106
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/255649417/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "教区目录明确列 Our Lady of Assumption，GCatholic 2853 对应 Hagan Street 73 与坐标码。独立具名 OSM 255649417 v7 复算点在实体内；它与同城圣公会座堂、现存卫理公会古教堂不同。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point within the named cathedral outline on Hagan Street, separate from the Anglican cathedral in Banjul.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Diocese of Banjul",
+          "GCatholic directory",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The Roman Catholic cathedral on Hagan Street is a historic church of the Diocese of Banjul. The diocesan directory names it as the local Our Lady of Assumption parish.",
+        "description_zh": "这座位于哈根街的罗马天主教主教座堂是班珠尔教区的一处历史教堂，教区名录将其记为圣母升天堂区。",
+        "details": "这座位于哈根街的罗马天主教主教座堂是班珠尔教区的一处历史教堂，教区名录将其记为圣母升天堂区。",
+        "geography": {
+          "authority_id": "supplement:auth:gm-public:banjul-assumption-historic-roman-catholic-cathedral",
+          "countries": [
+            "GM"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Lists Our Lady of Assumption as the Banjul Roman Catholic parish.",
+            "id": "auth:gm-public:banjul-assumption-historic-roman-catholic-cathedral:gm-banjul-diocese-parishes.html",
+            "license": null,
+            "publisher": "Diocese of Banjul",
+            "revision": "Retrieved public source. Original SHA-256 b696b66f41e6860ed4110930d948d5dff6f95e5fbfb53f81c5c1a357274b42d4.",
+            "title": "Diocesan directory: Our Lady of Assumption, Banjul",
+            "uri": "https://www.banjuldiocese.com/parishes.html"
+          }
+        },
+        "id": "auth:gm-public:banjul-assumption-historic-roman-catholic-cathedral",
+        "location_precision": null,
+        "names": [
+          "Historic Cathedral of Our Lady of the Assumption, Banjul",
+          "班珠尔圣母升天历史主教座堂",
+          "Cathedral of Our Lady of the Assumption",
+          "Cathédrale Notre-Dame de l’Assomption, Banjul"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -16.57441,
+          13.45106
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Lists Our Lady of Assumption as the Banjul Roman Catholic parish.",
+            "id": "auth:gm-public:banjul-assumption-historic-roman-catholic-cathedral:gm-banjul-diocese-parishes.html",
+            "license": null,
+            "publisher": "Diocese of Banjul",
+            "revision": "Retrieved public source. Original SHA-256 b696b66f41e6860ed4110930d948d5dff6f95e5fbfb53f81c5c1a357274b42d4.",
+            "title": "Diocesan directory: Our Lady of Assumption, Banjul",
+            "uri": "https://www.banjuldiocese.com/parishes.html"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Names the Roman Catholic cathedral, records its historic parish chronology at 73 Hagan Street, and supplies a public mapped location.",
+            "id": "auth:gm-public:banjul-assumption-historic-roman-catholic-cathedral:gm-banjul-cathedral-gcatholic.html",
+            "license": null,
+            "publisher": "GCatholic directory",
+            "revision": "Retrieved public source. Original SHA-256 c5e13ddd3ab30f0a4be7cce6915c27be168a47121c14c7991599a013b74dd7f6.",
+            "title": "Cathedral of Our Lady of the Assumption, Banjul",
+            "uri": "https://gcatholic.org/churches/africa/2853.htm"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:gm-public:banjul-assumption-historic-roman-catholic-cathedral:gm-banjul-assumption-cathedral-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 255649417 v7. Original SHA-256 3d41e9c7173e9f554365ec46d6a2043c156ed4dfb945bda3456e2361e089b2f7.",
+            "title": "Cathedral of Our Lady of the Assumption",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/255649417/full.json"
+          }
+        ],
+        "source_uri": "https://www.banjuldiocese.com/parishes.html",
+        "title": "Historic Cathedral of Our Lady of the Assumption, Banjul",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gm-banjul-diocese-parishes.html",
+          "sha256": "b696b66f41e6860ed4110930d948d5dff6f95e5fbfb53f81c5c1a357274b42d4",
+          "uri": "https://www.banjuldiocese.com/parishes.html"
+        },
+        {
+          "filename": "gm-banjul-cathedral-gcatholic.html",
+          "sha256": "c5e13ddd3ab30f0a4be7cce6915c27be168a47121c14c7991599a013b74dd7f6",
+          "uri": "https://gcatholic.org/churches/africa/2853.htm"
+        },
+        {
+          "filename": "gm-banjul-assumption-cathedral-osm.json",
+          "sha256": "3d41e9c7173e9f554365ec46d6a2043c156ed4dfb945bda3456e2361e089b2f7",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/255649417/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the named public museum footprint at the former trading house on Janjanbureh’s north waterfront.",
+        "point": [
+          -14.76398,
+          13.54377
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/833713378/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "冈比亚预备名录辨认为 Maurel and Prom 曾使用场址并称地下室解释存在争议。SAH 图18/19同一场所为商店、仓库和住居，2026项目物理页95图第6号的北岸地标对照固定 OSM 833713378 v2 围合处。单体和古镇记录别立，保留争议，不将地下室用途写作史实。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the named public museum footprint at the former trading house on Janjanbureh’s north waterfront.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "The Gambia, State Party submission to UNESCO World Heritage Centre",
+          "Society of Architectural Historians",
+          "Resilience of Organizations for Transformative Smallholder Agriculture Project, environmental assessment",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The former Maurel and Prom waterfront building combined trading, storage and residential uses. Heritage sources record differing interpretations of the basement’s history.",
+        "description_zh": "这座滨河旧商行曾兼有贸易、仓储与居住功能。遗产资料对其地下室的历史用途有不同解释。",
+        "details": "这座滨河旧商行曾兼有贸易、仓储与居住功能。遗产资料对其地下室的历史用途有不同解释。",
+        "geography": {
+          "authority_id": "supplement:auth:gm-public:janjanbureh-maurel-prom-historic-trading-house",
+          "countries": [
+            "GM"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "africa"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Names the former Maurel and Prom trading firm building on the waterfront and notes that interpretations of its basement are disputed.",
+            "id": "auth:gm-public:janjanbureh-maurel-prom-historic-trading-house:gm-janjanbureh-stateparty-whc.html",
+            "license": null,
+            "publisher": "The Gambia, State Party submission to UNESCO World Heritage Centre",
+            "revision": "Tentative List 6064, submitted 2015. Original SHA-256 dd6e4d4f829f18bc10e5eb4d8d6d83fd4557a26a1dfc77cbef07ffd20a9dfdc1.",
+            "title": "Historic Georgetown: Maurel and Prom trading building",
+            "uri": "https://whc.unesco.org/en/tentativelists/6064/"
+          }
+        },
+        "id": "auth:gm-public:janjanbureh-maurel-prom-historic-trading-house",
+        "location_precision": null,
+        "names": [
+          "Maurel and Prom Historic Trading House, Janjanbureh",
+          "詹詹布雷莫雷尔—普罗姆历史商行",
+          "Maurel and Prom Building, Georgetown",
+          "Janjanbureh Trading House"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          -14.76398,
+          13.54377
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Names the former Maurel and Prom trading firm building on the waterfront and notes that interpretations of its basement are disputed.",
+            "id": "auth:gm-public:janjanbureh-maurel-prom-historic-trading-house:gm-janjanbureh-stateparty-whc.html",
+            "license": null,
+            "publisher": "The Gambia, State Party submission to UNESCO World Heritage Centre",
+            "revision": "Tentative List 6064, submitted 2015. Original SHA-256 dd6e4d4f829f18bc10e5eb4d8d6d83fd4557a26a1dfc77cbef07ffd20a9dfdc1.",
+            "title": "Historic Georgetown: Maurel and Prom trading building",
+            "uri": "https://whc.unesco.org/en/tentativelists/6064/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Field observation documents the named public building as a trading shop, house and warehouse and distinguishes interpretation from known building history.",
+            "id": "auth:gm-public:janjanbureh-maurel-prom-historic-trading-house:gm-sah-historic-places.html",
+            "license": null,
+            "publisher": "Society of Architectural Historians",
+            "revision": "Retrieved public source. Original SHA-256 5a428a0fea5196a391449bc01488ae8696ce0c3d5b764ab5db366f2f5fa17ab3.",
+            "title": "Janjanbureh trading house photographed in Figures 18–19",
+            "uri": "https://sah.org/2024/10/09/one-crop-country-agricultural-and-trading-heritage-in-gambia/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Satellite base map labels the public landmark as “Slave House” by the north bank of the island.",
+            "id": "auth:gm-public:janjanbureh-maurel-prom-historic-trading-house:gm-janjanbureh-land-esia.pdf",
+            "license": null,
+            "publisher": "Resilience of Organizations for Transformative Smallholder Agriculture Project, environmental assessment",
+            "revision": "Environmental and social impact assessment, physical p. 95, Figure 6. Original SHA-256 22b1607b1ebd2c39ae854c5e9b74787f7f22a939b68a0c1d5bd6bba71fef56d2.",
+            "title": "Janjanbureh waterfront public landmark",
+            "uri": "https://res.cloudinary.com/dzfxykimx/image/upload/v1792508970/Final_ESIA_ESMP_Report_P2_RS_1_Land_development_sites_Cleared_2f6baa37d5.pdf#page=95"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:gm-public:janjanbureh-maurel-prom-historic-trading-house:gm-janjanbureh-maurel-warehouse-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 833713378 v2. Original SHA-256 3d8899e97d2d2b73dc6149652e5fa66d044676ce574504151654ab78ef1ddd7e.",
+            "title": "Janjanbureh public heritage museum landmark",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/833713378/full.json"
+          }
+        ],
+        "source_uri": "https://whc.unesco.org/en/tentativelists/6064/",
+        "title": "Maurel and Prom Historic Trading House, Janjanbureh",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "gm-janjanbureh-stateparty-whc.html",
+          "sha256": "dd6e4d4f829f18bc10e5eb4d8d6d83fd4557a26a1dfc77cbef07ffd20a9dfdc1",
+          "uri": "https://whc.unesco.org/en/tentativelists/6064/"
+        },
+        {
+          "filename": "gm-sah-historic-places.html",
+          "sha256": "5a428a0fea5196a391449bc01488ae8696ce0c3d5b764ab5db366f2f5fa17ab3",
+          "uri": "https://sah.org/2024/10/09/one-crop-country-agricultural-and-trading-heritage-in-gambia/"
+        },
+        {
+          "filename": "gm-janjanbureh-land-esia.pdf",
+          "sha256": "22b1607b1ebd2c39ae854c5e9b74787f7f22a939b68a0c1d5bd6bba71fef56d2",
+          "uri": "https://res.cloudinary.com/dzfxykimx/image/upload/v1792508970/Final_ESIA_ESMP_Report_P2_RS_1_Land_development_sites_Cleared_2f6baa37d5.pdf#page=95"
+        },
+        {
+          "filename": "gm-janjanbureh-maurel-warehouse-osm.json",
+          "sha256": "3d8899e97d2d2b73dc6149652e5fa66d044676ce574504151654ab78ef1ddd7e",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/833713378/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative landmark point for the historic Amricani compound, near the independently published venue point.",
+        "point": [
+          47.96212,
+          29.36795
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/5287919839/2.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "对照 Dar al-Athar al-Islamiyyah 官网对早期医院院址的保存再利用，现代公开文化场所仍对应原地。具名 OSM 节点5287919839 v2 同点取整偏差0.37米，代表昔日院址的公开文化场所。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative landmark point for the historic Amricani compound, near the independently published venue point.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Dar al-Athar al-Islamiyyah",
+          "Morning Bell Kuwait City visitor guide",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "The cultural centre occupies the early twentieth-century American Mission Hospital compound. The institution documents how the former hospital buildings were restored and adapted for exhibitions.",
+        "description_zh": "阿姆里卡尼文化中心设在二十世纪初的美国传教医院院区内。运营方记录了旧医院建筑的修复和展览改造过程。",
+        "details": "阿姆里卡尼文化中心设在二十世纪初的美国传教医院院区内。运营方记录了旧医院建筑的修复和展览改造过程。",
+        "geography": {
+          "authority_id": "supplement:auth:kw-public:kuwait-city-amricani-historic-mission-hospital",
+          "countries": [
+            "KW"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "The institution documents the historic hospital compound, the reuse of the buildings, and the current centre’s location.",
+            "id": "auth:kw-public:kuwait-city-amricani-historic-mission-hospital:kw-amricani-dar-authority.html",
+            "license": null,
+            "publisher": "Dar al-Athar al-Islamiyyah",
+            "revision": "Retrieved public source. Original SHA-256 c77b2ac46a22d55695c7d734f8982a5c36f48a14b53beb241ae6115bee7f0173.",
+            "title": "Amricani Cultural Centre: historic buildings and rehabilitation",
+            "uri": "https://daralatharalislamiyyah.com/en/amricani-cultural-centre-en/"
+          }
+        },
+        "id": "auth:kw-public:kuwait-city-amricani-historic-mission-hospital",
+        "location_precision": null,
+        "names": [
+          "Amricani Historic Mission Hospital, Kuwait City",
+          "科威特城阿姆里卡尼旧传教医院",
+          "Amricani Cultural Centre",
+          "American Mission Hospital, Kuwait",
+          "Mustashfaa Amricani"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          47.96212,
+          29.36795
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The institution documents the historic hospital compound, the reuse of the buildings, and the current centre’s location.",
+            "id": "auth:kw-public:kuwait-city-amricani-historic-mission-hospital:kw-amricani-dar-authority.html",
+            "license": null,
+            "publisher": "Dar al-Athar al-Islamiyyah",
+            "revision": "Retrieved public source. Original SHA-256 c77b2ac46a22d55695c7d734f8982a5c36f48a14b53beb241ae6115bee7f0173.",
+            "title": "Amricani Cultural Centre: historic buildings and rehabilitation",
+            "uri": "https://daralatharalislamiyyah.com/en/amricani-cultural-centre-en/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Named cultural centre profile carries a public Plus Code and map point at the same institution.",
+            "id": "auth:kw-public:kuwait-city-amricani-historic-mission-hospital:kw-amricani-places-public.html",
+            "license": null,
+            "publisher": "Morning Bell Kuwait City visitor guide",
+            "revision": "Retrieved public source. Original SHA-256 a1cb347b1e506d3a7876ca44d61103242d39d22d7d244312a60c06a2928f78b3.",
+            "title": "Amricani Cultural Centre location",
+            "uri": "https://www.morningbell.com/kuwait/places/amricani-cultural-centre"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map node for the named landmark or access point.",
+            "id": "auth:kw-public:kuwait-city-amricani-historic-mission-hospital:kw-amricani-dar-museum-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 5287919839 v2. Original SHA-256 6ad30a926155abd5b0797921a8f66037dc75b3844cf2b9178d733f7d2add6502.",
+            "title": "Dar al-Athar al-Islamiyyah museum node at Amricani",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/5287919839/2.json"
+          }
+        ],
+        "source_uri": "https://daralatharalislamiyyah.com/en/amricani-cultural-centre-en/",
+        "title": "Amricani Historic Mission Hospital, Kuwait City",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kw-amricani-dar-authority.html",
+          "sha256": "c77b2ac46a22d55695c7d734f8982a5c36f48a14b53beb241ae6115bee7f0173",
+          "uri": "https://daralatharalislamiyyah.com/en/amricani-cultural-centre-en/"
+        },
+        {
+          "filename": "kw-amricani-places-public.html",
+          "sha256": "a1cb347b1e506d3a7876ca44d61103242d39d22d7d244312a60c06a2928f78b3",
+          "uri": "https://www.morningbell.com/kuwait/places/amricani-cultural-centre"
+        },
+        {
+          "filename": "kw-amricani-dar-museum-osm.json",
+          "sha256": "6ad30a926155abd5b0797921a8f66037dc75b3844cf2b9178d733f7d2add6502",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/5287919839/2.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Public map landmark point for the historic Al-Maqsab gate on the former Third Wall route.",
+        "point": [
+          47.95879,
+          29.36398
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/node/5284598322/1.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "KUNA原件物理页4单列 Al-Maqsab 的图注和现存门，公开场所说明另载修复。具名 OSM 5284598322 v1 同址取整约0.46米，区分同组 Al-Shamiya 及 Al-Jahra。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Public map landmark point for the historic Al-Maqsab gate on the former Third Wall route.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kuwait News Agency (KUNA), published by Kuwait Times",
+          "Lonely Planet public venue catalogue",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Al-Maqsab is a surviving gate of Kuwait City’s Third Wall. The documented gateway has been restored.",
+        "description_zh": "马克萨布门是科威特城第三道城墙保存下来的城门之一，曾进行过修缮。",
+        "details": "马克萨布门是科威特城第三道城墙保存下来的城门之一，曾进行过修缮。",
+        "geography": {
+          "authority_id": "supplement:auth:kw-public:kuwait-city-maqsab-third-wall-historic-gate",
+          "countries": [
+            "KW"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Names and illustrates Al-Maqsab Gate as one individually surviving gateway of the historic Third Wall.",
+            "id": "auth:kw-public:kuwait-city-maqsab-third-wall-historic-gate:kw-2018-kuna-third-wall.pdf",
+            "license": null,
+            "publisher": "Kuwait News Agency (KUNA), published by Kuwait Times",
+            "revision": "27 August 2018, physical p. 4, Third Wall’s gates: Evidence of Kuwait’s history. Original SHA-256 b79e92d15aa3eb1987b99a2e1d1113cda60a224bdce8396cf4314167ab85390d.",
+            "title": "Al-Maqsab Gate of the Third Wall",
+            "uri": "https://kuwaittimes.com/uploads/imported_images/pdf/2018/aug/27/kt.pdf#page=4"
+          }
+        },
+        "id": "auth:kw-public:kuwait-city-maqsab-third-wall-historic-gate",
+        "location_precision": null,
+        "names": [
+          "Al-Maqsab Gate of the Third Wall, Kuwait City",
+          "科威特城第三城墙马克萨布门",
+          "Al Maqsab Gate",
+          "Al-Magsab Gate",
+          "دروازة المقصب"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          47.95879,
+          29.36398
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Names and illustrates Al-Maqsab Gate as one individually surviving gateway of the historic Third Wall.",
+            "id": "auth:kw-public:kuwait-city-maqsab-third-wall-historic-gate:kw-2018-kuna-third-wall.pdf",
+            "license": null,
+            "publisher": "Kuwait News Agency (KUNA), published by Kuwait Times",
+            "revision": "27 August 2018, physical p. 4, Third Wall’s gates: Evidence of Kuwait’s history. Original SHA-256 b79e92d15aa3eb1987b99a2e1d1113cda60a224bdce8396cf4314167ab85390d.",
+            "title": "Al-Maqsab Gate of the Third Wall",
+            "uri": "https://kuwaittimes.com/uploads/imported_images/pdf/2018/aug/27/kt.pdf#page=4"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Identifies the restored, separately named historic gateway of the former walled city.",
+            "id": "auth:kw-public:kuwait-city-maqsab-third-wall-historic-gate:kw-maqsab-lonelyplanet.html",
+            "license": null,
+            "publisher": "Lonely Planet public venue catalogue",
+            "revision": "Retrieved public source. Original SHA-256 680a15388c9b2954a37e09648166b26b6fdbb60d07e0fae3a9ebf0143aac421b.",
+            "title": "Al Maqsab Gate",
+            "uri": "https://www.lonelyplanet.com/points-of-interest/al-maqsab-gate/1316100"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map node for the named landmark or access point.",
+            "id": "auth:kw-public:kuwait-city-maqsab-third-wall-historic-gate:kw-maqsab-historic-gate-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap node 5284598322 v1. Original SHA-256 116ce32473457cefc132786cac4c2213b0cf9340a1c086c12f3ac332a17c8b36.",
+            "title": "Al Maqsab Gate",
+            "uri": "https://api.openstreetmap.org/api/0.6/node/5284598322/1.json"
+          }
+        ],
+        "source_uri": "https://kuwaittimes.com/uploads/imported_images/pdf/2018/aug/27/kt.pdf#page=4",
+        "title": "Al-Maqsab Gate of the Third Wall, Kuwait City",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kw-2018-kuna-third-wall.pdf",
+          "sha256": "b79e92d15aa3eb1987b99a2e1d1113cda60a224bdce8396cf4314167ab85390d",
+          "uri": "https://kuwaittimes.com/uploads/imported_images/pdf/2018/aug/27/kt.pdf#page=4"
+        },
+        {
+          "filename": "kw-maqsab-lonelyplanet.html",
+          "sha256": "680a15388c9b2954a37e09648166b26b6fdbb60d07e0fae3a9ebf0143aac421b",
+          "uri": "https://www.lonelyplanet.com/points-of-interest/al-maqsab-gate/1316100"
+        },
+        {
+          "filename": "kw-maqsab-historic-gate-osm.json",
+          "sha256": "116ce32473457cefc132786cac4c2213b0cf9340a1c086c12f3ac332a17c8b36",
+          "uri": "https://api.openstreetmap.org/api/0.6/node/5284598322/1.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the named historic school footprint, separate from the wider Mubarakiya market.",
+        "point": [
+          47.97395,
+          29.37639
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/154717771/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "利物浦存档物理页62核对以社区筹资开办的 Al-Mubarakiya 与教学记载。具名 OSM 154717771 v3 复算面内，为原校独立实体，与街区市场、附近的 Sheikh Mubarak Kiosk 分开。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the named historic school footprint, separate from the wider Mubarakiya market.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "University of Liverpool repository",
+          "Kazima digital heritage archive",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Al-Mubarakiya was an early formal school in Kuwait. The education history records the founding of the school and its curriculum.",
+        "description_zh": "穆巴拉基亚是科威特早期的正规学校，教育史研究记载了其创办过程与课程设置。",
+        "details": "穆巴拉基亚是科威特早期的正规学校，教育史研究记载了其创办过程与课程设置。",
+        "geography": {
+          "authority_id": "supplement:auth:kw-public:kuwait-city-mubarakiya-historic-school",
+          "countries": [
+            "KW"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Historical research names the school, describes the old educational institution and outlines its original curriculum.",
+            "id": "auth:kw-public:kuwait-city-mubarakiya-historic-school:kw-mubarakia-liverpool-thesis.pdf",
+            "license": null,
+            "publisher": "University of Liverpool repository",
+            "revision": "Doctoral thesis, physical p. 62. Original SHA-256 3f959211f3fc74a5e3cdbb3483ab9bbb4036bd6552248818ef1f41f8bcc9a2b1.",
+            "title": "Al-Mubarakiya School and the history of formal education in Kuwait",
+            "uri": "https://livrepository.liverpool.ac.uk/3167263/1/17182608.pdf#page=62"
+          }
+        },
+        "id": "auth:kw-public:kuwait-city-mubarakiya-historic-school",
+        "location_precision": null,
+        "names": [
+          "Al-Mubarakiya Historic School, Kuwait City",
+          "科威特城穆巴拉基亚历史学校",
+          "Mubarakiya School",
+          "المدرسة المباركية",
+          "Al-Mubarakiyya School"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          47.97395,
+          29.37639
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Historical research names the school, describes the old educational institution and outlines its original curriculum.",
+            "id": "auth:kw-public:kuwait-city-mubarakiya-historic-school:kw-mubarakia-liverpool-thesis.pdf",
+            "license": null,
+            "publisher": "University of Liverpool repository",
+            "revision": "Doctoral thesis, physical p. 62. Original SHA-256 3f959211f3fc74a5e3cdbb3483ab9bbb4036bd6552248818ef1f41f8bcc9a2b1.",
+            "title": "Al-Mubarakiya School and the history of formal education in Kuwait",
+            "uri": "https://livrepository.liverpool.ac.uk/3167263/1/17182608.pdf#page=62"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Records the establishment of Al-Mubarakiya School, distinct from the surrounding market of the same name.",
+            "id": "auth:kw-public:kuwait-city-mubarakiya-historic-school:kw-mubarakiya-kazima-history.html",
+            "license": null,
+            "publisher": "Kazima digital heritage archive",
+            "revision": "Retrieved public source. Original SHA-256 34a20c593ba5a0a935595fef2090eea5b2976fe2614ba4f6b7e4661bdb4b8b28.",
+            "title": "History of Al-Mubarakiya School",
+            "uri": "https://www.kazima.org/en/pages/topics/%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D9%8A%D8%A9-%D9%88%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%87%D8%A7-5635.php"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:kw-public:kuwait-city-mubarakiya-historic-school:kw-mubarakiya-school-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 154717771 v3. Original SHA-256 ce1306c8478530d15438fb580566fe03746603cd05a2d11e7d7283caa9e81357.",
+            "title": "Mubarakiya School in Kuwait City",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/154717771/full.json"
+          }
+        ],
+        "source_uri": "https://livrepository.liverpool.ac.uk/3167263/1/17182608.pdf#page=62",
+        "title": "Al-Mubarakiya Historic School, Kuwait City",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kw-mubarakia-liverpool-thesis.pdf",
+          "sha256": "3f959211f3fc74a5e3cdbb3483ab9bbb4036bd6552248818ef1f41f8bcc9a2b1",
+          "uri": "https://livrepository.liverpool.ac.uk/3167263/1/17182608.pdf#page=62"
+        },
+        {
+          "filename": "kw-mubarakiya-kazima-history.html",
+          "sha256": "34a20c593ba5a0a935595fef2090eea5b2976fe2614ba4f6b7e4661bdb4b8b28",
+          "uri": "https://www.kazima.org/en/pages/topics/%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%83%D9%8A%D8%A9-%D9%88%D8%AA%D8%A7%D8%B1%D9%8A%D8%AE%D9%87%D8%A7-5635.php"
+        },
+        {
+          "filename": "kw-mubarakiya-school-osm.json",
+          "sha256": "ce1306c8478530d15438fb580566fe03746603cd05a2d11e7d7283caa9e81357",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/154717771/full.json"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "Representative point inside the mapped outline of the named Al-Shamiya historic gate.",
+        "point": [
+          47.97436,
+          29.36148
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://api.openstreetmap.org/api/0.6/way/1043265718/full.json",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "KUNA报道物理页4并列五座门，单独图注 Al-Shamiya 与已有 Al-Jahra 各自存在。具名 OSM 1043265718 v1 形成闭合体，点落门体；未把整段已拆城墙作点。",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "Representative point inside the mapped outline of the named Al-Shamiya historic gate.",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked source identity, public geographic evidence and stated point scope.",
+          "note": "Point-only addition without an assigned chronology phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Kuwait News Agency (KUNA), published by Kuwait Times",
+          "© OpenStreetMap contributors"
+        ],
+        "description": "Al-Shamiya Gate is a surviving entrance of Kuwait City’s Third Wall. It is recorded and illustrated separately from the other surviving gates.",
+        "description_zh": "沙米亚门是科威特城第三道城墙现存的入口之一。史料对该城门有单独记录和照片。",
+        "details": "沙米亚门是科威特城第三道城墙现存的入口之一。史料对该城门有单独记录和照片。",
+        "geography": {
+          "authority_id": "supplement:auth:kw-public:kuwait-city-shamiya-third-wall-historic-gate",
+          "countries": [
+            "KW"
+          ],
+          "note": "Modern catalogue geography for the named place.",
+          "point_count": 1,
+          "regions": [
+            "arab-states"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "Names and illustrates the surviving Al-Shamiya Gate separately from the other named gates of Kuwait’s Third Wall.",
+            "id": "auth:kw-public:kuwait-city-shamiya-third-wall-historic-gate:kw-2018-kuna-third-wall.pdf",
+            "license": null,
+            "publisher": "Kuwait News Agency (KUNA), published by Kuwait Times",
+            "revision": "27 August 2018, physical p. 4, Third Wall’s gates: Evidence of Kuwait’s history. Original SHA-256 b79e92d15aa3eb1987b99a2e1d1113cda60a224bdce8396cf4314167ab85390d.",
+            "title": "Al-Shamiya Gate of the Third Wall",
+            "uri": "https://kuwaittimes.com/uploads/imported_images/pdf/2018/aug/27/kt.pdf#page=4"
+          }
+        },
+        "id": "auth:kw-public:kuwait-city-shamiya-third-wall-historic-gate",
+        "location_precision": null,
+        "names": [
+          "Al-Shamiya Gate of the Third Wall, Kuwait City",
+          "科威特城第三城墙沙米亚门",
+          "Al Shamiya Gate",
+          "Al-Shamiya Gate",
+          "دروازة الشامية"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          47.97436,
+          29.36148
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Names and illustrates the surviving Al-Shamiya Gate separately from the other named gates of Kuwait’s Third Wall.",
+            "id": "auth:kw-public:kuwait-city-shamiya-third-wall-historic-gate:kw-2018-kuna-third-wall.pdf",
+            "license": null,
+            "publisher": "Kuwait News Agency (KUNA), published by Kuwait Times",
+            "revision": "27 August 2018, physical p. 4, Third Wall’s gates: Evidence of Kuwait’s history. Original SHA-256 b79e92d15aa3eb1987b99a2e1d1113cda60a224bdce8396cf4314167ab85390d.",
+            "title": "Al-Shamiya Gate of the Third Wall",
+            "uri": "https://kuwaittimes.com/uploads/imported_images/pdf/2018/aug/27/kt.pdf#page=4"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The photographed gate is documented as an independently preserved element of the historic wall.",
+            "id": "auth:kw-public:kuwait-city-shamiya-third-wall-historic-gate:kw-kuna-third-wall.html",
+            "license": null,
+            "publisher": "Kuwait News Agency (KUNA), published by Kuwait Times",
+            "revision": "Retrieved public source. Original SHA-256 609a5764190dd2824c691a4a0aa4876511fc6443cd4587ea746238ae3c9bdbdc.",
+            "title": "Al-Shamiya Gate and the Third Wall",
+            "uri": "https://kuwaittimes.com/historic-monument-solidarity/"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Public map footprint of the named place.",
+            "id": "auth:kw-public:kuwait-city-shamiya-third-wall-historic-gate:kw-shamiya-historic-gate-osm.json",
+            "license": "ODbL 1.0",
+            "publisher": "© OpenStreetMap contributors",
+            "revision": "OpenStreetMap way 1043265718 v1. Original SHA-256 6f45c4b5eb4daf2fcd7f553fc23eed582fbc32a30b0aea29dd4c6b446f22a1ea.",
+            "title": "Al Shamiya Gate",
+            "uri": "https://api.openstreetmap.org/api/0.6/way/1043265718/full.json"
+          }
+        ],
+        "source_uri": "https://kuwaittimes.com/uploads/imported_images/pdf/2018/aug/27/kt.pdf#page=4",
+        "title": "Al-Shamiya Gate of the Third Wall, Kuwait City",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "kw-2018-kuna-third-wall.pdf",
+          "sha256": "b79e92d15aa3eb1987b99a2e1d1113cda60a224bdce8396cf4314167ab85390d",
+          "uri": "https://kuwaittimes.com/uploads/imported_images/pdf/2018/aug/27/kt.pdf#page=4"
+        },
+        {
+          "filename": "kw-kuna-third-wall.html",
+          "sha256": "609a5764190dd2824c691a4a0aa4876511fc6443cd4587ea746238ae3c9bdbdc",
+          "uri": "https://kuwaittimes.com/historic-monument-solidarity/"
+        },
+        {
+          "filename": "kw-shamiya-historic-gate-osm.json",
+          "sha256": "6f45c4b5eb4daf2fcd7f553fc23eed582fbc32a30b0aea29dd4c6b446f22a1ea",
+          "uri": "https://api.openstreetmap.org/api/0.6/way/1043265718/full.json"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "科特迪瓦、冈比亚与科威特公共历史地点"
+}
