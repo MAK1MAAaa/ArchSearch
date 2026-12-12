@@ -1,0 +1,3359 @@
+{
+  "base_count": 8936,
+  "base_ids_sha256": "aae3a9b652f36a7fed83bbf642a4a2e9d690a1c113321279bbcc73715d4f7de8",
+  "base_sites_sha256": "a2bc30221c39ecd71133476d612090561abdb2487ff5d6f4fd0277cd2762ddb2",
+  "cohort_version": "swiss-inventory-historic-places-v1",
+  "corpus_version": "global-v28",
+  "records": [
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 12598，原坐标 LV95（2686401，1258750）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          8.5847983,
+          47.4738464
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 12598 at Kloten (ZH) to its federal XTF name and category A.A. Reprojected the point to LV95 2686401 / 1258750 and checked the catalogue resource.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 12598，原坐标 LV95（2686401，1258750）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "The Swiss national inventory records the roman farm estate at Egetswil in the municipality of Kloten, canton ZH.",
+        "description_zh": "埃格茨维尔罗马庄园遗址位于瑞士 Kloten 市镇，登记为国家级文化财产，名录编号 12598。",
+        "details": "埃格茨维尔罗马庄园遗址位于瑞士 Kloten 市镇，登记为国家级文化财产，名录编号 12598。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-12598",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 12598，原坐标 LV95（2686401，1258750）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 12598 · Kloten (ZH).",
+            "id": "auth:ch-public:kgs-12598:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR12598, Swiss LV95 2686401 / 1258750. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 12598",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-12598",
+        "location_precision": null,
+        "names": [
+          "埃格茨维尔罗马庄园遗址",
+          "Egetswil, römischer Gutshof"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          8.5847983,
+          47.4738464
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 12598 · Kloten (ZH).",
+            "id": "auth:ch-public:kgs-12598:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR12598, Swiss LV95 2686401 / 1258750. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 12598",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-12598:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Egetswil Roman Farm Estate, Kloten",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 13427，原坐标 LV95（2610770，1268500）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5817398,
+          47.5671198
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 13427 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2610770 / 1268500 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 3.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 13427，原坐标 LV95（2610770，1268500）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "St Johann Hospital Cemetery Site is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Elsässerstrasse.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔圣约翰医院墓地遗址列入巴塞尔城市州的保护对象。名录地址为 Elsässerstrasse。",
+        "details": "瑞士国家级文化财产名录将巴塞尔圣约翰医院墓地遗址列入巴塞尔城市州的保护对象。名录地址为 Elsässerstrasse。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-13427",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 13427，原坐标 LV95（2610770，1268500）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 13427 · Basel (BS).",
+            "id": "auth:ch-public:kgs-13427:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR13427, Swiss LV95 2610770 / 1268500. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 13427",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-13427",
+        "location_precision": null,
+        "names": [
+          "巴塞尔圣约翰医院墓地遗址",
+          "St. Johann, neuzeitlicher Spitalfriedhof (1845-1868)"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5817398,
+          47.5671198
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 13427 · Basel (BS).",
+            "id": "auth:ch-public:kgs-13427:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR13427, Swiss LV95 2610770 / 1268500. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 13427",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-13427:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 13427, 2610770 / 1268500.",
+            "id": "auth:ch-public:kgs-13427:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 3. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 13427",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "St Johann Hospital Cemetery Site, Basel",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1551，原坐标 LV95（2611044，1267892）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5853658,
+          47.5616471
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1551 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2611044 / 1267892 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 2.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1551，原坐标 LV95（2611044，1267892）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "Predigerkirche is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Totentanz 19.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔布道者教堂列入巴塞尔城市州的保护对象。名录地址为 Totentanz 19。",
+        "details": "瑞士国家级文化财产名录将巴塞尔布道者教堂列入巴塞尔城市州的保护对象。名录地址为 Totentanz 19。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1551",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1551，原坐标 LV95（2611044，1267892）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1551 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1551:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1551, Swiss LV95 2611044 / 1267892. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1551",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1551",
+        "location_precision": null,
+        "names": [
+          "巴塞尔布道者教堂",
+          "Predigerkirche"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5853658,
+          47.5616471
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1551 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1551:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1551, Swiss LV95 2611044 / 1267892. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1551",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1551:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1551, 2611044 / 1267892.",
+            "id": "auth:ch-public:kgs-1551:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 2. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1551",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Predigerkirche, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1565，原坐标 LV95（2611395，1267116）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5900099,
+          47.554662
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1565 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2611395 / 1267116 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 1.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1565，原坐标 LV95（2611395，1267116）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "Former Barfüsser Church is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Barfüsserplatz 7.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔旧赤足修士教堂列入巴塞尔城市州的保护对象。名录地址为 Barfüsserplatz 7。",
+        "details": "瑞士国家级文化财产名录将巴塞尔旧赤足修士教堂列入巴塞尔城市州的保护对象。名录地址为 Barfüsserplatz 7。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1565",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1565，原坐标 LV95（2611395，1267116）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1565 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1565:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1565, Swiss LV95 2611395 / 1267116. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1565",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1565",
+        "location_precision": null,
+        "names": [
+          "巴塞尔旧赤足修士教堂",
+          "Ehemalige Barfüsserkirche"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5900099,
+          47.554662
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1565 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1565:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1565, Swiss LV95 2611395 / 1267116. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1565",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1565:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1565, 2611395 / 1267116.",
+            "id": "auth:ch-public:kgs-1565:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 1. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1565",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Former Barfüsser Church, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1566，原坐标 LV95（2611880，1267519）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.596464,
+          47.5582779
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1566 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2611880 / 1267519 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 1. Distinct entry at Theodorskirchplatz 7, separate from the other property on this square.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1566，原坐标 LV95（2611880，1267519）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "Former St Margarethental Charterhouse is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Theodorskirchplatz 7.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔圣玛格丽滕塔尔旧加尔都西会修道院列入巴塞尔城市州的保护对象。名录地址为 Theodorskirchplatz 7。",
+        "details": "瑞士国家级文化财产名录将巴塞尔圣玛格丽滕塔尔旧加尔都西会修道院列入巴塞尔城市州的保护对象。名录地址为 Theodorskirchplatz 7。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1566",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1566，原坐标 LV95（2611880，1267519）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1566 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1566:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1566, Swiss LV95 2611880 / 1267519. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1566",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1566",
+        "location_precision": null,
+        "names": [
+          "巴塞尔圣玛格丽滕塔尔旧加尔都西会修道院",
+          "Ehemalige Kartause St. Margarethental (Klosterkirche / Konvent / Grosser und kleiner Kreuzgang / Kapitelstube / Sakristei / Scheerhaus / Waisenhaus / das Grosse und das Lange Haus / Wirtschaftsbauten / Caritas-Brunnen)"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.596464,
+          47.5582779
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1566 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1566:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1566, Swiss LV95 2611880 / 1267519. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1566",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1566:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1566, 2611880 / 1267519.",
+            "id": "auth:ch-public:kgs-1566:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 1. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1566",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Former St Margarethental Charterhouse, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1588，原坐标 LV95（2611372，1267727）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5897198,
+          47.5601576
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1588 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2611372 / 1267727 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 2.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1588，原坐标 LV95（2611372，1267727）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "Middle Rhine Bridge is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Eisengasse.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔莱茵河中桥列入巴塞尔城市州的保护对象。名录地址为 Eisengasse。",
+        "details": "瑞士国家级文化财产名录将巴塞尔莱茵河中桥列入巴塞尔城市州的保护对象。名录地址为 Eisengasse。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1588",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1588，原坐标 LV95（2611372，1267727）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1588 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1588:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1588, Swiss LV95 2611372 / 1267727. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1588",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1588",
+        "location_precision": null,
+        "names": [
+          "巴塞尔莱茵河中桥",
+          "Mittlere Rheinbrücke"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5897198,
+          47.5601576
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1588 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1588:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1588, Swiss LV95 2611372 / 1267727. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1588",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1588:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1588, 2611372 / 1267727.",
+            "id": "auth:ch-public:kgs-1588:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 2. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1588",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Middle Rhine Bridge, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1592，原坐标 LV95（2611490，1266899）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5912664,
+          47.5527087
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1592 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2611490 / 1266899 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 1.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1592，原坐标 LV95（2611490，1266899）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "St Elizabeth’s Church is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Elisabethenstrasse 10, 14.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔圣伊丽莎白教堂列入巴塞尔城市州的保护对象。名录地址为 Elisabethenstrasse 10, 14。",
+        "details": "瑞士国家级文化财产名录将巴塞尔圣伊丽莎白教堂列入巴塞尔城市州的保护对象。名录地址为 Elisabethenstrasse 10, 14。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1592",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1592，原坐标 LV95（2611490，1266899）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1592 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1592:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1592, Swiss LV95 2611490 / 1266899. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1592",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1592",
+        "location_precision": null,
+        "names": [
+          "巴塞尔圣伊丽莎白教堂",
+          "Elisabethenkirche mit Pfarrhaus und Brunnen"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5912664,
+          47.5527087
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1592 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1592:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1592, Swiss LV95 2611490 / 1266899. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1592",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1592:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1592, 2611490 / 1266899.",
+            "id": "auth:ch-public:kgs-1592:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 1. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1592",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "St Elizabeth’s Church, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1595，原坐标 LV95（2611228，1267156）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5877922,
+          47.5550246
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1595 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2611228 / 1267156 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 2.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1595，原坐标 LV95（2611228，1267156）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "St Leonard’s Church is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Leonhardskirchplatz 10.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔圣莱昂哈德教堂列入巴塞尔城市州的保护对象。名录地址为 Leonhardskirchplatz 10。",
+        "details": "瑞士国家级文化财产名录将巴塞尔圣莱昂哈德教堂列入巴塞尔城市州的保护对象。名录地址为 Leonhardskirchplatz 10。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1595",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1595，原坐标 LV95（2611228，1267156）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1595 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1595:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1595, Swiss LV95 2611228 / 1267156. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1595",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1595",
+        "location_precision": null,
+        "names": [
+          "巴塞尔圣莱昂哈德教堂",
+          "Leonhardskirche (ehemalige Kirche des Augustinerchorherrenstifts, mit Krypta des Vorgängerbaus, Friedhofhalle und Lohnhof, ehemaliges Augustinerchorherrenstift)"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5877922,
+          47.5550246
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1595 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1595:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1595, Swiss LV95 2611228 / 1267156. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1595",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1595:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1595, 2611228 / 1267156.",
+            "id": "auth:ch-public:kgs-1595:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 2. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1595",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "St Leonard’s Church, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1597，原坐标 LV95（2611541，1267296）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5919542,
+          47.5562783
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1597 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2611541 / 1267296 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 2.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1597，原坐标 LV95（2611541，1267296）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "Basel Minster and Cloisters is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Münsterplatz 9.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔大教堂与回廊列入巴塞尔城市州的保护对象。名录地址为 Münsterplatz 9。",
+        "details": "瑞士国家级文化财产名录将巴塞尔大教堂与回廊列入巴塞尔城市州的保护对象。名录地址为 Münsterplatz 9。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1597",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1597，原坐标 LV95（2611541，1267296）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1597 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1597:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1597, Swiss LV95 2611541 / 1267296. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1597",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1597",
+        "location_precision": null,
+        "names": [
+          "巴塞尔大教堂与回廊",
+          "Münster mit Kreuzgängen und Pfalz"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5919542,
+          47.5562783
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1597 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1597:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1597, Swiss LV95 2611541 / 1267296. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1597",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1597:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1597, 2611541 / 1267296.",
+            "id": "auth:ch-public:kgs-1597:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 2. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1597",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Basel Minster and Cloisters, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1600，原坐标 LV95（2612215，1267092）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.6009033,
+          47.5544315
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1600 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2612215 / 1267092 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 3.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1600，原坐标 LV95（2612215，1267092）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "St Alban’s Church and Cloister is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at St. Alban-Kirchrain 11.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔圣阿尔班教堂与回廊列入巴塞尔城市州的保护对象。名录地址为 St. Alban-Kirchrain 11。",
+        "details": "瑞士国家级文化财产名录将巴塞尔圣阿尔班教堂与回廊列入巴塞尔城市州的保护对象。名录地址为 St. Alban-Kirchrain 11。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1600",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1600，原坐标 LV95（2612215，1267092）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1600 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1600:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1600, Swiss LV95 2612215 / 1267092. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1600",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1600",
+        "location_precision": null,
+        "names": [
+          "巴塞尔圣阿尔班教堂与回廊",
+          "St. Albankirche mit Kreuzgang und Gottesacker"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.6009033,
+          47.5544315
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1600 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1600:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1600, Swiss LV95 2612215 / 1267092. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1600",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1600:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1600, 2612215 / 1267092.",
+            "id": "auth:ch-public:kgs-1600:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 3. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1600",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "St Alban’s Church and Cloister, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1601，原坐标 LV95（2611946，1267574）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5973424,
+          47.5587714
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1601 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2611946 / 1267574 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 3. Distinct entry at Theodorskirchplatz 5, separate from the other property on this square.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1601，原坐标 LV95（2611946，1267574）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "St Theodore’s Church is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Theodorskirchplatz 5.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔圣特奥多尔教堂列入巴塞尔城市州的保护对象。名录地址为 Theodorskirchplatz 5。",
+        "details": "瑞士国家级文化财产名录将巴塞尔圣特奥多尔教堂列入巴塞尔城市州的保护对象。名录地址为 Theodorskirchplatz 5。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1601",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1601，原坐标 LV95（2611946，1267574）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1601 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1601:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1601, Swiss LV95 2611946 / 1267574. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1601",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1601",
+        "location_precision": null,
+        "names": [
+          "巴塞尔圣特奥多尔教堂",
+          "Theodorskirche"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5973424,
+          47.5587714
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1601 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1601:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1601, Swiss LV95 2611946 / 1267574. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1601",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1601:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1601, 2611946 / 1267574.",
+            "id": "auth:ch-public:kgs-1601:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 3. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1601",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "St Theodore’s Church, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1603，原坐标 LV95（2611253，1267502）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.588133,
+          47.558136
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1603 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2611253 / 1267502 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 2.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1603，原坐标 LV95（2611253，1267502）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "Town Hall and Plancus Statue is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Marktplatz 9.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔市政厅与普兰库斯雕像列入巴塞尔城市州的保护对象。名录地址为 Marktplatz 9。",
+        "details": "瑞士国家级文化财产名录将巴塞尔市政厅与普兰库斯雕像列入巴塞尔城市州的保护对象。名录地址为 Marktplatz 9。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1603",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1603，原坐标 LV95（2611253，1267502）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1603 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1603:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1603, Swiss LV95 2611253 / 1267502. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1603",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1603",
+        "location_precision": null,
+        "names": [
+          "巴塞尔市政厅与普兰库斯雕像",
+          "Rathaus mit Standbild Munatius Plancus"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.588133,
+          47.558136
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1603 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1603:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1603, Swiss LV95 2611253 / 1267502. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1603",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1603:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1603, 2611253 / 1267502.",
+            "id": "auth:ch-public:kgs-1603:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 2. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1603",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Town Hall and Plancus Statue, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1625，原坐标 LV95（2610819，1267088）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5823568,
+          47.5544199
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1625 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2610819 / 1267088 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 3.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1625，原坐标 LV95（2610819，1267088）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "Great Synagogue is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Eulerstrasse 2.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔犹太会堂列入巴塞尔城市州的保护对象。名录地址为 Eulerstrasse 2。",
+        "details": "瑞士国家级文化财产名录将巴塞尔犹太会堂列入巴塞尔城市州的保护对象。名录地址为 Eulerstrasse 2。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1625",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1625，原坐标 LV95（2610819，1267088）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1625 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1625:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1625, Swiss LV95 2610819 / 1267088. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1625",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1625",
+        "location_precision": null,
+        "names": [
+          "巴塞尔犹太会堂",
+          "Synagoge"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5823568,
+          47.5544199
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1625 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1625:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1625, Swiss LV95 2610819 / 1267088. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1625",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1625:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1625, 2610819 / 1267088.",
+            "id": "auth:ch-public:kgs-1625:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 3. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1625",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Great Synagogue, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 16332，原坐标 LV95（2612347，1268225）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.6026883,
+          47.5646189
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 16332 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2612347 / 1268225 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 3. The cemetery in Rosental has a separate entry from the church at Theodorskirchplatz.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 16332，原坐标 LV95（2612347，1268225）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "St Theodore Cemetery Site in Rosental is a nationally registered cultural property in Basel, Switzerland.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔罗森塔尔圣特奥多尔墓地遗址列入巴塞尔城市州的保护对象。",
+        "details": "瑞士国家级文化财产名录将巴塞尔罗森塔尔圣特奥多尔墓地遗址列入巴塞尔城市州的保护对象。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-16332",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 16332，原坐标 LV95（2612347，1268225）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 16332 · Basel (BS).",
+            "id": "auth:ch-public:kgs-16332:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR16332, Swiss LV95 2612347 / 1268225. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 16332",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-16332",
+        "location_precision": null,
+        "names": [
+          "巴塞尔罗森塔尔圣特奥多尔墓地遗址",
+          "St. Theodor im Rosental, neuzeitlicher Friedhof"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.6026883,
+          47.5646189
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 16332 · Basel (BS).",
+            "id": "auth:ch-public:kgs-16332:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR16332, Swiss LV95 2612347 / 1268225. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 16332",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-16332:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 16332, 2612347 / 1268225.",
+            "id": "auth:ch-public:kgs-16332:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 3. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 16332",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "St Theodore Cemetery Site in Rosental, Basel",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 16504，原坐标 LV95（2607100，1227000）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5323183,
+          47.1939091
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 16504 at Biberist (SO) to its federal XTF name and category A.A. Reprojected the point to LV95 2607100 / 1227000 and checked the catalogue resource.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 16504，原坐标 LV95（2607100，1227000）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "The Swiss national inventory records the roman villa at Spitalhof in the municipality of Biberist, canton SO.",
+        "description_zh": "施皮塔尔霍夫罗马别墅遗址位于瑞士 Biberist 市镇，登记为国家级文化财产，名录编号 16504。",
+        "details": "施皮塔尔霍夫罗马别墅遗址位于瑞士 Biberist 市镇，登记为国家级文化财产，名录编号 16504。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-16504",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 16504，原坐标 LV95（2607100，1227000）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 16504 · Biberist (SO).",
+            "id": "auth:ch-public:kgs-16504:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR16504, Swiss LV95 2607100 / 1227000. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 16504",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-16504",
+        "location_precision": null,
+        "names": [
+          "施皮塔尔霍夫罗马别墅遗址",
+          "Spitalhof, römische Villa"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5323183,
+          47.1939091
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 16504 · Biberist (SO).",
+            "id": "auth:ch-public:kgs-16504:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR16504, Swiss LV95 2607100 / 1227000. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 16504",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-16504:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Spitalhof Roman Villa, Biberist",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 16505，原坐标 LV95（2611370，1231300）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5887723,
+          47.2325269
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 16505 at Flumenthal (SO) to its federal XTF name and category A.A. Reprojected the point to LV95 2611370 / 1231300 and checked the catalogue resource.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 16505，原坐标 LV95（2611370，1231300）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "The Swiss national inventory records the roman farm estate at Attisholzwald in the municipality of Flumenthal, canton SO.",
+        "description_zh": "阿蒂斯霍尔茨林罗马庄园遗址位于瑞士 Flumenthal 市镇，登记为国家级文化财产，名录编号 16505。",
+        "details": "阿蒂斯霍尔茨林罗马庄园遗址位于瑞士 Flumenthal 市镇，登记为国家级文化财产，名录编号 16505。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-16505",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 16505，原坐标 LV95（2611370，1231300）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 16505 · Flumenthal (SO).",
+            "id": "auth:ch-public:kgs-16505:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR16505, Swiss LV95 2611370 / 1231300. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 16505",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-16505",
+        "location_precision": null,
+        "names": [
+          "阿蒂斯霍尔茨林罗马庄园遗址",
+          "Attisholzwald, römischer Gutshof"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5887723,
+          47.2325269
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 16505 · Flumenthal (SO).",
+            "id": "auth:ch-public:kgs-16505:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR16505, Swiss LV95 2611370 / 1231300. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 16505",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-16505:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Attisholzwald Roman Farm Estate, Flumenthal",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 16725，原坐标 LV95（2707250，1279300）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          8.8662813,
+          47.6555665
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 16725 at Eschenz (TG) to its federal XTF name and category A.A. Reprojected the point to LV95 2707250 / 1279300 and checked the catalogue resource. The Roman settlement and bridge have a separate record from the nearby prehistoric pile dwellings (KGS 10238, CH-TG-03).",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 16725，原坐标 LV95（2707250，1279300）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "The Swiss national inventory records the roman settlement and bridge at Insel Werd / TASGETIUM in the municipality of Eschenz, canton TG.",
+        "description_zh": "韦尔德岛塔斯盖提乌姆罗马聚落与桥梁遗址位于瑞士 Eschenz 市镇，登记为国家级文化财产，名录编号 16725。",
+        "details": "韦尔德岛塔斯盖提乌姆罗马聚落与桥梁遗址位于瑞士 Eschenz 市镇，登记为国家级文化财产，名录编号 16725。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-16725",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 16725，原坐标 LV95（2707250，1279300）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 16725 · Eschenz (TG).",
+            "id": "auth:ch-public:kgs-16725:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR16725, Swiss LV95 2707250 / 1279300. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 16725",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-16725",
+        "location_precision": null,
+        "names": [
+          "韦尔德岛塔斯盖提乌姆罗马聚落与桥梁遗址",
+          "Insel Werd / TASGETIUM, römischer Vicus mit Brücke"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          8.8662813,
+          47.6555665
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 16725 · Eschenz (TG).",
+            "id": "auth:ch-public:kgs-16725:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR16725, Swiss LV95 2707250 / 1279300. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 16725",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-16725:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Insel Werd / TASGETIUM Roman Settlement and Bridge, Eschenz",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1750，原坐标 LV95（2609735，1266332）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5679389,
+          47.5476375
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1750 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2609735 / 1266332 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 1.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1750，原坐标 LV95（2609735，1266332）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "All Saints’ Church is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Neubadstrasse 95, 97.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔诸圣教堂列入巴塞尔城市州的保护对象。名录地址为 Neubadstrasse 95, 97。",
+        "details": "瑞士国家级文化财产名录将巴塞尔诸圣教堂列入巴塞尔城市州的保护对象。名录地址为 Neubadstrasse 95, 97。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1750",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1750，原坐标 LV95（2609735，1266332）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1750 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1750:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1750, Swiss LV95 2609735 / 1266332. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1750",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1750",
+        "location_precision": null,
+        "names": [
+          "巴塞尔诸圣教堂",
+          "Allerheiligenkirche"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5679389,
+          47.5476375
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1750 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1750:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1750, Swiss LV95 2609735 / 1266332. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1750",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1750:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1750, 2609735 / 1266332.",
+            "id": "auth:ch-public:kgs-1750:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 1. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1750",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "All Saints’ Church, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1751，原坐标 LV95（2611684，1267881）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5938694,
+          47.5615371
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1751 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2611684 / 1267881 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 3.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1751，原坐标 LV95（2611684，1267881）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "St Clare’s Church is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Claraplatz 6.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔圣克拉拉教堂列入巴塞尔城市州的保护对象。名录地址为 Claraplatz 6。",
+        "details": "瑞士国家级文化财产名录将巴塞尔圣克拉拉教堂列入巴塞尔城市州的保护对象。名录地址为 Claraplatz 6。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1751",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1751，原坐标 LV95（2611684，1267881）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1751 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1751:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1751, Swiss LV95 2611684 / 1267881. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1751",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1751",
+        "location_precision": null,
+        "names": [
+          "巴塞尔圣克拉拉教堂",
+          "St. Clara-Kirche"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5938694,
+          47.5615371
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1751 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1751:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1751, Swiss LV95 2611684 / 1267881. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1751",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1751:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1751, 2611684 / 1267881.",
+            "id": "auth:ch-public:kgs-1751:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 3. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1751",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "St Clare’s Church, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 1789，原坐标 LV95（2611624，1268484）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.5930878,
+          47.5669614
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 1789 at Basel (BS) to its federal XTF name and category A.A. Reprojected the point to LV95 2611624 / 1268484 and checked the catalogue resource. Confirmed the same object and coordinates in the Basel inventory, page 2.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 1789，原坐标 LV95（2611624，1268484）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "St Matthew’s Church is a nationally registered cultural property in Basel, Switzerland. The inventory locates the property at Feldbergstrasse 81.",
+        "description_zh": "瑞士国家级文化财产名录将巴塞尔圣马太教堂列入巴塞尔城市州的保护对象。名录地址为 Feldbergstrasse 81。",
+        "details": "瑞士国家级文化财产名录将巴塞尔圣马太教堂列入巴塞尔城市州的保护对象。名录地址为 Feldbergstrasse 81。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-1789",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 1789，原坐标 LV95（2611624，1268484）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1789 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1789:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1789, Swiss LV95 2611624 / 1268484. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1789",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-1789",
+        "location_precision": null,
+        "names": [
+          "巴塞尔圣马太教堂",
+          "Matthäuskirche"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.5930878,
+          47.5669614
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 1789 · Basel (BS).",
+            "id": "auth:ch-public:kgs-1789:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR1789, Swiss LV95 2611624 / 1268484. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 1789",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-1789:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "Basel, A, KGS 1789, 2611624 / 1268484.",
+            "id": "auth:ch-public:kgs-1789:source-3",
+            "license": null,
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Canton list dated 1 January 2026, PDF p. 2. Original SHA-256 fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93.",
+            "title": "KGS-Inventar · Kanton Basel-Stadt · 1789",
+            "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "St Matthew’s Church, Basel",
+        "types": [
+          "historic-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        },
+        {
+          "filename": "bs-list.pdf",
+          "sha256": "fa5f51c4743234008df97b4c564e65caeab5ec8c30c3f123abe7f12e0f713b93",
+          "uri": "https://www.babs.admin.ch/dam/de/sd-web/Lg9XMvWzelZ8/KGS-Liste%20BS%202026.pdf"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 3646，原坐标 LV95（2646101，1228450）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          8.0471045,
+          47.2053848
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 3646 at Dagmersellen (LU) to its federal XTF name and category A.A. Reprojected the point to LV95 2646101 / 1228450 and checked the catalogue resource.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 3646，原坐标 LV95（2646101，1228450）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "The Swiss national inventory records the roman farm estate at Buchs Chammeren in the municipality of Dagmersellen, canton LU.",
+        "description_zh": "布赫斯卡默伦罗马庄园遗址位于瑞士 Dagmersellen 市镇，登记为国家级文化财产，名录编号 3646。",
+        "details": "布赫斯卡默伦罗马庄园遗址位于瑞士 Dagmersellen 市镇，登记为国家级文化财产，名录编号 3646。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-3646",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 3646，原坐标 LV95（2646101，1228450）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 3646 · Dagmersellen (LU).",
+            "id": "auth:ch-public:kgs-3646:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR3646, Swiss LV95 2646101 / 1228450. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 3646",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-3646",
+        "location_precision": null,
+        "names": [
+          "布赫斯卡默伦罗马庄园遗址",
+          "Buchs Chammeren, römischer Gutshof"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          8.0471045,
+          47.2053848
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 3646 · Dagmersellen (LU).",
+            "id": "auth:ch-public:kgs-3646:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR3646, Swiss LV95 2646101 / 1228450. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 3646",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-3646:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Buchs Chammeren Roman Farm Estate, Dagmersellen",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 4244，原坐标 LV95（2663101，1198550）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          8.267303,
+          46.935047
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 4244 at Alpnach (OW) to its federal XTF name and category A.A. Reprojected the point to LV95 2663101 / 1198550 and checked the catalogue resource.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 4244，原坐标 LV95（2663101，1198550）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "The Swiss national inventory records the roman farm estate at Uechteren in the municipality of Alpnach, canton OW.",
+        "description_zh": "于希特伦罗马庄园遗址位于瑞士 Alpnach 市镇，登记为国家级文化财产，名录编号 4244。",
+        "details": "于希特伦罗马庄园遗址位于瑞士 Alpnach 市镇，登记为国家级文化财产，名录编号 4244。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-4244",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 4244，原坐标 LV95（2663101，1198550）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 4244 · Alpnach (OW).",
+            "id": "auth:ch-public:kgs-4244:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR4244, Swiss LV95 2663101 / 1198550. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 4244",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-4244",
+        "location_precision": null,
+        "names": [
+          "于希特伦罗马庄园遗址",
+          "Uechteren, römischer Gutshof"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          8.267303,
+          46.935047
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 4244 · Alpnach (OW).",
+            "id": "auth:ch-public:kgs-4244:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR4244, Swiss LV95 2663101 / 1198550. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 4244",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-4244:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Uechteren Roman Farm Estate, Alpnach",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 7599，原坐标 LV95（2702281，1246150）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          8.7925358,
+          47.3582592
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 7599 at Pfäffikon (ZH) to its federal XTF name and category A.A. Reprojected the point to LV95 2702281 / 1246150 and checked the catalogue resource. The estate and late Roman fort are one registered archaeological site.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 7599，原坐标 LV95（2702281，1246150）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "The Swiss national inventory records the roman estate and late roman fort at Irgenhausen in the municipality of Pfäffikon, canton ZH.",
+        "description_zh": "伊尔根豪森罗马庄园与晚期城堡遗址位于瑞士 Pfäffikon 市镇，登记为国家级文化财产，名录编号 7599。",
+        "details": "伊尔根豪森罗马庄园与晚期城堡遗址位于瑞士 Pfäffikon 市镇，登记为国家级文化财产，名录编号 7599。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-7599",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 7599，原坐标 LV95（2702281，1246150）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 7599 · Pfäffikon (ZH).",
+            "id": "auth:ch-public:kgs-7599:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR7599, Swiss LV95 2702281 / 1246150. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 7599",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-7599",
+        "location_precision": null,
+        "names": [
+          "伊尔根豪森罗马庄园与晚期城堡遗址",
+          "Irgenhausen, römischer Gutshof / spätrömisches Kastell"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          8.7925358,
+          47.3582592
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 7599 · Pfäffikon (ZH).",
+            "id": "auth:ch-public:kgs-7599:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR7599, Swiss LV95 2702281 / 1246150. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 7599",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-7599:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Irgenhausen Roman Estate and Late Roman Fort, Pfäffikon",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 7758，原坐标 LV95（2683151，1260930）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          8.542097,
+          47.4938702
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 7758 at Winkel (ZH) to its federal XTF name and category A.A. Reprojected the point to LV95 2683151 / 1260930 and checked the catalogue resource.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 7758，原坐标 LV95（2683151，1260930）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "The Swiss national inventory records the roman farm estate at Seeb in the municipality of Winkel, canton ZH.",
+        "description_zh": "塞布罗马庄园遗址位于瑞士 Winkel 市镇，登记为国家级文化财产，名录编号 7758。",
+        "details": "塞布罗马庄园遗址位于瑞士 Winkel 市镇，登记为国家级文化财产，名录编号 7758。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-7758",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 7758，原坐标 LV95（2683151，1260930）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 7758 · Winkel (ZH).",
+            "id": "auth:ch-public:kgs-7758:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR7758, Swiss LV95 2683151 / 1260930. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 7758",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-7758",
+        "location_precision": null,
+        "names": [
+          "塞布罗马庄园遗址",
+          "Seeb, römischer Gutshof"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          8.542097,
+          47.4938702
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 7758 · Winkel (ZH).",
+            "id": "auth:ch-public:kgs-7758:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR7758, Swiss LV95 2683151 / 1260930. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 7758",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-7758:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Seeb Roman Farm Estate, Winkel",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 8274，原坐标 LV95（2752442，1213278）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          9.445154,
+          47.0529895
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 8274 at Sargans (SG) to its federal XTF name and category A.A. Reprojected the point to LV95 2752442 / 1213278 and checked the catalogue resource.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 8274，原坐标 LV95（2752442，1213278）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "The Swiss national inventory records the roman villa at Malerva in the municipality of Sargans, canton SG.",
+        "description_zh": "马莱尔瓦罗马别墅遗址位于瑞士 Sargans 市镇，登记为国家级文化财产，名录编号 8274。",
+        "details": "马莱尔瓦罗马别墅遗址位于瑞士 Sargans 市镇，登记为国家级文化财产，名录编号 8274。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-8274",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 8274，原坐标 LV95（2752442，1213278）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 8274 · Sargans (SG).",
+            "id": "auth:ch-public:kgs-8274:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR8274, Swiss LV95 2752442 / 1213278. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 8274",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-8274",
+        "location_precision": null,
+        "names": [
+          "马莱尔瓦罗马别墅遗址",
+          "Malerva, römische Villa"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          9.445154,
+          47.0529895
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 8274 · Sargans (SG).",
+            "id": "auth:ch-public:kgs-8274:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR8274, Swiss LV95 2752442 / 1213278. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 8274",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-8274:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Malerva Roman Villa, Sargans",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 9561，原坐标 LV95（2638671，1237020）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          7.9497767,
+          47.2829429
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 9561 at Zofingen (AG) to its federal XTF name and category A.A. Reprojected the point to LV95 2638671 / 1237020 and checked the catalogue resource. The inventory explicitly mentions Roman mosaic floors.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 9561，原坐标 LV95（2638671，1237020）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "The Swiss national inventory records the roman estate with mosaic floors at Hirzberg in the municipality of Zofingen, canton AG.",
+        "description_zh": "希尔茨贝格罗马庄园与镶嵌地面遗址位于瑞士 Zofingen 市镇，登记为国家级文化财产，名录编号 9561。",
+        "details": "希尔茨贝格罗马庄园与镶嵌地面遗址位于瑞士 Zofingen 市镇，登记为国家级文化财产，名录编号 9561。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-9561",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 9561，原坐标 LV95（2638671，1237020）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 9561 · Zofingen (AG).",
+            "id": "auth:ch-public:kgs-9561:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR9561, Swiss LV95 2638671 / 1237020. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 9561",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-9561",
+        "location_precision": null,
+        "names": [
+          "希尔茨贝格罗马庄园与镶嵌地面遗址",
+          "Hirzberg, römischer Gutshof mit römischen Mosaikböden in Schutzbauten"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          7.9497767,
+          47.2829429
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 9561 · Zofingen (AG).",
+            "id": "auth:ch-public:kgs-9561:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR9561, Swiss LV95 2638671 / 1237020. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 9561",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-9561:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Hirzberg Roman Estate with Mosaic Floors, Zofingen",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 9663，原坐标 LV95（2680081，1290440）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          8.506691,
+          47.7596241
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 9663 at Schleitheim (SH) to its federal XTF name and category A.A. Reprojected the point to LV95 2680081 / 1290440 and checked the catalogue resource.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 9663，原坐标 LV95（2680081，1290440）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "The Swiss national inventory records the roman farm estate at Vorholz in the municipality of Schleitheim, canton SH.",
+        "description_zh": "福尔霍尔茨罗马庄园遗址位于瑞士 Schleitheim 市镇，登记为国家级文化财产，名录编号 9663。",
+        "details": "福尔霍尔茨罗马庄园遗址位于瑞士 Schleitheim 市镇，登记为国家级文化财产，名录编号 9663。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-9663",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 9663，原坐标 LV95（2680081，1290440）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 9663 · Schleitheim (SH).",
+            "id": "auth:ch-public:kgs-9663:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR9663, Swiss LV95 2680081 / 1290440. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 9663",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-9663",
+        "location_precision": null,
+        "names": [
+          "福尔霍尔茨罗马庄园遗址",
+          "Vorholz, römischer Gutshof"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          8.506691,
+          47.7596241
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 9663 · Schleitheim (SH).",
+            "id": "auth:ch-public:kgs-9663:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR9663, Swiss LV95 2680081 / 1290440. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 9663",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-9663:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Vorholz Roman Farm Estate, Schleitheim",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        }
+      ]
+    },
+    {
+      "coordinate": {
+        "globe": null,
+        "method": "authority",
+        "note": "瑞士国家名录 KGS 9716，原坐标 LV95（2672170，1260700）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+        "point": [
+          8.3963495,
+          47.4930987
+        ],
+        "precision": null,
+        "rank": null,
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "statement_id": null
+      },
+      "independent_review": {
+        "method": "Matched KGS 9716 at Schleinikon (ZH) to its federal XTF name and category A.A. Reprojected the point to LV95 2672170 / 1260700 and checked the catalogue resource.",
+        "reviewed_at": "2026-12-12",
+        "reviewer": "Codex source reviewer, independent of batch author",
+        "status": "approved"
+      },
+      "scope_note": "瑞士国家名录 KGS 9716，原坐标 LV95（2672170，1260700）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+      "site": {
+        "chronology": {
+          "default_phase_id": null,
+          "method": "Checked the named public heritage source and representative position.",
+          "note": "Point-and-source addition with no assigned phase.",
+          "phases": [],
+          "reviewed_at": "2026-12-12",
+          "status": "insufficient"
+        },
+        "contributors": [
+          "Swiss Federal Office for Civil Protection (FOCP)"
+        ],
+        "description": "The Swiss national inventory records the roman farm estate at Grosszelg in the municipality of Schleinikon, canton ZH.",
+        "description_zh": "格罗斯策尔格罗马庄园遗址位于瑞士 Schleinikon 市镇，登记为国家级文化财产，名录编号 9716。",
+        "details": "格罗斯策尔格罗马庄园遗址位于瑞士 Schleinikon 市镇，登记为国家级文化财产，名录编号 9716。",
+        "geography": {
+          "authority_id": "supplement:auth:ch-public:kgs-9716",
+          "countries": [
+            "CH"
+          ],
+          "note": "瑞士国家名录 KGS 9716，原坐标 LV95（2672170，1260700）。以 EPSG:2056 转为 WGS 84 经度、纬度，仅代表整个登记对象。",
+          "point_count": 1,
+          "regions": [
+            "europe-north-america"
+          ],
+          "source": {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 9716 · Schleinikon (ZH).",
+            "id": "auth:ch-public:kgs-9716:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR9716, Swiss LV95 2672170 / 1260700. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 9716",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          }
+        },
+        "id": "auth:ch-public:kgs-9716",
+        "location_precision": null,
+        "names": [
+          "格罗斯策尔格罗马庄园遗址",
+          "Grosszelg, römischer Gutshof"
+        ],
+        "period_evidence": [],
+        "periods": [],
+        "repr_point": [
+          8.3963495,
+          47.4930987
+        ],
+        "source_kind": "supplement",
+        "source_refs": [
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "KGS 9716 · Schleinikon (ZH).",
+            "id": "auth:ch-public:kgs-9716:source-1",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "ID65.1_KGS_PBC_V2_2__2026.09.28.xtf, KGS_NR9716, Swiss LV95 2672170 / 1260700. Original SHA-256 b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829.",
+            "title": "Swiss Inventory of Cultural Property · KGS 9716",
+            "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+          },
+          {
+            "accessed": "2026-12-12",
+            "excerpt": "The federal catalogue links the national inventory and identifies its open data conditions.",
+            "id": "auth:ch-public:kgs-9716:source-2",
+            "license": "Open use, opendata.swiss (terms_open)",
+            "publisher": "Swiss Federal Office for Civil Protection (FOCP)",
+            "revision": "Dataset c1a6591c-31a8-416a-a871-666eeeb7dc91, category terms_open. Original SHA-256 eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd.",
+            "title": "Cultural property of national importance · Swiss open data catalogue",
+            "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+          }
+        ],
+        "source_uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip",
+        "title": "Grosszelg Roman Farm Estate, Schleinikon",
+        "types": [
+          "archaeological-site"
+        ]
+      },
+      "source_files": [
+        {
+          "filename": "ch-national.zip",
+          "sha256": "b0b3b5b590cc4db4f80206b3b04822f1a211aff18fc8ea91298ca186a9c15829",
+          "uri": "https://data.geo.admin.ch/ch.babs.kulturgueter/kulturgueter/kulturgueter_2056.xtf.zip"
+        },
+        {
+          "filename": "ch-catalog.json",
+          "sha256": "eaeb21991101446d52f916357a4be0a144d62d0a5c9bfbb79f974d050ff1e6dd",
+          "uri": "https://opendata.swiss/api/3/action/package_show?id=kulturguterschutzinventar-mit-objekten-von-nationaler-bedeutung"
+        }
+      ]
+    }
+  ],
+  "schema_version": 1,
+  "selection": "瑞士国家文化财产名录中的古迹与考古遗存"
+}
