@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
+import { setImmediate } from 'node:timers/promises';
 import { createContext, runInContext } from 'node:vm';
 import ts from 'typescript';
 
@@ -11,7 +12,13 @@ class Element extends EventTarget {
   scrolls: {block?:string;behavior?:string}[] = [];
   contained = new Set<Element>();
   style = { setProperty: (key:string,value:string) => this.values.set(key,value) };
-  classList = { add: (key:string) => this.classes.add(key), remove: (key:string) => this.classes.delete(key) };
+  classList = {
+    add: (key:string) => this.classes.add(key), remove: (key:string) => this.classes.delete(key),
+    contains: (key:string) => this.classes.has(key),
+    toggle: (key:string, enabled:boolean) => enabled ? this.classes.add(key) : this.classes.delete(key),
+  };
+  querySelectorAll(): Element[] { return []; }
+  replaceChildren(...children: Element[]) { this.contained = new Set(children); }
   bounds = { left:0,top:180,width:1400,right:1400,bottom:1000,height:820 };
   queuedClose = false; closeEvents: (()=>void)[] = [];
   onFocus = () => undefined;
@@ -64,7 +71,7 @@ function setup(options:{saved?:string;small?:boolean;storageFails?:boolean;hidde
   window.addEventListener('archsearch:workspacechange',()=>changes++);window.addEventListener('archsearch:detailclose',()=>closed++);
   const context=createContext({window,document,HTMLElement:Element,Event,localStorage:{getItem:()=>{if(options.storageFails)throw new Error('blocked');return options.saved??null;},setItem:(key:string,value:string)=>{if(options.storageFails)throw new Error('blocked');writes.push({key,value});}}});
   const helper=runInContext(compiled+'\nArchSearchWorkspace;',context) as Helper;
-  return{helper,document,window,search,writes,node:(id:string)=>nodes.get(id)!,changes:()=>changes,closed:()=>closed};
+  return{helper,document,window,search,writes,nodes,node:(id:string)=>nodes.get(id)!,changes:()=>changes,closed:()=>closed};
 }
 
 test('the workspace opens results without changing search state',()=>{
@@ -101,6 +108,63 @@ test('search progress, cancellation and retry are reachable outside the collapsi
     assert.equal(html.split(`id="${id}"`).length, 2, id);
   }
 });
+
+test('cancelling an initial linked search drops the pending site and leaves the start screen ready', async () => {
+  const { document, window, helper, nodes, node } = setup({ hidden: true });
+  const location = new URL('http://localhost/explore?q=石窟&site=wd%3AQ43286&phase=wd-Q43286-1');
+  document.getElementById = id => {
+    if (!nodes.has(id)) {
+      const control = new Element();
+      control.onFocus = () => { document.activeElement = control; };
+      nodes.set(id, control);
+    }
+    return node(id);
+  };
+  const body = new Element();
+  body.classes.add('workbench-idle');
+  node('workspace-examples').open = true;
+  Object.assign(document, { body, querySelectorAll: () => [], createElement: () => new Element() });
+  Object.assign(window, { location, clearTimeout, matchMedia: () => ({ matches: true }),
+    history: { replaceState: (_state: unknown, _title: string, url: string) => { location.href = url; } } });
+  let finishSearch!: (response: Response) => void;
+  const search = new Promise<Response>(resolve => { finishSearch = resolve; });
+  const requests: string[] = [];
+  const context = createContext({
+    window, document, URL, Headers, AbortController, ArchSearchWorkspace: helper,
+    HTMLElement: Element, HTMLInputElement: Element, HTMLButtonElement: Element, HTMLFormElement: Element,
+    HTMLHeadingElement: Element, HTMLDListElement: Element, HTMLOListElement: Element, HTMLSpanElement: Element,
+    HTMLDivElement: Element, HTMLParagraphElement: Element, HTMLDialogElement: Element, HTMLDetailsElement: Element,
+    ArchSearchLlm: { create: () => ({
+      enabled: () => false, requestOptions: () => ({}), load() {}, setRequested() {}, setServiceStatus() {},
+    }) },
+    fetch: (path: string) => {
+      requests.push(path);
+      if (path === '/api/search') return search;
+      if (path === '/api/status') return Response.json({ corpus: { count: 1 }, semantic: { ready: true } });
+      return Response.json({ types: [] });
+    },
+  });
+  for (const module of ['research', 'app']) {
+    const source = readFileSync(`src/archsearch/frontend/${module}.ts`, 'utf8');
+    runInContext(ts.transpileModule(source, { compilerOptions: { target: ts.ScriptTarget.ES2022, module: ts.ModuleKind.None } }).outputText, context);
+  }
+  await setImmediate();
+  assert.ok(requests.includes('/api/search'));
+  const cancel = node('cancel-search');
+  node('search-progress').contained.add(cancel);
+  cancel.focus();
+  cancel.fire('click');
+  // A response may already be in flight when the browser aborts the request.
+  finishSearch(Response.json({ query: '石窟', mode: 'semantic', results: [] }));
+  await setImmediate();
+  assert.equal(requests.some(path => path.startsWith('/api/sites/')), false);
+  assert.ok(node('workspace').hidden && node('workspace-examples').open);
+  assert.ok(node('search-progress').hidden);
+  assert.equal(node('query').value, '石窟');
+  assert.equal(document.activeElement, node('query'));
+  assert.equal(location.search, '');
+});
+
 test('programmatic result activation can retain the current query focus',()=>{
   const h=setup();const input=new Element();h.document.activeElement=input;
   h.helper.activateResults({focus:false});assert.equal(h.document.activeElement,input);assert.equal(h.node('workspace-results-view').hidden,false);
