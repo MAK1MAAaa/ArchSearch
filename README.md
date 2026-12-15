@@ -76,7 +76,7 @@ uv run --no-sync archsearch serve
 
 **本地检索**　离线使用 Natural Earth 自然地理轮廓，对照莫高窟的位置与公元 366 年的历史疆域。
 
-![在 12,980 条资料中检索佛教石窟，双图同步定位莫高窟](docs/workbench-offline.webp)
+![在 12,980 条资料中检索佛教石窟，双图同步定位莫高窟](src/archsearch/static/landing/workbench.webp)
 
 **核查来源**　从莎士比亚墓的双图对照进入遗址档案，查阅安葬日期和教堂登记原文。
 
