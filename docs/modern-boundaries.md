@@ -27,8 +27,8 @@
 | 珠江口 | 放大检查香港、澳门采用特别行政区表示，核对适用比例尺与注记。 |
 | 南海诸岛 | 从海南以南向南核对东沙、西沙、中沙、南沙及曾母暗沙等，并检查黄岩岛和海上相关表示。 |
 
-本机预览已使用应用授权的浏览器端 Key 核对真实瓦片。4 至 8 级视野抽查了中国全景、西部及东北陆界、港澳台、钓鱼岛和赤尾屿、南海四大群岛、黄岩岛与曾母暗沙。桌面及 390 px 视口均能看到天地图署名和底图审图号；最新实景见 [workbench.webp](../src/archsearch/static/landing/workbench.webp)、[compare.webp](../src/archsearch/static/landing/compare.webp) 与下方 390 px 移动端对照图。服务端与前端自动测试另使用隔离样例验证失败回退。
+[桌面双图实景](../src/archsearch/static/landing/compare.webp)与下方移动端截图展示了天地图的审图号与来源入口。
 
 ![390px 移动端天地图底图、审图号与历史疆域双图对照](mobile-compare.webp)
 
-当前离线现代图仅保留 Natural Earth 自然陆地轮廓（[land-source.json](../src/archsearch/static/data/land-source.json)），旧版未接入现行页面的 Natural Earth 政治线与交互国家面已从仓库移除。[Natural Earth 许可](https://www.naturalearthdata.com/about/terms-of-use/)
+离线时使用 Natural Earth 陆地轮廓。详见[版本与校验信息](../src/archsearch/static/data/land-source.json)和[Natural Earth 许可](https://www.naturalearthdata.com/about/terms-of-use/)。

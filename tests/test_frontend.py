@@ -85,6 +85,22 @@ def test_landing_controls_and_deep_links_resolve(
     assert len(linked) >= len(radios)
 
 
+def test_opening_overlays_focuses_noninteractive_content(
+    tmp_path: Path, sample_sites: list[Site],
+) -> None:
+    with TestClient(create_app(home=tmp_path, sites=sample_sites)) as client:
+        for path in ("/", "/explore"):
+            page = LocalAssets()
+            page.feed(client.get(path).text)
+            targets = [item for item in page.elements if "autofocus" in item]
+            assert all(item.get("tabindex") == "-1" for item in targets)
+            if path == "/":
+                previews = [item for item in page.elements if "popover" in item]
+                assert previews and targets == previews
+            else:
+                assert {item["id"] for item in targets} == {"detail-panel", "llm-settings-title"}
+
+
 def test_homepage_and_legacy_workbench_links(tmp_path: Path, sample_sites: list[Site]) -> None:
     with TestClient(create_app(home=tmp_path, sites=sample_sites)) as client:
         landing = client.get("/?utm_source=bookmark", follow_redirects=False)

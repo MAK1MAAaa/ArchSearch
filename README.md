@@ -1,28 +1,31 @@
-# 考古图志 · ArchSearch
+<h1 align="center">
+  <img src="src/archsearch/static/favicon.ico" width="52" alt=""><br>
+  ArchSearch · 考古图志
+</h1>
 
-用中文检索全球文化遗址，在现代地图与历史疆域图上对照同一地点，回到来源原文核查年代与位置。检索和历史地图可在本机离线运行，默认使用 CPU。
+<p align="center">
+  本地运行的全球遗址检索与历史地图工作台
+</p>
 
-**12,980 条资料** · **248 个国家和地区** · **7 个资料分组** · **史前至近现代**
+<p align="center">
+  <strong>12,980</strong> 条资料 · <strong>248</strong> 个国家和地区 · <strong>7</strong> 个分组
+</p>
 
-[快速开始](#快速开始) · [双图对照](docs/map-comparison.md) · [模型配置](docs/llm-search.md) · [资料来源](docs/system-guide.md#sources) · [远程访问](docs/system-guide.md#remote)
+<p align="center">
+  <a href="#快速开始">快速开始</a> ·
+  <a href="#检索示例">检索示例</a> ·
+  <a href="#数据与许可">数据来源</a> ·
+  <a href="#参与开发">贡献</a> ·
+  <a href="docs/system-guide.md">文档</a>
+</p>
 
-![工作台检索“寻找佛教石窟”，左侧列出候选资料，右侧对照现代位置和历史疆域](src/archsearch/static/landing/workbench.webp)
+![考古图志首页，罗马斗兽场示意插画与遗址检索入口](docs/readme-hero.webp)
+
+输入“寻找佛教石窟”，就能查到英文名为 *Wanfotang Grottoes, Yixian* 的义县万佛堂石窟。选中一条结果，现代地图和历史疆域图会同步定位。打开遗址档案，可以核对原文、年代证据和位置精度，导出 JSON 或复制研究链接。
 
 ## 快速开始
 
-### 已经准备过数据
-
-在项目根目录执行以下命令即可启动，无需重复构建索引。
-
-```sh
-uv run --no-sync archsearch serve
-```
-
-打开 [首页](http://127.0.0.1:8000/) 或直接进入 [检索工作台](http://127.0.0.1:8000/explore)。保持终端运行，按 `Ctrl+C` 停止服务。
-
-### 首次运行
-
-需要 Python 3.12 和 [uv](https://docs.astral.sh/uv/)。前端已编译，运行应用无需安装 Node.js 或配置 GPU。
+需要 **Python 3.12** 和 [uv](https://docs.astral.sh/uv/)。前端已编译，默认使用 CPU，无需 Node.js、GPU 或 API Key。
 
 ```sh
 git clone https://github.com/MAK1MAAaa/ArchSearch.git
@@ -33,58 +36,84 @@ uv run --no-sync archsearch prepare-history
 uv run --no-sync archsearch serve
 ```
 
-首次准备需要联网。`prepare` 下载固定版本的多语言 E5 模型并生成向量，看到 `"ready": true` 即已完成。`prepare-history` 单独下载历史疆域资料并建立本地时间索引。首次语义查询还会加载模型，后续查询复用同一个实例。
+首次准备需要联网。`prepare` 下载多语言 E5 模型并构建向量索引，输出 `"ready": true` 表示检索已就绪。`prepare-history` 下载历史疆域资料并建立时间索引。准备完成后，基础检索、历史疆域和自然地理轮廓均可离线使用。
 
-### 更新数据或排查启动问题
+打开 [本地首页](http://127.0.0.1:8000/) 或 [检索工作台](http://127.0.0.1:8000/explore)。首次查询会加载模型，后续查询复用同一个实例。按 `Ctrl+C` 停止服务。
+
+**再次启动**时，在项目根目录运行一条命令即可。
+
+```sh
+uv run --no-sync archsearch serve
+```
+
+<details>
+<summary>更新资料、迁移缓存或排查启动问题</summary>
 
 | 情况 | 操作 |
 | --- | --- |
-| 拉取了新的遗址资料 | 运行 `uv run --no-sync archsearch prepare`，然后重启服务。仅更新遗址资料时无需重跑 `prepare-history`。 |
-| 语义检索或历史地图不可用 | 先查看 [服务状态](http://127.0.0.1:8000/api/status)，按提示准备对应资源。 |
-| 需要从头计算所有向量 | 运行 `uv run --no-sync archsearch prepare --force`。 |
-| 在 Mac 上访问 Windows 服务 | 按[远程访问指南](docs/system-guide.md#remote)配置 Tailscale Serve。 |
+| 拉取了新版遗址资料 | 运行 `uv run --no-sync archsearch prepare`，然后重启服务。仅更新遗址资料时无需重跑 `prepare-history`。 |
+| 检索或历史图不可用 | 查看 [服务状态](http://127.0.0.1:8000/api/status)，按提示准备对应资源。 |
+| 需要重新计算全部向量 | 运行 `uv run --no-sync archsearch prepare --force`。 |
+| 更换缓存目录 | 默认目录为 `.archsearch/`。将 `--home` 放在子命令前，例如 `uv run --no-sync archsearch --home D:/ArchSearchData serve`。准备和启动时使用同一路径。 |
 
-启动时逐批校验资料与来源清单，已核对的前序记录只计算一次指纹。`prepare` 会校验现有模型与索引。内容未变化时直接复用向量，原有文档及顺序不变时只编码末尾新增的资料。旧文档发生改变、模型版本不匹配或索引损坏时会全量重建。
+`prepare` 会校验已有索引。原有文档和顺序不变时，只编码末尾新增的资料。旧文档发生改变、模型版本不匹配或索引损坏时会全量重建。详见[索引维护指南](docs/system-guide.md#development)。
 
-默认缓存目录为 `.archsearch/`。如需更换目录，请将 `--home` 放在子命令前，并在准备和启动时使用同一路径，例如 `uv run --no-sync archsearch --home D:/ArchSearchData serve`。
+</details>
 
-## 从问题到来源
+## 检索示例
 
-1. **输入研究问题。** 试试“寻找佛教石窟”或“寻找罗马浴场”。工作台标题、搜索框和示例依次浮现。等待时，罗盘下方会轮播本次问题中的短语，便于确认正在检索的内容。短语不参与排序，系统开启“减少动态效果”后会关闭动画。
-2. **对照两张地图。** 选择候选或地图编号，现代与历史视图同步定位。只有资料记载了可核验的明确单年事件，历史图才自动切换到对应年份。区间或未知年代保留参考背景。
-3. **核查并保存。** 打开遗址档案，查看来源原文、年代证据、位置精度与许可。可复制研究链接，或将检索快照和单处遗址档案导出为 JSON。
+启动本地服务后，可以直接打开这两个研究案例。首次检索时点击“取消本次检索”，会留在工作台首页并保留输入内容。已有结果时取消新检索，原列表和地图保持不变。
+
+| 案例 | 可以核查什么 |
+| --- | --- |
+| [寻找佛教石窟](http://127.0.0.1:8000/explore?q=寻找佛教石窟&mode=semantic&limit=10&site=wd%3AQ43286&phase=wd-Q43286-1) | 链接预选了敦煌莫高窟。查看公元 366 年始建的原文依据，再与检索返回的其他石窟对照。 |
+| [莎士比亚墓](http://127.0.0.1:8000/explore?site=auth%3Agb-shakespeare%3Agrave&phase=burial-1616) | 在今天的斯特拉特福定位墓址。点击地图上方的“查看详情”，核对 1616 年安葬事件的原文出处。 |
+
+只有资料明确记载单年事件时，历史图才会自动切换年份。区间、约略或未知年代会保留当前背景。打开档案后可用 `Tab` 浏览操作项，按 `Esc` 关闭并返回入口。
 
 <details>
-<summary>查看双图对照与遗址档案截图</summary>
+<summary>查看工作台、双图对照与遗址档案实景</summary>
 
-![莎士比亚墓的现代位置与公元 1616 年历史疆域概略](src/archsearch/static/landing/compare.webp)
+**本地检索**　离线使用 Natural Earth 自然地理轮廓，对照莫高窟的位置与公元 366 年的历史疆域。
 
-![遗址档案中的位置、年代与来源信息](src/archsearch/static/landing/evidence.webp)
+![在 12,980 条资料中检索佛教石窟，双图同步定位莫高窟](src/archsearch/static/landing/workbench.webp)
+
+**核查来源**　从莎士比亚墓的双图对照进入遗址档案，查阅安葬日期和教堂登记原文。
+
+![斯特拉特福的现代位置与公元 1616 年的历史政权疆域概略](src/archsearch/static/landing/compare.webp)
+
+![莎士比亚墓档案中的位置、安葬年代和来源记录](src/archsearch/static/landing/evidence.webp)
 
 </details>
 
 ## 可选配置
 
-基础检索使用本地 `intfloat/multilingual-e5-small`，无需 LLM 或 API Key。准备完成后，语义检索、历史疆域和自然地理轮廓均可离线使用。
-
-| 功能 | 如何启用 |
+| 功能 | 配置方式 |
 | --- | --- |
-| [天地图现代底图](docs/modern-boundaries.md) | 在根目录 `.env` 中设置 `ARCHSEARCH_TIANDITU_BROWSER_KEY`，使用获授权的浏览器端 Key。瓦片需要联网，未配置或加载失败时显示本地 Natural Earth 自然轮廓。 |
-| [LLM 查询增强](docs/llm-search.md) | 在工作台“设置”中填写 OpenAI 兼容服务的 Base URL 和可选 API Key，获取模型列表、选择并应用模型，再开启增强。也可通过 `.env` 接入本地 Ollama。 |
+| [现代底图](docs/modern-boundaries.md) | 在根目录 `.env` 中设置 `ARCHSEARCH_TIANDITU_BROWSER_KEY`，使用获授权的浏览器端 Key。天地图瓦片需要联网，未配置或加载失败时显示本地 Natural Earth 轮廓。 |
+| [LLM 查询增强](docs/llm-search.md) | 在工作台“设置”中填写 OpenAI 兼容服务地址和可选 API Key，获取并应用模型后开启增强。也可通过 `.env` 接入本地 Ollama。 |
+| [跨设备访问](docs/system-guide.md#remote) | 在 Windows 主机运行服务，通过 Tailscale Serve 从 Mac 访问。 |
 
-开启增强后，查询会发送给所选模型做改写和多语种扩展，再由本地检索并融合排序。遗址原文、年代和坐标均来自资料记录。页面中应用的模型配置仅保存在当前服务内存中。持久配置可参考 [`.env.example`](.env.example)，请勿提交真实凭据。
+基础检索使用本地 `intfloat/multilingual-e5-small`。开启增强后，查询会发送给所选模型做改写和多语种扩展，候选资料仍从本地检索。页面中应用的配置只保存在当前服务内存中。持久配置见 [`.env.example`](.env.example)，请勿提交真实凭据。
 
-## 数据与使用边界
+## 数据与许可
 
-当前语料为 `global-v30`。相对上一版新增 **3,646 条**有代表点和可核验来源的资料，分布在 143 个已有来源国家和地区，其中中国新增 2,200 条。详见[本轮来源与重建记录](docs/system-guide.md#公共文化点位补充)。
+当前语料 [`global-v30`](docs/system-guide.md#公共文化点位补充) 覆盖史前至近现代，汇集 Pleiades、UNESCO、Wikidata、南极条约秘书处及各地文化遗产登记机构等来源。248 个国家和地区按来源标签统计。
 
-- **位置**　12,584 条资料的代表点可在常规地图显示，另有 3 条位于极区、393 条缺少代表点。代表点用于定位，不能据此推断精确发掘坐标。
-- **年代**　名录收录年份不能直接当作建造年份。历史图展示 Cliopatria 的历史政权疆域概略，采用现代自然地理轮廓作参照，不根据点位推定历史政治归属。
-- **来源与许可**　资料来自 Pleiades、UNESCO、Wikidata、南极条约秘书处及各地文化遗产登记机构等。引用或再利用时，请查阅档案中的来源、版本及对应许可。详见[资料与许可](docs/system-guide.md#sources)和[地图图层说明](docs/map-comparison.md)。
+- **位置精度**　12,584 条资料有可在主图显示的代表点，另有 3 条位于极区、393 条缺少代表点。代表点只用于定位，不能据此推断精确发掘坐标。
+- **年代证据**　名录收录年份不能直接当作建造年份。[历史图](docs/map-comparison.md) 展示 Cliopatria 的历史政权疆域概略，以现代自然地理轮廓作参照。点位落在某个范围内，不能单独证明其历史归属。
+- **引用与再利用**　请从档案的“来源与许可”页签核对原始链接、版本和许可条件。各批资料的授权范围见[来源清单](docs/system-guide.md#sources)。仓库目前未声明统一的代码许可证。
 
-## 开发与验证
+## 参与开发
 
-后端使用 Python 3.12 和 FastAPI，前端使用 TypeScript 和 Leaflet。开发前端需要 Node.js 24 与 pnpm 11.25.0。修改 [TypeScript 源码](src/archsearch/frontend/) 后运行构建，并同步提交生成的 JavaScript 和 source map。
+[FastAPI 后端](src/archsearch/api.py) 同源提供网页与接口。[前端源码](src/archsearch/frontend/) 使用 TypeScript 和 Leaflet。开发前端需要 **Node.js 24** 和 **pnpm 11.25.0**。
+
+- [报告问题](https://github.com/MAK1MAAaa/ArchSearch/issues/new)时，请附上复现步骤、检索词或遗址编号，并移除凭据。
+- 补充或纠正遗址资料时，请附可核查的原始出处，区分代表点、年代证据和推测。
+- 修改前端后，请运行构建并一并提交生成的 JavaScript 和 source map。模型、索引、评测输出和本地配置留在本机。
+
+<details>
+<summary>运行本地检查</summary>
 
 ```sh
 uv sync --locked --dev
@@ -98,4 +127,6 @@ pnpm test:frontend
 pnpm test:workflows
 ```
 
-`uv run --no-sync archsearch coverage` 输出覆盖统计。`uv run --no-sync archsearch evaluate` 对比 BM25 与 E5 的中英文检索排名和耗时，未经人工确认相关性标注时指标保持 `null`。更多接口、重建步骤与评测方法见[使用与维护指南](docs/system-guide.md#development)。
+</details>
+
+`uv run --no-sync archsearch coverage` 输出资料覆盖统计。`uv run --no-sync archsearch evaluate` 对比 BM25 和 E5 的中英文检索排名与耗时。人工确认相关性标注前，评测指标保持 `null`。详见[开发、重建、评测与 API](docs/system-guide.md#development)。

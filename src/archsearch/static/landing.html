@@ -9,7 +9,7 @@
     <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="/static/site-header.css?v=20261212-2">
     <link rel="stylesheet" href="/static/site-reference.css?v=20261212-1">
-    <link rel="stylesheet" href="/static/landing.css?v=20261212-1">
+    <link rel="stylesheet" href="/static/landing.css?v=20261215-1">
   </head>
   <body>
     <a class="skip-link" href="#main">跳到正文</a>
@@ -149,24 +149,24 @@
           <div class="story">
             <p class="eyebrow"><span>01</span> 研究工作台</p>
             <h2 id="workbench-title">从一个问题，<br>找到一处遗址。</h2>
-            <p>输入“寻找佛教石窟”，工作台会列出相关遗址。选中莫高窟，两张地图就会一起定位到敦煌。</p>
+            <p>这次检索以敦煌莫高窟为参照。点选左侧的其他石窟，便能在两张地图上对照它们的位置。</p>
             <a class="inline-link" href="/explore?q=%E5%AF%BB%E6%89%BE%E4%BD%9B%E6%95%99%E7%9F%B3%E7%AA%9F&amp;mode=semantic&amp;limit=10&amp;site=wd%3AQ43286&amp;phase=wd-Q43286-1">试试这次检索 <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
           </div>
           <figure class="specimen">
             <button class="preview" type="button" popovertarget="workbench-zoom" aria-label="放大研究工作台实景图">
-              <img src="/static/landing/workbench.webp?v=20261212-1" width="1920" height="1200" alt="工作台实景，左侧为检索“寻找佛教石窟”的 10 条候选，右侧为莫高窟公元 366 年双图对照" loading="lazy" decoding="async">
+              <img src="/static/landing/workbench.webp?v=20261215-1" width="1440" height="900" alt="检索“寻找佛教石窟”的 10 条候选与莫高窟公元 366 年双图对照" loading="lazy" decoding="async">
               <svg class="icon" aria-hidden="true"><use href="#expand"/></svg>
             </button>
             <figcaption>敦煌莫高窟 · 公元 366 年
-              <span>天地图 GS(2026)4921号 · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> · <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
+              <span><a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> · <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
             </figcaption>
           </figure>
-          <div class="lightbox" id="workbench-zoom" popover aria-label="研究工作台实景" role="dialog">
-            <button type="button" popovertarget="workbench-zoom" popovertargetaction="hide" aria-label="关闭大图" autofocus>
+          <div class="lightbox" id="workbench-zoom" popover aria-label="研究工作台实景" role="dialog" tabindex="-1" autofocus>
+            <button type="button" popovertarget="workbench-zoom" popovertargetaction="hide" aria-label="关闭大图">
               <svg class="icon" aria-hidden="true"><use href="#close"/></svg>
             </button>
             <div class="zoom-scroll" tabindex="0" role="group" aria-label="实景图，窄屏可横向滚动">
-              <img src="/static/landing/workbench.webp?v=20261212-1" width="1920" height="1200" alt="工作台实景，左侧为检索“寻找佛教石窟”的 10 条候选，右侧为莫高窟公元 366 年双图对照" loading="lazy">
+              <img src="/static/landing/workbench.webp?v=20261215-1" width="1440" height="900" alt="检索“寻找佛教石窟”的 10 条候选与莫高窟公元 366 年双图对照" loading="lazy">
             </div>
           </div>
         </div>
@@ -190,8 +190,8 @@
               <span>天地图 GS(2026)4921号 · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> · <a href="https://github.com/Seshat-Global-History-Databank/cliopatria">Cliopatria</a> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></span>
             </figcaption>
           </figure>
-          <div class="lightbox" id="compare-zoom" popover aria-label="双图对照实景" role="dialog">
-            <button type="button" popovertarget="compare-zoom" popovertargetaction="hide" aria-label="关闭大图" autofocus>
+          <div class="lightbox" id="compare-zoom" popover aria-label="双图对照实景" role="dialog" tabindex="-1" autofocus>
+            <button type="button" popovertarget="compare-zoom" popovertargetaction="hide" aria-label="关闭大图">
               <svg class="icon" aria-hidden="true"><use href="#close"/></svg>
             </button>
             <div class="zoom-scroll" tabindex="0" role="group" aria-label="实景图，窄屏可横向滚动">
@@ -217,8 +217,8 @@
             <figcaption>莎士比亚墓 · 概览与年代
             </figcaption>
           </figure>
-          <div class="lightbox" id="evidence-zoom" popover aria-label="遗址档案实景" role="dialog">
-            <button type="button" popovertarget="evidence-zoom" popovertargetaction="hide" aria-label="关闭大图" autofocus>
+          <div class="lightbox" id="evidence-zoom" popover aria-label="遗址档案实景" role="dialog" tabindex="-1" autofocus>
+            <button type="button" popovertarget="evidence-zoom" popovertargetaction="hide" aria-label="关闭大图">
               <svg class="icon" aria-hidden="true"><use href="#close"/></svg>
             </button>
             <div class="zoom-scroll" tabindex="0" role="group" aria-label="实景图，窄屏可横向滚动">

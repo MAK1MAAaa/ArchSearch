@@ -1272,16 +1272,25 @@
 
   function cancelCurrentSearch(): void {
     if (!state.searching) return;
+    const idle = ui.workspace.hidden;
+    if (idle && initialLink.request && window.location.search) {
+      // The linked site would otherwise open after the aborted search settles.
+      pendingSelectionRestore = false;
+      unresolvedSearchLink = null;
+      restoringView = false;
+      replaceViewLink(ArchSearchResearch.buildLink(initialUrl, null));
+    }
     invalidateSearch();
     state.failedSearch = null;
-    state.searchFeedback = state.completedSearch ? "已取消本次等待，保留上次结果与地图。" : "已取消本次等待，可以调整问题后重新检索。";
+    const feedback = state.completedSearch ? "已取消本次等待，保留上次结果与地图。" : "已取消本次等待，可以调整问题后重新检索。";
+    state.searchFeedback = idle ? null : feedback;
     showError("");
-    if (!state.completedSearch) {
+    if (!idle && !state.completedSearch) {
       ui.emptyTitle.textContent = "本次检索已取消";
       ui.emptyDescription.textContent = "调整研究问题后可重新检索；取消只停止等待，不会清除已有资料。";
     }
     setLoading(false, "cancelled");
-    announce(state.searchFeedback);
+    announce(feedback);
   }
 
   async function runSearch(request: SearchRequest, restoring = false): Promise<void> {
@@ -1421,17 +1430,21 @@
     return list;
   }
 
+  function replaceViewLink(link: string): void {
+    currentLink = link;
+    try { window.history.replaceState(null, "", link); } catch { /* Copy remains available. */ }
+  }
+
   function saveViewLink(): void {
     ui.exportResults.disabled = state.completedSearch === null;
     if (ui.workspace.hidden || initialStatePending || invalidLink || pendingSelectionRestore || unresolvedSearchLink) return;
     const link = ArchSearchResearch.buildLink(new URL(window.location.href), state.completedSearch?.request ?? null,
       historyView?.getView() ?? null, { site: state.selectedId, phase: selectedPhaseId }, null, mapComparison?.state() ?? null);
-    currentLink = link;
+    replaceViewLink(link);
     if (state.completedSearch && state.completedSearch.link !== link) state.completedSearch = { ...state.completedSearch, link };
     ui.shareLink.value = link;
     ui.resultTools.hidden = !state.completedSearch && !state.selectedSite && historyView?.getView() == null;
     ui.copyLink.disabled = false;
-    try { window.history.replaceState(null, "", link); } catch { /* Copy remains available. */ }
   }
 
   function phaseContent(site: Site): HTMLElement {
@@ -2042,10 +2055,11 @@
     ArchSearchWorkspace.closeDetail({ restoreFocus: returnFocus });
   }
 
-  function openCurrentDetail(): void {
+  function openCurrentDetail(event?: Event): void {
     const site = currentSelectedSite();
     if (!site) return;
-    const opener = document.activeElement instanceof HTMLElement ? document.activeElement : ui.openSelectedDetail;
+    // WebKit can leave focus on the page body when a button is clicked.
+    const opener = event?.currentTarget instanceof HTMLElement ? event.currentTarget : ui.openSelectedDetail;
     renderDetail(site, selectedResult()?.matched_fields ?? []);
     registeredAreas?.select(site.id, displayTitle(site));
     ArchSearchWorkspace.openDetail(opener);
