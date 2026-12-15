@@ -125,7 +125,6 @@ const ArchSearchLlm = (() => {
       window.dispatchEvent(new Event("archsearch:modelsettingsopen"));
       ui.panel.showModal();
       ui.open.setAttribute("aria-expanded", "true");
-      ui.close.focus({ preventScroll: true });
     }
     function usableOpener(value: HTMLElement | null): value is HTMLElement {
       if (!value?.isConnected || value === document.body || value.closest("[hidden], [inert]") || value.matches(":disabled")) return false;

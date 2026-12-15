@@ -25,7 +25,8 @@ class Element extends EventTarget {
   setPointerCapture(id:number) { this.captures.add(id); }
   hasPointerCapture(id:number) { return this.captures.has(id); }
   releasePointerCapture(id:number) { this.captures.delete(id); this.fire('lostpointercapture',{pointerId:id}); }
-  showModal() { this.open=true; }
+  autofocusTarget?: Element;
+  showModal() { this.open=true; this.autofocusTarget?.focus(); }
   close() { if(this.open) { this.open=false; const dispatch=()=>this.dispatchEvent(new Event('close')); if(this.queuedClose)this.closeEvents.push(dispatch);else dispatch(); } }
   flushCloseEvents() { for(const dispatch of this.closeEvents.splice(0))dispatch(); }
   fire(type:string,properties:Record<string,unknown>={}) { const event=new Event(type,{cancelable:true}); for(const[key,value]of Object.entries(properties))Object.defineProperty(event,key,{value}); this.dispatchEvent(event); return event; }
@@ -46,6 +47,7 @@ const compiled=ts.transpileModule(readFileSync('src/archsearch/frontend/workspac
 function setup(options:{saved?:string;small?:boolean;storageFails?:boolean;hidden?:boolean}={}) {
   const ids=['workspace','workspace-divider','workspace-sidebar','workspace-toggle-sidebar','workspace-toggle-sidebar-label','workspace-results-view','detail-dialog','detail-panel','close-detail','workspace-examples','llm-settings','map-tools','close-map-tools'];
   const nodes=new Map(ids.map(id=>[id,new Element()]));
+  nodes.get('detail-dialog')!.autofocusTarget=nodes.get('detail-panel')!;
   nodes.get('workspace')!.hidden=options.hidden??false;
   nodes.get('workspace-sidebar')!.contained.add(nodes.get('workspace-results-view')!);
   nodes.get('map-tools')!.contained.add(nodes.get('close-map-tools')!);
@@ -166,9 +168,15 @@ test('restored preferences ignore arbitrary properties and malformed or blocked 
   assert.deepEqual(JSON.parse(h.writes.at(-1)!.value),{sidebar_width:454,sidebar_collapsed:false});
   assert.doesNotThrow(()=>setup({saved:'broken json'}));assert.doesNotThrow(()=>setup({storageFails:true}).node('workspace-divider').fire('keydown',{key:'End'}));
 });
-test('native detail dialogs focus their close action and restore a valid opener',()=>{
+test('detail opens on the panel, preserves subsequent navigation and restores the opener',()=>{
   const h=setup();const opener=new Element();opener.onFocus=()=>{h.document.activeElement=opener;};
-  h.helper.openDetail(opener);assert.equal(h.node('detail-dialog').open,true);assert.equal(h.node('detail-panel').hidden,false);assert.equal(h.document.activeElement,h.node('close-detail'));
+  h.helper.openDetail(opener);
+  assert.equal(h.node('detail-dialog').open,true);assert.equal(h.node('detail-panel').hidden,false);
+  assert.equal(h.document.activeElement,h.node('detail-panel'));
+  const tab=new Element();
+  h.document.activeElement=tab;
+  h.helper.openDetail();
+  assert.equal(h.document.activeElement,tab);
   h.node('close-detail').fire('click');assert.equal(h.node('detail-dialog').open,false);assert.equal(h.document.activeElement,opener);assert.equal(h.closed(),1);assert.equal(h.node('detail-panel').hidden,true);
 });
 test('native Escape closes the dialog and removed or hidden openers fall back to the sidebar toggle',()=>{
@@ -184,7 +192,7 @@ test('an asynchronously queued old close cannot hide a reopened detail or replac
   h.helper.openDetail(first);h.helper.closeDetail({restoreFocus:false});h.helper.openDetail(second);
   assert.equal(dialog.open,true);assert.equal(h.node('detail-panel').hidden,false);
   dialog.flushCloseEvents();
-  assert.equal(dialog.open,true);assert.equal(h.node('detail-panel').hidden,false);assert.equal(h.closed(),0);assert.equal(h.document.activeElement,h.node('close-detail'));
+  assert.equal(dialog.open,true);assert.equal(h.node('detail-panel').hidden,false);assert.equal(h.closed(),0);assert.equal(h.document.activeElement,h.node('detail-panel'));
   h.helper.closeDetail();dialog.flushCloseEvents();
   assert.equal(h.node('detail-panel').hidden,true);assert.equal(h.document.activeElement,second);assert.equal(h.closed(),1);
 });
@@ -371,7 +379,7 @@ test('revealMaps only folds a narrow floating panel and keeps results panel read
 
 test('closing a detail whose opener is in a collapsed panel restores the visible toggle',()=>{
   const h=setup(),opener=new Element();h.node('workspace-results-view').contained.add(opener);
-  h.helper.openDetail(opener);h.helper.setSidebarCollapsed(true);assert.equal(h.document.activeElement,h.node('close-detail'));
+  h.helper.openDetail(opener);h.helper.setSidebarCollapsed(true);assert.equal(h.document.activeElement,h.node('detail-panel'));
   h.helper.closeDetail();assert.equal(h.document.activeElement,h.node('workspace-toggle-sidebar'));
 });
 

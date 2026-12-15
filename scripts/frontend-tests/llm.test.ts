@@ -31,7 +31,8 @@ class Element extends EventTarget {
   matches(_selector: string): boolean { return this.disabled; }
   querySelector(_selector: string): Element | null { return this.summary; }
   getBoundingClientRect() { return this.bounds; }
-  showModal(): void { if (this.open) throw new Error('Already open'); this.showCalls++; this.open = true; }
+  autofocusTarget?: Element;
+  showModal(): void { if (this.open) throw new Error('Already open'); this.showCalls++; this.open = true; this.autofocusTarget?.focus(); }
   close(): void {
     if (!this.open) return;
     this.open = false;
@@ -53,6 +54,8 @@ const script = ts.transpileModule(source, { compilerOptions: { target: ts.Script
 function harness() {
   const ids = ['llm-settings', 'llm-settings-form', 'llm-open-settings', 'llm-close-settings', 'llm-config-summary', 'llm-startup-warning', 'llm-provider', 'llm-base-url', 'llm-api-key', 'llm-api-key-group', 'llm-key-hint', 'llm-model', 'llm-refresh-models', 'llm-apply', 'llm-clear-config', 'llm-enhance', 'llm-active-model', 'llm-feedback', 'llm-provider-note', 'llm-error'];
   const elements = new Map(ids.map(id => [id, new Element(['llm-provider', 'llm-model'].includes(id) ? 'select' : 'div')]));
+  elements.set('llm-settings-title', new Element('h2'));
+  elements.get('llm-settings')!.autofocusTarget = elements.get('llm-settings-title')!;
   const document = { activeElement: null as Element | null, body: new Element('body'), getElementById: (id: string) => elements.get(id), createElement: (tag: string) => new Element(tag) };
   for (const element of elements.values()) element.onFocus = () => { document.activeElement = element; };
   const window = new EventTarget(); let openings = 0;
@@ -105,13 +108,16 @@ test('an invalid startup environment keeps recovery available and shows the diag
   assert.throws(() => h.helpers.parseConfig({...config,environment_config_invalid:'invalid'}));
 });
 
-test('model settings open once on demand, focus their close action and restore the trigger without applying', () => {
+test('settings open on the title, preserve field focus and restore the trigger without applying', () => {
   const h = harness(), trigger = h.element('llm-open-settings'), dialog = h.element('llm-settings');
   assert.equal(dialog.open, false); assert.equal(h.element('llm-active-model').textContent, '未配置');
-  trigger.focus(); trigger.fire('click'); h.controller.showSettings();
+  trigger.focus(); trigger.fire('click');
+  assert.equal(h.document.activeElement, h.element('llm-settings-title'));
+  h.element('llm-base-url').focus();
+  h.controller.showSettings();
   assert.equal(dialog.open, true); assert.equal(dialog.showCalls, 1); assert.equal(h.openings(), 1);
   assert.equal(trigger.attributes.get('aria-expanded'), 'true');
-  assert.equal(h.document.activeElement, h.element('llm-close-settings'));
+  assert.equal(h.document.activeElement, h.element('llm-base-url'));
   h.element('llm-close-settings').fire('click');
   assert.equal(dialog.open, false); assert.equal(h.document.activeElement, trigger);
   assert.equal(trigger.attributes.get('aria-expanded'), 'false'); assert.equal(h.pending.length, 0);
@@ -149,7 +155,7 @@ test('a queued old close does not steal focus or replace the opener after the mo
   dialog.queuedClose = true;
   first.focus(); h.controller.showSettings(); dialog.close();
   second.focus(); h.controller.showSettings(); dialog.flushCloseEvents();
-  assert.equal(dialog.open, true); assert.equal(h.document.activeElement, h.element('llm-close-settings'));
+  assert.equal(dialog.open, true); assert.equal(h.document.activeElement, h.element('llm-settings-title'));
   dialog.close(); dialog.flushCloseEvents(); assert.equal(h.document.activeElement, second);
 });
 

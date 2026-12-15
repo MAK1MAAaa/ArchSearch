@@ -144,7 +144,6 @@ const ArchSearchWorkspace = (() => {
         const detailBody = document.getElementById("detail-body");
         if (detailBody) detailBody.scrollTop = 0;
       }
-      close.focus({ preventScroll: true });
     }
     function closeDetail(options: CloseOptions = {}): void {
       restoreFocus = options.restoreFocus !== false;

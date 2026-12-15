@@ -2042,10 +2042,11 @@
     ArchSearchWorkspace.closeDetail({ restoreFocus: returnFocus });
   }
 
-  function openCurrentDetail(): void {
+  function openCurrentDetail(event?: Event): void {
     const site = currentSelectedSite();
     if (!site) return;
-    const opener = document.activeElement instanceof HTMLElement ? document.activeElement : ui.openSelectedDetail;
+    // WebKit can leave focus on the page body when a button is clicked.
+    const opener = event?.currentTarget instanceof HTMLElement ? event.currentTarget : ui.openSelectedDetail;
     renderDetail(site, selectedResult()?.matched_fields ?? []);
     registeredAreas?.select(site.id, displayTitle(site));
     ArchSearchWorkspace.openDetail(opener);

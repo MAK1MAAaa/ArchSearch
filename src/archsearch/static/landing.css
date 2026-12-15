@@ -452,6 +452,7 @@ h1 span { color: var(--accent); }
 }
 
 .lightbox:popover-open { display: block; }
+.lightbox:focus { outline: none; }
 .lightbox::backdrop { background: #101d19db; }
 .zoom-scroll {
   overflow: auto;
