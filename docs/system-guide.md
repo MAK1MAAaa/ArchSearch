@@ -814,7 +814,7 @@ uv run --no-sync python -m archsearch.spatial_data --rebuild --download
 
 检索成功后，可点击“复制研究链接”或“导出本次结果”。即使结果为空也可以保存。修改输入、取消或请求失败时，仍以最近一次成功的检索为准。
 
-研究链接保存查询条件、选中遗址、阶段和地图视图。重新打开时会重新执行语义检索，已保存的背景年份优先于默认阶段年份。链接不包含排名快照或模型。需要用 BM25 复查原名时，可向 `POST /api/search` 提交 `mode` 为 `bm25` 的请求。
+研究链接保存查询条件、选中遗址、阶段和地图视图。普通检索链接恢复语义检索，已保存的背景年份优先于默认阶段年份。带 `method` 的实验链接只恢复条件，由接收者主动运行。链接不包含排名快照、模型配置或云端授权。可在实验模式选择 BM25 复查原名。
 
 复制失败时显示并选中链接，可用Ctrl+C或Command+C手动复制。从`127.0.0.1`页面复制的地址仅指向访问者自己的设备；在Mac与Windows之间复查时，应从可访问的Tailscale Serve地址打开页面再复制链接。
 
@@ -841,7 +841,7 @@ API允许公元前3400年至公元2024年，负数表示公元前，不提供0�
 
 本地 [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) 1:110m陆地轮廓随应用分发，`static/data/land-source.json`记录固定提交、SHA256和公有领域许可。它是现代自然地理参照，未重建古海岸，也不提供现代国界。Cliopatria遵循CC BY 4.0，保留 James S. Bennett、Cliopatria贡献者和Seshat署名、来源及加工说明。疆域是来源中的历史重建，空间和时间精度不一，不等于逐年精确实测国界。
 
-界面、Leaflet、Natural Earth 轮廓和已准备的历史疆域均在本地。断网时现代图显示陆地轮廓，历史图与点位联动继续工作。联网时现代图可通过授权的浏览器端 Key 使用天地图。语义模型未准备时，页面提供准备指引，待准备完成后可在右上角“设置”中刷新状态解锁语义检索（后端接口仍保留 BM25 基线）。
+界面、Leaflet、Natural Earth 轮廓和已准备的历史疆域均在本地。断网时现代图显示陆地轮廓，历史图与点位联动继续工作。联网时现代图可通过授权的浏览器端 Key 使用天地图。语义模型未准备时，页面提供准备指引，待准备完成后可在右上角“设置”中刷新状态解锁语义检索。实验模式的 BM25 可单独运行。
 
 <a id="sources"></a>
 
@@ -1296,7 +1296,7 @@ CI在Windows与Ubuntu执行Python锁定安装、Ruff、mypy、pytest，以及pnp
 
 ### 检索与 API
 
-两种检索共享`build_document()`构造的原文，包含名称、别名、类型、描述及补充记录。地图年份不筛选检索候选；可选LLM仅改写查询并融合排名，不作历史政治归属推断。BM25使用正Robertson IDF、k1=1.5、b=0.75；无词项匹配就返回空结果。英文词语、地名和已有中文别名适合关键词基线，中文零命中不意味着资料不存在相关地点。
+两种检索共享`build_document()`构造的原文，包含名称、别名、类型、描述及补充记录。地图年份不筛选检索候选；普通检索的可选增强会改写查询并融合排名，不作历史政治归属推断。BM25使用正Robertson IDF、k1=1.5、b=0.75；无词项匹配就返回空结果。英文词语、地名和已有中文别名适合关键词基线，中文零命中不意味着资料不存在相关地点。
 
 语义检索使用 [multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small)，固定revision `fd1525a9fd15316a2d503bf26ab031a61d056e98`。文档添加`passage: `、查询添加`query: `，L2归一化后以NumPy精确点积排序。两种方法共享多语种来源文本，包括可用的官方中文描述。超过512 token的文档会被截断，BM25仍使用完整词项；完整原文保留。相似度是排序分数，不是相关概率，候选仍需人工核验。
 
@@ -1313,6 +1313,7 @@ CI在Windows与Ubuntu执行Python锁定安装、Ruff、mypy、pytest，以及pnp
 | `GET /api/catalogue` | 全库定位目录，含原 `repr_point`、定位状态、完整 `source_points` 及同序来源标签，可选 `country`／`region`／`type` 交集 |
 | `GET /api/sites` | 无查询分页目录，`offset` 及 `limit`（1—100），支持国家／分区／省区／类型、可选断代状态和 `bbox` 取交集，返回实际匹配方式与定位版本 |
 | `POST /api/search` | 查询、模式（`semantic`/`bm25`）、筛选与可选 LLM 查询增强及 RRF 排名 |
+| `POST /api/experiments` | [运行指定的 V1–V5 方法](retrieval-experiments.md)，返回候选、耗时和适用的研究记录 |
 | `GET /api/llm/config`、`POST /api/llm/config` | 读取／应用当前服务内存中的模型配置，不回传密钥 |
 | `POST /api/llm/models` | 根据草稿地址和密钥获取模型列表，支持 OpenAI 兼容 API 与原生 Ollama |
 | `GET /api/sites/{id}` | 原文、别名、代表点、分期证据、多来源、核验状态、历史阶段和默认阶段 |
@@ -1363,13 +1364,15 @@ uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-globa
 2. 填assessor；为四组Top10并集的全部候选填写relevance（0不相关、1部分相关、2高度相关）与原文依据evidence。
 3. 核实全部20个问题后，将confirmed设为true，保留原有语料与查询契约hash。
 
-完成确认后，用以下命令重新检索并导出带标注的评测报告。重新运行的实际耗时可能与页面原始批次不同。
+完成确认后，复用原始报告和同名候选池离线计分。指定新输出文件，保留原始排名和当时的耗时。此步骤不会发起模型请求。
 
 ```powershell
-uv run --no-sync archsearch evaluate --qrels .archsearch/reports/qrels.reviewed.json --output .archsearch/reports/baseline.reviewed.json
+uv run --no-sync archsearch evaluate --from-report .archsearch/reports/evaluation.json --qrels .archsearch/reports/qrels.reviewed.json --output .archsearch/reports/baseline.reviewed.json
 ```
 
 未提供、未确认、未完成标注或检索失败时，`metrics` 和 `comparison` 都保持 `null`。过期语料/查询、未知或重复 ID、缺失依据及未知字段会被拒绝。模板升级会生成新签名文件，不覆盖已有人工标注。
+
+增量实验通过 `--include` 添加中英文对照组。以 `serve --judging-report rerank.json` 选择已生成的批次，保留原标注并补充新增资料。详见[五阶段实验指南](retrieval-experiments.md)。
 
 `comparison` 按方法和语言提供有效问题数、Recall@5、nDCG@10、预热后的 P95 毫秒数和每次检索的外部 API 费（美元）。BM25 和本地 E5 都没有外部推理费用，设备、电费和人工成本另计。`runtime` 记录系统、CPU 架构、Python 和关键依赖版本，以及可获取的 Git 提交号。请同时保留原始报告中的语料、查询签名和模型版本。
 

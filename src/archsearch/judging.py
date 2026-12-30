@@ -1,14 +1,13 @@
-"""Blind review of the default evaluation pool, using the CLI's qrels contract."""
+"""Blind review of the server-selected evaluation pool, using the CLI's qrels contract."""
 
 from __future__ import annotations
 
 import hashlib
 import json
-import math
+import re
 from collections.abc import Callable
-from dataclasses import asdict
 from functools import cache
-from pathlib import Path
+from pathlib import Path, PureWindowsPath
 from typing import Any
 
 from fastapi import APIRouter, Depends, HTTPException, Request
@@ -17,17 +16,17 @@ from pydantic import BaseModel, ConfigDict, Field
 
 from archsearch.domain import Site
 from archsearch.evaluation import (
-    RUNS,
-    QueryPair,
-    Rankings,
-    build_pool,
     comparison_rows,
     corpus_contract_hash,
     load_queries,
     query_contract_hash,
     score_rankings,
+    source_fields,
     validate_qrels,
     write_json,
+)
+from archsearch.evaluation import (
+    verified_pool as _verified_pool,
 )
 
 
@@ -44,80 +43,22 @@ class Judgment(ReviewRequest):
     evidence: str
 
 
-def _source(site: Site) -> dict[str, str]:
-    return {
-        "site_id": site.id, "title": site.title, "description": site.description,
-        "details": site.details, "source_uri": site.source_uri,
-    }
-
-
-def _verified_pool(
-    report: dict[str, Any], raw: dict[str, Any], pairs: list[QueryPair],
-    sites: dict[str, Site], contract: dict[str, str],
-) -> tuple[dict[str, set[str]], Rankings]:
-    """Reconcile the two independently replaced files before accepting any judgments."""
-    for data in (report, raw):
-        if any(data[key] != digest for key, digest in contract.items()):
-            raise ValueError("评价文件与当前语料或查询不匹配。")
-    if report["queries"] != [asdict(pair) for pair in pairs]:
-        raise ValueError("评价查询已经变化。")
-    runs = report["runs"]
-    required = {f"{mode}_{language}" for mode, language in RUNS}
-    if report["runs_complete"] is not True or set(runs) != required:
-        raise HTTPException(409, "检索尚未完整运行，请先准备本地索引并重新评测。")
-    rankings: dict[str, dict[str, list[str]]] = {}
-    for name, run in runs.items():
-        language = run["language"]
-        if language not in ("zh", "en") or name != f"{run['mode']}_{language}":
-            raise ValueError("检索条件不匹配。")
-        rankings[name] = {}
-        timings = []
-        for pair, row in zip(pairs, run["queries"], strict=True):
-            expected = pair.query_zh if language == "zh" else pair.query_en
-            if row["error"] is not None or row["query_id"] != pair.id or row["query"] != expected:
-                raise ValueError("检索未完整运行。")
-            ids = [hit["site_id"] for hit in row["results"]]
-            ranks = [hit["rank"] for hit in row["results"]]
-            total = row["total_candidates"]
-            if (type(total) is not int or len(ids) != min(10, total) or len(set(ids)) != len(ids)
-                    or ranks != list(range(1, len(ids) + 1))):
-                raise ValueError("候选排名重复或超出范围。")
-            elapsed = row["elapsed_ms"]
-            if type(elapsed) not in (float, int) or not math.isfinite(elapsed) or elapsed < 0:
-                raise ValueError("检索耗时无效。")
-            timings.append(elapsed)
-            rankings[name][pair.id] = ids
-        if run["p95_elapsed_ms"] != sorted(timings)[math.ceil(len(timings) * 0.95) - 1]:
-            raise ValueError("检索报告耗时不匹配。")
-
-    pool = build_pool(rankings, [pair.id for pair in pairs])
-    if raw["pair_count"] != sum(map(len, pool.values())):
-        raise ValueError("候选数量不匹配。")
-    for pair, group in zip(pairs, raw["queries"], strict=True):
-        if (group["query_id"], group["query_zh"], group["query_en"]) != (
-            pair.id, pair.query_zh, pair.query_en,
-        ):
-            raise ValueError("标注池查询不匹配。")
-        candidates = group["candidates"]
-        expected_ids = pool[pair.id]
-        if (not expected_ids or len(candidates) != len(expected_ids)
-                or {item["site_id"] for item in candidates} != expected_ids):
-            raise ValueError("候选池与检索报告不一致。")
-        for item in candidates:
-            site = sites[item["site_id"]]
-            if any(item[key] != value for key, value in _source(site).items()):
-                raise ValueError("候选资料与原文不符。")
-            origins = {name for name, by_query in rankings.items() if site.id in by_query[pair.id]}
-            if set(item["runs"]) != origins:
-                raise ValueError("候选来源与检索报告不一致。")
-    return pool, rankings
+def validate_report_name(name: str) -> None:
+    if (not re.fullmatch(r"[\w-][\w.-]*\.json", name) or ".." in name
+            or PureWindowsPath(name).is_reserved() or name.lower() == "qrels.reviewed.json"
+            or name.lower().endswith(".pool.json")):
+        raise ValueError("--judging-report 仅接受 reports 下的报告文件名，例如 rerank.json。")
 
 
 def judging_router(
     home: Path, corpus: list[Site], require_origin: Callable[[Request], None],
+    *, report_name: str = "evaluation.json",
 ) -> APIRouter:
+    validate_report_name(report_name)
     router = APIRouter(prefix="/api/judging", dependencies=[Depends(require_origin)])
     folder = home / "reports"
+    report_path = folder / report_name
+    pool_path = folder / f"{report_path.stem}.pool.json"
     reviewed = folder / "qrels.reviewed.json"
     sites = {site.id: site for site in corpus}
 
@@ -127,8 +68,8 @@ def judging_router(
         return corpus_contract_hash(corpus)
 
     def review(change: ReviewRequest | None) -> dict[str, Any]:
-        report = json.loads((folder / "evaluation.json").read_bytes())
-        raw = json.loads((folder / "evaluation.pool.json").read_bytes())
+        report = json.loads(report_path.read_bytes())
+        raw = json.loads(pool_path.read_bytes())
         pairs = load_queries()
         contract = {
             "corpus_sha256": corpus_hash(), "query_contract_sha256": query_contract_hash(pairs),
@@ -188,7 +129,7 @@ def judging_router(
                     saved = records.get((pair.id, site_id), {})
                     site = sites[site_id]
                     candidates.append({
-                        **_source(site),
+                        **source_fields(site),
                         "excerpts": [
                             {"title": ref.title, "excerpt": ref.excerpt, "uri": ref.uri}
                             for ref in site.source_refs if ref.excerpt.strip()
@@ -229,12 +170,20 @@ def judging_router(
 
     def transact(change: ReviewRequest | None = None) -> dict[str, Any]:
         try:
+            # Reports may be generated or replaced while the application is running.
+            if folder.resolve() != home.resolve() / "reports" or any(
+                path.is_symlink() or (path.exists() and not path.is_file())
+                for path in (report_path, pool_path, reviewed)
+            ):
+                raise HTTPException(409, "报告、候选池和标注必须是 reports 目录中的普通文件。")
             if not folder.is_dir():
                 raise FileNotFoundError
             with FileLock(folder / ".judging.lock", timeout=5):
                 return review(change)
         except FileNotFoundError:
-            raise HTTPException(404, "请先运行 uv run --no-sync archsearch evaluate。") from None
+            raise HTTPException(
+                404, f"缺少 {report_name} 或 {pool_path.name}，请先运行 archsearch evaluate 生成。",
+            ) from None
         except Timeout:
             raise HTTPException(409, "标注文件正忙，请稍后重试。") from None
         except (ValueError, TypeError, KeyError, AttributeError, OverflowError):

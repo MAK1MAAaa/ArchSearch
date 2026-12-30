@@ -43,6 +43,8 @@ from archsearch.coverage import (
 )
 from archsearch.domain import ChronologyStatus, Site
 from archsearch.env_config import EnvModernMapConfig, ModernMapApproval
+from archsearch.experiment_api import experiment_router
+from archsearch.experiments import Experiments
 from archsearch.history import HistoryStore, HistoryUnavailable, validate_year
 from archsearch.hong_kong_areas import load_hong_kong_area_group
 from archsearch.index import IndexUnavailable, SemanticIndex
@@ -74,7 +76,7 @@ from archsearch.subdivisions import (
 
 WORKBENCH_PATH = "/explore"
 _WORKBENCH_SHARE_PARAMETERS = frozenset({
-    "q", "mode", "type", "limit", "country", "region", "subdivision", "enhance",
+    "q", "mode", "method", "type", "limit", "country", "region", "subdivision", "enhance",
     "year", "basemap", "boundaries", "site", "phase",
     "maps", "modern_base", "sync_centers", "modern_view", "history_view",
     "browse_country", "browse_region", "browse_subdivision", "browse_chronology",
@@ -242,6 +244,7 @@ def create_app(
     subdivisions: SubdivisionIndex | None = None,
     llm: LlmManager | None = None,
     modern_map: EnvModernMapConfig | None = None,
+    *, judging_report: str = "evaluation.json",
 ) -> FastAPI:
     corpus = load_corpus() if sites is None else sites
     index = semantic if semantic is not None else SemanticIndex(corpus, home)
@@ -267,11 +270,20 @@ def create_app(
     app.state.registered_areas = area_index
     app.state.subdivisions = subdivision_index
     app.state.llm = llm_manager
-    app.include_router(judging_router(home, corpus, _require_same_origin))
+    app.include_router(judging_router(
+        home, corpus, _require_same_origin, report_name=judging_report,
+    ))
+    app.include_router(experiment_router(
+        Experiments(engine, home), catalogue_index, llm_manager, _require_same_origin,
+    ))
     app.add_middleware(GZipMiddleware, minimum_size=1000, compresslevel=5)
 
     @app.exception_handler(RequestValidationError)
     async def safe_validation_error(request: Request, error: RequestValidationError) -> Response:
+        if request.url.path == "/api/experiments":
+            return JSONResponse(status_code=422, content={
+                "detail": "请检查实验方法、检索条件和模型配置版本。",
+            })
         if request.url.path.startswith("/api/llm/"):
             return JSONResponse(status_code=422, content={
                 "detail": "模型配置格式无效，请检查服务、地址、密钥、模型和配置版本。",

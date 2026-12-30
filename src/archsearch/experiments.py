@@ -1,0 +1,122 @@
+"""Run the same explicitly selected retrieval method from the workbench and the CLI."""
+
+from __future__ import annotations
+
+import math
+from collections.abc import Callable
+from dataclasses import asdict, dataclass
+from pathlib import Path
+from time import perf_counter
+from typing import Any, Literal, get_args
+
+from archsearch.agentic import run_agentic
+from archsearch.llm import (
+    ConfigInvalid,
+    LlmManager,
+    LlmSnapshot,
+    ResearchBudget,
+    is_local_model,
+)
+from archsearch.reranking import Reranker
+from archsearch.search import SearchEngine, SearchHit, SearchRequest
+
+Method = Literal["bm25", "semantic", "hybrid", "rerank", "decompose", "adaptive", "agentic"]
+METHODS: tuple[Method, ...] = get_args(Method)
+DIALOG_METHODS = frozenset({"decompose", "adaptive", "agentic"})
+
+
+@dataclass(frozen=True)
+class TokenPrices:
+    """Prices for the selected endpoint and model, USD per million tokens."""
+
+    input_usd: float
+    output_usd: float
+
+    def __post_init__(self) -> None:
+        if not all(math.isfinite(v) and v >= 0 for v in (self.input_usd, self.output_usd)):
+            raise ValueError("输入和输出单价必须是有限的非负数。")
+
+    def charge(self, inputs: int | None, outputs: int | None) -> float | None:
+        if inputs is None or outputs is None:
+            return None
+        return (self.input_usd * inputs + self.output_usd * outputs) / 1_000_000
+
+
+@dataclass(frozen=True)
+class Dialogue:
+    manager: LlmManager
+    snapshot: LlmSnapshot
+    allow_remote: bool = False
+    prices: TokenPrices | None = None
+
+    def __post_init__(self) -> None:
+        if not is_local_model(self.snapshot) and not self.allow_remote:
+            raise ConfigInvalid("请明确允许向当前模型服务发送问题及必要的原文摘录。")
+
+    def cost(self, inputs: int | None, outputs: int | None) -> float | None:
+        if is_local_model(self.snapshot):
+            return 0.0
+        return self.prices.charge(inputs, outputs) if self.prices else None
+
+
+@dataclass
+class Trial:
+    hits: list[SearchHit]
+    total: int
+    trace: dict[str, Any]
+
+
+class Experiments:
+    def __init__(self, engine: SearchEngine, home: Path) -> None:
+        self.engine = engine
+        self.reranker = Reranker(home)
+
+    def run(
+        self, request: SearchRequest, method: Method, *, dialogue: Dialogue | None = None,
+        cancelled: Callable[[], bool] | None = None,
+    ) -> Trial:
+        if request.enhance or request.mode != ("bm25" if method == "bm25" else "semantic"):
+            raise ValueError("实验方法与基础检索条件不匹配。")
+        started = perf_counter()
+        trace: dict[str, Any] = {
+            "method": method, "api_cost_usd": 0.0, "retrieval_cost_usd": 0.0,
+            "attempts": 0, "error": None,
+        }
+        if method == "bm25" or method == "semantic":
+            hits, total = self.engine.search(request)
+        elif method == "hybrid" or method == "rerank":
+            model = self.reranker if method == "rerank" else None
+            hits, total = self.engine.hybrid(request, reranker=model)
+            if model:
+                trace["reranker_id"] = model.model_id
+        else:
+            if dialogue is None:
+                raise ConfigInvalid("此实验需要配置对话模型。")
+            budget = ResearchBudget(cancelled=cancelled)
+            result = run_agentic(
+                self.engine, request, method=method, llm=dialogue.manager,
+                snapshot=dialogue.snapshot, budget=budget, allow_remote=dialogue.allow_remote,
+            )
+            hits, total = result.results, result.total_candidates
+            trace.update(result.model_dump(mode="json", exclude={"results", "total_candidates"}))
+            trace.update({
+                "model": dialogue.snapshot.model,
+                "provider": dialogue.snapshot.provider,
+                "local": is_local_model(dialogue.snapshot),
+                "attempts": budget.attempts,
+                "calls": [
+                    {**asdict(call), "api_cost_usd": dialogue.cost(
+                        call.input_tokens, call.output_tokens,
+                    )}
+                    for call in budget.calls
+                ],
+                "input_tokens": budget.input_tokens,
+                "output_tokens": budget.output_tokens,
+                "api_cost_usd": dialogue.cost(budget.input_tokens, budget.output_tokens),
+                "retrieval_cost_usd": dialogue.cost(
+                    result.retrieval_input_tokens, result.retrieval_output_tokens,
+                ),
+            })
+        trace["elapsed_ms"] = (perf_counter() - started) * 1000
+        trace.setdefault("retrieval_ms", trace["elapsed_ms"])
+        return Trial(hits, total, trace)
