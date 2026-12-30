@@ -23,9 +23,19 @@ CI不得下载模型或全量数据；真实模型与浏览器交互在本地另
 
 ## Git交付
 
+- 禁止裸 `--force` 及向 `main` 强推。
+- 模型、全量归档、索引、评测输出、凭据和虚拟环境不进入Git。凭据仅在内存中使用，输出不得包含令牌。
+
+### 实验分支（优先于常规交付流程）
+
+- 本实验版本的所有改动（包括代码、测试和文档）只在 `experiment/retrieval-benchmark` 开发和提交。开始工作和推送前核对当前分支，分支不符时不得在其他分支继续实验开发或推送。
+- 每批改动按协作约定同步 README，运行适当检查并完成独立审查。提交后仅用 `git push origin HEAD:refs/heads/experiment/retrieval-benchmark` 推送到同名远端分支，核对成功后结束本批次交付。
+- 除非用户明确要求，禁止更新本地或远端的 `feature/dev` 和 `main`，禁止创建或更新合入这两个分支的 PR、启用自动合并或执行合并后的分支对齐。
+
+### 常规交付（不适用于上述实验）
+
 - 初始化完成后，功能变更在`feature/dev`开发，`main`只通过PR更新。
 - 每个完整且可验证的变更批次同步README、运行适当检查、独立审查、commit和push，创建或更新`feature/dev → main` PR，并启用仓库的自动squash合并。
 - `main`要求`quality-gate`及一个批准，管理员同样适用。审批由默认分支上的Actions机器人核对最新CI与当前head，不以作者身份自行批准，不跳过保护。
 - 每次合并后确认PR已合并、远端开发head未变化、本地没有额外提交；备份旧head并保存工作区，再将开发分支对齐main。
-- 开发分支的远端同步仅可使用指定旧SHA的`--force-with-lease=refs/heads/feature/dev:<已合并head>`；租约失败停止，不覆盖他人新提交。禁止裸`--force`及main强推。
-- 模型、全量归档、索引、评测输出、凭据和虚拟环境不进入Git。凭据仅在内存中使用，输出不得包含令牌。
+- 开发分支的远端同步仅可使用指定旧SHA的`--force-with-lease=refs/heads/feature/dev:<已合并head>`；租约失败停止，不覆盖他人新提交。
