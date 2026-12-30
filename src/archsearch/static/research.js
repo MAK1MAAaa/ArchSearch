@@ -763,4 +763,45 @@ const ArchSearchResearch = (() => {
     }
     return { parseLink, parseView, parseBrowse, parseComparison, buildLink, createExport, createSiteExport, selectSearchExportEvidence, descriptionLabel, searchPhrases, createExampleIntent, validYear, automaticPhaseYear, normalizeBBox, parseBBox, normalizeSubdivision, validateSubdivisionResponse, validateEnhancement, parseMinasSource, minasSourceFields, parseMerimeeSource, merimeeSourceFields };
 })();
+// The review client never receives ranking positions, scores or retrieval methods.
+var ArchSearchJudging;
+(function (ArchSearchJudging) {
+    function marked(item) {
+        return item.relevance !== null && !!item.evidence.trim();
+    }
+    ArchSearchJudging.marked = marked;
+    function entries(queries) {
+        return queries.flatMap((query, group) => query.candidates.map((candidate, index) => ({
+            query, group, candidate, index,
+        })));
+    }
+    ArchSearchJudging.entries = entries;
+    // Wrap around so that skipping an item never makes it disappear from the queue.
+    function nextPending(rows, after = -1) {
+        for (let step = 1; step <= rows.length; step++) {
+            const index = (after + step) % rows.length;
+            if (!marked(rows[index].candidate))
+                return index;
+        }
+        return -1;
+    }
+    ArchSearchJudging.nextPending = nextPending;
+    function changed(pool, item, draft) {
+        // HTML inputs remove newlines and textareas use LF, even for hand-edited Windows JSON.
+        return draft.assessor !== pool.assessor.replace(/[\r\n]/g, "").trim()
+            || draft.relevance !== item.relevance
+            || draft.evidence !== item.evidence.replace(/\r\n?/g, "\n");
+    }
+    ArchSearchJudging.changed = changed;
+    function sourceURL(raw) {
+        try {
+            const url = new URL(raw);
+            if ((url.protocol === "https:" || url.protocol === "http:") && !url.username && !url.password)
+                return url.href;
+        }
+        catch { /* Keep the text when a source cannot be opened as a web page. */ }
+        return null;
+    }
+    ArchSearchJudging.sourceURL = sourceURL;
+})(ArchSearchJudging || (ArchSearchJudging = {}));
 //# sourceMappingURL=research.js.map

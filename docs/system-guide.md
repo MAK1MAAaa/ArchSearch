@@ -1344,18 +1344,34 @@ uv run --no-sync archsearch evaluate --queries src/archsearch/data/queries-globa
 
 默认生成`.archsearch/reports/evaluation.json`、`evaluation.pool.json`及带签名的空白标注模板。`--output`接受JSON文件路径。报告独立记录固定预热查询的冷启动时间，四组均值、中位数和p95仅统计预热后的编码与检索，不包括下载。
 
-人工标注流程：
+#### 工作台盲标
+
+默认评测完整生成后，进入 `/explore` 右上角的[标注台](http://127.0.0.1:8000/judging)。页面读取当前 HOME 下的 `reports/evaluation.json` 和 `reports/evaluation.pool.json`。这一入口使用原始 20 对问题。其他诊断集用不同的 `--output` 路径，避免替换默认报告。模型或索引缺失导致检索不完整时，先准备索引，再重新执行评测。
+
+1. 核对中英文问题表达的意图。每个意图下的同一资料只判一次。标注时隐藏来源算法、分数和排名，可查看资料原文、补充摘录及出处。
+2. 选择 `0` 无关、`1` 部分相关、`2` 高度相关。选中资料原文后可点击“引用选中原文”。每个评分都需要非空依据。输入框之外支持数字键评分，按 `Ctrl+Enter`（macOS 使用 `⌘+Enter`）保存并前往下一条未判资料。
+3. 可切换查询和候选、清除评分或只暂存证据。以页面保存状态为准，重新打开后从首个未完成项继续。同一份标注在多个页面编辑发生冲突时，先保留未保存的文字，再重新载入。
+4. 全部条目都有评分和依据后填写标注人，复核并点击“确认全部标注”。确认后基于原始排名和计时展示对照表。再次修改并保存会撤销确认。标注文件保存在 `HOME/reports/qrels.reviewed.json`。
+
+同一语料和查询版本下重新生成候选池时，已判资料与有依据的草稿可继续复核，新资料需要补标。换语料或查询前请另存原评测目录，旧标注和新契约不匹配时服务会拒绝载入。不要在运行中的评测进程写文件时手工修改报告。
+
+#### JSON 标注与结果导出
+
+也可以直接使用 JSON 模板。已有标注台进度时保留其文件，跳到下方导出步骤。
 
 1. 将报告`artifacts.qrels_template`指向的模板复制为`.archsearch/reports/qrels.reviewed.json`。
 2. 填assessor；为四组Top10并集的全部候选填写relevance（0不相关、1部分相关、2高度相关）与原文依据evidence。
 3. 核实全部20个问题后，将confirmed设为true，保留原有语料与查询契约hash。
-4. 运行：
+
+完成确认后，用以下命令重新检索并导出带标注的评测报告。重新运行的实际耗时可能与页面原始批次不同。
 
 ```powershell
-uv run --no-sync archsearch evaluate --qrels .archsearch/reports/qrels.reviewed.json
+uv run --no-sync archsearch evaluate --qrels .archsearch/reports/qrels.reviewed.json --output .archsearch/reports/baseline.reviewed.json
 ```
 
-未提供、未确认、未完成标注或检索失败时，metrics保持null。过期语料/查询、未知或重复ID、缺失依据及未知字段会被拒绝。模板升级会生成新签名文件，不覆盖已有人工标注。
+未提供、未确认、未完成标注或检索失败时，`metrics` 和 `comparison` 都保持 `null`。过期语料/查询、未知或重复 ID、缺失依据及未知字段会被拒绝。模板升级会生成新签名文件，不覆盖已有人工标注。
+
+`comparison` 按方法和语言提供有效问题数、Recall@5、nDCG@10、预热后的 P95 毫秒数和每次检索的外部 API 费（美元）。BM25 和本地 E5 都没有外部推理费用，设备、电费和人工成本另计。`runtime` 记录系统、CPU 架构、Python 和关键依赖版本，以及可获取的 Git 提交号。请同时保留原始报告中的语料、查询签名和模型版本。
 
 Recall@5以已标注相关地点为分母，nDCG@10采用分级收益；候选池未穷尽全库全部相关地点，因此不能称为全库真实召回率。无已标相关地点的问题不参与指标均值，报告保留计数与覆盖范围。
 

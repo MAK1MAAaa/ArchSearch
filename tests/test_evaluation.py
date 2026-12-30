@@ -7,6 +7,7 @@ from copy import deepcopy
 from pathlib import Path
 from typing import Any
 
+import numpy as np
 import pytest
 
 from archsearch import evaluation
@@ -329,6 +330,7 @@ def test_evaluation_separates_cold_start_and_preserves_old_templates(
         assert qrels_path.read_bytes() == original_qrels
     assert not list(tmp_path.glob(".*.archsearch-*.tmp"))
     assert report["metrics"] is None
+    assert report["comparison"] is None
     assert report["cold_start_ms"] == pytest.approx(6500)
     assert report["warmup_query"] == evaluation.WARMUP_QUERY
     assert calls[0] == ("semantic", evaluation.WARMUP_QUERY)
@@ -355,6 +357,67 @@ def test_evaluation_separates_cold_start_and_preserves_old_templates(
     assert json.loads(new_template.read_text("utf-8"))[
         "query_contract_sha256"
     ] == query_contract_hash(pairs)
+
+
+@pytest.mark.parametrize("state", ["confirmed", "unconfirmed", "no-positive", "missing-index"])
+def test_comparison_uses_only_complete_human_reviewed_runs(
+    tmp_path: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyPatch, state: str,
+) -> None:
+    pairs = [
+        QueryPair("port", "港口", "Eastern harbor", "port"),
+        QueryPair("absent", "剧场", "theater", "theater"),
+    ]
+    monkeypatch.setattr(evaluation, "load_queries", lambda: pairs)
+    monkeypatch.setattr(evaluation, "load_corpus", lambda: sample_sites)
+    if state != "missing-index":
+        monkeypatch.setattr(evaluation.SemanticIndex, "status", lambda self: (True, None))
+        monkeypatch.setattr(
+            evaluation.SemanticIndex, "scores", lambda self, query: np.array([0.9, 0.1, 0.5]),
+        )
+    qrels_path = tmp_path / "reviewed.json"
+    evaluation.write_json(qrels_path, {
+        "confirmed": state != "unconfirmed",
+        "assessor": "fixture",
+        "corpus_sha256": evaluation.corpus_contract_hash(sample_sites),
+        "query_contract_sha256": query_contract_hash(pairs),
+        "judgments": [
+            {
+                "query_id": pair.id,
+                "site_id": site.id,
+                "relevance": 2 if (
+                    state != "no-positive" and pair.id == "port" and site.title == "Eastern harbor"
+                ) else 0,
+                "evidence": site.title,
+            }
+            for pair in pairs for site in sample_sites
+        ],
+    })
+    output = tmp_path / "report.json"
+    report = evaluation.evaluate_corpus(tmp_path, output, qrels_path)
+    assert report == json.loads(output.read_text("utf-8"))
+    assert report["runtime"]["device"] == "cpu"
+    assert report["runtime"]["python"]
+    assert report["runs"]["bm25_zh"]["queries"][0]["results"] == []
+    assert report["runs"]["bm25_en"]["queries"][0]["results"][0]["site_id"] == sample_sites[0].id
+    assert report["runs"]["bm25_en"]["p95_elapsed_ms"] is not None
+    if state in {"unconfirmed", "missing-index"}:
+        assert report["comparison"] is report["metrics"] is None
+        return
+    rows = report["comparison"]
+    assert [(row["method"], row["language"]) for row in rows] == [
+        ("bm25", "zh"), ("bm25", "en"), ("semantic", "zh"), ("semantic", "en"),
+    ]
+    for row in rows:
+        run = report["runs"][f"{row['method']}_{row['language']}"]
+        assert row["p95_elapsed_ms"] == max(item["elapsed_ms"] for item in run["queries"])
+        assert row["api_cost_per_query_usd"] == 0
+        if state == "no-positive":
+            assert row["evaluated_queries"] == 0
+            assert row["recall_at_5"] is row["ndcg_at_10"] is None
+        else:
+            assert row["evaluated_queries"] == 1
+            expected = 0 if (row["method"], row["language"]) == ("bm25", "zh") else 1
+            assert row["recall_at_5"] == row["ndcg_at_10"] == expected
 
 
 def test_json_failure_preserves_existing_files_and_cleans_its_own_temporary(tmp_path: Path) -> None:

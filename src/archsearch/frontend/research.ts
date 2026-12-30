@@ -836,3 +836,75 @@ const ArchSearchResearch = (() => {
 
   return { parseLink, parseView, parseBrowse, parseComparison, buildLink, createExport, createSiteExport, selectSearchExportEvidence, descriptionLabel, searchPhrases, createExampleIntent, validYear, automaticPhaseYear, normalizeBBox, parseBBox, normalizeSubdivision, validateSubdivisionResponse, validateEnhancement, parseMinasSource, minasSourceFields, parseMerimeeSource, merimeeSourceFields };
 })();
+
+// The review client never receives ranking positions, scores or retrieval methods.
+namespace ArchSearchJudging {
+  export type Grade = 0 | 1 | 2 | null;
+  export interface Candidate {
+    site_id: string;
+    title: string;
+    description: string;
+    details: string;
+    source_uri: string;
+    excerpts: { title: string; excerpt: string; uri: string }[];
+    relevance: Grade;
+    evidence: string;
+  }
+  export interface Query {
+    query_id: string;
+    query_zh: string;
+    query_en: string;
+    candidates: Candidate[];
+  }
+  interface Comparison {
+    method: string;
+    language: string;
+    evaluated_queries: number;
+    recall_at_5: number | null;
+    ndcg_at_10: number | null;
+    p95_elapsed_ms: number | null;
+    api_cost_per_query_usd: number | null;
+  }
+  export interface Revision {
+    revision: string;
+    assessor: string;
+    confirmed: boolean;
+    comparison: Comparison[] | null;
+  }
+  export interface Pool extends Revision { queries: Query[] }
+  export interface Draft { relevance: Grade; evidence: string; assessor: string }
+
+  export function marked(item: Pick<Candidate, "relevance" | "evidence">): boolean {
+    return item.relevance !== null && !!item.evidence.trim();
+  }
+
+  export function entries(queries: Query[]) {
+    return queries.flatMap((query, group) => query.candidates.map((candidate, index) => ({
+      query, group, candidate, index,
+    })));
+  }
+
+  // Wrap around so that skipping an item never makes it disappear from the queue.
+  export function nextPending(rows: ReturnType<typeof entries>, after = -1): number {
+    for (let step = 1; step <= rows.length; step++) {
+      const index = (after + step) % rows.length;
+      if (!marked(rows[index].candidate)) return index;
+    }
+    return -1;
+  }
+
+  export function changed(pool: Pool, item: Candidate, draft: Draft): boolean {
+    // HTML inputs remove newlines and textareas use LF, even for hand-edited Windows JSON.
+    return draft.assessor !== pool.assessor.replace(/[\r\n]/g, "").trim()
+      || draft.relevance !== item.relevance
+      || draft.evidence !== item.evidence.replace(/\r\n?/g, "\n");
+  }
+
+  export function sourceURL(raw: string): string | null {
+    try {
+      const url = new URL(raw);
+      if ((url.protocol === "https:" || url.protocol === "http:") && !url.username && !url.password) return url.href;
+    } catch { /* Keep the text when a source cannot be opened as a web page. */ }
+    return null;
+  }
+}
