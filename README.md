@@ -14,7 +14,6 @@
 <p align="center">
   <a href="#快速开始">快速开始</a> ·
   <a href="#检索示例">检索示例</a> ·
-  <a href="#检索实验与标注">检索实验与标注</a> ·
   <a href="#数据与许可">数据来源</a> ·
   <a href="#参与开发">贡献</a> ·
   <a href="docs/system-guide.md">文档</a>
@@ -96,32 +95,6 @@ uv run --no-sync archsearch serve
 | [跨设备访问](docs/system-guide.md#remote) | 在 Windows 主机运行服务，通过 Tailscale Serve 从 Mac 访问。 |
 
 基础检索使用本地 `intfloat/multilingual-e5-small`。开启增强后，查询会发送给所选模型做改写和多语种扩展，候选资料仍从本地检索。页面中应用的配置只保存在当前服务内存中。持久配置见 [`.env.example`](.env.example)，请勿提交真实凭据。
-
-## 检索实验与标注
-
-工作台默认用 E5 做普通检索。选择“实验模式”可在 BM25、E5、Hybrid、Hybrid + 重排、查询拆解、自适应检索和 Agentic RAG 之间切换，每次运行一个方法。“智能研究”直接运行 Agentic RAG，点击回答中的引用编号可展开原文和出处。
-
-Hybrid 使用本地 BM25 与 E5。重排另需本地 Cross-Encoder。查询拆解、自适应检索与智能研究需要在[模型设置](docs/llm-search.md)中应用对话模型。默认只允许本机对话服务。向其他服务发送问题和必要摘录前，工作台会逐次征得确认。
-
-V1 对原始 20 对中英文问题分别运行 BM25 与多语种 E5。准备好本地索引后，在项目根目录生成候选池并启动服务。
-
-```sh
-uv run --no-sync archsearch evaluate
-uv run --no-sync archsearch serve
-```
-
-从工作台右上角进入[标注台](http://127.0.0.1:8000/judging)。对照双语问题和资料原文，用 `0`、`1`、`2` 选择无关、部分相关、高度相关。填写依据后按 `Ctrl+Enter` 或点击“保存并继续”。进度自动保存在本机，重新打开可继续未完成的判断。
-
-人工逐项复核、填写标注人并确认后，页面显示四组基线的 Recall@5、nDCG@10、P95 延迟和外部 API 费用。确认前正式指标保持 `null`。Recall@5 只针对已判相关资料。详见[验收与报告导出](docs/system-guide.md#可复现评测)。
-
-基线确认后可逐步增加检索方法。下例将新排名单独保存，重启服务后只需补判新增资料。已有同名评测输出会被替换，请为需要保留的每批实验选独立文件名。
-
-```sh
-uv run --no-sync archsearch evaluate --include hybrid --output .archsearch/reports/hybrid.json
-uv run --no-sync archsearch serve --judging-report hybrid.json
-```
-
-[五阶段实验指南](docs/retrieval-experiments.md)给出本地重排模型的准备命令、预算和计费规则、冻结排名的离线复算步骤，以及回答的独立人工核验方法。
 
 ## 数据与许可
 

@@ -1,32 +1,7 @@
 (() => {
   "use strict";
 
-  if (document.body.dataset.page === "judging") {
-    void mountJudging();
-    return;
-  }
-
   type SearchMode = "semantic" | "bm25";
-  type Method = keyof typeof ArchSearchResearch.methods;
-
-  interface Experiment {
-    method: Method;
-    attempts: number;
-    model?: string;
-    local?: boolean;
-    error: string | null;
-    api_cost_usd: number | null;
-    retrieval_ms: number;
-    planning_ms?: number;
-    generation_ms?: number;
-    input_tokens?: number | null;
-    output_tokens?: number | null;
-    answer?: string | null;
-    evidence?: { id: string; site_id: string; title: string; source_id: string; uri: string; excerpt: string }[];
-    gaps?: string[];
-    stop_reason?: string;
-    rounds?: { queries: string[]; elapsed_ms: number; verification_ms: number; gaps: string[] }[];
-  }
 
   interface PeriodEvidence {
     resource_type: "Name" | "Location";
@@ -86,7 +61,6 @@
   interface SearchRequest {
     query: string;
     mode: SearchMode;
-    method?: Method;
     type: string | null;
     limit: number;
     country?: string | null;
@@ -98,7 +72,6 @@
 
   interface SearchResponse {
     results: SearchResult[];
-    experiment?: Experiment;
     mode: SearchMode;
     query: string;
     elapsed_ms: number;
@@ -110,7 +83,6 @@
   }
 
   interface SearchContext {
-    method?: Method;
     type: string | null;
     limit: number;
     country?: string | null;
@@ -178,11 +150,6 @@
     return node;
   }
   const ui = {
-    basic: byId("mode-basic", HTMLInputElement),
-    research: byId("mode-research", HTMLInputElement),
-    experiment: byId("mode-experiment", HTMLInputElement),
-    method: document.getElementById("experiment-method") as HTMLSelectElement,
-    researchResult: byId("experiment-result", HTMLElement),
     form: byId("search-form", HTMLFormElement), query: byId("query", HTMLInputElement), searchButton: byId("search-button", HTMLButtonElement),
     buttonLabel: byId("search-button-label", HTMLSpanElement),
     examplesMenu: byId("workspace-examples", HTMLDetailsElement),
@@ -350,29 +317,8 @@
     return value < 0 ? `公元前 ${Math.abs(value)} 年` : `公元 ${value} 年`;
   }
 
-  function selectedMethod(): Method | undefined {
-    if (ui.research.checked) return "agentic";
-    return ui.experiment.checked ? ui.method.value as Method : undefined;
-  }
-
-  function needsDialogue(method?: Method): boolean {
-    return method === "decompose" || method === "adaptive" || method === "agentic";
-  }
-
-  function restoreMethod(request: SearchRequest): void {
-    if (request.method) {
-      ui.experiment.checked = true;
-      ui.method.value = request.method;
-    } else {
-      ui.basic.checked = true;
-      llmView?.setRequested(request.enhance === true);
-    }
-    ui.method.hidden = !ui.experiment.checked;
-  }
-
-  function modeName(data?: SearchResponse): string {
-    if (data?.experiment) return ArchSearchResearch.methods[data.experiment.method];
-    return data?.enhancement?.applied ? "LLM · RRF" : "语义检索";
+  function currentMode(): SearchMode {
+    return "semantic";
   }
 
   function announce(message: string): void {
@@ -403,17 +349,9 @@
   const DEFAULT_SEARCH_LIMIT = 10;
 
   function formRequest(): SearchRequest {
-    const method = selectedMethod();
-    const query = ui.query.value.trim();
-    const original = initialLink.request;
-    const scope = original?.query === query ? {
-      type: original.type, limit: original.limit, country: original.country, region: original.region,
-      subdivision: original.subdivision,
-    } : { type: null, limit: DEFAULT_SEARCH_LIMIT };
     return {
-      query, mode: method === "bm25" ? "bm25" : "semantic", ...scope,
-      ...(method ? { method } : llmView?.requestOptions()),
-      ...(needsDialogue(method) ? { llm_revision: llmView?.getConfig()?.revision } : {}),
+      query: ui.query.value.trim(), mode: currentMode(), type: null,
+      limit: DEFAULT_SEARCH_LIMIT, ...llmView?.requestOptions(),
     };
   }
 
@@ -422,11 +360,11 @@
       && (left.country ?? null) === (right.country ?? null) && (left.region ?? null) === (right.region ?? null)
       && (left.subdivision ?? null) === (right.subdivision ?? null)
       && (left.enhance === true) === (right.enhance === true)
-      && left.method === right.method && left.llm_revision === right.llm_revision;
+      && (!left.enhance || left.llm_revision === right.llm_revision);
   }
 
   function modeAvailable(mode: SearchMode): boolean {
-    return !state.restoringLink && state.corpusReady && (mode === "bm25" || state.semanticReady);
+    return !state.restoringLink && state.corpusReady && mode === "semantic" && state.semanticReady;
   }
 
   function safeLink(value: unknown, label: string, className?: string): HTMLAnchorElement | HTMLSpanElement {
@@ -483,19 +421,17 @@
   }
 
   function updateSearchAvailability(): void {
-    const method = selectedMethod();
-    const available = modeAvailable(method === "bm25" ? "bm25" : "semantic");
-    const enhancementReady = !!method || !llmView?.enabled() || llmView.ready();
+    const available = modeAvailable("semantic");
+    const enhancementReady = !llmView?.enabled() || llmView.ready();
     const samePending = state.searching && state.activeSearch !== null && sameRequest(state.activeSearch, formRequest());
     ui.searchButton.disabled = !available || !enhancementReady || samePending;
-    ui.buttonLabel.textContent = state.searching ? samePending ? "检索中" : "更新检索" : method === "agentic" ? "开始研究" : "开始检索";
+    ui.buttonLabel.textContent = state.searching ? samePending ? "检索中" : "更新检索" : "开始检索";
     ui.cancelSearch.disabled = !state.searching;
     ui.cancelSearch.hidden = !state.searching;
     ui.searchProgress.hidden = !state.searching && !state.searchFeedback;
     if (state.searching) {
-      const status = needsDialogue(state.activeSearch?.method) ? "正在分析问题并核对本地资料。"
-        : state.activeSearch?.enhance ? "正在扩展查询并检索本地资料。" : "正在检索本地资料。";
-      const model = state.activeSearch?.mode === "bm25" ? "" : "首次语义检索可能需要加载本地模型。";
+      const status = state.activeSearch?.enhance ? "正在扩展查询并检索本地资料。" : "正在检索本地资料。";
+      const model = "首次语义检索可能需要加载本地模型。";
       const retained = state.completedSearch ? "上次结果仍可查看。" : "";
       ui.progressLabel.textContent = status + model + retained;
     } else ui.progressLabel.textContent = state.searchFeedback ?? "";
@@ -503,7 +439,7 @@
     ui.retrySearch.disabled = state.failedSearch === null || state.searching || !modeAvailable(state.failedSearch.mode)
       || (state.failedSearch.enhance === true && !llmView?.ready());
     ui.retrySearch.title = state.failedSearch ? `恢复并重试：${state.failedSearch.query}` : "";
-    ui.activeMode.textContent = modeName(state.completedSearch?.response);
+    ui.activeMode.textContent = state.completedSearch?.response.enhancement?.applied ? "LLM · RRF" : "语义检索";
     ui.preparationNote.hidden = !state.statusLoaded || state.semanticReady;
     document.querySelectorAll<HTMLButtonElement>("[data-query-zh]").forEach((button) => {
       const query = button.dataset.queryZh;
@@ -962,72 +898,9 @@
     fitMap();
   }
 
-  function scoreLabel(score: number, data: SearchResponse): string {
+  function scoreLabel(score: number, _mode: SearchMode, fused = false): string {
     if (!Number.isFinite(score)) return "未提供分数";
-    const method = data.experiment?.method;
-    if (method === "rerank") return `重排分数 ${score.toFixed(4)}`;
-    if (data.enhancement?.applied || (method && method !== "semantic" && method !== "bm25")) return `RRF 分数 ${score.toFixed(5)}`;
-    return `${data.mode === "bm25" ? "BM25" : "语义"}分数 ${score.toFixed(3)}`;
-  }
-
-  function renderExperiment(trace?: Experiment): void {
-    const pane = ui.researchResult;
-    pane.replaceChildren();
-    pane.hidden = !trace?.rounds;
-    if (!trace?.rounds) return;
-    const stops: Record<string, string> = {
-      direct: "直接检索", decomposed: "已拆解问题", sufficient: "模型判断证据充分", no_new_evidence: "未找到新证据",
-      no_followup: "没有新的补查方向", round_limit: "已达轮次上限", no_evidence: "证据不足",
-      model_error: "模型不可用", budget_exhausted: "请求额度不足", invalid_response: "模型输出无效",
-      cancelled: "已取消", timeout: "已超时", request_limit: "已达请求上限", index_error: "检索中断",
-    };
-    const sources = new Map<string, HTMLDetailsElement>();
-    for (const item of trace.evidence ?? []) {
-      const record = element("details");
-      const open = element("button", null, "资料档案");
-      open.type = "button";
-      open.addEventListener("click", () => { void selectSite(item.site_id, { opener: open, showDetail: true }); });
-      record.append(element("summary", null, `〔${item.id}〕${item.title}`),
-        element("blockquote", null, item.excerpt), open, safeLink(item.uri, `来源 · ${item.source_id}`));
-      sources.set(item.id, record);
-    }
-    if (trace.answer) {
-      const answer = element("p", "research-answer");
-      for (const part of trace.answer.split(/(〔E\d+〕)/u)) {
-        const source = sources.get(part.slice(1, -1));
-        if (!source || !/^〔E\d+〕$/u.test(part)) { answer.append(document.createTextNode(part)); continue; }
-        const link = element("button", null, part);
-        link.type = "button";
-        link.setAttribute("aria-label", `查看原文 ${part}`);
-        link.addEventListener("click", () => {
-          source.open = true;
-          source.querySelector("summary")?.focus();
-          source.scrollIntoView({ block: "nearest" });
-        });
-        answer.append(link);
-      }
-      pane.append(element("strong", null, "模型回答 · 待核实"), answer);
-    } else if (trace.method === "agentic") {
-      pane.append(element("strong", null, trace.error ? "研究未完成" : "现有证据不足，暂不作答"));
-    }
-    if (trace.error) pane.append(element("p", "research-gap", trace.error));
-    for (const gap of trace.gaps ?? []) pane.append(element("p", "research-gap", `待核实 · ${gap}`));
-    pane.append(...sources.values());
-    const time = (ms = 0) => `${Math.round(ms)} ms`;
-    const log = element("details", "result-queries");
-    log.append(element("summary", null, `${stops[trace.stop_reason ?? ""] ?? "检索已停止"} · ${trace.rounds.length} 轮 · ${trace.attempts} 次请求`),
-      element("p", null, `${trace.local ? "本机" : "远程"} · ${trace.model} · 规划 ${time(trace.planning_ms)}`));
-    trace.rounds.forEach((round, index) => {
-      log.append(element("p", null, `第 ${index + 1} 轮 · 检索 ${time(round.elapsed_ms)} · 核验 ${time(round.verification_ms)}`));
-      const queries = element("ol");
-      for (const query of round.queries) queries.append(element("li", null, query));
-      log.append(queries);
-      if (round.gaps.length) log.append(element("p", null, `待核实 · ${round.gaps.join(" / ")}`));
-    });
-    log.append(element("p", null, `检索合计 ${time(trace.retrieval_ms)} · 生成 ${time(trace.generation_ms)}`),
-      element("p", null, `输入 / 输出 token · ${trace.input_tokens ?? "未知"} / ${trace.output_tokens ?? "未知"}`),
-      element("p", null, `API 费用 · ${trace.api_cost_usd == null ? "未知" : trace.api_cost_usd + " 美元"}`));
-    pane.append(log);
+    return fused ? `RRF 分数 ${score.toFixed(5)}` : `语义分数 ${score.toFixed(3)}`;
   }
 
   function renderResults(data: SearchResponse, context: SearchContext): void {
@@ -1052,8 +925,7 @@
     ui.list.replaceChildren();
     ui.resultCount.textContent = String(state.results.length).padStart(2, "0");
     ArchSearchWorkspace.setSearchResultCount(state.results.length);
-    ui.activeMode.textContent = modeName(data);
-    renderExperiment(data.experiment);
+    ui.activeMode.textContent = data.enhancement?.applied ? "LLM · RRF" : "语义检索";
     ui.enhancementQueries.replaceChildren();
     const enhanced = data.enhancement;
     if (enhanced?.queries.length) {
@@ -1068,9 +940,7 @@
     const totalScope = totalCount ? `${totalCount} 条资料` : "当前语料";
     const queryHighlight = element("strong", "result-query-highlight", `「${data.query}」`);
     if (state.results.length > 0) {
-      const methodPhrase = data.experiment
-        ? `使用 ${modeName(data)}，从 ${totalScope} 中选出 ${state.results.length} 条候选资料。`
-        : enhanced?.applied
+      const methodPhrase = enhanced?.applied
         ? `通过 ${enhanced.model} 扩展检索并以 RRF 融合排序，从 ${totalScope} 中选出 ${state.results.length} 条候选资料。`
         : enhanced
           ? `完成本地语义检索，从 ${totalScope} 中选出 ${state.results.length} 条相近候选（${enhanced.model} 增强未完成，已回退原查询）。`
@@ -1081,9 +951,9 @@
       ui.resultSummary.replaceChildren(document.createTextNode("已围绕 "), queryHighlight, document.createTextNode(` 完成检索，在 ${totalScope} 中未找到匹配候选${fallbackNote}。`));
     }
     const metaEntries: [string, string][] = [
-      ["检索方式", data.experiment || enhanced?.applied ? modeName(data) : "本地语义检索"],
+      ["检索方式", enhanced?.applied ? "LLM · RRF" : "本地语义检索"],
       ["候选范围", totalCount ? `${totalCount} 条` : "本地语料"],
-      [data.experiment?.method === "agentic" ? "问答总耗时" : "检索耗时", elapsed],
+      ["检索耗时", elapsed],
       ["语料版本", data.corpus_version],
     ];
     if (enhanced?.applied) {
@@ -1122,7 +992,7 @@
       description.lang = excerpt.lang ?? (excerpt.label === "原文状态" || excerpt.label.startsWith("中文") ? "zh-CN" : "en");
       if (excerpt.lang === "fr" || excerpt.lang === "pt-BR") titleArea.querySelector("h3")!.lang = excerpt.lang;
       const metadata = element("div", "result-metadata");
-      metadata.append(element("span", "result-coordinate", coordinateLabel(site)), element("span", "result-score", scoreLabel(result.score, data)));
+      metadata.append(element("span", "result-coordinate", coordinateLabel(site)), element("span", "result-score", scoreLabel(result.score, data.mode, data.enhancement?.applied === true)));
       const viewHint = element("span", "result-view-hint");
       viewHint.hidden = true;
       card.append(top, element("p", "result-excerpt-label", excerpt.label), description, metadata, viewHint);
@@ -1263,13 +1133,8 @@
   }
 
   function prepareLinkedSearch(request: SearchRequest): boolean {
-    if (request.method) {
-      restoreMethod(request);
-      state.searchFeedback = "已恢复实验条件，点击开始按钮运行本次实验。";
-      return false;
-    }
     if (request.mode !== "semantic") {
-      showError("请在实验模式中选择 BM25 运行关键词检索。");
+      showError("当前网页仅支持语义检索，已移除关键词基线；请改用语义检索重新查询。");
       return false;
     }
     llmView?.setRequested(request.enhance === true);
@@ -1442,22 +1307,11 @@
       announce(state.searchFeedback);
       return;
     }
-    let remoteTarget: { provider: string; base_url: string; model: string } | undefined;
-    if (request.enhance === true || needsDialogue(request.method)) {
+    if (request.enhance === true) {
       const config = llmView?.getConfig();
       if (!config?.model || request.llm_revision !== config.revision) {
-        showError(config?.model ? "模型配置已经改变，请按当前已应用模型重新发起检索。" : "请先在设置中获取并应用对话模型。");
+        showError(config?.model ? "模型配置已经改变，请按当前已应用模型重新发起检索；没有改写原失败请求。" : "请先获取并应用模型，再开启 LLM 增强；当前请求未改成基础检索。");
         llmView?.showSettings(); setLoading(false); return;
-      }
-      if (needsDialogue(request.method)) {
-        const endpoint = new URL(config.base_url);
-        const local = ["localhost", "[::1]"].includes(endpoint.hostname) || /^127(?:\.\d{1,3}){3}$/u.test(endpoint.hostname);
-        if (!local) {
-          if (!window.confirm(`允许本次向 ${config.base_url} 的 ${config.model} 发送研究问题、检索词和必要的证据摘录吗？最多 5 次模型请求，可能产生费用。`)) {
-            setLoading(false); return;
-          }
-          remoteTarget = { provider: config.provider, base_url: config.base_url, model: config.model };
-        }
       }
     }
     if (!document.body.classList.contains("workbench-idle")) ui.examplesMenu.open = false;
@@ -1472,22 +1326,17 @@
     announce(ui.progressLabel.textContent ?? "");
     let completed = false;
     try {
-      const { method, llm_revision, ...conditions } = request;
-      const data = await api<SearchResponse>(method ? "/api/experiments" : "/api/search", {
+      const data = await api<SearchResponse>("/api/search", {
         method: "POST", signal: controller.signal,
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(method ? { method, search: conditions, llm_revision,
-          allow_remote: !!remoteTarget, remote_target: remoteTarget } : request),
+        body: JSON.stringify(request),
       });
       if (sequence !== state.searchSequence) return;
-      if (data.query !== request.query || data.mode !== request.mode || data.experiment?.method !== method)
-        throw new Error("检索响应与本次查询或方式不一致，保留原成功结果。");
-      ArchSearchResearch.validateSubdivisionResponse(request, data);
+      if (data.query !== request.query || data.mode !== request.mode) throw new Error("检索响应与本次查询或方式不一致，保留原成功结果。");
       const enhancement = ArchSearchResearch.validateEnhancement(request, data.enhancement);
       if (enhancement) data.enhancement = enhancement;
       revealWorkspace(restoring);
       renderResults(data, { type: request.type, limit: request.limit, country: request.country, region: request.region,
-        ...(method ? { method } : {}),
         ...(request.subdivision ? { subdivision: request.subdivision } : {}),
         ...(request.enhance ? { enhance: true, llm_revision: request.llm_revision } : {}) });
       completed = true;
@@ -1512,9 +1361,9 @@
 
   function retryFailedSearch(): void {
     const request = state.failedSearch;
-    if (!request || state.searching) return;
+    if (!request || state.searching || request.mode !== "semantic") return;
     ui.query.value = request.query;
-    restoreMethod(request);
+    llmView?.setRequested(request.enhance === true);
     void runSearch(request);
   }
 
@@ -2217,13 +2066,6 @@
   }
 
   const exampleIntent = ArchSearchResearch.createExampleIntent();
-  for (const control of [ui.basic, ui.research, ui.experiment, ui.method]) {
-    control.addEventListener("change", () => {
-      ui.method.hidden = !ui.experiment.checked;
-      state.searchFeedback = null;
-      cancelLinkRestore();
-    });
-  }
   ui.form.addEventListener("submit", search);
   ui.form.addEventListener("input", (event) => {
     exampleIntent.invalidate();
@@ -2264,7 +2106,6 @@
   if (pendingLink) {
     state.restoringLink = true;
     ui.query.value = pendingLink.query;
-    if (pendingLink.method) restoreMethod(pendingLink);
   }
   llmView = ArchSearchLlm.create({ onChange: () => { updateSearchAvailability(); } });
   llmView.setRequested(pendingLink?.enhance === true);
@@ -2273,353 +2114,3 @@
   updateSearchAvailability();
   refreshRuntime().then(finishLinkRestore).finally(() => { mapComparison?.restoreInitialViews(); initialStatePending = false; saveViewLink(); });
 })();
-
-async function mountJudging(): Promise<void> {
-  const J = ArchSearchJudging;
-  const el = <T extends HTMLElement = HTMLElement>(id: string): T => document.getElementById(id) as T;
-  const button = (id: string) => el<HTMLButtonElement>(id);
-  const message = (error: unknown) => error instanceof Error ? error.message : "读取本地标注失败。";
-  const reload = () => location.reload();
-
-  async function request<T>(method: string, body?: object): Promise<T> {
-    const response = await fetch(method === "POST" ? "/api/judging/confirm" : "/api/judging", {
-      method, headers: body ? { "Content-Type": "application/json" } : {},
-      body: body ? JSON.stringify(body) : undefined,
-    });
-    const data = await response.json();
-    if (!response.ok) {
-      if (response.status === 409) button("refresh").hidden = false;
-      throw new Error(typeof data.detail === "string" ? data.detail : "标注请求失败，请检查输入。");
-    }
-    return data;
-  }
-
-  let pool: ArchSearchJudging.Pool;
-  try {
-    pool = await request("GET");
-  } catch (error) {
-    el("load-message").textContent = message(error);
-    button("reload-pool").hidden = false;
-    button("reload-pool").onclick = reload;
-    return;
-  }
-
-  const rows = J.entries(pool.queries);
-  const nav = el("query-list");
-  const selectQuery = el<HTMLSelectElement>("query-select");
-  const selectItem = el<HTMLSelectElement>("candidate-select");
-  const form = el<HTMLFormElement>("mark-form");
-  const fields = el<HTMLFieldSetElement>("mark-fields");
-  const grades = Array.from(form.querySelectorAll<HTMLInputElement>('input[name="grade"]'));
-  const evidence = el<HTMLTextAreaElement>("evidence");
-  const assessor = el<HTMLInputElement>("assessor");
-  const progress = el<HTMLProgressElement>("progress");
-  const finalize = button("finalize");
-  const dialog = el<HTMLDialogElement>("review-dialog");
-  const output = el<HTMLOutputElement>("save-state");
-  const article = document.querySelector("article")!;
-  const number = (n: number) => String(n).padStart(2, "0");
-  const first = (group: number) => rows.findIndex(row => row.group === group);
-  let current = Math.max(0, J.nextPending(rows));
-  let saveTimer = 0;
-  let saving: Promise<boolean> | null = null;
-  let navigating = false;
-  let quoted = "";
-
-  function status(text: string, error = false): void {
-    output.value = text;
-    output.toggleAttribute("data-error", error);
-  }
-
-  function draft(): ArchSearchJudging.Draft {
-    const grade = grades.find(input => input.checked);
-    return {
-      assessor: assessor.value.trim(), evidence: evidence.value,
-      relevance: grade ? Number(grade.value) as ArchSearchJudging.Grade : null,
-    };
-  }
-
-  function dirty(): boolean {
-    return !fields.disabled && J.changed(pool, rows[current].candidate, draft());
-  }
-
-  function renderTotals(): void {
-    let count = 0;
-    pool.queries.forEach((query, i) => {
-      const done = query.candidates.filter(J.marked).length;
-      count += done;
-      const ratio = done + "/" + query.candidates.length;
-      const link = nav.children[i];
-      link.setAttribute("aria-current", String(rows[current].group === i));
-      link.lastElementChild!.textContent = ratio;
-      selectQuery.options[i].textContent = number(i + 1) + "　" + query.query_zh + "　" + ratio;
-    });
-    el("progress-count").textContent = count + " / " + rows.length;
-    progress.value = count;
-    const { query, index } = rows[current];
-    query.candidates.forEach((item, i) => {
-      selectItem.options[i].textContent = (J.marked(item) ? "已标 " : "资料 ") + number(i + 1) + " / " + query.candidates.length;
-    });
-    selectItem.selectedIndex = index;
-    finalize.disabled = pool.confirmed || count !== rows.length || !assessor.value.trim() || dirty();
-    finalize.textContent = pool.confirmed ? "已确认" : "确认全部标注";
-    button("clear-grade").disabled = draft().relevance === null;
-    el("scores").hidden = !pool.confirmed || !pool.comparison;
-  }
-
-  function showScores(): void {
-    const body = el("score-rows");
-    const format = (value: number | null, digits: number) => value == null ? "—" : value.toFixed(digits);
-    const cost = (value?: number | null) => value == null ? "—" : value === 0 ? "0" : Number(value.toPrecision(5)).toString();
-    body.replaceChildren();
-    for (const row of pool.comparison ?? []) {
-      const tr = document.createElement("tr");
-      const names = ArchSearchResearch.methods;
-      const method = names[row.method as keyof typeof names] ?? row.method;
-      for (const value of [method, row.language === "zh" ? "中文" : "英文", String(row.evaluated_queries),
-        format(row.recall_at_5, 4), format(row.ndcg_at_10, 4), format(row.p95_elapsed_ms, 1),
-        cost(row.api_cost_per_query_usd), format(row.end_to_end_p95_ms ?? null, 1), cost(row.total_api_cost_per_query_usd)]) {
-        tr.insertCell().textContent = value;
-      }
-      body.append(tr);
-    }
-  }
-
-  function setSource(link: HTMLAnchorElement, url: string): void {
-    const safe = J.sourceURL(url);
-    link.removeAttribute("href");
-    if (safe) link.href = safe;
-    link.hidden = !safe;
-  }
-
-  function render(): void {
-    const { query, group, candidate: item } = rows[current];
-    el("query-id").textContent = "查询 " + number(group + 1) + " / " + pool.queries.length;
-    el("query-zh").textContent = query.query_zh;
-    el("query-en").textContent = query.query_en;
-    el("site-title").textContent = item.title || "未命名资料";
-    el("site-id").textContent = "ID · " + item.site_id;
-    setSource(el<HTMLAnchorElement>("source"), item.source_uri);
-    for (const key of ["description", "details"] as const) {
-      const value = item[key].trim();
-      el(key).textContent = /^(?:none|null)$/i.test(value) ? "" : value;
-      el(key).hidden = !el(key).textContent;
-    }
-    el("excerpts").replaceChildren();
-    for (const ref of item.excerpts) {
-      const quote = document.createElement("blockquote");
-      quote.dir = "auto";
-      quote.textContent = ref.excerpt;
-      const link = document.createElement("a");
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      link.textContent = ref.title + " ↗";
-      setSource(link, ref.uri);
-      el("excerpts").append(link, quote);
-    }
-    article.scrollTop = 0;
-    quoted = "";
-    button("quote").disabled = true;
-    fields.disabled = assessor.disabled = pool.confirmed;
-    button("edit").hidden = !pool.confirmed;
-    button("prev").disabled = current === 0;
-    button("next").disabled = current === rows.length - 1;
-    grades.forEach(input => input.checked = Number(input.value) === item.relevance);
-    evidence.value = item.evidence;
-    assessor.value = pool.assessor;
-    status(pool.confirmed ? "已由标注人确认" : J.marked(item) ? "已保存" : item.evidence ? "依据已暂存" : "待标注");
-    selectItem.replaceChildren(...query.candidates.map(() => new Option()));
-    selectQuery.selectedIndex = group;
-    renderTotals();
-    const active = nav.children[group] as HTMLElement;
-    if (active.offsetTop < nav.scrollTop || active.offsetTop + active.offsetHeight > nav.scrollTop + nav.clientHeight) {
-      nav.scrollTop = active.offsetTop - nav.clientHeight / 3;
-    }
-  }
-
-  // Serialize revisioned writes. An edit made mid-request must use the returned revision.
-  async function flush(): Promise<boolean> {
-    clearTimeout(saveTimer);
-    if (fields.disabled) return true;
-    if (saving) return saving;
-    saving = (async () => {
-      button("retry").hidden = true;
-      while (dirty()) {
-        const { query, candidate } = rows[current];
-        const values = draft();
-        if (values.relevance !== null && !values.evidence.trim()) {
-          status("请填写判断依据或清除评分。", true);
-          return false;
-        }
-        status("正在保存…");
-        try {
-          const state = await request<ArchSearchJudging.Revision>("PUT", {
-            revision: pool.revision, query_id: query.query_id, site_id: candidate.site_id, ...values,
-          });
-          Object.assign(pool, state);
-          candidate.relevance = values.relevance;
-          candidate.evidence = values.evidence;
-          renderTotals();
-          status(J.marked(values) ? "已保存" : "草稿已保存");
-        } catch (error) {
-          status(message(error), true);
-          button("retry").hidden = !button("refresh").hidden;
-          return false;
-        }
-      }
-      return true;
-    })();
-    try { return await saving; } finally { saving = null; }
-  }
-
-  function edited(): void {
-    if (fields.disabled) return;
-    clearTimeout(saveTimer);
-    button("clear-grade").disabled = draft().relevance === null;
-    finalize.disabled = true;
-    if (!dirty() && !saving) {
-      status("无待保存更改");
-      renderTotals();
-      return;
-    }
-    status("待保存");
-    saveTimer = window.setTimeout(() => { void flush(); }, 550);
-  }
-
-  async function move(target: number, pending = false): Promise<void> {
-    if (navigating || target < 0 || target >= rows.length) return;
-    navigating = true;
-    try {
-      if (!await flush()) {
-        selectQuery.selectedIndex = rows[current].group;
-        selectItem.selectedIndex = rows[current].index;
-        if (!evidence.value.trim()) evidence.focus();
-        return;
-      }
-      const destination = pending ? J.nextPending(rows, current) : target;
-      if (destination < 0) {
-        status(pool.assessor ? "全部已标注，请复核并确认。" : "全部已标注，请填写标注人。");
-        (pool.assessor ? finalize : assessor).focus();
-        return;
-      }
-      current = destination;
-      render();
-      if (pending) article.focus();
-    } finally { navigating = false; }
-  }
-
-  pool.queries.forEach((query, group) => {
-    const link = document.createElement("button");
-    link.type = "button";
-    for (const label of [number(group + 1), query.query_zh, ""]) {
-      const part = document.createElement("span");
-      part.textContent = label;
-      link.append(part);
-    }
-    link.onclick = () => switchQuery(group);
-    nav.append(link);
-    selectQuery.add(new Option());
-  });
-  function switchQuery(group: number): void {
-    const pending = rows.findIndex(row => row.group === group && !J.marked(row.candidate));
-    void move(pending < 0 ? first(group) : pending);
-  }
-
-  selectQuery.onchange = () => switchQuery(selectQuery.selectedIndex);
-  selectItem.onchange = () => { void move(first(rows[current].group) + selectItem.selectedIndex); };
-  button("prev").onclick = () => { void move(current - 1); };
-  button("next").onclick = () => { void move(current + 1); };
-  button("clear-grade").onclick = () => {
-    grades.forEach(input => input.checked = false);
-    edited();
-  };
-  form.oninput = assessor.oninput = edited;
-  button("retry").onclick = () => { void flush(); };
-  button("refresh").onclick = reload;
-  form.onsubmit = event => {
-    event.preventDefault();
-    if (!J.marked(draft())) {
-      status("请选择相关程度并填写判断依据。", true);
-      if (!draft().evidence.trim()) evidence.focus();
-      else grades[0].focus();
-      return;
-    }
-    void move(current, true);
-  };
-
-  document.addEventListener("selectionchange", () => {
-    const selection = window.getSelection();
-    if (selection && !selection.isCollapsed && el("passage").contains(selection.anchorNode)
-      && el("passage").contains(selection.focusNode)) {
-      quoted = selection.toString().trim();
-      button("quote").disabled = !quoted;
-    }
-  });
-  button("quote").onclick = () => {
-    if (quoted) {
-      evidence.value = [evidence.value.trim(), quoted].filter(Boolean).join("\n");
-      quoted = "";
-      button("quote").disabled = true;
-      evidence.focus();
-      edited();
-    }
-  };
-  document.addEventListener("keydown", event => {
-    if (dialog.open || fields.disabled || event.isComposing || event.altKey || event.repeat) return;
-    if ((event.ctrlKey || event.metaKey) && event.key === "Enter") {
-      event.preventDefault();
-      form.requestSubmit();
-    } else if (!event.ctrlKey && !event.metaKey && /^[012]$/.test(event.key)
-      && !(event.target instanceof Element && event.target.matches("textarea,select,input:not([type=radio])"))) {
-      event.preventDefault();
-      grades[Number(event.key)].click();
-    }
-  });
-  window.addEventListener("beforeunload", event => {
-    if (saving || dirty()) {
-      event.preventDefault();
-      event.returnValue = true;
-    }
-  });
-
-  function openDialog(edit: boolean): void {
-    el("review-title").textContent = edit ? "重新编辑标注" : "确认全部标注";
-    el("review-message").textContent = edit
-      ? "保存新的判断后，现有确认将失效。修改完成后需要重新确认。"
-      : pool.assessor + "，请确认已逐条复核全部 " + rows.length + " 项评分及原文依据。";
-    button("accept").textContent = edit ? "开始修改" : "确认并查看对照";
-    dialog.returnValue = "";
-    dialog.showModal();
-  }
-  button("edit").onclick = () => openDialog(true);
-  finalize.onclick = () => openDialog(false);
-  dialog.onclose = async () => {
-    if (dialog.returnValue !== "accept") return;
-    if (pool.confirmed) {
-      fields.disabled = assessor.disabled = false;
-      button("edit").hidden = true;
-      el("scores").hidden = true;
-      status("修改后需重新确认");
-      return;
-    }
-    if (dirty() || saving || navigating) return;
-    navigating = finalize.disabled = fields.disabled = assessor.disabled = true;
-    try {
-      Object.assign(pool, await request<ArchSearchJudging.Revision>("POST", {
-        revision: pool.revision, assessor: pool.assessor,
-      }));
-      render();
-      showScores();
-      el("scores").scrollIntoView({ block: "nearest" });
-    } catch (error) {
-      status(message(error), true);
-      fields.disabled = assessor.disabled = false;
-      renderTotals();
-    } finally { navigating = false; }
-  };
-  progress.max = rows.length;
-  el("load-state").hidden = true;
-  el("ledger").hidden = false;
-  showScores();
-  render();
-}

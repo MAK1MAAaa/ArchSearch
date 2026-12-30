@@ -10,7 +10,6 @@ from pathlib import Path
 
 from archsearch.config import DEFAULT_HOME
 from archsearch.corpus import CorpusError, load_corpus
-from archsearch.evaluation import EXTRA_METHODS
 from archsearch.history import HistoryUnavailable, prepare_history
 from archsearch.index import IndexUnavailable, prepare_index
 
@@ -34,19 +33,7 @@ def main() -> None:
     serve = commands.add_parser("serve", help="启动网页及 API，支持可选的天地图浏览器配置")
     serve.add_argument("--host", default="127.0.0.1")
     serve.add_argument("--port", type=int, default=8000)
-    serve.add_argument(
-        "--judging-report", help="标注使用 HOME/reports 下的指定报告文件名，默认 evaluation.json",
-    )
     evaluate = commands.add_parser("evaluate", help="输出中英查询的排名、耗时及已标注指标")
-    evaluate.add_argument(
-        "--include", action="append", default=[], choices=EXTRA_METHODS,
-        help="在 BM25 和 E5 之外增加指定方法的中英文对照，可重复使用",
-    )
-    evaluate.add_argument("--from-report", type=Path, help="复用冻结排名和同名候选池，不运行模型")
-    evaluate.add_argument("--allow-remote", action="store_true",
-                          help="允许指定对话服务接收问题和必要原文摘录")
-    evaluate.add_argument("--input-usd-per-million", type=float, help="每百万输入 token 美元单价")
-    evaluate.add_argument("--output-usd-per-million", type=float, help="每百万输出 token 美元单价")
     evaluate.add_argument("--qrels", type=Path, help="人工确认的相关性标注 JSON")
     evaluate.add_argument("--queries", type=Path, help="20对双语查询文件，默认保留原研究问题")
     evaluate.add_argument(
@@ -78,11 +65,8 @@ def main() -> None:
                 load_env_config,
                 load_modern_map_env_config,
             )
-            from archsearch.judging import validate_report_name
             from archsearch.llm import LlmManager
 
-            if args.judging_report is not None:
-                validate_report_name(args.judging_report)
             env_path = Path.cwd() / ".env"
             try:
                 config = load_env_config(env_path)
@@ -92,48 +76,15 @@ def main() -> None:
             else:
                 llm = LlmManager.from_environment(config)
             print("正在加载本地语料和检索索引…", file=sys.stderr, flush=True)
-            modern_map = load_modern_map_env_config(env_path)
-            if args.judging_report is None:
-                app = create_app(args.home, llm=llm, modern_map=modern_map)
-            else:
-                app = create_app(
-                    args.home, llm=llm, modern_map=modern_map, judging_report=args.judging_report,
-                )
+            app = create_app(args.home, llm=llm, modern_map=load_modern_map_env_config(env_path))
             uvicorn.run(app, host=args.host, port=args.port)
         else:
-            from archsearch.evaluation import evaluate_corpus, rescore_report
-            from archsearch.experiments import DIALOG_METHODS, Dialogue, TokenPrices
+            from archsearch.evaluation import evaluate_corpus
 
-            prices = None
-            if args.input_usd_per_million is not None or args.output_usd_per_million is not None:
-                if args.input_usd_per_million is None or args.output_usd_per_million is None:
-                    raise ValueError("输入和输出 token 单价必须同时提供。")
-                prices = TokenPrices(args.input_usd_per_million, args.output_usd_per_million)
-            if args.from_report is not None:
-                if args.qrels is None or args.output is None:
-                    raise ValueError("--from-report 须同时指定 --qrels 和 --output 新文件。")
-                if args.include or args.allow_remote or prices:
-                    raise ValueError("离线复算不得增加检索方法、模型授权或单价。")
-                report = rescore_report(args.from_report, args.qrels, args.output, args.queries)
-            else:
-                dialogue = None
-                if DIALOG_METHODS.intersection(args.include):
-                    from archsearch.env_config import load_env_config
-                    from archsearch.llm import LlmManager
-
-                    manager = LlmManager.from_environment(load_env_config(Path.cwd() / ".env"))
-                    snapshot = manager.snapshot(manager.public_config().revision)
-                    dialogue = Dialogue(manager, snapshot, args.allow_remote, prices)
-                elif args.allow_remote or prices:
-                    raise ValueError("只有对话实验可以指定模型授权或 token 单价。")
-                output = args.output or args.home / "reports" / "evaluation.json"
-                if args.include:
-                    report = evaluate_corpus(
-                        args.home, output, args.qrels, queries=args.queries,
-                        include=args.include, dialogue=dialogue,
-                    )
-                else:
-                    report = evaluate_corpus(args.home, output, args.qrels, queries=args.queries)
+            report = evaluate_corpus(
+                args.home, args.output or args.home / "reports" / "evaluation.json",
+                args.qrels, queries=args.queries,
+            )
             print(json.dumps(report, ensure_ascii=False, indent=2))
     except (CorpusError, IndexUnavailable, HistoryUnavailable, ValueError, OSError) as error:
         print(f"ArchSearch: {error}", file=sys.stderr)

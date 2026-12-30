@@ -1,10 +1,6 @@
 "use strict";
 const ArchSearchResearch = (() => {
     "use strict";
-    const methods = {
-        bm25: "BM25", semantic: "E5", hybrid: "Hybrid · RRF", rerank: "Hybrid + 重排",
-        decompose: "查询拆解", adaptive: "自适应检索", agentic: "Agentic RAG",
-    };
     function descriptionLabel(site, language) {
         if (language === "zh") {
             if (site.source_refs?.some((source) => source.id === `translation:wikidata:${site.id.slice(3)}`))
@@ -400,7 +396,7 @@ const ArchSearchResearch = (() => {
             queries: [...item.queries], elapsed_ms: item.elapsed_ms,
             ranking_method: item.applied ? "rrf" : "original", reason: item.reason };
     }
-    const parameterNames = ["q", "mode", "type", "limit", "country", "region", "subdivision", "enhance", "method"];
+    const parameterNames = ["q", "mode", "type", "limit", "country", "region", "subdivision", "enhance"];
     function normalizeRequest(request) {
         const query = request.query.trim();
         if (!query || Array.from(query).length > 500) {
@@ -420,12 +416,7 @@ const ArchSearchResearch = (() => {
         const subdivision = normalizeSubdivision(scope.country, request.subdivision);
         if (request.enhance !== undefined && typeof request.enhance !== "boolean")
             throw new Error("LLM 增强参数必须是布尔值。");
-        if (request.method !== undefined && (!Object.prototype.hasOwnProperty.call(methods, request.method)
-            || request.enhance || (request.method === "bm25") !== (request.mode === "bm25"))) {
-            throw new Error("实验方法与检索方式或增强设置不匹配。");
-        }
         return { query, mode: request.mode, type, limit: request.limit,
-            ...(request.method ? { method: request.method } : {}),
             ...(scope.country ? { country: scope.country } : {}), ...(scope.region ? { region: scope.region } : {}), ...(subdivision ? { subdivision } : {}),
             ...(request.enhance === true ? { enhance: true } : {}) };
     }
@@ -456,7 +447,6 @@ const ArchSearchResearch = (() => {
             const request = normalizeRequest({
                 query: parameters.get("q") ?? "",
                 mode,
-                ...(parameters.has("method") ? { method: parameters.get("method") } : {}),
                 type: parameters.get("type"),
                 limit: Number(limit),
                 country: parameters.get("country"), region: parameters.get("region"),
@@ -479,8 +469,6 @@ const ArchSearchResearch = (() => {
         if (normalized) {
             url.searchParams.set("q", normalized.query);
             url.searchParams.set("mode", normalized.mode);
-            if (normalized.method)
-                url.searchParams.set("method", normalized.method);
             url.searchParams.set("type", normalized.type ?? "");
             url.searchParams.set("limit", String(normalized.limit));
             if (normalized.country)
@@ -609,8 +597,7 @@ const ArchSearchResearch = (() => {
     }
     function createExport(request, response, exportedAt, map = null, selection = { site: null, phase: null }, selectedSite = null, browse = null, spatial = null, registeredAreas = null, currentCorpusVersion = response.corpus_version, currentRegisteredAreasVersion = registeredAreas?.version ?? null, comparison = null) {
         const normalized = normalizeRequest(request);
-        if (normalized.query !== response.query || normalized.mode !== response.mode
-            || normalized.method !== response.experiment?.method) {
+        if (normalized.query !== response.query || normalized.mode !== response.mode) {
             throw new Error("导出请求必须与成功响应的查询和检索方式一致。");
         }
         validateSubdivisionResponse(normalized, response);
@@ -774,47 +761,6 @@ const ArchSearchResearch = (() => {
             },
         };
     }
-    return { methods, parseLink, parseView, parseBrowse, parseComparison, buildLink, createExport, createSiteExport, selectSearchExportEvidence, descriptionLabel, searchPhrases, createExampleIntent, validYear, automaticPhaseYear, normalizeBBox, parseBBox, normalizeSubdivision, validateSubdivisionResponse, validateEnhancement, parseMinasSource, minasSourceFields, parseMerimeeSource, merimeeSourceFields };
+    return { parseLink, parseView, parseBrowse, parseComparison, buildLink, createExport, createSiteExport, selectSearchExportEvidence, descriptionLabel, searchPhrases, createExampleIntent, validYear, automaticPhaseYear, normalizeBBox, parseBBox, normalizeSubdivision, validateSubdivisionResponse, validateEnhancement, parseMinasSource, minasSourceFields, parseMerimeeSource, merimeeSourceFields };
 })();
-// The review client never receives ranking positions, scores or retrieval methods.
-var ArchSearchJudging;
-(function (ArchSearchJudging) {
-    function marked(item) {
-        return item.relevance !== null && !!item.evidence.trim();
-    }
-    ArchSearchJudging.marked = marked;
-    function entries(queries) {
-        return queries.flatMap((query, group) => query.candidates.map((candidate, index) => ({
-            query, group, candidate, index,
-        })));
-    }
-    ArchSearchJudging.entries = entries;
-    // Wrap around so that skipping an item never makes it disappear from the queue.
-    function nextPending(rows, after = -1) {
-        for (let step = 1; step <= rows.length; step++) {
-            const index = (after + step) % rows.length;
-            if (!marked(rows[index].candidate))
-                return index;
-        }
-        return -1;
-    }
-    ArchSearchJudging.nextPending = nextPending;
-    function changed(pool, item, draft) {
-        // HTML inputs remove newlines and textareas use LF, even for hand-edited Windows JSON.
-        return draft.assessor !== pool.assessor.replace(/[\r\n]/g, "").trim()
-            || draft.relevance !== item.relevance
-            || draft.evidence !== item.evidence.replace(/\r\n?/g, "\n");
-    }
-    ArchSearchJudging.changed = changed;
-    function sourceURL(raw) {
-        try {
-            const url = new URL(raw);
-            if ((url.protocol === "https:" || url.protocol === "http:") && !url.username && !url.password)
-                return url.href;
-        }
-        catch { /* Keep the text when a source cannot be opened as a web page. */ }
-        return null;
-    }
-    ArchSearchJudging.sourceURL = sourceURL;
-})(ArchSearchJudging || (ArchSearchJudging = {}));
 //# sourceMappingURL=research.js.map

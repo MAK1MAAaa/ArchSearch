@@ -724,28 +724,6 @@ test('invalid enhanced link flags cannot silently run base search', () => {
   assert.ok(helpers.parseLink(new URL('http://localhost/?enhance=1')).error);
 });
 
-test('experiment links and exports keep one method and drop endpoint permissions', () => {
-  const original = { ...request, method: 'agentic', country: 'FR' };
-  const granted = { ...original, allow_remote: true, llm_revision: 7,
-    remote_target: { base_url: 'https://private.invalid/v1', provider: 'openai', model: 'private' } };
-  const link = new URL(helpers.buildLink(new URL('https://example.org/explore?allow_remote=1'), granted));
-  assert.equal(link.searchParams.get('method'), 'agentic');
-  assert.deepEqual(plain(helpers.parseLink(link).request), original);
-  assert.doesNotMatch(link.href, /remote|private|revision/);
-  const response = { query: request.query, mode: request.mode, corpus_version: 'fixture',
-    elapsed_ms: 40, total_candidates: 1, results: [], experiment: { method: 'agentic', attempts: 3 } };
-  const exported = helpers.createExport(granted, response, '2026-12-30T00:00:00Z');
-  assert.deepEqual(plain(exported.request), original);
-  assert.doesNotMatch(JSON.stringify(exported.request), /remote|private|revision/);
-  assert.throws(() => helpers.createExport(request, response, '2026-12-30T00:00:00Z'));
-  for (const suffix of ['method=unknown', 'method=__proto__', 'method=', 'method=bm25',
-    'method=agentic&enhance=1', 'method=agentic&method=adaptive', 'method=hybrid&mode=bm25']) {
-    assert.ok(helpers.parseLink(new URL(`?q=test&${suffix}`, base)).error, suffix);
-  }
-  const lexical = { ...request, mode: 'bm25' as const, method: 'bm25' };
-  assert.deepEqual(plain(helpers.parseLink(new URL(helpers.buildLink(base, lexical))).request), lexical);
-});
-
 test('enhanced export freezes actual response metadata and strips unknown credential fields', () => {
   const maliciousExtra = { ...enhancement, api_key: 'must-not-export', base_url: 'https://private.example/v1' };
   const response = { query: enhancedRequest.query, mode: 'semantic' as const, corpus_version: 'fixture', elapsed_ms: 400, total_candidates: 3, results: [], enhancement: maliciousExtra };
@@ -1462,51 +1440,4 @@ test('a newer example wins even when the first directory request resolves last',
   const old = gate.run(() => new Promise<void>(resolve => { finish = resolve; }), () => true, () => submitted.push('old'), () => assert.fail('stale failure'));
   await gate.run(async () => undefined, () => true, () => submitted.push('new'), () => assert.fail('new failure'));
   finish!(); await old; assert.deepEqual(submitted, ['new']);
-});
-
-interface Mark {
-  relevance: 0 | 1 | 2 | null;
-  evidence: string;
-}
-interface ReviewEntry { group: number; index: number; candidate: Mark }
-const judging = runInContext(`${compiled.outputText}\nArchSearchJudging;`, createContext({ URL })) as {
-  entries(queries: { candidates: Mark[] }[]): ReviewEntry[];
-  nextPending(rows: ReviewEntry[], after?: number): number;
-  changed(pool: { assessor: string }, saved: Mark, draft: Mark & { assessor: string }): boolean;
-  sourceURL(raw: string): string | null;
-};
-
-test('盲标按意图续标，零分有效，跳过的资料会回到队列', () => {
-  const rows = judging.entries([
-    { candidates: [{ relevance: 0, evidence: '无关的原文' }, { relevance: null, evidence: '草稿' }] },
-    { candidates: [{ relevance: 1, evidence: '部分符合' }, { relevance: 2, evidence: ' ' }] },
-  ]);
-  assert.equal(judging.nextPending(rows), 1);
-  assert.equal(judging.nextPending(rows, 1), 3);
-  assert.equal(judging.nextPending(rows, 3), 1);
-  rows[1].candidate.relevance = 2;
-  rows[3].candidate.evidence = '已补证据';
-  assert.equal(judging.nextPending(rows), -1);
-});
-
-test('未保存评分、标注人及证据变更均会触发保护', () => {
-  const stored = { assessor: '甲', relevance: 0 as const, evidence: '未提及目标' };
-  assert.equal(judging.changed(stored, stored, { ...stored }), false);
-  for (const edit of [{ assessor: '乙' }, { evidence: '' }, { relevance: null }]) {
-    assert.equal(judging.changed(stored, stored, { ...stored, ...edit }), true);
-  }
-});
-
-test('手填 JSON 的换行与标注人空格不应让只读浏览变成修改', () => {
-  const saved = { assessor: '  甲  ', relevance: 1 as const, evidence: '第一句\r\n第二句' };
-  assert.equal(judging.changed(saved, saved, {
-    assessor: '甲', relevance: 1, evidence: '第一句\n第二句',
-  }), false);
-});
-
-test('盲标只打开可验证的 HTTP(S) 来源地址', () => {
-  assert.equal(judging.sourceURL('https://example.org/source'), 'https://example.org/source');
-  for (const invalid of ['javascript:alert(1)', 'file:///report', '/relative', 'https://id@example.org']) {
-    assert.equal(judging.sourceURL(invalid), null);
-  }
 });
