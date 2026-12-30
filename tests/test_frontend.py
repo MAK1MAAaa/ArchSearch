@@ -28,7 +28,7 @@ def test_frontend_assets_are_served_locally_without_a_model(
     tmp_path: Path, sample_sites: list[Site],
 ) -> None:
     with TestClient(create_app(home=tmp_path, sites=sample_sites)) as client:
-        for route in ("/", "/explore", "/judging"):
+        for route in ("/", "/explore"):
             page = client.get(route)
             assert page.status_code == 200
             assert "考古图志" in page.text
@@ -174,10 +174,6 @@ def test_only_landing_shows_navigation_and_complete_reference(
         assert 'id="llm-open-settings"' not in landing
         assert 'id="status-dot"' not in landing
         assert 'id="llm-open-settings" class="site-header-settings"' in workbench
-        assert 'href="/judging"' in workbench
-        judging = client.get("/judging").text
-        assert 'href="/explore"' in judging
-        assert client.get("/static/judging.html").text == judging
         assert 'id="status-dot"' in workbench and 'id="settings-status-dot"' in workbench
         assert 'id="refresh-status"' in workbench and 'id="query"' in workbench
         header_match = re.search(r"<header\b[^>]*>([\s\S]*?)</header>", workbench)

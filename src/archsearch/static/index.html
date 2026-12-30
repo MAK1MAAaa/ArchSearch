@@ -8,17 +8,17 @@
     <title>考古图志 · 全球历史遗址资料检索</title>
     <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="/static/vendor/leaflet/leaflet.css">
-    <link rel="stylesheet" href="/static/styles.css?v=20261230-2">
-    <link rel="stylesheet" href="/static/site-header.css?v=20261230-1">
+    <link rel="stylesheet" href="/static/styles.css?v=20261215-1">
+    <link rel="stylesheet" href="/static/site-header.css?v=20261212-2">
     <script defer src="/static/vendor/leaflet/leaflet.js"></script>
-    <script defer src="/static/research.js?v=20261230-2"></script>
+    <script defer src="/static/research.js?v=20261212-3"></script>
     <script defer src="/static/map-view.js?v=20261125-11"></script>
     <script defer src="/static/history.js?v=20261207-4"></script>
     <script defer src="/static/registered-areas.js?v=20261125-11"></script>
     <script defer src="/static/llm.js?v=20261215-1"></script>
     <script defer src="/static/comparison.js?v=20261210-6"></script>
     <script defer src="/static/workspace.js?v=20261215-1"></script>
-    <script defer src="/static/app.js?v=20261230-2"></script>
+    <script defer src="/static/app.js?v=20261215-2"></script>
   </head>
   <body class="research-workbench workbench-idle"><nav class="skip-navigation" aria-label="快捷导航"><a class="skip-link" href="#query">跳到检索</a><a class="skip-link" href="#workspace-toggle-sidebar" data-workbench-skip hidden>跳到资料面板</a><a class="skip-link" href="#map" data-workbench-skip hidden>跳到地图</a></nav>
     <!-- site:header -->
@@ -40,22 +40,6 @@
               </svg>
               <div id="search-phrases" class="search-phrases" dir="auto"></div>
             </div>
-          </div>
-          <div class="research-controls">
-            <div class="research-modes" role="radiogroup" aria-label="工作台模式">
-              <label><input type="radio" name="work-mode" id="mode-basic" checked>普通检索</label>
-              <label><input type="radio" name="work-mode" id="mode-research">智能研究</label>
-              <label><input type="radio" name="work-mode" id="mode-experiment">实验模式</label>
-            </div>
-            <select id="experiment-method" aria-label="实验方法" hidden>
-              <option value="bm25">V1 · BM25</option>
-              <option value="semantic">V1 · E5</option>
-              <option value="hybrid" selected>V2 · Hybrid / RRF</option>
-              <option value="rerank">V3 · Hybrid + 重排</option>
-              <option value="decompose">V4 · 查询拆解</option>
-              <option value="adaptive">V4 · 自适应检索</option>
-              <option value="agentic">V5 · Agentic RAG</option>
-            </select>
           </div>
           <form id="search-form" autocomplete="off">
             <label class="visually-hidden" for="query">描述你的研究问题</label>
@@ -162,7 +146,6 @@
             <div class="result-overview">
               <p id="result-summary" class="result-summary" tabindex="-1">从一个问题开始，探索遗址与它的历史语境。</p>
               <dl id="result-context" class="result-context" hidden></dl>
-              <section id="experiment-result" aria-label="研究结果" hidden></section>
               <details id="llm-result-queries" class="result-queries" hidden><summary>查看本次实际检索查询</summary><ol id="llm-result-query-list"></ol></details>
             </div>
             <div id="result-tools" class="result-tools" hidden>

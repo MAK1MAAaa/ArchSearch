@@ -5,36 +5,20 @@ from __future__ import annotations
 import hashlib
 import json
 import math
-import platform
 import statistics
-import subprocess
-from collections import Counter
 from collections.abc import Mapping, Sequence
-from dataclasses import asdict, dataclass
+from dataclasses import dataclass
 from datetime import UTC, datetime
-from importlib.metadata import PackageNotFoundError, version
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 from time import perf_counter
 from typing import Any, Literal
 
-from archsearch import __version__
-from archsearch.agentic import MAX_ROUNDS
 from archsearch.config import DATA_DIR, MODEL_ID, MODEL_REVISION, TEXT_VERSION
 from archsearch.corpus import load_corpus
 from archsearch.domain import Site
-from archsearch.experiments import DIALOG_METHODS, METHODS, Dialogue, Experiments, Method
 from archsearch.index import IndexUnavailable, SemanticIndex, document_contract
-from archsearch.llm import RESEARCH_MAX_ATTEMPTS, RESEARCH_MAX_SECONDS, is_local_model
-from archsearch.search import (
-    BM25_B,
-    BM25_K1,
-    RERANK_LIMIT,
-    RRF_K,
-    TOKENIZER_VERSION,
-    SearchEngine,
-    SearchRequest,
-)
+from archsearch.search import BM25_B, BM25_K1, TOKENIZER_VERSION, SearchEngine, SearchRequest
 
 Mode = Literal["bm25", "semantic"]
 Language = Literal["zh", "en"]
@@ -46,26 +30,6 @@ RUNS: tuple[tuple[Mode, Language], ...] = (
 )
 Rankings = Mapping[str, Mapping[str, Sequence[str]]]
 WARMUP_QUERY = "ancient places"
-EXTRA_METHODS = tuple(method for method in METHODS if method not in {"bm25", "semantic"})
-
-
-def _conditions(include: Sequence[str]) -> list[tuple[Method, Language]]:
-    if set(include) - set(EXTRA_METHODS):
-        raise ValueError("扩展实验方法无效。")
-    conditions: list[tuple[Method, Language]] = list(RUNS)
-    for method in EXTRA_METHODS:
-        if method in include:
-            conditions.extend(((method, "zh"), (method, "en")))
-    return conditions
-
-
-def _p95(values: Sequence[float]) -> float | None:
-    return sorted(values)[math.ceil(len(values) * 0.95) - 1] if values else None
-
-
-def _mean_cost(traces: list[dict[str, Any]], field: str) -> float | None:
-    costs = [trace[field] for trace in traces]
-    return statistics.mean(costs) if costs and None not in costs else None
 
 
 @dataclass(frozen=True)
@@ -134,7 +98,7 @@ def query_metrics(
 
 
 def build_pool(rankings: Rankings, query_ids: Sequence[str]) -> dict[str, set[str]]:
-    """Pool the top ten of every run without inventing relevance labels."""
+    """Pool the top ten of all four conditions without inventing relevance labels."""
     return {
         query_id: {
             site_id for queries in rankings.values() for site_id in queries.get(query_id, [])[:10]
@@ -210,7 +174,7 @@ def validate_qrels(
         len(site_set - judgments[query_id].keys()) for query_id, site_set in pool.items()
     )
     if missing_pool:
-        reasons.append(f"各组前十条结果合并后仍有{missing_pool}对查询与资料未判定。")
+        reasons.append(f"四组top10并集标注池仍有{missing_pool}对查询与资料未判定。")
     return judgments, reasons
 
 
@@ -240,34 +204,6 @@ def score_rankings(
     return results
 
 
-def comparison_rows(
-    metrics: dict[str, Any] | None, runs: dict[str, Any],
-) -> list[dict[str, Any]] | None:
-    """Use the frozen retrieval timings, keeping answer generation separate."""
-    if metrics is None:
-        return None
-    rows = []
-    for run_id, run in runs.items():
-        method = run["mode"]
-        traces = [row["experiment"] for row in run["queries"]] if method in DIALOG_METHODS else []
-        row = {
-            "method": method,
-            "language": run["language"],
-            "recall_at_5": metrics[run_id]["recall_at_5"],
-            "ndcg_at_10": metrics[run_id]["ndcg_at_10"],
-            "evaluated_queries": metrics[run_id]["evaluated_queries"],
-            "p95_elapsed_ms": run["p95_elapsed_ms"],
-            "api_cost_per_query_usd": (
-                _mean_cost(traces, "retrieval_cost_usd") if method in DIALOG_METHODS else 0.0
-            ),
-        }
-        if method == "agentic":
-            row["end_to_end_p95_ms"] = _p95([trace["elapsed_ms"] for trace in traces])
-            row["total_api_cost_per_query_usd"] = _mean_cost(traces, "api_cost_usd")
-        rows.append(row)
-    return rows
-
-
 def gated_metrics(
     rankings: Rankings,
     *,
@@ -282,7 +218,7 @@ def gated_metrics(
     if qrels_payload is None:
         reasons = ["尚未提供人工相关性标注；已生成标注池与空白模板。"]
         if not runs_complete:
-            reasons.append("至少一组实验未完成，请查看各组错误、模型状态与停止原因。")
+            reasons.append("至少一组检索运行未完成，请先准备本地语义模型与索引。")
         return None, reasons
     judgments, reasons = validate_qrels(
         qrels_payload,
@@ -293,7 +229,7 @@ def gated_metrics(
         pool=build_pool(rankings, query_ids),
     )
     if not runs_complete:
-        reasons.append("至少一组实验未完成，请检查各组错误，不能发布完整对照指标。")
+        reasons.append("至少一组检索运行未完成，不能发布完整对照指标。")
     return (None, reasons) if reasons else (score_rankings(rankings, judgments, query_ids), [])
 
 
@@ -327,262 +263,18 @@ def corpus_contract_hash(sites: list[Site]) -> str:
     ).encode("utf-8")).hexdigest()
 
 
-def _runtime_metadata() -> dict[str, Any]:
-    """Record the execution environment without user, host or filesystem identifiers."""
-    root = Path(__file__).resolve().parents[2]
-    git_head = None
-    if (root / ".git").exists():
-        try:
-            git_head = subprocess.check_output(
-                ["git", "rev-parse", "--verify", "HEAD"], cwd=root,
-                text=True, stderr=subprocess.DEVNULL, timeout=2,
-            ).strip()
-        except (OSError, subprocess.SubprocessError):
-            pass
-    packages: dict[str, str | None] = {}
-    for name in ("numpy", "torch", "sentence-transformers"):
-        try:
-            packages[name] = version(name)
-        except PackageNotFoundError:
-            packages[name] = None
-    return {
-        "archsearch": __version__,
-        "git_head": git_head,
-        "python": platform.python_version(),
-        "system": platform.system(),
-        "release": platform.release(),
-        "architecture": platform.machine(),
-        "device": "cpu",
-        "packages": packages,
-    }
-
-
-def run_fingerprint(runs: dict[str, Any], config: dict[str, Any]) -> str:
-    return hashlib.sha256(json.dumps(
-        [config, runs], sort_keys=True, ensure_ascii=False, allow_nan=False,
-        separators=(",", ":"),
-    ).encode("utf-8")).hexdigest()
-
-
-def _read_object(path: Path) -> dict[str, Any]:
-    data = json.loads(path.read_bytes())
-    if not isinstance(data, dict):
-        raise ValueError("评测文件必须为 JSON 对象。")
-    return data
-
-
-def _label_metadata(path: Path | None, payload: dict[str, Any] | None) -> dict[str, Any]:
-    digest = None
-    if payload is not None:
-        digest = hashlib.sha256(json.dumps(
-            payload, sort_keys=True, ensure_ascii=False, separators=(",", ":"),
-        ).encode("utf-8")).hexdigest()
-    return {
-        "path": str(path) if path is not None else None,
-        "confirmed": payload is not None and payload.get("confirmed") is True,
-        "assessor": payload.get("assessor") if payload is not None else None,
-        "sha256": digest,
-    }
-
-
-def source_fields(site: Site) -> dict[str, str]:
-    return {
-        "site_id": site.id, "title": site.title, "description": site.description,
-        "details": site.details, "source_uri": site.source_uri,
-    }
-
-
-def verified_pool(
-    report: dict[str, Any], raw: dict[str, Any], pairs: list[QueryPair],
-    sites: dict[str, Site], contract: dict[str, str],
-) -> tuple[dict[str, set[str]], Rankings]:
-    """Reconcile the two independently replaced files before accepting any judgments."""
-    for data in (report, raw):
-        if any(data[key] != digest for key, digest in contract.items()):
-            raise ValueError("评价文件与当前语料或查询不匹配。")
-    if report["queries"] != [asdict(pair) for pair in pairs]:
-        raise ValueError("评价查询已经变化。")
-    runs = report["runs"]
-    config = report.get("experiment_config")
-    conditions: Sequence[tuple[Method, Language]] = RUNS
-    if config is not None:
-        methods = config["methods"]
-        conditions = _conditions(methods[2:])
-        if methods != [mode for mode, lang in conditions if lang == "zh"]:
-            raise ValueError("评测组缺失、重复或顺序无效。")
-        if report["run_sha256"] != run_fingerprint(runs, config):
-            raise ValueError("实验记录与运行指纹不符。")
-    elif "run_sha256" in report:
-        raise ValueError("实验配置缺失。")
-    if report.get("run_sha256") != raw.get("run_sha256"):
-        raise ValueError("候选池与运行快照不一致。")
-    required = {f"{mode}_{language}" for mode, language in conditions}
-    if report["runs_complete"] is not True or set(runs) != required:
-        raise ValueError("评测实验组或语言缺失，或实验尚未完整运行。")
-    rankings: dict[str, dict[str, list[str]]] = {}
-    for name, run in runs.items():
-        language = run["language"]
-        if language not in ("zh", "en") or name != f"{run['mode']}_{language}":
-            raise ValueError("检索条件不匹配。")
-        rankings[name] = {}
-        timings = []
-        for pair, row in zip(pairs, run["queries"], strict=True):
-            expected = pair.query_zh if language == "zh" else pair.query_en
-            if row["error"] is not None or row["query_id"] != pair.id or row["query"] != expected:
-                raise ValueError("检索未完整运行。")
-            ids = [hit["site_id"] for hit in row["results"]]
-            ranks = [hit["rank"] for hit in row["results"]]
-            total = row["total_candidates"]
-            if (type(total) is not int or not 0 <= total <= len(sites)
-                    or len(ids) != min(10, total) or len(set(ids)) != len(ids)
-                    or any(type(rank) is not int for rank in ranks)
-                    or ranks != list(range(1, len(ids) + 1))
-                    or any(type(hit["score"]) not in (float, int)
-                           or not math.isfinite(hit["score"]) for hit in row["results"])):
-                raise ValueError("候选排名重复或超出范围。")
-            elapsed = row["elapsed_ms"]
-            if type(elapsed) not in (float, int) or not math.isfinite(elapsed) or elapsed < 0:
-                raise ValueError("检索耗时无效。")
-            if run["mode"] in EXTRA_METHODS:
-                trace = row["experiment"]
-                if (trace["method"] != run["mode"] or trace["error"] is not None
-                        or trace["retrieval_ms"] != elapsed):
-                    raise ValueError("实验追踪与排名不一致。")
-                for key in ("elapsed_ms", "api_cost_usd", "retrieval_cost_usd"):
-                    value = trace[key]
-                    if key != "elapsed_ms" and value is None:
-                        continue
-                    if type(value) not in (float, int) or not math.isfinite(value) or value < 0:
-                        raise ValueError("实验用量或耗时无效。")
-            timings.append(elapsed)
-            rankings[name][pair.id] = ids
-        if run["p95_elapsed_ms"] != _p95(timings):
-            raise ValueError("检索报告耗时不匹配。")
-
-    pool = build_pool(rankings, [pair.id for pair in pairs])
-    if raw["pair_count"] != sum(map(len, pool.values())):
-        raise ValueError("候选数量不匹配。")
-    for pair, group in zip(pairs, raw["queries"], strict=True):
-        if (group["query_id"], group["query_zh"], group["query_en"]) != (
-            pair.id, pair.query_zh, pair.query_en,
-        ):
-            raise ValueError("标注池查询不匹配。")
-        candidates = group["candidates"]
-        expected_ids = pool[pair.id]
-        if (not expected_ids or len(candidates) != len(expected_ids)
-                or {item["site_id"] for item in candidates} != expected_ids):
-            raise ValueError("候选池与检索报告不一致。")
-        for item in candidates:
-            site = sites[item["site_id"]]
-            if any(item[key] != value for key, value in source_fields(site).items()):
-                raise ValueError("候选资料与原文不符。")
-            origins = {name for name, by_query in rankings.items() if site.id in by_query[pair.id]}
-            if set(item["runs"]) != origins or len(item["runs"]) != len(origins):
-                raise ValueError("候选来源与检索报告不一致。")
-    return pool, rankings
-
-
-def rescore_report(
-    source: Path, qrels: Path, output: Path, queries: Path | None = None,
-) -> dict[str, Any]:
-    """Attach judgments to a frozen ranking without loading models or making requests."""
-    if output.exists():
-        raise ValueError("离线复算须指定新输出文件，不能覆盖已有文件。")
-    report = _read_object(source)
-    raw = _read_object(source.with_name(f"{source.stem}.pool.json"))
-    labels = _read_object(qrels)
-    pairs = load_queries() if queries is None else load_queries(queries)
-    sites = load_corpus()
-    contract = {
-        "corpus_sha256": corpus_contract_hash(sites),
-        "query_contract_sha256": query_contract_hash(pairs),
-    }
-    by_id = {site.id: site for site in sites}
-    try:
-        pool, rankings = verified_pool(report, raw, pairs, by_id, contract)
-    except (KeyError, TypeError, AttributeError, OverflowError) as error:
-        raise ValueError("评测报告或候选池格式无效。") from error
-    metrics, reasons = gated_metrics(
-        rankings, qrels_payload=labels, query_ids=list(pool), site_ids=set(by_id),
-        corpus_sha256=contract["corpus_sha256"],
-        query_contract_sha256=contract["query_contract_sha256"],
-    )
-    report.update(
-        status="evaluated" if metrics is not None else "awaiting_manual_judgments",
-        metrics=metrics, metric_gate_reasons=reasons,
-        comparison=comparison_rows(metrics, report["runs"]),
-        qrels=_label_metadata(qrels, labels),
-    )
-    write_json(output, report)
-    return report
-
-
-def _evaluate_query(
-    experiments: Experiments, mode: Method, query_id: str, query: str,
-    dialogue: Dialogue | None, unavailable: str | None,
-) -> dict[str, Any]:
-    row: dict[str, Any] = {
-        "query_id": query_id, "query": query, "elapsed_ms": None,
-        "total_candidates": None, "results": [], "error": None,
-    }
-    if mode in EXTRA_METHODS:
-        row["experiment"] = None
-    if unavailable:
-        row["error"] = unavailable
-        return row
-    request = SearchRequest(query=query, mode="bm25" if mode == "bm25" else "semantic", limit=10)
-    started = perf_counter()
-    try:
-        trial = experiments.run(request, mode, dialogue=dialogue)
-    except IndexUnavailable as error:
-        row["error"] = str(error)
-        return row
-    elapsed = (perf_counter() - started) * 1000
-    if mode in EXTRA_METHODS:
-        row["experiment"] = trial.trace
-        elapsed = trial.trace["retrieval_ms"]
-        row["error"] = trial.trace["error"]
-    row.update(
-        elapsed_ms=elapsed,
-        total_candidates=trial.total,
-        results=[
-            {"rank": rank, "site_id": hit.site.id, "score": hit.score}
-            for rank, hit in enumerate(trial.hits, start=1)
-        ],
-    )
-    return row
-
-
 def evaluate_corpus(
-    home: Path, output: Path, qrels: Path | None = None, queries: Path | None = None,
-    *, include: Sequence[Method] = (), dialogue: Dialogue | None = None,
+    home: Path, output: Path, qrels: Path | None = None, queries: Path | None = None
 ) -> dict[str, Any]:
-    """Run the four baselines plus explicitly selected, paired experiments."""
-    conditions = _conditions(include)
-    needs_dialogue = bool(DIALOG_METHODS.intersection(include))
-    if needs_dialogue and dialogue is None:
-        raise ValueError("所选实验需要配置对话模型。")
-    pool_path = output.with_name(f"{output.stem}.pool.json")
-    if any(path is not None and path.resolve() in {output.resolve(), pool_path.resolve()}
-           for path in (qrels, queries)):
-        raise ValueError("标注或查询输入路径不得与报告或候选池输出路径相同。")
+    """Write four paired runs, a review pool, and an unscored annotation template."""
     pairs = load_queries() if queries is None else load_queries(queries)
     query_ids = [pair.id for pair in pairs]
     query_contract_sha256 = query_contract_hash(pairs)
     sites = load_corpus()
     site_ids = {site.id for site in sites}
     corpus_sha256 = corpus_contract_hash(sites)
-    qrels_payload = _read_object(qrels) if qrels is not None else None
-    if qrels_payload is not None:
-        # Reject stale or invalid labels before a paid run. Coverage needs the new pool.
-        validate_qrels(
-            qrels_payload, corpus_sha256=corpus_sha256,
-            query_contract_sha256=query_contract_sha256, query_ids=query_ids,
-            site_ids=site_ids, pool={},
-        )
     semantic = SemanticIndex(sites, home)
     engine = SearchEngine(sites, semantic)
-    experiments = Experiments(engine, home)
     semantic_usable, warmup_error = semantic.status()
     cold_start_ms: float | None = None
     if semantic_usable:
@@ -594,64 +286,67 @@ def evaluate_corpus(
             warmup_error = str(error)
         finally:
             cold_start_ms = (perf_counter() - warmup_started) * 1000
-    config: dict[str, Any] = {
-        "methods": [method for method, language in conditions if language == "zh"],
-        "rrf_k": RRF_K, "rerank_limit": RERANK_LIMIT, "enhance": False,
-    }
-    rerank_error = None
-    if "rerank" in include and semantic_usable:
-        started = perf_counter()
-        try:
-            experiments.run(SearchRequest(query=WARMUP_QUERY, limit=1), "rerank")
-        except IndexUnavailable as error:
-            rerank_error = str(error)
-        config["reranker_id"] = experiments.reranker.model_id
-        config["rerank_warmup_ms"] = (perf_counter() - started) * 1000
-        config["rerank_warmup_error"] = rerank_error
-    if needs_dialogue and dialogue is not None:
-        config["dialogue"] = {
-            "provider": dialogue.snapshot.provider, "model": dialogue.snapshot.model,
-            "local": is_local_model(dialogue.snapshot), "allow_remote": dialogue.allow_remote,
-            "usd_per_million": asdict(dialogue.prices) if dialogue.prices else None,
-            "max_rounds": MAX_ROUNDS, "max_attempts": RESEARCH_MAX_ATTEMPTS,
-            "max_seconds": RESEARCH_MAX_SECONDS,
-        }
     rankings: dict[str, dict[str, list[str]]] = {}
     runs: dict[str, Any] = {}
     runs_complete = True
-    for mode, language in conditions:
+    for mode, language in RUNS:
         run_id = f"{mode}_{language}"
         rankings[run_id] = {}
         records = []
         elapsed_values = []
         for pair in pairs:
             query = pair.query_zh if language == "zh" else pair.query_en
-            unavailable = rerank_error if mode == "rerank" else None
-            if mode != "bm25" and not semantic_usable:
-                unavailable = warmup_error or "本地语义模型未准备。"
-            record = _evaluate_query(experiments, mode, pair.id, query, dialogue, unavailable)
-            if record["error"] is not None:
-                runs_complete = False
+            started = perf_counter()
+            try:
+                if mode == "semantic" and not semantic_usable:
+                    raise IndexUnavailable(warmup_error or "本地语义模型未准备。")
+                hits, total = engine.search(SearchRequest(query=query, mode=mode, limit=10))
+                elapsed = (perf_counter() - started) * 1000
+                elapsed_values.append(elapsed)
+                ranked = [hit.site.id for hit in hits]
+                record: dict[str, Any] = {
+                    "query_id": pair.id,
+                    "query": query,
+                    "elapsed_ms": elapsed,
+                    "total_candidates": total,
+                    "error": None,
+                    "results": [
+                        {"rank": rank, "site_id": hit.site.id, "score": hit.score}
+                        for rank, hit in enumerate(hits, start=1)
+                    ],
+                }
+            except IndexUnavailable as error:
                 if mode == "semantic":
                     semantic_usable = False
-                    warmup_error = record["error"]
-            elif record["elapsed_ms"] is not None:
-                elapsed_values.append(record["elapsed_ms"])
-            rankings[run_id][pair.id] = [result["site_id"] for result in record["results"]]
+                    warmup_error = str(error)
+                ranked = []
+                record = {
+                    "query_id": pair.id,
+                    "query": query,
+                    "elapsed_ms": None,
+                    "total_candidates": None,
+                    "error": str(error),
+                    "results": [],
+                }
+                runs_complete = False
+            rankings[run_id][pair.id] = ranked
             records.append(record)
         runs[run_id] = {
-            "mode": mode, "language": language, "queries": records,
+            "mode": mode,
+            "language": language,
+            "queries": records,
             "mean_elapsed_ms": statistics.mean(elapsed_values) if elapsed_values else None,
             "median_elapsed_ms": statistics.median(elapsed_values) if elapsed_values else None,
-            "p95_elapsed_ms": _p95(elapsed_values),
-            "failed_queries": sum(row["error"] is not None for row in records),
+            "p95_elapsed_ms": sorted(elapsed_values)[math.ceil(len(elapsed_values) * 0.95) - 1]
+            if elapsed_values
+            else None,
         }
-        if mode in DIALOG_METHODS:
-            runs[run_id]["stop_reasons"] = dict(Counter(
-                row["experiment"]["stop_reason"] if row["experiment"] else "unavailable"
-                for row in records
-            ))
-    run_sha256 = run_fingerprint(runs, config)
+    qrels_payload = None
+    if qrels is not None:
+        payload = json.loads(qrels.read_text("utf-8"))
+        if not isinstance(payload, dict):
+            raise ValueError("qrels文件必须为JSON对象。")
+        qrels_payload = payload
     metrics, reasons = gated_metrics(
         rankings,
         qrels_payload=qrels_payload,
@@ -670,7 +365,11 @@ def evaluate_corpus(
             "query_en": pair.query_en,
             "candidates": [
                 {
-                    **source_fields(by_id[site_id]),
+                    "site_id": site_id,
+                    "title": by_id[site_id].title,
+                    "description": by_id[site_id].description,
+                    "details": by_id[site_id].details,
+                    "source_uri": by_id[site_id].source_uri,
                     "runs": [
                         run_id
                         for run_id, queries in rankings.items()
@@ -682,6 +381,7 @@ def evaluate_corpus(
         }
         for pair in pairs
     ]
+    pool_path = output.with_name(f"{output.stem}.pool.json")
     pool_signature = hashlib.sha256(
         json.dumps(
             {
@@ -694,17 +394,15 @@ def evaluate_corpus(
         ).encode("utf-8")
     ).hexdigest()
     template_path = output.with_name(f"{output.stem}.qrels-{pool_signature[:12]}.template.json")
-    pool_scope = (
-        f"同一语料、无过滤、共{len(runs)}组检索结果各取前十条合并去重，"
-        "未穷尽全语料相关资料。"
-    )
+    if qrels is not None and qrels.resolve() in {output.resolve(), pool_path.resolve()}:
+        raise ValueError("标注输入路径不得与报告或候选池输出路径相同。")
+    pool_scope = "同一语料、无过滤、BM25/E5×中文/英文四组各top10的并集；不是全语料穷尽相关性标注。"
     write_json(
         pool_path,
         {
             "corpus_sha256": corpus_sha256,
             "query_contract_sha256": query_contract_sha256,
             "scope": pool_scope,
-            "run_sha256": run_sha256,
             "pair_count": sum(map(len, pool.values())),
             "queries": pool_records,
         },
@@ -729,14 +427,10 @@ def evaluate_corpus(
         write_json(template_path, template)
     report: dict[str, Any] = {
         "generated_at": datetime.now(UTC).isoformat(),
-        "runtime": _runtime_metadata(),
-        "experiment_config": config,
-        "run_sha256": run_sha256,
         "status": "retrieval_incomplete"
         if not runs_complete
         else ("evaluated" if metrics is not None else "awaiting_manual_judgments"),
         "metrics": metrics,
-        "comparison": comparison_rows(metrics, runs),
         "metric_gate_reasons": reasons,
         "runs_complete": runs_complete,
         "corpus_sha256": corpus_sha256,
@@ -766,7 +460,7 @@ def evaluate_corpus(
         "cold_start_ms": cold_start_ms,
         "warmup_error": warmup_error,
         "query_pairing": (
-            "同一意图的中英文分别检索，基线使用原查询，实验策略由各组方法决定。"
+            "每对中英文表达同一研究意图；英文只用于离线对照，检索运行不自动翻译或扩词。"
         ),
         "queries": [
             {
@@ -787,15 +481,15 @@ def evaluate_corpus(
             ),
             "no_relevant_queries": "无已标相关资料的查询指标为null，排除于宏平均并单独计数。",
             "latency": (
-                "E5 和所选重排模型单独预热，不额外调用对话模型。检索计时包含规划与核验，"
-                "不含最终回答生成。p95 使用最近秩法。V5 另计完整问答耗时。"
-            ),
-            "api_cost_per_query_usd": (
-                "仅统计每次检索的平均外部 API 费，不计硬件和电费。"
-                "缺少用量或价格时为 null。V5 另计完整问答平均费用。"
+                "四组串行计时前执行固定语义预热；mean/median/p95仅含预热后的查询编码与检索，"
+                "p95使用最近秩法。cold_start_ms单独记录首次预热全过程，包含模型加载。"
             ),
         },
-        "qrels": _label_metadata(qrels, qrels_payload),
+        "qrels": {
+            "path": str(qrels) if qrels else None,
+            "confirmed": qrels_payload.get("confirmed") is True if qrels_payload else False,
+            "assessor": qrels_payload.get("assessor") if qrels_payload else None,
+        },
         "artifacts": {
             "pool": str(pool_path),
             "qrels_template": str(template_path),

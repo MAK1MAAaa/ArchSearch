@@ -25,15 +25,11 @@ from archsearch.corpus import build_document, source_excerpts
 from archsearch.coverage import matches_geography
 from archsearch.domain import Site
 from archsearch.index import SemanticIndex
-from archsearch.reranking import Reranker
 from archsearch.subdivisions import SUBDIVISION_PATTERN, SubdivisionIndex, SubdivisionUnavailable
 
 TOKENIZER_VERSION = "unicode-han-bigram-v2"
 BM25_K1 = 1.5
 BM25_B = 0.75
-RRF_K = 60
-RERANK_LIMIT = 50
-ScoreVector = NDArray[np.float32] | NDArray[np.float64]
 _HAN_RANGE = (
     "\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff"
     "\U00020000-\U0002fa1f\U00030000-\U000323af"
@@ -147,37 +143,19 @@ class SearchEngine:
         self.bm25 = BM25(documents)
         self.by_id = {site.id: site for site in sites}
 
-    def _candidates(self, request: SearchRequest) -> list[int]:
+    def search(self, request: SearchRequest) -> tuple[list[SearchHit], int]:
         members = None
         if request.subdivision is not None:
             if self.subdivisions is None:
                 raise SubdivisionUnavailable("来源省区索引尚未准备。")
             members = self.subdivisions.ids(request.country, request.subdivision)
-        return [
+        candidates = [
             i
             for i, site in enumerate(self.sites)
             if (request.type is None or request.type in site.types)
             and matches_geography(site, request.country, request.region)
             and (members is None or site.id in members)
         ]
-
-    def _hit(self, index: int, score: float, tokens: set[str]) -> SearchHit:
-        site = self.sites[index]
-        fields = {
-            "title": site.title,
-            "names": " ".join(site.names),
-            "description": site.description,
-            "description_zh": site.description_zh,
-            "details": site.details,
-            "source_refs": "\n".join(source_excerpts(site)),
-            "types": " ".join(site.types),
-            "periods": " ".join(site.periods),
-        }
-        matched = [name for name, text in fields.items() if tokens & set(tokenize(text))]
-        return SearchHit(site=site, score=score, matched_fields=matched)
-
-    def search(self, request: SearchRequest) -> tuple[list[SearchHit], int]:
-        candidates = self._candidates(request)
         if not candidates:
             return [], 0
         scores = (
@@ -189,40 +167,22 @@ class SearchEngine:
             candidates = [i for i in candidates if scores[i] > 0]
         candidates.sort(key=lambda i: (-float(scores[i]), self.sites[i].id))
         tokens = set(tokenize(request.query))
-        hits = [self._hit(i, float(scores[i]), tokens) for i in candidates[:request.limit]]
+        hits = []
+        for i in candidates[: request.limit]:
+            site = self.sites[i]
+            fields = {
+                "title": site.title,
+                "names": " ".join(site.names),
+                "description": site.description,
+                "description_zh": site.description_zh,
+                "details": site.details,
+                "source_refs": "\n".join(source_excerpts(site)),
+                "types": " ".join(site.types),
+                "periods": " ".join(site.periods),
+            }
+            matched = [name for name, text in fields.items() if tokens & set(tokenize(text))]
+            hits.append(SearchHit(site=site, score=float(scores[i]), matched_fields=matched))
         return hits, len(candidates)
-
-    def _rrf(
-        self, candidates: list[int], score_sets: Iterable[tuple[str, ScoreVector]],
-    ) -> list[tuple[int, float]]:
-        fused: dict[int, float] = {}
-        for mode, scores in score_sets:
-            ranking = [i for i in candidates if mode != "bm25" or scores[i] > 0]
-            ranking.sort(key=lambda i: (-float(scores[i]), self.sites[i].id))
-            for rank, index in enumerate(ranking, 1):
-                fused[index] = fused.get(index, 0.0) + 1.0 / (RRF_K + rank)
-        return sorted(fused.items(), key=lambda item: (-item[1], self.sites[item[0]].id))
-
-    def hybrid(
-        self, request: SearchRequest, *, reranker: Reranker | None = None,
-    ) -> tuple[list[SearchHit], int]:
-        """Fuse full BM25 and E5 rankings of the same unmodified query."""
-        candidates = self._candidates(request)
-        if not candidates:
-            return [], 0
-        ranked = self._rrf(candidates, (
-            ("bm25", self.bm25.scores(request.query)),
-            ("semantic", self.semantic.scores(request.query)),
-        ))
-        total = len(ranked)
-        if reranker is not None:
-            indices = [i for i, _ in ranked[:RERANK_LIMIT]]
-            documents = [build_document(self.sites[i]) for i in indices]
-            scores = reranker.scores(request.query, documents)
-            # Stable sorting retains the fused order when the model cannot distinguish hits.
-            ranked = sorted(zip(indices, scores, strict=True), key=lambda item: -item[1])
-        tokens = set(tokenize(request.query))
-        return [self._hit(i, score, tokens) for i, score in ranked[:request.limit]], total
 
     def search_expanded(
         self, request: SearchRequest, queries: list[str],
@@ -235,15 +195,45 @@ class SearchEngine:
             not query.strip() or len(query) > 500 for query in queries
         ):
             raise ValueError("扩展检索查询必须非空、去重且不超过500字符。")
-        candidates = self._candidates(request)
+        members = None
+        if request.subdivision is not None:
+            if self.subdivisions is None:
+                raise SubdivisionUnavailable("来源省区索引尚未准备。")
+            members = self.subdivisions.ids(request.country, request.subdivision)
+        candidates = [
+            i for i, site in enumerate(self.sites)
+            if (request.type is None or request.type in site.types)
+            and matches_geography(site, request.country, request.region)
+            and (members is None or site.id in members)
+        ]
         if not candidates:
             return [], 0
-        score_sets: Iterable[ScoreVector] = (
+        score_sets: Iterable[NDArray[np.float32] | NDArray[np.float64]] = (
             self.semantic.scores_many(queries)
             if request.mode == "semantic"
             else (self.bm25.scores(query) for query in queries)
         )
-        ranked = self._rrf(candidates, ((request.mode, scores) for scores in score_sets))
+        fused: dict[int, float] = {}
+        for scores in score_sets:
+            ranking = [i for i in candidates if request.mode != "bm25" or scores[i] > 0]
+            ranking.sort(key=lambda i: (-float(scores[i]), self.sites[i].id))
+            for rank, index in enumerate(ranking, 1):
+                fused[index] = fused.get(index, 0.0) + 1.0 / (60 + rank)
+        ordered = sorted(fused, key=lambda i: (-fused[i], self.sites[i].id))
         tokens = {token for query in queries for token in tokenize(query)}
-        hits = [self._hit(i, score, tokens) for i, score in ranked[:request.limit]]
-        return hits, len(ranked)
+        hits = []
+        for i in ordered[:request.limit]:
+            site = self.sites[i]
+            fields = {
+                "title": site.title,
+                "names": " ".join(site.names),
+                "description": site.description,
+                "description_zh": site.description_zh,
+                "details": site.details,
+                "source_refs": "\n".join(source_excerpts(site)),
+                "types": " ".join(site.types),
+                "periods": " ".join(site.periods),
+            }
+            matched = [name for name, text in fields.items() if tokens & set(tokenize(text))]
+            hits.append(SearchHit(site=site, score=fused[i], matched_fields=matched))
+        return hits, len(fused)
