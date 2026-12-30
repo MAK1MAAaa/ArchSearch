@@ -129,6 +129,18 @@
   transform: translate(2px, -2px);
 }
 
+.site-header .site-tools {
+  grid-column: -2 / -1;
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: clamp(.65rem, 2vw, 1.5rem);
+  font-size: .875rem;
+  white-space: nowrap;
+}
+
+.site-tools a:hover { color: var(--header-accent); }
+
 .site-header .site-header-settings {
   display: inline-flex;
   grid-column: -2 / -1;

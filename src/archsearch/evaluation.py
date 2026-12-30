@@ -5,15 +5,19 @@ from __future__ import annotations
 import hashlib
 import json
 import math
+import platform
 import statistics
+import subprocess
 from collections.abc import Mapping, Sequence
 from dataclasses import dataclass
 from datetime import UTC, datetime
+from importlib.metadata import PackageNotFoundError, version
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 from time import perf_counter
 from typing import Any, Literal
 
+from archsearch import __version__
 from archsearch.config import DATA_DIR, MODEL_ID, MODEL_REVISION, TEXT_VERSION
 from archsearch.corpus import load_corpus
 from archsearch.domain import Site
@@ -98,7 +102,7 @@ def query_metrics(
 
 
 def build_pool(rankings: Rankings, query_ids: Sequence[str]) -> dict[str, set[str]]:
-    """Pool the top ten of all four conditions without inventing relevance labels."""
+    """Pool the top ten of every run without inventing relevance labels."""
     return {
         query_id: {
             site_id for queries in rankings.values() for site_id in queries.get(query_id, [])[:10]
@@ -174,7 +178,7 @@ def validate_qrels(
         len(site_set - judgments[query_id].keys()) for query_id, site_set in pool.items()
     )
     if missing_pool:
-        reasons.append(f"四组top10并集标注池仍有{missing_pool}对查询与资料未判定。")
+        reasons.append(f"各组前十条结果合并后仍有{missing_pool}对查询与资料未判定。")
     return judgments, reasons
 
 
@@ -202,6 +206,26 @@ def score_rankings(
             "per_query": per_query,
         }
     return results
+
+
+def comparison_rows(
+    metrics: dict[str, Any] | None, runs: dict[str, Any],
+) -> list[dict[str, Any]] | None:
+    """Join gated relevance scores to measured timings for the two local baselines."""
+    if metrics is None:
+        return None
+    return [
+        {
+            "method": run["mode"],
+            "language": run["language"],
+            "recall_at_5": metrics[run_id]["recall_at_5"],
+            "ndcg_at_10": metrics[run_id]["ndcg_at_10"],
+            "evaluated_queries": metrics[run_id]["evaluated_queries"],
+            "p95_elapsed_ms": run["p95_elapsed_ms"],
+            "api_cost_per_query_usd": 0.0,
+        }
+        for run_id, run in runs.items()
+    ]
 
 
 def gated_metrics(
@@ -263,10 +287,40 @@ def corpus_contract_hash(sites: list[Site]) -> str:
     ).encode("utf-8")).hexdigest()
 
 
+def _runtime_metadata() -> dict[str, Any]:
+    """Record the execution environment without user, host or filesystem identifiers."""
+    root = Path(__file__).resolve().parents[2]
+    git_head = None
+    if (root / ".git").exists():
+        try:
+            git_head = subprocess.check_output(
+                ["git", "rev-parse", "--verify", "HEAD"], cwd=root,
+                text=True, stderr=subprocess.DEVNULL, timeout=2,
+            ).strip()
+        except (OSError, subprocess.SubprocessError):
+            pass
+    packages: dict[str, str | None] = {}
+    for name in ("numpy", "torch", "sentence-transformers"):
+        try:
+            packages[name] = version(name)
+        except PackageNotFoundError:
+            packages[name] = None
+    return {
+        "archsearch": __version__,
+        "git_head": git_head,
+        "python": platform.python_version(),
+        "system": platform.system(),
+        "release": platform.release(),
+        "architecture": platform.machine(),
+        "device": "cpu",
+        "packages": packages,
+    }
+
+
 def evaluate_corpus(
     home: Path, output: Path, qrels: Path | None = None, queries: Path | None = None
 ) -> dict[str, Any]:
-    """Write four paired runs, a review pool, and an unscored annotation template."""
+    """Write paired runs, a review pool, and an unscored annotation template."""
     pairs = load_queries() if queries is None else load_queries(queries)
     query_ids = [pair.id for pair in pairs]
     query_contract_sha256 = query_contract_hash(pairs)
@@ -396,7 +450,10 @@ def evaluate_corpus(
     template_path = output.with_name(f"{output.stem}.qrels-{pool_signature[:12]}.template.json")
     if qrels is not None and qrels.resolve() in {output.resolve(), pool_path.resolve()}:
         raise ValueError("标注输入路径不得与报告或候选池输出路径相同。")
-    pool_scope = "同一语料、无过滤、BM25/E5×中文/英文四组各top10的并集；不是全语料穷尽相关性标注。"
+    pool_scope = (
+        f"同一语料、无过滤、共{len(runs)}组检索结果各取前十条合并去重，"
+        "未穷尽全语料相关资料。"
+    )
     write_json(
         pool_path,
         {
@@ -427,10 +484,12 @@ def evaluate_corpus(
         write_json(template_path, template)
     report: dict[str, Any] = {
         "generated_at": datetime.now(UTC).isoformat(),
+        "runtime": _runtime_metadata(),
         "status": "retrieval_incomplete"
         if not runs_complete
         else ("evaluated" if metrics is not None else "awaiting_manual_judgments"),
         "metrics": metrics,
+        "comparison": comparison_rows(metrics, runs),
         "metric_gate_reasons": reasons,
         "runs_complete": runs_complete,
         "corpus_sha256": corpus_sha256,
@@ -481,8 +540,11 @@ def evaluate_corpus(
             ),
             "no_relevant_queries": "无已标相关资料的查询指标为null，排除于宏平均并单独计数。",
             "latency": (
-                "四组串行计时前执行固定语义预热；mean/median/p95仅含预热后的查询编码与检索，"
+                "串行计时前执行固定语义预热；mean/median/p95仅含预热后的查询编码与检索，"
                 "p95使用最近秩法。cold_start_ms单独记录首次预热全过程，包含模型加载。"
+            ),
+            "api_cost_per_query_usd": (
+                "仅统计单次查询的外部 API 费用。BM25 和 E5 在本地运行，不计硬件和电费。"
             ),
         },
         "qrels": {

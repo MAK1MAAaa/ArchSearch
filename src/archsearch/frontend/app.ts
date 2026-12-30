@@ -1,6 +1,11 @@
 (() => {
   "use strict";
 
+  if (document.body.dataset.page === "judging") {
+    void mountJudging();
+    return;
+  }
+
   type SearchMode = "semantic" | "bm25";
 
   interface PeriodEvidence {
@@ -2114,3 +2119,351 @@
   updateSearchAvailability();
   refreshRuntime().then(finishLinkRestore).finally(() => { mapComparison?.restoreInitialViews(); initialStatePending = false; saveViewLink(); });
 })();
+
+async function mountJudging(): Promise<void> {
+  const J = ArchSearchJudging;
+  const el = <T extends HTMLElement = HTMLElement>(id: string): T => document.getElementById(id) as T;
+  const button = (id: string) => el<HTMLButtonElement>(id);
+  const message = (error: unknown) => error instanceof Error ? error.message : "读取本地标注失败。";
+  const reload = () => location.reload();
+
+  async function request<T>(method: string, body?: object): Promise<T> {
+    const response = await fetch(method === "POST" ? "/api/judging/confirm" : "/api/judging", {
+      method, headers: body ? { "Content-Type": "application/json" } : {},
+      body: body ? JSON.stringify(body) : undefined,
+    });
+    const data = await response.json();
+    if (!response.ok) {
+      if (response.status === 409) button("refresh").hidden = false;
+      throw new Error(typeof data.detail === "string" ? data.detail : "标注请求失败，请检查输入。");
+    }
+    return data;
+  }
+
+  let pool: ArchSearchJudging.Pool;
+  try {
+    pool = await request("GET");
+  } catch (error) {
+    el("load-message").textContent = message(error);
+    button("reload-pool").hidden = false;
+    button("reload-pool").onclick = reload;
+    return;
+  }
+
+  const rows = J.entries(pool.queries);
+  const nav = el("query-list");
+  const selectQuery = el<HTMLSelectElement>("query-select");
+  const selectItem = el<HTMLSelectElement>("candidate-select");
+  const form = el<HTMLFormElement>("mark-form");
+  const fields = el<HTMLFieldSetElement>("mark-fields");
+  const grades = Array.from(form.querySelectorAll<HTMLInputElement>('input[name="grade"]'));
+  const evidence = el<HTMLTextAreaElement>("evidence");
+  const assessor = el<HTMLInputElement>("assessor");
+  const progress = el<HTMLProgressElement>("progress");
+  const finalize = button("finalize");
+  const dialog = el<HTMLDialogElement>("review-dialog");
+  const output = el<HTMLOutputElement>("save-state");
+  const article = document.querySelector("article")!;
+  const number = (n: number) => String(n).padStart(2, "0");
+  const first = (group: number) => rows.findIndex(row => row.group === group);
+  let current = Math.max(0, J.nextPending(rows));
+  let saveTimer = 0;
+  let saving: Promise<boolean> | null = null;
+  let navigating = false;
+  let quoted = "";
+
+  function status(text: string, error = false): void {
+    output.value = text;
+    output.toggleAttribute("data-error", error);
+  }
+
+  function draft(): ArchSearchJudging.Draft {
+    const grade = grades.find(input => input.checked);
+    return {
+      assessor: assessor.value.trim(), evidence: evidence.value,
+      relevance: grade ? Number(grade.value) as ArchSearchJudging.Grade : null,
+    };
+  }
+
+  function dirty(): boolean {
+    return !fields.disabled && J.changed(pool, rows[current].candidate, draft());
+  }
+
+  function renderTotals(): void {
+    let count = 0;
+    pool.queries.forEach((query, i) => {
+      const done = query.candidates.filter(J.marked).length;
+      count += done;
+      const ratio = done + "/" + query.candidates.length;
+      const link = nav.children[i];
+      link.setAttribute("aria-current", String(rows[current].group === i));
+      link.lastElementChild!.textContent = ratio;
+      selectQuery.options[i].textContent = number(i + 1) + "　" + query.query_zh + "　" + ratio;
+    });
+    el("progress-count").textContent = count + " / " + rows.length;
+    progress.value = count;
+    const { query, index } = rows[current];
+    query.candidates.forEach((item, i) => {
+      selectItem.options[i].textContent = (J.marked(item) ? "已标 " : "资料 ") + number(i + 1) + " / " + query.candidates.length;
+    });
+    selectItem.selectedIndex = index;
+    finalize.disabled = pool.confirmed || count !== rows.length || !assessor.value.trim() || dirty();
+    finalize.textContent = pool.confirmed ? "已确认" : "确认全部标注";
+    button("clear-grade").disabled = draft().relevance === null;
+    el("scores").hidden = !pool.confirmed || !pool.comparison;
+  }
+
+  function showScores(): void {
+    const body = el("score-rows");
+    const format = (value: number | null, digits: number) => value == null ? "—" : value.toFixed(digits);
+    body.replaceChildren();
+    for (const row of pool.comparison ?? []) {
+      const tr = document.createElement("tr");
+      const method = row.method === "semantic" ? "E5" : row.method === "bm25" ? "BM25" : row.method;
+      for (const value of [method, row.language === "zh" ? "中文" : "英文", String(row.evaluated_queries),
+        format(row.recall_at_5, 4), format(row.ndcg_at_10, 4), format(row.p95_elapsed_ms, 1),
+        format(row.api_cost_per_query_usd, 4)]) {
+        tr.insertCell().textContent = value;
+      }
+      body.append(tr);
+    }
+  }
+
+  function setSource(link: HTMLAnchorElement, url: string): void {
+    const safe = J.sourceURL(url);
+    link.removeAttribute("href");
+    if (safe) link.href = safe;
+    link.hidden = !safe;
+  }
+
+  function render(): void {
+    const { query, group, candidate: item } = rows[current];
+    el("query-id").textContent = "查询 " + number(group + 1) + " / " + pool.queries.length;
+    el("query-zh").textContent = query.query_zh;
+    el("query-en").textContent = query.query_en;
+    el("site-title").textContent = item.title || "未命名资料";
+    el("site-id").textContent = "ID · " + item.site_id;
+    setSource(el<HTMLAnchorElement>("source"), item.source_uri);
+    for (const key of ["description", "details"] as const) {
+      const value = item[key].trim();
+      el(key).textContent = /^(?:none|null)$/i.test(value) ? "" : value;
+      el(key).hidden = !el(key).textContent;
+    }
+    el("excerpts").replaceChildren();
+    for (const ref of item.excerpts) {
+      const quote = document.createElement("blockquote");
+      quote.dir = "auto";
+      quote.textContent = ref.excerpt;
+      const link = document.createElement("a");
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = ref.title + " ↗";
+      setSource(link, ref.uri);
+      el("excerpts").append(link, quote);
+    }
+    article.scrollTop = 0;
+    quoted = "";
+    button("quote").disabled = true;
+    fields.disabled = assessor.disabled = pool.confirmed;
+    button("edit").hidden = !pool.confirmed;
+    button("prev").disabled = current === 0;
+    button("next").disabled = current === rows.length - 1;
+    grades.forEach(input => input.checked = Number(input.value) === item.relevance);
+    evidence.value = item.evidence;
+    assessor.value = pool.assessor;
+    status(pool.confirmed ? "已由标注人确认" : J.marked(item) ? "已保存" : item.evidence ? "依据已暂存" : "待标注");
+    selectItem.replaceChildren(...query.candidates.map(() => new Option()));
+    selectQuery.selectedIndex = group;
+    renderTotals();
+    const active = nav.children[group] as HTMLElement;
+    if (active.offsetTop < nav.scrollTop || active.offsetTop + active.offsetHeight > nav.scrollTop + nav.clientHeight) {
+      nav.scrollTop = active.offsetTop - nav.clientHeight / 3;
+    }
+  }
+
+  // Serialize revisioned writes. An edit made mid-request must use the returned revision.
+  async function flush(): Promise<boolean> {
+    clearTimeout(saveTimer);
+    if (fields.disabled) return true;
+    if (saving) return saving;
+    saving = (async () => {
+      button("retry").hidden = true;
+      while (dirty()) {
+        const { query, candidate } = rows[current];
+        const values = draft();
+        if (values.relevance !== null && !values.evidence.trim()) {
+          status("请填写判断依据或清除评分。", true);
+          return false;
+        }
+        status("正在保存…");
+        try {
+          const state = await request<ArchSearchJudging.Revision>("PUT", {
+            revision: pool.revision, query_id: query.query_id, site_id: candidate.site_id, ...values,
+          });
+          Object.assign(pool, state);
+          candidate.relevance = values.relevance;
+          candidate.evidence = values.evidence;
+          renderTotals();
+          status(J.marked(values) ? "已保存" : "草稿已保存");
+        } catch (error) {
+          status(message(error), true);
+          button("retry").hidden = !button("refresh").hidden;
+          return false;
+        }
+      }
+      return true;
+    })();
+    try { return await saving; } finally { saving = null; }
+  }
+
+  function edited(): void {
+    if (fields.disabled) return;
+    clearTimeout(saveTimer);
+    button("clear-grade").disabled = draft().relevance === null;
+    finalize.disabled = true;
+    if (!dirty() && !saving) {
+      status("无待保存更改");
+      renderTotals();
+      return;
+    }
+    status("待保存");
+    saveTimer = window.setTimeout(() => { void flush(); }, 550);
+  }
+
+  async function move(target: number, pending = false): Promise<void> {
+    if (navigating || target < 0 || target >= rows.length) return;
+    navigating = true;
+    try {
+      if (!await flush()) {
+        selectQuery.selectedIndex = rows[current].group;
+        selectItem.selectedIndex = rows[current].index;
+        if (!evidence.value.trim()) evidence.focus();
+        return;
+      }
+      const destination = pending ? J.nextPending(rows, current) : target;
+      if (destination < 0) {
+        status(pool.assessor ? "全部已标注，请复核并确认。" : "全部已标注，请填写标注人。");
+        (pool.assessor ? finalize : assessor).focus();
+        return;
+      }
+      current = destination;
+      render();
+      if (pending) article.focus();
+    } finally { navigating = false; }
+  }
+
+  pool.queries.forEach((query, group) => {
+    const link = document.createElement("button");
+    link.type = "button";
+    for (const label of [number(group + 1), query.query_zh, ""]) {
+      const part = document.createElement("span");
+      part.textContent = label;
+      link.append(part);
+    }
+    link.onclick = () => switchQuery(group);
+    nav.append(link);
+    selectQuery.add(new Option());
+  });
+  function switchQuery(group: number): void {
+    const pending = rows.findIndex(row => row.group === group && !J.marked(row.candidate));
+    void move(pending < 0 ? first(group) : pending);
+  }
+
+  selectQuery.onchange = () => switchQuery(selectQuery.selectedIndex);
+  selectItem.onchange = () => { void move(first(rows[current].group) + selectItem.selectedIndex); };
+  button("prev").onclick = () => { void move(current - 1); };
+  button("next").onclick = () => { void move(current + 1); };
+  button("clear-grade").onclick = () => {
+    grades.forEach(input => input.checked = false);
+    edited();
+  };
+  form.oninput = assessor.oninput = edited;
+  button("retry").onclick = () => { void flush(); };
+  button("refresh").onclick = reload;
+  form.onsubmit = event => {
+    event.preventDefault();
+    if (!J.marked(draft())) {
+      status("请选择相关程度并填写判断依据。", true);
+      if (!draft().evidence.trim()) evidence.focus();
+      else grades[0].focus();
+      return;
+    }
+    void move(current, true);
+  };
+
+  document.addEventListener("selectionchange", () => {
+    const selection = window.getSelection();
+    if (selection && !selection.isCollapsed && el("passage").contains(selection.anchorNode)
+      && el("passage").contains(selection.focusNode)) {
+      quoted = selection.toString().trim();
+      button("quote").disabled = !quoted;
+    }
+  });
+  button("quote").onclick = () => {
+    if (quoted) {
+      evidence.value = [evidence.value.trim(), quoted].filter(Boolean).join("\n");
+      quoted = "";
+      button("quote").disabled = true;
+      evidence.focus();
+      edited();
+    }
+  };
+  document.addEventListener("keydown", event => {
+    if (dialog.open || fields.disabled || event.isComposing || event.altKey || event.repeat) return;
+    if ((event.ctrlKey || event.metaKey) && event.key === "Enter") {
+      event.preventDefault();
+      form.requestSubmit();
+    } else if (!event.ctrlKey && !event.metaKey && /^[012]$/.test(event.key)
+      && !(event.target instanceof Element && event.target.matches("textarea,select,input:not([type=radio])"))) {
+      event.preventDefault();
+      grades[Number(event.key)].click();
+    }
+  });
+  window.addEventListener("beforeunload", event => {
+    if (saving || dirty()) {
+      event.preventDefault();
+      event.returnValue = true;
+    }
+  });
+
+  function openDialog(edit: boolean): void {
+    el("review-title").textContent = edit ? "重新编辑标注" : "确认全部标注";
+    el("review-message").textContent = edit
+      ? "保存新的判断后，现有确认将失效。修改完成后需要重新确认。"
+      : pool.assessor + "，请确认已逐条复核全部 " + rows.length + " 项评分及原文依据。";
+    button("accept").textContent = edit ? "开始修改" : "确认并查看对照";
+    dialog.returnValue = "";
+    dialog.showModal();
+  }
+  button("edit").onclick = () => openDialog(true);
+  finalize.onclick = () => openDialog(false);
+  dialog.onclose = async () => {
+    if (dialog.returnValue !== "accept") return;
+    if (pool.confirmed) {
+      fields.disabled = assessor.disabled = false;
+      button("edit").hidden = true;
+      el("scores").hidden = true;
+      status("修改后需重新确认");
+      return;
+    }
+    if (dirty() || saving || navigating) return;
+    navigating = finalize.disabled = fields.disabled = assessor.disabled = true;
+    try {
+      Object.assign(pool, await request<ArchSearchJudging.Revision>("POST", {
+        revision: pool.revision, assessor: pool.assessor,
+      }));
+      render();
+      showScores();
+      el("scores").scrollIntoView({ block: "nearest" });
+    } catch (error) {
+      status(message(error), true);
+      fields.disabled = assessor.disabled = false;
+      renderTotals();
+    } finally { navigating = false; }
+  };
+  progress.max = rows.length;
+  el("load-state").hidden = true;
+  el("ledger").hidden = false;
+  showScores();
+  render();
+}

@@ -1441,3 +1441,50 @@ test('a newer example wins even when the first directory request resolves last',
   await gate.run(async () => undefined, () => true, () => submitted.push('new'), () => assert.fail('new failure'));
   finish!(); await old; assert.deepEqual(submitted, ['new']);
 });
+
+interface Mark {
+  relevance: 0 | 1 | 2 | null;
+  evidence: string;
+}
+interface ReviewEntry { group: number; index: number; candidate: Mark }
+const judging = runInContext(`${compiled.outputText}\nArchSearchJudging;`, createContext({ URL })) as {
+  entries(queries: { candidates: Mark[] }[]): ReviewEntry[];
+  nextPending(rows: ReviewEntry[], after?: number): number;
+  changed(pool: { assessor: string }, saved: Mark, draft: Mark & { assessor: string }): boolean;
+  sourceURL(raw: string): string | null;
+};
+
+test('盲标按意图续标，零分有效，跳过的资料会回到队列', () => {
+  const rows = judging.entries([
+    { candidates: [{ relevance: 0, evidence: '无关的原文' }, { relevance: null, evidence: '草稿' }] },
+    { candidates: [{ relevance: 1, evidence: '部分符合' }, { relevance: 2, evidence: ' ' }] },
+  ]);
+  assert.equal(judging.nextPending(rows), 1);
+  assert.equal(judging.nextPending(rows, 1), 3);
+  assert.equal(judging.nextPending(rows, 3), 1);
+  rows[1].candidate.relevance = 2;
+  rows[3].candidate.evidence = '已补证据';
+  assert.equal(judging.nextPending(rows), -1);
+});
+
+test('未保存评分、标注人及证据变更均会触发保护', () => {
+  const stored = { assessor: '甲', relevance: 0 as const, evidence: '未提及目标' };
+  assert.equal(judging.changed(stored, stored, { ...stored }), false);
+  for (const edit of [{ assessor: '乙' }, { evidence: '' }, { relevance: null }]) {
+    assert.equal(judging.changed(stored, stored, { ...stored, ...edit }), true);
+  }
+});
+
+test('手填 JSON 的换行与标注人空格不应让只读浏览变成修改', () => {
+  const saved = { assessor: '  甲  ', relevance: 1 as const, evidence: '第一句\r\n第二句' };
+  assert.equal(judging.changed(saved, saved, {
+    assessor: '甲', relevance: 1, evidence: '第一句\n第二句',
+  }), false);
+});
+
+test('盲标只打开可验证的 HTTP(S) 来源地址', () => {
+  assert.equal(judging.sourceURL('https://example.org/source'), 'https://example.org/source');
+  for (const invalid of ['javascript:alert(1)', 'file:///report', '/relative', 'https://id@example.org']) {
+    assert.equal(judging.sourceURL(invalid), null);
+  }
+});
