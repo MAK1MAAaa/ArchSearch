@@ -234,8 +234,13 @@ def test_missing_or_invalid_usage_does_not_become_zero(usage: dict[str, Any]) ->
 
 @pytest.mark.parametrize("content", [
     None, [], "[]", '{"answer":{"ref":1,"ref":2}}', '{"answer":NaN}', '{"value":1e9999}',
-    '{"answer":"\\ud800"}', json.dumps({"answer": "x" * RESEARCH_MAX_OUTPUT_BYTES}),
-    json.dumps({"nested": [{"excerpt": KEYS[-1]}]}).replace("fixture", r"fixt\u0075re"),
+    '{"answer":"\\ud800"}',
+    # pytest puts the node ID in PYTEST_CURRENT_TEST, which is size-limited on Windows.
+    pytest.param(json.dumps({"answer": "x" * RESEARCH_MAX_OUTPUT_BYTES}), id="oversized-json"),
+    pytest.param(
+        json.dumps({"nested": [{"excerpt": KEYS[-1]}]}).replace("fixture", r"fixt\u0075re"),
+        id="escaped-credential",
+    ),
 ])
 def test_untrusted_generation_must_be_a_bounded_json_object(content: Any) -> None:
     manager = manager_for(lambda request: completion(content), keys=KEYS)
