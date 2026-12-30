@@ -1,0 +1,315 @@
+"""Bounded research tests with no model weights or external services."""
+
+from typing import Any
+
+import pytest
+
+from archsearch.agentic import AgenticResult, Method, run_agentic
+from archsearch.domain import Site, SourceReference
+from archsearch.index import IndexUnavailable
+from archsearch.llm import (
+    ConfigConflict,
+    LlmManager,
+    LlmSnapshot,
+    LlmUnavailable,
+    ResearchBudget,
+)
+from archsearch.reranking import Reranker
+from archsearch.search import SearchEngine, SearchHit, SearchRequest
+
+SNAPSHOT = LlmSnapshot("ollama", "http://127.0.0.1:11434", "fixture", 1)
+DIRECT: dict[str, list[str]] = {"queries": []}
+SUFFICIENT = {"supports": ["E1"], "gaps": [], "follow_up": None}
+ANSWER = {"claims": [{"text": "An ancient port.", "sources": ["E1"]}]}
+
+
+class Catalogue(SearchEngine):
+    def __init__(self, rankings: list[list[Site]]) -> None:
+        self.rankings = iter(rankings)
+        self.requests: list[SearchRequest] = []
+
+    def hybrid(
+        self, request: SearchRequest, *, reranker: Reranker | None = None,
+    ) -> tuple[list[SearchHit], int]:
+        self.requests.append(request)
+        return [SearchHit(site=s, score=1, matched_fields=[]) for s in next(self.rankings)], 3
+
+
+class Script(LlmManager):
+    def __init__(self, *replies: dict[str, Any] | Exception) -> None:
+        self.replies = iter(replies)
+        self.payloads: list[dict[str, Any]] = []
+        self.reserved: list[bool] = []
+
+    def research_json(
+        self, snapshot: LlmSnapshot, *, instruction: str, payload: dict[str, Any],
+        budget: ResearchBudget, allow_remote: bool = False, schema: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
+        assert not allow_remote
+        assert schema is not None and schema["additionalProperties"] is False
+        self.payloads.append(payload)
+        self.reserved.append(budget.reserve_answer)
+        budget._begin(snapshot)
+        reply = next(self.replies)
+        if isinstance(reply, Exception):
+            budget._record(snapshot.provider, None)
+            raise reply
+        budget._record(snapshot.provider, {"prompt_eval_count": 10, "eval_count": 2})
+        return reply
+
+
+def research(
+    engine: Catalogue, script: Script, method: Method = "agentic",
+    budget: ResearchBudget | None = None,
+) -> AgenticResult:
+    return run_agentic(
+        engine, SearchRequest(query="port", country="IT", type="port", limit=2),
+        method=method, llm=script, snapshot=SNAPSHOT, budget=budget or ResearchBudget(),
+    )
+
+
+def test_index_failure_after_planning_preserves_spend_and_first_ranking(
+    sample_sites: list[Site],
+) -> None:
+    class Unavailable(Catalogue):
+        def hybrid(
+            self, request: SearchRequest, *, reranker: Reranker | None = None,
+        ) -> tuple[list[SearchHit], int]:
+            if self.requests:
+                raise IndexUnavailable("索引已变更")
+            return super().hybrid(request, reranker=reranker)
+
+    result = research(Unavailable([sample_sites]), Script({"queries": ["harbor"]}))
+    assert result.stop_reason == "index_error" and result.error == "索引已变更"
+    assert len(result.results) == 2 and result.answer is None
+    assert result.retrieval_attempts == 1 and result.retrieval_input_tokens == 10
+
+
+def test_adaptive_direct_vs_required_decomposition(sample_sites: list[Site]) -> None:
+    direct = research(Catalogue([sample_sites]), Script(DIRECT), "adaptive")
+    assert direct.stop_reason == "direct" and direct.retrieval_attempts == 1
+    assert direct.rounds[0].queries == ["port"] and direct.answer is None
+    refused = research(Catalogue([sample_sites]), Script(DIRECT), "decompose")
+    assert refused.error and refused.stop_reason == "invalid_response"
+    assert refused.results == direct.results
+
+
+@pytest.mark.parametrize("method", ["decompose", "adaptive"])
+def test_v4_rrf_filters_and_normalization(sample_sites: list[Site], method: Method) -> None:
+    east, bath, west = sample_sites
+    engine = Catalogue([[east, west], [west, bath]])
+    result = research(engine, Script({"queries": [" ＰＯＲＴ ", "western"]}), method)
+    assert [req.query for req in engine.requests] == ["port", "western"]
+    assert all(req.type == "port" and req.country == "IT" for req in engine.requests)
+    assert result.stop_reason == "decomposed" and result.total_candidates == 3
+    assert len(result.results) == 2 and result.results[0].site == west
+    assert result.results[0].score == pytest.approx(1 / 61 + 1 / 62)
+
+
+def test_three_rounds_bind_verified_sources_and_split_cost(sample_sites: list[Site]) -> None:
+    east, bath, west = sample_sites
+    script = Script(
+        DIRECT,
+        {"supports": ["E1"], "gaps": ["western"], "follow_up": "west"},
+        {"supports": ["E1"], "gaps": ["eastern"], "follow_up": "east"},
+        {"supports": ["E1", "E3"], "gaps": ["date"], "follow_up": "dates"},
+        {"claims": [{"text": "Two ancient ports.", "sources": ["E1", "E3"]}]},
+    )
+    budget = ResearchBudget()
+    result = research(Catalogue([[east], [east, bath], [west]]), script, budget=budget)
+    assert result.stop_reason == "round_limit" and result.gaps == ["date"]
+    assert result.answer == "Two ancient ports.〔E1〕〔E3〕"
+    assert [c.site_id for c in result.citations] == [east.id, west.id]
+    assert all(c.claim == "Two ancient ports." for c in result.citations)
+    assert [r.new_site_ids for r in result.rounds] == [[east.id], [bath.id], [west.id]]
+    assert [r.queries for r in result.rounds] == [["port"], ["west"], ["east"]]
+    assert result.retrieval_attempts == 4 and budget.attempts == 5
+    assert result.retrieval_input_tokens == 40 and result.retrieval_output_tokens == 8
+    assert budget.input_tokens == 50 and budget.output_tokens == 10
+    assert script.reserved == [True, True, True, True, False]
+    assert script.payloads[0] == {"question": "port"}
+    snippets = script.payloads[-1]["evidence"]
+    assert [s["id"] for s in snippets] == ["E1", "E3"]
+    assert all(set(s) == {"id", "title", "excerpt"} for s in snippets)
+
+
+def test_only_local_excerpt_and_url_are_used(sample_sites: list[Site]) -> None:
+    site = sample_sites[0]
+    ref = SourceReference(
+        id="ref", title="Entry", publisher="Fixture", uri=site.source_uri,
+        excerpt="Ancient port. " + "a" * 500,
+    )
+    site = site.model_copy(update={
+        "source_refs": [
+            ref.model_copy(update={"id": "translation:1", "excerpt": "Invented port."}), ref,
+        ],
+    })
+    result = research(Catalogue([[site]]), Script(DIRECT, SUFFICIENT, ANSWER))
+    assert result.stop_reason == "sufficient" and not result.error
+    citation, = result.citations
+    assert citation.source_id == ref.id and citation.uri == ref.uri
+    assert citation.excerpt == ref.excerpt[:320]
+
+
+@pytest.mark.parametrize("bad_reply", [
+    {"claims": [{"text": "Wrong ID.", "sources": ["E2"]}]},
+    {"claims": [{"text": "http://made.up/", "sources": ["E1"]}]},
+    {"claims": [{"text": "Fake〔E2〕", "sources": ["E1"]}]},
+    {"claims": [{"text": "Claim", "sources": ["E1"], "uri": "https://made.up"}]},
+    {"claims": [{"text": "Claim", "sources": []}]},
+])
+def test_untrusted_claims_rejected_atomically(
+    sample_sites: list[Site], bad_reply: dict[str, Any],
+) -> None:
+    result = research(Catalogue([sample_sites]), Script(DIRECT, SUFFICIENT, bad_reply))
+    assert result.error and result.stop_reason == "invalid_response"
+    assert result.answer is None and not result.citations
+    assert result.results and result.evidence
+
+
+def test_no_new_evidence_stops_and_keeps_verified_partial_answer(
+    sample_sites: list[Site],
+) -> None:
+    verdict = {"supports": ["E1"], "gaps": ["age"], "follow_up": "dating"}
+    result = research(Catalogue([sample_sites] * 2), Script(DIRECT, verdict, ANSWER))
+    assert result.stop_reason == "no_new_evidence" and result.gaps == ["age"]
+    assert result.answer and len(result.evidence) == 3
+
+
+def test_refusal_and_repeated_followup(sample_sites: list[Site]) -> None:
+    verdict = {"supports": [], "gaps": ["age"], "follow_up": "PORT"}
+    result = research(Catalogue([sample_sites]), Script(DIRECT, verdict))
+    assert result.stop_reason == "no_followup" and result.gaps == ["age"]
+    assert not result.answer and not result.citations
+    empty = research(Catalogue([[]]), Script(DIRECT))
+    assert empty.stop_reason == "no_evidence" and not empty.answer
+
+
+def test_model_errors_preserve_rankings_and_propagate_revision_conflict(
+    sample_sites: list[Site],
+) -> None:
+    result = research(Catalogue([sample_sites]), Script(LlmUnavailable("offline")))
+    assert result.results and result.stop_reason == "model_error" and result.error == "offline"
+    assert result.retrieval_input_tokens is None
+    with pytest.raises(ConfigConflict):
+        research(Catalogue([sample_sites]), Script(ConfigConflict()))
+
+
+def test_budget_checks_before_search_and_after_response(sample_sites: list[Site]) -> None:
+    budget = ResearchBudget(cancelled=lambda: True)
+    result = research(Catalogue([]), Script(), budget=budget)
+    assert result.stop_reason == "cancelled" and result.error
+    budget = ResearchBudget()
+    budget.deadline = 0
+    assert research(Catalogue([]), Script(), budget=budget).stop_reason == "timeout"
+    script = Script(DIRECT)
+    budget = ResearchBudget(cancelled=lambda: bool(script.payloads))
+    result = research(Catalogue([sample_sites]), script, budget=budget)
+    assert result.results and result.stop_reason == "cancelled" and not result.answer
+    assert not budget.reserve_answer
+
+
+def test_retry_usage_keeps_one_call_for_generation(sample_sites: list[Site]) -> None:
+    budget = ResearchBudget()
+    # Two earlier transport attempts in the same research session consumed the allowance.
+    budget._begin(SNAPSHOT)
+    budget._begin(SNAPSHOT)
+    verdict = {"supports": ["E1"], "gaps": ["date"], "follow_up": "more"}
+    result = research(Catalogue([sample_sites]), Script(DIRECT, verdict, ANSWER), budget=budget)
+    assert result.stop_reason == "budget_exhausted" and result.gaps == ["date"]
+    assert result.answer and len(result.rounds) == 1
+    assert budget.attempts == 5 and result.retrieval_attempts == 4
+
+
+def test_invalid_verification_cannot_trigger_generation(sample_sites: list[Site]) -> None:
+    verdict = {"supports": ["E9"], "gaps": [], "follow_up": None}
+    result = research(Catalogue([sample_sites]), Script(DIRECT, verdict))
+    assert result.stop_reason == "invalid_response" and result.error
+    assert result.evidence and not result.answer and not result.citations
+
+
+def test_mixed_length_rankings_and_generation_failure(sample_sites: list[Site]) -> None:
+    script = Script({"queries": ["east"]}, SUFFICIENT, LlmUnavailable("offline"))
+    result = research(Catalogue([sample_sites[:1], sample_sites[1:]]), script)
+    assert result.error == "offline" and result.stop_reason == "model_error"
+    assert result.retrieval_attempts == 2 and result.retrieval_input_tokens == 20
+    assert len(result.evidence) == 3 and not result.citations and not result.answer
+
+
+def test_followup_can_cite_another_passage_of_the_same_site(sample_sites: list[Site]) -> None:
+    site = sample_sites[0]
+    script = Script(
+        {"queries": ["harbor"]},
+        {"supports": ["E1"], "gaps": ["excavation"], "follow_up": "excavated"},
+        {"supports": ["E1", "E2"], "gaps": [], "follow_up": None},
+        {"claims": [{"text": site.details, "sources": ["E2"]}]},
+    )
+    result = research(Catalogue([[site]] * 3), script)
+    assert result.stop_reason == "sufficient"
+    assert [r.new_site_ids for r in result.rounds] == [[site.id], [site.id]]
+    assert [e.excerpt for e in result.evidence] == [site.description, site.details]
+    citation, = result.citations
+    assert citation.source_id == f"{site.id}:details" and citation.excerpt == site.details
+    assert len(result.results) == 1
+
+
+def test_same_excerpt_in_different_fields_does_not_extend_research(
+    sample_sites: list[Site],
+) -> None:
+    site = sample_sites[0].model_copy(update={"details": sample_sites[0].description})
+    verdict = {"supports": ["E1"], "gaps": ["age"], "follow_up": "surviving"}
+    result = research(Catalogue([[site]] * 2), Script(DIRECT, verdict, ANSWER))
+    assert result.stop_reason == "no_new_evidence"
+    assert len(result.evidence) == 1 and not result.rounds[-1].new_site_ids
+
+
+def test_long_passage_keeps_the_original_text_around_each_match(sample_sites: list[Site]) -> None:
+    description = "Ancient port. " + "Unrelated sentence. " * 35 + "考古发掘始于晚清。"
+    site = sample_sites[0].model_copy(update={"description": description})
+    script = Script(
+        DIRECT,
+        {"supports": ["E1"], "gaps": ["发掘年代"], "follow_up": "考古发掘"},
+        {"supports": ["E2"], "gaps": [], "follow_up": None},
+        {"claims": [{"text": "考古发掘始于晚清。", "sources": ["E2"]}]},
+    )
+    result = research(Catalogue([[site]] * 2), script)
+    assert result.stop_reason == "sufficient"
+    first, last = result.evidence
+    assert first.excerpt.startswith("Ancient port.") and "考古发掘" in last.excerpt
+    assert first.source_id == last.source_id == f"{site.id}:description"
+    citation, = result.citations
+    assert citation.excerpt == last.excerpt and citation.excerpt in description
+    assert len(citation.excerpt) <= 320
+
+
+def test_quoted_name_limits_evidence_without_changing_the_original_request(
+    sample_sites: list[Site],
+) -> None:
+    # A more highly ranked place with a similar name must not enter the evidence prompt.
+    places = [
+        sample_sites[0].model_copy(update={"title": "Romeo"}),
+        sample_sites[1].model_copy(update={"title": "Rome"}),
+    ]
+    engine = Catalogue([places, places])
+    model = Script(DIRECT, SUFFICIENT, ANSWER)
+    result = run_agentic(
+        engine, SearchRequest(query="查找“Rome”的古迹"), method="agentic", llm=model,
+        snapshot=SNAPSHOT, budget=ResearchBudget(),
+    )
+    assert [request.query for request in engine.requests] == ["查找“Rome”的古迹", "Rome"]
+    assert [item.title for item in result.evidence] == ["Rome"]
+    assert [item["title"] for item in model.payloads[1]["evidence"]] == ["Rome"]
+    assert result.citations[0].site_id == places[1].id
+
+
+@pytest.mark.parametrize("name", ['"Unknown"', "「无此原名」"])
+def test_no_reference_to_quoted_name_prevents_generation(
+    name: str, sample_sites: list[Site],
+) -> None:
+    model = Script(DIRECT)
+    result = run_agentic(
+        Catalogue([sample_sites, sample_sites]), SearchRequest(query=f"Find {name}"),
+        method="agentic", llm=model, snapshot=SNAPSHOT, budget=ResearchBudget(),
+    )
+    assert result.stop_reason == "no_evidence" and result.answer is None and result.results
+    assert result.evidence == [] and len(model.payloads) == 1

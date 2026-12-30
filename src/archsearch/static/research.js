@@ -1,6 +1,10 @@
 "use strict";
 const ArchSearchResearch = (() => {
     "use strict";
+    const methods = {
+        bm25: "BM25", semantic: "E5", hybrid: "Hybrid · RRF", rerank: "Hybrid + 重排",
+        decompose: "查询拆解", adaptive: "自适应检索", agentic: "Agentic RAG",
+    };
     function descriptionLabel(site, language) {
         if (language === "zh") {
             if (site.source_refs?.some((source) => source.id === `translation:wikidata:${site.id.slice(3)}`))
@@ -396,7 +400,7 @@ const ArchSearchResearch = (() => {
             queries: [...item.queries], elapsed_ms: item.elapsed_ms,
             ranking_method: item.applied ? "rrf" : "original", reason: item.reason };
     }
-    const parameterNames = ["q", "mode", "type", "limit", "country", "region", "subdivision", "enhance"];
+    const parameterNames = ["q", "mode", "type", "limit", "country", "region", "subdivision", "enhance", "method"];
     function normalizeRequest(request) {
         const query = request.query.trim();
         if (!query || Array.from(query).length > 500) {
@@ -416,7 +420,12 @@ const ArchSearchResearch = (() => {
         const subdivision = normalizeSubdivision(scope.country, request.subdivision);
         if (request.enhance !== undefined && typeof request.enhance !== "boolean")
             throw new Error("LLM 增强参数必须是布尔值。");
+        if (request.method !== undefined && (!Object.prototype.hasOwnProperty.call(methods, request.method)
+            || request.enhance || (request.method === "bm25") !== (request.mode === "bm25"))) {
+            throw new Error("实验方法与检索方式或增强设置不匹配。");
+        }
         return { query, mode: request.mode, type, limit: request.limit,
+            ...(request.method ? { method: request.method } : {}),
             ...(scope.country ? { country: scope.country } : {}), ...(scope.region ? { region: scope.region } : {}), ...(subdivision ? { subdivision } : {}),
             ...(request.enhance === true ? { enhance: true } : {}) };
     }
@@ -447,6 +456,7 @@ const ArchSearchResearch = (() => {
             const request = normalizeRequest({
                 query: parameters.get("q") ?? "",
                 mode,
+                ...(parameters.has("method") ? { method: parameters.get("method") } : {}),
                 type: parameters.get("type"),
                 limit: Number(limit),
                 country: parameters.get("country"), region: parameters.get("region"),
@@ -469,6 +479,8 @@ const ArchSearchResearch = (() => {
         if (normalized) {
             url.searchParams.set("q", normalized.query);
             url.searchParams.set("mode", normalized.mode);
+            if (normalized.method)
+                url.searchParams.set("method", normalized.method);
             url.searchParams.set("type", normalized.type ?? "");
             url.searchParams.set("limit", String(normalized.limit));
             if (normalized.country)
@@ -597,7 +609,8 @@ const ArchSearchResearch = (() => {
     }
     function createExport(request, response, exportedAt, map = null, selection = { site: null, phase: null }, selectedSite = null, browse = null, spatial = null, registeredAreas = null, currentCorpusVersion = response.corpus_version, currentRegisteredAreasVersion = registeredAreas?.version ?? null, comparison = null) {
         const normalized = normalizeRequest(request);
-        if (normalized.query !== response.query || normalized.mode !== response.mode) {
+        if (normalized.query !== response.query || normalized.mode !== response.mode
+            || normalized.method !== response.experiment?.method) {
             throw new Error("导出请求必须与成功响应的查询和检索方式一致。");
         }
         validateSubdivisionResponse(normalized, response);
@@ -761,7 +774,7 @@ const ArchSearchResearch = (() => {
             },
         };
     }
-    return { parseLink, parseView, parseBrowse, parseComparison, buildLink, createExport, createSiteExport, selectSearchExportEvidence, descriptionLabel, searchPhrases, createExampleIntent, validYear, automaticPhaseYear, normalizeBBox, parseBBox, normalizeSubdivision, validateSubdivisionResponse, validateEnhancement, parseMinasSource, minasSourceFields, parseMerimeeSource, merimeeSourceFields };
+    return { methods, parseLink, parseView, parseBrowse, parseComparison, buildLink, createExport, createSiteExport, selectSearchExportEvidence, descriptionLabel, searchPhrases, createExampleIntent, validYear, automaticPhaseYear, normalizeBBox, parseBBox, normalizeSubdivision, validateSubdivisionResponse, validateEnhancement, parseMinasSource, minasSourceFields, parseMerimeeSource, merimeeSourceFields };
 })();
 // The review client never receives ranking positions, scores or retrieval methods.
 var ArchSearchJudging;

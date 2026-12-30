@@ -12,6 +12,11 @@
         return node;
     }
     const ui = {
+        basic: byId("mode-basic", HTMLInputElement),
+        research: byId("mode-research", HTMLInputElement),
+        experiment: byId("mode-experiment", HTMLInputElement),
+        method: document.getElementById("experiment-method"),
+        researchResult: byId("experiment-result", HTMLElement),
         form: byId("search-form", HTMLFormElement), query: byId("query", HTMLInputElement), searchButton: byId("search-button", HTMLButtonElement),
         buttonLabel: byId("search-button-label", HTMLSpanElement),
         examplesMenu: byId("workspace-examples", HTMLDetailsElement),
@@ -169,8 +174,29 @@
             return "原始值 0（未转换纪年）";
         return value < 0 ? `公元前 ${Math.abs(value)} 年` : `公元 ${value} 年`;
     }
-    function currentMode() {
-        return "semantic";
+    function selectedMethod() {
+        if (ui.research.checked)
+            return "agentic";
+        return ui.experiment.checked ? ui.method.value : undefined;
+    }
+    function needsDialogue(method) {
+        return method === "decompose" || method === "adaptive" || method === "agentic";
+    }
+    function restoreMethod(request) {
+        if (request.method) {
+            ui.experiment.checked = true;
+            ui.method.value = request.method;
+        }
+        else {
+            ui.basic.checked = true;
+            llmView?.setRequested(request.enhance === true);
+        }
+        ui.method.hidden = !ui.experiment.checked;
+    }
+    function modeName(data) {
+        if (data?.experiment)
+            return ArchSearchResearch.methods[data.experiment.method];
+        return data?.enhancement?.applied ? "LLM · RRF" : "语义检索";
     }
     function announce(message) {
         ui.announcement.textContent = message;
@@ -196,9 +222,17 @@
     }
     const DEFAULT_SEARCH_LIMIT = 10;
     function formRequest() {
+        const method = selectedMethod();
+        const query = ui.query.value.trim();
+        const original = initialLink.request;
+        const scope = original?.query === query ? {
+            type: original.type, limit: original.limit, country: original.country, region: original.region,
+            subdivision: original.subdivision,
+        } : { type: null, limit: DEFAULT_SEARCH_LIMIT };
         return {
-            query: ui.query.value.trim(), mode: currentMode(), type: null,
-            limit: DEFAULT_SEARCH_LIMIT, ...llmView?.requestOptions(),
+            query, mode: method === "bm25" ? "bm25" : "semantic", ...scope,
+            ...(method ? { method } : llmView?.requestOptions()),
+            ...(needsDialogue(method) ? { llm_revision: llmView?.getConfig()?.revision } : {}),
         };
     }
     function sameRequest(left, right) {
@@ -206,10 +240,10 @@
             && (left.country ?? null) === (right.country ?? null) && (left.region ?? null) === (right.region ?? null)
             && (left.subdivision ?? null) === (right.subdivision ?? null)
             && (left.enhance === true) === (right.enhance === true)
-            && (!left.enhance || left.llm_revision === right.llm_revision);
+            && left.method === right.method && left.llm_revision === right.llm_revision;
     }
     function modeAvailable(mode) {
-        return !state.restoringLink && state.corpusReady && mode === "semantic" && state.semanticReady;
+        return !state.restoringLink && state.corpusReady && (mode === "bm25" || state.semanticReady);
     }
     function safeLink(value, label, className) {
         try {
@@ -265,17 +299,19 @@
         return (await readApi(path, options)).data;
     }
     function updateSearchAvailability() {
-        const available = modeAvailable("semantic");
-        const enhancementReady = !llmView?.enabled() || llmView.ready();
+        const method = selectedMethod();
+        const available = modeAvailable(method === "bm25" ? "bm25" : "semantic");
+        const enhancementReady = !!method || !llmView?.enabled() || llmView.ready();
         const samePending = state.searching && state.activeSearch !== null && sameRequest(state.activeSearch, formRequest());
         ui.searchButton.disabled = !available || !enhancementReady || samePending;
-        ui.buttonLabel.textContent = state.searching ? samePending ? "检索中" : "更新检索" : "开始检索";
+        ui.buttonLabel.textContent = state.searching ? samePending ? "检索中" : "更新检索" : method === "agentic" ? "开始研究" : "开始检索";
         ui.cancelSearch.disabled = !state.searching;
         ui.cancelSearch.hidden = !state.searching;
         ui.searchProgress.hidden = !state.searching && !state.searchFeedback;
         if (state.searching) {
-            const status = state.activeSearch?.enhance ? "正在扩展查询并检索本地资料。" : "正在检索本地资料。";
-            const model = "首次语义检索可能需要加载本地模型。";
+            const status = needsDialogue(state.activeSearch?.method) ? "正在分析问题并核对本地资料。"
+                : state.activeSearch?.enhance ? "正在扩展查询并检索本地资料。" : "正在检索本地资料。";
+            const model = state.activeSearch?.mode === "bm25" ? "" : "首次语义检索可能需要加载本地模型。";
             const retained = state.completedSearch ? "上次结果仍可查看。" : "";
             ui.progressLabel.textContent = status + model + retained;
         }
@@ -285,7 +321,7 @@
         ui.retrySearch.disabled = state.failedSearch === null || state.searching || !modeAvailable(state.failedSearch.mode)
             || (state.failedSearch.enhance === true && !llmView?.ready());
         ui.retrySearch.title = state.failedSearch ? `恢复并重试：${state.failedSearch.query}` : "";
-        ui.activeMode.textContent = state.completedSearch?.response.enhancement?.applied ? "LLM · RRF" : "语义检索";
+        ui.activeMode.textContent = modeName(state.completedSearch?.response);
         ui.preparationNote.hidden = !state.statusLoaded || state.semanticReady;
         document.querySelectorAll("[data-query-zh]").forEach((button) => {
             const query = button.dataset.queryZh;
@@ -755,10 +791,79 @@
         ui.mapEmptyLabel.hidden = true;
         fitMap();
     }
-    function scoreLabel(score, _mode, fused = false) {
+    function scoreLabel(score, data) {
         if (!Number.isFinite(score))
             return "未提供分数";
-        return fused ? `RRF 分数 ${score.toFixed(5)}` : `语义分数 ${score.toFixed(3)}`;
+        const method = data.experiment?.method;
+        if (method === "rerank")
+            return `重排分数 ${score.toFixed(4)}`;
+        if (data.enhancement?.applied || (method && method !== "semantic" && method !== "bm25"))
+            return `RRF 分数 ${score.toFixed(5)}`;
+        return `${data.mode === "bm25" ? "BM25" : "语义"}分数 ${score.toFixed(3)}`;
+    }
+    function renderExperiment(trace) {
+        const pane = ui.researchResult;
+        pane.replaceChildren();
+        pane.hidden = !trace?.rounds;
+        if (!trace?.rounds)
+            return;
+        const stops = {
+            direct: "直接检索", decomposed: "已拆解问题", sufficient: "模型判断证据充分", no_new_evidence: "未找到新证据",
+            no_followup: "没有新的补查方向", round_limit: "已达轮次上限", no_evidence: "证据不足",
+            model_error: "模型不可用", budget_exhausted: "请求额度不足", invalid_response: "模型输出无效",
+            cancelled: "已取消", timeout: "已超时", request_limit: "已达请求上限", index_error: "检索中断",
+        };
+        const sources = new Map();
+        for (const item of trace.evidence ?? []) {
+            const record = element("details");
+            const open = element("button", null, "资料档案");
+            open.type = "button";
+            open.addEventListener("click", () => { void selectSite(item.site_id, { opener: open, showDetail: true }); });
+            record.append(element("summary", null, `〔${item.id}〕${item.title}`), element("blockquote", null, item.excerpt), open, safeLink(item.uri, `来源 · ${item.source_id}`));
+            sources.set(item.id, record);
+        }
+        if (trace.answer) {
+            const answer = element("p", "research-answer");
+            for (const part of trace.answer.split(/(〔E\d+〕)/u)) {
+                const source = sources.get(part.slice(1, -1));
+                if (!source || !/^〔E\d+〕$/u.test(part)) {
+                    answer.append(document.createTextNode(part));
+                    continue;
+                }
+                const link = element("button", null, part);
+                link.type = "button";
+                link.setAttribute("aria-label", `查看原文 ${part}`);
+                link.addEventListener("click", () => {
+                    source.open = true;
+                    source.querySelector("summary")?.focus();
+                    source.scrollIntoView({ block: "nearest" });
+                });
+                answer.append(link);
+            }
+            pane.append(element("strong", null, "模型回答 · 待核实"), answer);
+        }
+        else if (trace.method === "agentic") {
+            pane.append(element("strong", null, trace.error ? "研究未完成" : "现有证据不足，暂不作答"));
+        }
+        if (trace.error)
+            pane.append(element("p", "research-gap", trace.error));
+        for (const gap of trace.gaps ?? [])
+            pane.append(element("p", "research-gap", `待核实 · ${gap}`));
+        pane.append(...sources.values());
+        const time = (ms = 0) => `${Math.round(ms)} ms`;
+        const log = element("details", "result-queries");
+        log.append(element("summary", null, `${stops[trace.stop_reason ?? ""] ?? "检索已停止"} · ${trace.rounds.length} 轮 · ${trace.attempts} 次请求`), element("p", null, `${trace.local ? "本机" : "远程"} · ${trace.model} · 规划 ${time(trace.planning_ms)}`));
+        trace.rounds.forEach((round, index) => {
+            log.append(element("p", null, `第 ${index + 1} 轮 · 检索 ${time(round.elapsed_ms)} · 核验 ${time(round.verification_ms)}`));
+            const queries = element("ol");
+            for (const query of round.queries)
+                queries.append(element("li", null, query));
+            log.append(queries);
+            if (round.gaps.length)
+                log.append(element("p", null, `待核实 · ${round.gaps.join(" / ")}`));
+        });
+        log.append(element("p", null, `检索合计 ${time(trace.retrieval_ms)} · 生成 ${time(trace.generation_ms)}`), element("p", null, `输入 / 输出 token · ${trace.input_tokens ?? "未知"} / ${trace.output_tokens ?? "未知"}`), element("p", null, `API 费用 · ${trace.api_cost_usd == null ? "未知" : trace.api_cost_usd + " 美元"}`));
+        pane.append(log);
     }
     function renderResults(data, context) {
         const previousFocus = document.activeElement;
@@ -782,7 +887,8 @@
         ui.list.replaceChildren();
         ui.resultCount.textContent = String(state.results.length).padStart(2, "0");
         ArchSearchWorkspace.setSearchResultCount(state.results.length);
-        ui.activeMode.textContent = data.enhancement?.applied ? "LLM · RRF" : "语义检索";
+        ui.activeMode.textContent = modeName(data);
+        renderExperiment(data.experiment);
         ui.enhancementQueries.replaceChildren();
         const enhanced = data.enhancement;
         if (enhanced?.queries.length) {
@@ -798,11 +904,13 @@
         const totalScope = totalCount ? `${totalCount} 条资料` : "当前语料";
         const queryHighlight = element("strong", "result-query-highlight", `「${data.query}」`);
         if (state.results.length > 0) {
-            const methodPhrase = enhanced?.applied
-                ? `通过 ${enhanced.model} 扩展检索并以 RRF 融合排序，从 ${totalScope} 中选出 ${state.results.length} 条候选资料。`
-                : enhanced
-                    ? `完成本地语义检索，从 ${totalScope} 中选出 ${state.results.length} 条相近候选（${enhanced.model} 增强未完成，已回退原查询）。`
-                    : `完成本地语义检索，从 ${totalScope} 中选出 ${state.results.length} 条相近候选。`;
+            const methodPhrase = data.experiment
+                ? `使用 ${modeName(data)}，从 ${totalScope} 中选出 ${state.results.length} 条候选资料。`
+                : enhanced?.applied
+                    ? `通过 ${enhanced.model} 扩展检索并以 RRF 融合排序，从 ${totalScope} 中选出 ${state.results.length} 条候选资料。`
+                    : enhanced
+                        ? `完成本地语义检索，从 ${totalScope} 中选出 ${state.results.length} 条相近候选（${enhanced.model} 增强未完成，已回退原查询）。`
+                        : `完成本地语义检索，从 ${totalScope} 中选出 ${state.results.length} 条相近候选。`;
             ui.resultSummary.replaceChildren(document.createTextNode("已围绕 "), queryHighlight, document.createTextNode(` ${methodPhrase}`));
         }
         else {
@@ -810,9 +918,9 @@
             ui.resultSummary.replaceChildren(document.createTextNode("已围绕 "), queryHighlight, document.createTextNode(` 完成检索，在 ${totalScope} 中未找到匹配候选${fallbackNote}。`));
         }
         const metaEntries = [
-            ["检索方式", enhanced?.applied ? "LLM · RRF" : "本地语义检索"],
+            ["检索方式", data.experiment || enhanced?.applied ? modeName(data) : "本地语义检索"],
             ["候选范围", totalCount ? `${totalCount} 条` : "本地语料"],
-            ["检索耗时", elapsed],
+            [data.experiment?.method === "agentic" ? "问答总耗时" : "检索耗时", elapsed],
             ["语料版本", data.corpus_version],
         ];
         if (enhanced?.applied) {
@@ -854,7 +962,7 @@
             if (excerpt.lang === "fr" || excerpt.lang === "pt-BR")
                 titleArea.querySelector("h3").lang = excerpt.lang;
             const metadata = element("div", "result-metadata");
-            metadata.append(element("span", "result-coordinate", coordinateLabel(site)), element("span", "result-score", scoreLabel(result.score, data.mode, data.enhancement?.applied === true)));
+            metadata.append(element("span", "result-coordinate", coordinateLabel(site)), element("span", "result-score", scoreLabel(result.score, data)));
             const viewHint = element("span", "result-view-hint");
             viewHint.hidden = true;
             card.append(top, element("p", "result-excerpt-label", excerpt.label), description, metadata, viewHint);
@@ -1002,8 +1110,13 @@
         updateSearchAvailability();
     }
     function prepareLinkedSearch(request) {
+        if (request.method) {
+            restoreMethod(request);
+            state.searchFeedback = "已恢复实验条件，点击开始按钮运行本次实验。";
+            return false;
+        }
         if (request.mode !== "semantic") {
-            showError("当前网页仅支持语义检索，已移除关键词基线；请改用语义检索重新查询。");
+            showError("请在实验模式中选择 BM25 运行关键词检索。");
             return false;
         }
         llmView?.setRequested(request.enhance === true);
@@ -1185,13 +1298,25 @@
             announce(state.searchFeedback);
             return;
         }
-        if (request.enhance === true) {
+        let remoteTarget;
+        if (request.enhance === true || needsDialogue(request.method)) {
             const config = llmView?.getConfig();
             if (!config?.model || request.llm_revision !== config.revision) {
-                showError(config?.model ? "模型配置已经改变，请按当前已应用模型重新发起检索；没有改写原失败请求。" : "请先获取并应用模型，再开启 LLM 增强；当前请求未改成基础检索。");
+                showError(config?.model ? "模型配置已经改变，请按当前已应用模型重新发起检索。" : "请先在设置中获取并应用对话模型。");
                 llmView?.showSettings();
                 setLoading(false);
                 return;
+            }
+            if (needsDialogue(request.method)) {
+                const endpoint = new URL(config.base_url);
+                const local = ["localhost", "[::1]"].includes(endpoint.hostname) || /^127(?:\.\d{1,3}){3}$/u.test(endpoint.hostname);
+                if (!local) {
+                    if (!window.confirm(`允许本次向 ${config.base_url} 的 ${config.model} 发送研究问题、检索词和必要的证据摘录吗？最多 5 次模型请求，可能产生费用。`)) {
+                        setLoading(false);
+                        return;
+                    }
+                    remoteTarget = { provider: config.provider, base_url: config.base_url, model: config.model };
+                }
             }
         }
         if (!document.body.classList.contains("workbench-idle"))
@@ -1207,20 +1332,24 @@
         announce(ui.progressLabel.textContent ?? "");
         let completed = false;
         try {
-            const data = await api("/api/search", {
+            const { method, llm_revision, ...conditions } = request;
+            const data = await api(method ? "/api/experiments" : "/api/search", {
                 method: "POST", signal: controller.signal,
                 headers: { "Content-Type": "application/json" },
-                body: JSON.stringify(request),
+                body: JSON.stringify(method ? { method, search: conditions, llm_revision,
+                    allow_remote: !!remoteTarget, remote_target: remoteTarget } : request),
             });
             if (sequence !== state.searchSequence)
                 return;
-            if (data.query !== request.query || data.mode !== request.mode)
+            if (data.query !== request.query || data.mode !== request.mode || data.experiment?.method !== method)
                 throw new Error("检索响应与本次查询或方式不一致，保留原成功结果。");
+            ArchSearchResearch.validateSubdivisionResponse(request, data);
             const enhancement = ArchSearchResearch.validateEnhancement(request, data.enhancement);
             if (enhancement)
                 data.enhancement = enhancement;
             revealWorkspace(restoring);
             renderResults(data, { type: request.type, limit: request.limit, country: request.country, region: request.region,
+                ...(method ? { method } : {}),
                 ...(request.subdivision ? { subdivision: request.subdivision } : {}),
                 ...(request.enhance ? { enhance: true, llm_revision: request.llm_revision } : {}) });
             completed = true;
@@ -1247,10 +1376,10 @@
     }
     function retryFailedSearch() {
         const request = state.failedSearch;
-        if (!request || state.searching || request.mode !== "semantic")
+        if (!request || state.searching)
             return;
         ui.query.value = request.query;
-        llmView?.setRequested(request.enhance === true);
+        restoreMethod(request);
         void runSearch(request);
     }
     function detailSection(title, content, className = "detail-section") {
@@ -1959,6 +2088,13 @@
         ArchSearchWorkspace.openDetail(opener);
     }
     const exampleIntent = ArchSearchResearch.createExampleIntent();
+    for (const control of [ui.basic, ui.research, ui.experiment, ui.method]) {
+        control.addEventListener("change", () => {
+            ui.method.hidden = !ui.experiment.checked;
+            state.searchFeedback = null;
+            cancelLinkRestore();
+        });
+    }
     ui.form.addEventListener("submit", search);
     ui.form.addEventListener("input", (event) => {
         exampleIntent.invalidate();
@@ -2001,6 +2137,8 @@
     if (pendingLink) {
         state.restoringLink = true;
         ui.query.value = pendingLink.query;
+        if (pendingLink.method)
+            restoreMethod(pendingLink);
     }
     llmView = ArchSearchLlm.create({ onChange: () => { updateSearchAvailability(); } });
     llmView.setRequested(pendingLink?.enhance === true);
@@ -2100,13 +2238,15 @@ async function mountJudging() {
     function showScores() {
         const body = el("score-rows");
         const format = (value, digits) => value == null ? "—" : value.toFixed(digits);
+        const cost = (value) => value == null ? "—" : value === 0 ? "0" : Number(value.toPrecision(5)).toString();
         body.replaceChildren();
         for (const row of pool.comparison ?? []) {
             const tr = document.createElement("tr");
-            const method = row.method === "semantic" ? "E5" : row.method === "bm25" ? "BM25" : row.method;
+            const names = ArchSearchResearch.methods;
+            const method = names[row.method] ?? row.method;
             for (const value of [method, row.language === "zh" ? "中文" : "英文", String(row.evaluated_queries),
                 format(row.recall_at_5, 4), format(row.ndcg_at_10, 4), format(row.p95_elapsed_ms, 1),
-                format(row.api_cost_per_query_usd, 4)]) {
+                cost(row.api_cost_per_query_usd), format(row.end_to_end_p95_ms ?? null, 1), cost(row.total_api_cost_per_query_usd)]) {
                 tr.insertCell().textContent = value;
             }
             body.append(tr);

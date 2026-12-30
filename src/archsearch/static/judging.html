@@ -7,8 +7,8 @@
     <link rel="icon" href="/static/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="/static/site-header.css?v=20261230-1">
     <link rel="stylesheet" href="/static/judging.css?v=20261230-1">
-    <script defer src="/static/research.js?v=20261230-1"></script>
-    <script defer src="/static/app.js?v=20261230-1"></script>
+    <script defer src="/static/research.js?v=20261230-2"></script>
+    <script defer src="/static/app.js?v=20261230-2"></script>
   </head>
   <body data-page="judging">
     <!-- site:header -->
@@ -87,10 +87,10 @@
             <button type="button" id="finalize" disabled>确认全部标注</button>
           </div>
           <section id="scores" hidden>
-            <h3>基线对照</h3>
+            <h3>检索与问答对照</h3>
             <div class="table-wrap">
               <table>
-                <thead><tr><th>方法</th><th>语言</th><th>有效问题</th><th>Recall@5</th><th>nDCG@10</th><th>P95 (ms)</th><th>API 费 (USD/次)</th></tr></thead>
+                <thead><tr><th>方法</th><th>语言</th><th>有效问题</th><th>Recall@5</th><th>nDCG@10</th><th>检索 P95 (ms)</th><th>检索 API 费 (USD/次)</th><th>问答 P95 (ms)</th><th>问答 API 费 (USD/次)</th></tr></thead>
                 <tbody id="score-rows"></tbody>
               </table>
             </div>
