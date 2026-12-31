@@ -54,6 +54,10 @@ def main() -> None:
         help="用本地冻结译文对 BM25、E5、Hybrid 分别运行原查询和跨语言扩展对照",
     )
     evaluate.add_argument(
+        "--zh-rerank-ablation", action="store_true",
+        help="配合 --expansions，对比 Hybrid 仅扩展中文查询与 Cross-Encoder 重排的独立及叠加效果",
+    )
+    evaluate.add_argument(
         "--output", type=Path, help="报告 JSON 文件，默认 HOME/reports/evaluation.json"
     )
     args = parser.parse_args()
@@ -116,7 +120,8 @@ def main() -> None:
             if args.from_report is not None:
                 if args.qrels is None or args.output is None:
                     raise ValueError("--from-report 须同时指定 --qrels 和 --output 新文件。")
-                if args.include or args.expansions or args.allow_remote or prices:
+                if (args.include or args.expansions or args.zh_rerank_ablation
+                        or args.allow_remote or prices):
                     raise ValueError("离线复算不得增加检索方法、模型授权或单价。")
                 report = rescore_report(args.from_report, args.qrels, args.output, args.queries)
             else:
@@ -131,10 +136,11 @@ def main() -> None:
                 elif args.allow_remote or prices:
                     raise ValueError("只有对话实验可以指定模型授权或 token 单价。")
                 output = args.output or args.home / "reports" / "evaluation.json"
-                if args.include or args.expansions:
+                if args.include or args.expansions or args.zh_rerank_ablation:
                     report = evaluate_corpus(
                         args.home, output, args.qrels, queries=args.queries,
                         include=args.include, dialogue=dialogue, expansions=args.expansions,
+                        zh_rerank_ablation=args.zh_rerank_ablation,
                     )
                 else:
                     report = evaluate_corpus(args.home, output, args.qrels, queries=args.queries)

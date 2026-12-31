@@ -125,6 +125,8 @@ uv run --no-sync archsearch serve --judging-report hybrid.json
 
 使用 `evaluate --expansions <冻结译文.json>` 可一次运行 BM25、E5、Hybrid 三种方法各自的原查询和跨语言扩展组。三种方法共享逐题独立生成的译文，评测过程只读取本地文件。Hybrid 扩展组按检索通道存储名次贡献，一次性融合四路结果。按[跨语言消融步骤](docs/retrieval-experiments.md#跨语言消融)补齐六组并集中的新候选，再用同一份标注比较结果。
 
+V3 在上述命令中增加 `--zh-rerank-ablation`，保留 V2 全部对照，并单独测量仅扩展中文查询、Cross-Encoder 重排及两者叠加的效果。重排使用原问题对 Hybrid 前 50 条打分。需事先准备本地重排模型。详见[中文扩展与重排消融](docs/retrieval-experiments.md#中文扩展与重排消融)。
+
 [五阶段实验指南](docs/retrieval-experiments.md)给出本地重排模型的准备命令、预算和计费规则、冻结排名的离线复算步骤，以及回答的独立人工核验方法。
 
 ## 数据与许可

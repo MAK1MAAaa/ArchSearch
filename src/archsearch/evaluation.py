@@ -29,6 +29,8 @@ from archsearch.experiments import (
     DIALOG_METHODS,
     EXPANDED_METHODS,
     METHODS,
+    RERANK_METHODS,
+    ZH_ONLY_METHODS,
     Dialogue,
     EvaluationMethod,
     Experiments,
@@ -60,18 +62,44 @@ EXTRA_METHODS = tuple(method for method in METHODS if method not in {"bm25", "se
 
 
 def _conditions(
-    include: Sequence[str], *, expanded: bool = False,
+    include: Sequence[str], *, expanded: bool = False, zh_rerank_ablation: bool = False,
 ) -> list[tuple[EvaluationMethod, Language]]:
     if set(include) - set(EXTRA_METHODS):
         raise ValueError("扩展实验方法无效。")
+    if zh_rerank_ablation and not expanded:
+        raise ValueError("--zh-rerank-ablation 须同时指定 --expansions 冻结译文。")
+    selected = set(include)
+    if expanded:
+        selected.add("hybrid")
+    if zh_rerank_ablation:
+        selected.add("rerank")
     conditions: list[tuple[EvaluationMethod, Language]] = list(RUNS)
     for method in EXTRA_METHODS:
-        if method in include or (expanded and method == "hybrid"):
+        if method in selected:
             conditions.extend(((method, "zh"), (method, "en")))
     if expanded:
         for variant in EXPANDED_METHODS:
             conditions.extend(((variant, "zh"), (variant, "en")))
+    if zh_rerank_ablation:
+        for policy in ZH_ONLY_METHODS:
+            conditions.extend(((policy, "zh"), (policy, "en")))
     return conditions
+
+
+def _uses_translation(mode: EvaluationMethod, language: Language) -> bool:
+    return mode in EXPANDED_METHODS or (mode in ZH_ONLY_METHODS and language == "zh")
+
+
+def _ablation_mismatch(rankings: Rankings) -> str | None:
+    # These independently timed controls differ only in their experiment labels.
+    for policy, reference in (
+        ("hybrid_zh_only_zh", "hybrid_xlang_zh"),
+        ("hybrid_zh_only_en", "hybrid_en"),
+        ("rerank_zh_only_en", "rerank_en"),
+    ):
+        if policy in rankings and rankings[policy] != rankings[reference]:
+            return f"相同检索条件下的排名不一致，请检查 {policy} 与 {reference}。"
+    return None
 
 
 def _p95(values: Sequence[float]) -> float | None:
@@ -458,8 +486,12 @@ def verified_pool(
         methods = config["methods"]
         if "expansions" in config:
             translations = _translations(config["expansions"], pairs)
+        ablation = config.get("zh_rerank_ablation", False)
+        if not isinstance(ablation, bool):
+            raise ValueError("中文扩展重排消融配置无效。")
         conditions = _conditions(
-            [m for m in methods[2:] if m not in EXPANDED_METHODS], expanded=bool(translations),
+            [m for m in methods[2:] if m not in EXPANDED_METHODS and m not in ZH_ONLY_METHODS],
+            expanded=bool(translations), zh_rerank_ablation=ablation,
         )
         if methods != [mode for mode, lang in conditions if lang == "zh"]:
             raise ValueError("评测组缺失、重复或顺序无效。")
@@ -496,11 +528,19 @@ def verified_pool(
             elapsed = row["elapsed_ms"]
             if type(elapsed) not in (float, int) or not math.isfinite(elapsed) or elapsed < 0:
                 raise ValueError("检索耗时无效。")
-            if run["mode"] in EXTRA_METHODS or run["mode"] in EXPANDED_METHODS:
+            if run["mode"] not in ("bm25", "semantic"):
                 trace = row["experiment"]
-                if (run["mode"] in EXPANDED_METHODS
-                        and trace.get("translation") != translations[pair.id, language]):
+                expected_translation = (
+                    translations[pair.id, language]
+                    if _uses_translation(run["mode"], language) else None
+                )
+                if trace.get("translation") != expected_translation:
                     raise ValueError("跨语言实验追踪与冻结译文不一致。")
+                if run["mode"] in RERANK_METHODS and (
+                    not trace.get("reranker_id") or config is None
+                    or trace["reranker_id"] != config.get("reranker_id")
+                ):
+                    raise ValueError("重排模型与实验配置不一致。")
                 if (trace["method"] != run["mode"] or trace["error"] is not None
                         or trace["retrieval_ms"] != elapsed):
                     raise ValueError("实验追踪与排名不一致。")
@@ -515,6 +555,8 @@ def verified_pool(
         if run["p95_elapsed_ms"] != _p95(timings):
             raise ValueError("检索报告耗时不匹配。")
 
+    if mismatch := _ablation_mismatch(rankings):
+        raise ValueError(mismatch)
     pool = build_pool(rankings, [pair.id for pair in pairs])
     if raw["pair_count"] != sum(map(len, pool.values())):
         raise ValueError("候选数量不匹配。")
@@ -581,7 +623,7 @@ def _evaluate_query(
         "query_id": query_id, "query": query, "elapsed_ms": None,
         "total_candidates": None, "results": [], "error": None,
     }
-    if mode in EXTRA_METHODS or mode in EXPANDED_METHODS:
+    if mode not in ("bm25", "semantic"):
         row["experiment"] = None
     if unavailable:
         row["error"] = unavailable
@@ -596,7 +638,7 @@ def _evaluate_query(
         row["error"] = str(error)
         return row
     elapsed = (perf_counter() - started) * 1000
-    if mode in EXTRA_METHODS or mode in EXPANDED_METHODS:
+    if mode not in ("bm25", "semantic"):
         row["experiment"] = trial.trace
         elapsed = trial.trace["retrieval_ms"]
         row["error"] = trial.trace["error"]
@@ -614,10 +656,12 @@ def _evaluate_query(
 def evaluate_corpus(
     home: Path, output: Path, qrels: Path | None = None, queries: Path | None = None,
     *, include: Sequence[Method] = (), dialogue: Dialogue | None = None,
-    expansions: Path | None = None,
+    expansions: Path | None = None, zh_rerank_ablation: bool = False,
 ) -> dict[str, Any]:
     """Run the four baselines plus explicitly selected, paired experiments."""
-    conditions = _conditions(include, expanded=expansions is not None)
+    conditions = _conditions(
+        include, expanded=expansions is not None, zh_rerank_ablation=zh_rerank_ablation,
+    )
     needs_dialogue = bool(DIALOG_METHODS.intersection(include))
     if needs_dialogue and dialogue is None:
         raise ValueError("所选实验需要配置对话模型。")
@@ -661,8 +705,10 @@ def evaluate_corpus(
     }
     if frozen is not None:
         config["expansions"] = frozen
+    if zh_rerank_ablation:
+        config["zh_rerank_ablation"] = True
     rerank_error = None
-    if "rerank" in include and semantic_usable:
+    if "rerank" in config["methods"] and semantic_usable:
         started = perf_counter()
         try:
             experiments.run(SearchRequest(query=WARMUP_QUERY, limit=1), "rerank")
@@ -689,10 +735,12 @@ def evaluate_corpus(
         elapsed_values = []
         for pair in pairs:
             query = pair.query_zh if language == "zh" else pair.query_en
-            unavailable = rerank_error if mode == "rerank" else None
+            unavailable = rerank_error if mode in RERANK_METHODS else None
             if mode not in ("bm25", "bm25_xlang") and not semantic_usable:
                 unavailable = warmup_error or "本地语义模型未准备。"
-            translation = translations[pair.id, language] if mode in EXPANDED_METHODS else None
+            translation = (
+                translations[pair.id, language] if _uses_translation(mode, language) else None
+            )
             record = _evaluate_query(
                 experiments, mode, pair.id, query, dialogue, unavailable, translation,
             )
@@ -718,6 +766,9 @@ def evaluate_corpus(
                 for row in records
             ))
     run_sha256 = run_fingerprint(runs, config)
+    mismatch = _ablation_mismatch(rankings) if runs_complete else None
+    if mismatch:
+        runs_complete = False
     metrics, reasons = gated_metrics(
         rankings,
         qrels_payload=qrels_payload,
@@ -727,6 +778,8 @@ def evaluate_corpus(
         site_ids=site_ids,
         runs_complete=runs_complete,
     )
+    if mismatch:
+        reasons.append(mismatch)
     pool = build_pool(rankings, query_ids)
     by_id = {site.id: site for site in sites}
     pool_records = [
@@ -872,6 +925,11 @@ def evaluate_corpus(
     if frozen is not None:
         report["metric_definitions"]["expansions"] = (
             "跨语言组以原查询和冻结译文共同检索。计时和费用均不含离线生成译文。"
+        )
+    if zh_rerank_ablation:
+        report["metric_definitions"]["zh_rerank_ablation"] = (
+            "zh_only 仅为中文查询增加英文译文，英文查询保持原样。"
+            f"两组重排均以原查询对融合前 {RERANK_LIMIT} 条打分，同分保留融合顺序。"
         )
     write_json(output, report)
     return report

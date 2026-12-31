@@ -12,7 +12,7 @@ from archsearch.corpus import build_document
 from archsearch.domain import Geography, Site, SourceReference
 from archsearch.index import IndexUnavailable, SemanticIndex
 from archsearch.reranking import Reranker
-from archsearch.search import SearchEngine, SearchRequest
+from archsearch.search import SearchEngine, SearchHit, SearchRequest
 from archsearch.subdivisions import SubdivisionIndex
 
 
@@ -133,15 +133,20 @@ def test_expanded_hybrid_validates_before_scoring_and_never_falls_back(
         engine.search_expanded(request, ["harbor", " ＨＡＲＢＯＲ "], hybrid=True)
     queries = ["harbor", "港口"]
     empty = SearchRequest(query="harbor", type="missing")
-    assert engine.search_expanded(empty, queries, hybrid=True) == ([], 0)
+    reranker = Mock(spec=Reranker)
+    with pytest.raises(ValueError, match="混合检索"):
+        engine.search_expanded(request, queries, reranker=reranker)
+    assert engine.search_expanded(empty, queries, hybrid=True, reranker=reranker) == ([], 0)
+    reranker.scores.assert_not_called()
     engine.bm25.scores.assert_not_called()
     semantic.scores_many.assert_not_called()
     with pytest.raises(IndexUnavailable, match="missing E5"):
         engine.search_expanded(request, queries, hybrid=True)
 
 
+@pytest.mark.parametrize("expanded", [False, True])
 def test_hybrid_reranks_same_top_fifty_before_applying_result_limit(
-    sample_sites: list[Site],
+    sample_sites: list[Site], expanded: bool,
 ) -> None:
     sites = [
         sample_sites[0].model_copy(update={"id": str(i), "title": f"Harbor {i}"})
@@ -149,18 +154,29 @@ def test_hybrid_reranks_same_top_fifty_before_applying_result_limit(
     ]
     semantic = Mock(spec=SemanticIndex, sites=sites)
     semantic.scores.return_value = np.arange(len(sites), dtype=np.float32)
+    semantic.scores_many.return_value = (
+        semantic.scores.return_value, semantic.scores.return_value[::-1],
+    )
     engine = SearchEngine(sites, semantic)
     query = "港口"
-    fused, total = engine.hybrid(SearchRequest(query=query, limit=50))
+
+    def run(limit: int, model: Reranker | None = None) -> tuple[list[SearchHit], int]:
+        request = SearchRequest(query=query, limit=limit)
+        if expanded:
+            return engine.search_expanded(request, [query, "harbor"], hybrid=True, reranker=model)
+        return engine.hybrid(request, reranker=model)
+
+    fused, total = run(50)
     assert total == 55 and len(fused) == 50
     reranker = Mock(spec=Reranker)
     reranker.scores.return_value = [0.0] * 49 + [2.5]
-    hits, total = engine.hybrid(SearchRequest(query=query, limit=1), reranker=reranker)
+    hits, total = run(1, reranker)
     reranker.scores.assert_called_once_with(query, [build_document(hit.site) for hit in fused])
     assert total == 55 and len(hits) == 1
     assert hits[0].site == fused[-1].site
     assert hits[0].score == 2.5
-    all_hits, _ = engine.hybrid(SearchRequest(query=query, limit=50), reranker=reranker)
+    assert ("title" in hits[0].matched_fields) == expanded
+    all_hits, _ = run(50, reranker)
     assert [hit.site.id for hit in all_hits] == [fused[-1].site.id] + [
         hit.site.id for hit in fused[:-1]
     ]

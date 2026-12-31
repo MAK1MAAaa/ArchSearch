@@ -87,6 +87,28 @@ uv run --no-sync archsearch serve --judging-report v2.json
 
 合并所有组的前十并按问题 ID 和资料 ID 去重，只补判新增项。扩大候选池可能改变 Recall 的分母和 nDCG 的理想排序，应使用相同的并集标注重新计算原查询基线，再与扩展组比较。AI 预标单独保留未确认状态，人工确认前正式指标为 `null`。
 
+## 中文扩展与重排消融
+
+V3 使用 V2 的同一份双向译文和本地 Cross-Encoder。下例保留 V2 六种方法，增加三种方法，合计 18 个语言组、360 次检索，其中 80 次包含重排。每种方法分别运行 20 个中文问题和 20 个英文问题。
+
+```sh
+uv run --no-sync archsearch evaluate --expansions .archsearch/reports/bm25-e5-ai-v2/expansions.json --zh-rerank-ablation --qrels .archsearch/reports/qrels.reviewed.json --output .archsearch/reports/v3.json
+uv run --no-sync archsearch serve --judging-report v3.json
+```
+
+| 主要对照 | 中文问题的召回方式 | 英文问题的召回方式 | 重排 |
+| --- | --- | --- | --- |
+| `hybrid` | 原查询 | 原查询 | 关闭 |
+| `hybrid_zh_only` | 原查询与英文译文 | 原查询 | 关闭 |
+| `rerank` | 原查询 | 原查询 | 开启 |
+| `rerank_zh_only` | 原查询与英文译文 | 原查询 | 开启 |
+
+仅中文扩展由查询文件的语言字段决定。原查询用 BM25 和 E5 双路融合，加入译文后用四路融合。两种重排都从融合结果中取前 50 条，用**原查询**与每条资料的索引文本组成输入对，按模型相关性分数降序取前十，同分沿用融合次序。译文只改变召回。
+
+评测会核对三组应当相同的排名。英文输入在同一重排设置下须与未扩展组一致。中文仅扩展、不重排时须与 V2 的 `hybrid_xlang` 中文组一致。模型加载失败或对照排名不一致时，报告保留诊断信息，正式指标保持 `null`。
+
+对照 V2 时，先核对原有各组前十和译文是否一致。补齐并集后，在同一批判断上比较 `rerank_zh_only` 与 `hybrid_zh_only`，得到仅中文扩展条件下的重排增量。再与 `rerank` 比较，得到有重排时扩展的增量。分别查看中文、英文及合并结果。报告单列模型指纹与预热时间，逐题延迟包含召回和重排。离线复算按原始报告读取分组与译文，无须传入消融开关。
+
 ## 完整实验与成本
 
 以下命令要求本机对话服务和已准备的重排模型。若只测 V4 或 V5，可以省略不需要的 `--include` 项。当前 20 对开发题共 40 条输入。一次包含三种对话方法的全量运行最多发出 600 次实际请求。

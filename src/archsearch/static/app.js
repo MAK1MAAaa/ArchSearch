@@ -2215,6 +2215,8 @@ async function mountJudging() {
             ...ArchSearchResearch.methods,
             bm25_xlang: "BM25 + 跨语言", semantic_xlang: "E5 + 跨语言",
             hybrid_xlang: "Hybrid · RRF + 跨语言",
+            hybrid_zh_only: "Hybrid · 仅中文扩展",
+            rerank_zh_only: "Hybrid · 仅中文扩展 + 重排",
         };
         const format = (value, digits) => value == null ? "—" : value.toFixed(digits);
         const cost = (value) => value == null ? "—" : value === 0 ? "0" : Number(value.toPrecision(5)).toString();

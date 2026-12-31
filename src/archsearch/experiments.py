@@ -26,7 +26,10 @@ DIALOG_METHODS = frozenset({"decompose", "adaptive", "agentic"})
 # Frozen translations are supplied by the evaluator, never by a workbench link.
 ExpandedMethod = Literal["bm25_xlang", "semantic_xlang", "hybrid_xlang"]
 EXPANDED_METHODS: tuple[ExpandedMethod, ...] = get_args(ExpandedMethod)
-EvaluationMethod = Method | ExpandedMethod
+ZhOnlyMethod = Literal["hybrid_zh_only", "rerank_zh_only"]
+ZH_ONLY_METHODS: tuple[ZhOnlyMethod, ...] = get_args(ZhOnlyMethod)
+RERANK_METHODS = frozenset({"rerank", "rerank_zh_only"})
+EvaluationMethod = Method | ExpandedMethod | ZhOnlyMethod
 
 
 @dataclass(frozen=True)
@@ -82,7 +85,8 @@ class Experiments:
         lexical = method in ("bm25", "bm25_xlang")
         if request.enhance or request.mode != ("bm25" if lexical else "semantic"):
             raise ValueError("实验方法与基础检索条件不匹配。")
-        if (method in EXPANDED_METHODS) != (translation is not None):
+        if (method not in ZH_ONLY_METHODS
+                and (method in EXPANDED_METHODS) != (translation is not None)):
             raise ValueError("仅跨语言实验组必须提供冻结译文。")
         started = perf_counter()
         trace: dict[str, Any] = {
@@ -97,9 +101,16 @@ class Experiments:
                 request, [request.query, translation], hybrid=method == "hybrid_xlang",
             )
             trace["translation"] = translation
-        elif method == "hybrid" or method == "rerank":
-            model = self.reranker if method == "rerank" else None
-            hits, total = self.engine.hybrid(request, reranker=model)
+        elif (method == "hybrid" or method == "rerank"
+              or method == "hybrid_zh_only" or method == "rerank_zh_only"):
+            model = self.reranker if method in RERANK_METHODS else None
+            if translation is None:
+                hits, total = self.engine.hybrid(request, reranker=model)
+            else:
+                hits, total = self.engine.search_expanded(
+                    request, [request.query, translation], hybrid=True, reranker=model,
+                )
+                trace["translation"] = translation
             if model:
                 trace["reranker_id"] = model.model_id
         else:

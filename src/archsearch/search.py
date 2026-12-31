@@ -222,6 +222,13 @@ class SearchEngine:
             ("bm25", self.bm25.scores(request.query)),
             ("semantic", self.semantic.scores(request.query)),
         ))
+        return self._fused_hits(request, ranked, set(tokenize(request.query)), reranker)
+
+    def _fused_hits(
+        self, request: SearchRequest, ranked: list[tuple[int, float]],
+        tokens: set[str], reranker: Reranker | None,
+    ) -> tuple[list[SearchHit], int]:
+        """Rerank with the original query, keeping expanded terms for highlighting only."""
         total = len(ranked)
         if reranker is not None:
             indices = [i for i, _ in ranked[:RERANK_LIMIT]]
@@ -229,13 +236,15 @@ class SearchEngine:
             scores = reranker.scores(request.query, documents)
             # Stable sorting retains the fused order when the model cannot distinguish hits.
             ranked = sorted(zip(indices, scores, strict=True), key=lambda item: -item[1])
-        tokens = set(tokenize(request.query))
         return [self._hit(i, score, tokens) for i, score in ranked[:request.limit]], total
 
     def search_expanded(
         self, request: SearchRequest, queries: list[str], *, hybrid: bool = False,
+        reranker: Reranker | None = None,
     ) -> tuple[list[SearchHit], int]:
         """Give each query and retrieval channel one vote in a single RRF pass."""
+        if reranker is not None and not hybrid:
+            raise ValueError("仅混合检索支持重排。")
         if not queries or queries[0] != request.query or len(queries) > 3:
             raise ValueError("扩展检索必须保留原查询，并至多增加两个检索改写。")
         normalized = {unicodedata.normalize("NFKC", query.strip()).casefold() for query in queries}
@@ -257,5 +266,4 @@ class SearchEngine:
 
         ranked = self._rrf(candidates, score_sets())
         tokens = {token for query in queries for token in tokenize(query)}
-        hits = [self._hit(i, score, tokens) for i, score in ranked[:request.limit]]
-        return hits, len(ranked)
+        return self._fused_hits(request, ranked, tokens, reranker)

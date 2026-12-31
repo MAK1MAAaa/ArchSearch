@@ -37,9 +37,13 @@ def source(tmp_path: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyP
 
         def search_expanded(
             self, request: SearchRequest, queries: list[str], *, hybrid: bool = False,
+            reranker: object | None = None,
         ) -> tuple[list[SearchHit], int]:
             assert len(queries) == 2 and queries[0] == request.query
             assert queries[1].startswith(("site ", "地点 "))
+            if reranker is not None:
+                assert hybrid and queries[1].startswith("site ")
+                return [self.hits[1]], 1
             index = 2 if hybrid else (0 if request.mode == "bm25" else 1)
             return [self.hits[index]], 1
 
@@ -105,6 +109,122 @@ def test_cli_frozen_translations_pair_by_id_and_rescore_without_translation_file
     assert scored["runs"] == report["runs"] and len(scored["comparison"]) == 12
     assert scored["metrics"]["bm25_xlang_en"]["recall_at_5"] == 1
     assert scored["metrics"]["hybrid_xlang_en"]["recall_at_5"] == 0
+
+
+def test_cli_zh_rerank_ablation_runs_both_factors_and_rescores_offline(
+    source: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    path = tmp_path / "translations.json"
+    evaluation.write_json(path, _expansions())
+    monkeypatch.setattr(env_config, "load_env_config", Mock(side_effect=AssertionError))
+    args = ["archsearch", "evaluate", "--zh-rerank-ablation", "--output", str(source)]
+    monkeypatch.setattr(sys, "argv", args)
+    with pytest.raises(SystemExit):
+        cli.main()
+    assert "--expansions" in capsys.readouterr().err
+    monkeypatch.setattr(sys, "argv", [*args, "--expansions", str(path), "--include", "rerank"])
+    cli.main()
+    report = json.loads(capsys.readouterr().out)
+    runs = report["runs"]
+    assert report["runs_complete"] and len(runs) == 18
+    assert report["metrics"] is report["comparison"] is None
+    assert report["experiment_config"]["zh_rerank_ablation"] is True
+    for method, first in (("hybrid", "2"), ("rerank", "1")):
+        for row in runs[f"{method}_zh_only_zh"]["queries"]:
+            trace = row["experiment"]
+            assert trace["translation"] == f"site {row['query_id']}"
+            assert row["results"][0]["site_id"] == first
+            assert ("reranker_id" in trace) == (method == "rerank")
+        for plain, policy in zip(
+            runs[f"{method}_en"]["queries"], runs[f"{method}_zh_only_en"]["queries"], strict=True,
+        ):
+            assert "translation" not in policy["experiment"]
+            assert policy["results"] == plain["results"]
+            assert policy["experiment"].get("reranker_id") == plain["experiment"].get("reranker_id")
+    labels = _labels(report)
+    path.unlink()
+    monkeypatch.setattr(evaluation, "SemanticIndex", Mock(side_effect=AssertionError))
+    scored = evaluation.rescore_report(source, labels, tmp_path / "scored.json")
+    assert scored["runs"] == runs and len(scored["comparison"]) == 18
+    monkeypatch.setattr(sys, "argv", [*args, "--from-report", str(source), "--qrels", str(labels)])
+    with pytest.raises(SystemExit):
+        cli.main()
+    assert "离线复算" in capsys.readouterr().err
+
+
+@pytest.mark.parametrize("change", ["english", "chinese", "model", "policy", "order"])
+def test_zh_rerank_ablation_rejects_inconsistent_trace_even_after_rehash(
+    source: Path, tmp_path: Path, change: str,
+) -> None:
+    path = tmp_path / "translations.json"
+    evaluation.write_json(path, _expansions())
+    report = evaluation.evaluate_corpus(tmp_path, source, expansions=path, zh_rerank_ablation=True)
+    pool_path = Path(report["artifacts"]["pool"])
+    pool = json.loads(pool_path.read_bytes())
+    runs, config = report["runs"], report["experiment_config"]
+    if change == "english":
+        runs["rerank_zh_only_en"]["queries"][0]["experiment"]["translation"] = "地点 q01"
+    elif change == "chinese":
+        del runs["hybrid_zh_only_zh"]["queries"][0]["experiment"]["translation"]
+    elif change == "model":
+        runs["rerank_zh_only_zh"]["queries"][0]["experiment"]["reranker_id"] = "sha256:other"
+    elif change == "order":
+        hits = runs["rerank_zh_only_en"]["queries"][0]["results"]
+        hits[0]["site_id"], hits[1]["site_id"] = hits[1]["site_id"], hits[0]["site_id"]
+    else:
+        del config["zh_rerank_ablation"]
+    report["run_sha256"] = pool["run_sha256"] = evaluation.run_fingerprint(runs, config)
+    evaluation.write_json(source, report)
+    evaluation.write_json(pool_path, pool)
+    with pytest.raises(ValueError, match="冻结译文|重排模型|评测组|排名不一致"):
+        evaluation.rescore_report(source, _labels(report), tmp_path / "invalid.json")
+
+
+def test_inconsistent_english_control_preserves_diagnostics_without_scoring(
+    source: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    path = tmp_path / "translations.json"
+    evaluation.write_json(path, _expansions())
+    labels = _labels(evaluation.evaluate_corpus(tmp_path, source, expansions=path))
+    original = experiments.Experiments.run
+
+    def run(self: Any, request: SearchRequest, method: str, **kwargs: Any) -> experiments.Trial:
+        trial = original(self, request, method, **kwargs)
+        if method == "hybrid_zh_only" and kwargs["translation"] is None:
+            trial.hits.reverse()
+        return trial
+
+    monkeypatch.setattr(experiments.Experiments, "run", run)
+    report = evaluation.evaluate_corpus(
+        tmp_path, source, labels, expansions=path, zh_rerank_ablation=True,
+    )
+    assert not report["runs_complete"] and report["metrics"] is report["comparison"] is None
+    assert "hybrid_zh_only_en" in report["metric_gate_reasons"][-1]
+    assert report["runs"]["hybrid_zh_only_en"]["queries"][0]["results"]
+
+
+def test_rerank_warmup_failure_blocks_both_arms_without_silent_fallback(
+    source: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    path = tmp_path / "translations.json"
+    evaluation.write_json(path, _expansions())
+    original = experiments.Experiments.run
+
+    def run(self: Any, request: SearchRequest, method: str, **kwargs: Any) -> Any:
+        if method in experiments.RERANK_METHODS:
+            assert request.query == evaluation.WARMUP_QUERY
+            raise evaluation.IndexUnavailable("missing reranker")
+        return original(self, request, method, **kwargs)
+
+    monkeypatch.setattr(experiments.Experiments, "run", run)
+    report = evaluation.evaluate_corpus(tmp_path, source, expansions=path, zh_rerank_ablation=True)
+    assert not report["runs_complete"] and report["comparison"] is None
+    for name, group in report["runs"].items():
+        if name.startswith("rerank"):
+            assert all(row["error"] == "missing reranker" for row in group["queries"])
+        else:
+            assert not group["failed_queries"]
 
 
 @pytest.mark.parametrize("broken", ["contract", "missing", "duplicate", "language", "blank"])
