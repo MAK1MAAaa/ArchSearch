@@ -195,15 +195,21 @@ class SearchEngine:
     def _rrf(
         self, candidates: list[int], score_sets: Iterable[tuple[str, ScoreVector]],
     ) -> list[tuple[int, float]]:
-        votes: dict[int, list[float]] = {}
+        # A few channel vectors avoid a long-lived Python list for every candidate.
+        votes: list[list[float]] = []
         for mode, scores in score_sets:
             ranking = [i for i in candidates if mode != "bm25" or scores[i] > 0]
             ranking.sort(key=lambda i: (-float(scores[i]), self.sites[i].id))
+            channel = [0.0] * len(self.sites)
             for rank, index in enumerate(ranking, 1):
-                votes.setdefault(index, []).append(1.0 / (RRF_K + rank))
+                channel[index] = 1.0 / (RRF_K + rank)
+            votes.append(channel)
         # Permuting the same ranks across languages must not break a tie before the ID sort.
-        fused = ((index, math.fsum(values)) for index, values in votes.items())
-        return sorted(fused, key=lambda item: (-item[1], self.sites[item[0]].id))
+        fused = ((i, math.fsum(channel[i] for channel in votes)) for i in candidates)
+        return sorted(
+            (item for item in fused if item[1] > 0),
+            key=lambda item: (-item[1], self.sites[item[0]].id),
+        )
 
     def hybrid(
         self, request: SearchRequest, *, reranker: Reranker | None = None,
