@@ -38,6 +38,38 @@ const ArchSearchResearch = (() => {
     phase: string | null;
   }
 
+  const primaryTypeLabels: Readonly<Record<string, string>> = {
+    settlement: "聚落", villa: "别墅庄园", port: "港口", bath: "浴场", theatre: "剧场", "archaeological-site": "考古遗址", "historic-site": "历史遗址",
+  };
+
+  const confidenceLabels: Readonly<Record<string, string>> = {
+    confident: "较有把握", "less-confident": "把握较低",
+    "confident-inferred": "较有把握，基于推断、无同时代证据", "less-confident-inferred": "把握较低，基于推断、无同时代证据",
+  };
+
+  const certaintyLabels: Readonly<Record<string, string>> = {
+    certain: "确定", "less-certain": "确定性较低", uncertain: "不确定",
+  };
+
+  const phaseKinds = { construction: "建造", use: "使用", rebuild: "改建", destruction: "毁损", other: "其他事件" };
+
+  const phasePrecision = { exact_year: "明确单年", approximate_year: "约略年份", range: "区间年代", period: "时期描述" };
+
+  function sourceLabel(value: string | null, labels: Readonly<Record<string, string>>): string {
+    if (!value) return "原始资料未提供";
+    return Object.hasOwn(labels, value) ? `${labels[value]}（${value}）` : value;
+  }
+
+  function periodLabel(value: string): string {
+    return value === "roman" ? "罗马早期帝国（roman）" : value;
+  }
+
+  function sourceYear(value: number | null): string {
+    if (value === null || !Number.isFinite(value)) return "未提供";
+    if (value === 0) return "原始值 0（未转换纪年）";
+    return value < 0 ? `公元前 ${Math.abs(value)} 年` : `公元 ${value} 年`;
+  }
+
   function descriptionLabel(site: { id: string; source_kind: string; source_refs?: { id: string }[] }, language: "en" | "zh"): string {
     if (language === "zh") {
       if (site.source_refs?.some((source) => source.id === `translation:wikidata:${site.id.slice(3)}`)) return "中文译文（据 Wikidata 英文）";
@@ -850,19 +882,48 @@ const ArchSearchResearch = (() => {
     };
   }
 
-  return { methods, parseLink, parseView, parseBrowse, parseComparison, buildLink, createExport, createSiteExport, selectSearchExportEvidence, descriptionLabel, searchPhrases, createExampleIntent, validYear, automaticPhaseYear, normalizeBBox, parseBBox, normalizeSubdivision, validateSubdivisionResponse, validateEnhancement, parseMinasSource, minasSourceFields, parseMerimeeSource, merimeeSourceFields };
+  return { primaryTypeLabels, confidenceLabels, certaintyLabels, phaseKinds, phasePrecision, sourceLabel, periodLabel, sourceYear,
+    methods, parseLink, parseView, parseBrowse, parseComparison, buildLink, createExport, createSiteExport, selectSearchExportEvidence, descriptionLabel, searchPhrases, createExampleIntent, validYear, automaticPhaseYear, normalizeBBox, parseBBox, normalizeSubdivision, validateSubdivisionResponse, validateEnhancement, parseMinasSource, minasSourceFields, parseMerimeeSource, merimeeSourceFields };
 })();
 
 // The review client never receives ranking positions, scores or retrieval methods.
 namespace ArchSearchJudging {
   export type Grade = 0 | 1 | 2 | null;
+  export interface PeriodEvidence {
+    resource_type: "Name" | "Location";
+    resource_uri: string;
+    period_id: string;
+    period_uri: string;
+    confidence: string | null;
+    association_certainty: string | null;
+    start: number | null;
+    end: number | null;
+  }
+
+  export interface Excerpt { title: string; excerpt: string; uri: string }
+  interface Phase {
+    label: string;
+    kind: "construction" | "use" | "rebuild" | "destruction" | "other";
+    precision: "exact_year" | "approximate_year" | "range" | "period";
+    start_year: number | null;
+    end_year: number | null;
+    sources: Excerpt[];
+  }
   export interface Candidate {
     site_id: string;
     title: string;
     description: string;
+    description_zh?: string;
+    types?: string[];
+    periods?: string[];
+    names?: string[];
+    countries?: string[];
+    regions?: string[];
+    period_evidence?: PeriodEvidence[];
+    phases?: Phase[];
     details: string;
     source_uri: string;
-    excerpts: { title: string; excerpt: string; uri: string }[];
+    excerpts: Excerpt[];
     relevance: Grade;
     evidence: string;
   }
@@ -891,6 +952,38 @@ namespace ArchSearchJudging {
   }
   export interface Pool extends Revision { queries: Query[] }
   export interface Draft { relevance: Grade; evidence: string; assessor: string }
+
+  const regions: Readonly<Record<string, string>> = {
+    "europe-north-america": "欧洲与北美", "asia-pacific": "亚太地区", "arab-states": "阿拉伯国家",
+    "latin-america-caribbean": "拉丁美洲与加勒比", africa: "非洲", antarctica: "南极洲",
+    "nps-pacific": "NPS太平洋资料分组",
+  };
+  const countries = typeof Intl.DisplayNames === "function" ? new Intl.DisplayNames("zh-CN", { type: "region" }) : null;
+
+  export function facts(item: Candidate): [string, string][] {
+    const { sourceLabel, primaryTypeLabels, periodLabel } = ArchSearchResearch;
+    const rows: [string, string][] = [];
+    function add(label: string, values: string[] = [], format = (raw: string) => raw): void {
+      const clean = new Set(values.map(value => value.trim()).filter(value => value && !/^(none|null)$/i.test(value)));
+      if (clean.size) rows.push([label, Array.from(clean, format).join("、")]);
+    }
+    add("类型", item.types, value => sourceLabel(value, primaryTypeLabels));
+    add("关联时期", item.periods, periodLabel);
+    add("别名", item.names?.filter(name => name.trim().toLowerCase() !== item.title.trim().toLowerCase()));
+    add("国家或地区", item.countries, code => {
+      const name = /^[A-Z]{2}$/.test(code) && countries?.of(code);
+      return name && name !== code ? `${name}（${code}）` : code;
+    });
+    add("来源分区", item.regions, value => Object.hasOwn(regions, value) ? regions[value] : value);
+    return rows;
+  }
+
+  export function yearRange(start: number | null, end: number | null): string {
+    const year = ArchSearchResearch.sourceYear;
+    if (start === null) return end === null ? "" : "止于" + year(end);
+    if (end === null) return "始于" + year(start);
+    return start === end ? year(start) : `${year(start)} — ${year(end)}`;
+  }
 
   export function marked(item: Pick<Candidate, "relevance" | "evidence">): boolean {
     return item.relevance !== null && !!item.evidence.trim();

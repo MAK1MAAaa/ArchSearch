@@ -5,6 +5,33 @@ const ArchSearchResearch = (() => {
         bm25: "BM25", semantic: "E5", hybrid: "Hybrid · RRF", rerank: "Hybrid + 重排",
         decompose: "查询拆解", adaptive: "自适应检索", agentic: "Agentic RAG",
     };
+    const primaryTypeLabels = {
+        settlement: "聚落", villa: "别墅庄园", port: "港口", bath: "浴场", theatre: "剧场", "archaeological-site": "考古遗址", "historic-site": "历史遗址",
+    };
+    const confidenceLabels = {
+        confident: "较有把握", "less-confident": "把握较低",
+        "confident-inferred": "较有把握，基于推断、无同时代证据", "less-confident-inferred": "把握较低，基于推断、无同时代证据",
+    };
+    const certaintyLabels = {
+        certain: "确定", "less-certain": "确定性较低", uncertain: "不确定",
+    };
+    const phaseKinds = { construction: "建造", use: "使用", rebuild: "改建", destruction: "毁损", other: "其他事件" };
+    const phasePrecision = { exact_year: "明确单年", approximate_year: "约略年份", range: "区间年代", period: "时期描述" };
+    function sourceLabel(value, labels) {
+        if (!value)
+            return "原始资料未提供";
+        return Object.hasOwn(labels, value) ? `${labels[value]}（${value}）` : value;
+    }
+    function periodLabel(value) {
+        return value === "roman" ? "罗马早期帝国（roman）" : value;
+    }
+    function sourceYear(value) {
+        if (value === null || !Number.isFinite(value))
+            return "未提供";
+        if (value === 0)
+            return "原始值 0（未转换纪年）";
+        return value < 0 ? `公元前 ${Math.abs(value)} 年` : `公元 ${value} 年`;
+    }
     function descriptionLabel(site, language) {
         if (language === "zh") {
             if (site.source_refs?.some((source) => source.id === `translation:wikidata:${site.id.slice(3)}`))
@@ -774,11 +801,46 @@ const ArchSearchResearch = (() => {
             },
         };
     }
-    return { methods, parseLink, parseView, parseBrowse, parseComparison, buildLink, createExport, createSiteExport, selectSearchExportEvidence, descriptionLabel, searchPhrases, createExampleIntent, validYear, automaticPhaseYear, normalizeBBox, parseBBox, normalizeSubdivision, validateSubdivisionResponse, validateEnhancement, parseMinasSource, minasSourceFields, parseMerimeeSource, merimeeSourceFields };
+    return { primaryTypeLabels, confidenceLabels, certaintyLabels, phaseKinds, phasePrecision, sourceLabel, periodLabel, sourceYear,
+        methods, parseLink, parseView, parseBrowse, parseComparison, buildLink, createExport, createSiteExport, selectSearchExportEvidence, descriptionLabel, searchPhrases, createExampleIntent, validYear, automaticPhaseYear, normalizeBBox, parseBBox, normalizeSubdivision, validateSubdivisionResponse, validateEnhancement, parseMinasSource, minasSourceFields, parseMerimeeSource, merimeeSourceFields };
 })();
 // The review client never receives ranking positions, scores or retrieval methods.
 var ArchSearchJudging;
 (function (ArchSearchJudging) {
+    const regions = {
+        "europe-north-america": "欧洲与北美", "asia-pacific": "亚太地区", "arab-states": "阿拉伯国家",
+        "latin-america-caribbean": "拉丁美洲与加勒比", africa: "非洲", antarctica: "南极洲",
+        "nps-pacific": "NPS太平洋资料分组",
+    };
+    const countries = typeof Intl.DisplayNames === "function" ? new Intl.DisplayNames("zh-CN", { type: "region" }) : null;
+    function facts(item) {
+        const { sourceLabel, primaryTypeLabels, periodLabel } = ArchSearchResearch;
+        const rows = [];
+        function add(label, values = [], format = (raw) => raw) {
+            const clean = new Set(values.map(value => value.trim()).filter(value => value && !/^(none|null)$/i.test(value)));
+            if (clean.size)
+                rows.push([label, Array.from(clean, format).join("、")]);
+        }
+        add("类型", item.types, value => sourceLabel(value, primaryTypeLabels));
+        add("关联时期", item.periods, periodLabel);
+        add("别名", item.names?.filter(name => name.trim().toLowerCase() !== item.title.trim().toLowerCase()));
+        add("国家或地区", item.countries, code => {
+            const name = /^[A-Z]{2}$/.test(code) && countries?.of(code);
+            return name && name !== code ? `${name}（${code}）` : code;
+        });
+        add("来源分区", item.regions, value => Object.hasOwn(regions, value) ? regions[value] : value);
+        return rows;
+    }
+    ArchSearchJudging.facts = facts;
+    function yearRange(start, end) {
+        const year = ArchSearchResearch.sourceYear;
+        if (start === null)
+            return end === null ? "" : "止于" + year(end);
+        if (end === null)
+            return "始于" + year(start);
+        return start === end ? year(start) : `${year(start)} — ${year(end)}`;
+    }
+    ArchSearchJudging.yearRange = yearRange;
     function marked(item) {
         return item.relevance !== null && !!item.evidence.trim();
     }

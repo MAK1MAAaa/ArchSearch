@@ -1470,11 +1470,36 @@ interface Mark {
 }
 interface ReviewEntry { group: number; index: number; candidate: Mark }
 const judging = runInContext(`${compiled.outputText}\nArchSearchJudging;`, createContext({ URL })) as {
+  facts(candidate: { title: string; [key: string]: unknown }): [string, string][];
+  yearRange(start: number | null, end: number | null): string;
   entries(queries: { candidates: Mark[] }[]): ReviewEntry[];
   nextPending(rows: ReviewEntry[], after?: number): number;
   changed(pool: { assessor: string }, saved: Mark, draft: Mark & { assessor: string }): boolean;
   sourceURL(raw: string): string | null;
 };
+
+test('盲标展示原始类型、时期和去重别名，兼容缺少结构化字段的候选', () => {
+  const facts = Object.fromEntries(judging.facts({
+    title: 'Magydos', names: [' MAGYDOS ', 'Magydus', 'Magydus ', '', 'null', 'Μάγυδος'],
+    types: ['port', 'custom-type'], periods: ['roman', 'late-antique'], countries: ['TR'],
+    regions: ['asia-pacific', 'nps-pacific'], score: 12, runs: ['bm25'],
+  }));
+  assert.deepEqual(facts, {
+    类型: '港口（port）、custom-type', 关联时期: '罗马早期帝国（roman）、late-antique',
+    别名: 'Magydus、Μάγυδος', 国家或地区: '土耳其（TR）', 来源分区: '亚太地区、NPS太平洋资料分组',
+  });
+  assert.equal(judging.facts({ title: '旧记录' }).length, 0);
+  assert.equal(judging.facts({ title: '测试', names: ['测试'], periods: [], types: ['none'] }).length, 0);
+  assert.equal(judging.facts({ title: '测试', countries: ['X-other'] })[0][1], 'X-other');
+});
+
+test('年代不填补缺失端点，保留跨纪元范围和来源中的零值', () => {
+  assert.equal(judging.yearRange(-30, 640), '公元前 30 年 — 公元 640 年');
+  assert.equal(judging.yearRange(117, 117), '公元 117 年');
+  assert.equal(judging.yearRange(null, null), '');
+  assert.equal(judging.yearRange(null, -1), '止于公元前 1 年');
+  assert.equal(judging.yearRange(0, null), '始于原始值 0（未转换纪年）');
+});
 
 test('盲标按意图续标，零分有效，跳过的资料会回到队列', () => {
   const rows = judging.entries([

@@ -14,7 +14,7 @@ from fastapi import APIRouter, Depends, HTTPException, Request
 from filelock import FileLock, Timeout
 from pydantic import BaseModel, ConfigDict, Field
 
-from archsearch.domain import Site
+from archsearch.domain import Site, SourceReference
 from archsearch.evaluation import (
     comparison_rows,
     corpus_contract_hash,
@@ -41,6 +41,33 @@ class Judgment(ReviewRequest):
     site_id: str
     relevance: int | None = Field(ge=0, le=2)
     evidence: str
+
+
+def _excerpt(ref: SourceReference) -> dict[str, str]:
+    return {"title": ref.title, "excerpt": ref.excerpt, "uri": ref.uri}
+
+
+def _candidate_fields(site: Site) -> dict[str, Any]:
+    # Read from the verified corpus without changing the on-disk ranking pool contract.
+    return {
+        **source_fields(site),
+        "description_zh": site.description_zh,
+        "types": site.types,
+        "names": site.names,
+        "periods": site.periods,
+        "countries": site.geography.countries if site.geography else [],
+        "regions": site.geography.regions if site.geography else [],
+        "period_evidence": [item.model_dump() for item in site.period_evidence],
+        "phases": [
+            {
+                "label": phase.label, "kind": phase.kind, "precision": phase.precision,
+                "start_year": phase.start_year, "end_year": phase.end_year,
+                "sources": [_excerpt(ref) for ref in phase.sources],
+            }
+            for phase in site.chronology.phases
+        ],
+        "excerpts": [_excerpt(ref) for ref in site.source_refs if ref.excerpt.strip()],
+    }
 
 
 def validate_report_name(name: str) -> None:
@@ -127,13 +154,8 @@ def judging_router(
                 candidates = []
                 for site_id in sorted(pool[pair.id]):
                     saved = records.get((pair.id, site_id), {})
-                    site = sites[site_id]
                     candidates.append({
-                        **source_fields(site),
-                        "excerpts": [
-                            {"title": ref.title, "excerpt": ref.excerpt, "uri": ref.uri}
-                            for ref in site.source_refs if ref.excerpt.strip()
-                        ],
+                        **_candidate_fields(sites[site_id]),
                         "relevance": saved.get("relevance"),
                         "evidence": saved.get("evidence", ""),
                     })

@@ -92,16 +92,7 @@
         title: "地点名称", names: "别名", description: "原始描述", description_zh: "中文描述／译文", source_refs: "来源资格片段", types: "地点类型",
         periods: "原始时期", details: "原始补充记录", search_text: "检索文本",
     };
-    const primaryTypeLabels = {
-        settlement: "聚落", villa: "别墅庄园", port: "港口", bath: "浴场", theatre: "剧场", "archaeological-site": "考古遗址", "historic-site": "历史遗址",
-    };
-    const confidenceLabels = {
-        confident: "较有把握", "less-confident": "把握较低",
-        "confident-inferred": "较有把握，基于推断、无同时代证据", "less-confident-inferred": "把握较低，基于推断、无同时代证据",
-    };
-    const certaintyLabels = {
-        certain: "确定", "less-certain": "确定性较低", uncertain: "不确定",
-    };
+    const { primaryTypeLabels, confidenceLabels, certaintyLabels, sourceLabel, periodLabel, sourceYear } = ArchSearchResearch;
     function element(tag, className, text) {
         const node = document.createElement(tag);
         if (className)
@@ -123,14 +114,6 @@
     }
     function typeLabel(value) {
         return state.typeLabels.get(value) || primaryTypeLabels[value] || labelFromId(value);
-    }
-    function sourceLabel(value, labels) {
-        if (!value)
-            return "原始资料未提供";
-        return labels[value] ? `${labels[value]}（${value}）` : value;
-    }
-    function periodLabel(value) {
-        return value === "roman" ? "罗马早期帝国（roman）" : value;
     }
     function displayTitle(site) {
         return !site.title.trim() || site.title.trim().toLowerCase() === "untitled"
@@ -166,13 +149,6 @@
         if (hasSourceText(site.details))
             return { label: "补充记录原文", text: site.details };
         return { label: "原文状态", text: "当前导出未提供描述，请打开详情核验来源记录。" };
-    }
-    function sourceYear(value) {
-        if (value === null || !Number.isFinite(value))
-            return "未提供";
-        if (value === 0)
-            return "原始值 0（未转换纪年）";
-        return value < 0 ? `公元前 ${Math.abs(value)} 年` : `公元 ${value} 年`;
     }
     function selectedMethod() {
         if (ui.research.checked)
@@ -1485,8 +1461,6 @@
         if (review.note)
             content.append(element("p", "chronology-lead", review.note));
         if (review.phases.length) {
-            const kinds = { construction: "建造", use: "使用", rebuild: "改建", destruction: "毁损", other: "其他事件" };
-            const precision = { exact_year: "明确单年", approximate_year: "约略年份", range: "区间年代", period: "时期描述" };
             const phaseList = element("ol", "phase-timeline");
             for (const phase of review.phases) {
                 const current = phase.id === (selectedPhaseId ?? review.default_phase_id);
@@ -1496,12 +1470,12 @@
                 const body = element("div", "phase-node-body");
                 const phaseHeader = element("div", "phase-header");
                 const phaseMain = element("div", "phase-header-main");
-                phaseMain.append(element("h5", null, phase.label), element("span", "phase-kind-badge", kinds[phase.kind]));
+                phaseMain.append(element("h5", null, phase.label), element("span", "phase-kind-badge", ArchSearchResearch.phaseKinds[phase.kind]));
                 if (current)
                     phaseMain.append(element("span", "phase-current-badge", "当前阶段"));
                 const dates = phase.start_year === null && phase.end_year === null ? "来源未给出可换算年份" : phase.start_year === phase.end_year
                     ? sourceYear(phase.start_year) : `${sourceYear(phase.start_year)} — ${sourceYear(phase.end_year)}`;
-                phaseHeader.append(phaseMain, element("span", "phase-dates", `${precision[phase.precision]} · ${dates}`));
+                phaseHeader.append(phaseMain, element("span", "phase-dates", `${ArchSearchResearch.phasePrecision[phase.precision]} · ${dates}`));
                 body.append(phaseHeader);
                 if (phase.note)
                     body.append(element("p", "phase-note", phase.note));
@@ -2259,6 +2233,73 @@ async function mountJudging() {
             link.href = safe;
         link.hidden = !safe;
     }
+    function sourceLink(title, uri) {
+        const link = document.createElement("a");
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = title + " ↗";
+        setSource(link, uri);
+        return link;
+    }
+    function appendExcerpt(parent, ref) {
+        const quote = document.createElement("blockquote");
+        quote.dir = "auto";
+        quote.textContent = ref.excerpt;
+        parent.append(sourceLink(ref.title, ref.uri), quote);
+    }
+    function renderFacts(item) {
+        const facts = el("site-facts");
+        facts.replaceChildren();
+        for (const [key, value] of J.facts(item)) {
+            const label = document.createElement("dt");
+            label.textContent = key;
+            const content = document.createElement("dd");
+            content.dir = "auto";
+            content.textContent = value;
+            facts.append(label, content);
+        }
+        const chronology = el("chronology");
+        chronology.replaceChildren();
+        function disclosure(title) {
+            const panel = document.createElement("details");
+            const summary = document.createElement("summary");
+            summary.textContent = title;
+            panel.append(summary);
+            chronology.append(panel);
+            return panel;
+        }
+        if (item.period_evidence?.length) {
+            const { periodLabel, sourceLabel, confidenceLabels, certaintyLabels } = ArchSearchResearch;
+            const list = document.createElement("ul");
+            for (const record of item.period_evidence) {
+                const row = document.createElement("li");
+                const heading = document.createElement("strong");
+                const resource = record.resource_type === "Name" ? "名称记录" : "位置记录";
+                heading.textContent = resource + " · 关联时期 " + periodLabel(record.period_id);
+                row.append(heading);
+                const range = J.yearRange(record.start, record.end);
+                if (range) {
+                    const dates = document.createElement("div");
+                    dates.textContent = resource + "范围：" + range;
+                    row.append(dates);
+                }
+                const certainty = document.createElement("div");
+                certainty.textContent = [
+                    record.confidence && "把握程度：" + sourceLabel(record.confidence, confidenceLabels),
+                    record.association_certainty && "关联程度：" + sourceLabel(record.association_certainty, certaintyLabels),
+                ].filter(Boolean).join(" · ");
+                row.append(certainty, sourceLink("原始记录", record.resource_uri), sourceLink("时期定义", record.period_uri));
+                list.append(row);
+            }
+            disclosure("时期关联证据 · " + item.period_evidence.length).append(list);
+        }
+        for (const phase of item.phases ?? []) {
+            const panel = disclosure(["历史阶段", ArchSearchResearch.phaseKinds[phase.kind], phase.label, ArchSearchResearch.phasePrecision[phase.precision],
+                J.yearRange(phase.start_year, phase.end_year)].filter(Boolean).join(" · "));
+            for (const ref of phase.sources)
+                appendExcerpt(panel, ref);
+        }
+    }
     function render() {
         const { query, group, candidate: item } = rows[current];
         el("query-id").textContent = "查询 " + number(group + 1) + " / " + pool.queries.length;
@@ -2267,23 +2308,18 @@ async function mountJudging() {
         el("site-title").textContent = item.title || "未命名资料";
         el("site-id").textContent = "ID · " + item.site_id;
         setSource(el("source"), item.source_uri);
-        for (const key of ["description", "details"]) {
-            const value = item[key].trim();
-            el(key).textContent = /^(?:none|null)$/i.test(value) ? "" : value;
-            el(key).hidden = !el(key).textContent;
+        renderFacts(item);
+        const seen = new Set();
+        for (const key of ["description", "details", "description_zh"]) {
+            const value = item[key]?.trim() ?? "";
+            const visible = value && !/^(?:none|null)$/i.test(value) && !seen.has(value);
+            el(key).textContent = visible ? (key === "description_zh" ? "中文说明 · " : "") + value : "";
+            el(key).hidden = !visible;
+            seen.add(value);
         }
         el("excerpts").replaceChildren();
-        for (const ref of item.excerpts) {
-            const quote = document.createElement("blockquote");
-            quote.dir = "auto";
-            quote.textContent = ref.excerpt;
-            const link = document.createElement("a");
-            link.target = "_blank";
-            link.rel = "noopener noreferrer";
-            link.textContent = ref.title + " ↗";
-            setSource(link, ref.uri);
-            el("excerpts").append(link, quote);
-        }
+        for (const ref of item.excerpts)
+            appendExcerpt(el("excerpts"), ref);
         article.scrollTop = 0;
         quoted = "";
         button("quote").disabled = true;

@@ -91,9 +91,21 @@ nav span:last-child { margin-left: .25rem; }
 article, #mark-form { padding: clamp(1.25rem,2.1vw,2.1rem); min-width: 0; }
 article { overflow: auto; overflow-wrap: anywhere; max-height: max(26rem,58vh); scrollbar-width: thin; }
 article h3 { margin: 1.7rem 0 .9rem; font-size: clamp(1.5rem,2.1vw,2rem); }
-#passage p, #excerpts blockquote { font: 1.1rem/1.7 Georgia, var(--serif); margin: 0 0 1em; white-space: pre-line; }
-#excerpts blockquote { padding-left: 1rem; border-left: 2px solid var(--rule); }
-#excerpts a { font: .835rem/1.5 system-ui, sans-serif; }
+#site-facts { display: grid; grid-template-columns: 5em minmax(0,1fr); gap: .4rem 1rem; margin: 0 0 1rem; font-size: .93rem; }
+#site-facts dt { color: var(--muted); }
+#site-facts dd { margin: 0; }
+#site-facts:empty, #chronology:empty { display: none; }
+#chronology { margin-bottom: 1rem; border-block-end: 1px solid var(--rule); font-size: .92rem; }
+#chronology details { border-block-start: 1px solid var(--rule); }
+#chronology summary { color: var(--clay); cursor: pointer; padding-block: .65rem; font-weight: 600; }
+#chronology ul { list-style: none; margin: 0; padding: 0; }
+#chronology li { padding-block: .5rem; }
+#chronology li + li { border-block-start: 1px dashed var(--rule); }
+#chronology li a { margin-inline-end: 1em; }
+#passage p, #passage blockquote { font: 1.1rem/1.7 Georgia, var(--serif); margin: 0 0 1em; white-space: pre-line; }
+#passage blockquote { padding-left: 1rem; border-left: 2px solid var(--rule); }
+#passage a { font: .835rem/1.5 system-ui, sans-serif; }
+#passage #description_zh { font-family: inherit; font-size: 1rem; color: var(--muted); }
 #site-id { color: var(--muted); font: .8rem/1.6 ui-monospace, monospace; margin-top: 1.75rem; }
 #mark-form { background: #f1ede4; border-inline-start: 1px solid var(--rule); }
 fieldset { border: 0; min-inline-size: 0; padding: 0; }

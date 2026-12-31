@@ -10,7 +10,7 @@ from api_test_app import create_test_app
 from fastapi.testclient import TestClient
 
 from archsearch import evaluation
-from archsearch.domain import Site, SourceReference
+from archsearch.domain import ChronologyReview, Geography, HistoricalPhase, Site, SourceReference
 from archsearch.search import SearchHit, SearchRequest
 
 URL = "/api/judging"
@@ -21,12 +21,22 @@ def client(
     tmp_path: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyPatch,
 ) -> TestClient:
     site = sample_sites[0]
+    source = SourceReference(
+        id="source", title="Original record", uri=site.source_uri,
+        publisher="Fixture", excerpt=site.description,
+    )
     sample_sites[0] = site.model_copy(update={
+        "description_zh": "留有遗迹的古港。",
+        "geography": Geography(countries=["IT"], regions=["europe-north-america"], source=source),
+        "chronology": ChronologyReview(
+            status="reviewed", method="fixture", reviewed_at="2026-01-01",
+            default_phase_id="use", phases=[HistoricalPhase(
+                id="use", kind="use", label="古港使用期", start_year=-50, end_year=100,
+                precision="range", sources=[source],
+            )],
+        ),
         "source_refs": [
-            SourceReference(
-                id="source", title="Original record", uri=site.source_uri,
-                publisher="Fixture", excerpt=site.description,
-            ),
+            source,
             SourceReference(id="empty", title="Empty", uri=site.source_uri, publisher="Fixture"),
         ],
     })
@@ -74,12 +84,21 @@ def test_blind_review_is_same_origin_and_has_no_rank_or_scores(
     assert state["comparison"] is None
     assert len(state["queries"]) == 20
     first = state["queries"][0]
+    excerpt = {"title": "Original record", "excerpt": sample_sites[0].description,
+               "uri": sample_sites[0].source_uri}
     assert first["candidates"] == [{
         "site_id": "3", "title": sample_sites[0].title,
         "description": sample_sites[0].description, "details": sample_sites[0].details,
+        "description_zh": "留有遗迹的古港。",
+        "types": ["port"], "names": ["Alias3"], "periods": ["roman"],
+        "countries": ["IT"], "regions": ["europe-north-america"],
+        "period_evidence": [sample_sites[0].period_evidence[0].model_dump()],
+        "phases": [{
+            "label": "古港使用期", "kind": "use", "precision": "range",
+            "start_year": -50, "end_year": 100, "sources": [excerpt],
+        }],
         "source_uri": sample_sites[0].source_uri, "relevance": None, "evidence": "",
-        "excerpts": [{"title": "Original record", "excerpt": sample_sites[0].description,
-                      "uri": sample_sites[0].source_uri}],
+        "excerpts": [excerpt],
     }]
     assert "semantic_zh" not in response.text and '"runs"' not in response.text
     headers = {"Origin": "https://outside.example"}
@@ -153,6 +172,10 @@ def test_confirm_score_extend_and_reopen(client: TestClient, tmp_path: Path) -> 
     (tmp_path / "expand").touch()
     assert evaluation.evaluate_corpus(tmp_path, output, path)["metrics"] is None
     expanded = client.get(URL).json()
+    added = expanded["queries"][0]["candidates"][0]
+    assert added["site_id"] == "1" and added["description_zh"] == ""
+    assert added["phases"] == added["countries"] == added["regions"] == []
+    assert added["period_evidence"][0]["start"] is None
     assert expanded["confirmed"] is False
     assert expanded["comparison"] is None
     assert [item["relevance"] for item in expanded["queries"][0]["candidates"]] == [None, 2]
