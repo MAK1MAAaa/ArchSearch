@@ -3,7 +3,7 @@
 import sys
 from pathlib import Path
 from types import SimpleNamespace
-from unittest.mock import Mock
+from unittest.mock import Mock, call
 
 import numpy as np
 import pytest
@@ -72,6 +72,72 @@ def test_hybrid_skips_empty_scope_and_propagates_missing_index(
     with pytest.raises(IndexUnavailable, match="missing E5"):
         engine.hybrid(SearchRequest(query="harbor"), reranker=reranker)
     reranker.scores.assert_not_called()
+
+
+def test_expanded_hybrid_fuses_four_full_filtered_rankings_before_limit(
+    sample_sites: list[Site],
+) -> None:
+    semantic = Mock(spec=SemanticIndex, sites=sample_sites)
+    semantic.scores_many.return_value = (np.array([0.4, 1.0, 0.8]), np.array([0.6, 0.9, 0.7]))
+    engine = SearchEngine(sample_sites, semantic)
+    engine.bm25.scores = Mock(side_effect=[np.array([1, 10, 2]), np.array([3, 10, 0])])
+    queries = ["港口", "harbor"]
+    request = SearchRequest(query=queries[0], type="port", limit=1)
+    hits, total = engine.search_expanded(request, queries, hybrid=True)
+    # Site 2 wins three rankings, but has no keyword vote for the translation.
+    # Site 3 wins overall only if second places count before applying limit=1.
+    assert total == 2 and [hit.site.id for hit in hits] == ["3"]
+    assert hits[0].score == pytest.approx(1 / 61 + 3 / 62)
+    assert "title" in hits[0].matched_fields
+    assert engine.bm25.scores.call_args_list == [call("港口"), call("harbor")]
+    semantic.scores_many.assert_called_once_with(queries)
+    semantic.scores.assert_not_called()
+
+
+def test_expanded_hybrid_same_rank_multiset_breaks_ties_by_id(
+    sample_sites: list[Site],
+) -> None:
+    semantic = Mock(spec=SemanticIndex, sites=sample_sites)
+    semantic.scores_many.return_value = (np.array([1, 2, 3]), np.array([2, 1, 3]))
+    engine = SearchEngine(sample_sites, semantic)
+    engine.bm25.scores = Mock(side_effect=[np.array([1, 3, 2]), np.array([2, 3, 1])])
+    hits, _ = engine.search_expanded(SearchRequest(query="港口"), ["港口", "port"], hybrid=True)
+    # Sites 1 and 2 receive ranks (1, 1, 2, 3) and (2, 3, 1, 1) respectively.
+    assert [hit.site.id for hit in hits] == ["1", "2", "3"]
+    assert hits[0].score == hits[1].score
+
+
+def test_expanded_hybrid_without_translation_matches_plain_hybrid(
+    sample_sites: list[Site],
+) -> None:
+    semantic = Mock(spec=SemanticIndex, sites=sample_sites)
+    semantic.scores.return_value = np.array([0.7, 1.0, 0.8])
+    semantic.scores_many.return_value = (semantic.scores.return_value,)
+    engine = SearchEngine(sample_sites, semantic)
+    request = SearchRequest(query="Eastern harbor", type="port")
+    hits, total = engine.search_expanded(request, [request.query], hybrid=True)
+    assert (hits, total) == engine.hybrid(request)
+    assert [hit.site.id for hit in hits] == ["2", "3"]
+    assert [hit.score for hit in hits] == pytest.approx([1 / 61 + 1 / 62] * 2)
+
+
+def test_expanded_hybrid_validates_before_scoring_and_never_falls_back(
+    sample_sites: list[Site],
+) -> None:
+    semantic = Mock(spec=SemanticIndex, sites=sample_sites)
+    semantic.scores_many.side_effect = IndexUnavailable("missing E5")
+    engine = SearchEngine(sample_sites, semantic)
+    engine.bm25.scores = Mock(return_value=np.array([1, 0, 1]))
+    request = SearchRequest(query="harbor")
+    with pytest.raises(ValueError, match="去重"):
+        engine.search_expanded(request, ["harbor", " ＨＡＲＢＯＲ "], hybrid=True)
+    queries = ["harbor", "港口"]
+    empty = SearchRequest(query="harbor", type="missing")
+    assert engine.search_expanded(empty, queries, hybrid=True) == ([], 0)
+    engine.bm25.scores.assert_not_called()
+    semantic.scores_many.assert_not_called()
+    with pytest.raises(IndexUnavailable, match="missing E5"):
+        engine.search_expanded(request, queries, hybrid=True)
 
 
 def test_hybrid_reranks_same_top_fifty_before_applying_result_limit(

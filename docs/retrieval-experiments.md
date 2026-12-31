@@ -62,6 +62,31 @@ uv run --no-sync archsearch serve --judging-report rerank.json
 
 标注台只读取 `HOME/reports` 下由启动参数指定的原始报告和同名 `.pool.json`，仅支持原始 20 对开发题。同语料和同问题的批次共用 `qrels.reviewed.json`。原有判断继续有效，新增候选需要补标并再次确认。若想在同一候选池比较所有方法，请对最后一批的全部排名统一计分。
 
+## 跨语言消融
+
+V2 使用相同的问题、语料和筛选条件，对 BM25、E5、Hybrid 分别运行原查询与跨语言扩展，共 6 个方法组、12 个语言组、240 次检索。仅指定 `--expansions` 即包含原始 Hybrid，无须再加 `--include hybrid`。
+
+先将每个原查询单独翻译成另一种语言。翻译时只提供该条原查询，避免泄露另一半配对题、目标资料、排名或标注。在检索前冻结译文，所有方法共用同一份文件。保留专名和约束，记录模型或译者来源。JSON 文件包含以下字段。
+
+| 字段 | 内容 |
+| --- | --- |
+| `query_contract_sha256` | 对应 V1 报告的同名字段，绑定原始双语问题和筛选条件 |
+| `generator` | 译文生成来源，例如模型标识 |
+| `queries` | 每个问题 ID 一条，共 20 条，顺序任意。单条示例为 `{"id":"q01","zh_to_en":"ancient harbor archaeological sites","en_to_zh":"查找古代港口遗址"}` |
+
+将译文文件放在本机，按实际路径运行。示例假设已有 V1 的标注文件。
+
+```sh
+uv run --no-sync archsearch evaluate --expansions .archsearch/reports/bm25-e5-ai-v2/expansions.json --qrels .archsearch/reports/qrels.reviewed.json --output .archsearch/reports/v2.json
+uv run --no-sync archsearch serve --judging-report v2.json
+```
+
+原查询与译文分别检索。单通道扩展组 `bm25_xlang` 和 `semantic_xlang` 各融合两份排名。`hybrid_xlang` 把两种语言各自的 BM25 和 E5 排名一次性融合。每路按筛选后从 1 开始的完整名次累计 `1 / (60 + 名次)`，BM25 零分不参与。总分相同时按资料 ID 排序，最后截取前十。译文只参与检索，不写入语料或判断依据。
+
+报告的 `experiment_config.expansions` 包含冻结输入，逐条译文见扩展组的 `experiment.translation`。两者都纳入运行指纹。离线复算只需要报告、同名候选池及对应标注，不再传 `--expansions`。检索延迟和外部费用不含离线翻译与标注开销。
+
+合并所有组的前十并按问题 ID 和资料 ID 去重，只补判新增项。扩大候选池可能改变 Recall 的分母和 nDCG 的理想排序，应使用相同的并集标注重新计算原查询基线，再与扩展组比较。AI 预标单独保留未确认状态，人工确认前正式指标为 `null`。
+
 ## 完整实验与成本
 
 以下命令要求本机对话服务和已准备的重排模型。若只测 V4 或 V5，可以省略不需要的 `--include` 项。当前 20 对开发题共 40 条输入。一次包含三种对话方法的全量运行最多发出 600 次实际请求。

@@ -35,6 +35,14 @@ def source(tmp_path: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyP
             hits = self.hits[::-1] if reranker else self.hits
             return hits[:request.limit], len(hits)
 
+        def search_expanded(
+            self, request: SearchRequest, queries: list[str], *, hybrid: bool = False,
+        ) -> tuple[list[SearchHit], int]:
+            assert len(queries) == 2 and queries[0] == request.query
+            assert queries[1].startswith(("site ", "地点 "))
+            index = 2 if hybrid else (0 if request.mode == "bm25" else 1)
+            return [self.hits[index]], 1
+
     monkeypatch.setattr(evaluation, "load_corpus", lambda: sample_sites)
     monkeypatch.setattr(evaluation.SemanticIndex, "status", lambda self: (True, None))
     monkeypatch.setattr(evaluation, "SearchEngine", Engine)
@@ -50,6 +58,96 @@ def _labels(report: dict[str, Any]) -> Path:
         item.update(relevance=2 if item["site_id"] == "3" else 0, evidence="Fixture source.")
     evaluation.write_json(path, labels)
     return path
+
+
+def _expansions() -> dict[str, Any]:
+    pairs = evaluation.load_queries()
+    return {
+        "query_contract_sha256": evaluation.query_contract_hash(pairs),
+        "generator": "fixture",
+        "queries": [
+            {"id": p.id, "zh_to_en": f"site {p.id}", "en_to_zh": f"地点 {p.id}"}
+            for p in reversed(pairs)
+        ],
+    }
+
+
+def test_cli_frozen_translations_pair_by_id_and_rescore_without_translation_file(
+    source: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    translation_file = tmp_path / "translations.json"
+    evaluation.write_json(translation_file, _expansions())
+    monkeypatch.setattr(env_config, "load_env_config", Mock(side_effect=AssertionError))
+    monkeypatch.setattr(sys, "argv", [
+        "archsearch", "evaluate", "--expansions", str(translation_file), "--output", str(source),
+    ])
+    cli.main()
+    report = json.loads(capsys.readouterr().out)
+    assert report["runs_complete"] and report["metrics"] is report["comparison"] is None
+    assert report["experiment_config"]["methods"] == [
+        "bm25", "semantic", "hybrid", "bm25_xlang", "semantic_xlang", "hybrid_xlang",
+    ]
+    assert len(report["runs"]) == 12
+    for language, prefix in (("zh", "site"), ("en", "地点")):
+        for method, site_id in (("bm25", "3"), ("semantic", "1"), ("hybrid", "2")):
+            base = report["runs"][f"{method}_{language}"]["queries"]
+            expanded = report["runs"][f"{method}_xlang_{language}"]["queries"]
+            for original, row in zip(base, expanded, strict=True):
+                assert "translation" not in original.get("experiment", {})
+                assert row["query"] == original["query"]
+                assert row["experiment"]["translation"] == f"{prefix} {original['query_id']}"
+                assert row["results"][0]["site_id"] == site_id
+    labels = _labels(report)
+    translation_file.unlink()
+    monkeypatch.setattr(evaluation, "SemanticIndex", Mock(side_effect=AssertionError))
+    scored = evaluation.rescore_report(source, labels, tmp_path / "scored.json")
+    assert scored["runs"] == report["runs"] and len(scored["comparison"]) == 12
+    assert scored["metrics"]["bm25_xlang_en"]["recall_at_5"] == 1
+    assert scored["metrics"]["hybrid_xlang_en"]["recall_at_5"] == 0
+
+
+@pytest.mark.parametrize("broken", ["contract", "missing", "duplicate", "language", "blank"])
+def test_invalid_expansions_rejected_before_retrieval(
+    broken: str, tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    data = _expansions()
+    rows = data["queries"]
+    if broken == "contract":
+        data["query_contract_sha256"] = "stale"
+    elif broken == "missing":
+        rows.pop()
+    elif broken == "duplicate":
+        rows[0] = rows[1]
+    elif broken == "language":
+        rows[0]["en_to_zh"] = "only English"
+    else:
+        rows[0]["zh_to_en"] = " "
+    path = tmp_path / "translations.json"
+    evaluation.write_json(path, data)
+    monkeypatch.setattr(evaluation, "load_corpus", Mock(side_effect=AssertionError))
+    with pytest.raises(ValueError, match="跨语言"):
+        evaluation.evaluate_corpus(tmp_path, tmp_path / "report.json", expansions=path)
+
+
+def test_translation_trace_must_match_frozen_input_even_after_rehash(
+    source: Path, tmp_path: Path,
+) -> None:
+    path = tmp_path / "translations.json"
+    evaluation.write_json(path, _expansions())
+    report = evaluation.evaluate_corpus(tmp_path, source, expansions=path)
+    labels = _labels(report)
+    pool_path = Path(report["artifacts"]["pool"])
+    pool = json.loads(pool_path.read_bytes())
+    row = report["runs"]["hybrid_xlang_en"]["queries"][0]
+    row["experiment"]["translation"] = "另一条译文"
+    report["run_sha256"] = pool["run_sha256"] = evaluation.run_fingerprint(
+        report["runs"], report["experiment_config"],
+    )
+    evaluation.write_json(source, report)
+    evaluation.write_json(pool_path, pool)
+    with pytest.raises(ValueError, match="冻结译文"):
+        evaluation.rescore_report(source, labels, tmp_path / "invalid.json")
 
 
 class SimulatedModel(LlmManager):

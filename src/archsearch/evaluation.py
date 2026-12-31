@@ -6,8 +6,10 @@ import hashlib
 import json
 import math
 import platform
+import re
 import statistics
 import subprocess
+import unicodedata
 from collections import Counter
 from collections.abc import Mapping, Sequence
 from dataclasses import asdict, dataclass
@@ -23,7 +25,15 @@ from archsearch.agentic import MAX_ROUNDS
 from archsearch.config import DATA_DIR, MODEL_ID, MODEL_REVISION, TEXT_VERSION
 from archsearch.corpus import load_corpus
 from archsearch.domain import Site
-from archsearch.experiments import DIALOG_METHODS, METHODS, Dialogue, Experiments, Method
+from archsearch.experiments import (
+    DIALOG_METHODS,
+    EXPANDED_METHODS,
+    METHODS,
+    Dialogue,
+    EvaluationMethod,
+    Experiments,
+    Method,
+)
 from archsearch.index import IndexUnavailable, SemanticIndex, document_contract
 from archsearch.llm import RESEARCH_MAX_ATTEMPTS, RESEARCH_MAX_SECONDS, is_local_model
 from archsearch.search import (
@@ -49,13 +59,18 @@ WARMUP_QUERY = "ancient places"
 EXTRA_METHODS = tuple(method for method in METHODS if method not in {"bm25", "semantic"})
 
 
-def _conditions(include: Sequence[str]) -> list[tuple[Method, Language]]:
+def _conditions(
+    include: Sequence[str], *, expanded: bool = False,
+) -> list[tuple[EvaluationMethod, Language]]:
     if set(include) - set(EXTRA_METHODS):
         raise ValueError("扩展实验方法无效。")
-    conditions: list[tuple[Method, Language]] = list(RUNS)
+    conditions: list[tuple[EvaluationMethod, Language]] = list(RUNS)
     for method in EXTRA_METHODS:
-        if method in include:
+        if method in include or (expanded and method == "hybrid"):
             conditions.extend(((method, "zh"), (method, "en")))
+    if expanded:
+        for variant in EXPANDED_METHODS:
+            conditions.extend(((variant, "zh"), (variant, "en")))
     return conditions
 
 
@@ -110,6 +125,39 @@ def load_queries(path: Path = DATA_DIR / "queries.json") -> list[QueryPair]:
         seen.add(pair.id)
         pairs.append(pair)
     return pairs
+
+
+def _translations(
+    data: dict[str, Any], pairs: Sequence[QueryPair],
+) -> dict[tuple[str, Language], str]:
+    """Bind a single frozen target-language query to each source query, across all arms."""
+    if (not isinstance(data, dict)
+            or set(data) != {"query_contract_sha256", "generator", "queries"}
+            or data.get("query_contract_sha256") != query_contract_hash(pairs)
+            or not isinstance(data.get("generator"), str) or not data["generator"].strip()
+            or not isinstance(data.get("queries"), list) or len(data["queries"]) != len(pairs)):
+        raise ValueError("跨语言扩展文件与当前查询契约不匹配或缺少生成来源。")
+    by_id = {pair.id: pair for pair in pairs}
+    result: dict[tuple[str, Language], str] = {}
+    directions: tuple[tuple[Language, str, str], ...] = (
+        ("zh", "zh_to_en", "[A-Za-z]"), ("en", "en_to_zh", "[\u3400-\u9fff]"),
+    )
+    for row in data["queries"]:
+        if (not isinstance(row, dict) or set(row) != {"id", "zh_to_en", "en_to_zh"}
+                or not isinstance(row["id"], str) or row["id"] not in by_id
+                or (row["id"], "zh") in result):
+            raise ValueError("跨语言扩展须逐题提供两种译文，查询 ID 不得重复或缺失。")
+        pair = by_id[row["id"]]
+        for language, key, pattern in directions:
+            value = row[key]
+            source = pair.query_zh if language == "zh" else pair.query_en
+            if (not isinstance(value, str) or value != value.strip() or len(value) > 500
+                    or not value.isprintable() or not re.search(pattern, value)
+                    or unicodedata.normalize("NFKC", value).casefold()
+                    == unicodedata.normalize("NFKC", source).casefold()):
+                raise ValueError(f"跨语言译文无效或与原查询重复：{pair.id}/{key}")
+            result[pair.id, language] = value
+    return result
 
 
 def query_metrics(
@@ -404,10 +452,15 @@ def verified_pool(
         raise ValueError("评价查询已经变化。")
     runs = report["runs"]
     config = report.get("experiment_config")
-    conditions: Sequence[tuple[Method, Language]] = RUNS
+    conditions: Sequence[tuple[EvaluationMethod, Language]] = RUNS
+    translations: dict[tuple[str, Language], str] = {}
     if config is not None:
         methods = config["methods"]
-        conditions = _conditions(methods[2:])
+        if "expansions" in config:
+            translations = _translations(config["expansions"], pairs)
+        conditions = _conditions(
+            [m for m in methods[2:] if m not in EXPANDED_METHODS], expanded=bool(translations),
+        )
         if methods != [mode for mode, lang in conditions if lang == "zh"]:
             raise ValueError("评测组缺失、重复或顺序无效。")
         if report["run_sha256"] != run_fingerprint(runs, config):
@@ -443,8 +496,11 @@ def verified_pool(
             elapsed = row["elapsed_ms"]
             if type(elapsed) not in (float, int) or not math.isfinite(elapsed) or elapsed < 0:
                 raise ValueError("检索耗时无效。")
-            if run["mode"] in EXTRA_METHODS:
+            if run["mode"] in EXTRA_METHODS or run["mode"] in EXPANDED_METHODS:
                 trace = row["experiment"]
+                if (run["mode"] in EXPANDED_METHODS
+                        and trace.get("translation") != translations[pair.id, language]):
+                    raise ValueError("跨语言实验追踪与冻结译文不一致。")
                 if (trace["method"] != run["mode"] or trace["error"] is not None
                         or trace["retrieval_ms"] != elapsed):
                     raise ValueError("实验追踪与排名不一致。")
@@ -518,27 +574,29 @@ def rescore_report(
 
 
 def _evaluate_query(
-    experiments: Experiments, mode: Method, query_id: str, query: str,
-    dialogue: Dialogue | None, unavailable: str | None,
+    experiments: Experiments, mode: EvaluationMethod, query_id: str, query: str,
+    dialogue: Dialogue | None, unavailable: str | None, translation: str | None = None,
 ) -> dict[str, Any]:
     row: dict[str, Any] = {
         "query_id": query_id, "query": query, "elapsed_ms": None,
         "total_candidates": None, "results": [], "error": None,
     }
-    if mode in EXTRA_METHODS:
+    if mode in EXTRA_METHODS or mode in EXPANDED_METHODS:
         row["experiment"] = None
     if unavailable:
         row["error"] = unavailable
         return row
-    request = SearchRequest(query=query, mode="bm25" if mode == "bm25" else "semantic", limit=10)
+    request = SearchRequest(
+        query=query, mode="bm25" if mode in ("bm25", "bm25_xlang") else "semantic", limit=10,
+    )
     started = perf_counter()
     try:
-        trial = experiments.run(request, mode, dialogue=dialogue)
+        trial = experiments.run(request, mode, dialogue=dialogue, translation=translation)
     except IndexUnavailable as error:
         row["error"] = str(error)
         return row
     elapsed = (perf_counter() - started) * 1000
-    if mode in EXTRA_METHODS:
+    if mode in EXTRA_METHODS or mode in EXPANDED_METHODS:
         row["experiment"] = trial.trace
         elapsed = trial.trace["retrieval_ms"]
         row["error"] = trial.trace["error"]
@@ -556,19 +614,22 @@ def _evaluate_query(
 def evaluate_corpus(
     home: Path, output: Path, qrels: Path | None = None, queries: Path | None = None,
     *, include: Sequence[Method] = (), dialogue: Dialogue | None = None,
+    expansions: Path | None = None,
 ) -> dict[str, Any]:
     """Run the four baselines plus explicitly selected, paired experiments."""
-    conditions = _conditions(include)
+    conditions = _conditions(include, expanded=expansions is not None)
     needs_dialogue = bool(DIALOG_METHODS.intersection(include))
     if needs_dialogue and dialogue is None:
         raise ValueError("所选实验需要配置对话模型。")
     pool_path = output.with_name(f"{output.stem}.pool.json")
     if any(path is not None and path.resolve() in {output.resolve(), pool_path.resolve()}
-           for path in (qrels, queries)):
+           for path in (qrels, queries, expansions)):
         raise ValueError("标注或查询输入路径不得与报告或候选池输出路径相同。")
     pairs = load_queries() if queries is None else load_queries(queries)
     query_ids = [pair.id for pair in pairs]
     query_contract_sha256 = query_contract_hash(pairs)
+    frozen = _read_object(expansions) if expansions is not None else None
+    translations = _translations(frozen, pairs) if frozen is not None else {}
     sites = load_corpus()
     site_ids = {site.id for site in sites}
     corpus_sha256 = corpus_contract_hash(sites)
@@ -598,6 +659,8 @@ def evaluate_corpus(
         "methods": [method for method, language in conditions if language == "zh"],
         "rrf_k": RRF_K, "rerank_limit": RERANK_LIMIT, "enhance": False,
     }
+    if frozen is not None:
+        config["expansions"] = frozen
     rerank_error = None
     if "rerank" in include and semantic_usable:
         started = perf_counter()
@@ -627,9 +690,12 @@ def evaluate_corpus(
         for pair in pairs:
             query = pair.query_zh if language == "zh" else pair.query_en
             unavailable = rerank_error if mode == "rerank" else None
-            if mode != "bm25" and not semantic_usable:
+            if mode not in ("bm25", "bm25_xlang") and not semantic_usable:
                 unavailable = warmup_error or "本地语义模型未准备。"
-            record = _evaluate_query(experiments, mode, pair.id, query, dialogue, unavailable)
+            translation = translations[pair.id, language] if mode in EXPANDED_METHODS else None
+            record = _evaluate_query(
+                experiments, mode, pair.id, query, dialogue, unavailable, translation,
+            )
             if record["error"] is not None:
                 runs_complete = False
                 if mode == "semantic":
@@ -803,5 +869,9 @@ def evaluate_corpus(
         },
         "runs": runs,
     }
+    if frozen is not None:
+        report["metric_definitions"]["expansions"] = (
+            "跨语言组以原查询和冻结译文共同检索。计时和费用均不含离线生成译文。"
+        )
     write_json(output, report)
     return report

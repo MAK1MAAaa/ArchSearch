@@ -116,12 +116,14 @@ uv run --no-sync archsearch serve
 
 人工逐项复核、填写标注人并确认后，页面显示四组基线的 Recall@5、nDCG@10、P95 延迟和外部 API 费用。确认前正式指标保持 `null`。Recall@5 只针对已判相关资料。详见[验收与报告导出](docs/system-guide.md#可复现评测)。
 
-基线确认后可逐步增加检索方法。下例将新排名单独保存，重启服务后只需补判新增资料。已有同名评测输出会被替换，请为需要保留的每批实验选独立文件名。
+V2 的 Hybrid 以 RRF 融合 BM25 和 E5 完整排名。下例将新排名单独保存，重启服务后只需补判新增资料。已有同名评测输出会被替换，请为需要保留的每批实验选独立文件名。
 
 ```sh
 uv run --no-sync archsearch evaluate --include hybrid --output .archsearch/reports/hybrid.json
 uv run --no-sync archsearch serve --judging-report hybrid.json
 ```
+
+使用 `evaluate --expansions <冻结译文.json>` 可一次运行 BM25、E5、Hybrid 三种方法各自的原查询和跨语言扩展组。三种方法共享逐题独立生成的译文，评测过程只读取本地文件。按[跨语言消融步骤](docs/retrieval-experiments.md#跨语言消融)补齐六组并集中的新候选，再用同一份标注比较结果。
 
 [五阶段实验指南](docs/retrieval-experiments.md)给出本地重排模型的准备命令、预算和计费规则、冻结排名的离线复算步骤，以及回答的独立人工核验方法。
 

@@ -23,6 +23,10 @@ from archsearch.search import SearchEngine, SearchHit, SearchRequest
 Method = Literal["bm25", "semantic", "hybrid", "rerank", "decompose", "adaptive", "agentic"]
 METHODS: tuple[Method, ...] = get_args(Method)
 DIALOG_METHODS = frozenset({"decompose", "adaptive", "agentic"})
+# Frozen translations are supplied by the evaluator, never by a workbench link.
+ExpandedMethod = Literal["bm25_xlang", "semantic_xlang", "hybrid_xlang"]
+EXPANDED_METHODS: tuple[ExpandedMethod, ...] = get_args(ExpandedMethod)
+EvaluationMethod = Method | ExpandedMethod
 
 
 @dataclass(frozen=True)
@@ -72,11 +76,14 @@ class Experiments:
         self.reranker = Reranker(home)
 
     def run(
-        self, request: SearchRequest, method: Method, *, dialogue: Dialogue | None = None,
-        cancelled: Callable[[], bool] | None = None,
+        self, request: SearchRequest, method: EvaluationMethod, *, dialogue: Dialogue | None = None,
+        cancelled: Callable[[], bool] | None = None, translation: str | None = None,
     ) -> Trial:
-        if request.enhance or request.mode != ("bm25" if method == "bm25" else "semantic"):
+        lexical = method in ("bm25", "bm25_xlang")
+        if request.enhance or request.mode != ("bm25" if lexical else "semantic"):
             raise ValueError("实验方法与基础检索条件不匹配。")
+        if (method in EXPANDED_METHODS) != (translation is not None):
+            raise ValueError("仅跨语言实验组必须提供冻结译文。")
         started = perf_counter()
         trace: dict[str, Any] = {
             "method": method, "api_cost_usd": 0.0, "retrieval_cost_usd": 0.0,
@@ -84,6 +91,12 @@ class Experiments:
         }
         if method == "bm25" or method == "semantic":
             hits, total = self.engine.search(request)
+        elif method == "bm25_xlang" or method == "semantic_xlang" or method == "hybrid_xlang":
+            assert translation is not None
+            hits, total = self.engine.search_expanded(
+                request, [request.query, translation], hybrid=method == "hybrid_xlang",
+            )
+            trace["translation"] = translation
         elif method == "hybrid" or method == "rerank":
             model = self.reranker if method == "rerank" else None
             hits, total = self.engine.hybrid(request, reranker=model)

@@ -2211,12 +2211,16 @@ async function mountJudging() {
     }
     function showScores() {
         const body = el("score-rows");
+        const names = {
+            ...ArchSearchResearch.methods,
+            bm25_xlang: "BM25 + 跨语言", semantic_xlang: "E5 + 跨语言",
+            hybrid_xlang: "Hybrid · RRF + 跨语言",
+        };
         const format = (value, digits) => value == null ? "—" : value.toFixed(digits);
         const cost = (value) => value == null ? "—" : value === 0 ? "0" : Number(value.toPrecision(5)).toString();
         body.replaceChildren();
         for (const row of pool.comparison ?? []) {
             const tr = document.createElement("tr");
-            const names = ArchSearchResearch.methods;
             const method = names[row.method] ?? row.method;
             for (const value of [method, row.language === "zh" ? "中文" : "英文", String(row.evaluated_queries),
                 format(row.recall_at_5, 4), format(row.ndcg_at_10, 4), format(row.p95_elapsed_ms, 1),

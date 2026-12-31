@@ -195,13 +195,15 @@ class SearchEngine:
     def _rrf(
         self, candidates: list[int], score_sets: Iterable[tuple[str, ScoreVector]],
     ) -> list[tuple[int, float]]:
-        fused: dict[int, float] = {}
+        votes: dict[int, list[float]] = {}
         for mode, scores in score_sets:
             ranking = [i for i in candidates if mode != "bm25" or scores[i] > 0]
             ranking.sort(key=lambda i: (-float(scores[i]), self.sites[i].id))
             for rank, index in enumerate(ranking, 1):
-                fused[index] = fused.get(index, 0.0) + 1.0 / (RRF_K + rank)
-        return sorted(fused.items(), key=lambda item: (-item[1], self.sites[item[0]].id))
+                votes.setdefault(index, []).append(1.0 / (RRF_K + rank))
+        # Permuting the same ranks across languages must not break a tie before the ID sort.
+        fused = ((index, math.fsum(values)) for index, values in votes.items())
+        return sorted(fused, key=lambda item: (-item[1], self.sites[item[0]].id))
 
     def hybrid(
         self, request: SearchRequest, *, reranker: Reranker | None = None,
@@ -225,9 +227,9 @@ class SearchEngine:
         return [self._hit(i, score, tokens) for i, score in ranked[:request.limit]], total
 
     def search_expanded(
-        self, request: SearchRequest, queries: list[str],
+        self, request: SearchRequest, queries: list[str], *, hybrid: bool = False,
     ) -> tuple[list[SearchHit], int]:
-        """Fuse full filtered rankings; generated text never changes source records."""
+        """Give each query and retrieval channel one vote in a single RRF pass."""
         if not queries or queries[0] != request.query or len(queries) > 3:
             raise ValueError("扩展检索必须保留原查询，并至多增加两个检索改写。")
         normalized = {unicodedata.normalize("NFKC", query.strip()).casefold() for query in queries}
@@ -238,12 +240,16 @@ class SearchEngine:
         candidates = self._candidates(request)
         if not candidates:
             return [], 0
-        score_sets: Iterable[ScoreVector] = (
-            self.semantic.scores_many(queries)
-            if request.mode == "semantic"
-            else (self.bm25.scores(query) for query in queries)
-        )
-        ranked = self._rrf(candidates, ((request.mode, scores) for scores in score_sets))
+
+        def score_sets() -> Iterable[tuple[str, ScoreVector]]:
+            if hybrid or request.mode == "bm25":
+                for query in queries:
+                    yield "bm25", self.bm25.scores(query)
+            if hybrid or request.mode == "semantic":
+                for scores in self.semantic.scores_many(queries):
+                    yield "semantic", scores
+
+        ranked = self._rrf(candidates, score_sets())
         tokens = {token for query in queries for token in tokenize(query)}
         hits = [self._hit(i, score, tokens) for i, score in ranked[:request.limit]]
         return hits, len(ranked)
