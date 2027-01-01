@@ -60,7 +60,7 @@ uv run --no-sync archsearch evaluate --include hybrid --include rerank --output 
 uv run --no-sync archsearch serve --judging-report rerank.json
 ```
 
-标注台只读取 `HOME/reports` 下由启动参数指定的原始报告和同名 `.pool.json`，仅支持原始 20 对开发题。同语料和同问题的批次共用 `qrels.reviewed.json`。原有判断继续有效，新增候选需要补标并再次确认。若想在同一候选池比较所有方法，请对最后一批的全部排名统一计分。
+标注台读取 `HOME/reports` 下由启动参数指定的原始报告和同名 `.pool.json`，默认绑定 20 对开发题。使用 40 对[独立测试题](#独立测试集)时，传入 `--judging-queries` 并指定独立的 `--home`。同语料和同题本的批次可共用 `qrels.reviewed.json`，新增候选需要补标并再次确认。若想在同一候选池比较所有方法，请对最后一批的全部排名统一计分。
 
 ## 跨语言消融
 
@@ -197,7 +197,7 @@ uv run --no-sync python -m archsearch.answer_review .archsearch/reports/full.sco
 
 ## 独立测试集
 
-首次复测的结论、异常处理和复核范围见[泛化实验记录](heldout-study.md)。
+首次复测、开发集 AI 复核后的重跑和失败处理见[泛化实验记录](heldout-study.md)。
 
 [独立题本 v1](../benchmarks/heldout-v1/README.md) 将两套各 20 对的测试题放入同一份文件。每套含专名与别名、主题与地域、多条件与跨资料取证、证据不足各 5 对。测试意图与开发题和历史诊断题分离，语料共享。首次查看排名前已冻结问题、证据判据、检索参数和跨语言译文。开发集人工确认尚未完成，AI 预标仅供探索。
 

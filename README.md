@@ -25,12 +25,14 @@
 
 输入“寻找佛教石窟”，就能查到英文名为 *Wanfotang Grottoes, Yixian* 的义县万佛堂石窟。选中一条结果，现代地图和历史疆域图会同步定位。打开遗址档案，可以核对原文、年代证据和位置精度，导出 JSON 或复制研究链接。
 
+本实验分支实现了从 BM25、多语种 E5 到带引用回答的 Agentic RAG。可从[系统架构](#从问题到证据)了解检索和证据核验流程，或查看[双语对照实验](docs/heldout-study.md)，了解哪些改动在独立问题上仍然有效。
+
 ## 快速开始
 
 需要 **Python 3.12** 和 [uv](https://docs.astral.sh/uv/)。前端已编译，默认使用 CPU，无需 Node.js、GPU 或 API Key。
 
 ```sh
-git clone https://github.com/MAK1MAAaa/ArchSearch.git
+git clone --branch experiment/retrieval-benchmark https://github.com/MAK1MAAaa/ArchSearch.git
 cd ArchSearch
 uv sync --locked
 uv run --no-sync archsearch prepare
@@ -99,6 +101,8 @@ uv run --no-sync archsearch serve
 基础检索使用本地 `intfloat/multilingual-e5-small`。开启增强后，查询会发送给所选模型做改写和多语种扩展，候选资料仍从本地检索。页面中应用的配置只保存在当前服务内存中。持久配置见 [`.env.example`](.env.example)，请勿提交真实凭据。
 
 ## 检索实验与标注
+
+在 20 对开发题和 40 对独立测试题上对比 16 种方法。**自适应路由将 80 条独立测试输入的查询规划调用从 80 次降至 26 次，减少 67.5%。** 该计数只覆盖规划阶段。AI 标注下，仅为中文查询补充英文译文在两套题上均改善了 Hybrid 排序，重排在开发集上的优势没有延续到独立测试。两组强制拆解共出现 8 次规划失败，人工确认仍待完成，详见[复测范围与限制](docs/heldout-study.md#复测与标注状态)。
 
 可复测的 [40 对独立中英文题本](benchmarks/heldout-v1/README.md) 随仓库提供，含冻结译文、评分细则和 V1–V5 参数指纹。用 `pnpm benchmark:check` 检查冻结输入，再按 [16 组对照与消融命令](docs/retrieval-experiments.md#独立测试集) 分开运行开发集和测试集。标注台通过 `--judging-queries` 绑定测试问题，使用独立数据目录保留两套判断。
 
