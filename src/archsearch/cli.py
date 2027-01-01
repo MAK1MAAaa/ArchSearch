@@ -62,6 +62,10 @@ def main() -> None:
         help="配合 --expansions，在 Hybrid 和 V3 基线上比较强制拆解与自适应检索",
     )
     evaluate.add_argument(
+        "--v5-ablation", action="store_true",
+        help="配合 --expansions，在 V4 对照上增加联合约束、单轮和多轮证据核验",
+    )
+    evaluate.add_argument(
         "--output", type=Path, help="报告 JSON 文件，默认 HOME/reports/evaluation.json"
     )
     args = parser.parse_args()
@@ -125,14 +129,16 @@ def main() -> None:
                 if args.qrels is None or args.output is None:
                     raise ValueError("--from-report 须同时指定 --qrels 和 --output 新文件。")
                 if (args.include or args.expansions or args.zh_rerank_ablation or args.v4_ablation
-                        or args.allow_remote or prices):
+                        or args.v5_ablation or args.allow_remote or prices):
                     raise ValueError("离线复算不得增加检索方法、模型授权或单价。")
                 report = rescore_report(args.from_report, args.qrels, args.output, args.queries)
             else:
                 dialogue = None
-                if args.v4_ablation and not args.expansions:
-                    raise ValueError("--v4-ablation 须同时指定 --expansions 冻结译文。")
-                if args.v4_ablation or DIALOG_METHODS.intersection(args.include):
+                dialogue_ablation = args.v4_ablation or args.v5_ablation
+                if dialogue_ablation and not args.expansions:
+                    option = "--v5-ablation" if args.v5_ablation else "--v4-ablation"
+                    raise ValueError(f"{option} 须同时指定 --expansions 冻结译文。")
+                if dialogue_ablation or DIALOG_METHODS.intersection(args.include):
                     from archsearch.env_config import load_env_config
                     from archsearch.llm import LlmManager
 
@@ -147,6 +153,7 @@ def main() -> None:
                         args.home, output, args.qrels, queries=args.queries,
                         include=args.include, dialogue=dialogue, expansions=args.expansions,
                         zh_rerank_ablation=args.zh_rerank_ablation, v4_ablation=args.v4_ablation,
+                        v5_ablation=args.v5_ablation,
                     )
                 else:
                     report = evaluate_corpus(args.home, output, args.qrels, queries=args.queries)

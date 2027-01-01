@@ -74,6 +74,56 @@ function setup(options:{saved?:string;small?:boolean;storageFails?:boolean;hidde
   return{helper,document,window,search,writes,nodes,node:(id:string)=>nodes.get(id)!,changes:()=>changes,closed:()=>closed};
 }
 
+test('research rounds link only available evidence and keep older traces readable', () => {
+  class Item extends Element {
+    tag: string;
+    constructor(tag: string, text = '') { super(); this.tag = tag; this.textContent = text; }
+    append(...children: (Item | string)[]) {
+      for (const child of children) this.contained.add(typeof child === 'string' ? new Item('text', child) : child);
+    }
+    nodes(): Item[] {
+      return [this, ...Array.from(this.contained, child => (child as Item).nodes()).flat()];
+    }
+  }
+  const pane = new Item('section');
+  const document = { createElement: (tag: string) => new Item(tag), createTextNode: (text: string) => new Item('text', text) };
+  // Run the renderer with its real DOM helpers, without booting the map and search controllers.
+  const src = ts.createSourceFile('app.ts', readFileSync('src/archsearch/frontend/app.ts', 'utf8'), ts.ScriptTarget.ES2022);
+  const declarations: string[] = [];
+  function collect(node: ts.Node): void {
+    if (ts.isFunctionDeclaration(node) && node.name && ['element', 'safeLink', 'renderExperiment'].includes(node.name.text)) {
+      declarations.push(node.getText(src));
+    } else ts.forEachChild(node, collect);
+  }
+  collect(src);
+  const code = ts.transpileModule(declarations.join('\n'), { compilerOptions: { target: ts.ScriptTarget.ES2022 } }).outputText;
+  const render = runInContext(code + '\nrenderExperiment;', createContext({ document, URL, ui: { researchResult: pane } })) as (trace: object) => void;
+  const text = () => pane.nodes().map(node => node.textContent).join('');
+  const base = { method: 'agentic', attempts: 3, model: 'local', local: true, route_reason: 'comparison' };
+  const first = { queries: ['<script>'], elapsed_ms: 7, verification_ms: 4, gaps: ['<missing>'] };
+  render({ ...base, answer: '有原文〔E1〕，缺失〔E9〕', stop_reason: 'sufficient',
+    evidence: [{ id: 'E1', title: '资料', excerpt: '<img>', source_id: 'sample', uri: 'javascript:alert(1)' }],
+    rounds: [
+      { ...first, verified_ids: [], decision: 'follow_up' },
+      { ...first, queries: ['补查城墙'], gaps: [], verified_ids: ['E1'], decision: 'sufficient' },
+    ],
+  });
+  assert.match(text(), /比较问题.*第 1 轮 · 继续补查.*<script>.*累计核验通过 · 暂无.*待核实 · <missing>/u);
+  assert.match(text(), /第 2 轮 · 模型判断证据充分.*补查城墙.*累计核验通过 · 〔E1〕/u);
+  assert.ok(!pane.nodes().some(node => ['a', 'script', 'img'].includes(node.tag)));
+  const links = pane.nodes().filter(node => node.attributes.has('aria-label'));
+  assert.deepEqual(links.map(node => node.textContent), ['〔E1〕', '〔E1〕']);
+  const source = pane.nodes().find(node => node.tag === 'details')!;
+  for (const link of links) {
+    source.open = false;
+    link.fire('click');
+    assert.equal(source.open, true);
+  }
+  render({ ...base, stop_reason: 'no_evidence', rounds: [first] });
+  assert.match(text(), /现有证据不足，暂不作答.*第 1 轮.*待核实 · <missing>/u);
+  assert.doesNotMatch(text(), /累计核验通过|〔E1〕|undefined/u);
+});
+
 test('the workspace opens results without changing search state',()=>{
   const h=setup();assert.equal(h.node('workspace-results-view').hidden,false);assert.equal(h.writes.length,0);
 });

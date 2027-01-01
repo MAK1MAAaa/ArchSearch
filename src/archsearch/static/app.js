@@ -783,12 +783,14 @@
         pane.hidden = !trace?.rounds;
         if (!trace?.rounds)
             return;
-        const stops = {
+        const decisions = {
             direct: "直接检索", decomposed: "已拆解问题", sufficient: "模型判断证据充分", no_new_evidence: "未找到新证据",
+            follow_up: "继续补查", single_round: "单轮检索结束",
             no_followup: "没有新的补查方向", round_limit: "已达轮次上限", no_evidence: "证据不足",
             model_error: "模型不可用", budget_exhausted: "请求额度不足", invalid_response: "模型输出无效",
             cancelled: "已取消", timeout: "已超时", request_limit: "已达请求上限", index_error: "检索中断",
         };
+        const decisionLabel = (key) => key && Object.hasOwn(decisions, key) ? decisions[key] : "";
         const sources = new Map();
         for (const item of trace.evidence ?? []) {
             const record = element("details");
@@ -798,23 +800,25 @@
             record.append(element("summary", null, `〔${item.id}〕${item.title}`), element("blockquote", null, item.excerpt), open, safeLink(item.uri, `来源 · ${item.source_id}`));
             sources.set(item.id, record);
         }
+        function evidenceLink(id) {
+            const label = `〔${id}〕`;
+            const source = sources.get(id);
+            if (!source)
+                return document.createTextNode(label);
+            const link = element("button", null, label);
+            link.type = "button";
+            link.setAttribute("aria-label", `查看原文 ${label}`);
+            link.addEventListener("click", () => {
+                source.open = true;
+                source.querySelector("summary")?.focus();
+                source.scrollIntoView({ block: "nearest" });
+            });
+            return link;
+        }
         if (trace.answer) {
             const answer = element("p", "research-answer");
             for (const part of trace.answer.split(/(〔E\d+〕)/u)) {
-                const source = sources.get(part.slice(1, -1));
-                if (!source || !/^〔E\d+〕$/u.test(part)) {
-                    answer.append(document.createTextNode(part));
-                    continue;
-                }
-                const link = element("button", null, part);
-                link.type = "button";
-                link.setAttribute("aria-label", `查看原文 ${part}`);
-                link.addEventListener("click", () => {
-                    source.open = true;
-                    source.querySelector("summary")?.focus();
-                    source.scrollIntoView({ block: "nearest" });
-                });
-                answer.append(link);
+                answer.append(/^〔E\d+〕$/u.test(part) ? evidenceLink(part.slice(1, -1)) : document.createTextNode(part));
             }
             pane.append(element("strong", null, "模型回答 · 待核实"), answer);
         }
@@ -833,17 +837,29 @@
             comparison: "比较问题", alias: "别名检索",
         };
         const route = trace.route_reason ? `${routes[trace.route_reason]} · ` : "";
-        log.append(element("summary", null, `${route}${stops[trace.stop_reason ?? ""] ?? "检索已停止"} · ${trace.rounds.length} 轮 · ${trace.attempts} 次请求`));
+        log.append(element("summary", null, `${route}${decisionLabel(trace.stop_reason) || "检索已停止"} · ${trace.rounds.length} 轮 · ${trace.attempts} 次请求`));
         if (trace.attempts)
             log.append(element("p", null, `${trace.local ? "本机" : "远程"} · ${trace.model} · 规划 ${time(trace.planning_ms)}`));
         trace.rounds.forEach((round, index) => {
-            log.append(element("p", null, `第 ${index + 1} 轮 · 检索 ${time(round.elapsed_ms)} · 核验 ${time(round.verification_ms)}`));
+            const decision = decisionLabel(round.decision);
+            const title = element("strong", null, [`第 ${index + 1} 轮`, decision].filter(Boolean).join(" · "));
+            const heading = element("p");
+            heading.append(title, ` · 检索 ${time(round.elapsed_ms)} · 核验 ${time(round.verification_ms)}`);
+            log.append(heading);
             const queries = element("ol");
             for (const query of round.queries)
                 queries.append(element("li", null, query));
             log.append(queries);
+            if (trace.method === "agentic" && round.verified_ids) {
+                const verified = element("p", null, "累计核验通过 · ");
+                if (round.verified_ids.length)
+                    verified.append(...round.verified_ids.map(evidenceLink));
+                else
+                    verified.append("暂无");
+                log.append(verified);
+            }
             if (round.gaps.length)
-                log.append(element("p", null, `待核实 · ${round.gaps.join(" / ")}`));
+                log.append(element("p", "research-gap", `待核实 · ${round.gaps.join(" / ")}`));
         });
         log.append(element("p", null, `检索合计 ${time(trace.retrieval_ms)} · 生成 ${time(trace.generation_ms)}`), element("p", null, `输入 / 输出 token · ${trace.input_tokens ?? "未知"} / ${trace.output_tokens ?? "未知"}`), element("p", null, `API 费用 · ${trace.api_cost_usd == null ? "未知" : trace.api_cost_usd + " 美元"}`));
         pane.append(log);
@@ -2226,6 +2242,9 @@ async function mountJudging() {
             rerank_zh_only: "Hybrid · 仅中文扩展 + 重排",
             decompose_v3: "仅中文扩展 + 强制拆解 + 重排",
             adaptive_v3: "仅中文扩展 + 自适应检索 + 重排",
+            joint_v3: "仅中文扩展 + 联合约束 + 重排",
+            agentic_single: "Agentic RAG · 单轮核验",
+            agentic: "Agentic RAG · 多轮核验",
         };
         const format = (value, digits) => value == null ? "—" : value.toFixed(digits);
         const cost = (value) => value == null ? "—" : value === 0 ? "0" : Number(value.toPrecision(5)).toString();

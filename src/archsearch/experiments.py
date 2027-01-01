@@ -30,9 +30,20 @@ ZhOnlyMethod = Literal["hybrid_zh_only", "rerank_zh_only"]
 ZH_ONLY_METHODS: tuple[ZhOnlyMethod, ...] = get_args(ZhOnlyMethod)
 V4StackMethod = Literal["decompose_v3", "adaptive_v3"]
 V4_STACK_METHODS: tuple[V4StackMethod, ...] = get_args(V4StackMethod)
-EVAL_DIALOG_METHODS = DIALOG_METHODS.union(V4_STACK_METHODS)
+V5StackMethod = Literal["joint_v3", "agentic_single", "agentic"]
+V5_STACK_METHODS: tuple[V5StackMethod, ...] = get_args(V5StackMethod)
+EVAL_DIALOG_METHODS = DIALOG_METHODS.union(V4_STACK_METHODS, V5_STACK_METHODS)
 RERANK_METHODS = frozenset({"rerank", "rerank_zh_only", *V4_STACK_METHODS})
-EvaluationMethod = Method | ExpandedMethod | ZhOnlyMethod | V4StackMethod
+EvaluationMethod = Method | ExpandedMethod | ZhOnlyMethod | V4StackMethod | V5StackMethod
+
+
+def uses_v3_stack(method: EvaluationMethod, v5_ablation: bool) -> bool:
+    """The workbench's agentic method has no dependency on frozen evaluation inputs."""
+    return method in V4_STACK_METHODS or (v5_ablation and method in V5_STACK_METHODS)
+
+
+def uses_reranker(method: EvaluationMethod, v5_ablation: bool) -> bool:
+    return method in RERANK_METHODS or uses_v3_stack(method, v5_ablation)
 
 
 @dataclass(frozen=True)
@@ -84,11 +95,14 @@ class Experiments:
     def run(
         self, request: SearchRequest, method: EvaluationMethod, *, dialogue: Dialogue | None = None,
         cancelled: Callable[[], bool] | None = None, translation: str | None = None,
+        v5_ablation: bool = False,
     ) -> Trial:
         lexical = method in ("bm25", "bm25_xlang")
         if request.enhance or request.mode != ("bm25" if lexical else "semantic"):
             raise ValueError("实验方法与基础检索条件不匹配。")
-        if (method not in ZH_ONLY_METHODS and method not in V4_STACK_METHODS
+        if method in ("joint_v3", "agentic_single") and not v5_ablation:
+            raise ValueError("该实验方法仅用于 V5 消融。")
+        if (method not in ZH_ONLY_METHODS and not uses_v3_stack(method, v5_ablation)
                 and (method in EXPANDED_METHODS) != (translation is not None)):
             raise ValueError("仅跨语言实验组必须提供冻结译文。")
         started = perf_counter()
@@ -122,7 +136,7 @@ class Experiments:
             budget = ResearchBudget(cancelled=cancelled)
             strategy = ("decompose" if method == "decompose_v3" else
                         "adaptive" if method == "adaptive_v3" else method)
-            model = self.reranker if method in V4_STACK_METHODS else None
+            model = self.reranker if uses_v3_stack(method, v5_ablation) else None
             result = run_agentic(
                 self.engine, request, method=strategy, llm=dialogue.manager,
                 snapshot=dialogue.snapshot, budget=budget, allow_remote=dialogue.allow_remote,

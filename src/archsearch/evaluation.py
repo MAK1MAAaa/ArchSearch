@@ -21,7 +21,7 @@ from time import perf_counter
 from typing import Any, Literal
 
 from archsearch import __version__
-from archsearch.agentic import MAX_ROUNDS
+from archsearch.agentic import MAX_ROUNDS, AgenticResult, validate_citations
 from archsearch.config import DATA_DIR, MODEL_ID, MODEL_REVISION, TEXT_VERSION
 from archsearch.corpus import load_corpus
 from archsearch.domain import Site
@@ -29,13 +29,15 @@ from archsearch.experiments import (
     EVAL_DIALOG_METHODS,
     EXPANDED_METHODS,
     METHODS,
-    RERANK_METHODS,
     V4_STACK_METHODS,
+    V5_STACK_METHODS,
     ZH_ONLY_METHODS,
     Dialogue,
     EvaluationMethod,
     Experiments,
     Method,
+    uses_reranker,
+    uses_v3_stack,
 )
 from archsearch.index import IndexUnavailable, SemanticIndex, document_contract
 from archsearch.llm import RESEARCH_MAX_ATTEMPTS, RESEARCH_MAX_SECONDS, is_local_model
@@ -62,15 +64,19 @@ Rankings = Mapping[str, Mapping[str, Sequence[str]]]
 WARMUP_QUERY = "ancient places"
 EXTRA_METHODS = tuple(method for method in METHODS if method not in {"bm25", "semantic"})
 V4_ROUTING = "structure-v1"
-V4_METHODS = frozenset({"decompose", "adaptive", *V4_STACK_METHODS})
+ROUTED_METHODS = frozenset({"decompose", "adaptive", *V4_STACK_METHODS, "joint_v3"})
+ANSWER_METHODS = frozenset({"agentic_single", "agentic"})
+V5_POLICY = "verify-first-v1"
 
 
 def _conditions(
     include: Sequence[str], *, expanded: bool = False, zh_rerank_ablation: bool = False,
-    v4_ablation: bool = False,
+    v4_ablation: bool = False, v5_ablation: bool = False,
 ) -> list[tuple[EvaluationMethod, Language]]:
     if set(include) - set(EXTRA_METHODS):
         raise ValueError("扩展实验方法无效。")
+    if v5_ablation and not expanded:
+        raise ValueError("--v5-ablation 须同时指定 --expansions 冻结译文。")
     if v4_ablation and not expanded:
         raise ValueError("--v4-ablation 须同时指定 --expansions 冻结译文。")
     if zh_rerank_ablation and not expanded:
@@ -82,6 +88,8 @@ def _conditions(
         selected.add("rerank")
     if v4_ablation:
         selected.update(("decompose", "adaptive"))
+    if v5_ablation:
+        selected.discard("agentic")  # Run it once as the final paired V5 control.
     conditions: list[tuple[EvaluationMethod, Language]] = list(RUNS)
     for method in EXTRA_METHODS:
         if method in selected:
@@ -95,13 +103,56 @@ def _conditions(
     if v4_ablation:
         for stack in V4_STACK_METHODS:
             conditions.extend(((stack, "zh"), (stack, "en")))
+    if v5_ablation:
+        for strategy in V5_STACK_METHODS:
+            conditions.extend(((strategy, "zh"), (strategy, "en")))
     return conditions
 
 
-def _uses_translation(mode: EvaluationMethod, language: Language) -> bool:
-    return mode in EXPANDED_METHODS or (
-        language == "zh" and (mode in ZH_ONLY_METHODS or mode in V4_STACK_METHODS)
-    )
+def _uses_translation(mode: EvaluationMethod, language: Language, v5_ablation: bool) -> bool:
+    zh_only = mode in ZH_ONLY_METHODS or uses_v3_stack(mode, v5_ablation)
+    return mode in EXPANDED_METHODS or (language == "zh" and zh_only)
+
+
+def _answer_mismatch(
+    rankings: Rankings, name: str, run: dict[str, Any], *, v5_ablation: bool,
+) -> str | None:
+    single = run["mode"] == "agentic_single"
+    base = "rerank_zh_only" if v5_ablation else "hybrid"
+    controls = rankings.get(f"{base}_{run['language']}")
+    for row in run["queries"]:
+        trace = row["experiment"]
+        rounds = trace["rounds"]
+        if (not 1 <= len(rounds) <= (1 if single else MAX_ROUNDS)
+                or rounds[0]["queries"] != [row["query"]]):
+            return f"{name} 的首轮查询或核验轮数不一致。"
+        for previous, step in zip(rounds[:-1], rounds[1:], strict=True):
+            if (previous["decision"] != "follow_up" or not previous["gaps"]
+                    or not 1 <= len(step["queries"]) <= 2):
+                return f"{name} 出现未记录证据缺口的补查或无效查询。"
+        result = AgenticResult.model_validate(trace, strict=True)
+        verified = set(result.rounds[-1].verified_ids)
+        phases = [call["phase"] for call in trace["calls"]]
+        # Key retries repeat the current phase and consume the same request allowance.
+        checks = phases.count("verification")
+        generations = phases.count("generation")
+        audits = phases.count("attribution")
+        expected = (["verification"] * checks + ["generation"] * generations
+                    + ["attribution"] * audits)
+        if (type(trace["attempts"]) is not int or trace["attempts"] != len(phases)
+                or len(phases) > RESEARCH_MAX_ATTEMPTS or checks >= RESEARCH_MAX_ATTEMPTS
+                or trace["retrieval_attempts"] != checks or phases != expected
+                or (phases and not checks) or bool(generations) != bool(verified)
+                or (audits and not generations) or (result.answer is not None and not audits)):
+            return f"{name} 的检索与回答调用记录不一致。"
+        if (not validate_citations(result)
+                or not verified.issubset(item.id for item in result.evidence)
+                or any(ref.id not in verified for ref in result.citations)):
+            return f"{name} 的回答引用与末轮核验证据不一致。"
+        key = row["query_id"]
+        if len(rounds) == 1 and controls is not None and rankings[name][key] != controls[key]:
+            return f"{name} 的单轮检索排名与 {base} 不一致。"
+    return None
 
 
 def _ablation_mismatch(
@@ -115,15 +166,29 @@ def _ablation_mismatch(
     ):
         if policy in rankings and rankings[policy] != rankings[reference]:
             return f"相同检索条件下的排名不一致，请检查 {policy} 与 {reference}。"
+    # Legacy snapshots planned before verification and may include initial subqueries.
+    if config and "v5_policy" in config:
+        budget = config["dialogue"]
+        if (budget["max_attempts"] != RESEARCH_MAX_ATTEMPTS or budget["max_rounds"] != MAX_ROUNDS
+                or budget["max_seconds"] != RESEARCH_MAX_SECONDS):
+            return "V5 核验预算不一致。"
+        for name, run in runs.items():
+            if run["mode"] in ANSWER_METHODS:
+                mismatch = _answer_mismatch(
+                    rankings, name, run, v5_ablation=config.get("v5_ablation", False),
+                )
+                if mismatch:
+                    return mismatch
     # Older V4 reports used the model itself as the router.
     if not config or "v4_routing" not in config:
         return None
     for name, run in runs.items():
         mode = run["mode"]
-        if mode not in V4_METHODS:
+        if mode not in ROUTED_METHODS:
             continue
         forced = mode in ("decompose", "decompose_v3")
-        base = "rerank_zh_only" if mode in V4_STACK_METHODS else "hybrid"
+        stacked = uses_v3_stack(mode, config.get("v5_ablation", False))
+        base = "rerank_zh_only" if stacked else "hybrid"
         controls = rankings.get(f"{base}_{run['language']}")
         for row in run["queries"]:
             trace = row["experiment"]
@@ -384,7 +449,7 @@ def comparison_rows(
                 _mean_cost(traces, "retrieval_cost_usd") if method in EVAL_DIALOG_METHODS else 0.0
             ),
         }
-        if method == "agentic":
+        if method in ANSWER_METHODS:
             row["end_to_end_p95_ms"] = _p95([trace["elapsed_ms"] for trace in traces])
             row["total_api_cost_per_query_usd"] = _mean_cost(traces, "api_cost_usd")
         rows.append(row)
@@ -529,6 +594,7 @@ def verified_pool(
     config = report.get("experiment_config")
     conditions: Sequence[tuple[EvaluationMethod, Language]] = RUNS
     translations: dict[tuple[str, Language], str] = {}
+    v5 = False
     if config is not None:
         methods = config["methods"]
         if "expansions" in config:
@@ -541,10 +607,18 @@ def verified_pool(
             raise ValueError("V4 消融配置无效。")
         if "v4_routing" in config and config["v4_routing"] != V4_ROUTING:
             raise ValueError("V4 路由版本无效。")
-        variants = (*EXPANDED_METHODS, *ZH_ONLY_METHODS, *V4_STACK_METHODS)
+        v5 = config.get("v5_ablation", False)
+        if not isinstance(v5, bool) or (v5 and (not v4 or "v5_policy" not in config)):
+            raise ValueError("V5 消融配置无效。")
+        if "v5_policy" in config and config["v5_policy"] != V5_POLICY:
+            raise ValueError("V5 核验策略无效。")
+        variants: tuple[str, ...] = (*EXPANDED_METHODS, *ZH_ONLY_METHODS, *V4_STACK_METHODS)
+        if v5:
+            variants = (*variants, *V5_STACK_METHODS)
         conditions = _conditions(
             [m for m in methods[2:] if m not in variants],
             expanded=bool(translations), zh_rerank_ablation=ablation, v4_ablation=v4,
+            v5_ablation=v5,
         )
         if methods != [mode for mode, lang in conditions if lang == "zh"]:
             raise ValueError("评测组缺失、重复或顺序无效。")
@@ -585,11 +659,11 @@ def verified_pool(
                 trace = row["experiment"]
                 expected_translation = (
                     translations[pair.id, language]
-                    if _uses_translation(run["mode"], language) else None
+                    if _uses_translation(run["mode"], language, v5) else None
                 )
                 if trace.get("translation") != expected_translation:
                     raise ValueError("跨语言实验追踪与冻结译文不一致。")
-                if run["mode"] in RERANK_METHODS and (
+                if uses_reranker(run["mode"], v5) and (
                     not trace.get("reranker_id") or config is None
                     or trace["reranker_id"] != config.get("reranker_id")
                 ):
@@ -671,6 +745,7 @@ def rescore_report(
 def _evaluate_query(
     experiments: Experiments, mode: EvaluationMethod, query_id: str, query: str,
     dialogue: Dialogue | None, unavailable: str | None, translation: str | None = None,
+    *, v5_ablation: bool = False,
 ) -> dict[str, Any]:
     row: dict[str, Any] = {
         "query_id": query_id, "query": query, "elapsed_ms": None,
@@ -686,7 +761,9 @@ def _evaluate_query(
     )
     started = perf_counter()
     try:
-        trial = experiments.run(request, mode, dialogue=dialogue, translation=translation)
+        trial = experiments.run(
+            request, mode, dialogue=dialogue, translation=translation, v5_ablation=v5_ablation,
+        )
     except IndexUnavailable as error:
         row["error"] = str(error)
         return row
@@ -710,13 +787,14 @@ def evaluate_corpus(
     home: Path, output: Path, qrels: Path | None = None, queries: Path | None = None,
     *, include: Sequence[Method] = (), dialogue: Dialogue | None = None,
     expansions: Path | None = None, zh_rerank_ablation: bool = False,
-    v4_ablation: bool = False,
+    v4_ablation: bool = False, v5_ablation: bool = False,
 ) -> dict[str, Any]:
     """Run the four baselines plus explicitly selected, paired experiments."""
+    v4_ablation = v4_ablation or v5_ablation
     zh_rerank_ablation = zh_rerank_ablation or v4_ablation
     conditions = _conditions(
         include, expanded=expansions is not None, zh_rerank_ablation=zh_rerank_ablation,
-        v4_ablation=v4_ablation,
+        v4_ablation=v4_ablation, v5_ablation=v5_ablation,
     )
     methods = [method for method, language in conditions if language == "zh"]
     needs_dialogue = bool(EVAL_DIALOG_METHODS.intersection(methods))
@@ -766,8 +844,12 @@ def evaluate_corpus(
         config["zh_rerank_ablation"] = True
     if v4_ablation:
         config["v4_ablation"] = True
-    if V4_METHODS.intersection(methods):
+    if ROUTED_METHODS.intersection(methods):
         config["v4_routing"] = V4_ROUTING
+    if v5_ablation:
+        config["v5_ablation"] = True
+    if ANSWER_METHODS.intersection(methods):
+        config["v5_policy"] = V5_POLICY
     rerank_error = None
     if "rerank" in config["methods"] and semantic_usable:
         started = perf_counter()
@@ -796,14 +878,16 @@ def evaluate_corpus(
         elapsed_values = []
         for pair in pairs:
             query = pair.query_zh if language == "zh" else pair.query_en
-            unavailable = rerank_error if mode in RERANK_METHODS else None
+            unavailable = rerank_error if uses_reranker(mode, v5_ablation) else None
             if mode not in ("bm25", "bm25_xlang") and not semantic_usable:
                 unavailable = warmup_error or "本地语义模型未准备。"
             translation = (
-                translations[pair.id, language] if _uses_translation(mode, language) else None
+                translations[pair.id, language]
+                if _uses_translation(mode, language, v5_ablation) else None
             )
             record = _evaluate_query(
                 experiments, mode, pair.id, query, dialogue, unavailable, translation,
+                v5_ablation=v5_ablation,
             )
             if record["error"] is not None:
                 runs_complete = False
@@ -826,7 +910,7 @@ def evaluate_corpus(
                 row["experiment"]["stop_reason"] if row["experiment"] else "unavailable"
                 for row in records
             ))
-        if mode in V4_METHODS:
+        if mode in ROUTED_METHODS:
             runs[run_id]["route_reasons"] = dict(Counter(
                 row["experiment"]["route_reason"] if row["experiment"] else "unavailable"
                 for row in records
@@ -1001,6 +1085,11 @@ def evaluate_corpus(
         report["metric_definitions"]["v4_ablation"] = (
             "在 Hybrid 与仅中文扩展加重排两条基线上分别运行强制拆解和自适应检索。"
             "单意图直接检索不调用规划模型，其他输入保留实际调用次数与检索用时。"
+        )
+    if v5_ablation:
+        report["metric_definitions"]["v5_ablation"] = (
+            "联合约束、单轮核验和多轮核验共享仅中文扩展加重排基线。"
+            "单轮和多轮均先检索原问题，检索耗时与费用包括证据核验，不含最终回答生成。"
         )
     write_json(output, report)
     return report

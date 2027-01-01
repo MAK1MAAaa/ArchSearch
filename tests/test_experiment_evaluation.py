@@ -42,7 +42,8 @@ def source(tmp_path: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyP
             assert len(queries) == 2 and queries[0] == request.query
             assert queries[1].startswith(("site ", "地点 "))
             if hybrid:
-                hits = [self.hits[2], self.hits[1]]
+                # Expanding a Hybrid query changes its order, not the filtered corpus.
+                hits = [self.hits[2], self.hits[0], self.hits[1]]
                 return hits[::-1] if reranker else hits, len(hits)
             assert reranker is None
             index = 0 if request.mode == "bm25" else 1
@@ -111,7 +112,8 @@ def test_cli_frozen_translations_pair_by_id_and_rescore_without_translation_file
     scored = evaluation.rescore_report(source, labels, tmp_path / "scored.json")
     assert scored["runs"] == report["runs"] and len(scored["comparison"]) == 12
     assert scored["metrics"]["bm25_xlang_en"]["recall_at_5"] == 1
-    assert scored["metrics"]["hybrid_xlang_en"]["recall_at_5"] == 0
+    assert scored["metrics"]["semantic_xlang_en"]["recall_at_5"] == 0
+    assert scored["metrics"]["hybrid_xlang_en"]["ndcg_at_10"] == pytest.approx(0.63092975)
 
 
 def test_cli_zh_rerank_ablation_runs_both_factors_and_rescores_offline(
@@ -281,10 +283,12 @@ class SimulatedModel(LlmManager):
         assert allow_remote
         budget._begin(snapshot)
         budget._record(snapshot.provider, {"usage": {"prompt_tokens": 100, "completion_tokens": 5}})
-        if "searches" in payload:
-            return {"supports": ["E1"], "gaps": [], "follow_up": None}
-        if "evidence" in payload:
-            return {"claims": [{"text": "Fixture.", "sources": ["E1"]}]}
+        if budget.phase == "verification":
+            return {"supports": [payload["evidence"][0]["id"]], "gaps": [], "follow_up": None}
+        if budget.phase == "generation":
+            return {"claims": [{"text": "Fixture.", "sources": [payload["evidence"][0]["id"]]}]}
+        if budget.phase == "attribution":
+            return {"accepted": [1]}
         return {"queries": ["subquery"]}
 
 
@@ -293,16 +297,39 @@ def _dialogue(prices: TokenPrices | None = None) -> Dialogue:
     return Dialogue(SimulatedModel(), snapshot, True, prices)
 
 
-def test_cli_v4_ablation_preserves_controls_and_counts_only_planned_calls(
+def _assert_answer_costs(row: dict[str, Any], run: dict[str, Any]) -> None:
+    traces = [item["experiment"] for item in run["queries"]]
+    if row["language"] == "en":
+        # These sites lack q02's linked conditions. Only the second passage fits q03.
+        refusal, supported = traces[1:3]
+        assert refusal["attempts"] == 0 and not refusal["calls"] and refusal["gaps"]
+        assert refusal["answer"] is None and not refusal["citations"]
+        assert not refusal["rounds"][-1]["verified_ids"]
+        if row["method"] == "agentic_single":
+            assert len(refusal["rounds"]) == 1 and refusal["stop_reason"] == "single_round"
+        else:
+            first, second = refusal["rounds"]
+            assert first["decision"] == "follow_up" and first["gaps"]
+            assert second["decision"] == "no_new_evidence"
+        assert supported["rounds"][0]["verified_ids"] == ["E2"]
+        assert supported["answer"] == "Fixture.〔E2〕"
+    phases = [call["phase"] for trace in traces for call in trace["calls"]]
+    per_call = 0.00011 / len(traces)
+    assert row["api_cost_per_query_usd"] == pytest.approx(per_call * phases.count("verification"))
+    assert row["total_api_cost_per_query_usd"] == pytest.approx(per_call * len(phases))
+
+
+@pytest.mark.parametrize("option, groups", [("--v4-ablation", 26), ("--v5-ablation", 32)])
+def test_cli_dialogue_ablation_preserves_controls_and_counts_only_planned_calls(
     source: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
-    capsys: pytest.CaptureFixture[str],
+    capsys: pytest.CaptureFixture[str], option: str, groups: int,
 ) -> None:
     path = tmp_path / "translations.json"
     evaluation.write_json(path, _expansions())
     settings = EnvLlmConfig("openai", "https://service.invalid/v1", "fixture")
     monkeypatch.setattr(env_config, "load_env_config", lambda path: settings)
     monkeypatch.setattr(LlmManager, "research_json", SimulatedModel.research_json)
-    args = ["archsearch", "evaluate", "--v4-ablation", "--output", str(source)]
+    args = ["archsearch", "evaluate", option, "--output", str(source)]
     for flags, message in [([], "--expansions"), (["--expansions", str(path)], "允许")]:
         monkeypatch.setattr(sys, "argv", [*args, *flags])
         with pytest.raises(SystemExit):
@@ -317,7 +344,7 @@ def test_cli_v4_ablation_preserves_controls_and_counts_only_planned_calls(
     config, runs = report["experiment_config"], report["runs"]
     assert config["v4_ablation"] and config["zh_rerank_ablation"]
     assert config["v4_routing"] == "structure-v1"
-    assert len(runs) == 26 and report["runs_complete"]
+    assert len(runs) == groups and report["runs_complete"]
     assert report["metrics"] is report["comparison"] is None
     for language in ("zh", "en"):
         for mode, base in (("adaptive", "hybrid"), ("adaptive_v3", "rerank_zh_only")):
@@ -335,6 +362,24 @@ def test_cli_v4_ablation_preserves_controls_and_counts_only_planned_calls(
             trace = runs[f"{method}_{language}"]["queries"][0]["experiment"]
             assert trace["reranker_id"] == "sha256:fixture"
             assert trace.get("translation") == ("site q01" if language == "zh" else None)
+        if option == "--v5-ablation":
+            assert config["v5_ablation"] and config["v5_policy"] == "verify-first-v1"
+            assert config["methods"][-3:] == ["joint_v3", "agentic_single", "agentic"]
+            ref = runs[f"rerank_zh_only_{language}"]["queries"][0]
+            for method in ("joint_v3", "agentic_single", "agentic"):
+                first = runs[f"{method}_{language}"]["queries"][0]
+                trace = first["experiment"]
+                assert trace["reranker_id"] == "sha256:fixture"
+                assert trace.get("translation") == ("site q01" if language == "zh" else None)
+                assert [x["site_id"] for x in first["results"]] == [
+                    x["site_id"] for x in ref["results"]
+                ]
+                if method == "joint_v3":
+                    assert trace["route_reason"] == "single_intent" and not trace["calls"]
+                else:
+                    assert trace["calls"][0]["phase"] == "verification"
+                    assert len(trace["rounds"]) == 1
+                    assert trace["rounds"][0]["queries"] == [first["query"]]
     labels = _labels(report)
     path.unlink()
     monkeypatch.setattr(env_config, "load_env_config", Mock(side_effect=AssertionError))
@@ -343,12 +388,15 @@ def test_cli_v4_ablation_preserves_controls_and_counts_only_planned_calls(
         cli.main()
     assert "离线复算" in capsys.readouterr().err
     scored = evaluation.rescore_report(source, labels, tmp_path / "scored.json")
-    assert len(scored["comparison"]) == 26
+    assert len(scored["comparison"]) == groups
     for row in scored["comparison"]:
-        if row["method"] in ("adaptive", "decompose", "adaptive_v3", "decompose_v3"):
+        if row["method"] in ("adaptive", "decompose", "adaptive_v3", "decompose_v3", "joint_v3"):
             group = runs[f"{row['method']}_{row['language']}"]
             fraction = group["stop_reasons"]["decomposed"] / 20
             assert row["api_cost_per_query_usd"] == pytest.approx(0.00011 * fraction)
+        elif row["method"] in ("agentic", "agentic_single"):
+            _assert_answer_costs(row, runs[f"{row['method']}_{row['language']}"])
+            assert row["end_to_end_p95_ms"] >= row["p95_elapsed_ms"]
 
 
 @pytest.mark.parametrize("change", ["attempts", "order", "route", "version"])
@@ -381,18 +429,127 @@ def test_v4_rescore_rejects_inconsistent_direct_routes(
         evaluation.rescore_report(source, labels, tmp_path / "invalid.json")
 
 
-def test_legacy_adaptive_report_rescores_without_structure_router(
+@pytest.mark.parametrize("change", ["translation", "reranker", "order", "rounds", "gap", "policy"])
+def test_v5_rescore_rejects_conflicting_controls_even_after_rehash(
+    source: Path, tmp_path: Path, change: str,
+) -> None:
+    path = tmp_path / "translations.json"
+    evaluation.write_json(path, _expansions())
+    report = evaluation.evaluate_corpus(
+        tmp_path, source, include=["agentic"], dialogue=_dialogue(), expansions=path,
+        v5_ablation=True,
+    )
+    labels = _labels(report)
+    pool_path = Path(report["artifacts"]["pool"])
+    pool = json.loads(pool_path.read_bytes())
+    runs, config = report["runs"], report["experiment_config"]
+    row = runs["agentic_single_en"]["queries"][0]
+    if change == "translation":
+        row["experiment"]["translation"] = "地点 q01"
+    elif change == "reranker":
+        runs["joint_v3_zh"]["queries"][0]["experiment"]["reranker_id"] = "sha256:other"
+    elif change == "order":
+        a, b = row["results"][:2]
+        a["site_id"], b["site_id"] = b["site_id"], a["site_id"]
+    elif change == "rounds":
+        row["experiment"]["rounds"] *= 2
+    elif change == "gap":
+        rounds = runs["agentic_zh"]["queries"][0]["experiment"]["rounds"]
+        rounds[0].update(gaps=[], decision="follow_up")
+        rounds.append({**rounds[0], "queries": ["extra"]})
+    else:
+        del config["v5_policy"]
+    report["run_sha256"] = pool["run_sha256"] = evaluation.run_fingerprint(runs, config)
+    evaluation.write_json(source, report)
+    evaluation.write_json(pool_path, pool)
+    with pytest.raises(ValueError, match="冻结译文|重排模型|单轮检索|核验轮数|证据缺口|V5 消融"):
+        evaluation.rescore_report(source, labels, tmp_path / "invalid.json")
+
+
+@pytest.mark.parametrize("change", [
+    "missing-audit", "missing-generation", "phase-order", "over-budget", "budget-config",
+    "missing-citation", "unverified", "source", "extra-sentence",
+])
+def test_v5_answer_integrity_survives_rehash(source: Path, tmp_path: Path, change: str) -> None:
+    report = evaluation.evaluate_corpus(tmp_path, source, include=["agentic"], dialogue=_dialogue())
+    labels = _labels(report)
+    pool_path = Path(report["artifacts"]["pool"])
+    pool = json.loads(pool_path.read_bytes())
+    runs, config = report["runs"], report["experiment_config"]
+    trace = runs["agentic_en"]["queries"][0]["experiment"]
+    calls = trace["calls"]
+    if change == "missing-audit":
+        calls.pop()
+    elif change == "missing-generation":
+        calls.pop(1)
+    elif change == "phase-order":
+        calls[1], calls[2] = calls[2], calls[1]
+    elif change == "over-budget":
+        calls.extend([calls[-1]] * 3)
+    elif change == "budget-config":
+        config["dialogue"]["max_attempts"] += 1
+    elif change == "missing-citation":
+        trace["citations"].clear()
+    elif change == "unverified":
+        trace["rounds"][-1]["verified_ids"] = ["E2"]
+    elif change == "source":
+        trace["citations"][0]["excerpt"] = "An unrelated excerpt."
+    else:
+        trace["answer"] += "\nUncited claim."
+    trace["attempts"] = len(calls)
+    report["run_sha256"] = pool["run_sha256"] = evaluation.run_fingerprint(runs, config)
+    evaluation.write_json(source, report)
+    evaluation.write_json(pool_path, pool)
+    with pytest.raises(ValueError, match="回答调用|回答引用|核验预算"):
+        evaluation.rescore_report(source, labels, tmp_path / "invalid.json")
+
+
+@pytest.mark.parametrize("verification_retries", [1, 2])
+def test_v5_retries_preserve_audit_requirement(
+    source: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch, verification_retries: int,
+) -> None:
+    dialogue = _dialogue()
+    original = dialogue.manager.research_json
+
+    def retry(snapshot: LlmSnapshot, *, budget: ResearchBudget, **kwargs: Any) -> dict[str, Any]:
+        if budget.phase in ("verification", "generation"):
+            for _ in range(verification_retries if budget.phase == "verification" else 1):
+                budget._begin(snapshot)
+                budget._record(snapshot.provider, None)
+        return original(snapshot, budget=budget, **kwargs)
+
+    monkeypatch.setattr(dialogue.manager, "research_json", retry)
+    report = evaluation.evaluate_corpus(tmp_path, source, include=["agentic"], dialogue=dialogue)
+    trace = report["runs"]["agentic_en"]["queries"][0]["experiment"]
+    assert trace["attempts"] == 5 and trace["retrieval_attempts"] == verification_retries + 1
+    if verification_retries == 2:
+        assert trace["stop_reason"] == "request_limit" and trace["error"]
+        assert trace["answer"] is None and not trace["citations"]
+        assert not report["runs_complete"] and report["comparison"] is None
+        with pytest.raises(ValueError, match="完整"):
+            evaluation.rescore_report(source, _labels(report), tmp_path / "blocked.json")
+    else:
+        assert trace["calls"][-1]["phase"] == "attribution" and trace["answer"]
+        scored = evaluation.rescore_report(source, _labels(report), tmp_path / "retried.json")
+        assert scored["runs_complete"]
+
+
+def test_legacy_dialogue_report_rescores_without_routing_and_verification_policies(
     source: Path, tmp_path: Path,
 ) -> None:
     report = evaluation.evaluate_corpus(
-        tmp_path, source, include=["hybrid", "adaptive"], dialogue=_dialogue(),
+        tmp_path, source, include=["hybrid", "adaptive", "agentic"], dialogue=_dialogue(),
     )
     labels = _labels(report)
     pool_path = Path(report["artifacts"]["pool"])
     pool = json.loads(pool_path.read_bytes())
     runs, config = report["runs"], report["experiment_config"]
     del config["v4_routing"]
+    del config["v5_policy"]
     for language in ("zh", "en"):
+        # Prior agentic runs planned before verification, including for simple lookups.
+        for row in runs[f"agentic_{language}"]["queries"]:
+            row["experiment"]["rounds"][0]["queries"].append("legacy subquery")
         group = runs[f"adaptive_{language}"]
         del group["route_reasons"]
         for row in group["queries"]:
@@ -401,7 +558,7 @@ def test_legacy_adaptive_report_rescores_without_structure_router(
     evaluation.write_json(source, report)
     evaluation.write_json(pool_path, pool)
     scored = evaluation.rescore_report(source, labels, tmp_path / "legacy.json")
-    assert scored["runs"] == runs and len(scored["comparison"]) == 8
+    assert scored["runs"] == runs and len(scored["comparison"]) == 10
 
 
 def test_extended_pool_carries_prior_judgments_and_scores_once_without_inference(
@@ -421,7 +578,8 @@ def test_extended_pool_carries_prior_judgments_and_scores_once_without_inference
     trace = report["runs"]["agentic_zh"]["queries"][0]["experiment"]
     assert trace["attempts"] == 3 and trace["answer"] == "Fixture.〔E1〕"
     assert trace["citations"][0]["site_id"] == "3"
-    assert trace["rounds"][0]["queries"][1] == "subquery"
+    assert trace["rounds"][0]["queries"] == [report["queries"][0]["query_zh"]]
+    assert "reranker_id" not in trace and "translation" not in trace
     assert "service.invalid" not in source.read_text("utf-8")
     with TestClient(create_test_app(tmp_path, sample_sites), base_url="http://localhost") as client:
         state = client.get("/api/judging").json()
@@ -437,9 +595,8 @@ def test_extended_pool_carries_prior_judgments_and_scores_once_without_inference
     assert scored["status"] == "evaluated"
     assert len(scored["comparison"]) == 14
     for row in scored["comparison"][-2:]:
-        assert row["api_cost_per_query_usd"] == pytest.approx(0.00022)
-        assert row["total_api_cost_per_query_usd"] == pytest.approx(0.00033)
         run = report["runs"][f"agentic_{row['language']}"]
+        _assert_answer_costs(row, run)
         for name, field in [
             ("p95_elapsed_ms", "retrieval_ms"), ("end_to_end_p95_ms", "elapsed_ms"),
         ]:

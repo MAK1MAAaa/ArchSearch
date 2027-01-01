@@ -31,9 +31,8 @@ def _manager(calls: list[dict[str, Any]], *, remote: bool = False) -> LlmManager
         body = json.loads(request.content)
         calls.append(json.loads(body["messages"][1]["content"]))
         answers = [
-            {"queries": []},
             {"supports": ["E1"], "gaps": [], "follow_up": None},
-            {"claims": [{"text": "An ancient port.", "sources": ["E1"]}]},
+            {"claims": [{"text": "An ancient port.", "sources": ["E1"]}]}, {"accepted": [1]},
         ]
         return httpx.Response(200, json={
             "choices": [{"message": {"content": json.dumps(answers[len(calls) - 1])}}],
@@ -144,12 +143,13 @@ def test_api_uses_only_authorized_model_and_returns_frozen_evidence(
         assert response.status_code == 200
         trace = response.json()["experiment"]
         assert trace["attempts"] == len(calls) == 3
-        assert trace["retrieval_attempts"] == 2 and trace["input_tokens"] == 300
+        assert trace["retrieval_attempts"] == 1 and trace["input_tokens"] == 300
         assert trace["api_cost_usd"] == (None if remote else 0)
         assert trace["answer"] == "An ancient port.〔E1〕"
         source = trace["citations"][0]
         assert source["uri"] == response.json()["results"][0]["site"]["source_uri"]
-        assert calls[0] == {"question": "harbor"}
+        assert calls[0]["searches"] == ["harbor"] and calls[0]["evidence"]
+        assert calls[2]["claims"][0]["evidence"] == [calls[0]["evidence"][0]]
         assert "base_url" not in response.text and "model.invalid" not in response.text
 
 
@@ -164,8 +164,10 @@ def test_prices_split_retrieval_and_answer(tmp_path: Path, sample_sites: list[Si
     runner = Experiments(SearchEngine(sample_sites, _semantic(sample_sites)), tmp_path)
     trace = runner.run(SearchRequest(query="harbor"), "agentic", dialogue=dialogue).trace
     assert trace["api_cost_usd"] == pytest.approx(0.0036)
-    assert trace["retrieval_cost_usd"] == pytest.approx(0.0024)
-    assert [call["phase"] for call in trace["calls"]] == ["planning", "verification", "generation"]
+    assert trace["retrieval_cost_usd"] == pytest.approx(0.0012)
+    assert [call["phase"] for call in trace["calls"]] == [
+        "verification", "generation", "attribution",
+    ]
     assert sum(call["api_cost_usd"] for call in trace["calls"]) == pytest.approx(0.0036)
 
 
@@ -173,8 +175,8 @@ def test_native_local_model_receives_a_json_schema_for_each_phase(
     tmp_path: Path, sample_sites: list[Site],
 ) -> None:
     answers: list[dict[str, Any]] = [
-        {"queries": []}, {"supports": ["E1"], "gaps": [], "follow_up": None},
-        {"claims": [{"text": "An ancient port.", "sources": ["E1"]}]},
+        {"supports": ["E1"], "gaps": [], "follow_up": None},
+        {"claims": [{"text": "An ancient port.", "sources": ["E1"]}]}, {"accepted": [1]},
     ]
 
     def respond(request: httpx.Request) -> httpx.Response:

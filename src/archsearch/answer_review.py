@@ -4,14 +4,13 @@ from __future__ import annotations
 
 import argparse
 import json
-import re
 from collections import Counter
 from pathlib import Path
 from typing import Any
 
 from pydantic import BaseModel, ConfigDict, ValidationError
 
-from archsearch.agentic import AgenticResult
+from archsearch.agentic import AgenticResult, cited_claims
 from archsearch.evaluation import QueryPair, query_contract_hash, run_fingerprint
 
 _LANGUAGES = ("zh", "en")
@@ -57,28 +56,8 @@ def _answer(row: dict[str, Any], language: str) -> dict[str, Any]:
             raise ValueError("V5 报告缺少原始研究记录。")
         result = AgenticResult.model_validate(trace, strict=True)
 
-    # The same sentence may have several citations or occur twice. Follow the exact
-    # answer markers, rather than deduplicating by sentence text or counting references.
+    claims = cited_claims(result)
     evidence = {item.id: item.model_dump() for item in result.evidence}
-    if len(evidence) != len(result.evidence):
-        raise ValueError("研究记录中发现重复证据编号。")
-    citations = iter(result.citations)
-    claims = []
-    for line in (result.answer or "").splitlines():
-        text, _, markers = line.partition("〔")
-        ids = re.findall(r"〔(E[1-9][0-9]*)〕", "〔" + markers)
-        if not text or not ids or line != text + "".join(f"〔{key}〕" for key in ids):
-            raise ValueError("回答中有无法对应原文的陈述。")
-        sources = []
-        for key in ids:
-            ref = next(citations, None)
-            if (ref is None or ref.claim != text or ref.id != key or not ref.excerpt.strip()
-                    or evidence.get(key) != ref.model_dump(exclude={"claim"})):
-                raise ValueError("回答引用与冻结证据不一致。")
-            sources.append(evidence[key])
-        claims.append({"text": text, "citations": sources, "supported": None})
-    if next(citations, None) is not None:
-        raise ValueError("研究记录存在未关联回答的引用。")
     cited = {ref.id for ref in result.citations}
     return {
         "language": language, "query_id": row["query_id"], "query": row["query"],
