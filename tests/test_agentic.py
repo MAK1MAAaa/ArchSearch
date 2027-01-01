@@ -1,10 +1,12 @@
 """Bounded research tests with no model weights or external services."""
 
 from typing import Any
+from unittest.mock import Mock
 
 import pytest
 
 from archsearch.agentic import AgenticResult, Method, run_agentic
+from archsearch.corpus import build_document
 from archsearch.domain import Site, SourceReference
 from archsearch.index import IndexUnavailable
 from archsearch.llm import (
@@ -60,10 +62,10 @@ class Script(LlmManager):
 
 def research(
     engine: Catalogue, script: Script, method: Method = "agentic",
-    budget: ResearchBudget | None = None,
+    budget: ResearchBudget | None = None, *, query: str = "port",
 ) -> AgenticResult:
     return run_agentic(
-        engine, SearchRequest(query="port", country="IT", type="port", limit=2),
+        engine, SearchRequest(query=query, country="IT", type="port", limit=2),
         method=method, llm=script, snapshot=SNAPSHOT, budget=budget or ResearchBudget(),
     )
 
@@ -86,10 +88,12 @@ def test_index_failure_after_planning_preserves_spend_and_first_ranking(
 
 
 def test_adaptive_direct_vs_required_decomposition(sample_sites: list[Site]) -> None:
-    direct = research(Catalogue([sample_sites]), Script(DIRECT), "adaptive")
-    assert direct.stop_reason == "direct" and direct.retrieval_attempts == 1
+    direct = research(Catalogue([sample_sites]), Script(), "adaptive")
+    assert direct.stop_reason == "direct" and direct.retrieval_attempts == 0
+    assert direct.route_reason == "single_intent" and direct.planning_ms == 0
     assert direct.rounds[0].queries == ["port"] and direct.answer is None
     refused = research(Catalogue([sample_sites]), Script(DIRECT), "decompose")
+    assert refused.route_reason == "forced" and refused.retrieval_attempts == 1
     assert refused.error and refused.stop_reason == "invalid_response"
     assert refused.results == direct.results
 
@@ -98,12 +102,57 @@ def test_adaptive_direct_vs_required_decomposition(sample_sites: list[Site]) -> 
 def test_v4_rrf_filters_and_normalization(sample_sites: list[Site], method: Method) -> None:
     east, bath, west = sample_sites
     engine = Catalogue([[east, west], [west, bath]])
-    result = research(engine, Script({"queries": [" ＰＯＲＴ ", "western"]}), method)
-    assert [req.query for req in engine.requests] == ["port", "western"]
+    script = Script({"queries": [" ＰＯＲＴ and forts ", "western"]})
+    result = research(engine, script, method, query="port and forts")
+    assert [req.query for req in engine.requests] == ["port and forts", "western"]
+    assert result.route_reason == ("forced" if method == "decompose" else "multiple_parts")
     assert all(req.type == "port" and req.country == "IT" for req in engine.requests)
     assert result.stop_reason == "decomposed" and result.total_candidates == 3
     assert len(result.results) == 2 and result.results[0].site == west
     assert result.results[0].score == pytest.approx(1 / 61 + 1 / 62)
+
+
+def test_forced_single_target_takes_first_distinct_phrase(sample_sites: list[Site]) -> None:
+    script = Script({"queries": [" ＰＯＲＴ ", "port facilities"]})
+    result = research(Catalogue([sample_sites, sample_sites]), script, "decompose")
+    assert result.stop_reason == "decomposed"
+    assert result.rounds[0].queries == ["port", "port facilities"]
+
+
+def test_adaptive_redundant_plan_keeps_direct_ranking_and_records_actual_call(
+    sample_sites: list[Site],
+) -> None:
+    script = Script({"queries": ["Harbors OR docks"]})
+    result = research(Catalogue([sample_sites]), script, "adaptive", query="harbors or docks")
+    assert result.stop_reason == "direct" and result.route_reason == "multiple_parts"
+    assert result.retrieval_attempts == 1 and len(script.payloads) == 1
+    assert result.rounds[0].queries == ["harbors or docks"]
+
+
+def test_v4_expands_original_once_then_reranks_the_fused_candidates_once(
+    sample_sites: list[Site],
+) -> None:
+    east, bath, west = sample_sites
+    engine = Mock(spec=SearchEngine)
+    hits = [SearchHit(site=site, score=1, matched_fields=[]) for site in sample_sites]
+    engine.search_expanded.return_value = ([hits[0], hits[2]], 3)
+    engine.hybrid.return_value = ([hits[2], hits[1]], 3)
+    reranker = Mock(spec=Reranker)
+    reranker.scores.return_value = [0.4, 0.7, 0.7]
+    query = "码头与浴场"
+    request = SearchRequest(query=query, country="IT", limit=2)
+    result = run_agentic(
+        engine, request, method="adaptive", llm=Script({"queries": ["Docks and baths", "浴场"]}),
+        snapshot=SNAPSHOT, budget=ResearchBudget(), reranker=reranker,
+        translation="docks and baths",
+    )
+    full = request.model_copy(update={"limit": 50})
+    engine.search_expanded.assert_called_once_with(full, [query, "docks and baths"], hybrid=True)
+    engine.hybrid.assert_called_once_with(full.model_copy(update={"query": "浴场"}), reranker=None)
+    reranker.scores.assert_called_once_with(query, [build_document(s) for s in (west, east, bath)])
+    assert result.rounds[0].queries == [query, "浴场"]
+    assert [h.site for h in result.results] == [east, bath]
+    assert result.total_candidates == 3
 
 
 def test_three_rounds_bind_verified_sources_and_split_cost(sample_sites: list[Site]) -> None:

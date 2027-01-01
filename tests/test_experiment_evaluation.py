@@ -41,16 +41,19 @@ def source(tmp_path: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyP
         ) -> tuple[list[SearchHit], int]:
             assert len(queries) == 2 and queries[0] == request.query
             assert queries[1].startswith(("site ", "地点 "))
-            if reranker is not None:
-                assert hybrid and queries[1].startswith("site ")
-                return [self.hits[1]], 1
-            index = 2 if hybrid else (0 if request.mode == "bm25" else 1)
+            if hybrid:
+                hits = [self.hits[2], self.hits[1]]
+                return hits[::-1] if reranker else hits, len(hits)
+            assert reranker is None
+            index = 0 if request.mode == "bm25" else 1
             return [self.hits[index]], 1
 
     monkeypatch.setattr(evaluation, "load_corpus", lambda: sample_sites)
     monkeypatch.setattr(evaluation.SemanticIndex, "status", lambda self: (True, None))
     monkeypatch.setattr(evaluation, "SearchEngine", Engine)
-    monkeypatch.setattr(experiments, "Reranker", lambda home: Mock(model_id="sha256:fixture"))
+    model = Mock(model_id="sha256:fixture")
+    model.scores.side_effect = lambda query, documents: list(range(len(documents)))
+    monkeypatch.setattr(experiments, "Reranker", lambda home: model)
     return tmp_path / "reports/evaluation.json"
 
 
@@ -290,6 +293,117 @@ def _dialogue(prices: TokenPrices | None = None) -> Dialogue:
     return Dialogue(SimulatedModel(), snapshot, True, prices)
 
 
+def test_cli_v4_ablation_preserves_controls_and_counts_only_planned_calls(
+    source: Path, tmp_path: Path, monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture[str],
+) -> None:
+    path = tmp_path / "translations.json"
+    evaluation.write_json(path, _expansions())
+    settings = EnvLlmConfig("openai", "https://service.invalid/v1", "fixture")
+    monkeypatch.setattr(env_config, "load_env_config", lambda path: settings)
+    monkeypatch.setattr(LlmManager, "research_json", SimulatedModel.research_json)
+    args = ["archsearch", "evaluate", "--v4-ablation", "--output", str(source)]
+    for flags, message in [([], "--expansions"), (["--expansions", str(path)], "允许")]:
+        monkeypatch.setattr(sys, "argv", [*args, *flags])
+        with pytest.raises(SystemExit):
+            cli.main()
+        assert message in capsys.readouterr().err
+    monkeypatch.setattr(sys, "argv", [
+        *args, "--expansions", str(path), "--allow-remote",
+        "--input-usd-per-million", "1", "--output-usd-per-million", "2",
+    ])
+    cli.main()
+    report = json.loads(capsys.readouterr().out)
+    config, runs = report["experiment_config"], report["runs"]
+    assert config["v4_ablation"] and config["zh_rerank_ablation"]
+    assert config["v4_routing"] == "structure-v1"
+    assert len(runs) == 26 and report["runs_complete"]
+    assert report["metrics"] is report["comparison"] is None
+    for language in ("zh", "en"):
+        for mode, base in (("adaptive", "hybrid"), ("adaptive_v3", "rerank_zh_only")):
+            group = runs[f"{mode}_{language}"]
+            assert 0 < group["stop_reasons"]["direct"] < 20
+            assert group["route_reasons"]["single_intent"] == group["stop_reasons"]["direct"]
+            direct, split = group["queries"][:2]
+            assert direct["experiment"]["calls"] == []
+            assert [x["site_id"] for x in direct["results"]] == [
+                x["site_id"] for x in runs[f"{base}_{language}"]["queries"][0]["results"]
+            ]
+            assert split["experiment"]["attempts"] == 1
+            assert len(split["experiment"]["rounds"][0]["queries"]) > 1
+        for method in ("adaptive_v3", "decompose_v3"):
+            trace = runs[f"{method}_{language}"]["queries"][0]["experiment"]
+            assert trace["reranker_id"] == "sha256:fixture"
+            assert trace.get("translation") == ("site q01" if language == "zh" else None)
+    labels = _labels(report)
+    path.unlink()
+    monkeypatch.setattr(env_config, "load_env_config", Mock(side_effect=AssertionError))
+    monkeypatch.setattr(sys, "argv", [*args, "--from-report", str(source), "--qrels", str(labels)])
+    with pytest.raises(SystemExit):
+        cli.main()
+    assert "离线复算" in capsys.readouterr().err
+    scored = evaluation.rescore_report(source, labels, tmp_path / "scored.json")
+    assert len(scored["comparison"]) == 26
+    for row in scored["comparison"]:
+        if row["method"] in ("adaptive", "decompose", "adaptive_v3", "decompose_v3"):
+            group = runs[f"{row['method']}_{row['language']}"]
+            fraction = group["stop_reasons"]["decomposed"] / 20
+            assert row["api_cost_per_query_usd"] == pytest.approx(0.00011 * fraction)
+
+
+@pytest.mark.parametrize("change", ["attempts", "order", "route", "version"])
+def test_v4_rescore_rejects_inconsistent_direct_routes(
+    source: Path, tmp_path: Path, change: str,
+) -> None:
+    path = tmp_path / "translations.json"
+    evaluation.write_json(path, _expansions())
+    report = evaluation.evaluate_corpus(
+        tmp_path, source, dialogue=_dialogue(), expansions=path, v4_ablation=True,
+    )
+    labels = _labels(report)
+    pool_path = Path(report["artifacts"]["pool"])
+    pool = json.loads(pool_path.read_bytes())
+    runs, config = report["runs"], report["experiment_config"]
+    row = runs["adaptive_v3_zh"]["queries"][0]
+    if change == "attempts":
+        row["experiment"]["attempts"] = 1
+    elif change == "order":
+        a, b = row["results"][:2]
+        a["site_id"], b["site_id"] = b["site_id"], a["site_id"]
+    elif change == "route":
+        row["experiment"]["route_reason"] = "comparison"
+    else:
+        del config["v4_routing"]
+    report["run_sha256"] = pool["run_sha256"] = evaluation.run_fingerprint(runs, config)
+    evaluation.write_json(source, report)
+    evaluation.write_json(pool_path, pool)
+    with pytest.raises(ValueError, match="单意图|直接检索排名|路由记录|V4 消融配置"):
+        evaluation.rescore_report(source, labels, tmp_path / "invalid.json")
+
+
+def test_legacy_adaptive_report_rescores_without_structure_router(
+    source: Path, tmp_path: Path,
+) -> None:
+    report = evaluation.evaluate_corpus(
+        tmp_path, source, include=["hybrid", "adaptive"], dialogue=_dialogue(),
+    )
+    labels = _labels(report)
+    pool_path = Path(report["artifacts"]["pool"])
+    pool = json.loads(pool_path.read_bytes())
+    runs, config = report["runs"], report["experiment_config"]
+    del config["v4_routing"]
+    for language in ("zh", "en"):
+        group = runs[f"adaptive_{language}"]
+        del group["route_reasons"]
+        for row in group["queries"]:
+            del row["experiment"]["route_reason"]
+    report["run_sha256"] = pool["run_sha256"] = evaluation.run_fingerprint(runs, config)
+    evaluation.write_json(source, report)
+    evaluation.write_json(pool_path, pool)
+    scored = evaluation.rescore_report(source, labels, tmp_path / "legacy.json")
+    assert scored["runs"] == runs and len(scored["comparison"]) == 8
+
+
 def test_extended_pool_carries_prior_judgments_and_scores_once_without_inference(
     source: Path, tmp_path: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyPatch,
 ) -> None:
@@ -352,7 +466,9 @@ def test_failed_trial_keeps_diagnostics_and_blocks_comparison(
     )
     report = evaluation.evaluate_corpus(tmp_path, source, include=["adaptive"], dialogue=dialogue)
     assert not report["runs_complete"] and report["comparison"] is report["metrics"] is None
-    failed = report["runs"]["adaptive_en"]["queries"][0]
+    direct, failed = report["runs"]["adaptive_en"]["queries"][:2]
+    assert direct["error"] is None and direct["experiment"]["attempts"] == 0
+    assert direct["experiment"]["stop_reason"] == "direct"
     assert failed["experiment"]["stop_reason"] == "model_error"
     assert failed["results"] and failed["error"] == "fixture failure"
     with pytest.raises(ValueError, match="完整"):

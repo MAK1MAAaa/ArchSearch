@@ -828,7 +828,14 @@
         pane.append(...sources.values());
         const time = (ms = 0) => `${Math.round(ms)} ms`;
         const log = element("details", "result-queries");
-        log.append(element("summary", null, `${stops[trace.stop_reason ?? ""] ?? "检索已停止"} · ${trace.rounds.length} 轮 · ${trace.attempts} 次请求`), element("p", null, `${trace.local ? "本机" : "远程"} · ${trace.model} · 规划 ${time(trace.planning_ms)}`));
+        const routes = {
+            forced: "强制拆解", single_intent: "单一目标", multiple_parts: "并列条件",
+            comparison: "比较问题", alias: "别名检索",
+        };
+        const route = trace.route_reason ? `${routes[trace.route_reason]} · ` : "";
+        log.append(element("summary", null, `${route}${stops[trace.stop_reason ?? ""] ?? "检索已停止"} · ${trace.rounds.length} 轮 · ${trace.attempts} 次请求`));
+        if (trace.attempts)
+            log.append(element("p", null, `${trace.local ? "本机" : "远程"} · ${trace.model} · 规划 ${time(trace.planning_ms)}`));
         trace.rounds.forEach((round, index) => {
             log.append(element("p", null, `第 ${index + 1} 轮 · 检索 ${time(round.elapsed_ms)} · 核验 ${time(round.verification_ms)}`));
             const queries = element("ol");
@@ -2217,6 +2224,8 @@ async function mountJudging() {
             hybrid_xlang: "Hybrid · RRF + 跨语言",
             hybrid_zh_only: "Hybrid · 仅中文扩展",
             rerank_zh_only: "Hybrid · 仅中文扩展 + 重排",
+            decompose_v3: "仅中文扩展 + 强制拆解 + 重排",
+            adaptive_v3: "仅中文扩展 + 自适应检索 + 重排",
         };
         const format = (value, digits) => value == null ? "—" : value.toFixed(digits);
         const cost = (value) => value == null ? "—" : value === 0 ? "0" : Number(value.toPrecision(5)).toString();

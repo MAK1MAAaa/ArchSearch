@@ -70,6 +70,31 @@ def test_workbench_ranking_is_the_offline_ranking(
         assert trace["retrieval_ms"] == data["elapsed_ms"]
 
 
+def test_adaptive_single_intent_sends_nothing_and_returns_hybrid_results(
+    tmp_path: Path, sample_sites: list[Site],
+) -> None:
+    calls: list[dict[str, Any]] = []
+    app = create_app(home=tmp_path, sites=sample_sites, semantic=_semantic(sample_sites),
+                     llm=_manager(calls, remote=True))
+    with TestClient(app, base_url="http://localhost") as client:
+        search = {"query": "ancient harbors", "type": "port"}
+        url = "/api/experiments"
+        baseline = client.post(url, json={"search": search, "method": "hybrid"})
+        response = client.post(url, json={
+            "search": search, "method": "adaptive", "llm_revision": 1, "allow_remote": True,
+            "remote_target": {
+                "provider": "openai", "base_url": "https://model.invalid/v1",
+                "model": "fixture-model",
+            },
+        })
+    assert response.status_code == baseline.status_code == 200
+    assert response.json()["results"] == baseline.json()["results"]
+    trace = response.json()["experiment"]
+    assert trace["route_reason"] == "single_intent" and trace["stop_reason"] == "direct"
+    assert trace["attempts"] == 0 and trace["calls"] == calls == []
+    assert trace["api_cost_usd"] == trace["retrieval_cost_usd"] == 0
+
+
 def test_experiments_do_not_silently_substitute_another_method(
     tmp_path: Path, sample_sites: list[Site],
 ) -> None:

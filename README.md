@@ -127,6 +127,8 @@ uv run --no-sync archsearch serve --judging-report hybrid.json
 
 V3 在上述命令中增加 `--zh-rerank-ablation`，保留 V2 全部对照，并单独测量仅扩展中文查询、Cross-Encoder 重排及两者叠加的效果。重排使用原问题对 Hybrid 前 50 条打分。需事先准备本地重排模型。详见[中文扩展与重排消融](docs/retrieval-experiments.md#中文扩展与重排消融)。
 
+V4 的自适应检索先在本地识别问题结构。单一目标直接走 Hybrid，跳过规划模型。比较、别名和并列条件会触发规划，最多补充两条检索词。工作台显示路由原因、实际子查询和模型请求次数。评测时用 `--v4-ablation --expansions <冻结译文.json>`，在普通 Hybrid 和 V3 仅中文扩展加重排两种设置下分别对照直接检索、强制拆解和自适应检索。详见[V4 路由消融](docs/retrieval-experiments.md#v4-路由消融)。
+
 [五阶段实验指南](docs/retrieval-experiments.md)给出本地重排模型的准备命令、预算和计费规则、冻结排名的离线复算步骤，以及回答的独立人工核验方法。
 
 ## 数据与许可

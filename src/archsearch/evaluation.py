@@ -26,10 +26,11 @@ from archsearch.config import DATA_DIR, MODEL_ID, MODEL_REVISION, TEXT_VERSION
 from archsearch.corpus import load_corpus
 from archsearch.domain import Site
 from archsearch.experiments import (
-    DIALOG_METHODS,
+    EVAL_DIALOG_METHODS,
     EXPANDED_METHODS,
     METHODS,
     RERANK_METHODS,
+    V4_STACK_METHODS,
     ZH_ONLY_METHODS,
     Dialogue,
     EvaluationMethod,
@@ -38,6 +39,7 @@ from archsearch.experiments import (
 )
 from archsearch.index import IndexUnavailable, SemanticIndex, document_contract
 from archsearch.llm import RESEARCH_MAX_ATTEMPTS, RESEARCH_MAX_SECONDS, is_local_model
+from archsearch.routing import route_reason
 from archsearch.search import (
     BM25_B,
     BM25_K1,
@@ -59,13 +61,18 @@ RUNS: tuple[tuple[Mode, Language], ...] = (
 Rankings = Mapping[str, Mapping[str, Sequence[str]]]
 WARMUP_QUERY = "ancient places"
 EXTRA_METHODS = tuple(method for method in METHODS if method not in {"bm25", "semantic"})
+V4_ROUTING = "structure-v1"
+V4_METHODS = frozenset({"decompose", "adaptive", *V4_STACK_METHODS})
 
 
 def _conditions(
     include: Sequence[str], *, expanded: bool = False, zh_rerank_ablation: bool = False,
+    v4_ablation: bool = False,
 ) -> list[tuple[EvaluationMethod, Language]]:
     if set(include) - set(EXTRA_METHODS):
         raise ValueError("扩展实验方法无效。")
+    if v4_ablation and not expanded:
+        raise ValueError("--v4-ablation 须同时指定 --expansions 冻结译文。")
     if zh_rerank_ablation and not expanded:
         raise ValueError("--zh-rerank-ablation 须同时指定 --expansions 冻结译文。")
     selected = set(include)
@@ -73,6 +80,8 @@ def _conditions(
         selected.add("hybrid")
     if zh_rerank_ablation:
         selected.add("rerank")
+    if v4_ablation:
+        selected.update(("decompose", "adaptive"))
     conditions: list[tuple[EvaluationMethod, Language]] = list(RUNS)
     for method in EXTRA_METHODS:
         if method in selected:
@@ -83,14 +92,21 @@ def _conditions(
     if zh_rerank_ablation:
         for policy in ZH_ONLY_METHODS:
             conditions.extend(((policy, "zh"), (policy, "en")))
+    if v4_ablation:
+        for stack in V4_STACK_METHODS:
+            conditions.extend(((stack, "zh"), (stack, "en")))
     return conditions
 
 
 def _uses_translation(mode: EvaluationMethod, language: Language) -> bool:
-    return mode in EXPANDED_METHODS or (mode in ZH_ONLY_METHODS and language == "zh")
+    return mode in EXPANDED_METHODS or (
+        language == "zh" and (mode in ZH_ONLY_METHODS or mode in V4_STACK_METHODS)
+    )
 
 
-def _ablation_mismatch(rankings: Rankings) -> str | None:
+def _ablation_mismatch(
+    rankings: Rankings, runs: dict[str, Any], config: dict[str, Any] | None,
+) -> str | None:
     # These independently timed controls differ only in their experiment labels.
     for policy, reference in (
         ("hybrid_zh_only_zh", "hybrid_xlang_zh"),
@@ -99,6 +115,35 @@ def _ablation_mismatch(rankings: Rankings) -> str | None:
     ):
         if policy in rankings and rankings[policy] != rankings[reference]:
             return f"相同检索条件下的排名不一致，请检查 {policy} 与 {reference}。"
+    # Older V4 reports used the model itself as the router.
+    if not config or "v4_routing" not in config:
+        return None
+    for name, run in runs.items():
+        mode = run["mode"]
+        if mode not in V4_METHODS:
+            continue
+        forced = mode in ("decompose", "decompose_v3")
+        base = "rerank_zh_only" if mode in V4_STACK_METHODS else "hybrid"
+        controls = rankings.get(f"{base}_{run['language']}")
+        for row in run["queries"]:
+            trace = row["experiment"]
+            reason = "forced" if forced else route_reason(row["query"])
+            stop = trace["stop_reason"]
+            if trace.get("route_reason") != reason or stop not in ("direct", "decomposed"):
+                return f"{name} 的路由记录与查询不一致。"
+            if reason == "single_intent":
+                if stop != "direct" or trace["attempts"] != 0 or trace["calls"] != []:
+                    return f"{name} 的单意图查询必须直接检索且不调用规划模型。"
+            elif trace["attempts"] < 1 or (forced and stop != "decomposed"):
+                return f"{name} 的查询拆解记录不完整。"
+            rounds = trace["rounds"]
+            if (len(rounds) != 1 or rounds[0]["queries"][:1] != [row["query"]]
+                    or (len(rounds[0]["queries"]) == 1) != (stop == "direct")
+                    or trace["attempts"] != len(trace["calls"])):
+                return f"{name} 的检索轮次或调用次数与路由不一致。"
+            key = row["query_id"]
+            if stop == "direct" and controls is not None and rankings[name][key] != controls[key]:
+                return f"{name} 的直接检索排名与 {base} 不一致。"
     return None
 
 
@@ -325,7 +370,9 @@ def comparison_rows(
     rows = []
     for run_id, run in runs.items():
         method = run["mode"]
-        traces = [row["experiment"] for row in run["queries"]] if method in DIALOG_METHODS else []
+        traces = (
+            [row["experiment"] for row in run["queries"]] if method in EVAL_DIALOG_METHODS else []
+        )
         row = {
             "method": method,
             "language": run["language"],
@@ -334,7 +381,7 @@ def comparison_rows(
             "evaluated_queries": metrics[run_id]["evaluated_queries"],
             "p95_elapsed_ms": run["p95_elapsed_ms"],
             "api_cost_per_query_usd": (
-                _mean_cost(traces, "retrieval_cost_usd") if method in DIALOG_METHODS else 0.0
+                _mean_cost(traces, "retrieval_cost_usd") if method in EVAL_DIALOG_METHODS else 0.0
             ),
         }
         if method == "agentic":
@@ -489,9 +536,15 @@ def verified_pool(
         ablation = config.get("zh_rerank_ablation", False)
         if not isinstance(ablation, bool):
             raise ValueError("中文扩展重排消融配置无效。")
+        v4 = config.get("v4_ablation", False)
+        if not isinstance(v4, bool) or (v4 and (not ablation or "v4_routing" not in config)):
+            raise ValueError("V4 消融配置无效。")
+        if "v4_routing" in config and config["v4_routing"] != V4_ROUTING:
+            raise ValueError("V4 路由版本无效。")
+        variants = (*EXPANDED_METHODS, *ZH_ONLY_METHODS, *V4_STACK_METHODS)
         conditions = _conditions(
-            [m for m in methods[2:] if m not in EXPANDED_METHODS and m not in ZH_ONLY_METHODS],
-            expanded=bool(translations), zh_rerank_ablation=ablation,
+            [m for m in methods[2:] if m not in variants],
+            expanded=bool(translations), zh_rerank_ablation=ablation, v4_ablation=v4,
         )
         if methods != [mode for mode, lang in conditions if lang == "zh"]:
             raise ValueError("评测组缺失、重复或顺序无效。")
@@ -555,7 +608,7 @@ def verified_pool(
         if run["p95_elapsed_ms"] != _p95(timings):
             raise ValueError("检索报告耗时不匹配。")
 
-    if mismatch := _ablation_mismatch(rankings):
+    if mismatch := _ablation_mismatch(rankings, runs, config):
         raise ValueError(mismatch)
     pool = build_pool(rankings, [pair.id for pair in pairs])
     if raw["pair_count"] != sum(map(len, pool.values())):
@@ -657,12 +710,16 @@ def evaluate_corpus(
     home: Path, output: Path, qrels: Path | None = None, queries: Path | None = None,
     *, include: Sequence[Method] = (), dialogue: Dialogue | None = None,
     expansions: Path | None = None, zh_rerank_ablation: bool = False,
+    v4_ablation: bool = False,
 ) -> dict[str, Any]:
     """Run the four baselines plus explicitly selected, paired experiments."""
+    zh_rerank_ablation = zh_rerank_ablation or v4_ablation
     conditions = _conditions(
         include, expanded=expansions is not None, zh_rerank_ablation=zh_rerank_ablation,
+        v4_ablation=v4_ablation,
     )
-    needs_dialogue = bool(DIALOG_METHODS.intersection(include))
+    methods = [method for method, language in conditions if language == "zh"]
+    needs_dialogue = bool(EVAL_DIALOG_METHODS.intersection(methods))
     if needs_dialogue and dialogue is None:
         raise ValueError("所选实验需要配置对话模型。")
     pool_path = output.with_name(f"{output.stem}.pool.json")
@@ -700,13 +757,17 @@ def evaluate_corpus(
         finally:
             cold_start_ms = (perf_counter() - warmup_started) * 1000
     config: dict[str, Any] = {
-        "methods": [method for method, language in conditions if language == "zh"],
+        "methods": methods,
         "rrf_k": RRF_K, "rerank_limit": RERANK_LIMIT, "enhance": False,
     }
     if frozen is not None:
         config["expansions"] = frozen
     if zh_rerank_ablation:
         config["zh_rerank_ablation"] = True
+    if v4_ablation:
+        config["v4_ablation"] = True
+    if V4_METHODS.intersection(methods):
+        config["v4_routing"] = V4_ROUTING
     rerank_error = None
     if "rerank" in config["methods"] and semantic_usable:
         started = perf_counter()
@@ -760,13 +821,18 @@ def evaluate_corpus(
             "p95_elapsed_ms": _p95(elapsed_values),
             "failed_queries": sum(row["error"] is not None for row in records),
         }
-        if mode in DIALOG_METHODS:
+        if mode in EVAL_DIALOG_METHODS:
             runs[run_id]["stop_reasons"] = dict(Counter(
                 row["experiment"]["stop_reason"] if row["experiment"] else "unavailable"
                 for row in records
             ))
+        if mode in V4_METHODS:
+            runs[run_id]["route_reasons"] = dict(Counter(
+                row["experiment"]["route_reason"] if row["experiment"] else "unavailable"
+                for row in records
+            ))
     run_sha256 = run_fingerprint(runs, config)
-    mismatch = _ablation_mismatch(rankings) if runs_complete else None
+    mismatch = _ablation_mismatch(rankings, runs, config) if runs_complete else None
     if mismatch:
         runs_complete = False
     metrics, reasons = gated_metrics(
@@ -930,6 +996,11 @@ def evaluate_corpus(
         report["metric_definitions"]["zh_rerank_ablation"] = (
             "zh_only 仅为中文查询增加英文译文，英文查询保持原样。"
             f"两组重排均以原查询对融合前 {RERANK_LIMIT} 条打分，同分保留融合顺序。"
+        )
+    if v4_ablation:
+        report["metric_definitions"]["v4_ablation"] = (
+            "在 Hybrid 与仅中文扩展加重排两条基线上分别运行强制拆解和自适应检索。"
+            "单意图直接检索不调用规划模型，其他输入保留实际调用次数与检索用时。"
         )
     write_json(output, report)
     return report

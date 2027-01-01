@@ -28,8 +28,11 @@ ExpandedMethod = Literal["bm25_xlang", "semantic_xlang", "hybrid_xlang"]
 EXPANDED_METHODS: tuple[ExpandedMethod, ...] = get_args(ExpandedMethod)
 ZhOnlyMethod = Literal["hybrid_zh_only", "rerank_zh_only"]
 ZH_ONLY_METHODS: tuple[ZhOnlyMethod, ...] = get_args(ZhOnlyMethod)
-RERANK_METHODS = frozenset({"rerank", "rerank_zh_only"})
-EvaluationMethod = Method | ExpandedMethod | ZhOnlyMethod
+V4StackMethod = Literal["decompose_v3", "adaptive_v3"]
+V4_STACK_METHODS: tuple[V4StackMethod, ...] = get_args(V4StackMethod)
+EVAL_DIALOG_METHODS = DIALOG_METHODS.union(V4_STACK_METHODS)
+RERANK_METHODS = frozenset({"rerank", "rerank_zh_only", *V4_STACK_METHODS})
+EvaluationMethod = Method | ExpandedMethod | ZhOnlyMethod | V4StackMethod
 
 
 @dataclass(frozen=True)
@@ -85,7 +88,7 @@ class Experiments:
         lexical = method in ("bm25", "bm25_xlang")
         if request.enhance or request.mode != ("bm25" if lexical else "semantic"):
             raise ValueError("实验方法与基础检索条件不匹配。")
-        if (method not in ZH_ONLY_METHODS
+        if (method not in ZH_ONLY_METHODS and method not in V4_STACK_METHODS
                 and (method in EXPANDED_METHODS) != (translation is not None)):
             raise ValueError("仅跨语言实验组必须提供冻结译文。")
         started = perf_counter()
@@ -117,11 +120,19 @@ class Experiments:
             if dialogue is None:
                 raise ConfigInvalid("此实验需要配置对话模型。")
             budget = ResearchBudget(cancelled=cancelled)
+            strategy = ("decompose" if method == "decompose_v3" else
+                        "adaptive" if method == "adaptive_v3" else method)
+            model = self.reranker if method in V4_STACK_METHODS else None
             result = run_agentic(
-                self.engine, request, method=method, llm=dialogue.manager,
+                self.engine, request, method=strategy, llm=dialogue.manager,
                 snapshot=dialogue.snapshot, budget=budget, allow_remote=dialogue.allow_remote,
+                reranker=model, translation=translation,
             )
             hits, total = result.results, result.total_candidates
+            if model:
+                trace["reranker_id"] = model.model_id
+            if translation is not None:
+                trace["translation"] = translation
             trace.update(result.model_dump(mode="json", exclude={"results", "total_candidates"}))
             trace.update({
                 "model": dialogue.snapshot.model,
@@ -136,10 +147,12 @@ class Experiments:
                 ],
                 "input_tokens": budget.input_tokens,
                 "output_tokens": budget.output_tokens,
-                "api_cost_usd": dialogue.cost(budget.input_tokens, budget.output_tokens),
+                "api_cost_usd": dialogue.cost(
+                    budget.input_tokens, budget.output_tokens,
+                ) if budget.attempts else 0.0,
                 "retrieval_cost_usd": dialogue.cost(
                     result.retrieval_input_tokens, result.retrieval_output_tokens,
-                ),
+                ) if result.retrieval_attempts else 0.0,
             })
         trace["elapsed_ms"] = (perf_counter() - started) * 1000
         trace.setdefault("retrieval_ms", trace["elapsed_ms"])
