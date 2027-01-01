@@ -197,17 +197,29 @@ uv run --no-sync python -m archsearch.answer_review .archsearch/reports/full.sco
 
 ## 独立测试集
 
+首次复测的结论、异常处理和复核范围见[泛化实验记录](heldout-study.md)。
+
 [独立题本 v1](../benchmarks/heldout-v1/README.md) 将两套各 20 对的测试题放入同一份文件。每套含专名与别名、主题与地域、多条件与跨资料取证、证据不足各 5 对。测试意图与开发题和历史诊断题分离，语料共享。首次查看排名前已冻结问题、证据判据、检索参数和跨语言译文。开发集人工确认尚未完成，AI 预标仅供探索。
+
+用 `pnpm benchmark:check` 校验冻结输入和检索源码，另用 `uv run --no-sync pytest tests/test_heldout_inputs.py` 重算双语查询契约、检查分层和历史重合。对话服务的标签可能指向不同模型，精确复现须另外比对本机 Ollama 清单与 [parameters.json](../benchmarks/heldout-v1/parameters.json) 的 `dialogue_manifest_sha256`。
 
 在已准备好 E5、重排模型和本地对话服务的仓库根目录依次运行以下命令。两次评测共享默认模型目录，输出分别进入独立目录。示例路径供新运行使用，需要保留历史报告时请更换目录。
 
 ```sh
 uv run --no-sync archsearch evaluate --v5-ablation --expansions benchmarks/heldout-v1/development-expansions.json --output .archsearch/replication/dev/reports/run.json
 uv run --no-sync archsearch evaluate --v5-ablation --queries benchmarks/heldout-v1/queries.json --expansions benchmarks/heldout-v1/expansions.json --output .archsearch/replication/test/reports/run.json
+pnpm benchmark:check .archsearch/replication/dev/reports/run.json .archsearch/replication/test/reports/run.json
+```
+
+校验会逐组比对 1,920 条输入、译文、语料和模型配置。题本错配、参数变化或运行不完整会返回非零退出码。失败记录须保留，不能替换错误行、改写运行指纹或拿不完整的报告做正式复算。需要提前启动盲标时，可另跑一次不带对话模型的基线并使用对应报告，其他方法的同题资料可通过匹配题本的标注文件保留。
+
+完整报告通过校验后，启动标注台。
+
+```sh
 uv run --no-sync archsearch --home .archsearch/replication/test serve --judging-report run.json --judging-queries benchmarks/heldout-v1/queries.json
 ```
 
-第三条命令的专用目录仅用于[测试标注台](http://127.0.0.1:8000/judging)，无需复制索引。开发集标注改用 `--home .archsearch/replication/dev` 并去掉 `--judging-queries`。服务一次绑定一个题本，不能用同一份 `qrels.reviewed.json` 混记两套题。保留每题同资料的一次判断，检查全部前十名及额外取证材料。复算时传入匹配的题本。
+这里使用的专用目录仅用于[测试标注台](http://127.0.0.1:8000/judging)，无需复制索引。开发集标注改用 `--home .archsearch/replication/dev` 并去掉 `--judging-queries`。服务一次绑定一个题本，不能用同一份 `qrels.reviewed.json` 混记两套题。保留每题同资料的一次判断，检查全部前十名及额外取证材料。复算时传入匹配的题本。
 
 ```sh
 uv run --no-sync archsearch evaluate --from-report .archsearch/replication/test/reports/run.json --queries benchmarks/heldout-v1/queries.json --qrels .archsearch/replication/test/reports/qrels.reviewed.json --output .archsearch/replication/test/reports/rescored.json
