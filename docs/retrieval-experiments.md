@@ -197,9 +197,23 @@ uv run --no-sync python -m archsearch.answer_review .archsearch/reports/full.sco
 
 ## 独立测试集
 
-开发集人工确认后再编制 40 对新题，分成两份各 20 对的查询文件。每份含专名与别名、主题与地域、多条件与跨资料取证、证据不足各 5 对。排除开发题和历史诊断题的近义改写，在查看任何测试排名前冻结问题、预期证据、配置和评分规则。
+[独立题本 v1](../benchmarks/heldout-v1/README.md) 将两套各 20 对的测试题放入同一份文件。每套含专名与别名、主题与地域、多条件与跨资料取证、证据不足各 5 对。测试意图与开发题和历史诊断题分离，语料共享。首次查看排名前已冻结问题、证据判据、检索参数和跨语言译文。开发集人工确认尚未完成，AI 预标仅供探索。
 
-每套分别指定 `--queries` 与独立的 `--output`。按生成的模板和候选池完成盲标，复算时传入相同的 `--queries`。按语言和有效意图数汇总，保留无已判相关项的题数。Recall@5 的分母是池内已判相关资料，结果仅反映已判范围。没有相关资料的题目，其 Recall 和 nDCG 保留 `null`。证据是否足够回答须另行核验。
+在已准备好 E5、重排模型和本地对话服务的仓库根目录依次运行以下命令。两次评测共享默认模型目录，输出分别进入独立目录。示例路径供新运行使用，需要保留历史报告时请更换目录。
+
+```sh
+uv run --no-sync archsearch evaluate --v5-ablation --expansions benchmarks/heldout-v1/development-expansions.json --output .archsearch/replication/dev/reports/run.json
+uv run --no-sync archsearch evaluate --v5-ablation --queries benchmarks/heldout-v1/queries.json --expansions benchmarks/heldout-v1/expansions.json --output .archsearch/replication/test/reports/run.json
+uv run --no-sync archsearch --home .archsearch/replication/test serve --judging-report run.json --judging-queries benchmarks/heldout-v1/queries.json
+```
+
+第三条命令的专用目录仅用于[测试标注台](http://127.0.0.1:8000/judging)，无需复制索引。开发集标注改用 `--home .archsearch/replication/dev` 并去掉 `--judging-queries`。服务一次绑定一个题本，不能用同一份 `qrels.reviewed.json` 混记两套题。保留每题同资料的一次判断，检查全部前十名及额外取证材料。复算时传入匹配的题本。
+
+```sh
+uv run --no-sync archsearch evaluate --from-report .archsearch/replication/test/reports/run.json --queries benchmarks/heldout-v1/queries.json --qrels .archsearch/replication/test/reports/qrels.reviewed.json --output .archsearch/replication/test/reports/rescored.json
+```
+
+按语言和有效意图数汇总，保留无已判相关项的题数。Recall@5 的分母是池内已判相关资料。没有相关资料的题目，其 Recall 和 nDCG 保留 `null`。证据是否够回答须另行核验，不能把空池直接计为正确拒答。
 
 ## 工作台接口
 

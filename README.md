@@ -99,6 +99,8 @@ uv run --no-sync archsearch serve
 
 ## 检索实验与标注
 
+可复测的 [40 对独立中英文题本](benchmarks/heldout-v1/README.md) 随仓库提供，含冻结译文、评分细则和 V1–V5 参数指纹。使用 [16 组对照与消融命令](docs/retrieval-experiments.md#独立测试集) 分开运行开发集和测试集。标注台通过 `--judging-queries` 绑定测试问题，使用独立数据目录保留两套判断。
+
 工作台默认用 E5 做普通检索。选择“实验模式”可在 BM25、E5、Hybrid、Hybrid + 重排、查询拆解、自适应检索和 Agentic RAG 之间切换，每次运行一个方法。“智能研究”直接运行 Agentic RAG，点击回答中的引用编号可展开原文和出处。
 
 Hybrid 使用本地 BM25 与 E5。重排另需本地 Cross-Encoder。查询拆解、自适应检索与智能研究需要在[模型设置](docs/llm-search.md)中应用对话模型。默认只允许本机对话服务。向其他服务发送问题和必要摘录前，工作台会逐次征得确认。

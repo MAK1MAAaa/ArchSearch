@@ -79,9 +79,10 @@ def validate_report_name(name: str) -> None:
 
 def judging_router(
     home: Path, corpus: list[Site], require_origin: Callable[[Request], None],
-    *, report_name: str = "evaluation.json",
+    *, report_name: str = "evaluation.json", queries: Path | None = None,
 ) -> APIRouter:
     validate_report_name(report_name)
+    pairs = load_queries() if queries is None else load_queries(queries)
     router = APIRouter(prefix="/api/judging", dependencies=[Depends(require_origin)])
     folder = home / "reports"
     report_path = folder / report_name
@@ -97,7 +98,6 @@ def judging_router(
     def review(change: ReviewRequest | None) -> dict[str, Any]:
         report = json.loads(report_path.read_bytes())
         raw = json.loads(pool_path.read_bytes())
-        pairs = load_queries()
         contract = {
             "corpus_sha256": corpus_hash(), "query_contract_sha256": query_contract_hash(pairs),
         }

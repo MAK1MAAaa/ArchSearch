@@ -244,7 +244,7 @@ def create_app(
     subdivisions: SubdivisionIndex | None = None,
     llm: LlmManager | None = None,
     modern_map: EnvModernMapConfig | None = None,
-    *, judging_report: str = "evaluation.json",
+    *, judging_report: str = "evaluation.json", judging_queries: Path | None = None,
 ) -> FastAPI:
     corpus = load_corpus() if sites is None else sites
     index = semantic if semantic is not None else SemanticIndex(corpus, home)
@@ -271,7 +271,7 @@ def create_app(
     app.state.subdivisions = subdivision_index
     app.state.llm = llm_manager
     app.include_router(judging_router(
-        home, corpus, _require_same_origin, report_name=judging_report,
+        home, corpus, _require_same_origin, report_name=judging_report, queries=judging_queries,
     ))
     app.include_router(experiment_router(
         Experiments(engine, home), catalogue_index, llm_manager, _require_same_origin,

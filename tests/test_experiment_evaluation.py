@@ -68,8 +68,18 @@ def _labels(report: dict[str, Any]) -> Path:
     return path
 
 
-def _expansions() -> dict[str, Any]:
-    pairs = evaluation.load_queries()
+@pytest.fixture
+def heldout(tmp_path: Path) -> Path:
+    path = tmp_path / "heldout.json"
+    evaluation.write_json(path, {"queries": [
+        {"id": f"t{n:02}", "query_zh": f"遗址 {n}", "query_en": f"Site {n}", "topic": "地点"}
+        for n in range(1, 41)
+    ]})
+    return path
+
+
+def _expansions(queries: Path | None = None) -> dict[str, Any]:
+    pairs = evaluation.load_queries() if queries is None else evaluation.load_queries(queries)
     return {
         "query_contract_sha256": evaluation.query_contract_hash(pairs),
         "generator": "fixture",
@@ -295,6 +305,53 @@ class SimulatedModel(LlmManager):
 def _dialogue(prices: TokenPrices | None = None) -> Dialogue:
     snapshot = LlmSnapshot("openai", "https://service.invalid/v1", "fixture-model", 1)
     return Dialogue(SimulatedModel(), snapshot, True, prices)
+
+
+def test_heldout_queries_reject_truncation_and_duplicate_ids(heldout: Path) -> None:
+    data = json.loads(heldout.read_bytes())
+    data["queries"].pop()
+    evaluation.write_json(heldout, data)
+    with pytest.raises(ValueError, match="20或40"):
+        evaluation.load_queries(heldout)
+    data["queries"].append(data["queries"][0])
+    evaluation.write_json(heldout, data)
+    with pytest.raises(ValueError, match="ID重复"):
+        evaluation.load_queries(heldout)
+
+
+def test_heldout_v5_ablation_keeps_its_own_review_and_rescore_contract(
+    source: Path, tmp_path: Path, heldout: Path, monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    from archsearch.answer_review import make_template
+
+    dev = tmp_path / "dev/reports/evaluation.json"
+    dev_labels = _labels(evaluation.evaluate_corpus(tmp_path, dev))
+    translations = tmp_path / "translations.json"
+    evaluation.write_json(translations, _expansions(heldout))
+    report = evaluation.evaluate_corpus(
+        tmp_path, source, queries=heldout, dialogue=_dialogue(),
+        expansions=translations, v5_ablation=True,
+    )
+    assert report["runs_complete"] and len(report["runs"]) == 32
+    assert all(len(run["queries"]) == 40 for run in report["runs"].values())
+    assert report["metrics"] is report["comparison"] is None
+    review = make_template(report)
+    assert len(review["reviews"]) == 80 and review["metrics"] is None
+    labels = _labels(report)
+    scored = tmp_path / "scored.json"
+    monkeypatch.setattr(evaluation, "SemanticIndex", Mock(side_effect=AssertionError))
+    with pytest.raises(ValueError, match="查询不匹配"):
+        evaluation.rescore_report(source, labels, scored)
+    with pytest.raises(ValueError, match="契约校验和不匹配"):
+        evaluation.rescore_report(source, dev_labels, scored, heldout)
+    monkeypatch.setattr(sys, "argv", [
+        "archsearch", "evaluate", "--from-report", str(source), "--queries", str(heldout),
+        "--qrels", str(labels), "--output", str(scored),
+    ])
+    cli.main()
+    result = json.loads(scored.read_bytes())
+    assert result["runs"] == report["runs"]
+    assert {row["evaluated_queries"] for row in result["comparison"]} == {40}
 
 
 def _assert_answer_costs(row: dict[str, Any], run: dict[str, Any]) -> None:
@@ -715,20 +772,24 @@ def test_cli_rejects_remote_without_permission_and_unpaired_prices(
     assert not source.exists()
 
 
+@pytest.mark.parametrize("use_heldout", [False, True])
 def test_serve_selects_fixed_report_and_reuses_reviewed_labels(
     source: Path, tmp_path: Path, sample_sites: list[Site], monkeypatch: pytest.MonkeyPatch,
+    heldout: Path, use_heldout: bool,
 ) -> None:
     import api_test_app
     import uvicorn
 
     from archsearch import api
 
-    labels = _labels(evaluation.evaluate_corpus(tmp_path, source))
+    queries = heldout if use_heldout else None
+    labels = _labels(evaluation.evaluate_corpus(tmp_path, source, queries=queries))
     original = labels.read_bytes()
     monkeypatch.setattr(env_config, "load_env_config", lambda path: None)
     monkeypatch.setattr(env_config, "load_modern_map_env_config", lambda path: None)
     monkeypatch.setattr(sys, "argv", [
         "archsearch", "--home", str(tmp_path), "serve", "--judging-report", "rerank.json",
+        *(["--judging-queries", str(heldout)] if use_heldout else []),
     ])
 
     def fixture_app(home: Path, *, judging_report: str, **kwargs: Any) -> Any:
@@ -736,7 +797,8 @@ def test_serve_selects_fixed_report_and_reuses_reviewed_labels(
 
         monkeypatch.setattr(
             api_test_app, "create_app",
-            partial(api_test_app.create_app, judging_report=judging_report),
+            partial(api_test_app.create_app, judging_report=judging_report,
+                    judging_queries=kwargs.get("judging_queries")),
         )
         return create_test_app(home, sample_sites)
 
@@ -748,8 +810,12 @@ def test_serve_selects_fixed_report_and_reuses_reviewed_labels(
         missing = client.get("/api/judging")
         assert missing.status_code == 404 and "rerank.pool.json" in missing.json()["detail"]
         custom = source.with_name("rerank.json")
-        evaluation.evaluate_corpus(tmp_path, custom, include=["hybrid", "rerank"])
+        if use_heldout:
+            evaluation.evaluate_corpus(tmp_path, custom)
+            assert client.get("/api/judging").status_code == 409
+        evaluation.evaluate_corpus(tmp_path, custom, queries=queries, include=["hybrid", "rerank"])
         state = client.get("/api/judging?report=evaluation.json").json()
+        assert len(state["queries"]) == (40 if use_heldout else 20)
         assert [row["relevance"] for row in state["queries"][0]["candidates"]] == [None, None, 2]
         assert not state["confirmed"] and labels.read_bytes() == original
         custom.rename(tmp_path / "outside.json")

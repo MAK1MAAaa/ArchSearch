@@ -37,6 +37,10 @@ def main() -> None:
     serve.add_argument(
         "--judging-report", help="标注使用 HOME/reports 下的指定报告文件名，默认 evaluation.json",
     )
+    serve.add_argument(
+        "--judging-queries", type=Path,
+        help="标注绑定评测所用的查询文件，默认使用开发题。不同题集请使用独立的 --home",
+    )
     evaluate = commands.add_parser("evaluate", help="输出中英查询的排名、耗时及已标注指标")
     evaluate.add_argument(
         "--include", action="append", default=[], choices=EXTRA_METHODS,
@@ -48,7 +52,7 @@ def main() -> None:
     evaluate.add_argument("--input-usd-per-million", type=float, help="每百万输入 token 美元单价")
     evaluate.add_argument("--output-usd-per-million", type=float, help="每百万输出 token 美元单价")
     evaluate.add_argument("--qrels", type=Path, help="人工确认的相关性标注 JSON")
-    evaluate.add_argument("--queries", type=Path, help="20对双语查询文件，默认保留原研究问题")
+    evaluate.add_argument("--queries", type=Path, help="20或40对双语查询文件，默认使用原20对开发题")
     evaluate.add_argument(
         "--expansions", type=Path,
         help="用本地冻结译文对 BM25、E5、Hybrid 分别运行原查询和跨语言扩展对照",
@@ -109,11 +113,13 @@ def main() -> None:
                 llm = LlmManager.from_environment(config)
             print("正在加载本地语料和检索索引…", file=sys.stderr, flush=True)
             modern_map = load_modern_map_env_config(env_path)
-            if args.judging_report is None:
+            if args.judging_report is None and args.judging_queries is None:
                 app = create_app(args.home, llm=llm, modern_map=modern_map)
             else:
                 app = create_app(
-                    args.home, llm=llm, modern_map=modern_map, judging_report=args.judging_report,
+                    args.home, llm=llm, modern_map=modern_map,
+                    judging_report=args.judging_report or "evaluation.json",
+                    judging_queries=args.judging_queries,
                 )
             uvicorn.run(app, host=args.host, port=args.port)
         else:

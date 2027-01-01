@@ -244,11 +244,11 @@ def query_contract_hash(pairs: Sequence[QueryPair]) -> str:
 
 
 def load_queries(path: Path = DATA_DIR / "queries.json") -> list[QueryPair]:
-    """Load the same 20 research intents in Chinese and faithful English."""
+    """Load a 20-pair development set or a 40-pair held-out set."""
     payload = json.loads(path.read_text("utf-8"))
     records = payload.get("queries") if isinstance(payload, dict) else None
-    if not isinstance(records, list) or len(records) != 20:
-        raise ValueError("评价查询文件必须包含20条中英配对查询。")
+    if not isinstance(records, list) or len(records) not in (20, 40):
+        raise ValueError("评价查询文件必须包含20或40条中英配对查询。")
     pairs = []
     seen = set()
     for record in records:
